@@ -1,0 +1,67 @@
+name: Meta topla
+
+# Her 3 saatte bir Master+ dereceli maçlarını toplayıp veri/ klasörüne kaydeder.
+# Riot anahtarı depo ayarlarındaki gizli değişkenden (RIOT_API_KEY) gelir; hiçbir dosyaya yazılmaz.
+# Toplayıcı (arac/zc-toplayici) kaynak depodan derlenip buraya otomatik kopyalanır.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      zincir:
+        description: "Bundan sonra kaç tur daha otomatik başlatılsın (zamanlayıcı çalışmazsa yedek)"
+        default: "0"
+  push:
+    paths:
+      - .github/workflows/meta.yml
+      - arac/zc-toplayici
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: meta
+  cancel-in-progress: false
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toplayıcıyı hazırla
+        run: cp arac/zc-toplayici ./zc && chmod +x ./zc
+      - name: Önceki veriyi hazırla
+        run: |
+          mkdir -p calisma/meta veri
+          cp veri/*.json calisma/meta/ 2>/dev/null || true
+      - name: Topla
+        env:
+          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+          ZETA_DATA_DIR: ${{ github.workspace }}/calisma
+          ZETA_PLATFORM: tr1
+          ZETA_SURE: 55m
+        run: ./zc --toplayici
+      - name: Kaydet
+        run: |
+          cp calisma/meta/meta_*.json veri/ 2>/dev/null || true
+          cp calisma/meta/seen.json veri/ 2>/dev/null || true
+          git config user.name "zeta-meta-bot"
+          git config user.email "zeta-meta-bot@users.noreply.github.com"
+          git add veri
+          git commit -m "Meta güncellendi" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+      - name: Sonraki turu başlat (zincir)
+        if: always() && github.event_name != 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ZINCIR: ${{ github.event_name == 'push' && '4' || inputs.zincir || '0' }}
+        run: |
+          case "$ZINCIR" in ''|*[!0-9]*) echo "Geçersiz zincir değeri"; exit 0;; esac
+          n=$ZINCIR
+          if [ "$n" -gt 10 ]; then n=10; fi
+          if [ "$n" -gt 0 ]; then
+            echo "Zincir: kalan $n tur"
+            gh workflow run meta.yml -R "${{ github.repository }}" -f zincir=$((n-1))
+          fi
