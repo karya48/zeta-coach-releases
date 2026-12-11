@@ -1,0 +1,82 @@
+{
+ "id": "Yasuo",
+ "yama": "26.24",
+ "kit": "180b7f989945ac00",
+ "kimlik": "Rüzgar duvarıyla mermileri durduran, E ile birimlerin üzerinden kayan, havadaki rakiplere R ile ışınlanan kılıç ustası.",
+ "plan": [
+  "Pasif: Kritik şansın artırılmıştır. Hareket ettikçe bir kalkan dolar; bir şampiyon veya canavardan hasar alınca kalkan açılır.",
+  "Q ileri saplar; isabet ederse yük kazanırsın. 2 yükte sonraki Q menzilli bir hortum gönderip havaya kaldırır. Atılma sırasında kullanırsan saplama yerine daire şeklinde vurur.",
+  "W 4 saniye boyunca tüm rakip mermilerini durduran bir rüzgar duvarı kurar.",
+  "E bir hedefin içinden atılır; her kullanım sonraki E'lerin hasarını artırır. Aynı hedefe kısa süre tekrar atılamazsın.",
+  "R havaya kaldırılmış bir rakip şampiyona ışınlanır, hasar verir ve yakındaki havadaki rakipleri biraz daha havada tutarsın. Kısa süre kritik vuruşların bonus zırhın bir kısmını yok sayar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dairesel Q",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "E ile atılırken Q kullan: Q daire şeklinde vurur, yakındaki herkese değer.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hortum R",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Q yüklerini biriktir, hortumla havaya kaldır ve R ile havadaki rakibe ışınlan.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "E-Q hortumu",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "2 yük varken E ile atılırken Q kullanırsan hortum yerine çevrendeki herkesi havaya kaldıran bir dairesel hortum çıkar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçra hortumu",
+   "tuslar": [
+    "E",
+    "Q",
+    "F"
+   ],
+   "aciklama": "Rakibe yetişemiyorsan ve düz hortum isabet etmiyorsa: 2 Q yükün varken minyonlara E atarak yaklaş, son E sırasında Q bas ve animasyon bitmeden Sıçra kullan; dairesel hortum Sıçra'nın indiği yerde çıkar ve rakibi havaya kaldırır, ardından R ile devam et. Topluluğun bilinen ileri tekniğidir, önce Antrenman Modu'nda dene.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Rüzgar duvarı",
+   "aciklama": "W yalnızca mermileri durdurur; nişancı saldırılarını, mermili yetenekleri ve R'leri engellemek için kullan."
+  },
+  {
+   "baslik": "Minyon yolları",
+   "aciklama": "E ile minyonların üzerinden kayarak rakibe yaklaş veya kaç; dalga Yasuo'nun yoludur."
+  },
+  {
+   "baslik": "Takım havalandırması",
+   "aciklama": "R kendi takımının havaya kaldırdığı rakiplere de kullanılır; havaya kaldıran takım arkadaşlarıyla uyumludur."
+  },
+  {
+   "baslik": "Kalkanı doldur",
+   "aciklama": "Pasif kalkan hareketle dolar; takastan önce biraz yürüyerek kalkanı hazırla."
+  }
+ ],
+ "hatalar": [
+  "Rüzgar duvarını önemsiz bir mermiye harcamak.",
+  "E ile rakip kule menziline kaymak.",
+  "R'yi havadaki tek rakip için tehlikeli bir yere ışınlanarak kullanmak."
+ ],
+ "guc": [
+  "İki kritik eşya sonrası güç sıçraması.",
+  "Seviye 6: R ile takım savaşı.",
+  "Havaya kaldıran takım arkadaşlarıyla takım savaşı."
+ ]
+}

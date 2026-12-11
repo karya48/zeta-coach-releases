@@ -1,0 +1,79 @@
+{
+ "id": "Jhin",
+ "yama": "26.24",
+ "kit": "736dec8f1618ffeb",
+ "kimlik": "Dört mermili tabancasının son mermisi her zaman kritik vuran, sabit saldırı hızıyla oynayan sanatçı bir nişancı.",
+ "plan": [
+  "Pasif: Tabancan sabit hızla ateş eder ve sadece dört mermi taşır. Dördüncü mermi her zaman kritik vurur ve eksik cana göre ek hasar verir. Kritik vuruşta hareket hızı kazanırsın.",
+  "Q bir fişek atar; daha önce vurulmamış yakın rakiplere seker. Vurulan rakip kısa süre içinde ölürse sonraki sekmelerin hasarı artar.",
+  "W uzun menzilli bir atıştır; son birkaç saniyede bir müttefik şampiyonun hasar verdiği şampiyonu köke bağlar.",
+  "E görünmez lotus tuzağı koyar (2 yük); basan rakip yavaşlar, kısa süre sonra patlar. Öldürdüğün şampiyonların yerinde de tuzak oluşup patlar.",
+  "R kanallanır ve dört güçlü atış yaparsın; atışlar eksik cana göre artar ve yavaşlatır, dördüncü atış kritik vurur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dördüncü mermi takası",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Dördüncü mermiyi rakip şampiyona sakla; minyonlara harcama.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Q sekme hilesi",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'yu ölmek üzere olan bir minyona at; minyon ölürse fişek güçlenerek arkadaki rakibe seker.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak kök",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Müttefikin rakibe hasar verdiği an W at; köke bağlanan rakibin altına E tuzağı koy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Perde",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R'nin dört atışını kaçan rakiplere sırayla kullan; atışlar eksik cana göre güçlendiği için en az canlıyı önce hedefle.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yeniden doldurma",
+   "aciklama": "Dört mermi bitince yeniden doldurursun; takası mermi doluyken başlat."
+  },
+  {
+   "baslik": "Kritik hızı",
+   "aciklama": "Her kritik vuruşta hız kazanırsın; dördüncü mermiyle vurup hızla geri çekil."
+  },
+  {
+   "baslik": "Tuzakla görüş",
+   "aciklama": "E tuzakları görünmezdir ve uzun süre kalır; nehir girişlerine ve kaçış yollarına koy."
+  },
+  {
+   "baslik": "W koşulu",
+   "aciklama": "W yalnızca müttefik şampiyonun yakın zamanda hasar verdiği şampiyonları köke bağlar; ormancının gank'iyle birleştir."
+  }
+ ],
+ "hatalar": [
+  "Dördüncü mermiyi minyona harcamak.",
+  "W'yi koşul olmadan atıp kök bekleme.",
+  "R'yi tehlikeli konumda kanallamak."
+ ],
+ "guc": [
+  "İlk kritik eşya ile dördüncü mermi patlaması.",
+  "Seviye 6: R ile uzaktan bitirme.",
+  "Orta oyun: W ile yakalamalar."
+ ]
+}

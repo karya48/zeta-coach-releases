@@ -1,0 +1,80 @@
+{
+ "id": "Hwei",
+ "yama": "26.24",
+ "kit": "e56f2b0ab8e1cabd",
+ "kimlik": "Her temel tuşta üç farklı yeteneği olan (toplam on yetenek) ressam büyücü. Ustalığı doğru anda doğru 'resmi' seçmektir.",
+ "plan": [
+  "Her tuş bir konu açar, ardından Q, W veya E ile o konunun yeteneğini seçersin. Örnek: QQ, QW, QE.",
+  "Felaket (Q): QQ hızlı ateş topu (azami cana göre hasar), QW gecikmeli yıldırım (yalnız veya hareketsiz hedefe eksik cana göre artan hasar), QE patlama yolu (alan hasarı ve bölge).",
+  "Huzur (W): WQ hız veren su akıntısı, WW müttefiklere kalkan veren havuz, WE sonraki üç saldırı veya yeteneğe ek hasar ve mana veren ışıklar.",
+  "Azap (E): EQ ilk vurulanı korkutup kaçıran yüz, EW giren ilk şampiyona kilitlenip köke bağlayan göz, EE rakipleri merkeze çeken çene.",
+  "Pasif: Bir şampiyona iki farklı hasar yeteneğiyle vurursan altında bir imza oluşur ve kısa süre sonra patlar. R bir şampiyona yapışıp genişleyen, yavaşlatan ve sonunda patlayan bir görüntü bırakır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kontrol + yıldırım",
+   "tuslar": [
+    "EQ",
+    "QW"
+   ],
+   "aciklama": "Önce EQ ile korkut (hareketsiz/kontrol altında), ardından QW yıldırımı ile eksik cana göre artan hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Çekip patlatma",
+   "tuslar": [
+    "EE",
+    "QQ"
+   ],
+   "aciklama": "EE ile rakipleri merkeze çek ve QQ ile vur; iki hasar yeteneği pasifi tamamlar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak bölge",
+   "tuslar": [
+    "EW",
+    "QE"
+   ],
+   "aciklama": "EW gözünü rakibin geçeceği yere bırak; köke bağlanan rakibe QE ile alan hasarı ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "EE",
+    "QE"
+   ],
+   "aciklama": "R'yi bir şampiyona yapıştır, EE ile kalabalığı topla ve QE ile alanı patlat.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yalnız hedef yıldırımı",
+   "aciklama": "QW yalnız veya hareketsiz hedeflere çok daha fazla hasar verir; önce kontrol, sonra yıldırım."
+  },
+  {
+   "baslik": "Mana için WE",
+   "aciklama": "WE ışıkları sonraki üç saldırı veya yeteneğe ek hasar ve mana iadesi verir; koridorda mana sorununu çözer."
+  },
+  {
+   "baslik": "Kalkan havuzu",
+   "aciklama": "WW müttefiklerine kalkan verir; takım savaşından önce ön tarafa koy."
+  },
+  {
+   "baslik": "Pasif zinciri",
+   "aciklama": "Aynı şampiyona iki farklı hasar yeteneği değdirmek imzayı patlatır; kombolarını iki hasar yeteneği içerecek şekilde kur."
+  }
+ ],
+ "hatalar": [
+  "Yetenek tuşlarını karıştırıp yanlış resmi seçmek.",
+  "QW'yu serbestçe hareket eden hedefe atıp düşük hasar vermek.",
+  "Kontrol yeteneklerini (E) hasar için harcamak."
+ ],
+ "guc": [
+  "Seviye 3: üç konu açıkken ilk güçlü kombolar.",
+  "Seviye 6: R ile alan kontrolü.",
+  "Büyü gücü eşyalarıyla uzaktan patlama."
+ ]
+}

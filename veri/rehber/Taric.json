@@ -1,0 +1,72 @@
+{
+ "id": "Taric",
+ "yama": "26.24",
+ "kit": "e05da39588ebfd62",
+ "kimlik": "Bağladığı müttefik üzerinden de yetenek kullanabilen, sersemletip iyileştiren, R ile takımını kısa süre ölümsüz yapan bir koruyucu.",
+ "plan": [
+  "Pasif: Yetenek kullanınca sonraki 2 saldırın ek büyü hasarı verir, yetenek bekleme sürelerini kısaltır ve hızlı art arda vurur.",
+  "Q zamanla ve güçlendirilmiş saldırılarla yük biriktirir; kullanınca tüm yükleri tüketip yakındaki müttefikleri yük başına iyileştirirsin.",
+  "W pasif olarak zırh verir ve bağladığın müttefikle aranda bağ kurar; yakın olduğunuz sürece o da zırh kazanır ve tüm yeteneklerin hem senden hem ondan çıkar. Aktif olarak bir müttefiğe bağlanıp ona kalkan verirsin.",
+  "E bir yıldız ışını yansıtır; kısa gecikmeden sonra hasar verip sersemletir.",
+  "R gökyüzünden koruma çağırır; birkaç saniye sonra yakındaki müttefik şampiyonlar kısa süre hasar almaz."
+ ],
+ "kombolar": [
+  {
+   "ad": "Çift sersemletme",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Müttefiğine W ile bağlan; E hem senden hem ondan çıkar, iki farklı açıdan sersemletebilirsin.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Saldır ve iyileş",
+   "tuslar": [
+    "E",
+    "AA",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "E'den sonra güçlendirilmiş iki saldırı yap (bekleme süreleri kısalır, Q yükü kazanırsın) ve Q ile iyileştir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ölümsüzlük",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "Savaş başlarken R'yi erken kullan (gecikmesi var), ardından E ile sersemlet.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R gecikmesi",
+   "aciklama": "R'nin koruması birkaç saniye sonra başlar; ölümcül hasar gelmeden önce bas."
+  },
+  {
+   "baslik": "Bağlı müttefik",
+   "aciklama": "W ile bağladığın müttefik dalış yapıyorsa yeteneklerin onunla birlikte rakibin ortasından çıkar."
+  },
+  {
+   "baslik": "Saldırıları ihmal etme",
+   "aciklama": "Güçlendirilmiş saldırılar bekleme sürelerini kısaltır; Taric'in yetenek döngüsü saldırılara bağlıdır."
+  },
+  {
+   "baslik": "E gecikmesi",
+   "aciklama": "E kısa bir gecikmeyle sersemletir; rakibin gideceği yeri hesapla."
+  }
+ ],
+ "hatalar": [
+  "R'yi çok geç kullanıp korumayı kaçırmak.",
+  "W bağını uzaklaşarak koparmak.",
+  "Yetenekler arasında saldırmayıp bekleme sürelerini uzatmak."
+ ],
+ "guc": [
+  "Seviye 2-3: E ve saldırılarla takas.",
+  "Seviye 6: R ile takım savaşı koruması.",
+  "Dalış yapan müttefiklerle orta oyun."
+ ]
+}

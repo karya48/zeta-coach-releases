@@ -1,0 +1,76 @@
+{
+ "id": "Twitch",
+ "yama": "26.24",
+ "kit": "a444e42dbb012a87",
+ "kimlik": "Görünmez yaklaşıp zehir yükleri biriktiren, E ile patlatan, R ile delici oklar atan fare nişancı.",
+ "plan": [
+  "Pasif: Saldırıların rakibe zehir bulaştırır; her saniye gerçek hasar verir.",
+  "Q kamuflaja girip hız kazanırsın; seni göremeyen rakip şampiyonların yakınında hız artar. Kamuflajdan çıkınca saldırı hızı kazanırsın. Zehirli bir rakip şampiyon ölürse Q yenilenir.",
+  "W bir fıçı atar; vurduğu rakiplere zehir yükü ekler ve yavaşlatan, yük ekleyen bir zehir bulutu bırakır.",
+  "E zehirli yakın rakiplere hasar verir; yük başına ek fiziksel ve büyü hasarı ekler.",
+  "R birkaç saniye ek menzil ve saldırı gücü kazanırsın; okların geçtiği tüm rakiplere değer (sonrakilere azalan hasarla)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Pusu",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "W",
+    "E"
+   ],
+   "aciklama": "Q ile görünmez yaklaş, saldırı hızıyla yükleri biriktir, W ile yük ekle ve E ile patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "Q",
+    "R",
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Görünmez konum al, R ile delici oklarla tüm rakiplere yük biriktir ve E ile hepsini patlat.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıfırlama",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Zehirli bir rakip ölünce Q yenilenir; tekrar kamuflaja girip yeni bir açıya geç.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R çizgisi",
+   "aciklama": "R'nin okları çizgide delip geçer; rakiplerin uzunlamasına dizildiği açıdan ateş et."
+  },
+  {
+   "baslik": "E zamanlaması",
+   "aciklama": "E'yi yükler biriktikçe kullan; erken kullanmak hasarın çoğunu kaybetmektir."
+  },
+  {
+   "baslik": "Kamuflaj sınırı",
+   "aciklama": "Kamuflaj yakındaki rakiplere ve kontrol totemlerine karşı seni ele verebilir; görüş kontrolü olan alanlara dikkat et."
+  },
+  {
+   "baslik": "Kırılganlık",
+   "aciklama": "Twitch'in kaçış yeteneği yoktur; konum almak Q ile başlar."
+  }
+ ],
+ "hatalar": [
+  "E'yi az yükle erken kullanmak.",
+  "Kamuflajla kontrol totemi olan bölgeye girmek.",
+  "R'yi rakiplerin dağınık olduğu açıdan kullanmak."
+ ],
+ "guc": [
+  "Seviye 2-6: Q ile pusu gank'leri.",
+  "İki eşya sonrası takım savaşı.",
+  "Geç oyun: R ile delici çoklu hasar."
+ ]
+}

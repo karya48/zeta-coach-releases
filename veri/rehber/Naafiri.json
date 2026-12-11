@@ -1,0 +1,75 @@
+{
+ "id": "Naafiri",
+ "yama": "26.24",
+ "kit": "b6311ba8f25a3957",
+ "kimlik": "Sürü köpekleriyle saldıran, Q'nun ikinci kullanımıyla kanayan hedefleri parçalayan, R ile zincirleme atılan bir Darkin suikastçısı.",
+ "plan": [
+  "Pasif: Saldırı ve yeteneklerinin hedeflerine saldıran sürü köpekleri çağırırsın.",
+  "Q kılıçlar fırlatıp hasar verir ve kanatır; yeniden kullanınca zaten kanayan hedeflere kalan kanama hasarı ile eksik cana göre artan ek hasar verirsin. Hedef şampiyon veya büyük canavarsa can kazanırsın.",
+  "W kısa süre hedeflenemez olup ek köpekler çağırırsın, saldırı gücü ve hız kazanırsın; köpekler yanına çağrılır.",
+  "E ileri atılır ve ardından bıçak patlamasıyla hasar verirsin; köpekler yanına çağrılır ve canları yenilenir.",
+  "R bir rakip şampiyona atılır; köpekler de seninle atılır. Kısa süre içinde öldürmeye katılırsan yakındaki rakipleri görür ve bir kez daha atılabilirsin (ikinci atılma kalkan verir)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kanama patlaması",
+   "tuslar": [
+    "Q",
+    "Q"
+   ],
+   "aciklama": "İlk Q ile kanat, kanama sürerken ikinci Q ile eksik cana göre artan hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Giriş",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "W ile hedeflenemez olup köpek çağır, E ile atıl ve iki Q ile bitir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Zincirleme av",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "R ile hedefe atıl, öldürmeyi al ve yeniden kullanılabilen R ile sonraki rakibe atıl.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Köpekleri koru",
+   "aciklama": "E köpekleri çağırıp canlarını yenilediği için uzun dövüşte E'yi köpekleri kurtarmak için de kullan."
+  },
+  {
+   "baslik": "Q sırası",
+   "aciklama": "İkinci Q yalnızca zaten kanayan hedeflere ek hasar verir; ilk Q'yu tutturmadan ikinciyi atma."
+  },
+  {
+   "baslik": "R ile görüş",
+   "aciklama": "R'den sonra öldürme yaparsan yakındaki rakipler görünür olur; kaçanları takip et."
+  },
+  {
+   "baslik": "W savuşturma",
+   "aciklama": "W'nin hedeflenemezliği kısadır ama gelen bir yeteneği boşa çıkarabilir."
+  }
+ ],
+ "hatalar": [
+  "Köpekler ölmüşken uzun dövüşe girmek.",
+  "İlk Q'yu ıskalayıp ikinciyi boşa kullanmak.",
+  "R'yi kaçış ihtiyacı varken saldırıda harcamak."
+ ],
+ "guc": [
+  "Seviye 3: Q ile koridor baskısı.",
+  "Seviye 6: R ile dolaşma ve öldürme.",
+  "İlk ölümcül eşya sonrası tek kombo."
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "RekSai",
+ "yama": "26.24",
+ "kit": "f8fc73b076b3434a",
+ "kimlik": "Yer altında dolaşıp tüneller kazan, rakipleri titreşimle hisseden, R ile işaretli hedefe dalan Boşluk ormancısı.",
+ "plan": [
+  "Pasif: Saldırı ve temel yetenek isabetleriyle Öfke biriktirirsin; yer altındayken öfkeyi tüketip iyileşirsin.",
+  "Yerüstü Q: sonraki 3 saldırın saldırı hızı ve etrafa ek hasar kazanır. Yerüstü E: ısırık; Öfke doluyken gerçek hasar verir.",
+  "W yer altına girer veya çıkar. Yer altında hız kazanırsın ama saldıramazsın; yakında hareket eden ve görünmeyen rakiplerin konumunu sen ve takımın görür.",
+  "Yer altındayken Q (avcı mermisi) ve E (tünel) kullanılır; tüneller haritada kalıcı geçiş yolları oluşturur.",
+  "R son birkaç saniyede hasar verdiğin bir rakibi hedefler, yer altına dalıp hedeflenemez olur, sonra durdurulamaz şekilde ona atılırsın; W'nin bekleme süresi sıfırlanır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yeraltı gank'i",
+   "tuslar": [
+    "W",
+    "E",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Yer altında yaklaş, tünel ile gir, rakibin altında W ile çıkarak onu havaya kaldır, saldırılara başla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Gerçek hasarlı ısırık",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Yerüstü Q ile Öfke biriktir; Öfke dolunca E ile gerçek hasarlı ısırık vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Bitirme",
+   "tuslar": [
+    "AA",
+    "R",
+    "W"
+   ],
+   "aciklama": "Rakibe hasar ver, kaçarken R ile dal; R sonrası W sıfırlandığı için tekrar yer altına girip kaçabilirsin.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Titreşim görüşü",
+   "aciklama": "Yer altındayken hareket eden görünmeyen rakipleri görürsün; çalılıkları kontrol etmek için kullan."
+  },
+  {
+   "baslik": "Tünel ağı",
+   "aciklama": "Tüneller kalıcıdır; ejderha ve Baron çevresine tünel kazmak hızlı dönüş sağlar."
+  },
+  {
+   "baslik": "Çıkış havalandırması",
+   "aciklama": "Yer altından rakibin altında çıkmak onu havaya kaldırır; gank'lerde kesin başlangıç."
+  },
+  {
+   "baslik": "R koşulu",
+   "aciklama": "R yalnızca son birkaç saniyede hasar verdiğin rakiplere kullanılabilir; önce hasar ver."
+  }
+ ],
+ "hatalar": [
+  "Öfke doluyken ısırığı kullanmayı unutmak.",
+  "Tünelleri rakibin kolayca bozacağı yerlere kazmak.",
+  "R'yi hasar vermeden kullanmaya çalışmak."
+ ],
+ "guc": [
+  "Seviye 3: yeraltı gank'leri.",
+  "Seviye 6: R ile bitirme.",
+  "Erken-orta oyun harita kontrolü."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Yer üstündeki Q. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Queen's Wrath"
+  }
+ ]
+}

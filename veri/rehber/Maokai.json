@@ -1,0 +1,72 @@
+{
+ "id": "Maokai",
+ "yama": "26.24",
+ "kit": "408217571605ad45",
+ "kimlik": "Fidanlarıyla bölge kontrol eden, W ile hedeflenemez şekilde atılıp köke bağlayan, R ile uzak mesafeden kilitleyen bir ağaç tank.",
+ "plan": [
+  "Pasif: Belirli aralıklarla temel saldırın ek hasar verir ve seni iyileştirir; yetenek kullandıkça veya rakip yeteneğiyle vuruldukça bu bekleme süresi kısalır.",
+  "Q yere vurur; azami cana göre hasar verip yavaşlatır, yakındaki rakipleri geri iter.",
+  "W kök kütlesine dönüşüp hedeflenemez halde bir rakibe atılırsın; varışta onu köke bağlarsın.",
+  "E bir fidan atar; fidan yakındaki rakipleri kovalayıp patlar ve yavaşlatır. Çalılığa atılırsa daha uzun kalır ve daha büyük patlar.",
+  "R dev bir diken dalgası gönderir; değdiği rakipleri, katettiği mesafeye göre artan sürede köke bağlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel gank",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W ile rakibe atılıp köke bağla, Q ile rakibi takımına doğru it.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Fidan bölgesi",
+   "tuslar": [
+    "E",
+    "E"
+   ],
+   "aciklama": "Fidanları çalılıklara at; rakip yaklaşınca büyük patlamayla yavaşlatır ve görüş verir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzun R",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "R'yi uzaktan gönder (daha uzun kök), ardından W ve Q ile kilidi uzat.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q ile itme yönü",
+   "aciklama": "Q yakındaki rakipleri geri iter; W ile rakibin arkasına geçip Q kullanırsan rakip takımına doğru itilir."
+  },
+  {
+   "baslik": "Çalılık fidanı",
+   "aciklama": "Fidanlar çalılıkta çok daha güçlüdür; objektif öncesi çalılıklara fidan bırak."
+  },
+  {
+   "baslik": "R mesafesi",
+   "aciklama": "R'nin kök süresi katettiği mesafeyle artar; savaşı uzaktan başlat."
+  },
+  {
+   "baslik": "W hedeflenemez",
+   "aciklama": "W sırasında hedeflenemezsin; gelen yeteneklerden kaçarken bir rakibe atılmak için de kullanabilirsin."
+  }
+ ],
+ "hatalar": [
+  "R'yi kısa mesafeden kullanıp kısa kök vermek.",
+  "Q ile rakibi takımından uzağa itmek.",
+  "Fidanları açık alana atıp zayıf bırakmak."
+ ],
+ "guc": [
+  "Seviye 3: W-Q gank'leri.",
+  "Seviye 6: R ile takım savaşı başlatma.",
+  "Tank eşyalarıyla bölge kontrolü."
+ ]
+}

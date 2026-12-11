@@ -1,0 +1,72 @@
+{
+ "id": "Tryndamere",
+ "yama": "26.24",
+ "kit": "0ad0025ee5d4473d",
+ "kimlik": "Öfke biriktirip kritik vuran, ölmesi gerektiği anda R ile birkaç saniye ölümsüz kalan barbar kral.",
+ "plan": [
+  "Pasif: Her saldırı, kritik vuruş ve öldürmede Öfke kazanırsın; Öfke kritik şansını artırır ve Q ile tüketilebilir.",
+  "Q pasif olarak eksik canına göre saldırı gücü verir; aktif olarak Öfkeni tüketip öfke başına iyileşirsin.",
+  "W şampiyonların saldırı gücünü düşürür; senden kaçan rakipleri yavaşlatır.",
+  "E dönerek atılır ve hasar verirsin; vurduğun her rakip öfke verir. Kritik vuruşlar E'nin bekleme süresini kısaltır (şampiyonlarda daha çok).",
+  "R birkaç saniye ölmezsin: canın belirli bir değerin altına düşmez ve anında Öfke kazanırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Giriş",
+   "tuslar": [
+    "E",
+    "W",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "E ile atıl, W ile yavaşlat ve saldırı gücünü düşür, kritik saldırılarla vur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ölümsüzlük",
+   "tuslar": [
+    "R",
+    "Q"
+   ],
+   "aciklama": "Ölmek üzereyken R kullan, savaşmaya devam et ve R bitmeden Q ile öfkeni cana çevir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Bölünmüş ilerletme",
+   "tuslar": [
+    "E",
+    "E"
+   ],
+   "aciklama": "Yan koridorda kule yıkıp E ile duvar aşarak kaç; kritik vuruşlar E'yi sık getirir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R'den sonra Q",
+   "aciklama": "R bittiğinde canın çok düşük olacaktır; R'nin son anlarında Q kullanarak can kazan."
+  },
+  {
+   "baslik": "W kaçanlara karşı",
+   "aciklama": "W senden kaçan rakipleri yavaşlatır; kovalamada kullan."
+  },
+  {
+   "baslik": "Öfke yönetimi",
+   "aciklama": "Q'yu R için sakla; R sırasında anında Öfke kazanacağından, R sonrası Q çok güçlüdür."
+  },
+  {
+   "baslik": "Kule baskısı",
+   "aciklama": "Tryndamere'nin oyunu yan koridorda kule yıkmaktır; takım savaşına girmek yerine rakibi ayırabilirsin."
+  }
+ ],
+ "hatalar": [
+  "R'yi çok erken kullanıp gerçek tehlike anında hazır olmamak.",
+  "R bitmeden Q kullanmayı unutmak.",
+  "Kontrol yetenekleri bol takıma tek başına dalmak."
+ ],
+ "guc": [
+  "İlk kritik eşya ile güç sıçraması.",
+  "Seviye 6: R ile ölümsüz dalışlar.",
+  "Yan koridorda kule baskısı."
+ ]
+}

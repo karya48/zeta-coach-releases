@@ -1,0 +1,72 @@
+{
+ "id": "Xerath",
+ "yama": "26.24",
+ "kit": "24862a6bdb39b624",
+ "kimlik": "Çok uzun menzilli ışınları, merkezli patlamaları ve topçu R'siyle rakipleri yaklaşamadan eriten bir büyücü.",
+ "plan": [
+  "Pasif: Temel saldırıların belirli aralıklarla mana yeniler; bir birim öldürünce bu süre kısalır.",
+  "Q ışını şarj edersin (giderek yavaşlarsın); bırakınca ateşlersin. Şarj süresi menzili artırır.",
+  "W bir noktaya patlama düşürür; vurulanlar yavaşlar, merkezdekiler daha çok hasar alıp daha çok yavaşlar.",
+  "E bir küre atar; ilk vurduğunu katettiği mesafeye göre artan sürede sersemletir.",
+  "R gerçek formuna geçip birkaç saniye kanallarsın; bu sürede birkaç kez topçu atışı yaparsın. Vurulan her şampiyon atışın hasarını artırır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Merkezli W",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "W'yi rakibin tam üstüne düşür (merkez daha çok yavaşlatır), yavaşlayan rakibe şarjlı Q at.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sersemletme kombosu",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E'yi uzaktan at (daha uzun sersemletme), sersemleyen rakibe W'nin merkezini ve Q'yu değdir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Topçu",
+   "tuslar": [
+    "R",
+    "R",
+    "R"
+   ],
+   "aciklama": "Güvenli bir mesafeden R'yi kanalla ve atışları kaçan veya az canlı rakiplere gönder; rakibin hareket yönünü tahmin et.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Mesafeyi koru",
+   "aciklama": "Xerath'ın kaçış yeteneği yoktur; menzil avantajını koruyup rakiplerden uzak dur."
+  },
+  {
+   "baslik": "Q şarjı",
+   "aciklama": "Q'yu şarj ederken yavaşladığın için tehlikedeyken uzun şarj yapma; kısa menzil yetiyorsa erken bırak."
+  },
+  {
+   "baslik": "E savunma",
+   "aciklama": "E'yi üstüne atlayacak rakibe saklamak hayatta kalmanı sağlar."
+  },
+  {
+   "baslik": "R kanalı",
+   "aciklama": "R kanallanırken hareket edemezsin ve kesilebilirsin; görüşün olmayan ve rakiplerin ulaşamayacağı yerden kullan."
+  }
+ ],
+ "hatalar": [
+  "Q'yu uzun şarj ederken yakalanmak.",
+  "E'yi kaçış için saklamadan dürtmede harcamak.",
+  "R'yi tehlikeli bir konumdan kanallamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile uzaktan bitirme.",
+  "Mana eşyası sonrası sürekli dürtme.",
+  "Kuşatmalarda uzak mesafe baskısı."
+ ]
+}

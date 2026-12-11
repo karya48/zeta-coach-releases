@@ -1,0 +1,90 @@
+{
+ "id": "Gwen",
+ "yama": "26.24",
+ "kit": "f444c876c6258e26",
+ "kimlik": "Makasıyla rakiplerin canına göre hasar veren, sis perdesinde dışarıdan hedeflenemeyen bir terzi oyuncak bebek.",
+ "plan": [
+  "Pasif: Saldırıların rakibin canına göre ek büyü hasarı verir; şampiyonlara verilen bu hasarın bir kısmı seni iyileştirir.",
+  "Q saldırılarla yük biriktirir (en fazla 4). Kullanınca yük sayısına göre fazladan kesik atar; kesiklerin merkezi hasarın bir kısmını gerçek hasara çevirir.",
+  "W kutsal sis çağırır: sisin dışındaki rakipler (kuleler hariç) seni hedefleyemez. Sis içinde zırh ve büyü direnci kazanırsın; bir kez yeniden kullanıp sisi yanına çağırabilirsin.",
+  "E atılır ve saldırılarını güçlendirir; güçlenmiş ilk saldırı bir rakibe değerse E'nin bekleme süresinin bir kısmı iade edilir.",
+  "R üç aşamalı iğne atışıdır: 1 iğne, ardından 3 iğne, sonra 5 iğne; hepsi yavaşlatır ve pasif uygular."
+ ],
+ "kombolar": [
+  {
+   "ad": "Tam Q",
+   "tuslar": [
+    "E",
+    "AA",
+    "AA",
+    "AA",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "E ile yaklaş, dört saldırıyla Q yüklerini doldur ve rakibi Q'nun merkezine alacak şekilde kullan.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sis dövüşü",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Rakibin uzun menzilli hasarı gelirken W aç; sis dışındaki rakipler seni hedefleyemez.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İğne yağmuru",
+   "tuslar": [
+    "R",
+    "R",
+    "R",
+    "Q"
+   ],
+   "aciklama": "R'nin üç atışını aralıklarla kullan; her atış daha çok iğne gönderir. Ardından dolu Q ile bitir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Merkez gerçek hasar",
+   "aciklama": "Q'nun kesiklerinin merkezi gerçek hasar verir; rakibi merkeze alacak açıyı seç."
+  },
+  {
+   "baslik": "Sis sınırı",
+   "aciklama": "Sisten çıkınca W kendiliğinden bir kez seni takip eder; ikinci çıkışta biter."
+  },
+  {
+   "baslik": "Kule istisnası",
+   "aciklama": "Sis kulelere karşı korumaz; kule altında W'ye güvenme."
+  },
+  {
+   "baslik": "E iadesi",
+   "aciklama": "E sonrası ilk saldırıyı bir rakibe değdirmek E'nin bekleme süresini kısaltır; minyona da olur."
+  }
+ ],
+ "hatalar": [
+  "Q'yu yük doldurmadan kullanmak.",
+  "Kule altında W'ye güvenmek.",
+  "R'nin üç atışını aynı anda boşa harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile ilk güçlü takaslar.",
+  "İlk eşya sonrası yan koridor gücü.",
+  "Geç oyun: sis içinde tanklara karşı çok yüksek hasar."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Skip 'n Slash"
+  }
+ ]
+}

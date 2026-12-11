@@ -1,0 +1,73 @@
+{
+ "id": "Malzahar",
+ "yama": "26.24",
+ "kit": "c5d64673ebda97de",
+ "kimlik": "R ile rakibi bastıran, Boşluk yaratıklarıyla dalgayı temizleyen, pasif kalkanıyla güvenli bir büyücü.",
+ "plan": [
+  "Pasif: Bir süre hasar almaz veya kontrol edilmezsen büyük hasar azaltma ve kontrol bağışıklığı kazanırsın; hasar alınca kısa süre daha kalır.",
+  "Q iki Boşluk portalı açar; içe doğru atılan mermiler hasar verip susturur.",
+  "W pasif olarak diğer yeteneklerini kullandıkça yük biriktirir; aktif olarak yük başına ek Boşluk yaratığı çağırır.",
+  "E rakibe zamanla hasar veren kabuslar gönderir; Q veya R uygulamak kabusları yeniler. Hedef ölürse mana kazanırsın ve kabus en yakın rakibe yayılır.",
+  "R bir rakip şampiyonu bastırır ve hasar verir; etrafında azami cana göre hasar veren bir alan oluşur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dalga temizliği",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E'yi minyona at (ölünce yayılır), W ile yaratıkları çağır, Q ile tamamla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Bastırma kombosu",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "E ve Q ile hasar ver ve W için yük biriktir, W'yi çağır ve R ile bastır; yaratıklar bastırılan rakibe saldırır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçra-R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Sıçra ile yaklaşıp R ile taşıyıcıyı bastır; takımın gelene kadar rakip hiçbir şey yapamaz.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Pasifi koru",
+   "aciklama": "Pasif kalkan suikastçılara karşı hayatta kalmanı sağlar; dürtme yemeden koridorda dur."
+  },
+  {
+   "baslik": "W yükü",
+   "aciklama": "W'den önce diğer yetenekleri kullanmak daha çok yaratık çağırır."
+  },
+  {
+   "baslik": "R kesilebilir",
+   "aciklama": "R kanallanırken sen sersemletilirsen biter; rakibin kontrol yeteneklerine dikkat et."
+  },
+  {
+   "baslik": "E yayılması",
+   "aciklama": "E'li rakip ölürse kabus yayılır; dalga temizlerken E'yi ölmek üzere olan minyona at."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakibin kontrol yetenekleri hazırken kullanıp kesilmek.",
+  "W'yi yük biriktirmeden çağırmak.",
+  "Pasifi sürekli dürtme yiyerek kapatmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile kesin yakalama.",
+  "İlk eşya sonrası hızlı dalga temizliği ve dolaşma.",
+  "Takım savaşında taşıyıcı bastırma."
+ ]
+}

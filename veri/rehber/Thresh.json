@@ -1,0 +1,71 @@
+{
+ "id": "Thresh",
+ "yama": "26.24",
+ "kit": "1f9e4c76e2e93f56",
+ "kimlik": "Kancasıyla rakibi çeken, fenerini atıp müttefiklerini kurtaran, ruh topladıkça güçlenen gardiyan destek.",
+ "plan": [
+  "Pasif: Yakınında ölen rakiplerin ruhlarını toplayabilirsin; her ruh kalıcı zırh ve yetenek gücü verir.",
+  "Q tırpanını atar; ilk vurulanı sersemletip sana doğru çeker. Yeniden kullanınca kendini rakibe çekersin. İsabet ederse bekleme süresi kısalır.",
+  "W fenerini atar; bir müttefik fenere tıklarsa sana atılır. Fener sana ve ona ilk değen müttefiğe kalkan verir.",
+  "E pasif olarak saldırılarına, son saldırından beri geçen süreye göre artan ek hasar ekler. Aktif olarak zincirlerini savurup rakipleri savurduğun yöne çeker veya iter ve yavaşlatırsın.",
+  "R hayalet duvarlardan bir hapishane oluşturur; duvara çarpan şampiyonlar yavaşlar ve hasar alır. İlk duvar kırıldıktan sonra diğerleri daha zayıftır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kanca kombosu",
+   "tuslar": [
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Kanca tutunca kendini rakibe çek ve E ile rakibi kendi takımına doğru savur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Fener kurtarması",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Dalış yiyen müttefiğe feneri at; tıklarsa sana atılır ve kalkan alır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fener girişi",
+   "tuslar": [
+    "Q",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Kancayla rakibe çekil ve feneri arkana atarak takım arkadaşını da yanına getir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Ruh topla",
+   "aciklama": "Ruhlar kalıcı güç verir; koridorda ölen minyonların ruhlarını almayı ihmal etme."
+  },
+  {
+   "baslik": "E iki yönlü",
+   "aciklama": "E'yi rakipleri sana doğru çekmek için arkaya, uzaklaştırmak için öne savurabilirsin."
+  },
+  {
+   "baslik": "Q2 riski",
+   "aciklama": "Kendini çekmek seni rakip takımın ortasına götürebilir; takımın hazır değilse ikinci Q'yu kullanma."
+  },
+  {
+   "baslik": "Fener uzaklığı",
+   "aciklama": "Feneri müttefiğin kolayca tıklayabileceği bir yere at; uzak fener işe yaramaz."
+  }
+ ],
+ "hatalar": [
+  "Takım yokken ikinci Q ile rakiplerin içine girmek.",
+  "Feneri müttefiğin göremeyeceği yere atmak.",
+  "E'yi yanlış yöne savurup rakibi kaçırmak."
+ ],
+ "guc": [
+  "Seviye 2-3: Q ve E ile koridor girişleri.",
+  "Seviye 6: R ile alan kontrolü.",
+  "Toplanan ruhlarla artan dayanıklılık."
+ ]
+}

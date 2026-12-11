@@ -1,0 +1,74 @@
+{
+ "id": "Lissandra",
+ "yama": "26.24",
+ "kit": "b3ba74ac408648d2",
+ "kimlik": "Buz pençesiyle ışınlanan, rakipleri köke bağlayıp R ile dondurarak takım savaşı başlatan bir buz cadısı.",
+ "plan": [
+  "Pasif: Yakınında ölen rakip şampiyonlar Donmuş Köle'ye dönüşür; köleler etraftakileri yavaşlatır, sonra parçalanıp hasar verir.",
+  "Q ilk değdiği rakipte parçalanır; o rakibe ve arkasındakilere hasar verip yavaşlatır.",
+  "W etrafındaki rakipleri köke bağlar.",
+  "E bir buz pençesi gönderir; pençe ilerlerken yeniden kullanırsan onun konumuna ışınlanırsın.",
+  "R bir rakip şampiyonu dondurup sersemletir ya da kendine kullanırsan durağanlığa girip eksik canına göre iyileşirsin. Her iki durumda da etrafa hasar veren ve yavaşlatan buz yayılır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel kontrol",
+   "tuslar": [
+    "E",
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile içeri ışınlan, W ile köke bağla, Q ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Savaş girişi",
+   "tuslar": [
+    "E",
+    "E",
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile rakip taşıyıcının yanına ışınlan, R ile dondur, ardından W ile çevresindekileri de köke bağla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kendine R",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Rakipler sana dalınca R'yi kendine kullan: durağanlıkta hasar almazsın, iyileşirsin ve etrafındaki buz rakipleri yavaşlatır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E iki yönlü",
+   "aciklama": "E'yi giriş için de kaçış için de kullanabilirsin; ışınlanmadan önce varış noktasını kontrol et."
+  },
+  {
+   "baslik": "Q uzatma",
+   "aciklama": "Q ilk değdiği rakipte parçalanıp arkasına da hasar verir; minyonun arkasındaki rakibe ulaşmak için minyona at."
+  },
+  {
+   "baslik": "W menzili kısa",
+   "aciklama": "W yalnızca yakınındaki rakipleri köke bağlar; önce E veya Sıçra ile mesafeyi kapat."
+  },
+  {
+   "baslik": "R seçimi",
+   "aciklama": "R'yi rakibe kullanmak kilit, kendine kullanmak hayatta kalma sağlar; duruma göre karar ver."
+  }
+ ],
+ "hatalar": [
+  "E ile tehlikeli bölgeye ışınlanıp çıkamamak.",
+  "W'yi menzil dışındaki rakibe kullanmak.",
+  "R'yi kendine kullanması gerekirken rakibe harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile kilit ve girişler.",
+  "İlk büyü gücü eşyası sonrası patlama.",
+  "Takım savaşı başlatıcısı olarak orta oyun."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "Yuumi",
+ "yama": "26.24",
+ "kit": "90be7f46f7808f5c",
+ "kimlik": "Müttefiğine yapışıp hedeflenemez olan, kalkan ve iyileştirme dağıtan, yönlendirilebilir füzesiyle dürten büyülü kedi destek.",
+ "plan": [
+  "Pasif: Belirli aralıklarla bir şampiyona saldırı veya yetenekle vurunca kendini ve yapışacağın sonraki müttefiği iyileştirirsin. Yapışıkken müttefiklerinle bağ kurarsın; en güçlü bağa sahip 'En İyi Arkadaş' yeteneklerini güçlendirir.",
+  "Q bir füze atar; yapışıkken füzeyi bir süre fareyle yönlendirebilirsin, sonra hızlanıp düz gider ve daha çok hasar verip yavaşlatır.",
+  "W bir müttefik şampiyona atılıp ona yapışırsın; yapışıkken kuleler dışında hedeflenemezsin. Hareketsiz bırakılırsan W bir süre beklemeye girer.",
+  "E kendine (yapışıksan müttefiğine) kalkan, saldırı hızı ve hız verir; yapışıksa müttefiğine mana da yeniler.",
+  "R birkaç saniye kanallanıp dalgalar atarsın; yapışıkken dalgaları fareyle yönlendirebilirsin. Rakipler hasar alıp yavaşlar (birden çok dalga daha çok yavaşlatır), müttefikler iyileşir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yönlendirilmiş füze",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Müttefiğine yapışıkken Q'yu at ve fareyle rakibe yönlendir; hızlanan füze daha güçlü vurur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Koruma",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Saldıran veya hasar alan müttefiğine E ile kalkan, saldırı hızı ve hız ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "Q",
+    "E"
+   ],
+   "aciklama": "R dalgalarını rakiplere yönlendir; rakipler yavaşlar, müttefikler iyileşir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yapışık kal",
+   "aciklama": "Yuumi'nin gücü yapışıkken hedeflenemez olmasıdır; gereksiz yere ayrılma."
+  },
+  {
+   "baslik": "En İyi Arkadaş",
+   "aciklama": "En çok birlikte olduğun müttefik En İyi Arkadaş olur ve ek bonuslar alır; genelde taşıyıcına yapış."
+  },
+  {
+   "baslik": "Kontrol riski",
+   "aciklama": "Ayrıldığında hareketsiz bırakılırsan W bir süre kullanılamaz; ayrılmadan önce güvenli ol."
+  },
+  {
+   "baslik": "Kule istisnası",
+   "aciklama": "Yapışıkken bile kuleler seni hedefleyebilir; kule dalışlarında dikkat."
+  }
+ ],
+ "hatalar": [
+  "Gereksiz yere ayrılıp yakalanmak.",
+  "Q'yu yönlendirmeden düz atıp düşük hasar vermek.",
+  "E'yi takas olmayan anda harcamak."
+ ],
+ "guc": [
+  "Erken oyun: Q ile dürtme ve E ile koruma.",
+  "Seviye 6: R ile takım savaşı.",
+  "Hiper taşıyıcı ile birlikte güçlenme."
+ ]
+}

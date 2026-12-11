@@ -1,0 +1,73 @@
+{
+ "id": "Syndra",
+ "yama": "26.24",
+ "kit": "eb6038b1184b0093",
+ "kimlik": "Karanlık küreler yaratıp onları fırlatan, E ile kürelerle sersemleten, R ile tüm kürelerini tek hedefe gönderen bir büyücü.",
+ "plan": [
+  "Pasif: Seviye atladıkça ve rakiplere hasar verdikçe Gazap Kıymıkları toplarsın; yeteneklerin belirli eşiklerde güçlenir (Q ek yük, W gerçek hasar, E genişlik ve yavaşlatma, R infaz).",
+  "Q bir karanlık küre oluşturur ve hasar verir; küre bir süre kalır ve diğer yeteneklerinle kullanılabilir.",
+  "W bir küreyi, rakip minyonu veya destansı olmayan canavarı tutar; yeniden kullanınca fırlatıp hasar verir ve yavaşlatırsın.",
+  "E bir kuvvet dalgası yayar: rakipleri ve küreleri iter. İtilen küreler değdikleri rakipleri sersemletir.",
+  "R etrafındaki küreleri (ve yakındaki diğer küreleri) bir rakip şampiyona fırlatır; küre sayısı hasarı belirler. Yeterli kıymıkla düşük canlı hedefleri infaz eder."
+ ],
+ "kombolar": [
+  {
+   "ad": "Küre sersemletmesi",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Q ile küreyi rakibin önüne koy ve hemen E ile küreyi rakibe doğru it: sersemletir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzak sersemletme",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "W ile küreyi tutup rakibe doğru fırlat ve E ile it; uzak mesafeden sersemletme.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tam patlama",
+   "tuslar": [
+    "Q",
+    "E",
+    "W",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Küreleri biriktir, E ile sersemlet, W ile yavaşlat ve R ile tüm küreleri hedefe gönder.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Küre sayısı",
+   "aciklama": "R'nin hasarı küre sayısıyla artar; R'den önce mümkün olduğunca çok küre oluştur."
+  },
+  {
+   "baslik": "Q-E zamanlaması",
+   "aciklama": "Q ve E'yi neredeyse aynı anda kullanmak (küre oluşurken itmek) en hızlı sersemletmedir."
+  },
+  {
+   "baslik": "Kıymık eşikleri",
+   "aciklama": "Kıymık topladıkça yeteneklerin güçlenir; şampiyonlara hasar vermek ve seviye almak bunları hızlandırır."
+  },
+  {
+   "baslik": "W ile minyon",
+   "aciklama": "W rakip minyonları da tutabilir; küre yokken dürtme için kullan."
+  }
+ ],
+ "hatalar": [
+  "E'yi küre olmadan sersemletme bekleyerek kullanmak.",
+  "R'yi az küreyle kullanıp hasarı düşürmek.",
+  "Kaçış yeteneği olmadan öne çıkmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile tek kombo.",
+  "Kıymık eşikleriyle güçlenen yetenekler.",
+  "İlk büyü gücü eşyası sonrası patlama."
+ ]
+}

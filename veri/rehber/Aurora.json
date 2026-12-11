@@ -1,0 +1,72 @@
+{
+ "id": "Aurora",
+ "yama": "26.24",
+ "kit": "9af072a648fab306",
+ "kimlik": "Ruhlar alemi ile gerçeklik arasında atlayan, görünmezlikle sıçrayan hareketli bir büyücü.",
+ "plan": [
+  "Pasif: Yeteneklerin ve saldırıların rakiplerden ruh çıkarır; bu ruhlar seni takip eder ve iyileştirir.",
+  "Q önce lanetli enerji gönderir, yeniden kullanınca laneti bitirip ruhu geri çeker; geri dönüş rakibin eksik canına göre artan hasar verir. Süre dolarsa kendiliğinden geri çeker.",
+  "W ile zıplayıp görünmez olursun; şampiyon öldürmeye katılırsan W'nin bekleme süresi sıfırlanır.",
+  "R ile atlayıp bir alan oluşturursun: alanın içinde bir kenardan öbür kenara zıplayabilirsin, alana girmeye veya çıkmaya çalışan rakipler yavaşlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Q'yu at, E ile rakibi yavaşlatırken geriye zıpla ve Q'yu geri çekerek ikinci hasarı ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Görünmez kaçış",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "W ile zıpla ve görünmez ol; konumunu değiştirip rakibi şaşırt.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "R alanı",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "R ile alanı kur, kenardan kenara zıplayarak açı bul, Q ve E ile hasar ver; öldürme gelirse W ile sıfırla.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E seni geri iter",
+   "aciklama": "E kullanınca Aurora kısa bir mesafe geriye zıplar; kaçarken E'yi rakibe doğru kullan."
+  },
+  {
+   "baslik": "Eksik can hasarı",
+   "aciklama": "Q'nun geri dönüşü rakibin eksik canıyla artar; bitirmek için geri çekmeyi en sona sakla."
+  },
+  {
+   "baslik": "W sıfırlama",
+   "aciklama": "Öldürmeye katılmak W'yi sıfırlar; takım savaşında art arda sıçrayabilirsin."
+  },
+  {
+   "baslik": "Alanı kaçış yoluna kur",
+   "aciklama": "R alanına girip çıkmaya çalışan rakipler yavaşlar; alanı rakibin kaçış yolunun üstüne kur."
+  }
+ ],
+ "hatalar": [
+  "W'yi girişte harcayıp kaçamamak.",
+  "R'yi tek rakip için harcamak.",
+  "E'nin geri zıplamasını unutup duvara sıkışmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile yakalama.",
+  "İlk eşya sonrası yan koridor baskısı.",
+  "Takım savaşında W sıfırlamalarıyla temizlik."
+ ]
+}

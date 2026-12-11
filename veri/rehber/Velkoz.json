@@ -1,0 +1,72 @@
+{
+ "id": "Velkoz",
+ "yama": "26.24",
+ "kit": "7291b5ffce743e88",
+ "kimlik": "Bölünen plazma okları, gecikmeli yarıklar ve R ışınıyla uzaktan gerçek hasar veren göz şeklinde Boşluk büyücüsü.",
+ "plan": [
+  "Pasif: Yeteneklerin rakiplere Organik Ayrıştırma yükü koyar; 3 yükte rakip ani gerçek hasar alır.",
+  "Q bir plazma oku atar; menzil sonunda, bir hedefe değince veya yeniden kullanınca 90 derece açıyla ikiye bölünür. Bir birimi öldürürse mana iade edilir.",
+  "W bir yarık açar; önce hasar verir, sonra patlayıp tekrar hasar verir. 2 yükü vardır.",
+  "E bir alanı patlatır; rakipleri havaya kaldırır, sana çok yakın olanları geri iter.",
+  "R imleci takip eden bir ışın kanallar; hasar verip yavaşlatır. Yakın zamanda Organik Ayrıştırma hasarı almış rakiplere gerçek hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Pasif tamamlama",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "W ve E ile iki yük koy, Q ile üçüncüyü tamamlayıp gerçek hasar patlamasını tetikle.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Bölünen Q",
+   "tuslar": [
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Q'yu rakibin yanından geçecek şekilde at ve rakibin hizasına gelince yeniden kullan: bölünen ok rakibe yandan değer.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Gerçek hasarlı R",
+   "tuslar": [
+    "E",
+    "W",
+    "R"
+   ],
+   "aciklama": "E ile havaya kaldır, W ile pasif yükü koy ve R'yi kanalla; ışın gerçek hasara döner.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q açısı",
+   "aciklama": "Q'nun bölünmesi minyonların arkasındaki rakiplere ulaşmanın yoludur; doğrudan atamıyorsan bölünmeyle vur."
+  },
+  {
+   "baslik": "R kanalı",
+   "aciklama": "R kanallanırken kesilebilir; rakiplerin kontrolü harcanınca kullan."
+  },
+  {
+   "baslik": "W yükleri",
+   "aciklama": "W'nin iki yükü vardır; dalga temizlemede ve dürtmede birini sakla."
+  },
+  {
+   "baslik": "E iki etki",
+   "aciklama": "E yakındaki rakipleri iter, uzaktakileri havaya kaldırır; kaçarken üstüne gelen rakibe kullan."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakiplerin kontrol yetenekleri hazırken kanallamak.",
+  "Q'yu yalnızca düz atıp bölünmeyi kullanmamak.",
+  "Pasif yüklerini tamamlamadan yetenekleri dağıtmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile uzaktan gerçek hasar.",
+  "İlk büyü gücü eşyası sonrası dürtme.",
+  "Takım savaşında uzun menzilli patlama."
+ ]
+}

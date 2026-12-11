@@ -1,0 +1,88 @@
+{
+ "id": "Vi",
+ "yama": "26.24",
+ "kit": "fa82d88e16e075e8",
+ "kimlik": "Şarjlı yumrukla atılan, üçüncü vuruşta zırh kıran, R ile hedefi durdurulamaz şekilde yakalayan Piltover kolluk kuvveti.",
+ "plan": [
+  "Pasif: Zamanla bir kalkan şarj edersin; bir rakibe yetenekle vurunca kalkan etkinleşir.",
+  "Q yumruğu şarj edersin (yavaşlarsın); bırakınca şarja göre artan mesafede atılıp hasar verirsin. Bir rakip şampiyona çarparsan durur ve onu geri itersin.",
+  "W pasif olarak aynı hedefe her üçüncü saldırın azami cana göre ek hasar verir, zırhını düşürür, sana saldırı hızı verir ve pasif kalkanın bekleme süresini kısaltır.",
+  "E sonraki saldırın hedefe ve arkasındaki rakiplere hasar verir; 2 yükü vardır.",
+  "R bir rakip şampiyonu seçip görünür kılar ve ona durdurulamaz şekilde atılırsın; varınca havaya kaldırıp hasar verirsin. Yoldaki diğer rakipler savrulup sersemler."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Q'yu şarj edip rakibe atıl, saldırı ve E ile vur, üçüncü vuruşla zırhını kır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kesin yakalama",
+   "tuslar": [
+    "R",
+    "AA",
+    "E",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "R ile hedefi durdurulamaz şekilde yakala, havadayken saldır, ardından Q ile bitir veya kaçanı takip et.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Q-Sıçra",
+   "tuslar": [
+    "Q",
+    "F"
+   ],
+   "aciklama": "Q'nun atılması sırasında Sıçra kullanmak, topluluğun bilinen tekniğidir: atılma yeni konumdan devam eder ve uzun mesafe kapatır.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R hedefi",
+   "aciklama": "R durdurulamaz olduğu için rakip ön hat seni durduramaz; arka hattaki taşıyıcıyı seç."
+  },
+  {
+   "baslik": "Q şarjı",
+   "aciklama": "Q'yu tam şarj edersen en uzak mesafeye gider; ama şarj ederken yavaşsın."
+  },
+  {
+   "baslik": "E ile dalga",
+   "aciklama": "E hedefin arkasındakilere de vurduğu için dalga ve kamp temizliğinde kullan."
+  },
+  {
+   "baslik": "Kalkan zamanı",
+   "aciklama": "Pasif kalkan yetenek isabetinde açılır; takasa Q veya E ile başlamak kalkanı hemen verir."
+  }
+ ],
+ "hatalar": [
+  "R'yi ön hattaki tanka harcamak.",
+  "Q'yu yarım şarjla atıp hedefe ulaşamamak.",
+  "Üçüncü vuruşu tamamlamadan çekilmek."
+ ],
+ "guc": [
+  "Seviye 3: Q ile gank.",
+  "Seviye 6: R ile kesin yakalama.",
+  "İlk eşya sonrası taşıyıcı dalışı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Relentless Force"
+  }
+ ]
+}

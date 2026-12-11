@@ -1,0 +1,90 @@
+{
+ "id": "Ambessa",
+ "yama": "26.24",
+ "kit": "b03530f1dc03f5ec",
+ "kimlik": "Enerjiyle oynayan, her yetenekten sonra kısa atılmalar yapan bir savaş lordu. Ustalığı pasifin atılmalarını zincirleyip rakibin etrafında dans etmektir.",
+ "plan": [
+  "Pasif: Bir yetenek kullanılırken saldırı veya hareket komutu verirsen, yetenek bitince kısa bir atılma yaparsın. Sonraki saldırın ek menzil, hasar ve saldırı hızı kazanır, enerji iade eder.",
+  "Q iki aşamalıdır: Süpürme (kenara denk gelen rakip daha çok hasar alır), ardından Çakma (ilk değdiği rakibe güçlü hasar).",
+  "W kalkan verir ve kısa süre hazırlanırsın; bu sürede bir şampiyondan, büyük canavardan veya kuleden hasar alırsan yere vuruşun güçlenir.",
+  "E'den sonra pasif atılmasını tetiklersen ek bir vuruş daha yaparsın.",
+  "R: Durdurulamaz olursun ve çizgideki en uzak rakip şampiyona ışınlanıp onu bastırır, sonra yere çakıp sersemletirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel zincir",
+   "tuslar": [
+    "Q1",
+    "AA",
+    "Q2",
+    "AA"
+   ],
+   "aciklama": "Q1'i kenarla vur, pasif atılmasıyla güçlü saldırını yap, Q2 ile ilk rakibe çak ve tekrar güçlü saldırı yap.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ek vuruşlu E",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q1",
+    "AA",
+    "Q2",
+    "AA"
+   ],
+   "aciklama": "E'yi kullanırken hareket komutu ver; atılma ek bir E vuruşu tetikler. Her yetenek arasına güçlü saldırı sıkıştır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Arka hat dalışı",
+   "tuslar": [
+    "R",
+    "E",
+    "Q1",
+    "Q2",
+    "W"
+   ],
+   "aciklama": "R ile en uzaktaki taşıyıcıya ışınlan; rakip sersemlerken E ve Q'larla patlat, koruyucular gelince W ile hasarı karşıla.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Atılma yönü",
+   "aciklama": "Pasif atılması verdiğin komutun yönüne gider; rakibin arkasına geçerek Q kenarını tutturmak için fareyi doğru konumla."
+  },
+  {
+   "baslik": "Enerji yönetimi",
+   "aciklama": "Güçlü saldırılar enerji iade eder; yetenekleri arka arkaya harcamak yerine aralara saldırı sıkıştır."
+  },
+  {
+   "baslik": "W'yi hasara karşı aç",
+   "aciklama": "W'nin güçlü vuruşu için hazırlanma süresinde hasar almalısın; rakip saldırısını görünce aç."
+  },
+  {
+   "baslik": "R'nin hedefi",
+   "aciklama": "R çizgideki en uzak rakip şampiyonu seçer; öndeki tanklara değil arkadaki hedefe gitmek için açıyı ayarla. R pasif olarak zırh delme ve yeteneklerine can çalma da verir."
+  }
+ ],
+ "hatalar": [
+  "Enerjiyi tek seferde boşaltıp savunmasız kalmak.",
+  "Atılmaları tetiklemeden yetenekleri art arda kullanmak.",
+  "W'yi rakip hasar vermeden boşa açmak."
+ ],
+ "guc": [
+  "Seviye 3: zincirleme takas penceresi.",
+  "Seviye 6: R ile dalış.",
+  "İlk ölümcül eşya sonrası yan koridor baskısı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Atılmalı iptal (resmi)",
+   "tuslar": [
+    "Q1",
+    "AA",
+    "Q2"
+   ],
+   "aciklama": "Riot'un pasif açıklamasına göre: bir yetenek kullanılırken saldırı veya hareket komutu verirsen yetenek bitince kısa bir atılma yaparsın ve sonraki saldırın güçlenir."
+  }
+ ]
+}

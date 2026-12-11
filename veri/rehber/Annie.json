@@ -1,0 +1,70 @@
+{
+ "id": "Annie",
+ "yama": "26.24",
+ "kit": "cbff532e7bd2b896",
+ "kimlik": "Dört yetenekten sonra sersemleten, Tibbers ile anında patlayan basit ama ölümcül bir büyücü.",
+ "plan": [
+  "Pasif: 4 yetenek kullandıktan sonra bir sonraki saldırı yeteneğin sersemletir. Oyuna ve her yeniden doğuşta sersemletme hazır başlarsın.",
+  "E (kalkan) da yetenek sayılır; sersemletmeyi hazırlamak için kullanabilirsin.",
+  "Q ile bir birimi öldürürsen mana iade edilir ve bekleme süresi yarıya iner; dalgayı Q ile tamamla.",
+  "Tibbers çağrıldığında, Annie bir şampiyonu sersemlettiğinde ve Annie öldüğünde öfkelenir (saldırı ve hareket hızı kazanır)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Sersemletme takası",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Pasif hazırken Q ile sersemlet ve bir saldırıyla hasarı artır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sıçra-Tibbers",
+   "tuslar": [
+    "F",
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Pasif hazırken Sıçra ile yaklaş, R ile Tibbers'ı rakibin üstüne indir (sersemletir), W ve Q ile bitir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sersemletme ayarı",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Pasife bir yük kaldıysa E'yi kendine veya bir müttefike kullanarak sersemletmeyi hazırla.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Tibbers'ı yönet",
+   "aciklama": "R'yi tekrar kullanarak Tibbers'a elle emir verebilirsin; saldırmadığı rakibe yönlendir."
+  },
+  {
+   "baslik": "Sersemletme göstergesi",
+   "aciklama": "Sersemletme hazır olduğunda Annie'nin etrafında görsel bir işaret çıkar; rakip de görür, bu yüzden hazırken temkinli yaklaşır."
+  },
+  {
+   "baslik": "E Tibbers'a da gelir",
+   "aciklama": "Tibbers çağrıldığında her zaman E'nin etkilerini kazanır."
+  },
+  {
+   "baslik": "Mana iadesi",
+   "aciklama": "Son vuruşu Q ile yapmak koridorda mana sorununu çözer."
+  }
+ ],
+ "hatalar": [
+  "Sersemletme hazır değilken R kullanmak.",
+  "Tibbers'ı yönlendirmeyi unutmak.",
+  "Sersemletmeyi minyonlarda harcamak."
+ ],
+ "guc": [
+  "Seviye 6: Sıçra-R ile tek seferde öldürme.",
+  "İlk büyü gücü eşyasıyla anında patlama.",
+  "Takım savaşlarında çoklu sersemletme."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "Sion",
+ "yama": "26.24",
+ "kit": "7abe54ea598de2d6",
+ "kimlik": "Öldükten sonra kısa süre dirilen, şarjlı Q ile havaya kaldıran, R ile durdurulamaz şekilde koşan ölümsüz bir tank.",
+ "plan": [
+  "Pasif: Öldükten sonra hızla azalan canla kısa süre dirilirsin; saldırıların çok hızlanır, seni iyileştirir ve azami cana göre ek hasar verir.",
+  "Q baltayı şarj eder; bırakınca şarj süresine göre artan hasar verir. En az 1 saniye şarj edersen rakipleri havaya kaldırıp sersemletir.",
+  "W pasif olarak birim öldürünce kalıcı azami can kazandırır (şampiyon ve büyük hedeflerde daha çok). Aktif W kalkan verir; birkaç saniye sonra kalkan hâlâ duruyorsa patlatıp azami cana göre hasar verebilirsin.",
+  "E bir şok dalgası atar; hasar verir, yavaşlatır ve zırhı düşürür. Şampiyon olmayan birimleri geri iter; itilen birimin çarptığı rakipler de aynı etkileri alır.",
+  "R durdurulamaz şekilde imlecine doğru koşarsın; bir rakip şampiyona veya duvara çarpınca durur, mesafeye göre artan hasar verip yakındakileri sersemletirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Şarjlı Q",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "E ile yavaşlat ve zırhı düşür, Q'yu tam şarj edip havaya kaldır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Minyon fırlatma",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "E'yi bir minyona at; minyon geri itilip arkasındaki rakibe çarparsa rakip de hasar alır ve yavaşlar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzun R",
+   "tuslar": [
+    "R",
+    "Q"
+   ],
+   "aciklama": "R ile uzaktan koş (daha çok hasar ve sersemletme), çarptıktan sonra Q'yu şarj et.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Can biriktirme",
+   "aciklama": "W'nin pasifi minyon öldürdükçe kalıcı can verir; son vuruşları atlamamak geç oyunda büyük fark yaratır."
+  },
+  {
+   "baslik": "Q şarjı",
+   "aciklama": "Q'yu 1 saniyeden az şarj edersen sersemletmez; rakibin sersemletmeyi kaçıracağı kısa şarjları sadece hasar için kullan."
+  },
+  {
+   "baslik": "Diriliş",
+   "aciklama": "Pasif diriliş sırasında saldırıların çok güçlüdür; ölmek üzereyken rakiplerin yanında öl ki dirilince hemen vur."
+  },
+  {
+   "baslik": "R direksiyonu",
+   "aciklama": "R sırasında imlecini takip edersin; uzun mesafede yön değiştirerek beklenmedik açılardan gir."
+  }
+ ],
+ "hatalar": [
+  "Q'yu yetersiz şarjla bırakıp sersemletmemek.",
+  "W pasifi için son vuruşları ihmal etmek.",
+  "R'yi kısa mesafeden kullanıp etkisini düşürmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile savaş başlatma.",
+  "W pasifiyle biriken can havuzu.",
+  "Geç oyun: çok dayanıklı ön hat."
+ ]
+}

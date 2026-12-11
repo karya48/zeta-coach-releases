@@ -1,0 +1,89 @@
+{
+ "id": "Renekton",
+ "yama": "26.24",
+ "kit": "7b391956ce62e88d",
+ "kimlik": "Öfke biriktirip yeteneklerini güçlendiren, E ile gir-çık yapan, erken oyunda çok sert bir timsah savaşçı.",
+ "plan": [
+  "Pasif: Saldırıların Öfke üretir (canın azken daha çok). Öfke ile yeteneklerin güçlenmiş versiyonlarını kullanırsın.",
+  "Q etrafını keser, hasar verir ve vurduğun her birim için iyileşip Öfke kazanırsın (şampiyonlarda daha çok). Güçlenmiş Q daha çok hasar ve iyileşme verir.",
+  "W sonraki saldırını iki kez vurdurur ve sersemletir; güçlenmiş W üç kez vurur, kalkanları yok eder ve daha uzun sersemletir.",
+  "E atılır; bir rakibe değersen kısa süre içinde ikinci kez atılabilirsin. Güçlenmiş ikinci atılma daha çok hasar verir ve zırhı düşürür.",
+  "R karanlık enerjiyle çevrelenirsin: ek can ve Öfke kazanır, etrafa hasar verirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gir-çık",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "E"
+   ],
+   "aciklama": "E ile minyon veya rakibin içinden gir, W ile sersemlet, Q ile vur ve ikinci E ile güvenli yere çık.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Güçlenmiş W",
+   "tuslar": [
+    "E",
+    "AA",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Öfkeyi doldurup güçlenmiş W ile uzun sersemletme ve kalkan kırma yap.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tam kombo",
+   "tuslar": [
+    "E",
+    "R",
+    "W",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Rakibe gir, R ile can ve Öfke kazan, güçlenmiş yeteneklerle bitir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Öfke yönetimi",
+   "aciklama": "Hangi yeteneği güçlendireceğine karar ver: takasta W, dayanıklılıkta Q, kovalama veya zırh kırmada E."
+  },
+  {
+   "baslik": "E minyonlardan",
+   "aciklama": "İlk E'yi minyondan geçerek kullanırsan ikinci E hakkı açılır; rakibe giriş için mesafe kazanırsın."
+  },
+  {
+   "baslik": "Erken pencere",
+   "aciklama": "Renekton erken oyunda çok güçlüdür; seviye 3'ten itibaren baskı kur."
+  },
+  {
+   "baslik": "Güçlenmiş Q iyileşmesi",
+   "aciklama": "Kalabalık savaşta güçlenmiş Q en yüksek iyileşmeyi verir."
+  }
+ ],
+ "hatalar": [
+  "İkinci E'yi kaçış için saklamamak.",
+  "Öfkeyi rastgele yeteneklere harcamak.",
+  "Erken oyun avantajını kullanmadan pasif oynamak."
+ ],
+ "guc": [
+  "Seviye 3: E-W-Q ile çok sert takas.",
+  "Seviye 6: R ile dayanıklılık.",
+  "Erken-orta oyun penceresi."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Ruthless Predator"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "Gangplank",
+ "yama": "26.24",
+ "kit": "b82b1dce878304d4",
+ "kimlik": "Barut fıçılarını zincirleme patlatan, harita çapında top yağmuru yağdıran korsan. Ustalığı fıçı zamanlaması ve zincirlerdir.",
+ "plan": [
+  "E barut fıçısı koyar. Fıçıyı sen yok edersen patlar: yavaşlatır, saldırının hasarını zırhın bir kısmını yok sayarak verir, şampiyonlara ek hasar ekler. Rakip yok ederse fıçı etkisiz kalır.",
+  "Fıçının canı zamanla azalır; tek vuruşa düştüğünde Q (Parrrley) veya saldırıyla patlat. Patlama alanları çakışan fıçılar zincirleme patlar.",
+  "W tüm etkisizleştirmeleri temizler ve eksik canına göre iyileştirir.",
+  "R haritanın herhangi bir yerine birkaç dalga top atar ve yavaşlatır; Parrrley ile kazandığın parayla mağazadan üç farklı yükseltme alabilirsin.",
+  "Pasif: Birkaç saniyede bir yakın saldırın rakibi tutuşturur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Tek fıçı",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Fıçıyı rakibin yanına koy ve tek vuruşa düşünce Q ile patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çift fıçı",
+   "tuslar": [
+    "E",
+    "Q",
+    "E"
+   ],
+   "aciklama": "İlk fıçıyı koy, Q'yu fıçıya gönder ve Q havadayken ikinci fıçıyı ilkinin patlama alanına çakışacak şekilde rakibin üstüne koy; ikisi birlikte patlar.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Zincir yavaşlatma",
+   "tuslar": [
+    "E",
+    "AA",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Birinci fıçıyı yakına koyup saldırıyla patlatmaya hazırla, ikinciyi rakibin kaçış yoluna zincirle; patlama yavaşlatır, sonra Q ile bitir.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Harita yardımı",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Başka koridordaki savaşa veya ejderhaya R ile yardım et; yavaşlatma takımının kovalamasını sağlar.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Fıçı canı",
+   "aciklama": "Fıçının canı belirli aralıklarla azalır; tek vuruşa düştüğünde patlatmak en hızlı patlamadır."
+  },
+  {
+   "baslik": "Zırh yok sayma",
+   "aciklama": "Fıçı patlaması saldırı hasarını verirken zırhın bir kısmını yok sayar; kritik eşyalarla çok güçlü olur."
+  },
+  {
+   "baslik": "W ile kurtul",
+   "aciklama": "W etkisizleştirmeleri anında temizler; sersemletildiğinde kombonu bozmamak için kullan."
+  },
+  {
+   "baslik": "R yükseltmeleri",
+   "aciklama": "Parrrley ile kazanılan özel parayla R'ye ek dalgalar, gerçek hasarlı dev gülle veya müttefiklere hız ekleyebilirsin."
+  }
+ ],
+ "hatalar": [
+  "Fıçıyı rakibin vurabileceği yere koyup etkisiz bıraktırmak.",
+  "Fıçı zincirini çakışma alanlarını hesaplamadan kurmak.",
+  "R'yi görüş olmayan yere boşa atmak."
+ ],
+ "guc": [
+  "İlk kritik eşyalarla fıçı patlamalarının güçlenmesi.",
+  "R yükseltmeleriyle harita kontrolü.",
+  "Geç oyun: tek zincirle takım savaşı patlatma."
+ ]
+}

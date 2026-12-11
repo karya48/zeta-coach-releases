@@ -1,0 +1,73 @@
+{
+ "id": "Varus",
+ "yama": "26.24",
+ "kit": "7f773065ba7e3776",
+ "kimlik": "Saldırılarıyla Yanık yükü biriktirip yetenekleriyle patlatan, şarjlı Q ile uzaktan dürten, R ile yayılan köke bağlayan okçu.",
+ "plan": [
+  "Pasif: Bir öldürmeye veya asiste katıldığında geçici olarak saldırı gücü ve yetenek gücü kazanırsın (şampiyonda daha çok).",
+  "Q oku şarj ederek çekersin (yavaşlarsın); bırakınca vurduğun rakiplere hasar verir. Şarj süresi hasarı ve Yanık patlatma etkisini artırır.",
+  "W pasif olarak saldırılarına ek hasar ekler ve Yanık yükü koyar (en fazla 3). Diğer yeteneklerin Yanık'ı patlatıp azami cana göre hasar verir; şampiyon ve destansı canavarlarda patlatma temel yeteneklerinin bekleme süresini kısaltır. Aktif W sonraki Q'na eksik cana göre ek hasar verir.",
+  "E ok yağmuru yağdırır; alan yavaşlatır ve iyileşmeyi azaltır.",
+  "R bir sarmaşık fırlatır; ilk vurduğu şampiyonu köke bağlar ve Yanık yükü ekler. Sarmaşık yakındaki diğer rakip şampiyonlara yayılır ve onları da köke bağlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yanık patlatma",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Üç saldırıyla Yanık'ı doldur ve Q ile patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzun dürtme",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "W'yi açıp tam şarjlı Q'yu uzaktan at; eksik cana göre ek hasar verir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Yayılan kök",
+   "tuslar": [
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R ile köke bağla (yayılır), E ile yavaşlat ve Q ile patlat.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İki tarz",
+   "aciklama": "Varus'u saldırı odaklı (Yanık patlatma) ya da yetenek odaklı (uzun menzilli Q dürtmesi) oynayabilirsin; eşyalarına göre stil seç."
+  },
+  {
+   "baslik": "Bekleme süresi azaltma",
+   "aciklama": "Şampiyonlarda Yanık patlatmak temel yeteneklerinin bekleme süresini kısaltır; tam yüklü rakibe yetenek vur."
+  },
+  {
+   "baslik": "R yayılması",
+   "aciklama": "R yakındaki rakiplere yayılır; rakipler toplu haldeyken kullan."
+  },
+  {
+   "baslik": "E iyileşme azaltma",
+   "aciklama": "E alanı iyileşmeyi azaltır; iyileşen rakiplere karşı önemli."
+  }
+ ],
+ "hatalar": [
+  "Yanık yüklerini patlatmadan yetenekleri boşa kullanmak.",
+  "Q'yu şarj ederken yavaşladığını unutup yakalanmak.",
+  "R'yi tek başına kalmış rakibe yayılma beklemeden kullanmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile kontrol.",
+  "İlk eşya sonrası güçlü dürtme veya yanık hasarı.",
+  "Takım savaşında yayılan kök."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "MissFortune",
+ "yama": "26.24",
+ "kit": "00e7531715c4a110",
+ "kimlik": "Sekme atışı ve R mermi yağmuruyla takım savaşlarında çok büyük alan hasarı veren bir nişancı.",
+ "plan": [
+  "Pasif: Yeni bir hedefe her temel saldırında ek fiziksel hasar verirsin; hedefler arasında geçiş yaparak saldır.",
+  "Q bir rakibe ve arkasındakine seken bir atıştır; ikinci atış kritik vurabilir ve ilk atış hedefi öldürürse her zaman kritik vurur.",
+  "W pasif olarak bir süre hasar almazsan hız verir; aktif olarak tam hız ve saldırı hızı verir. Pasif vuruşların W'nin bekleme süresini kısaltır.",
+  "E bir alana mermi yağdırır; görünür kılar, yavaşlatır ve hasar verir.",
+  "R kanallanarak birkaç dalga mermi atar; her dalga kritik vurabilir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Sekme hilesi",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'yu canı azalmış bir minyona at: minyon ölürse ikinci atış kesin kritik vurup arkadaki rakibe gider.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Farklı hedeflere saldırarak pasifi tetikle, Q ile rakibe sektir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Mermi yağmuru",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "E ile rakipleri yavaşlatıp yerinde tut, R ile kanalla; rakipler alanda kalırsa çok büyük hasar alır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hedef değiştir",
+   "aciklama": "Pasif yeni hedefe vurunca çalışır; minyon ve şampiyon arasında saldırılarını dağıt."
+  },
+  {
+   "baslik": "R güvenliği",
+   "aciklama": "R kanallanırken kesilebilir; rakiplerin kontrolü harcanınca veya güvenli konumdan kullan."
+  },
+  {
+   "baslik": "E ile görüş",
+   "aciklama": "E alanı görünür kıldığı için çalılık kontrolünde ve objektif başında işe yarar."
+  },
+  {
+   "baslik": "W hızı",
+   "aciklama": "Hasar almadığında gelen hız, koridorda konum avantajı sağlar."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakiplerin kontrol yetenekleri hazırken kullanıp kesilmek.",
+  "Q'yu sekmeyi düşünmeden doğrudan atmak.",
+  "Hep aynı hedefe saldırıp pasifi kaçırmak."
+ ],
+ "guc": [
+  "Erken oyun: Q sekmesiyle güçlü dürtme.",
+  "Seviye 6: R ile takım savaşı.",
+  "Kritik eşyalarla R'nin güçlenmesi."
+ ]
+}

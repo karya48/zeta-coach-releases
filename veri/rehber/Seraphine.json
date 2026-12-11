@@ -1,0 +1,71 @@
+{
+ "id": "Seraphine",
+ "yama": "26.24",
+ "kit": "5b77d8574fdee252",
+ "kimlik": "Her üçüncü yeteneğini iki kez kullanan, köke bağlayıp R ile tüm takımı büyüleyen şarkıcı büyücü-destek.",
+ "plan": [
+  "Pasif: Her üçüncü temel yeteneğin iki kez çıkar. Müttefiklerin yakınında yetenek kullanmak sonraki saldırına ek büyü hasarı ve menzil verir.",
+  "Q bir nota atar; şampiyon ve canavarlara eksik can yüzdesine göre artan hasar verir.",
+  "W yakındaki müttefiklere hız ve kalkan verir; zaten kalkanın varsa kısa gecikmeden sonra onları eksik canlarına göre iyileştirir.",
+  "E bir ses dalgası atar; hasar verip yavaşlatır. Zaten yavaşlamış rakipler köke bağlanır, hareketsiz rakipler sersemler.",
+  "R bir sahne gücü yayar: rakipleri büyüleyip hasar verir. Değdiği her şampiyon (müttefikler dahil) R'nin menzilini uzatır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Çift E",
+   "tuslar": [
+    "Q",
+    "W",
+    "E"
+   ],
+   "aciklama": "İki yeteneği kullandıktan sonra üçüncü E iki kez çıkar: ilk dalga yavaşlatır, ikinci dalga köke bağlar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzun R",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R'yi müttefiklerinin içinden geçirerek gönder; her şampiyon menzili uzatır, arka hattaki rakiplere ulaşır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kontrol zinciri",
+   "tuslar": [
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R ile büyüle (hareketsiz rakip), E ile sersemlet, Q ile eksik cana göre hasar ver.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Nota sayımı",
+   "aciklama": "Her üçüncü yeteneğin çift çıkacağını bil; çift E ve çift W en değerli kullanımlardır."
+  },
+  {
+   "baslik": "W iyileşmesi",
+   "aciklama": "W, sen zaten kalkanlıyken kullanılırsa müttefikleri iyileştirir. Pasifin W'yi çift çıkardığında ilk W kalkan verir, ikincisi iyileştirir; ya da başka bir kaynaktan kalkan almışken kullan."
+  },
+  {
+   "baslik": "E kontrol mantığı",
+   "aciklama": "E yavaşlamış rakibi köke bağlar, hareketsizi sersemletir; takım arkadaşlarının kontrollerini uzatmak için kullan."
+  },
+  {
+   "baslik": "R müttefikle uzar",
+   "aciklama": "R müttefiklerin içinden geçince uzar; takımın önündeyken kullanmak menzili maksimize eder."
+  }
+ ],
+ "hatalar": [
+  "Çift yeteneği önemsiz bir yeteneğe harcamak.",
+  "R'yi tek başına kısa menzille kullanmak.",
+  "Kalkan yokken W'den iyileşme beklemek."
+ ],
+ "guc": [
+  "Seviye 6: R ile toplu büyüleme.",
+  "Mana eşyası sonrası dürtme.",
+  "Takım savaşında kontrol ve iyileşme."
+ ]
+}

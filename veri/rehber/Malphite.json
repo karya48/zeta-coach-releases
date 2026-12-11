@@ -1,0 +1,82 @@
+{
+ "id": "Malphite",
+ "yama": "26.24",
+ "kit": "8da5cda3613fba7a",
+ "kimlik": "Kaya kalkanıyla korunan, R ile durdurulamaz şekilde kalabalığa çarpıp hepsini havaya kaldıran kaya golem.",
+ "plan": [
+  "Pasif: Azami canının bir kısmı kadar kaya kalkanın vardır; birkaç saniye hasar almazsan yenilenir.",
+  "Q bir kaya parçası atar; hasar verip yavaşlatır ve yavaşlattığın miktar kadar hız çalarsın.",
+  "W pasif olarak zırh verir (kalkan aktifken daha çok); aktif olarak saldırılarına ek hasar ve artçı şok ekler.",
+  "E yere vurur, hasar verir ve rakiplerin saldırı hızını düşürür.",
+  "R durdurulamaz şekilde atılır; varışta rakipleri havaya kaldırıp hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dürtme",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q ile rakibi yavaşlatıp hızını çal; koridorda kalkanının yenilenmesi için geri çekil.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "E",
+    "W"
+   ],
+   "aciklama": "R ile kalabalığın ortasına çarp, E ile saldırı hızlarını düşür, W ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sıçra-R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Sıçra ile açını düzelt ve hemen R'ye bas; durdurulamaz atılma rakiplere tepki süresi bırakmaz.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Nişancılara karşı",
+   "aciklama": "E'nin saldırı hızı düşürmesi ve W'nin zırhı nişancılara karşı çok güçlüdür."
+  },
+  {
+   "baslik": "Kalkanı yenile",
+   "aciklama": "Kısa süre hasar almadan kalırsan kalkan yenilenir; takaslar arasında geri çekil."
+  },
+  {
+   "baslik": "R açısı",
+   "aciklama": "R'yi en çok rakibe değecek yere at; durdurulamaz olduğu için kontrol yetenekleri seni durduramaz."
+  },
+  {
+   "baslik": "Hız çalma",
+   "aciklama": "Q'nun çaldığı hız kovalamada ve kaçışta işe yarar."
+  }
+ ],
+ "hatalar": [
+  "R'yi tek rakip için harcamak.",
+  "Kalkanı yenilemeden sürekli takas etmek.",
+  "E'yi nişancıların yanında değilken kullanmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile takım savaşı başlatma.",
+  "Zırh eşyalarıyla nişancılara karşı aşılmaz ön hat.",
+  "Takım savaşında çoklu havaya kaldırma."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Thunderclap"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "Corki",
+ "yama": "26.24",
+ "kit": "0bade5f43580eee7",
+ "kimlik": "Saldırılarının bir kısmı gerçek hasar olan, roketleriyle uzaktan dürten bir menzilli büyücü-nişancı.",
+ "plan": [
+  "Pasif: Temel saldırı hasarının bir kısmı ek gerçek hasar olarak verilir.",
+  "Q bir bomba atar; vurulan alanı ve şampiyonları kısa süre görünür kılar.",
+  "W ile bir yol boyunca uçar ve geçtiğin yeri yakarsın.",
+  "E önündeki rakiplere seri ateş eder ve zırh ile büyü direncini düşürür.",
+  "R'nin yükleri vardır; her üçüncü roket daha büyük hasar verir. Şampiyonlara saldırmak yük dolum süresini kısaltır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dürtme",
+   "tuslar": [
+    "R",
+    "Q"
+   ],
+   "aciklama": "R roketi ve Q bombasıyla uzaktan dürt; saldırılarla R yüklerini hızlı doldur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Q ile hasar ver, E ile direnç düşür, saldırılar ve R ile tamamla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "W kaçışı",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "W ile uçarak kaç veya kovala; geçtiğin yol yanar ve rakibe hasar verir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Büyük roket",
+   "aciklama": "Her üçüncü roket büyüktür; büyük roketi rakip şampiyona sakla."
+  },
+  {
+   "baslik": "Q görüşü",
+   "aciklama": "Q vurduğu alanı ve şampiyonları görünür kıldığı için çalılık kontrolünde ve görünmez rakiplere karşı işe yarar."
+  },
+  {
+   "baslik": "E direnç düşürür",
+   "aciklama": "E açıkken rakibin zırhı ve büyü direnci düşer; takası E ile başlat."
+  },
+  {
+   "baslik": "Saldırı R'yi hızlandırır",
+   "aciklama": "Şampiyonlara saldırmak R yük süresini kısaltır; takasta saldırmayı ihmal etme."
+  }
+ ],
+ "hatalar": [
+  "W'yi girişte harcayıp kaçamamak.",
+  "Büyük roketi minyonda harcamak.",
+  "E'yi rakip yokken kullanmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile dürtme gücü.",
+  "İlk eşya sonrası takas gücü.",
+  "Orta oyun: uzaktan kuşatma."
+ ]
+}

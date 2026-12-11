@@ -1,0 +1,86 @@
+{
+ "id": "Olaf",
+ "yama": "26.24",
+ "kit": "9b7a49de156f7c2d",
+ "kimlik": "Canı azaldıkça güçlenen, baltasını fırlatıp yakaladıkça tekrar atan, R ile kontrol edilemez hale gelen öfkeli bir savaşçı.",
+ "plan": [
+  "Pasif: Eksik canına göre saldırı hızı ve can çalma kazanırsın; az canla en güçlü halindesin.",
+  "Q baltayı fırlatır: hasar verir, mesafeye göre artan sürede yavaşlatır ve şampiyonların zırhını düşürür. Baltayı alırsan bekleme süresi çok kısalır, belirli süre geçtiyse tamamen yenilenir.",
+  "W saldırı hızı ve eksik canına göre büyüyen bir kalkan verir.",
+  "E gerçek hasarlı bir savuruştur; hedef ölürse bedeli iade edilir. Saldırıların E'nin bekleme süresini kısaltır (canavarlarda daha çok).",
+  "R pasif olarak zırh ve büyü direnci verir. Aktif R üzerindeki kontrol etkilerini temizler ve bir süre bağışıklık verir; şampiyonlara saldırı veya E ile vurmak süresini uzatır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Balta döngüsü",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Baltayı rakibin arkasına düşecek şekilde at, yürürken vur ve baltayı alıp tekrar at.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kovalama",
+   "tuslar": [
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Baltanın yavaşlatmasıyla yetiş, yakaladığın baltayı tekrar at ve E ile gerçek hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Durdurulamaz dalış",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Kontrol yetenekleri sana geldiğinde R ile temizle ve doğrudan taşıyıcıya yürü.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Baltayı rakibin arkasına at",
+   "aciklama": "Balta yerde düştüğü yerde kalır; rakibin arkasına atarsan alırken rakibe doğru yürürsün."
+  },
+  {
+   "baslik": "R'yi kontrole karşı sakla",
+   "aciklama": "R'nin en büyük değeri kontrol temizleme ve bağışıklıktır; rakip kontrol kullanınca aç."
+  },
+  {
+   "baslik": "Az canla güçlü",
+   "aciklama": "Pasifin can azaldıkça güçlendiği için az canlıyken geri çekilmek yerine dövüşü bitirmek bazen daha iyidir."
+  },
+  {
+   "baslik": "E sıklığı",
+   "aciklama": "Saldırıların E'yi kısalttığı için uzun dövüşte E'yi çok sık kullanırsın."
+  }
+ ],
+ "hatalar": [
+  "Baltayı yakalanamayacak yere atıp uzun bekleme süresine girmek.",
+  "R'yi kontrol gelmeden açıp boşa harcamak.",
+  "Kaçış yeteneği olmadığını unutup kalabalığa tek girmek."
+ ],
+ "guc": [
+  "Seviye 2-3: orman ve koridorda sert erken oyun.",
+  "Seviye 6: R ile kontrol bağışıklığı.",
+  "Erken-orta oyun penceresi en güçlü dönemidir."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Tough It Out"
+  }
+ ]
+}

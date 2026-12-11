@@ -1,0 +1,72 @@
+{
+ "id": "Caitlyn",
+ "yama": "26.24",
+ "kit": "69c82c1a525e0c1e",
+ "kimlik": "Çok uzun menzilli, tuzaklarıyla bölge kontrol eden ve kafadan vuruşlarıyla koridoru baskılayan bir nişancı.",
+ "plan": [
+  "Pasif: Birkaç saldırıda bir kafadan vuruş yaparsın; tuzağa veya ağa yakalanmış hedeflere karşı kafadan vuruş anında hazırdır ve menzili iki katına çıkar.",
+  "W tuzakları ilk basan şampiyonu köke bağlar ve görünür kılar. Tuzağa yakalanan hedef kafadan vuruştan ek hasar alır.",
+  "E ağı Caitlyn'i geriye fırlatır ve ilk değdiği hedefi yavaşlatır; ağa yakalanan hedefe de çift menzilli kafadan vuruş yapabilirsin.",
+  "Q ilk hedefe değdikten sonra genişler; tuzakla görünür kılınan rakipler her zaman tam hasar alır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Ağ kafadan vuruşu",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "E ile rakibi vur; ağa yakalanan rakibe iki kat menzilli kafadan vuruş yapabilirsin.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ağ-Q",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E ile rakibi yavaşlat ve hemen Q'yu gönder; yavaşlamış rakip Q'dan kaçamaz.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tuzak kilidi",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Tuzağı rakibin yoluna veya kontrol altındaki rakibin altına koy; köke bağlanınca E, Q ve kafadan vuruşla patlat.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kontrol altındakine tuzak",
+   "aciklama": "Takım arkadaşın rakibi sersemlettiğinde tuzağı rakibin ayağının altına koy; sersemletme biterken tuzak tetiklenir."
+  },
+  {
+   "baslik": "Savunma tuzağı",
+   "aciklama": "Rakip üstüne atılacakken tuzağı kendi önüne koy; dalış yapan rakip tuzağa basar."
+  },
+  {
+   "baslik": "Uzun menzil koridor",
+   "aciklama": "Menzil avantajınla minyonlar arasında rakibe saldır; kafadan vuruş hazırsa takası başlat."
+  },
+  {
+   "baslik": "R engellenebilir",
+   "aciklama": "R'yi başka bir rakip şampiyon araya girerek karşılayabilir; açık bir hedefe kullan."
+  }
+ ],
+ "hatalar": [
+  "E'yi kaçış için saklamadan saldırıda harcamak.",
+  "Tuzakları rastgele koyup kontrol fırsatlarını kaçırmak.",
+  "R'yi araya girilecek şekilde atmak."
+ ],
+ "guc": [
+  "Seviye 1-5: menzille koridor baskısı.",
+  "İlk kritik eşyalarla kafadan vuruş gücü.",
+  "Kule ve objektif kuşatmasında tuzak kontrolü."
+ ]
+}

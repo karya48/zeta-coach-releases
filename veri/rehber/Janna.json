@@ -1,0 +1,77 @@
+{
+ "id": "Janna",
+ "yama": "26.24",
+ "kit": "918e89bfb5d7be78",
+ "kimlik": "Hortumu, rüzgarı ve kalkanıyla taşıyıcısını hem koruyan hem de uzaklaştıran rüzgar ruhu bir destek.",
+ "plan": [
+  "Pasif: Sana doğru hareket eden müttefikler hız kazanır; bonus hareket hızının bir kısmı saldırılarına ve W'ye ek büyü hasarı olarak eklenir.",
+  "Q bir hortum çağırır; ne kadar büyürse o kadar uzağa gider, daha çok hasar verir ve daha uzun havaya kaldırır. Yeniden kullanarak erken gönderebilirsin.",
+  "W pasif olarak hız ve hayalet etkisi verir; aktif olarak rakibi vurup yavaşlatır.",
+  "E bir müttefik şampiyona veya kuleye kalkan ve saldırı gücü verir; bir rakibin hareketini yeteneğinle engellediğinde E'nin bekleme süresinin bir kısmı iade edilir.",
+  "R yakındaki rakipleri geri iter, ardından müttefikleri birkaç saniye iyileştirir; hareket etmek veya yetenek kullanmak R'yi bitirir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Koruma",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Takas yapan taşıyıcına E ver; kalkan hem korur hem de saldırı gücü ekler.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hortum ve yavaşlatma",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Hortumu kaçış yoluna gönder, W ile yavaşlatıp hortumun rakibe değmesini kolaylaştır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Dalışı bozma",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Rakipler taşıyıcının üstüne atladığında R ile hepsini geri it; ardından durup müttefiklerini iyileştir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İnsec R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Sıçra ile rakibin arkasına geçip R kullanmak rakibi kendi takımına doğru iter; riskli ama oyun değiştiren bir tekniktir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E iadesi",
+   "aciklama": "Q veya W ile bir şampiyonun hareketini engellemek E'yi daha sık kullanmanı sağlar."
+  },
+  {
+   "baslik": "Kuleye kalkan",
+   "aciklama": "E kulelere de verilebilir; kuşatma sırasında kulenin hasarını artırır."
+  },
+  {
+   "baslik": "Hortum yönü",
+   "aciklama": "Hortumu rakip büyücülerin dalga temizleme yoluna veya kaçış koridoruna kur."
+  },
+  {
+   "baslik": "R'yi bozmamak",
+   "aciklama": "R sırasında hareket edersen iyileştirme biter; itmeden sonra güvendeysen kımıldama."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakipleri kendi takımına doğru itecek açıda kullanmak.",
+  "E'yi takas olmayan anda harcamak.",
+  "Hortumu büyütmeden hemen göndermek (kısa ve zayıf olur)."
+ ],
+ "guc": [
+  "Erken oyun: W ile dürtme ve E ile koruma.",
+  "Seviye 6: R ile dalış bozma.",
+  "Takım savaşlarında taşıyıcı koruma."
+ ]
+}

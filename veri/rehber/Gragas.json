@@ -1,0 +1,73 @@
+{
+ "id": "Gragas",
+ "yama": "26.24",
+ "kit": "a286ab0d27733065",
+ "kimlik": "Fıçısıyla rakipleri savuran, karın darbesiyle dalan, beklenmedik açılarla oyun kuran bira ustası.",
+ "plan": [
+  "Pasif: Yetenek kullandığında belirli aralıklarla iyileşirsin.",
+  "Q fıçıyı yuvarlar; patlamadan önce ne kadar beklerse hasar ve yavaşlatma o kadar artar. Yeniden kullanarak erken patlatabilirsin.",
+  "W gelen hasarı azaltır ve sonraki saldırını azami cana göre alan hasarlı yapar.",
+  "E ileri koşup ilk rakibe çarpar ve yakındakileri havaya kaldırır; bir rakibe çarparsan bekleme süresi kısalır.",
+  "R fıçıyı fırlatır ve patlama alanındaki rakipleri merkezden dışarı savurur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel kombo",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "E ile havaya kaldır, Q'yu üstüne at, W'li saldırıyla vur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sıçralı E",
+   "tuslar": [
+    "E",
+    "F"
+   ],
+   "aciklama": "E'nin koşusu sırasında Sıçra kullanmak, topluluğun bilinen ileri tekniğidir: karın darbesi yeni konumdan devam eder ve rakip kaçamaz.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Takımına savurma",
+   "tuslar": [
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R'yi rakibin arkasına at ki seni ve takımına doğru savrulsun; ardından E ve Q ile kilitle.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R açısı",
+   "aciklama": "R rakipleri patlamanın merkezinden dışarı iter; rakibin arkasına atarsan sana doğru, önüne atarsan senden uzağa gider."
+  },
+  {
+   "baslik": "Q bekletme",
+   "aciklama": "Q'yu hemen patlatma; rakip kaçamıyorsa bekleyip güçlenmiş patlamayı kullan."
+  },
+  {
+   "baslik": "E kısalması",
+   "aciklama": "E bir rakibe çarparsa bekleme süresi kısalır; ıskalarsa uzun süre E'siz kalırsın."
+  },
+  {
+   "baslik": "W orman temizliği",
+   "aciklama": "W'li saldırı alan hasarı verdiği için orman kamplarında da güçlüdür."
+  }
+ ],
+ "hatalar": [
+  "R'yi yanlış açıyla atıp rakibi takımından uzağa savurmak.",
+  "E'yi minyona çarptırıp rakibe ulaşamamak.",
+  "Q'yu bekletmeden hemen patlatmak."
+ ],
+ "guc": [
+  "Seviye 3: E-Q gank'leri.",
+  "Seviye 6: R ile savurma.",
+  "Büyü gücü veya tank eşyalarıyla orta oyun kontrolü."
+ ]
+}

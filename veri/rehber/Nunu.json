@@ -1,0 +1,71 @@
+{
+ "id": "Nunu",
+ "yama": "26.24",
+ "kit": "f2bdeef4ee87176a",
+ "kimlik": "Dev kar topuyla haritayı dolaşan, Willump ile canavarları yiyen, R ile dev bir kar fırtınası başlatan ormancı.",
+ "plan": [
+  "Pasif: Willump'ın ve yakındaki bir müttefiğin saldırı ve hareket hızını artırırsın; Willump'ın saldırıları hedefin etrafına hasar verir.",
+  "Q Willump'a ısırttırır: minyon ve canavarlara gerçek hasar verip seni iyileştirir; şampiyonlara büyü hasarı verip daha az iyileştirir. Canın azken iyileşme artar.",
+  "W bir kar topu yuvarlarsın; yuvarladıkça büyür ve hızlanır. Şampiyona, büyük canavara veya duvara çarpınca hasar verip havaya kaldırır; mesafeyle artar.",
+  "E üç kar topu atar (iki kez daha kullanılabilir); üç topun da değdiği rakipler yavaşlar. Bir süre sonra yavaşlamış yakındaki rakipleri köke bağlarsın.",
+  "R birkaç saniye kar fırtınası kanallarsın; içerideki rakipler giderek artan şekilde yavaşlar, sen kalkan kazanırsın. Bitince kanal süresine göre artan hasarla patlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kar topu gank'i",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Kar topunu uzaktan yuvarlayıp büyüt, rakibe çarptır, E ile yavaşlatıp köke bağla, Q ile ısır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Objektif kontrolü",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q canavarlara gerçek hasar verir; ejderha ve Baron'u bitirmek için çok güçlüdür.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fırtına",
+   "tuslar": [
+    "W",
+    "E",
+    "R"
+   ],
+   "aciklama": "Kar topuyla rakipleri havaya kaldır, E ile köke bağla ve R'yi kanalla; köke bağlı rakipler fırtınadan çıkamaz.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kar topunu büyüt",
+   "aciklama": "W ne kadar uzun yuvarlanırsa o kadar güçlü olur; uzaktan başlat ve dönerken dönüş tuşuna basılı tutarak keskin dönebilirsin."
+  },
+  {
+   "baslik": "R kesilebilir",
+   "aciklama": "R kanallanırken kontrol ile kesilebilir; rakipleri önce E ile köke bağla."
+  },
+  {
+   "baslik": "E kökü",
+   "aciklama": "E köke bağlamak için rakibin üç topla da vurulmuş olması gerekir; topları aynı hedefe yoğunlaştır."
+  },
+  {
+   "baslik": "Duvara çarpma",
+   "aciklama": "Kar topu duvara çarparsa da patlar; dar orman yollarında dikkatli yuvarla."
+  }
+ ],
+ "hatalar": [
+  "Kar topunu kısa mesafeden atıp zayıf bırakmak.",
+  "R'yi rakipleri kontrol etmeden açıp kesilmek.",
+  "Q'yu objektif bitirmek için saklamamak."
+ ],
+ "guc": [
+  "Seviye 3: kar topu gank'leri.",
+  "Seviye 6: R ile takım savaşı.",
+  "Objektif kontrolünde Q gücü."
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "Zilean",
+ "yama": "26.24",
+ "kit": "59fdefd08b2892b5",
+ "kimlik": "Zaman bombasıyla sersemleten, müttefiklerini hızlandırıp rakipleri yavaşlatan, R ile ölmek üzere olan müttefiğini dirilten zaman ustası.",
+ "plan": [
+  "Pasif: Deneyimi zamana çevirip saklarsın; bir müttefiğin seviye atlamasını tamamlayacak kadar biriktiğinde ona sağ tıklayarak verebilirsin. Verdiğin kadar sen de deneyim alırsın.",
+  "Q zaman ayarlı bir bomba atar; yakına gelen ilk birime yapışır ve birkaç saniye sonra patlar. Bombalı birime ikinci bomba atarsan ilki hemen patlar ve patlamadaki rakipler sersemler.",
+  "W zamanı geri sarıp diğer temel yeteneklerinin bekleme sürelerini kısaltır.",
+  "E bir rakip şampiyonu yavaşlatır veya bir müttefik şampiyona hız verir.",
+  "R bir müttefiğe zaman rünü verir; müttefik ölecekken zamanı geri sarılır, kısa süre durağanlığa girer ve canla dirilir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Çift bomba",
+   "tuslar": [
+    "Q",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Bombayı rakibe yapıştır, W ile Q'yu yenile ve ikinci bombayı at: ilk bomba patlar ve sersemletir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzak sersemletme",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile rakibi yavaşlat (kaçamasın), ardından çift bombayla sersemlet.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Diriltme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Odaklanan taşıyıcına R ver; ölecekken dirilir. R'yi ölümcül hasar gelmeden önce ver.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Müttefiğe bomba",
+   "aciklama": "Bombayı müttefik şampiyona da yapıştırabilirsin; rakibin içine dalan müttefik patlamada rakipleri sersemletir."
+  },
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'yi müttefik ölmeden önce ver; öldükten sonra işe yaramaz."
+  },
+  {
+   "baslik": "E ile kaçış",
+   "aciklama": "E'nin hızını kendine veya müttefiğine vererek kaçış sağla."
+  },
+  {
+   "baslik": "Deneyim paylaşımı",
+   "aciklama": "Pasifle biriken deneyimi seviye atlamak üzere olan taşıyıcına vererek ona kritik bir seviye kazandır."
+  }
+ ],
+ "hatalar": [
+  "R'yi müttefik öldükten sonra vermeye çalışmak.",
+  "İkinci bombayı ilki patlamadan önce atmayı kaçırmak.",
+  "Pasif deneyimi kullanmayı unutmak."
+ ],
+ "guc": [
+  "Erken oyun: çift bomba ile koridor baskısı.",
+  "Seviye 6: R ile diriltme.",
+  "Takım savaşında hız, yavaşlatma ve diriltme."
+ ]
+}

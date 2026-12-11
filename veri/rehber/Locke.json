@@ -1,0 +1,74 @@
+{
+ "id": "Locke",
+ "yama": "26.24",
+ "kit": "20b81024a3ed9b31",
+ "kimlik": "Ruh çivileriyle rakipleri işaretleyip saldırılarıyla patlatan, öldürmelerle E'yi sıfırlayan, R ile infaz eden Demacialı bir şeytan avcısı (orta koridor büyücü-suikastçı).",
+ "plan": [
+  "Pasif: Saldırıların rakibin eksik canına göre artan ek büyü hasarı verir.",
+  "Q ruh çivileri fırlatır; vurulan rakipler işaretlenir ve vuran çivi sayısına göre yavaşlar. İşaretli rakibe saldırmak çivileri tüketip çivi başına ek hasar verir (iki ve üç çivide hasar artar).",
+  "W ruhunu ateşler: saldırı ve hareket hızı kazanırsın; süre boyunca mevcut canının bir kısmını gerçek hasar olarak kaybedersin ama sonunda son aldığın hasarın bir kısmını ve ek can geri kazanırsın. Erken bitirmek için yeniden kullanılabilir.",
+  "E bir noktaya ışınlanıp varışta etrafa hasar verir; sonraki saldırında hedefe atılır ve yoldaki herkese hasar verirsin. Vuruşlar çivileri tüketir; öldürmeye katılırsan E sıfırlanır.",
+  "R bir eser fırlatır: hasar verir, yavaşlatır ve rakipleri işaretler. İşaretli şampiyonlar infaz eşiğinin altına düşerse mühürlenir. En az bir şampiyon mühürlendiyse eser yere düşer; alırsan infaz eşiği kalıcı olarak artar ve R'nin bekleme süresinin bir kısmı iade edilir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Çivi patlatma",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q ile birden fazla çiviyi rakibe değdir, ardından saldırıyla hepsini tüket.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Işınlanmalı patlama",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile işaretle, E ile yanına ışınlan, atılmalı saldırıyla çivileri tüket.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İnfaz zinciri",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "AA",
+    "E"
+   ],
+   "aciklama": "R ile birden fazla rakibi işaretle ve yavaşlat, Q ve E ile hasar ver; bir öldürme E'yi sıfırlar, sonraki hedefe geç.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Çivi sayısı",
+   "aciklama": "Aynı rakibe daha çok çivi değdirmek hem daha güçlü yavaşlatma hem daha yüksek patlama demektir; Q'yu yakın mesafeden kullanmak isabet sayısını artırır."
+  },
+  {
+   "baslik": "W'nin bedeli",
+   "aciklama": "W can harcatır; sonunda geri kazandığın can kısmen telafi eder. Zaten az canlıyken W açmak risklidir."
+  },
+  {
+   "baslik": "E sıfırlama",
+   "aciklama": "E öldürmede sıfırlanır; takım savaşında az canlı hedeflere öncelik ver."
+  },
+  {
+   "baslik": "Eseri topla",
+   "aciklama": "R ile mühürleme yaptıktan sonra yere düşen eseri almak hem infaz eşiğini kalıcı artırır hem R'yi hızlandırır."
+  }
+ ],
+ "hatalar": [
+  "W'yi az canla açıp kendini öldürmek.",
+  "Çivileri tüketmeden takası bırakmak.",
+  "R sonrası eseri almayı unutmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile infaz gücü.",
+  "İlk büyü gücü eşyası sonrası tek kombo.",
+  "Toplanan eserlerle artan infaz eşiği."
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "Zaahen",
+ "yama": "26.24",
+ "kit": "643487d5e80d6ae8",
+ "kimlik": "Kararlılık yükleri biriktirip dolunca canlanabilen, Q ile iyileşip havaya kaldıran, W ile rakipleri kendine çeken Darkin savaşçısı.",
+ "plan": [
+  "Pasif: Rakip şampiyonlara saldırı ve yeteneklerle vurdukça Kararlılık yükü kazanırsın; her yük saldırı gücü verir. Kararlılık dolunca daha çok saldırı gücü kazanır ve canlanabilirsin.",
+  "Q sonraki saldırını iki kesiğe çevirir: ek hasar verir ve azami canının bir kısmını iyileştirir. Yeniden kullanınca sonraki saldırın ek hasar verip hedefi havaya kaldırır.",
+  "W bir yöne saplar; vurduğu rakiplere hasar verip onları kendine çeker ve ek hasar verirsin.",
+  "E bir noktaya atılıp etrafını kesersin; kesiğin kenarındaki rakipler daha çok fiziksel hasar ve azami canlarına göre büyü hasarı alır.",
+  "R pasif olarak zırh delme verir. Aktif olarak yükselirsin (kullanırken hasar azaltma), sonra aşağı saplayıp hasar verirsin; şampiyonlara verdiğin hasarın bir kısmı kadar iyileşirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q ile iki kesik at ve iyileş, yeniden kullanıp ikinci saldırıyla havaya kaldır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çekme kombosu",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W ile rakibi kendine çek, Q'nun iki aşamasıyla vurup havaya kaldır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kenar vuruşu",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "E ile atılıp kenar vuruşunu rakibe denk getir, W ile çek, Q ile havaya kaldır ve R ile iyileşerek bitir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E kenarı",
+   "aciklama": "E'nin en güçlü kısmı kesiğin kenarıdır; atılma noktasını rakip kenarda kalacak şekilde seç."
+  },
+  {
+   "baslik": "Kararlılık",
+   "aciklama": "Kararlılık dolunca canlanma hakkı kazanırsın; tam yüklüyken riskli dövüşlere girebilirsin."
+  },
+  {
+   "baslik": "R hasar azaltma",
+   "aciklama": "R'nin yükselme anında hasar azaltırsın; patlama hasarı gelirken R ile karşılık ver."
+  },
+  {
+   "baslik": "Uzun dövüş",
+   "aciklama": "Zaahen uzun dövüşlerde Q ve R ile iyileşir; kısa takas yerine uzun dövüş ara."
+  }
+ ],
+ "hatalar": [
+  "Kararlılık dolmadan canlanmaya güvenmek.",
+  "E'yi ortadan vurup kenar hasarını kaçırmak.",
+  "Uzaktan dürten rakiplere karşı uzun dövüşe giremeden canını kaybetmek."
+ ],
+ "guc": [
+  "Seviye 3: Q-W takası.",
+  "Seviye 6: R ile iyileşerek dövüş.",
+  "Kararlılık dolduğunda canlanma ile dalış."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "The Darkin Glaive"
+  }
+ ]
+}

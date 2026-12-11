@@ -1,0 +1,69 @@
+{
+ "id": "AurelionSol",
+ "yama": "26.24",
+ "kit": "673a98831c93701d",
+ "kimlik": "Yıldız tozu biriktirerek yeteneklerini kalıcı olarak güçlendiren, uçarak savaşa giren geç oyun canavarı bir büyücü.",
+ "plan": [
+  "Pasif: Hasar veren yeteneklerin rakiplerden yıldız tozu toplar; toz yeteneklerini kalıcı olarak güçlendirir.",
+  "Q (nefes) aynı rakibe her tam saniye değdiğinde ek patlama hasarı verir ve o rakip şampiyonsa toz toplar.",
+  "W ile uçarken Q'nun bekleme süresi ve azami süresi yoktur. Hasar verdiğin bir şampiyon kısa süre içinde ölürse W'nin bekleme süresi kısalır.",
+  "E (kara delik) rakipleri merkeze çeker; merkezdeki ve canı belirli bir oranın altındaki rakipler anında ölür."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel dürtme",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'yu aynı rakibe en az bir tam saniye tut ki patlama hasarı ve toz gelsin.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kara delik",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "E'yi rakibin üstüne at, merkeze çekilirken Q ile hasar ver; canı yeterince azalırsa kara delik onu yutar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uçuş girişi",
+   "tuslar": [
+    "W",
+    "Q",
+    "R"
+   ],
+   "aciklama": "W ile uçarken Q'yu sınırsız kullan, ardından R ile sersemlet.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Toz kaynakları",
+   "aciklama": "Şampiyonlara Q tutmak, R ile şampiyon vurmak ve kara deliğin içinde rakip ölmesi toz getirir."
+  },
+  {
+   "baslik": "R dönüşümü",
+   "aciklama": "Yeterli toz toplayınca R, daha geniş alanda havalandıran ve şok dalgası yayan bir versiyona dönüşür."
+  },
+  {
+   "baslik": "Uçuşta Q",
+   "aciklama": "Uçarken Q'nun sınırı kalktığı için mesafe kapatmanın ve kovalamanın ana yolu W+Q'dur."
+  },
+  {
+   "baslik": "Mana",
+   "aciklama": "Q kanallanırken mana harcar; koridorda gereksiz uzun tutma."
+  }
+ ],
+ "hatalar": [
+  "Q'yu kısa kısa kesip patlama hasarını kaçırmak.",
+  "Erken oyunda takas kaybetmek: Asol geç oyunda güçlenir.",
+  "W ile tek başına çok derine uçmak."
+ ],
+ "guc": [
+  "Orta oyun: ilk büyük toz eşikleri.",
+  "Geç oyun: güçlenmiş yeteneklerle takım savaşı hakimiyeti.",
+  "R'nin büyük versiyona dönüştüğü an."
+ ]
+}

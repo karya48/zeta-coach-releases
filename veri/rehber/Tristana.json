@@ -1,0 +1,76 @@
+{
+ "id": "Tristana",
+ "yama": "26.24",
+ "kit": "65aeea02083d88ac",
+ "kimlik": "Seviyeyle menzili artan, bomba ve roket zıplamasıyla öldürmelerden sonra sıfırlanan bir yordle nişancı.",
+ "plan": [
+  "Pasif: Seviye atladıkça saldırı menzilin artar.",
+  "Q birkaç saniye saldırı hızı verir.",
+  "W roketle zıplarsın; indiğin yere hasar verip yavaşlatırsın. Şampiyon öldürmelerine katılmak ve şampiyonlarda tam yüklü bombayı patlatmak W'yi yeniler.",
+  "E pasif olarak saldırıyla öldürdüğün birimler etrafa hasar verir. Aktif olarak bir rakibe veya kuleye bomba yapıştırırsın; birkaç saniye sonra patlar. Her saldırı ve yetenek isabeti hasarı artırır; 4 yükte bomba hemen patlar.",
+  "R dev bir gülle atar; hedefe hasar verir, hedefi ve etrafındakileri geri iterek sersemletir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Bomba patlatma",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "E'yi rakibe yapıştır, Q ile saldırı hızını aç ve saldırılarla 4 yükü tamamla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sıfırlamalı dalış",
+   "tuslar": [
+    "E",
+    "W",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Bombayı yapıştır, W ile zıplayıp yükleri tamamla (W yenilenir), R ile bitir ya da rakibi uzaklaştır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kule kuşatması",
+   "tuslar": [
+    "E",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Bombayı kuleye yapıştırıp saldırıyla yükleri doldur; kuleleri çok hızlı yıkar.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R ile kendini koru",
+   "aciklama": "R rakibi geri ittiği için üstüne atlayan suikastçıları uzaklaştırmanın en iyi yoludur."
+  },
+  {
+   "baslik": "Bitirici R",
+   "aciklama": "R'yi rakibi kendi takımına doğru itecek açıdan kullanmak da mümkündür (rakibin arkasına geçip)."
+  },
+  {
+   "baslik": "W yenilemesi",
+   "aciklama": "Öldürme veya tam yüklü bomba patlaması W'yi yenilediği için takım savaşında art arda zıplayabilirsin."
+  },
+  {
+   "baslik": "Menzil büyür",
+   "aciklama": "Geç oyunda menzilin çok uzar; erken oyunda daha temkinli oyna."
+  }
+ ],
+ "hatalar": [
+  "W'yi girişte harcayıp kaçamamak.",
+  "Bombayı yük doldurmadan bırakmak.",
+  "R'yi rakibi kendi takımından uzaklaştırırken öldürme kaçırmak."
+ ],
+ "guc": [
+  "Seviye 2-3: E ile koridor baskısı.",
+  "İlk eşya ile kule kuşatması.",
+  "Geç oyun: uzun menzilli taşıyıcı."
+ ]
+}

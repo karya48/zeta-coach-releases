@@ -1,0 +1,72 @@
+{
+ "id": "Mel",
+ "yama": "26.24",
+ "kit": "22566aa9dfa671d0",
+ "kimlik": "Yeteneklerinden sonra çoklu mermi atan, Bunaltma yükleri biriktirip infaz eden, W ile mermileri yok edip karşılık veren bir büyücü.",
+ "plan": [
+  "Pasif: Her yetenek kullanımı sonraki saldırına üç ek mermi verir (en fazla dokuz). Yetenek ve saldırılarınla verdiğin hasar sınırsız biriken Bunaltma uygular; yeterli Bunaltma hasarına ulaşan rakip infaz edilir.",
+  "Q hedef noktada patlayan bir füze yağmuru atar; ilk isabet en çok hasarı verir. Bir rakip şampiyona en az bir kez değerse bekleme süresi kısalır.",
+  "W bir kırılma dalgası yayar: değdiği rakip mermilerini yok eder ve sahiplerine karşılık hasar gönderir. Dalga sana ve müttefiklerine kalkan ve hız da verir.",
+  "E bir küre atar; merkezdeki rakipler kürenin katettiği mesafeye göre artan sürede köke bağlanır, kürenin etrafında yavaşlatan ve hasar veren bir alan oluşur.",
+  "R pasif olarak Bunaltma hasarını artırır. Aktif R, mesafe fark etmeksizin Bunaltma taşıyan tüm rakiplere yük başına artan hasar verir; yalnızca bir rakip şampiyonda Bunaltma varken kullanılabilir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yük biriktirme",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q ile vur, sonraki saldırının ek mermileriyle Bunaltma biriktir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kök kombosu",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E küresini uzaktan gönder (daha uzun kök), köke bağlanana Q ve çoklu mermili saldırı ile yük biriktir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak infaz",
+   "tuslar": [
+    "Q",
+    "E",
+    "R"
+   ],
+   "aciklama": "Birden fazla rakibe yük biriktir ve R ile hepsine birden hasar ver; yeterli yükü olan rakipler infaz edilir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Mermi savunması",
+   "aciklama": "W rakip mermilerini yok edip karşılık verir; nişancı ve dürtme büyücülerinin en önemli saldırısını bekle."
+  },
+  {
+   "baslik": "Saldırıyı ihmal etme",
+   "aciklama": "Yeteneklerden sonra gelen ek mermiler Bunaltma'nın ana kaynağıdır; her yetenekten sonra bir saldırı yap."
+  },
+  {
+   "baslik": "R koşulu",
+   "aciklama": "R için en az bir rakip şampiyonda Bunaltma olmalı; savaş başında yük biriktir."
+  },
+  {
+   "baslik": "Q kısalması",
+   "aciklama": "Q'yu şampiyonlara değdirmek bekleme süresini kısaltır; koridorda dürtme sıklığını artırır."
+  }
+ ],
+ "hatalar": [
+  "W'yi rakip mermisi gelmeden boşa harcamak.",
+  "Yeteneklerden sonra saldırmayıp ek mermileri kaçırmak.",
+  "E'yi kısa mesafeden atıp kısa kök vermek."
+ ],
+ "guc": [
+  "Seviye 6: R ile uzaktan infaz.",
+  "Büyü gücü eşyalarıyla yük birikimi.",
+  "Geç oyun: takım savaşında toplu infaz."
+ ]
+}

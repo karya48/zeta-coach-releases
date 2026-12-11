@@ -1,0 +1,84 @@
+{
+ "id": "Blitzcrank",
+ "yama": "26.24",
+ "kit": "eb5f7c90a350bf70",
+ "kimlik": "Kancasıyla rakibi takımının ortasına çeken, tek bir isabetle oyunu değiştiren klasik bir destek.",
+ "plan": [
+  "Q ilk değdiği rakibi sana çeker; minyonların arkasındaki rakibe kanca atma.",
+  "E bir sonraki saldırını güçlendirir ve rakibi havalandırır; çekme biter bitmez rakibi kilitlemek için kullan.",
+  "R kullanılabilir durumdayken saldırıların rakibe gecikmeli şok hasarı verir. Aktif R etraftaki rakipleri susturur ve kalkanlarını yok eder.",
+  "Pasif: Canın düşünce manana göre bir kalkan kazanırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kanca-yumruk",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Kanca tutunca hemen E'ye bas; rakip yanına geldiği anda saldırınla havaya kaldır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Susturma kilidi",
+   "tuslar": [
+    "Q",
+    "E",
+    "R"
+   ],
+   "aciklama": "Çektiğin rakip havadayken R ile sustur; yetenek kullanıp kaçamaz, kalkanı da yok olur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Hızlı yaklaşma",
+   "tuslar": [
+    "W",
+    "E",
+    "AA"
+   ],
+   "aciklama": "W'nin hızıyla rakibe yetiş ve E'li saldırıyla havaya kaldır. W bitince bir süre yavaşlayacağını unutma.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kanca açısı",
+   "aciklama": "Rakibin minyonların arasından çıktığı ve son vuruş yapmaya geldiği anlar en iyi kanca fırsatlarıdır."
+  },
+  {
+   "baslik": "Kanca tehdidi",
+   "aciklama": "Görünür durmak bile rakibi geri çekilmeye zorlar; çalılıkta beklemek daha çok isabet getirir."
+  },
+  {
+   "baslik": "R kalkan kırar",
+   "aciklama": "Aktif R kalkanları yok eder; rakipte kalkan veren bir destek varsa R'yi o kalkandan sonra kullan."
+  },
+  {
+   "baslik": "W'nin bedeli",
+   "aciklama": "W bitince Blitzcrank kısa süre yavaşlar; girişten sonra kaçman gerekecekse W'yi idareli kullan."
+  }
+ ],
+ "hatalar": [
+  "Minyon arkasına kanca atıp bekleme süresini boşa harcamak.",
+  "Kancayı takımın yanında değilken atıp rakibi kendi takımına çekip ölmek.",
+  "R'yi kalkan gelmeden harcamak."
+ ],
+ "guc": [
+  "Seviye 2: Q ve E ile ilk kanca fırsatı.",
+  "Seviye 6: susturmalı kilit.",
+  "Orta oyun: sisli bölgelerde kanca yakalamaları."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Power Fist"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "Zed",
+ "yama": "26.24",
+ "kit": "f166e1455b9f5254",
+ "kimlik": "Gölgeleriyle yeteneklerini çoğaltan, R ile hedeflenemez olup ölüm işareti koyan gölge ustası suikastçı.",
+ "plan": [
+  "Pasif: Canı düşük hedeflere temel saldırın ek büyü hasarı verir (aynı şampiyona belirli aralıklarla).",
+  "Q sen ve gölgelerin shuriken atarsınız; ilk rakibe tam, sonrakilere azaltılmış hasar.",
+  "W pasif olarak sen ve gölgen aynı yetenekle bir rakibe vurduğunuzda enerji kazanırsın. Aktif W bir gölge gönderir; yeniden kullanınca gölgeyle yer değiştirirsin.",
+  "E sen ve gölgelerin etrafı kesersiniz; senin kesiğin şampiyonlara değdikçe W'nin bekleme süresi kısalır, gölgelerin kesikleri yavaşlatır.",
+  "R hedeflenemez olup bir rakip şampiyona atılır ve onu işaretlersin; birkaç saniye sonra işaret patlar ve bu sürede verdiğin hasarın bir kısmını tekrarlar. Arkanda bir gölge kalır; yeniden kullanınca onunla yer değiştirirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gölge dürtmesi",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Gölgeyi rakibin yanına gönder ve Q at: iki shuriken birden değerse çok hasar ve enerji kazanırsın.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tam kombo",
+   "tuslar": [
+    "R",
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R ile işaretle, W gölgesini konumlandır, E ve Q ile hasarı çoğalt; işaret patlayınca R ile gölgeye dönüp kaç.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzun mesafe girişi",
+   "tuslar": [
+    "W",
+    "W",
+    "R"
+   ],
+   "aciklama": "W ile ileri gölge gönder ve yer değiştirerek menzili uzat, ardından R ile hedefe atıl.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Gölge kaçışı",
+   "aciklama": "W ve R gölgeleri kaçış noktasıdır; dalıştan önce gölgenin güvenli yerde olduğunu kontrol et."
+  },
+  {
+   "baslik": "R savuşturma",
+   "aciklama": "R'nin atılması sırasında hedeflenemezsin; gelen bir yeteneği boşa çıkarmak için de kullanılabilir."
+  },
+  {
+   "baslik": "Enerji",
+   "aciklama": "Aynı yetenekle sen ve gölgen vurursanız enerji kazanırsın; enerji sorununu gölge isabetleriyle çöz."
+  },
+  {
+   "baslik": "İşaret süresi",
+   "aciklama": "İşaret patlamadan önce mümkün olduğunca çok hasar ver; patlama bu hasarın bir kısmını tekrarlar."
+  }
+ ],
+ "hatalar": [
+  "Gölgeleri tehlikeli yerlere bırakıp kaçış yolunu kaybetmek.",
+  "R'yi rakibin hasar azaltma veya bağışıklık yeteneği hazırken kullanmak.",
+  "Enerjiyi boşa harcayıp kombo sırasında yetenek kullanamamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile tek kombo.",
+  "İlk ölümcül eşya sonrası patlama.",
+  "Orta oyun: yan koridor suikastları."
+ ]
+}

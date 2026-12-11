@@ -1,0 +1,6 @@
+{
+  "version": "1.8.2",
+  "exe": "yayin/ZetaCoach.exe",
+  "sha256": "8b785b19d5b0d7256f7f06976ea33b1ae25510b8f47def8f5928eec329c988cb",
+  "notes": "Güncelleme altyapısı yenilendi: güncellemeler ve veriler artık ayrı bir yayın deposundan da alınabiliyor."
+}

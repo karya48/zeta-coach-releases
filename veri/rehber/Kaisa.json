@@ -1,0 +1,83 @@
+{
+ "id": "Kaisa",
+ "yama": "26.24",
+ "kit": "e35d2c067cca379a",
+ "kimlik": "Eşyalarıyla yeteneklerini evrimleştiren, plazma yükleriyle patlayan, R ile kontrol altındaki rakiplere ışınlanan bir Boşluk avcısı.",
+ "plan": [
+  "Pasif: Saldırıların plazma yükü biriktirir ve artan ek büyü hasarı verir; müttefiklerin hareketsiz bırakan etkileri de yük ekler. Eşya aldıkça yeteneklerin evrimleşir.",
+  "Q yakındaki rakiplere bölünen füzeler atar; tek bir hedefe yakınken tüm füzeler ona gider. Yeterli bonus saldırı gücünde daha çok füze atar.",
+  "W uzun menzilli bir boşluk ateşidir; plazma yükü ekler ve ilk vurulanı görünür kılar. Yeterli yetenek gücünde daha çok yük ekler ve şampiyona değerse bekleme süresi kısalır.",
+  "E hız ve hayalet etkisi kazanıp şarj olursun, ardından saldırı hızı alırsın; saldırılar E'nin bekleme süresini kısaltır. Yeterli bonus saldırı hızında kısa süre görünmez de olursun.",
+  "R plazma etkisindeki bir rakip şampiyonun yanına ışınlanıp kalkan kazanırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yalnız hedef Q",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Rakip minyonlardan uzakken Q kullan; tüm füzeler tek hedefe gider.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzun menzil W",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "W ile uzaktan plazma yükü koy ve rakibi görünür kıl; ardından R ile ışınlanabilirsin.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takip",
+   "tuslar": [
+    "W",
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W veya müttefik kontrolüyle plazma koy, R ile yanına ışınlan, Q ve saldırılarla patlat.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Evrim sırası",
+   "aciklama": "Hangi yeteneği önce evrimleştireceğin aldığın eşyalara bağlıdır; mağazada yetenek göstergesini takip et."
+  },
+  {
+   "baslik": "R'yi kaçış için kullan",
+   "aciklama": "R'yi tehlikeden kaçmak için de kullanabilirsin: plazmalı bir rakibin güvenli tarafına ışınlan."
+  },
+  {
+   "baslik": "Müttefik kontrolü",
+   "aciklama": "Takım arkadaşının sersemlettiği rakip plazma yükü alır; ormancının gank'leriyle uyumlu oyna."
+  },
+  {
+   "baslik": "E sıfırlama",
+   "aciklama": "Saldırdıkça E bekleme süresi kısalır; uzun dövüşte E'yi sürekli kullan."
+  }
+ ],
+ "hatalar": [
+  "Q'yu minyonların ortasında kullanıp füzeleri dağıtmak.",
+  "R'yi kalabalığın ortasına ışınlanıp ölmek için kullanmak.",
+  "Evrimleri bilmeden eşya almak."
+ ],
+ "guc": [
+  "İlk evrim (genelde Q veya E).",
+  "Seviye 6: R ile takip ve dalış.",
+  "Orta oyun: evrimleşmiş yeteneklerle takım savaşı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (R)",
+   "tuslar": [
+    "AA",
+    "R",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez R'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Killer Instinct"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "Lucian",
+ "yama": "26.24",
+ "kit": "a3fd05552760f62c",
+ "kimlik": "Her yetenekten sonra çift atış yapan, E ile sürekli atılan hızlı tempolu bir nişancı.",
+ "plan": [
+  "Pasif: Her yetenek kullandıktan sonra sonraki saldırın çift atış olur. Bir müttefik seni iyileştirir veya kalkan verirse ya da yakındaki bir rakip hareketsiz kalırsa sonraki iki saldırın ek büyü hasarı verir.",
+  "Q delici bir ışın atar; hedefin arkasındaki rakiplere de değer.",
+  "W bir atış yapar; patladığı yerdeki rakipleri işaretler. Sen veya bir müttefik işaretli rakibe hasar verince hız kazanırsın.",
+  "E atılır; pasifin çift atışlarıyla vurdukça bekleme süresi kısalır (şampiyonlarda daha çok).",
+  "R bir yöne birkaç saniye hızlı ateş eder; ateş ederken E kullanabilirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Çift atış takası",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E ile atıl ve çift atışı yap, Q kullan ve ikinci çift atışı da yap.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tam takas",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Her yetenekten sonra bir çift atış sıkıştır; E'nin bekleme süresi çift atışlarla kısalır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Q uzatma",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'yu bir minyona hedefle; ışın minyonun arkasındaki rakibe de değer ve uzaktan dürtme sağlar.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yetenek-saldırı ritmi",
+   "aciklama": "Yetenekleri art arda kullanmak çift atışları boşa harcar; her yetenekten sonra bir saldırı yap."
+  },
+  {
+   "baslik": "Destek uyumu",
+   "aciklama": "Kalkan veya iyileştirme veren desteklerle pasifin ek hasarı sık tetiklenir."
+  },
+  {
+   "baslik": "R ile E",
+   "aciklama": "R sırasında E ile pozisyon değiştirerek atışları hedefte tutabilirsin."
+  },
+  {
+   "baslik": "Kısa menzil",
+   "aciklama": "Lucian'ın menzili kısadır; E'yi kaçış için saklamayı düşün."
+  }
+ ],
+ "hatalar": [
+  "Yetenekleri arka arkaya kullanıp çift atışları kaçırmak.",
+  "E'yi girişte harcayıp kaçış yolunu kaybetmek.",
+  "R'yi hedefi tutamayacak açıdan kullanmak."
+ ],
+ "guc": [
+  "Seviye 2-3: koridorda sert takaslar.",
+  "İlk eşya ile erken oyun baskısı.",
+  "Orta oyun: kule baskısı ve küçük savaşlar."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Relentless Pursuit"
+  }
+ ]
+}

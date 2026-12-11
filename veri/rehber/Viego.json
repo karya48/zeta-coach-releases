@@ -1,0 +1,84 @@
+{
+ "id": "Viego",
+ "yama": "26.24",
+ "kit": "5c1b893f1bcb664b",
+ "kimlik": "Öldürdüğü rakiplerin bedenine geçip onların yeteneklerini kullanan, R ile en az canlı hedefe ışınlanan Yıkık Kral.",
+ "plan": [
+  "Pasif: Ölen rakipler hayalete dönüşür; bir hayalete saldırırsan geçici olarak o şampiyonun bedenine geçersin: azami canına göre iyileşir, onun temel yeteneklerini ve eşyalarını kullanırsın; onun R'si yerine kendi R'ni bedava kullanabilirsin.",
+  "Q pasif olarak saldırılarına mevcut cana göre ek hasar ekler; yakın zamanda yetenekle vurduğun rakibe ilk saldırın iki kez vurur ve seni iyileştirir. Aktif Q ileri saplar.",
+  "W sis toplarsın (yavaşlarsın), bırakınca ileri atılıp sisi fırlatırsın; ilk vurduğun rakibi şarja göre sersemletirsin.",
+  "E duvara bir hayalet gönderir ve etrafı sisle kaplanır; sisin içindeyken kamuflaj, hız ve saldırı hızı kazanırsın.",
+  "R tuttuğun bedeni bırakıp ışınlanırsın; varınca en düşük can yüzdesine sahip şampiyona saldırırsın, eksik cana göre hasar verip diğerlerini geri itersin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel kombo",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W ile sersemlet, Q ile sapla ve çift vuruşlu saldırıyla iyileş.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Beden çalma",
+   "tuslar": [
+    "R",
+    "AA"
+   ],
+   "aciklama": "R ile az canlı hedefi öldür, düşen hayaletine saldırıp bedenine geç ve onun yetenekleriyle savaşa devam et.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Sisli pusu",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile duvar etrafını sisle kapla, kamuflajda yaklaş ve W ile sersemlet.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hangi beden",
+   "aciklama": "Takım savaşında güçlü yetenekleri olan bir rakibin bedenine geçmek savaşı çevirir; hayaletlerin süresi kısadır."
+  },
+  {
+   "baslik": "R ile sıfırlama",
+   "aciklama": "Beden içindeyken kendi R'ni bedava kullanabilirsin; R zincirleri için öldürmeleri sıraya koy."
+  },
+  {
+   "baslik": "Q çift vuruş",
+   "aciklama": "Yetenekten sonra ilk saldırı çift vurur ve iyileştirir; yetenek ve saldırıyı dönüşümlü kullan."
+  },
+  {
+   "baslik": "E sisi",
+   "aciklama": "E sisi duvarın etrafında oluşur; savaşı sisin içinde tutmak avantaj sağlar."
+  }
+ ],
+ "hatalar": [
+  "Hayaletleri almayı kaçırmak.",
+  "R'yi az canlı hedef yokken kullanmak.",
+  "Yetenek ve saldırıyı dönüşümlü kullanmayıp Q çift vuruşunu kaçırmak."
+ ],
+ "guc": [
+  "Seviye 3: W-Q gank'i.",
+  "Seviye 6: R ile beden çalma.",
+  "Takım savaşında zincirleme beden değiştirme."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Spectral Maw"
+  }
+ ]
+}

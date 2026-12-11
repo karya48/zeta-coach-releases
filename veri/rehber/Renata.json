@@ -1,0 +1,71 @@
+{
+ "id": "Renata",
+ "yama": "26.24",
+ "kit": "39c7bc19f3d13607",
+ "kimlik": "Müttefiğini ölümden kısa süre kurtaran W'si, rakibi çekip başkalarına çarptıran Q'su ve rakipleri birbirine saldırtan R'si ile kimyager destek.",
+ "plan": [
+  "Pasif: Saldırıların ek hasar verir ve rakipleri işaretler; müttefiklerin işaretli rakibe vurunca ek hasar verir.",
+  "Q bir füze atar ve ilk vurulanı köke bağlar; yeniden kullanınca onu bir yöne fırlatırsın. Fırlatılan rakip çarptığı rakiplere hasar verir, fırlatılan şampiyonsa onları sersemletir.",
+  "W bir müttefiğe saldırı ve hareket hızı verir. Müttefik ölecek olursa tam cana döner ve canı 3 saniyede azalır; bu sürede öldürmeye katılırsa canı belirli bir orana sabitlenir ve azalma durur.",
+  "E iki füze atar; vurduğu rakipleri yavaşlatır, müttefiklere kalkan verir.",
+  "R bir kimyasal dalga gönderir: rakipler kısa süre çılgına döner ve en yakın birime (öncelikle kendi müttefiklerine) saldırır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Fırlatma",
+   "tuslar": [
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Q ile köke bağla, rakibi kendi takımının içine veya senin takımına doğru fırlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hayat kurtarma",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Ölmek üzere olan taşıyıcına W ver; ölmez, azalan can sırasında bir öldürmeye katılırsa kurtulur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "R ile rakipleri birbirine saldırt, Q ile birini çekip diğerlerine fırlat, E ile yavaşlat.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "W zamanlaması",
+   "aciklama": "W'yi müttefik henüz ölmeden ver; azalan can sırasında iyileştirme ve öldürme müttefiğini kurtarır."
+  },
+  {
+   "baslik": "R'nin değeri",
+   "aciklama": "R'de rakipler önce kendi müttefiklerine saldırır; rakip nişancıları ön hattın içinde yakalamak çok güçlüdür."
+  },
+  {
+   "baslik": "Q fırlatma yönü",
+   "aciklama": "Fırlatılan şampiyon çarptığı şampiyonları sersemletir; rakip kalabalığa doğru fırlat."
+  },
+  {
+   "baslik": "E kalkanı",
+   "aciklama": "E müttefiklere kalkan verdiği için takas sırasında hem saldırı hem savunmadır."
+  }
+ ],
+ "hatalar": [
+  "W'yi müttefik öldükten sonra vermeye çalışmak.",
+  "Q'yu rakibi kendi takımından uzaklaştıracak yöne fırlatmak.",
+  "R'yi tek rakibe değecekken kullanmak."
+ ],
+ "guc": [
+  "Seviye 2-3: Q-E takasları.",
+  "Seviye 6: R ile takım savaşı.",
+  "Takım savaşında W ile taşıyıcı kurtarma."
+ ]
+}

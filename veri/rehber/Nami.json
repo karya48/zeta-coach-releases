@@ -1,0 +1,71 @@
+{
+ "id": "Nami",
+ "yama": "26.24",
+ "kit": "c93e44ad1a3c8baf",
+ "kimlik": "Baloncuğuyla sersemleten, sekerek iyileştiren ve dalga ile takım savaşını açan bir deniz kızı destek.",
+ "plan": [
+  "Pasif: Yeteneklerin müttefik şampiyonlara değince kısa süreli hız kazanırlar.",
+  "Q bir baloncuk atar; düştüğü yerdeki rakipleri sersemletir.",
+  "W müttefik ve rakip şampiyonlar arasında seken bir su akıntısıdır; müttefikleri iyileştirir, rakiplere hasar verir. Her şampiyona bir kez değer.",
+  "E bir müttefiğin sonraki birkaç saldırı veya yeteneğini güçlendirir: ek hasar verir ve hedefi yavaşlatır.",
+  "R bir dalga gönderir; rakipleri havaya kaldırıp yavaşlatır, katettiği mesafeyle yavaşlatma süresi artar. Dalgaya değen müttefikler iki kat hız kazanır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Taşıyıcına E ver ve W'yi rakibe değip taşıyıcına sekecek şekilde kullan (hasar ve iyileşme).",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sersemletme",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Q'yu rakibin varacağı yere tahmin ederek at; sersemleyen rakibe E'li taşıyıcın saldırsın.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı açılışı",
+   "tuslar": [
+    "R",
+    "Q",
+    "W"
+   ],
+   "aciklama": "R'yi uzaktan gönder, havalanan rakiplerin arasına Q at ve W ile sekip iyileştir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q tahmin",
+   "aciklama": "Baloncuk kısa bir gecikmeyle düşer; rakibin olduğu yere değil, gideceği yere at."
+  },
+  {
+   "baslik": "W sekme sırası",
+   "aciklama": "W önce rakibe değerse sonra müttefiğe seker; hem hasar hem iyileşme için rakip ve müttefik yan yanayken kullan."
+  },
+  {
+   "baslik": "E kime",
+   "aciklama": "E'yi en çok saldıracak müttefiğe ver; çok vuruşlu taşıyıcılarla etkisi artar."
+  },
+  {
+   "baslik": "Uzak dalga",
+   "aciklama": "R'nin yavaşlatması mesafeyle uzadığı için uzaktan göndermek daha güçlüdür."
+  }
+ ],
+ "hatalar": [
+  "Q'yu rakibin mevcut konumuna atıp ıskalamak.",
+  "W'yi sekme sırasını düşünmeden kullanmak.",
+  "R'yi kısa mesafeden atmak."
+ ],
+ "guc": [
+  "Erken oyun: W ile güçlü takas.",
+  "Seviye 6: R ile savaş açılışı.",
+  "Takım savaşında iyileşme ve hız."
+ ]
+}

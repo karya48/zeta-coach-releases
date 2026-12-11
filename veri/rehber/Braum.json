@@ -1,0 +1,73 @@
+{
+ "id": "Braum",
+ "yama": "26.24",
+ "kit": "e2187705002c8742",
+ "kimlik": "Kalkanıyla mermileri durduran, müttefiklerine sıçrayıp onları koruyan bir koruyucu destek.",
+ "plan": [
+  "Pasif: Saldırıların sersemletme yükü koyar; ilk yükten sonra müttefiklerinin saldırıları da yük ekler. 4 yükte rakip sersemler ve hasar alır.",
+  "Q ilk değdiği rakibe hasar verip yavaşlatır ve bir pasif yükü koyar.",
+  "W ile bir müttefik şampiyona veya minyona sıçrarsın; ikinize de zırh ve büyü direnci kazandırır.",
+  "E kalkanını seçtiğin yöne kaldırır: o yönden gelen mermileri sen karşılarsın. İlk mermi hasar vermez, sonrakiler azaltılmış hasar verir.",
+  "R bir yarık gönderir: yolundaki ve yanındaki rakipleri havalandırır; ilk vurulan, Braum'dan uzaklaştıkça daha uzun havada kalır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Pasif sersemletmesi",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Q ile ilk yükü koy, saldırılarla 4'e tamamla. Taşıyıcın da saldırıyorsa sersemletme çok hızlı gelir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Koruyucu sıçrama",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Tehlikedeki müttefiğine W ile sıçra ve hemen E ile gelen mermileri kalkanla karşıla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Savaş başlatma",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "R ile birden fazla rakibi havaya kaldır, Q ve saldırılarla pasif yüklerini hızla doldur.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Minyona W",
+   "aciklama": "W minyonlara da kullanılabilir; dalganın içine sıçrayarak hem kaçabilir hem de açı değiştirebilirsin."
+  },
+  {
+   "baslik": "E yönü",
+   "aciklama": "E belirli bir yönü korur; mermilerin geleceği yöne doğru kaldırmazsan işe yaramaz. Kalkan açıkken hareket hızı da kazanırsın."
+  },
+  {
+   "baslik": "Uzun R",
+   "aciklama": "R'nin ilk vurduğu rakip ne kadar uzaktaysa o kadar uzun havada kalır; uzaktaki taşıyıcıyı hedefle."
+  },
+  {
+   "baslik": "Pasif kilidi",
+   "aciklama": "Sersemletmeden sonra kısa süre aynı rakibe yeni yük konamaz ama Braum'un saldırıları ek hasar verir."
+  }
+ ],
+ "hatalar": [
+  "E'yi yanlış yöne kaldırmak.",
+  "W ile yalnız kalmış bir müttefiğe sıçrayıp ikinizin de ölmesi.",
+  "R'yi kısa mesafeden atıp havada kalma süresini düşürmek."
+ ],
+ "guc": [
+  "Seviye 1-3: pasif sersemletmesiyle güçlü koridor.",
+  "Seviye 6: R ile savaş başlatma.",
+  "Takım savaşında E ile taşıyıcıyı koruma."
+ ]
+}

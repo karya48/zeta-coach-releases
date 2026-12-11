@@ -1,0 +1,72 @@
+{
+ "id": "Veigar",
+ "yama": "26.24",
+ "kit": "120d22edecd299b1",
+ "kimlik": "Şampiyonlara vurdukça kalıcı yetenek gücü biriktiren, kafesiyle sersemleten, R ile infaz eden kötü yordle.",
+ "plan": [
+  "Pasif: Bir rakip şampiyona yetenekle vurmak veya öldürmeye katılmak kalıcı yetenek gücü verir; Veigar oyun ilerledikçe sınırsız güçlenir.",
+  "Q ilk iki rakibe hasar verir; bir rakibi öldürürse kalıcı Fenomenal Kötülük yükü kazanırsın (büyük minyon ve canavarlarda daha çok).",
+  "W gökten karanlık madde düşürür ve hasar verir; yük biriktikçe bekleme süresi kısalır.",
+  "E bir kafes oluşturur; kafesin kenarından geçen rakipler sersemler. Kafes 3 saniye durur.",
+  "R bir rakip şampiyona eksik canına göre artan hasar verir; canı %33'ün altındakilere en yüksek hasarı verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yük biriktirme",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Her dalgada son vuruşları Q ile yap; iki minyonu birden öldürmek için hizala.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kafes kombosu",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Kafesi rakibin kenarına denk getirecek şekilde koy; sersemleyen rakibe W ve Q at.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İnfaz",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Kafesle sersemlet, W ve Q ile canı düşür, R ile bitir; düşük canda R çok güçlüdür.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kafes kenarı",
+   "aciklama": "E yalnızca kafesin kenarından geçenleri sersemletir; rakibi kafesin içine değil kenarına al."
+  },
+  {
+   "baslik": "W gecikmesi",
+   "aciklama": "W kısa bir gecikmeyle düşer; sersemlemiş veya yavaş rakibe kullan."
+  },
+  {
+   "baslik": "R'yi sona sakla",
+   "aciklama": "R eksik cana göre güçlendiği için önce diğer yeteneklerle canı düşür."
+  },
+  {
+   "baslik": "Ölçeklenme",
+   "aciklama": "Veigar'ın gücü yük biriktirmeye dayanır; erken oyunda farm ve Q yükü öncelik."
+  }
+ ],
+ "hatalar": [
+  "Kafesi rakibin tam üstüne koyup sersemletmemek.",
+  "R'yi tam canlı rakibe harcamak.",
+  "Q ile yük toplamayı ihmal etmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile infaz.",
+  "Biriken yüklerle orta oyun patlaması.",
+  "Geç oyun: tek kombo ile öldürme."
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "Graves",
+ "yama": "26.24",
+ "kit": "acedd34841864bf5",
+ "kimlik": "Pompalı tüfeği yakın mesafede ölümcül olan, E ile sürekli konum değiştiren bir ormancı nişancı.",
+ "plan": [
+  "Pasif: Tüfeğin mermisi bitince yeniden doldurman gerekir. Saldırıların 4 mermi atar; mermiler birimlerin içinden geçmez. Rakibe yakınken daha çok mermi değer.",
+  "Q bir mermi atar; 1 saniye sonra ya da araziye çarpınca patlayıp yol boyunca tekrar hasar verir.",
+  "W duman bulutu oluşturur: içindeki rakipler yavaşlar ve dışarıyı göremez.",
+  "E atılır ve bir mermi yükler; ayrıca zırh ve büyü direnci veren yük kazanırsın (rakip şampiyona doğru atılırsan iki yük). Saldırılarının her mermi isabeti E'nin bekleme süresini kısaltır.",
+  "R seni geriye fırlatan patlayıcı bir mermi atar; ilk vurulan rakibe hasar verir, sonra yelpaze şeklinde patlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Bir saldırı yap, E ile yaklaşıp mermiyi yenile ve tekrar ateş et.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvar Q'su",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'yu arkasında duvar olan rakibe at; araziye çarpınca hemen patlar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Patlama",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "E ile yaklaşıp vur, Q ve saldırıyla devam et, R ile hem bitir hem geri fırlayarak güvenli mesafeye çık.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yakın mesafe",
+   "aciklama": "Mermilerin hepsinin değmesi için rakibe yakın ol; uzak mesafede Graves'in hasarı düşer."
+  },
+  {
+   "baslik": "E savunmadır",
+   "aciklama": "E'nin direnç yükleri seni ayakta tutar; savaşta E'yi sürekli kullanıp yükleri tazele."
+  },
+  {
+   "baslik": "Duman ile kör et",
+   "aciklama": "W rakiplerin dışarıyı görmesini engeller; nişancılara ve uzun menzillilere karşı çok güçlü bir savaş açılışıdır."
+  },
+  {
+   "baslik": "R kaçış",
+   "aciklama": "R kullanırken geriye fırladığın için kaçış olarak da kullanılabilir."
+  }
+ ],
+ "hatalar": [
+  "Uzak mesafeden saldırıp mermileri boşa harcamak.",
+  "E'yi uzun süre kullanmayıp direnç yüklerini kaybetmek.",
+  "Mermi bitmişken savaşa girmek."
+ ],
+ "guc": [
+  "Seviye 3-4: orman düellolarında güçlü.",
+  "İlk eşya ile ormanı ele geçirme.",
+  "Orta oyun: yakın mesafe patlaması."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. E ayrıca bir mermi yükler. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Quickdraw"
+  }
+ ]
+}

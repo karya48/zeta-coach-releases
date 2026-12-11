@@ -1,0 +1,86 @@
+{
+ "id": "Volibear",
+ "yama": "26.24",
+ "kit": "122492dd68ddeb47",
+ "kimlik": "Q ile sersemleten, W'nin ikinci kullanımıyla iyileşen, R ile kuleleri devre dışı bırakan fırtına ayısı.",
+ "plan": [
+  "Pasif: Saldırı ve yetenekler saldırı hızı yükü verir; yeterli yükte saldırıların yakındaki rakiplere ek büyü hasarı verir.",
+  "Q hız kazanırsın (rakip şampiyonlara doğru iki kat); sonraki saldırın hasar verip sersemletir. Sersemletmeden önce bir rakip seni hareketsiz bırakırsa öfkelenirsin: Q erken biter ama bekleme süresi yenilenir.",
+  "W bir rakibi pençeleyip işaretler; işaretli hedefe tekrar kullanırsan daha çok hasar verir ve eksik canına göre iyileşirsin.",
+  "E bir fırtına bulutundan yıldırım düşürür; azami cana göre hasar verip yavaşlatır. Patlama alanının içindeysen kalkan kazanırsın.",
+  "R dönüşüp sıçrarsın: ek can ve saldırı menzili kazanırsın. İndiğin yerdeki kuleler kısa süre devre dışı kalır, yakındaki rakipler yavaşlar, tam altındakiler ek hasar alır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "AA",
+    "W",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Q ile hızlanıp sersemlet, W ile işaretle ve ikinci W ile iyileşerek vur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kalkanlı E",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "E'yi kendi bulunduğun yere düşür ki hem rakibe vurup yavaşlat hem kalkan al.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kule dalışı",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "R ile kulenin üstüne in (kule devre dışı kalır), Q ile sersemlet ve W ile vur.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kule dalışı",
+   "aciklama": "R'nin kuleyi devre dışı bırakması Volibear'ı en iyi kule dalışçılarından yapar; süre kısa, hızlı ol."
+  },
+  {
+   "baslik": "W ikinci kullanım",
+   "aciklama": "İşaretli hedefe ikinci W iyileştirir; uzun dövüşte W'yi aynı hedefe kullan."
+  },
+  {
+   "baslik": "E kalkanı",
+   "aciklama": "E'nin kalkanı için patlama alanının içinde olmalısın; E'yi kendi yanına at."
+  },
+  {
+   "baslik": "Q hızı",
+   "aciklama": "Q'nun hızı kovalamada ve kaçışta işe yarar."
+  }
+ ],
+ "hatalar": [
+  "E'yi kendinden uzağa atıp kalkanı kaçırmak.",
+  "R ile kuleye dalıp süre bitince kule altında kalmak.",
+  "W'yi farklı hedeflere dağıtıp iyileşmeyi kaçırmak."
+ ],
+ "guc": [
+  "Seviye 3: Q-W gank'i.",
+  "Seviye 6: R ile kule dalışı.",
+  "Erken-orta oyun baskısı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Thundering Smash"
+  }
+ ]
+}

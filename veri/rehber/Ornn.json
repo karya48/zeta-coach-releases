@@ -1,0 +1,70 @@
+{
+ "id": "Ornn",
+ "yama": "26.24",
+ "kit": "6779fba2845a2b29",
+ "kimlik": "Her yerde eşya üretebilen, Kırılgan hale getirdiği rakiplere ek kontrol uygulayan, R ile dev bir lav elementali çağıran tank.",
+ "plan": [
+  "Pasif: Tüm kaynaklardan ek zırh ve büyü direnci alırsın. Altın harcayarak her yerde eşya üretebilir, kendin ve müttefiklerin için usta işi eşyalar yapabilirsin.",
+  "Q yerde bir yarık açar; hasar verip yavaşlatır, ucunda kısa süreli bir kaya sütunu oluşur.",
+  "W ileri adım atarken (durdurulamaz) ateş püskürtür; son alevlere yakalanan rakipler Kırılgan olur. Kırılgan rakiplere uygulanan kontrol daha uzun sürer ve ek hasar verir; Ornn'un saldırıları da onları iter.",
+  "E ileri hücum eder; bir araziye çarparsa etraftaki rakipleri havaya kaldıran bir şok dalgası oluşur. Ornn'un sütunlarını ve rakiplerin oluşturduğu araziyi yıkar.",
+  "R sana doğru koşan dev bir lav elementali çağırır; yeniden kullanıp elementale kafa atarsan onu yönlendirip güçlendirirsin ve rakipleri havaya kaldırır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Sütunlu kombo",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Q ile sütun oluştur ve E ile sütuna çarp: şok dalgası rakipleri havaya kaldırır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kırılgan itme",
+   "tuslar": [
+    "W",
+    "AA"
+   ],
+   "aciklama": "W ile rakibi Kırılgan yap ve saldırınla it.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Lav elementali",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "R'yi rakiplerin arkasından çağır, elemental geçerken onlara doğru R ile kafa atıp elementali yönlendir; rakipler havaya kalkar.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Arazi her yerde",
+   "aciklama": "E sadece duvarlara değil Q sütunlarına da çarpar; açık alanda bile Q-E ile havaya kaldırabilirsin."
+  },
+  {
+   "baslik": "Kırılgan değeri",
+   "aciklama": "Kırılgan rakiplere senin ve takımının kontrolleri daha uzun sürer; W'den sonra takımınla kontrol zincirle."
+  },
+  {
+   "baslik": "Eşya üretimi",
+   "aciklama": "Üsse dönmeden eşya tamamlayabildiğin için koridorda daha uzun kalırsın."
+  },
+  {
+   "baslik": "Usta işi eşyalar",
+   "aciklama": "Belirli seviyeye ulaşınca müttefiklerin eşyalarını da güçlendirebilirsin; takımın için büyük değer."
+  }
+ ],
+ "hatalar": [
+  "E'yi duvarsız ve sütunsuz yerde kullanıp havaya kaldıramamak.",
+  "R'yi yönlendirmeyi unutup sadece yavaşlatmak.",
+  "Kırılgan etkisini takım kontrolüyle birleştirmemek."
+ ],
+ "guc": [
+  "Seviye 3: Q-E kombosu.",
+  "Seviye 6: R ile takım savaşı başlatma.",
+  "Usta işi eşyalarla takım güçlendirme."
+ ]
+}

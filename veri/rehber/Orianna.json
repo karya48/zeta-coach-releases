@@ -1,0 +1,71 @@
+{
+ "id": "Orianna",
+ "yama": "26.24",
+ "kit": "c1d74add6a9e715c",
+ "kimlik": "Topunu yöneterek yeteneklerini topun bulunduğu yerden kullanan, R şok dalgasıyla takım savaşını kazanan saat işi bir büyücü.",
+ "plan": [
+  "Pasif: Saldırıların ek büyü hasarı verir ve aynı hedefe saldırdıkça artar.",
+  "Q topu bir noktaya gönderir; yol boyunca ve varışta hasar verir.",
+  "W top etrafında bir elektrik darbesi yayar; hasar verir, bırakılan alan rakipleri yavaşlatır ve müttefiklere hız verir.",
+  "E topu bir müttefiğe bağlar ve kalkan verir; top bağlı olduğu müttefiğe zırh ve büyü direnci de verir. Topun geçtiği rakipler hasar alır.",
+  "R top etrafında bir şok dalgası yayar; yakındaki rakiplere hasar verip onları topun yönüne savurur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dürtme",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Topu rakibin üstüne gönder ve W ile patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Müttefik girişi",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Topu rakip takıma dalan müttefiğine (dalıcı tank veya dövüşçü) E ile bağla; o içeri girince R ile kalabalığı savur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçralı R",
+   "tuslar": [
+    "E",
+    "F",
+    "R"
+   ],
+   "aciklama": "Topu E ile kendine bağla, Sıçra ile kalabalığın ortasına geç ve hemen R'ye bas: top seninle geldiği için şok dalgası oradan çıkar.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Top konumu",
+   "aciklama": "Orianna'nın tüm yetenekleri topun konumundan çıkar; topu her zaman tehditkâr bir yerde tut."
+  },
+  {
+   "baslik": "E ile kalkan",
+   "aciklama": "E hem kalkan hem dirençler verir; dalış alan müttefiklere veya kendine kullan."
+  },
+  {
+   "baslik": "R topun yönüne",
+   "aciklama": "R rakipleri topun yönüne savurur; topu rakip kalabalığın ortasına getirince kullan."
+  },
+  {
+   "baslik": "Pasif yığma",
+   "aciklama": "Aynı hedefe art arda saldırmak pasif hasarı artırır; koridorda takasta saldırıları ihmal etme."
+  }
+ ],
+ "hatalar": [
+  "Topu uzakta unutup savunmasız kalmak.",
+  "R'yi az rakibe değecekken harcamak.",
+  "E'yi dalış yapmayan müttefiğe bağlamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile takım savaşı kontrolü.",
+  "İlk büyü gücü eşyası sonrası dürtme.",
+  "Geç oyun: en güvenilir takım savaşı büyücülerinden."
+ ]
+}

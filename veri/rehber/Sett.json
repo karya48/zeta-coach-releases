@@ -1,0 +1,84 @@
+{
+ "id": "Sett",
+ "yama": "26.24",
+ "kit": "29f510bdc43b168f",
+ "kimlik": "Aldığı hasarı biriktirip W ile gerçek hasarlı yumruğa çeviren, iki yanındaki rakipleri birbirine çarptıran, R ile rakibi taşıyan patron.",
+ "plan": [
+  "Pasif: Saldırıların sol ve sağ yumruk arasında değişir; sağ yumruk biraz daha güçlü ve hızlıdır. Eksik canına göre can yenilemen artar.",
+  "Q rakip şampiyonlara doğru hız verir; sonraki iki saldırın azami cana göre ek hasar verir.",
+  "W pasif olarak aldığın hasarın bir kısmını Azim olarak biriktirir (kısa sürede azalır). Aktif olarak Azim'i kalkana çevirir ve büyük bir yumruk atarsın: merkezdeki rakipler Azim'e göre artan gerçek hasar alır, kenardakiler fiziksel hasar alır.",
+  "E iki yanındaki rakipleri birbirine çarptırır, hasar verip yavaşlatır; her iki tarafta da en az bir rakip varsa hepsini sersemletir.",
+  "R bir rakip şampiyonu yakalayıp bastırarak ileri taşır ve yere çakar; indiğin yerin etrafına, yakalanan rakibin bonus canına göre artan hasar verirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q ile hızlanıp iki güçlü saldırı yap, E ile yavaşlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Azim yumruğu",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Hasar alıp Azim biriktirdikten sonra E ile rakibi yerinde tut ve W'nin merkeziyle gerçek hasar vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tank fırlatma",
+   "tuslar": [
+    "R",
+    "W"
+   ],
+   "aciklama": "R ile rakip tankı yakala ve rakip kalabalığın içine çak (hasar tankın bonus canına göre); ardından W ile bitir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "W merkezi",
+   "aciklama": "W'nin gerçek hasarı yalnızca merkezde; E ile rakibi sabitleyip merkezi denk getir."
+  },
+  {
+   "baslik": "Azim süresi",
+   "aciklama": "Azim kısa sürede azalır; büyük hasar aldıktan hemen sonra W kullan."
+  },
+  {
+   "baslik": "Çift taraflı E",
+   "aciklama": "E'nin sersemletmesi için iki tarafta da rakip (minyon da olur) olmalı; rakibi minyonlarla aranda tutarak kullan."
+  },
+  {
+   "baslik": "R hedefi",
+   "aciklama": "R'nin hasarı yakalanan rakibin bonus canına göre artar; tank yakalayıp kalabalığa çakmak en büyük hasarı verir."
+  }
+ ],
+ "hatalar": [
+  "W'yi Azim birikmeden kullanmak.",
+  "E'yi tek tarafta rakip varken sersemletme bekleyerek kullanmak.",
+  "R ile rakibi kendi takımından uzak ve kendini tehlikeye atacak yere taşımak."
+ ],
+ "guc": [
+  "Seviye 2-3: koridorda güçlü takaslar.",
+  "Seviye 6: R ile takım savaşı.",
+  "Tank ve dövüşçü eşyalarıyla dayanıklı ön hat."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Knuckle Down"
+  }
+ ]
+}

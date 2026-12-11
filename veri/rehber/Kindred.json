@@ -1,0 +1,87 @@
+{
+ "id": "Kindred",
+ "yama": "26.24",
+ "kit": "a327f69e27c612a6",
+ "kimlik": "Av işaretleri topladıkça güçlenen, R ile kimsenin ölemediği bir alan yaratan Kuzu ve Kurt ikilisi.",
+ "plan": [
+  "Pasif: Hedefleri avlamak için işaretleyebilirsin. Bir avı tamamlamak temel yeteneklerini kalıcı olarak güçlendirir; her 4 avda saldırı menzilin de artar.",
+  "Q zıplayıp en fazla 3 rakibe ok atar ve saldırı hızı kazanırsın; Kurt'un bölgesi (W) içindeyken bekleme süresi çok kısalır.",
+  "W pasif olarak hareket ve saldırıyla yük biriktirir; 100 yükte sonraki saldırın eksik cana göre iyileştirir. Aktif W bir bölge açar, Kurt son saldırdığın rakibi ısırır.",
+  "E rakibi yavaşlatır; belirli süre içinde ona üçüncü saldırın Kurt'un atılmasını tetikler ve eksik cana göre ek hasar verir.",
+  "R bir alanı kutsar: süre boyunca alandaki hiçbir birim (dost, düşman, tarafsız) ölemez. Bitince içerideki herkes iyileşir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "E ile yavaşlat, Q ile zıplayıp saldırılarla üçüncü vuruşu tamamla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kurt bölgesi",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W bölgesini aç, içinde Q'yu çok sık kullanarak saldırı hızınla dövüş.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Ölümü erteleme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Takımın ölmek üzereyken R ile kimsenin ölemeyeceği alanı kur; rakiplerin de ölmediğini unutma.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Av rotası",
+   "aciklama": "Av işaretli kamp ve şampiyonları almak Kindred'in ölçeklenmesidir; haritayı işaretlere göre planla."
+  },
+  {
+   "baslik": "R iki taraflı",
+   "aciklama": "R rakipleri de korur; rakibi öldürmek üzereysen R kullanma."
+  },
+  {
+   "baslik": "Q ile duvar",
+   "aciklama": "Q zıplaması kısa duvarları aşabilir; kaçış için kullan."
+  },
+  {
+   "baslik": "W bölgesi",
+   "aciklama": "Q'nun kısa bekleme süresinden yararlanmak için savaşı W bölgesinin içinde tut."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakibi de kurtaracak şekilde kullanmak.",
+  "Av işaretlerini ihmal edip ölçeklenmemek.",
+  "W bölgesinin dışında savaşmak."
+ ],
+ "guc": [
+  "İlk avlar: yeteneklerin güçlenmesi.",
+  "4 avda bir menzil artışı.",
+  "Geç oyun: uzun menzilli taşıyıcı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Dance of Arrows"
+  }
+ ]
+}

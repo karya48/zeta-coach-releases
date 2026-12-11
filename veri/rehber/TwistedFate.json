@@ -1,0 +1,87 @@
+{
+ "id": "TwistedFate",
+ "yama": "26.24",
+ "kit": "a64ee103e010c423",
+ "kimlik": "Altın kartıyla sersemleten, R ile tüm rakipleri görüp haritada ışınlanan kart ustası.",
+ "plan": [
+  "Pasif: Bir birim öldürünce 1 ile 6 arasında bonus altın kazanırsın.",
+  "Q üç kart atar; her biri hasar verir.",
+  "W kart karıştırmaya başlar; yeniden kullanarak üç karttan birini seçersin: Mavi kart hasar verip mana yeniler, Kırmızı kart etrafa hasar verip yavaşlatır, Altın kart hasar verip sersemletir.",
+  "E pasif olarak saldırı hızı verir ve her dördüncü saldırın ek hasar verir.",
+  "R tüm rakip şampiyonları kısa süre görür; yeniden kullanınca uzak bir noktaya ışınlanırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Altın kart kombosu",
+   "tuslar": [
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Altın kartı seçip rakibi sersemlet, sersemlemişken Q'yu at.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Işınlanma gank'i",
+   "tuslar": [
+    "W",
+    "R",
+    "R",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Kart karıştırmayı başlat, R ile hedef koridora ışınlan, inince altın kartla sersemlet.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Dalga temizliği",
+   "tuslar": [
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Kırmızı kartla dalgayı yavaşlatıp temizle, Q ile tamamla; manan azsa mavi kart seç.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kart seçme zamanı",
+   "aciklama": "W karıştırmaya başladıktan sonra istediğin karta gelince yeniden bas; altın kartı yakalamak pratik ister."
+  },
+  {
+   "baslik": "R ile görüş",
+   "aciklama": "R tüm rakipleri gösterdiği için takımına bilgi sağlar; ışınlanmasan bile görüş için kullanılabilir."
+  },
+  {
+   "baslik": "Dolaşma",
+   "aciklama": "TF'nin gücü R ile haritada gank yapmaktır; dalgayı itip R hazırken yan koridorları kolla."
+  },
+  {
+   "baslik": "Mavi kart",
+   "aciklama": "Mana sorununda mavi kartı dalgaya vurarak mana yenile."
+  }
+ ],
+ "hatalar": [
+  "Altın kart yerine yanlış kart seçmek.",
+  "R'yi takım arkadaşı hazır değilken kullanmak.",
+  "Dalgayı itmeden dolaşıp koridorda deneyim kaybetmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile harita gank'leri.",
+  "İlk eşya sonrası dalga temizliği ve dolaşma.",
+  "Orta oyun: altın kartla yakalamalar."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kart karıştırmayı başlatmak ve kart seçmek de sıfırlar. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Pick a Card"
+  }
+ ]
+}

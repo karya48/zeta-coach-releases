@@ -1,0 +1,84 @@
+{
+ "id": "Sivir",
+ "yama": "26.24",
+ "kit": "b259c14eb9e2e03b",
+ "kimlik": "Yetenek kalkanıyla bir yeteneği engelleyen, sekme saldırılarıyla dalga temizleyen, R ile takımını hızlandıran nişancı.",
+ "plan": [
+  "Pasif: Bir rakip şampiyona saldırınca kısa süreli hız kazanırsın.",
+  "Q bumerang gibi giden ve dönen bir kılıç atar; geçtiği tüm rakiplere hasar verir (şampiyon olmayanlara değdikçe sonraki hasar azalır).",
+  "W birkaç saniye saldırı hızı verir ve saldırıların etraftaki rakiplere seker; sekmeler, ana saldırı kritikse kritik vurur.",
+  "E bir sonraki rakip yeteneğini engelleyen bir büyü kalkanı oluşturur; engellerse can kazanırsın ve pasif hızın tetiklenir.",
+  "R yakındaki müttefiklere hız verir; R sırasında şampiyonlara saldırmak temel yeteneklerinin bekleme süresini kısaltır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dalga temizliği",
+   "tuslar": [
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "W ile sekme saldırılarını aç ve Q ile dalgayı tamamla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q'yu rakibe gidişte ve dönüşte değecek şekilde at; saldırıyla pasif hızını al.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım hücumu",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "R ile takımını hızlandırıp savaşa gir, W ve Q ile alan hasarı ver.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E zamanlaması",
+   "aciklama": "E kısa sürer; rakibin en tehlikeli yeteneğinin (kanca, sersemletme, büyük hasar) geldiği anda kullan."
+  },
+  {
+   "baslik": "Q dönüşü",
+   "aciklama": "Q'nun dönüş yolunda da hasar verdiğini unutma; dönüşte rakibin içinden geçecek şekilde konumlan."
+  },
+  {
+   "baslik": "R ile kovala veya kaç",
+   "aciklama": "R sadece saldırı için değil, takımınla kötü bir savaştan kaçmak için de kullanılır."
+  },
+  {
+   "baslik": "Kuşatma",
+   "aciklama": "W'nin sekmeleri dalgayı çok hızlı temizlediği için kuşatma ve koridor itmede güçlüdür."
+  }
+ ],
+ "hatalar": [
+  "E'yi rastgele açıp önemli yeteneğe karşı savunmasız kalmak.",
+  "Q'yu yalnızca gidiş yolunu düşünerek atmak.",
+  "R'yi takım hazır değilken kullanmak."
+ ],
+ "guc": [
+  "İlk eşya ile güçlü dalga temizliği.",
+  "Seviye 6: R ile takım hareketi.",
+  "Geç oyun: güvenli alan hasarı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Ricochet"
+  }
+ ]
+}

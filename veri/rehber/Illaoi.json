@@ -1,0 +1,87 @@
+{
+ "id": "Illaoi",
+ "yama": "26.24",
+ "kit": "74f1910ea2245dbc",
+ "kimlik": "Duvarlardan dokunaçlar çıkaran, ruhunu çektiği rakibi cezalandıran bir rahibe.",
+ "plan": [
+  "Pasif: Illaoi ve yarattığı ruhlar yakındaki geçilemez arazide dokunaç çıkarır. Dokunaçlar ruhlara, işaretli rakiplere ve W hedefine vurur; şampiyona vurursa Illaoi'yi iyileştirir.",
+  "Q pasif olarak dokunaç hasarını artırır; aktif olarak önüne bir dokunaç vurdurur.",
+  "W sonraki saldırında hedefe sıçrarsın ve azami cana göre ek hasar verirsin; yakındaki dokunaçlar da hedefe vurur.",
+  "E bir şampiyonun ruhunu çeker: ruha verilen hasarın bir kısmı sahibine yansır. Ruh ölürse veya sahip menzilden çıkarsa sahip işaretlenir ve yavaşlar.",
+  "R etrafa hasar verip vurduğun her şampiyon için bir dokunaç çıkarır; süre boyunca dokunaçlar hedeflenemez ve daha hızlı vurur, W'nin bekleme süresi çok kısalır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Ruh cezası",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile ruhu çek, ruha saldırı ve Q ile vur; ruha verilen hasar sahibine yansır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvar dibi dövüş",
+   "tuslar": [
+    "E",
+    "W",
+    "R"
+   ],
+   "aciklama": "Rakibi duvarlara yakın dövüşe çek; ne kadar çok dokunaç varsa o kadar çok hasar ve iyileşme.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "W",
+    "W",
+    "W"
+   ],
+   "aciklama": "R'yi çok şampiyona değecek şekilde kullan, sonra kısalan W ile sürekli dokunaçları tetikle.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Duvarları kullan",
+   "aciklama": "Dokunaçlar geçilemez araziye çıkar; açık alanda Illaoi zayıftır, duvar kenarında güçlüdür."
+  },
+  {
+   "baslik": "Ruh kaçışı",
+   "aciklama": "E ile ruhu çekilen rakip menzilden kaçarsa işaretlenir ve yavaşlar; işaretliyken dokunaçlar ona otomatik vurur."
+  },
+  {
+   "baslik": "E minyonlara takılır",
+   "aciklama": "E ilk değdiği şampiyona gider; minyonlar arkasındaki rakibe atma."
+  },
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'yi tek rakipte değil, birden fazla şampiyona değecek anda kullan."
+  }
+ ],
+ "hatalar": [
+  "Açık alanda dövüşüp dokunaçsız kalmak.",
+  "E'yi minyonlara takılacak şekilde atmak.",
+  "R'yi tek kişi için harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile dövüş gücü.",
+  "İlk eşya sonrası yan koridor.",
+  "Takım savaşında çoklu dokunaç."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Harsh Lesson"
+  }
+ ]
+}

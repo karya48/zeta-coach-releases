@@ -1,0 +1,74 @@
+{
+ "id": "Sylas",
+ "yama": "26.24",
+ "kit": "91b133915af92af5",
+ "kimlik": "Zincirleriyle atılan, rakip şampiyonların R'sini çalıp kullanan, büyücü-dövüşçü bir devrimci.",
+ "plan": [
+  "Pasif: Her yetenek kullanımından sonra bir yük kazanırsın; temel saldırın yükü harcayıp zincirlerini savurarak etrafa ek büyü hasarı verir. Yük varken saldırı hızı kazanırsın.",
+  "Q zincirleri çaprazlama savurur; hasar verip yavaşlatır, zincirlerin kesiştiği nokta patlayıp ek hasar verir.",
+  "W bir rakibe atılıp hasar verir; şampiyonlara karşı eksik canına göre artan miktarda iyileşirsin.",
+  "E önce kısa bir atılma yapar; yeniden kullanınca zincir atıp ilk değdiğin rakibe kendini çeker, hasar verip havaya kaldırırsın.",
+  "R bir rakip şampiyonun R'sini çalıp kendi istatistiklerinle bir kopyasını kullanmanı sağlar; aynı rakipten tekrar çalmak için bekleme süresi vardır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "E",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E ile yaklaş ve zincirle kendini çek, pasifli saldırı, Q ve tekrar pasifli saldırı yap.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "İyileşmeli bitirme",
+   "tuslar": [
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Q ve saldırıyla hasar ver, rakip ve sen az canlıyken W ile atılıp iyileş.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Çalınan R",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "Takım savaşını değiştirecek bir R'yi (toplu kontrol veya büyük hasar) çal ve doğru anda kullan.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Pasifi kullan",
+   "aciklama": "Her yetenekten sonra bir saldırı yapmak pasif hasarını alır; yetenekleri art arda harcama."
+  },
+  {
+   "baslik": "W eksik can",
+   "aciklama": "W'nin iyileşmesi eksik canınla artar; az canlıyken kullanmak en çok iyileşmeyi verir."
+  },
+  {
+   "baslik": "Hangi R",
+   "aciklama": "Her rakibin R'si eşit değerde değil; takım savaşında en etkili olacak R'yi çalmak için hedef seç."
+  },
+  {
+   "baslik": "Q kesişimi",
+   "aciklama": "Q'nun kesişim noktası daha çok hasar verir; rakibi kesişim noktasına denk getir."
+  }
+ ],
+ "hatalar": [
+  "Pasif yüklerini saldırmadan boşa harcamak.",
+  "W'yi tam canla kullanıp iyileşmeyi kaçırmak.",
+  "Zayıf bir R çalıp güçlü olanı kaçırmak."
+ ],
+ "guc": [
+  "Seviye 6: R çalma ile güç sıçraması.",
+  "İlk büyü gücü eşyası sonrası takas.",
+  "Takım savaşında çalınan R ile sürpriz."
+ ]
+}

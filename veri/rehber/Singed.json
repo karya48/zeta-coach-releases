@@ -1,0 +1,68 @@
+{
+ "id": "Singed",
+ "yama": "26.24",
+ "kit": "530aed06af37e50c",
+ "kimlik": "Zehirli iz bırakarak koşan, rakipleri omzunun üstünden fırlatan, kovalandıkça rakibini zehirleyen deli kimyager.",
+ "plan": [
+  "Pasif: Yakındaki şampiyonların yanından geçerken kısa süreli hız kazanırsın.",
+  "Q (aç-kapa) arkanda saniyede hasar veren zehirli bir iz bırakır.",
+  "W yapışkan bir sıvı fırlatır; alandaki rakipler yere bağlanır (atılma kullanamaz) ve yavaşlar.",
+  "E bir rakibi omzunun üzerinden fırlatır; azami cana göre hasar verir. W alanının içine fırlatırsan köke bağlanır.",
+  "R güçlü bir iksir içip birkaç saniye yetenek gücü, zırh, büyü direnci, hız ve yenilenme kazanırsın; Q izi iyileşmeyi azaltır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Fırlat ve yapıştır",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Önce W'yi kendi arkana at, sonra rakibi E ile W'nin içine fırlat: köke bağlanır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Zehirli kovalamaca",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q açıkken rakiplerin önünden koşarak onları peşinden getir; zehir izi seni kovalayanlara hasar verir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kule altına fırlatma",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Rakibi E ile kendi kulenin menziline fırlatmak kulenin ona saldırmasını sağlar.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Proxy farm",
+   "aciklama": "Singed rakip minyon dalgasının arkasında zehir izi bırakarak farm yapabilir; riskli ama rakibi koridordan uzaklaştırır."
+  },
+  {
+   "baslik": "W önce",
+   "aciklama": "E-W sırası değil W-E sırası köke bağlar; rakibi yapışkanın içine fırlat."
+  },
+  {
+   "baslik": "Kovalanmak bir silah",
+   "aciklama": "Rakipler seni kovaladıkça zehre basar; ölümcül olmayan mesafede kaçmak Singed'in oyunudur."
+  },
+  {
+   "baslik": "Q mana",
+   "aciklama": "Q açık kaldıkça mana harcar; gerekmediğinde kapat."
+  }
+ ],
+ "hatalar": [
+  "E'yi W'den önce kullanıp kökü kaçırmak.",
+  "Q'yu açık unutup manasız kalmak.",
+  "Rakibi kendi takımının içine fırlatmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile dayanıklılık.",
+  "Orta oyun: proxy farm ile rakibi bölme.",
+  "Takım savaşında rakipleri peşinden koşturma."
+ ]
+}

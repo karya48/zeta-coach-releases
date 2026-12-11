@@ -1,0 +1,72 @@
+{
+ "id": "Viktor",
+ "yama": "26.24",
+ "kit": "7bfecc1f25132ca1",
+ "kimlik": "Hex parçası topladıkça yeteneklerini yükselten, ışınla dalgaları temizleyen, yerçekimi alanıyla sersemleten makine büyücü.",
+ "plan": [
+  "Pasif: Öldürmelerle Hex Parçası toplarsın; her 100 parçada bir yeteneğini kalıcı olarak yükseltirsin. Temel yeteneklerin hepsi yükseldikten sonra 100 parçayla R'yi de yükseltirsin.",
+  "Q bir rakibe hasar verir ve kalkan kazanırsın; kısa süre içinde sonraki saldırın ek hasar verir. Yükseltilmiş Q daha büyük kalkan ve hız verir.",
+  "W bir yerçekimi alanı kurar; içindekiler yavaşlar, belirli süre kalanlar sersemler. Yükseltilmiş W pasifi yeteneklerine yavaşlatma ekler.",
+  "E seçtiğin yönde bir ışın atar; yükseltilmiş E'nin ardından bir artçı patlama gelir.",
+  "R bir alanda Hexfırtınası yaratır; hasar verir ve yakın zamanda hasar verdiği şampiyonları otomatik takip eder, yeniden kullanarak elle yönlendirebilirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dalga temizliği",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "E ışınını minyon dalgasının boyunca at; yükseltilmiş E ile dalgayı çok hızlı temizler.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q ile kalkan al ve güçlendirilmiş saldırını vur, E ile ışını rakibe değdir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sersemletme kombosu",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "W'yi rakibin altına kur (kalırsa sersemler), E ve Q ile hasar ver, R fırtınasıyla devam et.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yükseltme sırası",
+   "aciklama": "Pasif yükseltmelerini durumuna göre seç: dalga temizliği için E, dayanıklılık ve hız için Q, kontrol için W."
+  },
+  {
+   "baslik": "W savunması",
+   "aciklama": "W'yi üstüne gelen rakiplerin önüne kurarak dalışları caydır."
+  },
+  {
+   "baslik": "R yönlendirme",
+   "aciklama": "R fırtınası hasar verdiği şampiyonları takip eder ama yeniden kullanarak istediğin hedefe yönlendirebilirsin."
+  },
+  {
+   "baslik": "E açısı",
+   "aciklama": "E'yi başlangıç noktasını seçip yönünü belirleyerek atarsın; yan açıdan atmak birden çok rakibe değdirir."
+  }
+ ],
+ "hatalar": [
+  "Hex parçalarıyla yükseltme seçimini ihmal etmek.",
+  "W'yi rakiplerin kolayca çıkabileceği yere kurmak.",
+  "R'yi yönlendirmeyi unutmak."
+ ],
+ "guc": [
+  "İlk yükseltme (genelde E).",
+  "Seviye 6: R ile alan hasarı.",
+  "Geç oyun: tüm yükseltmelerle güçlü büyücü."
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "Kassadin",
+ "yama": "26.24",
+ "kit": "bb36fed122b7e6bf",
+ "kimlik": "Erken oyunda zorlanan ama R ile sınırsız ışınlanan, büyücülere karşı dayanıklı bir Boşluk suikastçısı.",
+ "plan": [
+  "Pasif: Daha az büyü hasarı alırsın ve birimlerin içinden geçersin.",
+  "Q kanal yeteneklerini keser, hasar verir ve sana kısa süreli büyü kalkanı verir.",
+  "W pasif olarak saldırılarına ek büyü hasarı ekler; aktif olarak sonraki saldırın daha çok hasar verir ve eksik mananın bir kısmını yeniler.",
+  "E etrafındaki herhangi bir yetenek kullanıldıkça bekleme süresi kısalır; aktif olarak hasar verip yavaşlatır.",
+  "R yakına ışınlanıp hasar verir; kısa süre içinde art arda kullanırsan mana maliyeti ve hasar artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Koridor hayatta kalma",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Erken oyunda Q ile hasar ver ve kalkan al, W'li saldırıyla mana yenile.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "R girişi",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "R ile içeri ışınlan, E ile yavaşlat, Q ve W'li saldırıyla patlat.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Yığılmış R",
+   "tuslar": [
+    "R",
+    "R",
+    "R"
+   ],
+   "aciklama": "R'yi art arda kullandıkça hasarı artar; takip veya kaçış için zincirle ama mana maliyetini izle.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q kanal keser",
+   "aciklama": "Q, rakibin kanallı yeteneklerini (örneğin uzun kanallı R'ler) keser."
+  },
+  {
+   "baslik": "Mana yönetimi",
+   "aciklama": "Art arda R kullanmak mana maliyetini katlar; W'li saldırılarla mana yenile."
+  },
+  {
+   "baslik": "Erken oyunda sabır",
+   "aciklama": "Kassadin'in erken oyunu zayıftır; seviye 6'ya ve ilk eşyaya kadar güvenle farm yap."
+  },
+  {
+   "baslik": "Büyücülere karşı",
+   "aciklama": "Pasifin büyü hasarını azalttığı için büyücülere karşı koridorda daha rahatsın."
+  }
+ ],
+ "hatalar": [
+  "Erken oyunda agresif takaslara girmek.",
+  "R'yi art arda kullanıp manasız kalmak.",
+  "Q'yu kanal kesmek için saklamamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile hareketlilik.",
+  "İlk büyük büyü gücü eşyası.",
+  "Geç oyun: en tehlikeli suikastçılardan biri."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Nether Blade"
+  }
+ ]
+}

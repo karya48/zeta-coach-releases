@@ -1,0 +1,76 @@
+{
+ "id": "Yone",
+ "yama": "26.24",
+ "kit": "b7ddef17ed0ed57f",
+ "kimlik": "Ruh formunda dolaşıp bedenine geri dönerken hasarını tekrarlayan, R ile bir hat boyunca rakipleri kendine çeken unutulmuş kardeş.",
+ "plan": [
+  "Pasif: Her ikinci saldırın büyü hasarı verir; kritik şansın artırılmıştır.",
+  "Q ileri saplar; isabet ederse yük kazanırsın. 2 yükte rüzgar dalgasıyla ileri atılıp havaya kaldırırsın.",
+  "W ileri savurur; azami cana göre fiziksel ve büyü hasarı verir. İsabet ederse kalkan kazanırsın; vurduğun her şampiyonla kalkan büyür.",
+  "E ruh formuna girersin: bedenin yerinde kalır, artan hız kazanırsın. Ruh formu bitince bedenine döner ve şampiyonlara verdiğin hasarın bir kısmını tekrarlarsın. Erken bitirmek için yeniden kullanılabilir.",
+  "R bir hat boyunca tüm rakiplere vurur, son vurduğun şampiyonun arkasına ışınlanır ve vurduklarını sana doğru havaya kaldırırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Q ile sapla, saldırı ve W ile hasar verip kalkan al.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ruh dalışı",
+   "tuslar": [
+    "E",
+    "Q",
+    "Q",
+    "AA",
+    "W",
+    "E"
+   ],
+   "aciklama": "E ile ruh formuna gir, Q'ların ikincisiyle havaya kaldır, hasarı ver ve bedenine dön; hasar tekrarlanır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "R hattı",
+   "tuslar": [
+    "E",
+    "R",
+    "Q"
+   ],
+   "aciklama": "Ruh formunda R ile rakipleri hattan topla ve kendine çek, Q ile devam et; sonra bedenine dönerek güvenli çık.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E güvenli dönüş",
+   "aciklama": "E bitince bedenine döndüğün için ruh formunda risk alabilirsin; ama bedeninin olduğu yer güvenli olmalı."
+  },
+  {
+   "baslik": "Tekrar hasarı",
+   "aciklama": "E sırasında verdiğin hasar dönüşte tekrar eder; E içinde mümkün olduğunca çok hasar ver."
+  },
+  {
+   "baslik": "R açısı",
+   "aciklama": "R son vurduğu şampiyonun arkasına ışınlar; birden fazla rakibi aynı hatta yakala."
+  },
+  {
+   "baslik": "W kalkanı",
+   "aciklama": "W kalabalığa vurursa büyük kalkan verir; takım savaşında birden çok şampiyona değdir."
+  }
+ ],
+ "hatalar": [
+  "Bedenini tehlikeli bir yerde bırakıp E kullanmak.",
+  "R'yi tek rakibe ve kaçış yolu olmadan kullanmak.",
+  "Q yüklerini kaybedip havaya kaldırmayı kaçırmak."
+ ],
+ "guc": [
+  "İki kritik eşya sonrası güç sıçraması.",
+  "Seviye 6: R ile takım savaşı.",
+  "Ruh formu ile güvenli dalışlar."
+ ]
+}

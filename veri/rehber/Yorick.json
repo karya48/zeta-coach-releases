@@ -1,0 +1,86 @@
+{
+ "id": "Yorick",
+ "yama": "26.24",
+ "kit": "051d03efb5e41f17",
+ "kimlik": "Mezarlardan sis yürüyücüleri çıkaran, Sis Bakiresi'ni çağırıp yan koridorda kuleleri yıkan çobanların sonuncusu.",
+ "plan": [
+  "Pasif: Sis Yürüyücüleri çağırabilirsin; bunlar yakındaki rakiplere saldırır.",
+  "Q sonraki saldırına ek hasar verir ve eksik canına göre iyileştirir. Saldırı bir şampiyona/büyük canavara değerse veya hedefi öldürürse mezar bırakır. Yakında 3 veya daha fazla mezar varken yeniden kullanınca hepsinden Sis Yürüyücüsü çıkar.",
+  "W rakiplerin yolunu kesen (müttefiklerin geçebildiği) bir ruh duvarı çağırır; duvarın canı vardır.",
+  "E bir kara sis küresi fırlatır: azami cana göre hasar verip yavaşlatır, şampiyon ve canavarları işaretler. İşaretli rakipler yakındaki mezarları uyandırır ve zırhları düşer; sen ve birimlerin işarete doğru hızlanırsınız.",
+  "R Sis Bakiresi'ni ve yürüyücüler çağırırsın; Bakire saldırdığı şampiyonları işaretler, sen onun hedefine vurursan azami cana göre ek hasar verirsin. Bir süre sonra Bakire'yi en yakın koridora gönderebilirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Mezar ordusu",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Minyonlara son vuruşu Q ile yapıp mezar biriktir, 3 mezarda yeniden Q ile yürüyücüleri çıkar.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kafes",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "W duvarıyla rakibi kafesle, E ile işaretle (yürüyücüler hızlanıp saldırır), Q ile vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Bakire baskısı",
+   "tuslar": [
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R ile Bakire'yi çağır, E ile hedefi işaretle; Bakire ve yürüyücülerle birlikte kule kuşat veya düello yap.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Bölünmüş ilerletme",
+   "aciklama": "Yorick'in gücü yan koridorda Bakire ve yürüyücülerle kule yıkmaktır; Bakire'yi koridora gönderip kendin başka yerde olabilirsin."
+  },
+  {
+   "baslik": "W ile kafes",
+   "aciklama": "W duvarı rakibi yürüyücülerinle aranda hapseder; kaçan rakiplere karşı kullan."
+  },
+  {
+   "baslik": "E zırh düşürür",
+   "aciklama": "E ile işaretli rakibin zırhı düşer; yürüyücülerin ve senin hasarın artar."
+  },
+  {
+   "baslik": "Mezar yönetimi",
+   "aciklama": "Mezarlar sınırlı süre durur; takastan önce mezar biriktirip yürüyücülerle birlikte gir."
+  }
+ ],
+ "hatalar": [
+  "Mezar biriktirmeden takasa girmek.",
+  "Bakire'yi yanında tutup kule baskısını kaçırmak.",
+  "W'yi müttefiklerinin yolunu keseceğini sanıp kullanmamak (müttefikler geçebilir)."
+ ],
+ "guc": [
+  "Seviye 6: Bakire ile yan koridor baskısı.",
+  "İlk eşya sonrası kule kuşatması.",
+  "Orta oyun: bölünmüş ilerletme."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Last Rites"
+  }
+ ]
+}

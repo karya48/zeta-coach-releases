@@ -1,0 +1,74 @@
+{
+ "id": "Evelynn",
+ "yama": "26.24",
+ "kit": "f613ff1215a265f1",
+ "kimlik": "Görünmezlikle yaklaşan, Allure ile büyüleyip rakibi saniyeler içinde eriten bir şeytan suikastçı.",
+ "plan": [
+  "Pasif: Savaş dışındayken Şeytan Gölgesi'ne girersin; canın düşükken seni iyileştirir ve 6. seviyeden sonra kamuflaj verir.",
+  "W bir şampiyonu veya canavarı işaretler. İşaret en az 2,5 saniye kaldıktan sonra vurursan şampiyon büyülenir ve büyü direnci düşer.",
+  "E normalde vurup hız verir; Şeytan Gölgesi'ne girmek E'yi yeniler ve güçlendirir: güçlü E seni hedefe atar ve yol boyunca herkese hasar verir.",
+  "Q ilk değdiği rakibi vurur ve o rakibe sonraki saldırı/yeteneklerine ek hasar ekler; birkaç kez yeniden kullanılır.",
+  "R hasar verir, seni hedeflenemez yapar ve geriye ışınlar; canı %30'un altındaki rakiplere çok daha fazla hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Büyüleyici giriş",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "W'yi işaretle, 2,5 saniye bekle, güçlü E ile atıl (büyüleme tetiklenir) ve Q'larla eritmeye başla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Bitirici",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Rakibin canı %30'un altına düşünce R ile bitir ve aynı anda geriye ışınlanıp kaç.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Gölge yenilemesi",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Bir savaştan çıkıp yeniden Şeytan Gölgesi'ne girersen E yenilenir ve güçlenir; yeniden giriş için kullan.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Bekleme süresi",
+   "aciklama": "W işareti 2,5 saniyeden önce patlatılırsa sadece yavaşlatır; büyüleme için bekle."
+  },
+  {
+   "baslik": "Kamuflaj sınırı",
+   "aciklama": "Kamuflaj yakındaki rakiplere ve kontrol totemlerine karşı seni ortaya çıkarabilir; kontrol totemi olan bölgelerde dikkat et."
+  },
+  {
+   "baslik": "R kaçış da",
+   "aciklama": "R geriye ışınlanma sağladığı için hem bitirici hem kaçış aracıdır."
+  },
+  {
+   "baslik": "Q yeniden kullanımı",
+   "aciklama": "Q'nun yeniden kullanımı en yakın rakibin içinden diken fırlatır; birden fazla rakibe de değer."
+  }
+ ],
+ "hatalar": [
+  "W işaretini 2,5 saniye dolmadan patlatmak.",
+  "6. seviyeden önce riskli gank'lere girmek.",
+  "R'yi rakip %30 canın üstündeyken kullanmak."
+ ],
+ "guc": [
+  "Seviye 6: kamuflaj ile gerçek güç başlangıcı.",
+  "İlk büyü gücü eşyasıyla tek kombo öldürme.",
+  "Orta oyun: görünmez yakalamalar."
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "Xayah",
+ "yama": "26.24",
+ "kit": "2f245944724a9393",
+ "kimlik": "Yere bıraktığı tüyleri E ile geri çağırıp köke bağlayan, R ile hedeflenemez olup tüy yağdıran asi nişancı.",
+ "plan": [
+  "Pasif: Bir yetenek kullandıktan sonra sonraki saldırıların yolundaki tüm hedeflere değer ve yere tüy bırakır.",
+  "Q iki hançer atar; her biri yere tüy bırakır.",
+  "W birkaç saniye saldırı hızı verir ve saldırıların ikinci bir bıçak atar; ikinci bıçak şampiyona değerse hız kazanırsın. Rakan yakındaysa o da etkiden faydalanır.",
+  "E tüm tüyleri sana geri çağırır; geçtikleri rakiplere hasar verir. Bir rakibe yeterli sayıda tüy değerse köke bağlanır.",
+  "R havaya sıçrayıp kısa süre hedeflenemez ve hayalet olursun, ardından bir hançer yağmuru yağdırıp bir sıra tüy bırakırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Tüy kökü",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q ve pasifli saldırılarla rakibin arkasına tüy bırak, E ile geri çağırıp köke bağla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Savuşturma",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "Tehlikeli bir yetenek gelirken R ile hedeflenemez ol; inince bıraktığın tüyleri E ile çağırıp köke bağla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tam hasar",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "AA",
+    "R",
+    "E"
+   ],
+   "aciklama": "W ile saldırı hızını aç, Q ve saldırılarla tüy biriktir, R ile daha çok tüy bırak, E ile hepsini çağır.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Tüy açısı",
+   "aciklama": "Tüyler sana doğru döner; rakip tüylerle senin aranda kalırsa E'den daha çok tüy değer."
+  },
+  {
+   "baslik": "R savunmadır",
+   "aciklama": "R'nin hedeflenemezliği kancaları, infazları ve büyük hasarları boşa çıkarır; saldırıdan çok savunma için sakla."
+  },
+  {
+   "baslik": "Rakan uyumu",
+   "aciklama": "Rakan'la birlikteysen W ve geri çağırmada ek uyumlar vardır; ikiliyi birlikte oyna."
+  },
+  {
+   "baslik": "Tüy süresi",
+   "aciklama": "Tüyler sınırlı süre kalır; E'yi tüyler kaybolmadan kullan."
+  }
+ ],
+ "hatalar": [
+  "Tüyleri yanlış açıda bırakıp E ile köke bağlayamamak.",
+  "R'yi saldırı için harcayıp savuşturamamak.",
+  "Tüyler kaybolduktan sonra E kullanmak."
+ ],
+ "guc": [
+  "İlk eşya ile takas gücü.",
+  "Seviye 6: R ile savuşturma.",
+  "Takım savaşında çoklu kök."
+ ]
+}

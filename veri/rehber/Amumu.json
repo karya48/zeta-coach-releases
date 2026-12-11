@@ -1,0 +1,72 @@
+{
+ "id": "Amumu",
+ "yama": "26.24",
+ "kit": "79f5a050501526ae",
+ "kimlik": "Takım savaşını tek başına başlatabilen, R'si ile etrafındaki herkesi sersemleten bir tank ormancı.",
+ "plan": [
+  "Q'nun iki yükü vardır: biri giriş, biri takip ya da kaçış için.",
+  "Pasif: Temel saldırıların rakibe lanet koyar; lanetli rakipler aldıkları büyü hasarının bir kısmını ek gerçek hasar olarak alır. W açıkken laneti yenilersin.",
+  "W açık kaldıkça mana harcar; savaş bitince kapat.",
+  "E pasif olarak aldığın fiziksel hasarı azaltır ve her temel saldırıyla vurulduğunda bekleme süresi kısalır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "Q"
+   ],
+   "aciklama": "İlk Q ile yakala ve sersemlet, E ile hasar ver, ikinci Q ile kaçan rakibi tekrar tut.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "Q",
+    "R",
+    "E"
+   ],
+   "aciklama": "Q ile kalabalığa atıl, iner inmez R'ye bas; herkes sersemler, E ve W ile hasarı sürdür.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçra-R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Sıçra ile kalabalığın ortasına geçip hemen R'ye bas; rakiplerin tepki vermesine fırsat kalmaz.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q ilk birime takılır",
+   "aciklama": "Q ilk değdiği rakibe gider; minyon dalgasının arkasından atma."
+  },
+  {
+   "baslik": "Q'yu hep iki yükle sakla",
+   "aciklama": "Yükler birikirken gank'e gitmek, ikinci Q ile kesin takip sağlar."
+  },
+  {
+   "baslik": "E sık kullanılır",
+   "aciklama": "Rakipler seni saldırılarla hedefledikçe E çok sık hazır olur; ön hatta kalıp E'yi tekrar tekrar kullan."
+  },
+  {
+   "baslik": "R'yi sakla",
+   "aciklama": "R'yi tek rakip için harcamak yerine ejderha/Baron savaşlarına sakla."
+  }
+ ],
+ "hatalar": [
+  "R'yi tek rakip için harcamak.",
+  "İki Q'yu da girişte kullanıp takip edememek.",
+  "W'yi açık bırakıp manasız kalmak."
+ ],
+ "guc": [
+  "Seviye 3 gank: Q ve E ile güçlü.",
+  "Seviye 6: R ile objektif savaşları.",
+  "Tank eşyalarıyla takım savaşı başlatıcısı."
+ ]
+}

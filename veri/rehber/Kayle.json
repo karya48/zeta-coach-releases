@@ -1,0 +1,83 @@
+{
+ "id": "Kayle",
+ "yama": "26.24",
+ "kit": "7d1caf3440c5bc1b",
+ "kimlik": "Erken oyunda zayıf ama seviye atladıkça menzil, hız ve ateş dalgası kazanan, geç oyunda takım savaşını tek başına kazanan bir melek.",
+ "plan": [
+  "Pasif: Seviye atlayıp yetenek puanı harcadıkça saldırıların güçlenir: saldırı hızı, hareket hızı, saldırı menzili ve saldırılarına ateş dalgaları eklenir.",
+  "Q ilk değdiği rakipte durur, yavaşlatır; hedefin ve arkasındakilerin zırhını ve büyü direncini düşürür.",
+  "W kendini ve bir müttefiki iyileştirip hız verir.",
+  "E pasif olarak saldırılarına ek büyü hasarı ekler; aktif olarak sonraki saldırın menzilli olur ve eksik cana göre ek hasar verir. Belirli bir seviyede bu saldırı patlayıp etrafa da hasar verir.",
+  "R bir müttefiki kısa süre hasar almaz hale getirir, sonra etrafındaki rakiplere hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Güvenli son vuruş",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "Erken oyunda menzilli E saldırısıyla uzaktan son vuruş yap; rakiple takasa girme.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile yavaşlat ve dirençleri düşür, E'li saldırıyla vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kurtarma",
+   "tuslar": [
+    "R",
+    "W"
+   ],
+   "aciklama": "Odaklanan müttefiğine (veya kendine) R ver, W ile iyileştirip hızlandır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Sabır",
+   "aciklama": "Kayle'ın gücü seviyeyle gelir; erken oyunda riske girmeden farm yapıp deneyim topla."
+  },
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'yi müttefik ölmek üzereyken değil, ölümcül hasar gelmek üzereyken kullan; dokunulmazlık kısa sürer."
+  },
+  {
+   "baslik": "Q direnç düşürür",
+   "aciklama": "Q'nun direnç azaltması hedefin arkasındaki rakiplere de uygulanır; takım savaşında ön hattın arkasını hedefle."
+  },
+  {
+   "baslik": "Kendine R",
+   "aciklama": "R'yi kendine de kullanabilirsin; dalışa karşı kendi hayatını kurtarmak için sakla."
+  }
+ ],
+ "hatalar": [
+  "Erken oyunda güçlü koridor rakibine karşı takasa girmek.",
+  "R'yi erken kullanıp ölümcül hasara karşı açık kalmak.",
+  "Seviye farkını kapatmadan savaşa girmek."
+ ],
+ "guc": [
+  "Orta seviyeler: saldırıların menzilli hale gelmesi.",
+  "Yüksek seviyeler: ateş dalgalarıyla alan hasarı.",
+  "Geç oyun: takım savaşının en güçlülerinden."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Starfire Spellblade"
+  }
+ ]
+}

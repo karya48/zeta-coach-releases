@@ -1,0 +1,70 @@
+{
+ "id": "Aphelios",
+ "yama": "26.24",
+ "kit": "8adf0a4a8c43ad1e",
+ "kimlik": "Beş silahı sırayla değiştiren, her silah çiftinin farklı etkisi olan karmaşık bir nişancı. Ustalığı silah sırasını önceden bilip doğru çifte göre oynamaktır.",
+ "plan": [
+  "Aynı anda iki silahın vardır: ana ve yan silah. W ikisinin yerini değiştirir, Q ana silahının yeteneğidir.",
+  "Silahlar: Calibrum (yeşil tüfek, uzun menzil ve işaret), Severum (kırmızı tabanca-tırpan, can çalma), Gravitum (mor top, yavaşlatma ve kök), Infernum (mavi alev atıcı, alan hasarı), Crescendum (beyaz çakram, yakın mesafe hasarı).",
+  "Bir silahın mermisi bitince o silah sıranın sonuna gider ve sıradaki silah gelir. Sırayı ekranın altındaki göstergeden takip et.",
+  "R bir şampiyona çarpınca patlar, ardından vurulan her şampiyona ana silahınla saldırırsın; etkisi ana silaha göre değişir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Calibrum dürtmesi",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Yeşil silahın Q'su uzun menzilli bir atış yapar ve rakibi işaretler; işaretli rakibe uzaktan ek bir saldırı tetikleyebilirsin.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Gravitum kilidi",
+   "tuslar": [
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Mor silahla saldırdığın rakipler yavaşlar; Q ile yavaşlamış rakiplerin hepsini köke bağlarsın.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı R",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Alan hasarı (mavi) veya yakın hasar (beyaz) ana silahken R kullan; ardından silah değiştirip Q ile ikinci bir etki ekle.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Silahı önceden düşün",
+   "aciklama": "Bir sonraki silahını bilerek mermi harca; iyi bir çifte geçmek için mermiyi dalgada bitir."
+  },
+  {
+   "baslik": "Crescendum tareti",
+   "aciklama": "Beyaz silahın Q'su bir taret bırakır; taret yan silahının saldırı türüyle ateş eder."
+  },
+  {
+   "baslik": "R ile iyileşme",
+   "aciklama": "Kırmızı silah ana silahken R kullanmak, vurulan her şampiyonla birlikte ek iyileşme sağlar."
+  },
+  {
+   "baslik": "Mor silahla kaçış",
+   "aciklama": "Mor silahın köke bağlaması, kovalanırken en güvenli kaçış aracındır."
+  }
+ ],
+ "hatalar": [
+  "Silah sırasını bilmeden takasa girmek.",
+  "R'yi zayıf silah çiftiyle kullanmak.",
+  "Yan silahın etkisini ana silahınki sanmak."
+ ],
+ "guc": [
+  "Erken oyun: iyi silah çiftlerinde güçlü takas.",
+  "İki eşya sonrası takım savaşı gücü.",
+  "Geç oyun: R ile toplu hasar."
+ ]
+}

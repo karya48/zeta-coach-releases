@@ -1,0 +1,72 @@
+{
+ "id": "Teemo",
+ "yama": "26.24",
+ "kit": "2a6e256a5634925d",
+ "kimlik": "Hareketsiz durunca görünmez olan, kör eden dartı ve görünmez mantarlarıyla rakipleri bıktıran izci.",
+ "plan": [
+  "Pasif: Bir süre hareketsiz durup hiçbir şey yapmazsan sınırsız süre görünmez olursun; çalılıktayken hareket ederken de görünmezliği koruyabilirsin. Görünmezlikten çıkınca birkaç saniye saldırı hızı kazanırsın.",
+  "Q bir dart atar; hedefi kör eder (temel saldırıları ıskalar) ve hasar verir.",
+  "W pasif olarak şampiyon veya kuleden hasar almazsan hız verir; aktif olarak vurulsan bile kaybetmediğin bir hız kazanırsın.",
+  "E pasif olarak saldırılarına zehir ekler: ek hasar ve zamanla hasar.",
+  "R görünmez bir mantar tuzağı atar; basan rakipler yavaşlar, zamanla hasar alır ve görünür olur. Mantarın yükleri vardır; bir mantarın üstüne atılan mantar seker."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kör et ve vur",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Yakın dövüş veya nişancı rakibi Q ile kör et; kör iken sana saldıramaz, sen saldırmaya devam et.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Pusu",
+   "tuslar": [
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Çalılıkta görünmez bekle, çıkınca kazandığın saldırı hızıyla vur ve Q ile kör et.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Mantar alanı",
+   "tuslar": [
+    "R",
+    "R",
+    "R"
+   ],
+   "aciklama": "Mantarları nehir girişlerine, çalılıklara ve kaçış yollarına yerleştir; harita kontrolü ve sürekli hasar sağlar.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kör ne işe yarar",
+   "aciklama": "Q temel saldırıları ıskalatır ama yetenekleri durdurmaz; yetenek odaklı rakiplere karşı daha az etkilidir."
+  },
+  {
+   "baslik": "Mantar sekmesi",
+   "aciklama": "Bir mantarın üstüne mantar atarsan seker; mantar zincirleri kurmak için kullan."
+  },
+  {
+   "baslik": "Kontrol totemi",
+   "aciklama": "Rakipler kontrol totemi ve süpürücü ile mantarlarını bulabilir; mantarları farklı yerlere çeşitlendir."
+  },
+  {
+   "baslik": "W hızı",
+   "aciklama": "W'nin aktif hızı vurulsan bile korunur; kaçarken kullan."
+  }
+ ],
+ "hatalar": [
+  "Q'yu yetenek odaklı rakibe kör etmek için harcamak.",
+  "Mantarları hep aynı yerlere koyup kolayca temizletmek.",
+  "Görünmezliğe güvenip kontrol totemi olan yerde durmak."
+ ],
+ "guc": [
+  "Erken oyun: Q ve zehirle koridor bıktırma.",
+  "Seviye 6: mantarlarla harita kontrolü.",
+  "Büyü gücü eşyalarıyla mantar hasarı."
+ ]
+}

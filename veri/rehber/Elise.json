@@ -1,0 +1,89 @@
+{
+ "id": "Elise",
+ "yama": "26.24",
+ "kit": "633230a1e7e9eb41",
+ "kimlik": "İnsan ve örümcek formu arasında geçiş yapan, koza ile sersemletip örümcekleriyle patlatan bir ormancı.",
+ "plan": [
+  "Pasif: İnsan formunda yeteneklerin rakibe değdikçe uyuyan bir örümcek kazanırsın. Örümcek formunda saldırıların ek büyü hasarı verir ve seni iyileştirir.",
+  "İnsan Q rakibin mevcut canına göre hasar verir; İnsan W bir patlayan örümcek gönderir; İnsan E (koza) ilk değdiği rakibi sersemletip görünür kılar.",
+  "R iki form arasında geçiş yapar; örümcek formuna geçince uyuyan örümceklerin çağrılır.",
+  "Örümcek formunun kendi Q (ısırık), W (saldırı hızı) ve E (iple yükselme) yetenekleri vardır; her formun bekleme süreleri ayrıdır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik gank",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Koza ile sersemlet, insan Q ve W'yi kullan, örümceğe geç ve örümcek Q ile W'yi ekleyip saldırılarla bitir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "İple dalış",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "Örümcek formunda E ile yükselip hedeflenemez ol ve rakibin yanına in; kaçan rakibi yakalamak için kullan.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Hızlı patlama",
+   "tuslar": [
+    "Q",
+    "W",
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "İnsan formundaki hasarlı yeteneklerden sonra hemen örümceğe geç; iki formun yeteneklerini de kullanmak en yüksek hasarı verir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İple kaçış",
+   "aciklama": "Örümcek E ile yükselirken hedeflenemezsin; gelen yetenekleri ve kule hasarını savuşturmak için kullan."
+  },
+  {
+   "baslik": "Kozayı sakla",
+   "aciklama": "Koza en önemli yeteneğindir; gank'te ıskalarsan riskli girişlerden kaçın."
+  },
+  {
+   "baslik": "Örümcek sayısı",
+   "aciklama": "İnsan formunda daha çok yetenek isabeti, örümcek formunda daha çok yardımcı örümcek demektir."
+  },
+  {
+   "baslik": "Form bekleme süreleri",
+   "aciklama": "Formlar arası geçiş sırasında diğer formun yeteneklerinin beklemede olup olmadığını izle."
+  }
+ ],
+ "hatalar": [
+  "Kozayı ıskalayıp yine de derine dalmak.",
+  "Tek forma takılıp diğer formun yeteneklerini kullanmamak.",
+  "İple yükselmeyi kaçış için saklamamak."
+ ],
+ "guc": [
+  "Seviye 3: koza ile erken gank gücü.",
+  "Seviye 6 sonrası kule dalışları.",
+  "İlk büyü gücü eşyasıyla patlama."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Örümcek formundaki W (Skittering Frenzy). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Skittering Frenzy"
+  }
+ ]
+}

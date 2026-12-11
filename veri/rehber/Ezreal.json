@@ -1,0 +1,69 @@
+{
+ "id": "Ezreal",
+ "yama": "26.24",
+ "kit": "08f2fa509feb3588",
+ "kimlik": "Yetenek isabetleriyle oynayan, Q'su tüm bekleme sürelerini kısaltan uzun menzilli bir nişancı.",
+ "plan": [
+  "Pasif: İsabet ettirdiğin her yetenek 5 kata kadar biriken saldırı hızı verir.",
+  "Q ilk değdiği rakibe hasar verir ve tüm yeteneklerinin bekleme süresini kısaltır.",
+  "W ilk değdiği şampiyona, yapıya veya destansı canavara yapışır; o hedefe saldırı veya yetenekle vurursan patlar. Yetenekle patlatırsan o yeteneğin manası ve ek mana iade edilir.",
+  "E seni kısa bir mesafe ışınlar ve en yakın rakibe bir mermi atar; mermi W yapışmış hedeflere öncelik verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel dürtme",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "W'yi rakibe yapıştır ve Q ile patlat; mana iadesi alırsın.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Işınlanma patlaması",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "W'yi yapıştır, E ile ışınlan; E'nin mermisi W'li hedefe gidip patlatır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kule kuşatması",
+   "tuslar": [
+    "W",
+    "AA"
+   ],
+   "aciklama": "W yapılara da yapışır; kuleye W atıp saldırıyla patlatmak kuşatmayı hızlandırır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q ile bekleme süresi",
+   "aciklama": "Q'yu minyonlara da isabet ettirmek E ve R dahil tüm bekleme sürelerini kısaltır; dalgada da Q kullan."
+  },
+  {
+   "baslik": "E güvenliği",
+   "aciklama": "E'yi saldırı için değil kaçış için sakla; Ezreal'in hayatta kalması E'ye bağlıdır."
+  },
+  {
+   "baslik": "R dalga temizler",
+   "aciklama": "R uzun menzilli bir dalga gönderir; minyonlara azaltılmış hasar verse de dalgayı uzaktan temizlemek veya kaçan rakibi bitirmek için kullanılır."
+  },
+  {
+   "baslik": "Pasif yükleri",
+   "aciklama": "Takastan önce minyonlara Q isabet ettirip saldırı hızı yükü topla."
+  }
+ ],
+ "hatalar": [
+  "E'yi saldırıda harcayıp kaçamamak.",
+  "Q'yu ıskalayıp bekleme süresi azaltmasını kaçırmak.",
+  "W'yi patlatmadan bırakmak."
+ ],
+ "guc": [
+  "İlk eşya sonrası Q dürtmesi.",
+  "İki eşya: takas ve kuşatma gücü.",
+  "Geç oyun: güvenli uzaktan hasar."
+ ]
+}

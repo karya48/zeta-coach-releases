@@ -1,0 +1,74 @@
+{
+ "id": "Kayn",
+ "yama": "26.24",
+ "kit": "92a323c2930834cf",
+ "kimlik": "Rhaast ile mücadele ederek ya Darkin Katili ya da Gölge Suikastçısı formuna dönüşen, duvarların içinden geçen tırpan ustası.",
+ "plan": [
+  "Pasif: Oyun boyunca ya Darkin (yakın dövüş şampiyonlarına hasar verdikçe) ya da Gölge Suikastçısı (menzilli şampiyonlara hasar verdikçe) formunu açarsın. Darkin yetenek hasarıyla iyileşir, Gölge Suikastçısı savaşın ilk saniyelerinde ek hasar verir.",
+  "Q atılıp tırpanı döndürür; Darkin formunda azami cana göre hasar verir.",
+  "W yukarı doğru savurur ve yavaşlatır; Gölge formunda hareket ederken kullanılır ve menzili artar, Darkin formunda havaya da kaldırır.",
+  "E hız ve hayalet etkisi verir, duvarların içinden geçmeni sağlar; ilk kez araziye girince can kazanırsın. Hareketsiz bırakılırsan veya bir süre arazi dışında kalırsan biter.",
+  "R hasar verdiğin bir şampiyonun içine girip hedeflenemez olursun; sonra patlayarak çıkarsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Duvar gank'i",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile duvarların içinden beklenmedik açıdan gel, W ile yavaşlat ve Q ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Güvenli R",
+   "tuslar": [
+    "W",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Rakibe hasar ver (işaretlenir), tehlike gelince R ile içine girip hedeflenemez ol ve patlayarak çık.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Darkin dövüşü",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Darkin formunda W ile havaya kaldır, Q ile azami cana göre hasar ver ve R ile iyileş.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Form seçimi",
+   "aciklama": "Rakip takıma göre form seç: çok menzilli varsa Gölge Suikastçısı, çok yakın dövüşçü varsa Darkin. Form için hasar vermeye erken başla."
+  },
+  {
+   "baslik": "R ile kaçış",
+   "aciklama": "R sırasında hedeflenemezsin; kule veya patlama gelirken bir rakibin içine sığın."
+  },
+  {
+   "baslik": "E süresi",
+   "aciklama": "E arazi dışında uzun kalırsa erken biter; duvardan duvara planlı geç."
+  },
+  {
+   "baslik": "Gölge R'si",
+   "aciklama": "Gölge Suikastçısı formunda R'den çıkınca pasif yenilenir; ek hasar penceresi tekrar açılır."
+  }
+ ],
+ "hatalar": [
+  "Form açılmadan uzun süre dövüşten kaçınmak.",
+  "E'yi duvarsız alanda kullanıp boşa harcamak.",
+  "R'yi kaçış ihtiyacı varken saldırıda harcamak."
+ ],
+ "guc": [
+  "Form açılınca güç sıçraması.",
+  "Seviye 6: R ile güvenli dalışlar.",
+  "Orta oyun: duvar gank'leri."
+ ]
+}

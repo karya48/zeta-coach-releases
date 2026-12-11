@@ -1,0 +1,84 @@
+{
+ "id": "Ahri",
+ "yama": "26.24",
+ "kit": "70b14d4daa6499e3",
+ "kimlik": "Hareketli bir büyücü suikastçı: E (Büyüleme) tutarsa rakip ölür, tutmazsa R ile konum değiştirip tekrar denersin.",
+ "plan": [
+  "Q gidişte büyü hasarı, dönüşte gerçek hasar verir; Q'yu dönüşte de rakibe değecek açıyla at.",
+  "E ilk değdiği rakipte durur; dalganın arkasındaki rakibe değil, açıkta kalan rakibe at.",
+  "R üç kez kullanılabilen bir atılmadır. R açıkken bir şampiyon öldürmeye katılırsan ek bir R hakkı kazanırsın.",
+  "Pasif: 9 minyon veya canavar öldürünce iyileşirsin, şampiyon öldürmeye katılınca daha çok iyileşirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel öldürme",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "E büyülerse Q'yu rakibin üstünden geçecek şekilde at ki gidiş ve dönüş vursun. W ateşleri hedefi kendileri bulur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "R'li yakalama",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "R",
+    "W",
+    "R"
+   ],
+   "aciklama": "R ile mesafeyi kapat, yakından E at, ardından Q ve diğer R atılmalarıyla hasarı tamamla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçra-E",
+   "tuslar": [
+    "F",
+    "E"
+   ],
+   "aciklama": "Sıçra ile yaklaşıp hemen E atmak, rakibin tepki süresini ortadan kaldırır. Ahri'nin en güvenilir sürpriz girişidir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Dönüş Q'su",
+   "tuslar": [
+    "Q",
+    "R"
+   ],
+   "aciklama": "Q'yu attıktan sonra R ile rakibin arkasına geç; geri dönen Q rakibin içinden geçerek gerçek hasar verir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Dönüş gerçek hasardır",
+   "aciklama": "Q'nun dönüş kısmı gerçek hasar verir; rakibi dönüş yoluna sokmak kombonun en önemli parçasıdır."
+  },
+  {
+   "baslik": "Ek R hakkı",
+   "aciklama": "R açıkken şampiyon öldürmeye katılmak ek bir R hakkı ve süre verir. Takım savaşında bir öldürmeden sonra yeni bir atılma hakkın olabilir."
+  },
+  {
+   "baslik": "R'yi kaçış için sakla",
+   "aciklama": "Bir R atılmasını elinde tutmak, girişten sonra güvenle çıkmanı sağlar."
+  },
+  {
+   "baslik": "W hız verir",
+   "aciklama": "W kullanınca kısa süreli hareket hızı kazanırsın; kaçarken veya kovalarken de işe yarar."
+  }
+ ],
+ "hatalar": [
+  "E'yi minyon arkasındaki rakibe atıp boşa harcamak.",
+  "R'nin üç atılmasını da girişte kullanıp kaçamamak.",
+  "Q'yu dönüşünü hesaplamadan atmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile ilk öldürme ve dolaşma penceresi.",
+  "İlk büyü gücü eşyasıyla dalgayı hızlı temizleme.",
+  "Orta oyun: R ve E ile yan koridor yakalamaları."
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "Vayne",
+ "yama": "26.24",
+ "kit": "f4e0828b97d09891",
+ "kimlik": "Üçüncü vuruşunda azami cana göre gerçek hasar veren, takla ile konum değiştiren, E ile duvara çivileyen gece avcısı.",
+ "plan": [
+  "Pasif: Yakındaki rakip şampiyonlara doğru hareket ederken hız kazanırsın.",
+  "Q kısa bir takla atarsın; sonraki saldırın ek hasar verir.",
+  "W pasif olarak aynı rakibe ardışık her üçüncü saldırı veya yeteneğin azami cana göre gerçek hasar verir.",
+  "E bir ok atar; rakibi geri itip hasar verir. Rakip bir araziye çarparsa ek hasar alır ve sersemler.",
+  "R saldırı gücü kazanırsın; hasar verdiğin bir şampiyon ölürse süre uzar. Süre boyunca pasif hızın artar, Q'nun bekleme süresi kısalır ve takla kısa süre görünmezlik verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Üçlü vuruş",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Saldır, takla at ve saldırılarla üçüncü vuruşu tamamlayıp gerçek hasarı al.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvara çivileme",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Takla ile rakip ile duvarın arasına doğru açı al ve E ile rakibi duvara çivile.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Görünmez dövüş",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "R açıkken her takla görünmezlik verir; rakipler seni hedef alamazken saldırmaya devam et.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Üç vuruş takibi",
+   "aciklama": "Üçüncü vuruşun gerçek hasarı tanklara karşı bile etkilidir; aynı hedefe ardışık vurmaya devam et."
+  },
+  {
+   "baslik": "E savunma",
+   "aciklama": "E'yi üstüne atlayan rakibi itmek için kullanmak çoğu zaman en iyi savunmadır."
+  },
+  {
+   "baslik": "Takla açısı",
+   "aciklama": "Taklayı duvarlardan uzaklaşmak ve E için açı almak için kullan."
+  },
+  {
+   "baslik": "Erken oyunda sabır",
+   "aciklama": "Vayne erken oyunda kısa menzilli ve zayıftır; eşyalarla güçlenir."
+  }
+ ],
+ "hatalar": [
+  "Erken oyunda güçlü koridor rakibine karşı agresif oynamak.",
+  "E'yi duvar açısı olmadan sersemletme bekleyerek kullanmak.",
+  "Takla ile rakip takımın ortasına girmek."
+ ],
+ "guc": [
+  "İlk iki eşya ile güç sıçraması.",
+  "Geç oyun: tanklara karşı en güçlü nişancılardan.",
+  "R ile görünmez takım savaşları."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Tumble"
+  }
+ ]
+}

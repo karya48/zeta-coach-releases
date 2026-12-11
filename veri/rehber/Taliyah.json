@@ -1,0 +1,73 @@
+{
+ "id": "Taliyah",
+ "yama": "26.24",
+ "kit": "c32ea7827a23b317",
+ "kimlik": "Duvarlarda kayarak hızlanan, işlenmiş zeminde taş fırlatan, E taşlarına itip sersemleten, R ile dev bir duvar ören taş örücü.",
+ "plan": [
+  "Pasif: Duvarların yakınında hareket hızı kazanırsın.",
+  "Q beş taş fırlatır; ilk vurulanın etrafına hasar verir ve orada İşlenmiş Zemin oluşturur. İşlenmiş Zemin üstünde Q kullanırsan daha az mana ve bekleme süresiyle yavaşlatan tek bir kaya fırlatır, zemini tüketirsin.",
+  "W bir alanı sarsar ve rakipleri seçtiğin yöne fırlatır.",
+  "E bir alana taş saçar; değen rakipler yavaşlar. Taşlar, üzerinden atılan veya itilen rakiplerde patlar ve onları sersemletir.",
+  "R dev bir toprak duvar örer; hemen yeniden kullanırsan duvarın üstünde kayarsın (hareket etmek veya kontrol yemek binişi bitirir). Son birkaç saniyede şampiyon veya yapıdan hasar aldıysan kullanılamaz."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik kombo",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Taşları saç ve W ile rakibi taşların üzerinden fırlat: taşlar patlayıp sersemletir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tam hasar",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E-W ile sersemlet, ardından Q'nun beş taşını aynı hedefe vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Duvar gank'i",
+   "tuslar": [
+    "R",
+    "R",
+    "E",
+    "W"
+   ],
+   "aciklama": "R ile duvar ör ve üstünde kayarak uzak koridora git, varınca E-W ile sersemlet.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İşlenmiş Zemin",
+   "aciklama": "Aynı yerde tekrar Q kullanmak zayıf kayaya dönüşür; Q'yu farklı noktalarda kullanarak tam güçte tut."
+  },
+  {
+   "baslik": "E dalışa karşı",
+   "aciklama": "E taşları üzerinden atılan rakipleri sersemletir; atılma kullanan rakiplere karşı taşları önüne saç."
+  },
+  {
+   "baslik": "W yönü",
+   "aciklama": "W rakibi senin seçtiğin yöne fırlatır; rakibi takımına veya taşlarının üzerine it."
+  },
+  {
+   "baslik": "R ile ayırma",
+   "aciklama": "R duvarı rakip takımı ikiye bölmek için de kullanılır; takım savaşında taşıyıcıyı ön hattan ayır."
+  }
+ ],
+ "hatalar": [
+  "W'yi taşlar olmadan kullanıp sersemletmemek.",
+  "Hasar aldıktan hemen sonra R kullanmaya çalışmak.",
+  "Aynı yerde art arda Q kullanıp zayıf kaya atmak."
+ ],
+ "guc": [
+  "Seviye 3: E-W kombosu.",
+  "Seviye 6: R ile harita gank'leri.",
+  "İlk büyü gücü eşyası sonrası dolaşma."
+ ]
+}

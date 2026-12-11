@@ -1,0 +1,73 @@
+{
+ "id": "JarvanIV",
+ "yama": "26.24",
+ "kit": "e2efb7d5ebeda8a2",
+ "kimlik": "Sancağına atılarak rakipleri havaya kaldıran, R ile rakibi arenaya hapseden Demacia prensi.",
+ "plan": [
+  "Pasif: Bir rakibe ilk saldırın mevcut cana göre ek fiziksel hasar verir; aynı rakipte birkaç saniye tekrar edemez.",
+  "Q mızrağını uzatıp zırhı düşürür; Demacia Sancağı'na (E) değerse sancağa çekilir ve yoldakileri havaya kaldırır.",
+  "W yakındaki rakipleri yavaşlatır ve vurulan şampiyon sayısıyla büyüyen bir kalkan verir.",
+  "E pasif olarak saldırı hızı verir; aktif olarak sancağı yere saplar ve yakındaki müttefiklere saldırı hızı verir.",
+  "R bir şampiyona atlar ve etrafında geçilemez bir arena oluşturur; yeniden kullanarak arenayı yıkabilirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik EQ",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Sancağı rakibin arkasına at ve hemen Q ile sancağa çekil; yoldaki rakipler havalanır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "EQ-Sıçra",
+   "tuslar": [
+    "E",
+    "Q",
+    "F"
+   ],
+   "aciklama": "EQ'nun çekilme anında Sıçra kullanmak, topluluğun bilinen ileri tekniğidir: havaya kaldırma alanı yeni konuma kayar. Önce Antrenman Modu'nda dene.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Arena",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "W"
+   ],
+   "aciklama": "EQ ile havaya kaldır, R ile rakibi arenaya hapset, W ile yavaşlat; takımın içeri girsin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Sancak duvardan atlatır",
+   "aciklama": "Sancak bir duvarın arkasına atılırsa EQ ile duvardan geçebilirsin; kaçış ve gank için kullan."
+  },
+  {
+   "baslik": "Arenayı yık",
+   "aciklama": "R'nin arenası müttefiklerini de dışarıda bırakabilir; savaş kötüleşirse yeniden kullanarak yık."
+  },
+  {
+   "baslik": "Pasifi her hedefte",
+   "aciklama": "Pasif aynı rakibe birkaç saniyede bir uygulanır; takım savaşında farklı rakiplere vurarak pasifi çoğalt."
+  },
+  {
+   "baslik": "W kalkanı",
+   "aciklama": "W'nin kalkanı vurulan şampiyon sayısıyla büyür; kalabalığın içinde kullan."
+  }
+ ],
+ "hatalar": [
+  "Sancağı rakibe çok yakın atıp kısa çekilmek.",
+  "R'yi takımının yanında olmadığı yerde kullanıp kendini hapsetmek.",
+  "EQ'yu kaçış için saklamamak."
+ ],
+ "guc": [
+  "Seviye 3: EQ ile erken gank.",
+  "Seviye 6: R ile kesin yakalama.",
+  "İlk eşya sonrası takım savaşı başlatma."
+ ]
+}

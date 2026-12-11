@@ -1,0 +1,69 @@
+{
+ "id": "Poppy",
+ "yama": "26.24",
+ "kit": "1ad6aaaed6770130",
+ "kimlik": "Atılmaları durduran W'si, duvara sabitleyen E'si ve rakibi üssüne fırlatan R'si ile anti-dalış tankı.",
+ "plan": [
+  "Pasif: Kalkanını rakibe fırlatırsın, seker; yerden alırsan geçici kalkan kazanırsın.",
+  "Q yere vurur, azami cana göre hasar verir; yer kısa süre sonra tekrar patlar ve yavaşlatır.",
+  "W pasif olarak zırh ve büyü direnci verir (canın düşükken iki kat). Aktif olarak hız kazanır ve etrafında rakip atılmalarını durduran bir alan oluşturursun; durdurulan rakipler yere bağlanır ve yavaşlar.",
+  "E bir rakibe hücum edip onu ileri taşırsın; araziye çarparsa sersemler.",
+  "R çekici şarj eder; bırakınca ilk vurulan şampiyonu ve etrafındakileri kendi üslerine doğru fırlatırsın (havadayken hedeflenemezler). Şarjsız vuruş sadece havaya kaldırır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Duvar sersemletmesi",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Rakibi duvara doğru E ile taşı ve sersemlet, Q ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Atılma engelleme",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Rakip atılma yeteneğiyle üstüne veya taşıyıcına atlayacakken W aç; atılması durur ve yere bağlanır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzaklaştırma",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Rakip takımın tehlikeli dalıcısını şarjlı R ile üssüne fırlat; savaştan çıkarırsın. Kısa vuruş havaya kaldırma için.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Duvar açısı",
+   "aciklama": "E ile sersemletmek için rakip ile duvar arasındaki mesafe kısa olmalı; duvar kenarındaki rakipleri seç."
+  },
+  {
+   "baslik": "W'nin değeri",
+   "aciklama": "W, atılma kullanan şampiyonlara (suikastçılar, dövüşçüler) karşı en güçlü aracındır."
+  },
+  {
+   "baslik": "R iki kullanım",
+   "aciklama": "Şarjlı R rakibi savaştan çıkarır; kısa R ise anında havaya kaldırır. Rakibi öldürmek istiyorsan uzağa fırlatma."
+  },
+  {
+   "baslik": "Kalkanı al",
+   "aciklama": "Pasif kalkanı yerden almak takaslarda ek dayanıklılık verir."
+  }
+ ],
+ "hatalar": [
+  "R ile öldürülecek rakibi uzağa fırlatmak.",
+  "E'yi duvardan uzakta kullanıp sersemletememek.",
+  "W'yi atılma olmadan boşa harcamak."
+ ],
+ "guc": [
+  "Seviye 3: E ile duvar sersemletmeleri.",
+  "Seviye 6: R ile savaş kontrolü.",
+  "Takım savaşında dalış engelleme."
+ ]
+}

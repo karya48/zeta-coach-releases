@@ -1,0 +1,86 @@
+{
+ "id": "Nidalee",
+ "yama": "26.24",
+ "kit": "0de00eed2d9f3677",
+ "kimlik": "İnsan formunda uzaktan mızrak atan, puma formunda avladığı rakiplere atılan bir ormancı.",
+ "plan": [
+  "Pasif: Çalılıkta hızlanırsın. İnsan Q (mızrak) veya W (tuzak) ile bir şampiyon/canavara vurunca onu Av olarak işaretlersin: onu görürsün ve ona doğru hızlanırsın.",
+  "İnsan Q mızrak atar; uzağa gittikçe daha çok hasar verir. İnsan W görünmez tuzak koyar, İnsan E kendini veya müttefiği iyileştirip saldırı hızı verir.",
+  "R formlar arasında geçiş yapar. İnsan formundayken bir rakibi Av olarak işaretlemek R'nin bekleme süresini yeniler.",
+  "Puma formunun kendi Q (Takedown), W (Pounce) ve E (Swipe) yetenekleri vardır; Av işaretli hedefe yakın dövüş için kullanılır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Uzun mızrak",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Mızrağı en uzak menzilden at; uzak mesafede hasarı en yüksektir ve isabet ederse Av işareti koyar.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Av atılması",
+   "tuslar": [
+    "Q",
+    "R",
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Mızrakla işaretle, pumaya geç, W ile Av işaretli rakibe atıl, E ile vur ve Q ile bitir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Hızlı orman temizliği",
+   "tuslar": [
+    "Q",
+    "R",
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Kampları mızrakla işaretleyip puma yetenekleriyle temizlemek Nidalee'nin hızlı rotasıdır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Av işareti",
+   "aciklama": "Av işaretli hedefe pumanın atılması daha uzun mesafeye gider; mızrakla işaretlemek gank'in anahtarıdır."
+  },
+  {
+   "baslik": "Form ritmi",
+   "aciklama": "İnsan formunda işaretleyince R yenilenir; formlar arasında hızlı geçiş yaparak iki formun yeteneklerini de kullan."
+  },
+  {
+   "baslik": "Tuzak görüşü",
+   "aciklama": "İnsan W tuzakları uzun süre kalır; nehir ve orman girişlerine görüş için koy."
+  },
+  {
+   "baslik": "İyileştirme",
+   "aciklama": "İnsan E ile kendini veya müttefiğini iyileştir; uzun orman döngülerinde can sorununu çözer."
+  }
+ ],
+ "hatalar": [
+  "Yakın mesafeden mızrak atıp düşük hasar vermek.",
+  "Tek forma takılıp diğerini kullanmamak.",
+  "Av işareti olmadan puma ile uzaktan atılmaya çalışmak."
+ ],
+ "guc": [
+  "Seviye 2-3: hızlı orman ve erken gank.",
+  "İlk büyü gücü eşyasıyla mızrak hasarı.",
+  "Erken-orta oyun penceresi."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Puma formundaki Q (Takedown). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Takedown"
+  }
+ ]
+}

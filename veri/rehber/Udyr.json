@@ -1,0 +1,75 @@
+{
+ "id": "Udyr",
+ "yama": "26.24",
+ "kit": "5407fb71f81885aa",
+ "kimlik": "Dört duruş arasında geçiş yapan, her duruşu Uyanış ile güçlendiren ruh yürüyücüsü.",
+ "plan": [
+  "Pasif: Dört temel yeteneğin dört farklı duruştur. Bir yeteneği yeniden kullanarak Uyanış ile güçlendirebilirsin. Bir yetenek kullandıktan sonra sonraki iki saldırın saldırı hızı kazanır.",
+  "Q (Pençe): saldırı hızı ve ek hasar; sonraki iki saldırı azami cana göre ek hasar ve menzil kazanır. Uyanışta yalnız hedeflere yıldırımlar düşer.",
+  "W (Pelerin): kalkan ve sonraki iki saldırıda can çalma; Uyanışta daha büyük kalkan ve iyileşme.",
+  "E (Hücum): azalan hareket hızı; saldırıların seni hedefe atar ve sersemletir (her hedefe belirli aralıkla). Uyanışta kontrol bağışıklığı ve ek hız.",
+  "R (Fırtına): etrafına hasar veren ve yavaşlatan bir buz fırtınası; Uyanışta fırtına son saldırdığın rakibi takip eder."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "E ile hızlanıp saldırıyla sersemlet, ardından Q duruşuna geç ve iki güçlü saldırı yap.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kontrol bağışıklığı",
+   "tuslar": [
+    "E",
+    "E"
+   ],
+   "aciklama": "E'yi Uyanış ile yeniden kullanarak kontrol bağışıklığı kazan; rakibin sersemletmelerine karşı dalış yap.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fırtına dövüşü",
+   "tuslar": [
+    "R",
+    "AA",
+    "AA",
+    "W"
+   ],
+   "aciklama": "R fırtınasıyla yavaşlat ve hasar ver, uzun dövüşte W ile kalkan al.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Uyanış seçimi",
+   "aciklama": "Hangi duruşu Uyanış ile güçlendireceğin duruma bağlı: hasar için Q veya R, dayanıklılık için W, dalış için E."
+  },
+  {
+   "baslik": "Duruş geçişleri",
+   "aciklama": "Her yetenek sonrası iki saldırı saldırı hızı kazanır; duruşlar arasında geçip saldırıları araya sıkıştır."
+  },
+  {
+   "baslik": "E sersemletme aralığı",
+   "aciklama": "E'nin sersemletmesi aynı hedefe belirli aralıkla uygulanır; aynı rakibe art arda sersemletme bekleme."
+  },
+  {
+   "baslik": "Kamp temizliği",
+   "aciklama": "Duruşları değiştirerek ormanı hızlı temizleyebilirsin."
+  }
+ ],
+ "hatalar": [
+  "Uyanışı yanlış duruşa harcamak.",
+  "Duruşlar arasında saldırı yapmadan geçiş yapmak.",
+  "E sersemletmesini aynı hedefe art arda beklemek."
+ ],
+ "guc": [
+  "Seviye 3: E ile gank.",
+  "Orta seviyeler: duruşlar güçlendikçe Uyanış etkileri büyür.",
+  "Orta oyun: dayanıklı dövüşçü."
+ ]
+}

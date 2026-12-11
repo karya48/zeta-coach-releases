@@ -1,0 +1,70 @@
+{
+ "id": "Galio",
+ "yama": "26.24",
+ "kit": "3ad94c7a1da83958",
+ "kimlik": "Büyü hasarına karşı dayanıklı, R ile haritanın öbür ucundaki müttefikine uçan, alay ettiren kolos bir tank-büyücü.",
+ "plan": [
+  "Pasif: Birkaç saniyede bir sonraki saldırın alana ek büyü hasarı verir.",
+  "Q iki rüzgar patlaması atar; buluştukları yerde azami cana göre hasar veren bir hortum oluşur.",
+  "W pasif olarak bir süre hasar almazsan büyü kalkanı verir. Şarj ederken hasar azaltırsın; bırakınca rakip şampiyonları alay ettirirsin. Şarj süresi arttıkça alay süresi, hasar ve menzil artar.",
+  "E ileri atılır ve ilk değdiği şampiyonu havaya kaldırır; araziye çarparsa durur.",
+  "R bir müttefikin konumunu iniş noktası seçer, oradaki müttefiklere kalkan verir; Galio uçup iner ve rakipleri havaya kaldırır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel kontrol",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "E ile havaya kaldır, inerken W'yi şarj edip bırak ve alay ettir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dalga ve dürtme",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'nun iki patlaması buluşunca hortum oluşur; rakibi hortumun içinde tutmaya çalış.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzaktan kurtarma",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "R ile savaşa giren müttefiğine uç; iniş havaya kaldırır, sonra W ile alay ettir ve Q ile hasar ver.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R iniş zamanı",
+   "aciklama": "R'nin inişi gecikmelidir; müttefiğin rakiple savaşa girmeden biraz önce R kullanmak en iyi sonucu verir."
+  },
+  {
+   "baslik": "E duvara çarpar",
+   "aciklama": "E araziye çarparsa durur; duvar kenarında E'nin menzilini kısa hesapla."
+  },
+  {
+   "baslik": "Uzun W",
+   "aciklama": "W'yi uzun şarj edersen alay süresi ve menzil artar; ama şarj ederken yavaşlarsın."
+  },
+  {
+   "baslik": "Büyücülere karşı",
+   "aciklama": "W'nin pasif kalkanı büyü hasarına karşıdır; büyücülere karşı koridorda çok dayanıklısın."
+  }
+ ],
+ "hatalar": [
+  "R'yi savaş bittikten sonra kullanmak.",
+  "E'yi duvara çarpacak şekilde kullanıp kısa kalmak.",
+  "W'yi şarj etmeden hemen bırakıp kısa alay ettirmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile harita çapında yardım.",
+  "İlk eşya sonrası takım savaşı kontrolü.",
+  "Büyü hasarlı rakiplere karşı orta oyun gücü."
+ ]
+}

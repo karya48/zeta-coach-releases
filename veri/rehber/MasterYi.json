@@ -1,0 +1,86 @@
+{
+ "id": "MasterYi",
+ "yama": "26.24",
+ "kit": "73c4aec422072785",
+ "kimlik": "Q ile hedeflenemez olup kalabalığı biçen, öldürmelerle bekleme sürelerini kısaltan, R ile durdurulamayan kılıç ustası.",
+ "plan": [
+  "Pasif: Belirli sayıda ardışık saldırıdan sonra bir saldırın iki kez vurur.",
+  "Q ile hedeflenemez olup hedefinin yanındaki rakiplere ışınlanarak vurursun; başka hedef yoksa aynı rakibe tekrar vurur (azalan hasarla).",
+  "W kanallanarak iyileşirsin (eksik canınla artar) ve kanal boyunca ve sonrasında daha az hasar alırsın.",
+  "E saldırılarına birkaç saniye gerçek hasar ekler.",
+  "R pasif olarak şampiyon öldürmelerinde temel yeteneklerinin kalan bekleme süresini kısaltır. Aktif R hız, saldırı hızı ve yavaşlatma bağışıklığı verir; öldürmeler süresini uzatır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel dövüş",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Q ile hedefe ışınlan, E ile gerçek hasarı aç ve saldırılarla bitir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Savuşturma Q'su",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q sırasında hedeflenemezsin; rakibin önemli yeteneği gelirken Q kullanarak savuştur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Temizlik",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "R ile hızlanıp gir, öldürmeler Q'nun bekleme süresini kısaltır; Q'yu sonraki hedefe kullanarak zinciri sürdür.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q'yu kontrole sakla",
+   "aciklama": "Yi'nin en büyük düşmanı kontrol yetenekleridir; Q'yu girişte değil sersemletme gelirken kullan."
+  },
+  {
+   "baslik": "W ile hasar azaltma",
+   "aciklama": "W'yi patlama hasarı gelirken kısaca kanallarsan hasarı azaltırsın; tam kanal şart değil."
+  },
+  {
+   "baslik": "Zincir öldürme",
+   "aciklama": "Öldürmeler bekleme sürelerini ve R süresini uzattığı için az canlı hedeflerle başla."
+  },
+  {
+   "baslik": "Kamp temizliği",
+   "aciklama": "Q bir kamptaki birden fazla canavara vurur; orman temizliğini hızlandırır."
+  }
+ ],
+ "hatalar": [
+  "Q'yu girişte harcayıp kontrol yeteneklerine yakalanmak.",
+  "Rakiplerin kontrol yetenekleri hazırken R'ye güvenip dalmak.",
+  "Tam can hedeften başlayıp zinciri kuramamak."
+ ],
+ "guc": [
+  "İlk eşya ile orman ve gank gücü.",
+  "İki eşya sonrası temizlik potansiyeli.",
+  "Geç oyun: dağınık takım savaşlarında çok tehlikeli."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. W'yi çok kısa kanallayıp hemen kesersen de saldırı zamanlayıcın sıfırlanır. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Meditate"
+  }
+ ]
+}

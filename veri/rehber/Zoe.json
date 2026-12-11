@@ -1,0 +1,83 @@
+{
+ "id": "Zoe",
+ "yama": "26.24",
+ "kit": "d152254ab0893c60",
+ "kimlik": "Uzak mesafeden yıldız fırlatan, uyutup çift hasar veren, rakiplerin büyülerini çalan Şafak'ın habercisi.",
+ "plan": [
+  "Pasif: Bir yetenek kullandıktan sonraki saldırın ek büyü hasarı verir.",
+  "Q bir yıldız fırlatır; ne kadar uzağa giderse o kadar çok hasar verir. Yeniden kullanınca yıldızı Zoe'nin yakınındaki yeni bir noktaya yönlendirirsin.",
+  "W pasif olarak rakiplerin kullandığı sihirdar büyüleri ve aktif eşyalardan (ve bazı minyonlardan) parça düşer; parçayı alıp o büyüyü bir kez kullanabilirsin. Bir büyü kullandığında hız kazanır ve son saldırdığın hedefe füze atarsın.",
+  "E bir baloncuk tekmeler; hiçbir şeye değmezse tuzak olarak kalır, araziden geçerken menzili uzar. Bir şampiyona değerse kısa süre sonra uyur ve büyü direnci düşer; onu uyandıran saldırı veya yetenek iki kat hasar verir.",
+  "R kısa süre yakın bir noktaya ışınlanırsın, sonra geri dönersin; o sırada yetenek ve saldırı kullanabilirsin ama hareket edemezsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Uyku patlaması",
+   "tuslar": [
+    "E",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "E ile uyut, Q'yu önce ters yöne at ve yeniden kullanıp uzun mesafeden uyuyan rakibe çevir: uzun yol ve uyandırma bonusu çok hasar verir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "R ile uzak Q",
+   "tuslar": [
+    "R",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "R ile öne ışınlanıp Q'yu at, geri dönerken Q'yu yeniden yönlendir; yıldız daha uzun yol katettiği için daha çok hasar verir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Duvar baloncuğu",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "E'yi bir duvarın üzerinden at; menzili uzar ve rakip duvarın arkasında güvende sanırken uyur.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q mesafesi",
+   "aciklama": "Q'nun hasarı katettiği mesafeyle artar; doğrudan değil, önce uzaklaşıp sonra yönlendirerek at."
+  },
+  {
+   "baslik": "Uyandırma hasarı",
+   "aciklama": "Uyuyan rakibe ilk vuran büyük hasarı (uzun Q) sen ver; takımına da hasarı beklemelerini söyle."
+  },
+  {
+   "baslik": "Büyü parçaları",
+   "aciklama": "Rakiplerin kullandığı Sıçra, Tutuştur gibi büyüleri parçalarından alıp kullanabilirsin; haritada parçaları takip et."
+  },
+  {
+   "baslik": "R ile savuşturma",
+   "aciklama": "R ile ışınlanıp geri dönmek bazı yetenekleri boşa çıkarabilir; ama hareket edemediğini unutma."
+  }
+ ],
+ "hatalar": [
+  "Q'yu kısa mesafeden atıp düşük hasar vermek.",
+  "Uyuyan rakibi zayıf bir saldırıyla uyandırmak.",
+  "R sırasında hareket edemeyeceğini unutup tehlikeli yere ışınlanmak."
+ ],
+ "guc": [
+  "Seviye 3: E-Q kombosu.",
+  "Seviye 6: R ile uzun Q.",
+  "İlk büyü gücü eşyası sonrası tek kombo."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (R)",
+   "tuslar": [
+    "AA",
+    "R",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez R'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Portal Jump"
+  }
+ ]
+}

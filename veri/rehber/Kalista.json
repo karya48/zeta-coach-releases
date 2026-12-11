@@ -1,0 +1,89 @@
+{
+ "id": "Kalista",
+ "yama": "26.24",
+ "kit": "e1790842216aaddb",
+ "kimlik": "Her saldırıdan sonra sıçrayan, mızrak yığıp E ile koparan, Yeminli müttefiğini R ile fırlatan bir ruh nişancı.",
+ "plan": [
+  "Pasif: Temel saldırı veya Q hazırlanırken hareket komutu verirsen saldırı fırlarken kısa bir sıçrama yaparsın. Kalista'nın bütün oyunu bu sıçramalara dayanır.",
+  "E pasif olarak mızraklarını hedefte 4 saniye bırakır ve sınırsız birikir. Aktif E mızrakları koparır; ilk mızraktan sonra her mızrak ek hasar verir ve yavaşlatır. En az bir hedefi öldürürse E yenilenir ve mana iade eder.",
+  "Q bir mızrak atar; hedefi öldürürse mızrak devam eder ve mızrak yüklerini sonraki hedefe taşır.",
+  "W pasif olarak sen ve Yeminli müttefiğin aynı hedefe saldırınca azami cana göre ek hasar verir. Aktif W bir ruhu devriyeye gönderip görüş sağlar.",
+  "R Yeminli müttefiğini durağanlığa alıp yanına çeker; müttefik tıklayarak fırlar, ilk şampiyonda durur ve etrafı geri iter."
+ ],
+ "kombolar": [
+  {
+   "ad": "Sıçrayarak saldırı",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Her saldırının hazırlanma anında yön tuşla: saldırı fırlarken sıçrayıp mesafeyi korursun.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "E ile son vuruş",
+   "tuslar": [
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Mızraklar biriktirip E ile birden fazla minyonu öldür; E yenilenir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Q aktarımı",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Q'yu ölmek üzere olan bir minyonun içinden rakibe at; mızrak yükleri rakibe taşınır, ardından E ile kopar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Yeminli fırlatma",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R ile destek oyuncunu çek ve rakip kalabalığa fırlat; inişte rakipler geri itilir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Saldırı hızı ve sıçrama",
+   "aciklama": "Saldırı hızın arttıkça daha sık sıçrarsın; ama sıçrama mesafesi hareket komutunla belirlenir."
+  },
+  {
+   "baslik": "E bitirici",
+   "aciklama": "Mızrak yükleri biriktikçe E'nin hasarı katlanır; canavar ve objektifleri E ile bitirmek güvenli bir yöntemdir."
+  },
+  {
+   "baslik": "Yeminli seçimi",
+   "aciklama": "Yeminli müttefiğini Kara Mızrak ile seçersin; genelde koridordaki destek oyuncunu seç."
+  },
+  {
+   "baslik": "W ile görüş",
+   "aciklama": "W'nin devriye ruhu uzak bölgeleri gözetler; ejderha veya Baron'u kontrol etmek için gönder."
+  }
+ ],
+ "hatalar": [
+  "Saldırırken sıçramayı kullanmayıp hareketsiz kalmak.",
+  "E'yi mızrak az birikmişken harcamak.",
+  "R'yi müttefiğini kötü bir yere fırlatacak şekilde kullanmak."
+ ],
+ "guc": [
+  "Seviye 2-3: koridorun en sert nişancılarından biri.",
+  "İlk eşya ile takas gücü.",
+  "Objektif kontrolü (E ile bitirme)."
+ ],
+ "iptaller": [
+  {
+   "ad": "Sıçrayarak saldırı (resmi)",
+   "tuslar": [
+    "AA"
+   ],
+   "aciklama": "Riot'un yetenek açıklamasına göre: saldırı veya Q hazırlanırken hareket komutu verirsen saldırı fırlarken kısa bir sıçrama yaparsın. Her saldırıda bunu yapmak Kalista'nın temel mekaniğidir."
+  }
+ ]
+}

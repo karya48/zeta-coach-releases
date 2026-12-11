@@ -1,0 +1,85 @@
+{
+ "id": "Talon",
+ "yama": "26.24",
+ "kit": "8058fc6c9d2c5e46",
+ "kimlik": "Duvarların üstünden atlayarak dolaşan, yaralama yükleriyle kanatan, R ile görünmez olup bıçak halkasıyla patlatan suikastçı.",
+ "plan": [
+  "Pasif: Yeteneklerin şampiyonlara ve büyük canavarlara 3 kata kadar Yara uygular; 3 Yaralı şampiyona saldırırsan ağır kanama hasarı verirsin.",
+  "Q hedefe atılıp hasar verir; yakın mesafede kullanırsan kritik vurur. Hedefi öldürürse can kazanır ve bekleme süresinin bir kısmını geri alırsın.",
+  "W bir bıçak yelpazesi atar; bıçaklar geri dönerken tekrar hasar verip yavaşlatır.",
+  "E en yakın araziyi veya yapıyı atlarsın; aynı araziyi belirli bir süre içinde tekrar atlayamazsın.",
+  "R bir bıçak halkası saçar, hız kazanıp kısa süre görünmez olursun. Görünmezlik bitince bıçaklar sana döner; görünmezliği saldırı veya Q ile bozarsan bıçaklar hedefe döner."
+ ],
+ "kombolar": [
+  {
+   "ad": "Pasif kanama",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W ile yara koy (gidiş ve dönüş iki yara), Q ile üçüncüyü ekle ve saldırıyla kanamayı başlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tam patlama",
+   "tuslar": [
+    "W",
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W'yi at, R ile görünmez ol, Q ile hedefe atılarak görünmezliği boz: bıçaklar hedefe döner, saldırıyla pasifi patlat.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Duvar dolaşması",
+   "tuslar": [
+    "E",
+    "E"
+   ],
+   "aciklama": "E ile duvarları aşıp yan koridorlara beklenmedik yollardan git; aynı duvarı tekrar atlamak için bekleme süresi var.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yakın Q kritiği",
+   "aciklama": "Q yakın mesafede kritik vurur; önce yaklaşıp sonra Q kullanmak daha çok hasar verir."
+  },
+  {
+   "baslik": "R bıçak dönüşü",
+   "aciklama": "R'yi saldırı veya Q ile bitirirsen bıçaklar hedefe döner; ikinci hasarı garantiler."
+  },
+  {
+   "baslik": "Dolaşma gücü",
+   "aciklama": "E ile dolaşabildiğin için dalgayı itip yan koridorlara sık yardım et."
+  },
+  {
+   "baslik": "Kaçış",
+   "aciklama": "R'nin görünmezliği ve E ile kaçabilirsin; kombodan sonra kaçış yolunu planla."
+  }
+ ],
+ "hatalar": [
+  "Pasif yükünü tamamlamadan saldırmak.",
+  "R'yi kaçış ihtiyacını düşünmeden girişte harcamak.",
+  "E'yi aynı duvarda tekrar kullanmaya çalışmak."
+ ],
+ "guc": [
+  "Seviye 2: W-Q takası.",
+  "Seviye 6: R ile tek kombo.",
+  "İlk ölümcül eşya sonrası dolaşma."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Noxian Diplomacy"
+  }
+ ]
+}

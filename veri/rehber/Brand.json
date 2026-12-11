@@ -1,0 +1,71 @@
+{
+ "id": "Brand",
+ "yama": "26.24",
+ "kit": "c98e4db3c0d92ca5",
+ "kimlik": "Yeteneklerini birbirine zincirleyip pasifiyle rakipleri patlatan, alan hasarında çok güçlü bir büyücü.",
+ "plan": [
+  "Pasif: Yeteneklerin hedefi tutuşturur ve 3 kata kadar birikir. 3 kata ulaşınca 2 saniye sonra patlar ve etrafa büyük hasar verir.",
+  "Q tek başına sadece hasar verir; hedef tutuşmuşsa sersemletir. Bu yüzden Q'yu kombonun başında değil, tutuşturduktan sonra kullan.",
+  "W tutuşmuş birimlere daha fazla hasar verir; E tutuşmuş hedeften daha geniş bir alana yayılır.",
+  "R zıplayan bir ateş topu atar; rakipler veya Brand arasında 5 kez seker ve şampiyonlarda pasifi tamamlamaya öncelik verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik sersemletme",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "E ile tutuştur, ardından Q ile sersemlet. Kesin isabet için en güvenli kombo.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzaktan sersemletme",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "W'yi rakibin üstüne at, tutuşmuş rakip patlamadan kaçarken Q ile sersemlet.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tam patlatma",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "E ve Q ile sersemlet, W'yi kesin vur ve R ile pasifi patlat; takım savaşında R'yi kalabalığa at ki çok kez seksin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Pasif patlaması",
+   "aciklama": "Bir şampiyonda 3 kat dolunca kısa süre sonra patlar ve etrafındaki herkese hasar verir; kalabalık savaşta çok güçlüdür."
+  },
+  {
+   "baslik": "R'nin sekmesi",
+   "aciklama": "R yakında az rakip varsa sana da geri seker; tek rakibe karşı rakibe yakın durarak sekmeleri artır."
+  },
+  {
+   "baslik": "E dalga temizler",
+   "aciklama": "Tutuşmuş bir minyona E atmak yayılma alanını genişletir; dalgayı hızlı temizlemek için kullan."
+  },
+  {
+   "baslik": "Mana iadesi",
+   "aciklama": "Tutuşmuş bir rakibi öldürünce mana geri kazanırsın."
+  }
+ ],
+ "hatalar": [
+  "Q'yu tutuşturmadan önce atıp sersemletmeyi kaçırmak.",
+  "W'yi gecikmesini hesaplamadan hareket eden rakibe atmak.",
+  "R'yi tek başına kalmış rakibe uzaktan atıp sekmeleri boşa harcamak."
+ ],
+ "guc": [
+  "Seviye 3: E-Q sersemletmesi.",
+  "Seviye 6: R ile alan hasarı.",
+  "İlk büyü gücü eşyasıyla takım savaşı patlaması."
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "Akali",
+ "yama": "26.24",
+ "kit": "bffe1c02a0331eb3",
+ "kimlik": "Enerjiyle oynayan, sis perdesinde görünmez olan bir suikastçı. Ustalığı enerjiyi yönetmek ve pasif halkasından çıkıp güçlü saldırıyı zamanında vurmaktır.",
+ "plan": [
+  "Pasif: Bir şampiyona yetenek hasarı verince etrafında enerji halkası oluşur. Halkadan çıkınca sonraki saldırın ek menzil ve hasar kazanır.",
+  "Q'nun ucu rakibi yavaşlatır; Q'yu rakip tam uç mesafesindeyken at.",
+  "W (sis) içindeyken görünmez olursun; sis açıkken azami enerjin de artar.",
+  "R iki aşamalıdır: R1 rakibin üstünden atlar, R2 eksik cana göre artan hasar veren bir atılmadır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q ile vur, oluşan halkadan çıkıp güçlü saldırıyı rakibe yap ve geri çekil.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tam kombo",
+   "tuslar": [
+    "R1",
+    "E1",
+    "E2",
+    "Q",
+    "AA",
+    "R2"
+   ],
+   "aciklama": "R1 ile içeri gir, E1 ile işaretle, E2 ile işaretli rakibe atıl, Q ve güçlü saldırıyla hasar ver, R2'yi en sona bitirici olarak sakla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sise E",
+   "tuslar": [
+    "W",
+    "E1",
+    "E2"
+   ],
+   "aciklama": "E1 ilk değdiği rakibi ya da sis bulutunu işaretler. Kendi sisine E1 atarsan E2 seni sise götürür: hem kaçış hem de görünmez yeniden konumlanma sağlar.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Ters E kaçışı",
+   "tuslar": [
+    "E1"
+   ],
+   "aciklama": "E1 seni geriye doğru takla attırır. Kaçarken rakibe dönerek E1 at; uzaklaşırken rakibi de işaretlersin, uygun olursa E2 ile geri dönersin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Halkadan çık",
+   "aciklama": "Halkadan çıkmadan geri çekilirsen güçlü saldırı hakkını boşa harcarsın."
+  },
+  {
+   "baslik": "R2 bitirir",
+   "aciklama": "R2'nin hasarı rakibin eksik canıyla artar; giriş için değil bitirmek için kullan."
+  },
+  {
+   "baslik": "Enerji eşiği",
+   "aciklama": "Enerjin azken tam komboya girme; Q'yu art arda kullanmak enerjiyi hızla bitirir."
+  },
+  {
+   "baslik": "Görünmezlik sınırı",
+   "aciklama": "Kontrol totemi gibi gerçek görüş sağlayan şeyler sisteki Akali'yi gösterir; rakipte varsa sise körü körüne güvenme."
+  }
+ ],
+ "hatalar": [
+  "Halkadan çıkmadan geri çekilmek.",
+  "R2'yi girişte kullanıp bitirici hasarı kaybetmek.",
+  "Gerçek görüş olan bölgede sise güvenmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile tek başına öldürme gücü.",
+  "İlk eşya sonrası koridor ve yan bölge baskısı.",
+  "Orta oyun yakalamaları."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "Gnar",
+ "yama": "26.24",
+ "kit": "6641930ffb7a9d33",
+ "kimlik": "Öfke biriktirdikçe küçük ve hızlı Mini Gnar'dan dev Mega Gnar'a dönüşen bir dövüşçü.",
+ "plan": [
+  "Pasif: Savaşta öfke biriktirirsin; öfke dolunca bir sonraki yeteneğin seni Mega Gnar'a dönüştürür. Dönüşüm zamanlamasını kontrol etmek Gnar'ın ustalığıdır.",
+  "Mini Gnar Q bumerang atar, yavaşlatır; bumerangı yakalarsan bekleme süresi kısalır. Mini Gnar W: aynı rakibe her üçüncü vuruş azami cana göre ek hasar ve hız verir.",
+  "Mini Gnar E ile zıplarsın; bir birimin üstüne inersen sekip daha uzağa gidersin (rakipse hasar verip yavaşlatırsın).",
+  "Mega Gnar R yakındaki rakipleri savurur; duvara çarpanlar sersemler ve ek hasar alır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Mini takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Bumerangla yavaşlat ve saldırılarla üçüncü vuruş bonusunu tetikle; bumerangı yakalamayı unutma.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dönüşüm girişi",
+   "tuslar": [
+    "E",
+    "R",
+    "W"
+   ],
+   "aciklama": "Öfke dolarken E ile rakibin yanına zıpla, Mega Gnar'a dönüşürken R ile duvara savur, Mega W ile sersemlet.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Sekme kaçışı",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Mini formda bir minyona veya canavara E atarsan sekerek daha uzağa gidersin; kaçışta çok işe yarar.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Öfke yönetimi",
+   "aciklama": "Mega formu savaş başında harcamamak için öfke dolmak üzereyken yetenek kullanmayı geciktir; doğru anda dönüş."
+  },
+  {
+   "baslik": "Duvar R'si",
+   "aciklama": "Mega R ile rakipleri duvara savurmak sersemletir; savaşı duvar kenarında kurmaya çalış."
+  },
+  {
+   "baslik": "Bumerang yakalama",
+   "aciklama": "Bumerangı yakalamak bekleme süresini ciddi kısaltır; koridorda dönüş yoluna yürü."
+  },
+  {
+   "baslik": "Mini kaçış",
+   "aciklama": "Mini Gnar'ın menzili ve hızıyla kovalanmaktan kaçabilirsin; mega formun bittiği anda geri çekil."
+  }
+ ],
+ "hatalar": [
+  "Öfkeyi rastgele boşaltıp Mega formu yanlış anda harcamak.",
+  "Mega R'yi duvar olmayan açık alanda kullanmak.",
+  "Bumerangı yakalamadan dürtmek."
+ ],
+ "guc": [
+  "Seviye 6: Mega R ile takım savaşı kontrolü.",
+  "İlk eşya ile koridor baskısı.",
+  "Takım savaşında doğru zamanlanmış dönüşüm."
+ ]
+}

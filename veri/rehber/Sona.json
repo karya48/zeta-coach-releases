@@ -1,0 +1,71 @@
+{
+ "id": "Sona",
+ "yama": "26.24",
+ "kit": "fb3ed3c8349ed5c0",
+ "kimlik": "Melodileriyle takımına hasar, kalkan ve hız aurası veren, R ile birden fazla rakibi sersemleten çalgıcı destek.",
+ "plan": [
+  "Pasif: Yeteneklerini başarıyla kullandıkça kalıcı yetenek hızı kazanırsın (bir sınıra kadar); sınırı aşınca R'nin bekleme süresi kısalır. Birkaç yetenekten sonra sonraki saldırın ek hasar ve son kullandığın melodiye göre ek etki verir.",
+  "Q en yakın iki rakibe (şampiyon öncelikli) hasar verir; melodisi müttefiklerin sonraki saldırısına ek hasar ekler.",
+  "W kendini ve en yaralı yakın müttefiği iyileştirir; melodisi müttefiklere kalkan verir.",
+  "E sana hız verir; melodisi müttefiklere hız verir.",
+  "R bir akor çalar; vurduğu rakipleri sersemletir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dürtme",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q ile iki rakibe vur, ardından güçlendirilmiş saldırıyla ek hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sersemletme",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "R'yi birden fazla rakibe değecek açıyla at, ardından Q ve saldırıyla hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kaçış",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "E ile kendini ve müttefiklerini hızlandır, W ile iyileştir.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Melodi seçimi",
+   "aciklama": "Son kullandığın yetenek, güçlendirilmiş saldırının ek etkisini belirler: Q ek hasar, W rakibin hasarını azaltma, E yavaşlatma."
+  },
+  {
+   "baslik": "Yetenek hızı birikimi",
+   "aciklama": "Yetenekleri isabetle kullandıkça pasif yetenek hızın artar; boşa yetenek atma."
+  },
+  {
+   "baslik": "R açısı",
+   "aciklama": "R düz bir çizgide gider; rakiplerin dizildiği yönde kullan."
+  },
+  {
+   "baslik": "Kırılganlık",
+   "aciklama": "Sona çok kırılgandır; rakip suikastçılardan uzak, takımının arkasında dur."
+  }
+ ],
+ "hatalar": [
+  "Yetenekleri rakibe veya müttefiğe değmeden boşa kullanmak.",
+  "R'yi tek rakibe harcamak.",
+  "Önde durup dalış yemek."
+ ],
+ "guc": [
+  "Seviye 6: R ile toplu sersemletme.",
+  "Yetenek hızı birikimiyle sürekli aura.",
+  "Takım savaşında kalkan, hız ve iyileşme."
+ ]
+}

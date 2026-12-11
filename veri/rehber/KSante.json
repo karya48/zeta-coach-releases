@@ -1,0 +1,85 @@
+{
+ "id": "KSante",
+ "yama": "26.24",
+ "kit": "6676e139e7c9dc95",
+ "kimlik": "Ntofo kalkanlarıyla tank gibi oynayan, R ile 'Tamamen Saldırı' moduna geçip dövüşçüye dönüşen bir koruyucu.",
+ "plan": [
+  "Pasif: Yeteneklerin rakipleri işaretler; işaretli rakibe sonraki saldırın daha çok hasar verir. Tamamen Saldırı modunda tüm saldırı ve yeteneklerin daha çok hasar verir.",
+  "Q yavaşlatır ve isabette yük kazandırır; 2 yükte sersemleten ve çeken bir şok dalgası atar.",
+  "W ile durdurulamaz olup hasarı azaltırsın, sonra ileri atılıp rakipleri itip sersemletirsin; sersemletme süresi şarja göre artar.",
+  "E atılır ve kalkan kazanırsın; bir müttefiğe atılırsan mesafe çok uzar ve müttefik de kalkan alır.",
+  "R bir şampiyonu geri iter ve arkasına atılıp Tamamen Saldırı moduna geçersin. Rakip duvara çarpacaksa duvarın içinden geçirilir ve ikinci kez vurulur. Bu modda can ve direnç kaybedersin ama saldırı gücü ve can çalman artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Q yükü",
+   "tuslar": [
+    "Q",
+    "Q"
+   ],
+   "aciklama": "İlk Q'yu tuttur, ikinci Q şok dalgası olarak rakibi sersemletip çeker.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kontrol zinciri",
+   "tuslar": [
+    "Q",
+    "Q",
+    "W",
+    "E"
+   ],
+   "aciklama": "Şok dalgasıyla çek, W ile itip sersemlet, E ile konumunu ayarla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Duvardan atma",
+   "tuslar": [
+    "R",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Rakibin arkasında duvar varken R kullan: rakip duvarın içinden geçip takımından ayrılır, Tamamen Saldırı modunda Q ve W ile yüklen.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R'nin bedeli",
+   "aciklama": "Tamamen Saldırı modu güçlü ama kırılgandır; rakibi takımından ayırıp hızlı bitirmek için kullan."
+  },
+  {
+   "baslik": "Müttefiğe E",
+   "aciklama": "E bir müttefiğe yapılırsa mesafe çok uzar; takım arkadaşını korumaya atılmak için kullan."
+  },
+  {
+   "baslik": "W ile durdurulamaz",
+   "aciklama": "W şarj ederken durdurulamazsın; rakibin kontrol yeteneğine karşı W ile cevap ver."
+  },
+  {
+   "baslik": "Tamamen Saldırı W'si",
+   "aciklama": "Bu modda W'nin bekleme süresi yenilenir ve itme/sersemletme yerine gerçek hasar verir."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakibi kendi takımının içine atacak şekilde kullanmak.",
+  "Tamamen Saldırı modunda uzun süre kalabalığın içinde kalmak.",
+  "Q yükünü bozmadan takas etmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile taşıyıcı ayırma.",
+  "Tank eşyaları sonrası ön hat.",
+  "Takım savaşında doğru zamanlanmış Tamamen Saldırı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Ntofo Strikes"
+  }
+ ]
+}

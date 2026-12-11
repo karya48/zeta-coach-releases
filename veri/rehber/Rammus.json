@@ -1,0 +1,72 @@
+{
+ "id": "Rammus",
+ "yama": "26.24",
+ "kit": "4c3e469f7f40e920",
+ "kimlik": "Top gibi yuvarlanıp rakiplere çarpan, alay ettiren, zırh biriktirerek saldırılara diken gibi karşılık veren armadillo.",
+ "plan": [
+  "Pasif: Zırh ve büyü direncine bağlı bonus saldırı gücü kazanırsın.",
+  "Q topa dönüşüp giderek hızlanırsın; bir rakibe çarpınca durur, hasar verir, iter ve yakındakileri yavaşlatırsın.",
+  "W savunma duruşu verir: zırh ve büyü direnci kazanırsın, sana saldıran rakipler hasar alır.",
+  "E bir rakip şampiyonu veya canavarı alay ettirir.",
+  "R havaya sıçrayıp bir alana çakılırsın; hasar verir ve yavaşlatırsın. Q sırasında kullanırsan merkezdeki rakipler havaya kalkar. R'nin menzili hareket hızınla artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "E",
+    "W"
+   ],
+   "aciklama": "Q ile hızla yuvarlanıp çarp, E ile alay ettir, W ile saldırılarına diken gibi karşılık ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzun R",
+   "tuslar": [
+    "Q",
+    "R",
+    "E"
+   ],
+   "aciklama": "Q ile hızlanırken R kullan: hızın menzili uzatır ve merkezdekiler havaya kalkar. Ardından E ile alay ettir.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Nişancıya karşı",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Saldırı ağırlıklı rakibi E ile alay ettir ve W ile sana saldırdıkça hasar almasını sağla.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q hızlanması",
+   "aciklama": "Q uzun yuvarlandıkça hızlanır; gank'i uzaktan başlat."
+  },
+  {
+   "baslik": "W ile alay",
+   "aciklama": "Alay edilen rakip sana saldırmak zorundadır; W açıkken her saldırı ona geri hasar verir."
+  },
+  {
+   "baslik": "R menzili",
+   "aciklama": "R'nin menzili hareket hızınla arttığı için Q sırasında çok uzaktan atılabilir."
+  },
+  {
+   "baslik": "Zırh eşyaları",
+   "aciklama": "Pasifin zırhı saldırı gücüne çevirdiği için zırh eşyaları hasarını da artırır."
+  }
+ ],
+ "hatalar": [
+  "Q'yu kısa mesafeden başlatıp hızlanmamak.",
+  "E'yi büyücüye kullanıp W'den faydalanamamak.",
+  "R'yi Q'suz kısa menzille kullanmak."
+ ],
+ "guc": [
+  "Seviye 3: Q-E gank'leri.",
+  "Seviye 6: uzun menzilli R.",
+  "Zırh eşyalarıyla saldırı ağırlıklı takımlara karşı güç."
+ ]
+}

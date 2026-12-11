@@ -1,0 +1,87 @@
+{
+ "id": "XinZhao",
+ "yama": "26.24",
+ "kit": "c45bb078861a8106",
+ "kimlik": "Üç vuruşlu Q ile havaya kaldıran, meydan okuduğu rakibe uzaktan atılan, R ile dışarıdan gelen hasara bağışık olan Demacia muhafızı.",
+ "plan": [
+  "Pasif: Her üçüncü saldırın ek hasar verir ve seni iyileştirir.",
+  "Q sonraki 3 saldırına ek hasar ekler ve her biri diğer yeteneklerinin bekleme süresini kısaltır; üçüncü saldırı havaya kaldırır.",
+  "W önce keser, sonra ileri saplar; saplama yavaşlatır ve şampiyon/büyük canavarları Meydan Okunmuş olarak işaretleyip görünür kılar.",
+  "E bir rakibe atılır; etrafa hasar verip yavaşlatır, saldırı hızı kazanırsın. Meydan Okunmuş rakiplere menzili artar.",
+  "R pasif olarak saldırı veya E ile son hasar verdiğin şampiyonu Meydan Okunmuş yapar. Aktif R etrafını süpürür, mevcut cana göre hasar verir, Meydan Okunmamış rakipleri geri iter; ardından süpürme alanının dışındaki rakiplerden hasar almazsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "W ile uzaktan işaretle, artan menzille E ile atıl, Q'nun üçüncü vuruşuyla havaya kaldır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "R savunması",
+   "tuslar": [
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Hedefe atıl ve havaya kaldır, R ile diğer rakipleri it; dışarıdan gelen hasara bağışık olarak hedefini bitir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Ayırma",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Hedefi Meydan Okunmuş yap (E veya saldırı), R ile etraftaki koruyucularını geri iterek hedefi takımından ayır.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "W menzil uzatma",
+   "aciklama": "W'nin saplaması E'nin menzilini uzatır; uzaktaki hedefe girmek için önce W."
+  },
+  {
+   "baslik": "R menzil dışı bağışıklık",
+   "aciklama": "R'den sonra süpürme alanının dışından gelen hasara bağışıksın; nişancılar ve büyücüler sana uzaktan vuramaz."
+  },
+  {
+   "baslik": "Q bekleme süresi",
+   "aciklama": "Q'nun her vuruşu diğer yetenekleri kısaltır; savaşta Q'yu sık kullan."
+  },
+  {
+   "baslik": "Meydan okuma",
+   "aciklama": "Meydan Okunmuş rakip R ile itilmez; R'yi hedefini yanında tutup diğerlerini uzaklaştırmak için kullan."
+  }
+ ],
+ "hatalar": [
+  "R'yi kendi hedefini de itecek şekilde kullanmak.",
+  "E'yi kaçış yolu düşünmeden girişte harcamak.",
+  "Q'nun üçüncü vuruşunu tamamlamadan çekilmek."
+ ],
+ "guc": [
+  "Seviye 3: güçlü erken gank.",
+  "Seviye 6: R ile ayırma.",
+  "İlk eşya sonrası orman düelloları."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Three Talon Strike"
+  }
+ ]
+}

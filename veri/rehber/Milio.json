@@ -1,0 +1,69 @@
+{
+ "id": "Milio",
+ "yama": "26.24",
+ "kit": "74408d4654a9313a",
+ "kimlik": "Taşıyıcısına menzil, kalkan ve hız veren, R ile müttefiklerinin üzerindeki kontrolü temizleyen ateş çocuk destek.",
+ "plan": [
+  "Pasif: Yeteneklerin müttefiklere dokununca onları güçlendirir; sonraki hasarları ek patlama hasarı verip hedefi yakar.",
+  "Q bir ateş topu tekmeler; ilk değdiği rakibi geri iter, top arkasına seker ve patlayıp etrafı yavaşlatır. En az bir şampiyona değerse mananın bir kısmı iade edilir.",
+  "W müttefik şampiyonları takip eden bir ocak kurar; yakındaki müttefikler ek saldırı menzili ve zamanla can kazanır. Yeniden kullanarak ocağın takip ettiği müttefiği değiştirebilirsin.",
+  "E bir müttefiğe kalkan ve hız verir; 2 yükü vardır ve aynı hedefte etkiler birikir.",
+  "R yakındaki müttefiklerin üzerindeki etkisizleştirme ve hareketsiz bırakma etkilerini temizler, onları iyileştirir ve inat verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dalışı bozma",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Taşıyıcına atlayan rakibi Q ile geri it.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Taşıyıcı güçlendirme",
+   "tuslar": [
+    "W",
+    "E",
+    "E"
+   ],
+   "aciklama": "W ocağını taşıyıcına kur (menzil ve iyileşme), iki E yükünü onun üstüne biriktir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kontrol temizleme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Rakip takımın büyük kontrol kombosu müttefiklerine geldiğinde R ile hepsini temizle.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'yi müttefiklerinin üzerindeki sersemletme, kök gibi etkiler uygulandıktan sonra kullan; önceden basarsan sonraki kontrolü temizlemez."
+  },
+  {
+   "baslik": "Menzil avantajı",
+   "aciklama": "W'nin verdiği ek menzil, taşıyıcının koridorda ve kule kuşatmasında güvenle vurmasını sağlar."
+  },
+  {
+   "baslik": "Çift E",
+   "aciklama": "E'nin iki yükü aynı hedefte birikir; tehlikedeki müttefiğe ikisini birden ver."
+  },
+  {
+   "baslik": "Q açısı",
+   "aciklama": "Q ilk değdiği rakibi iter; minyonların arkasındaki rakibe atmak işe yaramaz."
+  }
+ ],
+ "hatalar": [
+  "R'yi kontrol gelmeden kullanmak.",
+  "Q'yu minyonlara çarptırmak.",
+  "W ocağını savaşın dışındaki bir müttefiğe bırakmak."
+ ],
+ "guc": [
+  "Erken oyun: E ve W ile koridor sürdürme.",
+  "Seviye 6: R ile kontrol temizleme.",
+  "Takım savaşında hiper taşıyıcı koruma."
+ ]
+}

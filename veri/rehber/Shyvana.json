@@ -1,0 +1,87 @@
+{
+ "id": "Shyvana",
+ "yama": "26.24",
+ "kit": "1976541e63e83348",
+ "kimlik": "Saldırılarla Ejder Öfkesi biriktirip R ile ejderhaya dönüşen, dönüşünce bütün yetenekleri güçlenen yarı ejder savaşçı (2026 yenilenmiş hali).",
+ "plan": [
+  "Pasif: Rakip şampiyon, büyük minyon ve büyük canavar öldürmelerine katılmak Pul Zırh yükü verir ve savunmanı artırır.",
+  "Q pasif olarak saldırılarına azami cana göre büyü hasarı ekler ve her saldırı Q'nun bekleme süresini kısaltır. Aktif Q sonraki saldırını hedefe ve etrafına vurdurur; kısa süre içinde yeniden kullanılabilir. Ejder formunda ek bir kullanımı daha vardır: hedefi ısırıp gerçek hasar verir.",
+  "W alevlere sarılıp kalkan (yakındaki rakip şampiyon sayısıyla artar) ve hız (rakiplere doğru daha çok) kazanırsın. Süre bitince, kalkan kırılınca veya yeniden kullanınca etraf patlar. Ejder formunda patlama bir şampiyona değerse eksik canına göre iyileşirsin.",
+  "E bir ateş topu atar; ilk rakipte veya menzil sonunda patlar, azami cana göre hasar verip yavaşlatır. Ejder formunda büyür, rakiplerin içinden geçer ve yanan bir iz bırakır.",
+  "R için 100 Ejder Öfkesi gerekir: durdurulamaz olup ejderhaya dönüşür, hedef noktaya uçarken alttaki rakiplere ateş püskürtüp onları korkutursun. Öfke zamanla azalır, bitince dönüşüm sona erer; saldırı ve yeteneklerle öfke kazanırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "E ile yavaşlat, Q'lu saldırıyla vur, W ile kalkan al ve patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ejder girişi",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "R ile kalabalığın üstüne uçup korkut, güçlenmiş E, Q ve W ile hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Ejder iyileşmesi",
+   "tuslar": [
+    "R",
+    "W"
+   ],
+   "aciklama": "Ejder formunda W patlamasını bir şampiyona denk getirip eksik canına göre iyileş; uzun dövüşte ayakta kalmanın yolu.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Saldırı hızı",
+   "aciklama": "Riot'un kendi ipucuna göre Shyvana'nın yetenekleri saldırılardan beslendiği için saldırı hızı eşyaları çok değerlidir."
+  },
+  {
+   "baslik": "Öfke yönetimi",
+   "aciklama": "Ejder formu öfke bitince sona erer; dönüşümü savaşın başlangıcına sakla ve dönüştükten sonra saldırmaya devam et."
+  },
+  {
+   "baslik": "E ile koridor",
+   "aciklama": "Riot'un ipucu: zor koridor rakiplerine karşı E erken seviyede güçlü bir tercihtir."
+  },
+  {
+   "baslik": "R korkutması",
+   "aciklama": "R'nin uçuşu altındaki rakipleri korkutur; uçuş yolunu rakip kalabalığın üstünden geçir."
+  }
+ ],
+ "hatalar": [
+  "Ejder Öfkesi'ni savaş dışında harcamak.",
+  "Ejder formunda saldırmayı bırakıp öfkeyi hızla bitirmek.",
+  "W patlamasını ejder formunda şampiyona değdirmeyip iyileşmeyi kaçırmak."
+ ],
+ "guc": [
+  "İlk saldırı hızı eşyasıyla güçlü orman temizliği.",
+  "İlk Ejder Öfkesi ile dönüşüm.",
+  "Orta oyun: ejder formuyla takım savaşı girişleri."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Emberstrike"
+  }
+ ]
+}

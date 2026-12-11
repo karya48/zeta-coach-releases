@@ -1,0 +1,86 @@
+{
+ "id": "Hecarim",
+ "yama": "26.24",
+ "kit": "79d9e5e4ffe6549f",
+ "kimlik": "Hızlandıkça saldırı gücü kazanan, E ile rakipleri iten ve R ile korkutarak savaşa dalan bir süvari ormancı.",
+ "plan": [
+  "Pasif: Bonus hareket hızının bir yüzdesi kadar saldırı gücü kazanırsın; hız eşyaları hasarını da artırır.",
+  "Q etrafa hasar verir; isabet ederse yük kazanır, bekleme süresi kısalır ve hasarı artar.",
+  "W etrafa hasar verir; sana yakın rakiplerin aldığı hasarın bir kısmı seni iyileştirir, zırh ve büyü direnci kazanırsın.",
+  "E hayalet olup giderek artan hız kazanırsın; sonraki saldırın rakibi iter. Ne kadar uzun koşarsan itme mesafesi ve hasar o kadar artar.",
+  "R hayalet süvarilerle ileri hücum eder; hücumun sonunda rakipleri korkutursun, korku süresi mesafeyle artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile uzaktan hızlanarak gel, rakibi takımına doğru it, Q ve W ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Savaş girişi",
+   "tuslar": [
+    "E",
+    "R",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile hızlan, R ile kalabalığa dal ve korkut, Q yüklerini biriktirirken W ile iyileş.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İtme açısı",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "E'nin itmesi senin koştuğun yöne doğrudur; rakibin arkasından gelirsen onu takımına itersin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Uzun E",
+   "aciklama": "E'yi savaşa girmeden önce, uzaktan başlat; koştukça itme ve hasar artar."
+  },
+  {
+   "baslik": "Uzun R",
+   "aciklama": "R'nin korku süresi hücum mesafesiyle artar; uzun mesafeden kullan."
+  },
+  {
+   "baslik": "Q yükleri",
+   "aciklama": "Q'yu art arda isabet ettirmek bekleme süresini kısaltır; orman temizliğinde de yükleri koru."
+  },
+  {
+   "baslik": "Hız eşyaları",
+   "aciklama": "Bonus hız saldırı gücüne dönüştüğü için hız veren eşyalar ve büyüler Hecarim'de çift işe yarar."
+  }
+ ],
+ "hatalar": [
+  "E'yi kısa mesafeden kullanıp itme ve hasarı düşürmek.",
+  "Rakibi takımından uzağa itmek.",
+  "R'yi kısa mesafeden atıp korkuyu kısaltmak."
+ ],
+ "guc": [
+  "Seviye 3: E ile hızlı gank'ler.",
+  "Seviye 6: R ile savaş girişi.",
+  "İlk eşya sonrası orman hakimiyeti."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Devastating Charge"
+  }
+ ]
+}

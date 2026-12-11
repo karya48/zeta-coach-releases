@@ -1,0 +1,87 @@
+{
+ "id": "Fiora",
+ "yama": "26.24",
+ "kit": "158d578d4cb830ec",
+ "kimlik": "Rakibin zayıf noktalarını (Vital) vurarak gerçek hasar veren, W ile her şeyi savuşturan bir düellocu.",
+ "plan": [
+  "Pasif: Rakip şampiyonların üzerinde bir zayıf nokta belirir; o yönden vurursan azami cana göre gerçek hasar verir, iyileşir ve hız kazanırsın.",
+  "Q bir yöne atılıp en yakın rakibe, totem veya yapıya saplanır; zayıf noktalara ve öldürebileceği hedeflere öncelik verir. Bir rakibe vurursa bekleme süresi kısalır.",
+  "W tüm hasarı, etkisizleştirmeleri ve olumsuz etkileri kısa süre savuşturur, sonra saplanır. Hareketsiz bırakan bir etkiyi savuşturursan rakip sersemler, yoksa yavaşlar.",
+  "E sonraki iki saldırına saldırı hızı verir; ilki yavaşlatır, ikincisi her zaman kritik vurur.",
+  "R bir şampiyonun dört zayıf noktasını açar; dördünü vurursan veya en az birini vurduktan sonra rakip ölürse etraftaki müttefikler iyileşir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Zayıf nokta takası",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile zayıf noktaya saplan, E ile iki hızlı saldırı yap (ikincisi kritik).",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Savuşturma sersemletmesi",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Rakibin hareketsiz bırakan yeteneğini (sersemletme, kök, havalandırma) W ile savuştur; rakip sersemler.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Büyük düello",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "E",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "R ile dört zayıf noktayı aç, Q ve hızlı saldırılarla sırayla vur; dördü de vurulursa takımın iyileşir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Zayıf noktaya göre konum",
+   "aciklama": "Zayıf nokta rakibin bir yanında belirir; o tarafa geçmek için Q'yu kullan."
+  },
+  {
+   "baslik": "W zamanlaması",
+   "aciklama": "W kısa sürer; rakibin en önemli yeteneğini bekle. Erken basarsan rakip bekler."
+  },
+  {
+   "baslik": "Q kısalması",
+   "aciklama": "Q bir rakibe değerse bekleme süresi kısalır; ıskalarsan uzun süre Q'suz kalırsın."
+  },
+  {
+   "baslik": "R hızı",
+   "aciklama": "R sırasında hedefin yakınında Duelist's Dance hızını kazanırsın; zayıf noktalar arasında dolaşmak kolaylaşır."
+  }
+ ],
+ "hatalar": [
+  "W'yi rakip yeteneğini kullanmadan harcamak.",
+  "Zayıf nokta yönünü düşünmeden saldırmak.",
+  "Q'yu kaçış için saklamadan girişte ıskalamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile düello gücü.",
+  "İlk eşya sonrası yan koridor baskısı.",
+  "Geç oyun: yan koridorda durdurulması zor."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Bladework"
+  }
+ ]
+}

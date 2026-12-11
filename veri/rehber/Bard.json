@@ -1,0 +1,77 @@
+{
+ "id": "Bard",
+ "yama": "26.24",
+ "kit": "c959b3066f94a0dc",
+ "kimlik": "Haritada dolaşıp çan toplayan, portallarla takımını taşıyan, R ile savaşları donduran yaratıcı bir destek. Ustalığı Q'yu duvara veya ikinci bir rakibe denk getirmek ve R'yi doğru anda kullanmaktır.",
+ "plan": [
+  "Pasif: Rastgele beliren çanları topla; çanlar deneyim, mana ve savaş dışı hız verir. Yeterince çan toplayınca meep'lerin alan hasarı verip yavaşlatır.",
+  "Q ilk iki rakibe hasar verir; ilk rakip yavaşlar. Mermi ikinci bir rakibe veya bir duvara değerse vurulanlar sersemler.",
+  "W sağlık tapınakları kurar; ilk giren müttefiki iyileştirir ve hız verir, zamanla büyür. Rakip şampiyon girerse yok olur.",
+  "E duvarların içinden geçen tek yönlü bir portal açar; herhangi bir şampiyon kullanabilir.",
+  "R bölgedeki tüm birimleri ve yapıları (dost ve düşman) kısa süre dondurur (durağanlık)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Duvar sersemletmesi",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Rakip duvarın önündeyken Q'yu onun içinden duvara doğru at; mermi rakipten geçip duvara değince sersemletir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çift rakip",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Rakip minyonun veya şampiyonun arkasında duruyorsa Q'yu ikisinden geçecek şekilde at; ikisi de sersemler.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Portal yakalama",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Portal ile rakibin beklemediği bir yerden çık, Q ile duvara sabitle ve meep'li saldırılarla hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "R kurtarma",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Müttefiğin öldürülmek üzereyken R ile onu dondur; rakipler hasar veremez. Aynı R rakipleri de dondurur, bu yüzden açıyı dikkatli seç.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R'nin iki yüzü",
+   "aciklama": "R dost ve düşman ayırt etmez. Kaçan rakibi durdurmak, müttefiki kurtarmak, kuleyi geçici olarak dondurmak veya ejderha/Baron gibi bir hedefi dondurup rakibin almasını geciktirmek için kullanılabilir."
+  },
+  {
+   "baslik": "Tapınak yönetimi",
+   "aciklama": "W'nin yükleri vardır; savaş öncesi koridora ve ormana tapınak bırakmak takımına sürekli iyileşme sağlar. Rakip şampiyon girerse tapınak bozulur."
+  },
+  {
+   "baslik": "Portal kaçışı",
+   "aciklama": "E'yi kendi kaçış yolunda kullanırsan rakipler de portaldan geçebilir; portalı arkandan takip edilemeyecek bir zamanlamada aç."
+  },
+  {
+   "baslik": "Çan rotası",
+   "aciklama": "Koridor sakinken çan toplamaya çık; çan sayısı meep'lerini kalıcı olarak güçlendirir."
+  }
+ ],
+ "hatalar": [
+  "Q'yu duvarsız açık alanda tek rakibe atıp sadece yavaşlatmak.",
+  "R ile kendi takımının hasarını da dondurmak.",
+  "Çan toplarken taşıyıcını uzun süre yalnız bırakmak."
+ ],
+ "guc": [
+  "Seviye 2-3: Q sersemletmesiyle koridor girişleri.",
+  "Seviye 6: R ile savaş kontrolü.",
+  "Çan sayısı arttıkça meep'lerin güçlenmesi."
+ ]
+}

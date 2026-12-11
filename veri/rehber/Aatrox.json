@@ -1,0 +1,117 @@
+{
+ "id": "Aatrox",
+ "yama": "26.24",
+ "kit": "0bcb38fa36dc2821",
+ "kimlik": "Uzun takaslarda kazanan, Q'larının güçlü noktasını tutturdukça can çalan bir dövüşçü. Ustalığın özü: Q1 ve Q2'de kılıcın en uç kısmını, Q3'te dairenin merkezini rakibe denk getirmek.",
+ "plan": [
+  "Q1 ve Q2'nin güçlü noktası en uzak kenardır, Q3'ünki ise dairenin merkezidir. Güçlü noktadan vurulan rakip kısa süre havalanır ve çok daha fazla hasar alır.",
+  "W'yi (zincir) Q'lardan önce at: rakip zincir alanından çıkamazsa merkeze geri çekilir. Bu, Q'ların güçlü noktasını tutturmayı kolaylaştırır.",
+  "Pasif (güçlü saldırı) belirli aralıklarla hazır olur ve rakibin azami canına göre hasar verip seni iyileştirir. Takası pasif hazırken başlat.",
+  "E pasif olarak şampiyonlara verdiğin hasarın bir kısmı kadar seni iyileştirir; uzun dövüşlerde bu iyileşme Aatrox'un gücüdür."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q1",
+    "E",
+    "Q2",
+    "AA"
+   ],
+   "aciklama": "Q1'in ucunu rakibe denk getir, rakip kaçarken E ile mesafeyi ayarla ve Q2'nin ucunu da tuttur. Arada bir saldırıyla pasifini kullan.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Zincirli kilit",
+   "tuslar": [
+    "W",
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "aciklama": "W'yi at; rakip zincir alanından çıkmaya çalışırken Q'larla vur. Çıkamazsa alanın merkezine geri çekilir ve Q3'ün merkezine yaklaşır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "E ile Q yönü düzeltme",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "E, Q'nun hazırlanma animasyonu sırasında kullanılabilir. Q'ya bastıktan hemen sonra E ile kayarsan vuruş alanı da seninle kayar; güçlü noktayı rakibe getirmenin ana yolu budur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Havada Sıçra",
+   "tuslar": [
+    "W",
+    "E",
+    "Q1",
+    "AA",
+    "Q2",
+    "AA",
+    "Q3",
+    "F"
+   ],
+   "aciklama": "Topluluğun en bilinen ileri kombolarından biri: Q3'ün hazırlanması sırasında Sıçra kullanıp güçlü noktayı garantilemek. Önce W, E, Q1'i hızlıca art arda kullan, sonra saldırı ve Q2, saldırı ve Q3.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "E",
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "aciklama": "R; saldırı gücü, hareket hızı ve artırılmış iyileşme verir, şampiyon öldürmeleri süresini uzatır. E ile en çok kişiye değecek açıya geç ve Q'ları kalabalığa göm.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Güçlü nokta haritası",
+   "aciklama": "Q1: dikdörtgenin en uç kısmı. Q2: koninin en uzak kenarı. Q3: dairenin merkezi. Her vuruşta alan Aatrox'a biraz daha yaklaşır."
+  },
+  {
+   "baslik": "Q'lar arası süre",
+   "aciklama": "Q'yu yeniden kullanmak için kısa bir süren vardır; süre dolarsa Q bekleme süresine girer. Q2 ve Q3'ü acele etmeden ama süreyi kaçırmadan kullan."
+  },
+  {
+   "baslik": "Pasifin bekleme süresi",
+   "aciklama": "Pasifin bekleme süresi şampiyonlara yetenekle vurdukça kısalır; Q'nun güçlü noktasıyla vurmak bu kısalmayı ikiye katlar."
+  },
+  {
+   "baslik": "W'nin geri çekmesi",
+   "aciklama": "Şampiyonlar ve büyük orman canavarları zincir alanını kısa sürede terk etmezse merkeze geri çekilir ve aynı hasarı tekrar alır."
+  },
+  {
+   "baslik": "R canlandırmaz",
+   "aciklama": "Güncel Aatrox'un R'si diriltme vermez; R saldırı gücü, hız ve iyileşme artışıdır. Ölmek üzereyken değil, canın varken aç ki iyileşmeden faydalan."
+  }
+ ],
+ "hatalar": [
+  "Q'ları güçlü noktayı hesaplamadan art arda atmak: güçlü noktası tutmayan Q çok az hasar verir.",
+  "Q3'ü de Q1-Q2 gibi uç kısımla vurmaya çalışmak; Q3'ün güçlü noktası merkezdir.",
+  "E'yi giriş için harcayıp Q'nun yönünü düzeltme imkânını kaybetmek.",
+  "Ağır iyileşme azaltıcı eşya alan rakibe karşı uzun dövüşe güvenmek."
+ ],
+ "guc": [
+  "Q'nun üç aşaması 1. seviyeden itibaren vardır; Q, W ve E açıldığında (seviye 3) ilk güçlü takas penceresi açılır.",
+  "Seviye 6: R ile koridorda öldürme şansı belirgin artar.",
+  "İlk eşya tamamlanınca yan koridor baskısı yükselir."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Umbral Dash"
+  }
+ ]
+}

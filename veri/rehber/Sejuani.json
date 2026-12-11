@@ -1,0 +1,84 @@
+{
+ "id": "Sejuani",
+ "yama": "26.24",
+ "kit": "6bc4708d884bb7ab",
+ "kimlik": "Yakın dövüşçü müttefiklerinin saldırılarıyla yük biriktirip E ile sersemleten, R ile takım savaşı başlatan bir buz ormancısı.",
+ "plan": [
+  "Pasif: Savaş dışındayken zırh, büyü direnci ve yavaşlatma bağışıklığı veren Buz Zırhı kazanırsın. Sersemlemiş bir rakibe hasar verirsen onu parçalayıp büyük büyü hasarı verirsin.",
+  "Q ileri hücum eder ve yoldaki rakipleri havaya kaldırır; bir rakip şampiyona çarpınca durur.",
+  "W iki kez savurur; ikisi de Kalıcı Buz yükü koyar.",
+  "E pasif olarak yakındaki yakın dövüşçü müttefiklerinin saldırıları şampiyon ve canavarlara yük koyar. Aktif olarak 4 yüklü rakibe hasar verip sersemletirsin.",
+  "R bir buz bolası atar; ilk vurduğu şampiyonu sersemletir. Menzilinin belirli bir kısmını geçerse daha uzun sersemletir ve etrafını yavaşlatan bir buz fırtınası oluşturur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "W",
+    "W",
+    "E"
+   ],
+   "aciklama": "Q ile çarp, W'nin iki savuruşuyla yük koy ve E ile sersemlet; ardından pasifle parçala.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzun R",
+   "tuslar": [
+    "R",
+    "Q",
+    "E"
+   ],
+   "aciklama": "R'yi uzaktan at (daha uzun sersemletme), Q ile yaklaş ve E ile ikinci sersemletmeyi yap.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Yakın dövüşçüyle",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Yakın dövüşçü takım arkadaşların saldırdıkça yükler hızla dolar; E'yi hazır tut.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Parçalama",
+   "aciklama": "Pasifin sersemlemiş rakibe büyük hasar verir; E veya R ile sersemlettikten sonra saldır."
+  },
+  {
+   "baslik": "R mesafesi",
+   "aciklama": "R'nin uzun sersemletmesi için menzilin belirli bir kısmını katetmesi gerekir; çok yakından atma."
+  },
+  {
+   "baslik": "Q durur",
+   "aciklama": "Q ilk değdiği şampiyonda durur; arka hattaki taşıyıcıya ulaşmak için ön hattın etrafından dolan."
+  },
+  {
+   "baslik": "Buz Zırhı",
+   "aciklama": "Savaş dışında yavaşlatma bağışıklığı kazandığın için savaşa girerken yavaşlatmalara takılmazsın."
+  }
+ ],
+ "hatalar": [
+  "R'yi çok yakından atıp kısa sersemletmek.",
+  "E'yi yük dolmadan kullanmak.",
+  "Yakın dövüşçü müttefik olmadan yük biriktirmeye güvenmek."
+ ],
+ "guc": [
+  "Seviye 3: Q-W-E gank'i.",
+  "Seviye 6: R ile savaş başlatma.",
+  "Yakın dövüşçü ağırlıklı takımlarla takım savaşı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Permafrost"
+  }
+ ]
+}

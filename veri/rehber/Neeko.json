@@ -1,0 +1,69 @@
+{
+ "id": "Neeko",
+ "yama": "26.24",
+ "kit": "c345b861810f5cd7",
+ "kimlik": "Müttefik şampiyonların veya birimlerin kılığına giren, kılık içinde R hazırlayıp sürpriz yapan bir bukalemun büyücü.",
+ "plan": [
+  "Pasif: Bir müttefik şampiyonun veya haritadaki başka birimlerin kılığına girebilirsin. Hareketsiz bırakan bir kontrol almak, hasar veren yetenek kullanmak, birim kılığındayken kuleye vurmak ya da kılığının can çubuğu kadar hasar almak kılığı bozar.",
+  "Q bir tohum atar; bir birimi öldürürse veya şampiyon/büyük canavara değerse tekrar açar (en fazla iki ek patlama).",
+  "W pasif olarak her üçüncü saldırına ek hasar ve hız ekler; aktif olarak görünmez olup bir klon gönderirsin. Klon yeteneklerini, ifadelerini ve geri dönüşünü taklit eder.",
+  "E bir sarmaşık atar; hasar verip köke bağlar. Bir rakibe değdikten sonra büyür, hızlanır ve daha uzun köke bağlar.",
+  "R bir gecikmeden sonra havaya sıçrayıp etrafındakileri havaya kaldırır, inişte hasar verip sersemletirsin. Kılık içindeyken gizlice hazırlanabilir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Uzun kök",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "E'yi bir minyonun içinden rakibe gönder: minyona değdikten sonra güçlenip daha uzun köke bağlar. Ardından Q at.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Gizli R",
+   "tuslar": [
+    "R",
+    "F"
+   ],
+   "aciklama": "Kılık içindeyken R'yi gizlice hazırla ve rakiplerin arasına Sıçra ile gir; kılık birkaç saniye sonra bozulur.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Klon aldatmacası",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "W ile görünmez ol ve klonu farklı yöne gönder; rakip klonu kovalarken kaç.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kılık seçimi",
+   "aciklama": "Takım arkadaşının kılığına girmek rakibi yanıltır; gerçek kimliğini belli etmemek için o şampiyon gibi hareket et."
+  },
+  {
+   "baslik": "E güçlendirme",
+   "aciklama": "E bir rakibe değdikten sonra güçlenir; minyondan geçirip şampiyona ulaştırmak en uzun kökü verir."
+  },
+  {
+   "baslik": "R gecikmesi",
+   "aciklama": "R havaya sıçramadan önce kısa bir gecikmesi vardır; kılık sayesinde rakip bunu fark etmez."
+  },
+  {
+   "baslik": "Q tekrar açma",
+   "aciklama": "Q şampiyona değerse tekrar açar; dalgada son vuruşa yakın minyonlara atmak da tekrar açmayı tetikler."
+  }
+ ],
+ "hatalar": [
+  "R'yi kılık dışında açıkça hazırlayıp rakibi uyarmak.",
+  "Kılığı gereksiz yeteneklerle bozmak.",
+  "E'yi minyon olmadan kısa kökle bırakmak."
+ ],
+ "guc": [
+  "Seviye 6: kılıkla gizli R.",
+  "İlk büyü gücü eşyası sonrası patlama.",
+  "Takım savaşında sürpriz toplu kontrol."
+ ]
+}

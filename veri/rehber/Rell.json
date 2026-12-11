@@ -1,0 +1,85 @@
+{
+ "id": "Rell",
+ "yama": "26.24",
+ "kit": "6362a084d982eabd",
+ "kimlik": "Kalkanları kıran, bineğinden atlayıp rakipleri havaya kaldıran, R ile herkesi kendine çeken demir hanım destek.",
+ "plan": [
+  "Pasif: Saldırı ve yeteneklerin ek büyü hasarı verir ve rakiplerin zırhını ve büyü direncini çalar.",
+  "Q mızrağını saplar; vurulanları sersemletir, tüm kalkanlarını yok eder.",
+  "W binikken hız verir; aktif olarak bineğinden atlayıp rakipleri havaya kaldırırsın ve bineğine yeniden binene kadar süren bir kalkan kazanırsın. Zırhlı formda zırh, büyü direnci, saldırı hızı ve menzil artar.",
+  "E sen ve bir müttefik hücuma geçersiniz; rakiplere veya birbirinize doğru giderken daha çok hız kazanırsınız. Sonraki saldırın veya Q'n alanda azami cana göre patlar.",
+  "R manyetik bir öfkeyle patlar: yakındaki rakipleri kendine sertçe çeker ve birkaç saniye sürekli çekerek hasar verirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik giriş",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile hızlan, W ile atlayıp havaya kaldır, Q ile sersemlet.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Toplu çekme",
+   "tuslar": [
+    "W",
+    "R",
+    "Q"
+   ],
+   "aciklama": "W ile kalabalığa atla, R ile herkesi kendine çek ve Q ile sersemlet.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçra-R",
+   "tuslar": [
+    "W",
+    "F",
+    "R"
+   ],
+   "aciklama": "W atlayışından sonra Sıçra ile kalabalığın ortasına geç ve R ile hepsini çek.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kalkan kırma",
+   "aciklama": "Q tüm kalkanları yok eder; rakip destek kalkan verdikten sonra Q kullan."
+  },
+  {
+   "baslik": "Binek yönetimi",
+   "aciklama": "W'den sonra zırhlı formdasın ve daha yavaşsın; yeniden binene kadar kaçış imkânın azdır."
+  },
+  {
+   "baslik": "E ile müttefik",
+   "aciklama": "E'yi hücum edecek müttefiğinle eşleştir; birbirinize doğru da hızlanırsınız."
+  },
+  {
+   "baslik": "Direnç çalma",
+   "aciklama": "Pasif dirençleri çaldığı için uzun dövüşte rakip ön hattı zayıflatırsın."
+  }
+ ],
+ "hatalar": [
+  "W ile girip takımsız kalmak.",
+  "Q'yu kalkan gelmeden harcamak.",
+  "R'yi az rakibe değecekken kullanmak."
+ ],
+ "guc": [
+  "Seviye 2-3: W-Q girişleri.",
+  "Seviye 6: R ile toplu çekme.",
+  "Takım savaşında başlatıcı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Zırhlı formdan bineğe geri binerken (Mount Up). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Mount Up"
+  }
+ ]
+}

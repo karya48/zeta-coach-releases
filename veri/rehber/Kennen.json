@@ -1,0 +1,74 @@
+{
+ "id": "Kennen",
+ "yama": "26.24",
+ "kit": "fc23dbd4fe2a263f",
+ "kimlik": "Üç yetenek isabetinde sersemleten, R'si ile takım savaşında birden fazla kişiyi kilitleyen bir yordle ninja.",
+ "plan": [
+  "Pasif: Bir rakibe yeteneklerinle üç kez vurursan sersemler.",
+  "Q ilk değdiği rakibe hasar veren bir shuriken atar.",
+  "W pasif olarak her beşinci saldırına ek hasar ekler; aktif olarak Fırtına İşareti taşıyan yakındaki rakiplere hasar verir.",
+  "E şimşek topuna dönüşürsün: hız, hayalet etkisi kazanır, geçtiğin rakiplere hasar verirsin; bir rakibe hasar verirsen enerji kazanırsın. Bitince saldırı hızı alırsın.",
+  "R etrafında bir fırtına başlatır; içerdeki rakiplere tekrar tekrar hasar verir, zırh ve büyü direnci kazanırsın. Aynı rakibe ardışık vuruşlar artan hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Hızlı sersemletme",
+   "tuslar": [
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Q ve W ile iki işaret koy, bir yetenek daha (veya E) ile üçüncüyü tamamla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "E",
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile kalabalığın ortasına koş, R'yi aç, W ve Q ile işaretleri tamamlayıp birden fazla rakibi sersemlet.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçra-R",
+   "tuslar": [
+    "F",
+    "R",
+    "W"
+   ],
+   "aciklama": "Sıçra ile kalabalığa gir ve R ile hepsini işaretlemeye başla; W ile sersemletmeyi hızlandır.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İşaret sayısı",
+   "aciklama": "Rakip üzerindeki işaret sayısını izle; ikide iken bir isabet daha sersemletir."
+  },
+  {
+   "baslik": "E enerji",
+   "aciklama": "E bir rakibe değerse enerji iade eder; dalgada da E kullanılabilir."
+  },
+  {
+   "baslik": "R içinde kal",
+   "aciklama": "R'nin hasarı ardışık vuruşlarla arttığı için rakiplerin ortasında kalmak önemli."
+  },
+  {
+   "baslik": "Uzak dürtme",
+   "aciklama": "Q'nun menzili uzundur; koridorda Q ile dürtüp işaret biriktir."
+  }
+ ],
+ "hatalar": [
+  "R'yi tek rakip için harcamak.",
+  "E ile kalabalığa girip R olmadan kalmak.",
+  "İşaretleri sayıp üçüncüyü kaçırmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile takım savaşı.",
+  "İlk eşya ile dürtme gücü.",
+  "Takım savaşında Sıçra-R girişleri."
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "Briar",
+ "yama": "26.24",
+ "kit": "80b68f564ae01dcc",
+ "kimlik": "Kendini kışkırtıp en yakın rakibe saldıran, canı azaldıkça daha çok iyileşen kana susamış bir ormancı.",
+ "plan": [
+  "Pasif: Saldırı ve yeteneklerin biriken bir kanama uygular ve kanamanın hasarının bir kısmı seni iyileştirir. Eksik canın arttıkça iyileşme artar; doğal can yenilemen yoktur.",
+  "W ile atılıp Kan Çılgınlığı'na girersin: kendini en yakın rakibe (şampiyon öncelikli) kışkırtırsın, saldırı ve hareket hızı kazanırsın. W'yi yeniden kullanınca sonraki saldırın eksik cana göre hasar verir ve seni iyileştirir.",
+  "Kan Çılgınlığı sırasında kontrol sende değildir; E'yi şarj etmeye başlamak çılgınlığı bitirir.",
+  "Q hedefe atılıp sersemletir, zırh ve büyü direncini düşürür. Çılgınlık sırasında Q'yu minyona/canavara kullanırsan şampiyonlara öncelik vermeyi bırakırsın.",
+  "R taşı ilk değdiği şampiyonun yanına uçarsın; o şampiyonu ölene kadar kovalarsın, diğer rakipler korkup kaçar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "W ile çılgınlığa gir, Q ile sersemlet, saldırılardan sonra W'yi yeniden kullanıp güçlü vuruşla iyileş.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çıkış",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Çılgınlıkta yanlış hedefe gidiyorsan veya tehlikedeysen E'yi şarj etmeye başla: çılgınlık biter, hasar azaltma ve iyileşme kazanırsın.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Duvar sersemletmesi",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "E tam şarj edilirse rakipleri geri iter; duvara çarpan rakipler sersemler ve ek hasar alır. Rakibin arkasında duvar varken kullan.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takip",
+   "tuslar": [
+    "R",
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "R ile hedefe uç; diğer rakipler kaçarken avına W ve Q ile yüklen.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hedef önceliği",
+   "aciklama": "Çılgınlık en yakın rakibe gider; tank yakınsa tanka saldırırsın. Girmeden önce hedefinin en yakın rakip olduğundan emin ol."
+  },
+  {
+   "baslik": "Q ile yön değiştirme",
+   "aciklama": "Çılgınlıkta bir minyona veya canavara Q kullanmak şampiyon önceliğini kaldırır; kuleye veya tehlikeli bir hedefe sürüklenmemek için kullanılabilir."
+  },
+  {
+   "baslik": "Az canla güçlü",
+   "aciklama": "Eksik canın arttıkça iyileşmen arttığı için az canlıyken uzun dövüş kazanabilirsin; ama can yenilemen olmadığı için üsse dönmeyi geciktirme."
+  },
+  {
+   "baslik": "R'nin korkutması",
+   "aciklama": "R'nin indiği yerde avın dışındaki rakipler kısa süre korkup kaçar; takım savaşında kalabalığa inmek alanı açar."
+  }
+ ],
+ "hatalar": [
+  "Çılgınlığa girip kontrolü kaybederek kule altına sürüklenmek.",
+  "E'yi kaçış için kullanmayı unutmak.",
+  "Tam can ile uzun dövüşe güvenmek."
+ ],
+ "guc": [
+  "Seviye 3: W-Q gank'leri.",
+  "Seviye 6: R ile uzaktan yakalama.",
+  "İlk eşya sonrası orman düellolarında güç."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. W ve W'nin ikinci kullanımı (Snack Attack) da sıfırlar. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Head Rush"
+  }
+ ]
+}

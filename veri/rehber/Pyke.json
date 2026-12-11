@@ -1,0 +1,72 @@
+{
+ "id": "Pyke",
+ "yama": "26.24",
+ "kit": "f1724123fb03e49b",
+ "kimlik": "Kancasıyla çeken, görünmeden dolaşan, R ile infaz edip altını takım arkadaşlarıyla paylaşan bir suikastçı destek.",
+ "plan": [
+  "Pasif: Rakiplerden gizliyken şampiyonlardan son aldığın hasarı yenilersin. Bonus can kazanamazsın; bunun yerine bonus saldırı gücü alırsın.",
+  "Q kısa basılırsa saplayıp yavaşlatır; basılı tutulursa zıpkını fırlatıp ilk vurulanı kendine çeker. Bir şampiyona değerse ya da kanal tamamlanmazsa mananın bir kısmı iade edilir.",
+  "W kamuflaj ve azalan hız verir.",
+  "E atılır ve arkasında bir hayalet bırakır; hayalet sana geri dönerken geçtiği şampiyonları sersemletir.",
+  "R bir X şeklinde vurur; eşiğin altındaki şampiyonlara ışınlanıp onları infaz eder. X içinde bir şampiyon ölürse R'yi kısa süre içinde bedavaya tekrar kullanabilirsin; infaz ettiğinde son asist yapan müttefik de öldürme altını alır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kanca kombosu",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Zıpkınla çek, E ile rakibin arkasına geç: hayalet geri dönerken rakibi sersemletir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Görünmez giriş",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "W ile görünmeden yaklaş, E ile rakibin içinden geçip sersemlet, Q ile çek veya sapla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İnfaz zinciri",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "Eşiğin altındaki şampiyonları R ile infaz et; bir ölüm R'yi yeniler, sıradaki az canlı rakibe kullan.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E açısı",
+   "aciklama": "E'nin hayaleti geri dönerken sersemletir; rakibin içinden geçerek atıl ki hayalet rakibin üstünden geçsin."
+  },
+  {
+   "baslik": "Gizlenerek iyileş",
+   "aciklama": "Gizli kalırsan son aldığın şampiyon hasarını yenilersin; takastan sonra çalılığa çekil."
+  },
+  {
+   "baslik": "R eşiği",
+   "aciklama": "R'nin infaz eşiği X üzerinde görünür; eşiğin altına düşen rakibe gecikmeden kullan."
+  },
+  {
+   "baslik": "Altın paylaşımı",
+   "aciklama": "R ile infaz edince son asist yapan müttefiğin de altın alır; takımını beslemek için kullan."
+  }
+ ],
+ "hatalar": [
+  "Zıpkını minyonlara takmak.",
+  "R'yi eşik üstündeki rakibe kullanmak.",
+  "Bonus can eşyaları almak (Pyke can kazanamaz)."
+ ],
+ "guc": [
+  "Seviye 2: Q-E ile ilk giriş.",
+  "Seviye 6: R ile infaz ve altın paylaşımı.",
+  "Orta oyun: dolaşma ve yakalama."
+ ]
+}

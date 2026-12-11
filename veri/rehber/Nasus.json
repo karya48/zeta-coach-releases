@@ -1,0 +1,86 @@
+{
+ "id": "Nasus",
+ "yama": "26.24",
+ "kit": "0cc40d986519481e",
+ "kimlik": "Q ile minyon öldürdükçe kalıcı yük biriktiren, geç oyunda tek vuruşla rakibi yıkan çöl köpeği.",
+ "plan": [
+  "Pasif: Bonus can çalma kazanırsın.",
+  "Q sonraki saldırını güçlendirir; bu saldırıyla bir birim öldürürsen Q'nun hasarı kalıcı olarak artar (şampiyon, büyük minyon ve büyük canavarlarda daha çok).",
+  "W bir şampiyonu yaşlandırır: zamanla artan yavaşlatma ve saldırı hızı düşüşü.",
+  "E bir alanı yakar; içindeki rakiplerin zırhı düşer ve zamanla hasar alırlar.",
+  "R kum fırtınasında güçlenirsin: can, zırh ve büyü direnci kazanırsın; yakındaki rakipler her saniye azami canlarına göre hasar alır ve Q'nun bekleme süresi kısalır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yük biriktirme",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Her dalgada son vuruşları Q ile yap; Nasus'un oyunu biriken yüklere dayanır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "W ile yavaşlat, yüklü Q ile vur, E ile zırhı düşür.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fırtına",
+   "tuslar": [
+    "R",
+    "W",
+    "Q",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "R ile güçlen, W ile rakibi yavaşlat; R sırasında Q çok sık hazır olur.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yük kaybetme",
+   "aciklama": "Q ile son vuruşu kaçırmak yük kaybıdır; koridorda rakip baskı yaparsa önce güvenlik, sonra yük."
+  },
+  {
+   "baslik": "Büyük hedefler",
+   "aciklama": "Büyük minyon ve şampiyonları Q ile öldürmek daha çok yük verir."
+  },
+  {
+   "baslik": "W nişancılara karşı",
+   "aciklama": "W saldırı hızını da düşürdüğü için nişancılara ve saldırı hızlı dövüşçülere karşı çok güçlüdür."
+  },
+  {
+   "baslik": "Kule kuşatması",
+   "aciklama": "Yüklü Q kulelere de vurur; yan koridorda kuleleri hızla yıkabilirsin."
+  }
+ ],
+ "hatalar": [
+  "Erken oyunda yük kaçırıp kötü takaslara girmek.",
+  "W'yi tank yerine taşıyıcıya kullanmamak.",
+  "R'yi savaş dışında açıp harcamak."
+ ],
+ "guc": [
+  "Orta oyun: yeterli Q yükü ile güçlü takas.",
+  "Seviye 6 sonrası R ile dayanıklılık.",
+  "Geç oyun: büyük Q yüküyle tek vuruş."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Siphoning Strike"
+  }
+ ]
+}

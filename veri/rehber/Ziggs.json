@@ -1,0 +1,70 @@
+{
+ "id": "Ziggs",
+ "yama": "26.24",
+ "kit": "7ae47f87fda3a389",
+ "kimlik": "Seken bombası, çanta patlayıcısı ve mayınlarıyla kuleleri yıkan, R ile uzaktan dev bomba atan yordle patlayıcı uzmanı.",
+ "plan": [
+  "Pasif: Belirli aralıklarla sonraki saldırın ek büyü hasarı verir; yetenek kullandıkça bu süre kısalır.",
+  "Q seken bir bomba atar; hasar verir.",
+  "W bir patlayıcı çanta fırlatır; birkaç saniye sonra veya yeniden kullanınca patlar, rakipleri geri iter. Ziggs de savrulur ama hasar almaz. Canı belirli bir oranın altındaki kuleleri otomatik yıkar.",
+  "E bir mayın tarlası saçar; rakiplere değen mayınlar patlayıp hasar verir ve yavaşlatır.",
+  "R dev bir bomba atar; merkezde daha çok, kenarda daha az hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kule yıkma",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Canı düşük kulenin altına W at; eşiğin altındaysa kule otomatik yıkılır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kaçış",
+   "tuslar": [
+    "W",
+    "W"
+   ],
+   "aciklama": "W'yi kendi yanına at ve patlatıp kendini savur; duvarların üzerinden bile kaçabilirsin.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Dürtme ve bölge",
+   "tuslar": [
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Mayınları rakibin yoluna saç, Q ile dürt ve R'yi merkezle tutturmaya çalış.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kule uzmanı",
+   "aciklama": "Ziggs'in kule yıkma yeteneği haritada baskı kurmanın anahtarıdır; dalgayı itip kuleleri W ile bitir."
+  },
+  {
+   "baslik": "W ile kendini savur",
+   "aciklama": "W ile kendini savurmak kaçış, kovalama ve duvar aşma için kullanılır; hasar almazsın."
+  },
+  {
+   "baslik": "R merkezi",
+   "aciklama": "R'nin merkezi çok daha fazla hasar verir; rakiplerin hareketini tahmin ederek at."
+  },
+  {
+   "baslik": "Mayınla kaçış yolu",
+   "aciklama": "E'yi kaçış yollarına saçarak rakiplerin seni kovalamasını zorlaştır."
+  }
+ ],
+ "hatalar": [
+  "W'yi kule eşiğini bilmeden boşa kullanmak.",
+  "R'yi kenarla vurup düşük hasar vermek.",
+  "Kaçış W'sini saldırıda harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile uzaktan hasar.",
+  "İlk büyü gücü eşyası sonrası dürtme.",
+  "Orta oyun: kule yıkma baskısı."
+ ]
+}

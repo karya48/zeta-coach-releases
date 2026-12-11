@@ -1,0 +1,87 @@
+{
+ "id": "Ekko",
+ "yama": "26.24",
+ "kit": "884c9651ba3a2683",
+ "kimlik": "Zamanı geri saran, tahmine dayalı W ile sersemleten ve üçüncü vuruşlarıyla patlayan bir suikastçı.",
+ "plan": [
+  "Pasif: Aynı hedefe her üçüncü saldırı veya hasar veren yetenek ek büyü hasarı verir; hedef şampiyonsa kısa bir hız patlaması kazanırsın.",
+  "Q bir cihaz fırlatır; şampiyona çarpınca veya menzil sonunda genişleyip yavaşlatır, sonra sana geri dönerken tekrar hasar verir.",
+  "W pasif olarak canı düşük rakiplere saldırılarına eksik cana göre ek hasar ekler. Aktif W gecikmeyle bir küre oluşturur; küreye sen girersen patlar, içindekileri sersemletir ve sana kalkan verir.",
+  "E atılır ve sonraki saldırına ek menzil verir; saldırı seni hedefe ışınlar.",
+  "R seni 4 saniye önceki konumuna ışınlar, varışta hasar verir ve son 4 saniyede kaybettiğin cana göre iyileştirir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile vur, E ile atılıp ışınlanan saldırıyla üçüncü vuruşu tamamla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sersemletme",
+   "tuslar": [
+    "W",
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "W'yi rakibin olacağı yere önceden at, Q ile yavaşlat, küre oluşunca E ile içine gir: sersemletme ve kalkan.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Zaman sıçraması",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Rakibe dal, hasarı ver ve kaçman gerektiğinde R ile 4 saniye önceki konumuna dön; varışta hasar verip iyileşirsin.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R'nin izi",
+   "aciklama": "R'nin gideceği yeri gösteren yansıman haritada görünür; dalmadan önce yansımanın güvenli bir yerde olduğundan emin ol."
+  },
+  {
+   "baslik": "W'yi önceden at",
+   "aciklama": "W kısa bir gecikmeyle oluşur; rakibin varacağı yere tahmin ederek at."
+  },
+  {
+   "baslik": "Üçüncü vuruş hızı",
+   "aciklama": "Pasifin şampiyona üçüncü vuruşta hız verir; takastan çıkarken kullan."
+  },
+  {
+   "baslik": "R hasarı da verir",
+   "aciklama": "R'nin vardığın yerde hasar vermesi, geri dönüşü bir saldırıya çevirmeyi sağlar: yansımayı rakiplerin yanına yerleştir."
+  }
+ ],
+ "hatalar": [
+  "R'nin yansıması tehlikeli bölgedeyken dalış yapmak.",
+  "W'yi rakibin mevcut konumuna atıp kaçırmak.",
+  "E'yi kaçış için saklamadan harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile güvenli dalışlar.",
+  "İlk büyü gücü eşyasıyla patlama.",
+  "Orta oyun: yan bölge yakalamaları."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Phase Dive"
+  }
+ ]
+}

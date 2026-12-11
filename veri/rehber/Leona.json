@@ -1,0 +1,86 @@
+{
+ "id": "Leona",
+ "yama": "26.24",
+ "kit": "54513bfc12dcb01b",
+ "kimlik": "Kılıcıyla atılıp kalkanıyla sersemleten, R ile birden fazla rakibi kilitleyen güneş savaşçısı destek.",
+ "plan": [
+  "Pasif: Hasar veren yeteneklerin rakiplere Güneş Işığı uygular; müttefik şampiyonlar o hedefe hasar verince ek büyü hasarı patlar.",
+  "Q sonraki saldırını sersemletici yapar.",
+  "W hasarı azaltır, zırh ve büyü direnci verir; sonra patlar ve bir rakibe değerse dirençler bir süre daha kalır.",
+  "E bir ışık kılıcı atar; vurulan son şampiyon köke bağlanır ve Leona ona atılır.",
+  "R güneş ışını indirir; vurulanlar yavaşlar, merkezdekiler sersemler."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik giriş",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E ile rakibe atıl, varır varmaz Q'lu saldırıyla sersemlet.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dayanıklı giriş",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W'yi açıp E ile gir; giriş sırasında gelen hasarı azaltırsın, sonra Q ile sersemlet.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak kilit",
+   "tuslar": [
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R'yi merkezle tuttur (sersemletir), E ile atılıp Q ile sersemletmeyi uzat.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E son şampiyona",
+   "aciklama": "E hattındaki son şampiyonu köke bağlar; arka hattaki taşıyıcıyı hedeflemek için açıyı ayarla."
+  },
+  {
+   "baslik": "W patlamasını tuttur",
+   "aciklama": "W'nin dirençleri uzatması için patlama bir rakibe değmeli; girişten sonra rakibin yanında kal."
+  },
+  {
+   "baslik": "Güneş Işığı",
+   "aciklama": "Taşıyıcın, senin yeteneğinle işaretlediğin rakibe vurunca ek hasar verir; takımınla aynı hedefe odaklan."
+  },
+  {
+   "baslik": "R merkezi",
+   "aciklama": "R'nin sersemletmesi sadece merkezdedir; hareket halindeki rakibin önüne at."
+  }
+ ],
+ "hatalar": [
+  "Takımın arkada değilken E ile girmek.",
+  "R'yi merkezle tutturamayıp sadece yavaşlatmak.",
+  "W'yi girişten çok önce harcamak."
+ ],
+ "guc": [
+  "Seviye 2: E-Q ile ilk giriş.",
+  "Seviye 6: R ile toplu kontrol.",
+  "Tank eşyalarıyla takım savaşı başlatma."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Shield of Daybreak"
+  }
+ ]
+}

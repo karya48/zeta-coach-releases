@@ -1,0 +1,87 @@
+{
+ "id": "Yunara",
+ "yama": "26.24",
+ "kit": "142b5755fedad3b7",
+ "kimlik": "Kritik vuruşlarıyla ek büyü hasarı veren, Serbest Bırakma ile saldırılarını yayan, R ile tüm yeteneklerini yükselten Ionialı nişancı.",
+ "plan": [
+  "Pasif: Kritik vuruşların ek büyü hasarı verir.",
+  "Q pasif olarak saldırılarına isabet başı büyü hasarı ekler ve saldırdıkça Serbest Bırakma biriktirir (şampiyonlarda daha çok). Aktif olarak Serbest Bırakma'yı tüketip birkaç saniye saldırı hızı ve ek hasar kazanırsın; bu sürede saldırıların yakın rakiplere de yayılır. Aşkın Hal'de Q anında birkaç saniye açılır.",
+  "W bir dua boncuğu atar: hasar verip yavaşlatır, ardından saniyede ek hasar verir. Aşkın Hal'de yerine bir lazer atarsın.",
+  "E hareket hızı kazanırsın (rakip şampiyona doğru daha çok). Aşkın Hal'de bunun yerine bir yöne atılırsın.",
+  "R birkaç saniye Aşkın Hal'e geçersin; temel yeteneklerin bu süre boyunca yükselir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Serbest Bırakma",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Saldırılarla Serbest Bırakma'yı doldur ve Q ile saldırı hızını patlat; saldırıların yakındakilere yayılır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "W ile yavaşlat ve saldırılarla hasarı sürdür.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Aşkın Hal",
+   "tuslar": [
+    "R",
+    "W",
+    "E",
+    "AA"
+   ],
+   "aciklama": "R ile Aşkın Hal'e geç: Q anında açılır, W lazere dönüşür, E atılmaya dönüşür. Lazerle vur ve atılmayla konum al.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R ile kaçış",
+   "aciklama": "Aşkın Hal'de E bir atılmaya dönüştüğü için R hem saldırı hem kaçış penceresidir."
+  },
+  {
+   "baslik": "Kritik ile ek hasar",
+   "aciklama": "Pasif kritiklere ek büyü hasarı verdiği için kritik eşyalarıyla uyumludur."
+  },
+  {
+   "baslik": "Q'yu dolu kullan",
+   "aciklama": "Q'yu Serbest Bırakma dolu iken kullan; yarım dolu Q açılmaz."
+  },
+  {
+   "baslik": "E kovalamada",
+   "aciklama": "Normal E rakibe doğru daha çok hız verir; kovalamada kullan."
+  }
+ ],
+ "hatalar": [
+  "Q'yu savaş başında boşa açmak.",
+  "R'yi kaçış ihtiyacı varken saldırıda tüketmek.",
+  "W'yi minyonlara harcayıp takasta kullanamamak."
+ ],
+ "guc": [
+  "İlk kritik eşya ile hasar artışı.",
+  "Seviye 6: R ile Aşkın Hal.",
+  "Geç oyun: yayılan saldırılarla takım savaşı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Cultivation of Spirit"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "Karthus",
+ "yama": "26.24",
+ "kit": "4aefc0f0a47fdacf",
+ "kimlik": "Öldükten sonra bile büyü yapmaya devam eden, R ile haritanın tamamındaki rakiplere hasar veren bir ölüm büyücüsü.",
+ "plan": [
+  "Pasif: Ölünce kısa süre ruh formunda kalırsın ve yetenek kullanmaya devam edebilirsin.",
+  "Q bir patlama yaratır; yalnızca tek bir rakibe değerse çok daha fazla hasar verir.",
+  "W bir duvar oluşturur; içinden geçen rakiplerin büyü direnci düşer ve yavaşlarlar.",
+  "E pasif olarak birim öldürünce mana verir; açılınca etrafına sürekli hasar veren bir aura oluşturur.",
+  "R 3 saniye kanallanır ve haritanın her yerindeki rakip şampiyonlara hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Tek hedef Q",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'yu rakibin tek başına olduğu noktaya at; tek hedef bonusu hasarı ikiye katlar.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvarlı kovalama",
+   "tuslar": [
+    "W",
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "W ile yavaşlat ve büyü direncini düşür, Q'ları art arda at ve E ile auranı aç.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Harita çapında R",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Birden fazla rakibin canı düşükken R ile bitir; savaş sonrası kaçanları temizlemek için idealdir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Ölümden sonra",
+   "tuslar": [
+    "Q",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Ruh formunda Q'larını kullan ve R'yi kanalla; ölmüş olsan bile öldürme alabilirsin.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'nin kanalı 3 saniyedir; takım arkadaşlarının savaşını izleyip rakiplerin canı düşükken başlat."
+  },
+  {
+   "baslik": "Q tek hedef",
+   "aciklama": "Minyonların yanındaki rakibe Q atmak hasarı düşürür; rakip minyonlardan uzaklaşınca at."
+  },
+  {
+   "baslik": "E açık kalmasın",
+   "aciklama": "E mana harcar; savaş bitince kapat."
+  },
+  {
+   "baslik": "Ruh formu",
+   "aciklama": "Ölmek üzereysen kalabalığın ortasında öl; ruh formunda yine hasar verirsin."
+  }
+ ],
+ "hatalar": [
+  "R'yi kimse öldürmeyecekken boşa harcamak.",
+  "E'yi açık bırakıp manasız kalmak.",
+  "Q'yu minyonların içindeki rakibe atmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile harita çapında öldürmeler.",
+  "Büyü gücü eşyalarıyla Q'ların güçlenmesi.",
+  "Geç oyun: takım savaşında ruh formu hasarı."
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "Kled",
+ "yama": "26.24",
+ "kit": "199668252f61eaae",
+ "kimlik": "Korkak kertenkelesi Skaarl'ın üstünde savaşan, düşünce yaya kalıp cesaret toplayarak yeniden binen deli bir yordle.",
+ "plan": [
+  "Pasif: Skaarl hasarı senin yerine alır; canı bitince yaya kalırsın. Yayayken yeteneklerin değişir ve şampiyonlara daha az hasar verirsin. Savaşarak cesaret toplarsın; cesaret dolunca yeniden binersin.",
+  "Q (binikken) bir ayı kapanı atar ve ilk değdiği şampiyona takılır; yanında belli bir süre kalırsan kapanı çekip rakibi çeker ve yavaşlatırsın.",
+  "W pasif olarak sonraki dört saldırına saldırı hızı verir; dördüncü vuruş azami cana göre ek hasar verir.",
+  "E atılır; bir şampiyona değerse hız kazanır ve kısa süre içinde aynı hedefin içinden geri atılabilirsin.",
+  "R bir bölgeye hücum eder, müttefiklere hız veren bir iz bırakır ve kalkan kazanırsın; ilk rastladığın şampiyona mesafeye göre artan hasarla çarparsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kapan çekme",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Kapanı tak, rakibin yanında kalıp çekilmesini bekle, E ile atılıp W'li saldırılarla vur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çift atılma",
+   "tuslar": [
+    "E",
+    "E",
+    "AA"
+   ],
+   "aciklama": "E bir şampiyona değerse ikinci E ile aynı hedefin içinden geri geç; takastan güvenle çık.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzun hücum",
+   "tuslar": [
+    "R",
+    "Q",
+    "E"
+   ],
+   "aciklama": "R ile takımını taşıyarak uzaktan hücum et, çarptığın rakibe Q ve E ile yüklen.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yeniden binme",
+   "aciklama": "Yaya kaldığında rakiplere hasar vererek cesaret topla; dolunca Skaarl'ın bir kısım canıyla yeniden binersin."
+  },
+  {
+   "baslik": "Dördüncü vuruş",
+   "aciklama": "W'nin dördüncü vuruşu azami cana göre hasar verir; takası dört saldırı tamamlayacak şekilde kur."
+  },
+  {
+   "baslik": "R ile takım taşıma",
+   "aciklama": "R'nin bıraktığı iz müttefiklere artan hız verir; takımını savaşa taşımak için uzun mesafeden kullan."
+  },
+  {
+   "baslik": "Kapanın yanında kal",
+   "aciklama": "Kapan çekilmeden önce rakibin yanında kalmalısın; rakip uzaklaşırsa bağ kopar."
+  }
+ ],
+ "hatalar": [
+  "Yayayken savaşı terk edip cesaret toplamamak.",
+  "Kapan takılıyken rakipten uzaklaşmak.",
+  "R'yi kısa mesafeden kullanıp hasarı düşürmek."
+ ],
+ "guc": [
+  "Seviye 2-3: koridorda sert takaslar.",
+  "Seviye 6: R ile takım taşıma.",
+  "İlk eşya sonrası yan koridor baskısı."
+ ]
+}

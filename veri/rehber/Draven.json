@@ -1,0 +1,71 @@
+{
+ "id": "Draven",
+ "yama": "26.24",
+ "kit": "66b3471e6e8b2259",
+ "kimlik": "Dönen baltalarını yakaladıkça hasarını sürdüren, Hayranlık yükleriyle bonus altın kazanan gösteriş meraklısı nişancı.",
+ "plan": [
+  "Q dönen balta hazırlar: sonraki saldırın ek hasar verir ve balta havaya seker. Yakalarsan yeni bir balta hazırlarsın; aynı anda iki balta tutabilirsin.",
+  "W hayalet olma, hareket ve saldırı hızı verir; balta yakalamak W'nin bekleme süresini yeniler.",
+  "Pasif: Balta yakalamak ve minyon/canavar/kule öldürmek Hayranlık yükü kazandırır; şampiyon öldürünce yüklere göre bonus altın alırsın.",
+  "R iki büyük balta atar; bir şampiyona çarpınca ya da yeniden kullanınca geri döner. Rakibin canı, Hayranlık yüklerine bağlı eşiğin altına düşecekse infaz eder."
+ ],
+ "kombolar": [
+  {
+   "ad": "Balta döngüsü",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "İki baltayı da dönüşümlü kullan; her saldırıdan sonra baltanın düşeceği yere yürü ve yakala.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kovalama",
+   "tuslar": [
+    "W",
+    "E",
+    "AA"
+   ],
+   "aciklama": "W hızıyla yetiş, E ile rakibi yana it ve yavaşlat, dönen baltalarla saldır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak bitirme",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "R'yi kaçan rakibe at; ıskalamaya başlarsa yeniden kullanıp baltaların geri dönüşte vurmasını sağla.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Balta yönü",
+   "aciklama": "Balta, yürüdüğün yöne doğru düşer; kaçarken veya kovalarken hareket yönünü baltayı yakalayacağın yere göre ayarla."
+  },
+  {
+   "baslik": "W yenileme",
+   "aciklama": "Her yakaladığın balta W'yi yeniler; balta zinciri sürdükçe sürekli hızlısın."
+  },
+  {
+   "baslik": "R'yi geri çağır",
+   "aciklama": "R'yi yeniden kullanmak baltaları erken döndürür; dönüş yolunda iki kez vurmak mümkün olur."
+  },
+  {
+   "baslik": "Hayranlık altını",
+   "aciklama": "Öldürmeler Hayranlık yüküne göre bonus altın verir; ölürsen yüklerin bir kısmını kaybedersin, gereksiz risk alma."
+  }
+ ],
+ "hatalar": [
+  "Baltayı yakalamak için kule menziline veya rakip yeteneklerine yürümek.",
+  "Q olmadan uzun takasa girmek.",
+  "Ölüp Hayranlık yüklerini kaybetmek."
+ ],
+ "guc": [
+  "Seviye 1-3: koridorun en sert takaslarından biri.",
+  "İlk eşya ile öldürme gücü.",
+  "Biriken Hayranlık ile altın kartopu."
+ ]
+}

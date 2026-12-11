@@ -1,0 +1,86 @@
+{
+ "id": "Fizz",
+ "yama": "26.24",
+ "kit": "5378f9fb4de6d269",
+ "kimlik": "Mızrağının üstüne zıplayarak hedeflenemez olan, köpekbalığı R'si ile tek kombo öldüren balık suikastçı.",
+ "plan": [
+  "Pasif: Birimlerin içinden geçebilirsin ve tüm kaynaklardan sabit miktarda daha az hasar alırsın.",
+  "Q bir rakibin içinden atılır; W saldırılarına kanama ekler ve aktif olarak sonraki saldırını güçlendirir.",
+  "E ile mızrağına zıplayıp kısa süre hedeflenemez olursun; inerken etrafa hasar verip yavaşlatırsın. Hedeflenemezken yeniden kullanırsan tekrar atılırsın (daha küçük alan, yavaşlatma yok).",
+  "R ilk değdiği şampiyona yapışan bir balık atar; balık ne kadar uzağa giderse yavaşlatma ve köpekbalığı hasarı o kadar artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "W",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q ile atıl, W'li saldırıyla vur ve rakip karşılık verirken E ile kaç.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzak köpekbalığı",
+   "tuslar": [
+    "R",
+    "Q",
+    "W",
+    "AA",
+    "E"
+   ],
+   "aciklama": "R'yi mümkün olduğunca uzaktan at (daha fazla hasar ve yavaşlatma), sonra Q, W ve E ile köpekbalığı patlamadan önce hasarı tamamla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "E ile R garantisi",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "E ile zıplayıp inmeden önce R at; rakibin balıktan kaçması zorlaşır.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E ile savuşturma",
+   "aciklama": "E sırasında hedeflenemezsin; rakibin en önemli yeteneğini E ile savuştur."
+  },
+  {
+   "baslik": "R mesafesi",
+   "aciklama": "Balık uzaktan yapışırsa daha güçlüdür; kısa mesafeden atılan R zayıftır."
+  },
+  {
+   "baslik": "W yenileme",
+   "aciklama": "W'li saldırı hedefi öldürürse mana iade edilir ve bekleme süresi çok kısalır; dalgada son vuruşu W ile yap."
+  },
+  {
+   "baslik": "İki aşamalı E",
+   "aciklama": "E'yi ikinci kez kullanmak inişi erkene çeker; kaçarken mesafe kazanmak için kullan."
+  }
+ ],
+ "hatalar": [
+  "E'yi girişte harcayıp savuşturamamak.",
+  "R'yi kısa mesafeden atıp hasarı düşürmek.",
+  "Seviye 6'dan önce kontrolsüz takaslar."
+ ],
+ "guc": [
+  "Seviye 3: Q-W-E ile güçlü takas.",
+  "Seviye 6: R ile tek kombo.",
+  "İlk büyü gücü eşyasıyla yan koridor suikastı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Seastone Trident"
+  }
+ ]
+}

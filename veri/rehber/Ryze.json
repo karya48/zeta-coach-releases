@@ -1,0 +1,73 @@
+{
+ "id": "Ryze",
+ "yama": "26.24",
+ "kit": "2a129f03ac36d302",
+ "kimlik": "Akış (Flux) yayıp Q ile zincirleme patlatan, mana ile güçlenen, R ile takımını ışınlayan rün büyücüsü.",
+ "plan": [
+  "Pasif: Yeteneklerin bonus mananla ek hasar verir; yetenek gücün azami mananı yüzde olarak artırır.",
+  "Q ilk değdiği rakibe hasar verir. Hedefte Akış varsa tüketilir, Q daha çok hasar verir ve Akış'lı yakın rakiplere seker. W ve E, Q'nun bekleme süresini yeniler ve rün yükler; yeterli rün varken Q hız verir.",
+  "W hasar verip yavaşlatır; hedefte Akış varsa tüketilir ve yavaşlatma yerine köke bağlar.",
+  "E bir küre atar; hedefe ve yakınındakilere Akış uygular. Zaten Akış'lı rakiplere vurursa Akış daha da yayılır.",
+  "R pasif olarak Akış'lı hedeflere Q bonusunu artırır. Aktif olarak bir portal açar; birkaç saniye sonra yakındaki müttefikler hedef noktaya ışınlanır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "E ile Akış uygula, Q ile tüket ve hasarı artır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kök kombosu",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile Akış koy, W ile köke bağla (Akış tüketilir), Q ile vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Dalga temizliği",
+   "tuslar": [
+    "E",
+    "Q",
+    "E",
+    "Q"
+   ],
+   "aciklama": "E ile minyonlara Akış yay, Q ile zincirleme patlat; E-Q ritmiyle dalgayı hızla temizle.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E-Q ritmi",
+   "aciklama": "E ve W, Q'nun bekleme süresini yenilediği için Ryze'ın hasarı E-Q-W-Q gibi ritimlere dayanır."
+  },
+  {
+   "baslik": "W ile kök",
+   "aciklama": "W'yi Akış'lı hedefe kullanırsan köke bağlar; kontrol için önce E at."
+  },
+  {
+   "baslik": "R portalı",
+   "aciklama": "R takımını uzak bir noktaya ışınlar; kuşatma, kaçış veya sürpriz saldırı için kullan. Portal açılırken rakip görebilir."
+  },
+  {
+   "baslik": "Mana",
+   "aciklama": "Mana eşyaları Ryze'ın hasarını da artırır; pasifinden dolayı mana Ryze için hem kaynak hem güçtür."
+  }
+ ],
+ "hatalar": [
+  "W'yi Akış olmadan kullanıp sadece yavaşlatmak.",
+  "E-Q ritmini bozup Q yenilemesini kaçırmak.",
+  "R portalını görünür ve tehlikeli bir yerde açmak."
+ ],
+ "guc": [
+  "Mana eşyalarıyla orta oyun gücü.",
+  "Seviye 6: R ile harita oyunu.",
+  "Geç oyun: sürekli hasar."
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "Zeri",
+ "yama": "26.24",
+ "kit": "ece950ecf8e2229e",
+ "kimlik": "Saldırıları yetenek sayılan, E ile duvarların üzerinden kayan, R ile aşırı yüklenip zincirleme ateş eden Zaun koşucusu.",
+ "plan": [
+  "Pasif: Saldırıların büyü hasarı verir ve yetenek sayılır. Hareket etmek ve Q kullanmak sırt çantanda enerji biriktirir; tam dolunca sonraki saldırın ek hasar verir.",
+  "Q bir seri atış yapar ve ilk vurulana hasar verir; saldırı sayılır (Zeri'nin ana hasar kaynağı).",
+  "W bir elektrik dalgası atar; ilk vurduğunu yavaşlatır. Bir araziye çarparsa lazere dönüşüp alanda etkiler ve şampiyonlara kritik vurur.",
+  "E kısa bir atılma yapar; değdiği araziyi atlayarak çok daha uzağa gidersin. Birkaç saniye Q atışların delip geçer ve ilk hedefe ek hasar verir. Saldırılar E'nin bekleme süresini kısaltır (kritikler daha çok).",
+  "R etrafına elektrik patlaması yayar; bir şampiyona değerse saldırı ve hareket hızı kazanırsın. Şampiyonlara vurmak süreyi uzatır ve hız yükü verir; Q üçlü atışa dönüşüp yakındakilere zincirlenir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Duvar kayması",
+   "tuslar": [
+    "E",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "E'yi bir duvara doğru kullan: duvarın üzerinden kayıp beklenmedik açıdan delici Q'larla ateş et.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvar lazeri",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "W'yi önündeki bir duvara doğru at; dalga duvara çarpınca lazere dönüşür, alandaki rakiplere ulaşır ve şampiyonlara kritik vurur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Aşırı yük",
+   "tuslar": [
+    "R",
+    "Q",
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "R ile şampiyonlara değ, zincirlenen Q'larla vur ve hızlandıkça E ile konum değiştir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hareket hâlinde ateş",
+   "aciklama": "Zeri'nin Q'su hareket ederken de kullanılır; durmadan kayarak ateş et."
+  },
+  {
+   "baslik": "Duvar haritası",
+   "aciklama": "E'nin uzun mesafesi duvarlara bağlıdır; savaşı duvarlara yakın kur."
+  },
+  {
+   "baslik": "Kritik ve E",
+   "aciklama": "Kritik vuruşlar E'yi daha çok kısaltır; kritik eşyalarıyla daha sık kayarsın."
+  },
+  {
+   "baslik": "R süresi",
+   "aciklama": "R sırasında şampiyonlara vurmaya devam etmek süreyi uzatır; savaştan kopma."
+  }
+ ],
+ "hatalar": [
+  "E'yi duvarsız açık alanda kısa mesafeyle harcamak.",
+  "W'yi duvara çarptırmadan sadece yavaşlatma için atmak.",
+  "R sırasında şampiyonlara vurmayıp süreyi kısa tutmak."
+ ],
+ "guc": [
+  "İlk kritik eşyalar sonrası hız ve hasar.",
+  "Seviye 6: R ile takım savaşı.",
+  "Geç oyun: yüksek hareketli taşıyıcı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Spark Surge"
+  }
+ ]
+}

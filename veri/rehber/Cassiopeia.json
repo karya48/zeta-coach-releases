@@ -1,0 +1,78 @@
+{
+ "id": "Cassiopeia",
+ "yama": "26.24",
+ "kit": "01453f8dc793f55d",
+ "kimlik": "Zehirlediği rakiplere E'yi durmadan basan, sürekli hasar veren bir yılan büyücü.",
+ "plan": [
+  "Pasif: Bütün hareket hızı bonusları Cassiopeia'da daha etkilidir.",
+  "Q rakipleri zehirler; bir şampiyona değerse azalan bir hareket hızı kazanırsın.",
+  "E'nin bekleme süresi çok kısadır; zehirli rakiplere ek hasar verir ve seni iyileştirir. E ile bir birim öldürürsen mana geri kazanırsın.",
+  "W bulutları içindeki rakipleri zehirler, yavaşlatır ve yere bağlar (atılma kullanamazlar).",
+  "R sana bakan rakipleri sersemletir, arkası dönük olanları yavaşlatır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "E",
+    "E",
+    "E"
+   ],
+   "aciklama": "Q ile zehirle ve zehir sürerken E'yi art arda bas.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kaçışı engelle",
+   "tuslar": [
+    "W",
+    "Q",
+    "E",
+    "E"
+   ],
+   "aciklama": "W bulutu ile rakibin atılmalarını kapat, Q ile zehirle ve E'lerle yüklen.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Savaş açılışı",
+   "tuslar": [
+    "R",
+    "Q",
+    "W",
+    "E",
+    "E",
+    "E"
+   ],
+   "aciklama": "Sana dönük rakipleri R ile sersemlet, ardından Q ve W ile zehirleyip E'lerle hasar ver.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E ile son vuruş",
+   "aciklama": "E ile minyon öldürmek mana iade eder; koridorda manasız kalmamak için son vuruşları E ile yap."
+  },
+  {
+   "baslik": "Yere bağlama",
+   "aciklama": "W'deki rakipler atılma ve sıçrama yeteneklerini kullanamaz; atılmalı şampiyonlara karşı en güçlü aracın."
+  },
+  {
+   "baslik": "R yönü",
+   "aciklama": "R yalnızca sana bakan rakipleri sersemletir; rakip üstüne gelirken kullanırsan sersemlemesi kesin olur."
+  },
+  {
+   "baslik": "Q hızı",
+   "aciklama": "Q bir şampiyona değince hız kazanırsın; mesafeyi korumak için kullan."
+  }
+ ],
+ "hatalar": [
+  "Zehirsiz rakibe E basmak.",
+  "R'yi arkası dönük rakiplere atıp sadece yavaşlatmak.",
+  "Mana yönetmeden E spamlamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile savaş kontrolü.",
+  "Mana eşyası sonrası sürekli takas.",
+  "Geç oyun: çok yüksek sürekli hasar."
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "Rumble",
+ "yama": "26.24",
+ "kit": "8c645e597291f90b",
+ "kimlik": "Isıyı yöneterek yeteneklerini güçlendiren, alev püskürtüp R ile yanan bir hat çizen yordle tamircisi.",
+ "plan": [
+  "Pasif: Her yetenek ısı verir. %50 ısıda Tehlike Bölgesi'ne girersin ve temel yeteneklerin güçlenir. %100 ısıda aşırı ısınırsın: saldırıların güçlenir ama birkaç saniye yetenek kullanamazsın.",
+  "Q önüne birkaç saniye alev püskürtür; azami cana göre hasar verir.",
+  "W kalkan ve kısa süreli hız verir.",
+  "E elektrikli bir zıpkın atar; yavaşlatır ve büyü direncini düşürür. Zaten bu yetenekle yavaşlamış rakibe vurursan yavaşlatma ve direnç düşüşü artar.",
+  "R bir roket hattı fırlatır; arkasında yanan, yavaşlatan bir iz bırakır. Kullanırken tıklayıp sürükleyerek hattın yönünü belirlersin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Tehlike Bölgesi takası",
+   "tuslar": [
+    "W",
+    "W",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Takastan önce W ile ısıyı %50'ye çıkar, sonra güçlenmiş Q ve E ile vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile yavaşlat, Q alevini rakibe tut, W ile kalkan al.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hat çizme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R'yi rakiplerin kaçış yoluna veya dar orman geçitlerine sürükleyerek çiz; yavaşlatma ve yanma ile alanı kapatır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Isı yönetimi",
+   "aciklama": "Aşırı ısınırsan yetenek kullanamazsın; savaş sırasında %100'e çıkmamaya çalış, gerekirse bir yeteneği beklet."
+  },
+  {
+   "baslik": "Tehlike Bölgesi hazırlığı",
+   "aciklama": "Savaştan hemen önce W gibi düşük riskli yeteneklerle ısıyı %50'ye çıkar."
+  },
+  {
+   "baslik": "R açısı",
+   "aciklama": "R'yi takım savaşında rakiplerin uzunlamasına dizildiği yönde çizmek çok kişiye değer."
+  },
+  {
+   "baslik": "İkinci E",
+   "aciklama": "E'nin ikinci isabeti daha güçlüdür; iki yükü kısa aralıkla kullan."
+  }
+ ],
+ "hatalar": [
+  "Savaşta aşırı ısınıp yeteneksiz kalmak.",
+  "R'yi rakiplerin kolayca çıkabileceği yöne çizmek.",
+  "Tehlike Bölgesi'ni hazırlamadan takasa girmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile takım savaşı.",
+  "İlk büyü gücü eşyası sonrası güçlü takas.",
+  "Takım savaşında R ile alan kontrolü."
+ ]
+}

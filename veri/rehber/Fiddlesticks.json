@@ -1,0 +1,72 @@
+{
+ "id": "Fiddlesticks",
+ "yama": "26.24",
+ "kit": "c223cad6b4397886",
+ "kimlik": "Görünmeden yaklaşıp korku saçan, R ile kargalarla takım savaşına inen korku tanrısı bir ormancı.",
+ "plan": [
+  "Pasif: Görüş totemin yerine korkuluk heykelleri kullanırsın; rakipler bunları Fiddlesticks sanabilir.",
+  "Q pasif olarak, görünmüyorken ve savaş dışındayken (veya korkuluk taklidi yaparken) bir yetenekle verdiğin hasar rakibi korkutur. Aktif Q da korkutur; yakın zamanda korkmuş hedefe daha çok hasar verir.",
+  "W yakındaki rakiplerin canını emer; kesintisiz biterse bekleme süresinin büyük kısmı düşer.",
+  "E hasar verip yavaşlatır; merkezdeki rakipler susturulur.",
+  "R bir süre kanallanır, sonra hedef bölgeye ışınlanıp kargalarla hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Görünmez gank",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Görünmeden yaklaş: E ile sustur ve pasif korku tetiklensin, Q ile tekrar korkut, W ile can em.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kargalı iniş",
+   "tuslar": [
+    "R",
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Görünmeyen bir yerden R'yi kanalla, kalabalığın ortasına in, E ile sustur, W ile em ve Q ile korkut.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Korkuluk aldatması",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Rakipler korkuluk heykellerini sen sanabilir; heykellerin yanında hareketsiz durarak rakibi şaşırt.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Görünmez başla",
+   "aciklama": "Pasif korku yalnızca görünmezken veya korkuluk taklidindeyken tetiklenir; çalılıktan ve sisten başla."
+  },
+  {
+   "baslik": "W'yi tamamla",
+   "aciklama": "W kesilmeden biterse bekleme süresi büyük oranda azalır; orman temizliğinde de W'yi tam kanalla."
+  },
+  {
+   "baslik": "R kanalı",
+   "aciklama": "R kanallanırken kesilebilir; görünmeyen ve güvenli bir yerden başlat."
+  },
+  {
+   "baslik": "Susturma merkezi",
+   "aciklama": "E'nin merkezine denk getirilen rakipler susturulur; tam merkez için hedefin ortasına nişan al."
+  }
+ ],
+ "hatalar": [
+  "R'yi görünür bir yerden kanallayıp kesilmek.",
+  "W'yi yarıda kesip bekleme süresi indirimini kaybetmek.",
+  "Görünürken pasif korkuya güvenmek."
+ ],
+ "guc": [
+  "Seviye 3: korkulu gank'ler.",
+  "Seviye 6: R ile takım savaşı inişleri.",
+  "Büyü gücü eşyalarıyla alan hasarı."
+ ]
+}

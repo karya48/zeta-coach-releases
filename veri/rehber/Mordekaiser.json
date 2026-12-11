@@ -1,0 +1,77 @@
+{
+ "id": "Mordekaiser",
+ "yama": "26.24",
+ "kit": "26dda6f256671019",
+ "kimlik": "Rakibini Ölüm Diyarı'na çekip bire bir dövüşe zorlayan, hasarını kalkana çeviren demir hayalet.",
+ "plan": [
+  "Pasif: Şampiyon veya canavarlara 3 saldırı/yetenek isabet ettirince güçlü bir hasar aurası ve hız kazanırsın.",
+  "Q yere vurur; yalnızca tek bir rakibe değerse çok daha fazla hasar verir.",
+  "W pasif olarak verdiğin ve aldığın hasarın bir kısmını biriktirir; aktif olarak biriken miktarı kalkan olarak alırsın, yeniden kullanınca kalan kalkanın bir kısmını cana çevirirsin.",
+  "E pasif olarak büyü delme verir; aktif olarak rakipleri kendine doğru çeker.",
+  "R bir şampiyonu Ölüm Diyarı'na çeker ve temel istatistiklerinin bir kısmını çalarsın; orada öldürürsen çaldığın istatistikler rakip yeniden doğana kadar sende kalır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E ile çek, Q'yu tek hedefe vur, saldırılarla pasifi aç.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzun dövüş",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Dövüş uzadıkça W ile kalkan al, sonra yeniden kullanıp cana çevir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Diyar düellosu",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "R ile taşıyıcıyı ya da en tehlikeli rakibi diyara çek; takımından kopar, bire bir dövüşte kazan.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Tek hedef Q",
+   "aciklama": "Q'nun bonus hasarı yalnızca tek rakibe değince gelir; minyonların arasında kullanma."
+  },
+  {
+   "baslik": "R hedefi",
+   "aciklama": "R ile rakip takımın taşıyıcısını veya seni en çok zorlayacak rakibi diyara çek; diyarda takım arkadaşları yardım edemez."
+  },
+  {
+   "baslik": "W'yi cana çevir",
+   "aciklama": "Savaş bitmek üzereyken kalkanı cana çevirmek hayatta kalmayı sağlar."
+  },
+  {
+   "baslik": "E ile kombo",
+   "aciklama": "E'nin çekmesi Q'nun menziline sokmanın en kolay yoludur."
+  }
+ ],
+ "hatalar": [
+  "Q'yu minyonların içindeki rakibe vurmak.",
+  "R'yi kazanamayacağın bir rakibe kullanmak.",
+  "W kalkanını cana çevirmeyi unutmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile düello.",
+  "İlk eşya sonrası yan koridor gücü.",
+  "Takım savaşında taşıyıcıyı diyara çekme."
+ ]
+}

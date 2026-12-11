@@ -1,0 +1,73 @@
+{
+ "id": "Nocturne",
+ "yama": "26.24",
+ "kit": "8765b6d45b80e564",
+ "kimlik": "R ile haritayı karartıp uzaktan rakibe atılan, W ile bir yeteneği engelleyen kabus ormancısı.",
+ "plan": [
+  "Pasif: Birkaç saniyede bir sonraki saldırın etrafa ek hasar verip seni iyileştirir; saldırıların bu süreyi kısaltır.",
+  "Q bir gölge bıçağı atar; geride iz bırakır (vurulan şampiyonlar da iz bırakır). İz üzerinde hayalet olur, hız ve saldırı gücü kazanırsın.",
+  "W pasif olarak saldırı hızı verir; aktif olarak kısa süre sonraki rakip yeteneğini engelleyen bir kalkan oluşturur. Bir yetenek engellenirse saldırı hızı daha da artar.",
+  "E bir rakibe bağ atar; bağ kopmazsa korkutur. Korkmuş rakiplere doğru hız kazanırsın.",
+  "R haritayı karartır: rakiplerin görüş mesafesi düşer ve müttefiklerini göremezler. Süre içinde yeniden kullanarak bir rakip şampiyona atılırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Uzak dalış",
+   "tuslar": [
+    "R",
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R ile haritayı karart, uzaktan rakibe atıl, E bağını at ve Q izi ile hız kazanıp bağın kopmamasını sağla.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Yetenek engelleme",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Rakibin en önemli kontrol yeteneği gelirken W aç; engellersen saldırı hızın artar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile iz bırak, iz üzerinde saldırı gücü kazanarak vur, E bağını tamamla.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R'nin iki etkisi",
+   "aciklama": "R yalnızca atılma değil, rakiplerin görüşünü de kısıtlar; takım savaşını R karartmasıyla başlatmak rakip koordinasyonunu bozar."
+  },
+  {
+   "baslik": "Bağı kopartma",
+   "aciklama": "E bağı rakip uzaklaşırsa kopar; Q izinin hızıyla rakibin yanında kal."
+  },
+  {
+   "baslik": "W zamanlaması",
+   "aciklama": "W kısa sürer; erken basma, kontrol yeteneği gelince bas."
+  },
+  {
+   "baslik": "Q izi",
+   "aciklama": "Q izinde hızlı ve güçlüsün; savaşı izin üzerinde sürdür."
+  }
+ ],
+ "hatalar": [
+  "R ile tek başına dalıp takımsız kalmak.",
+  "W'yi kontrol gelmeden harcamak.",
+  "E bağını rakip kaçarken kopartmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile harita çapında dalış.",
+  "İlk eşya sonrası yan koridor yakalamaları.",
+  "Orta oyun: R ile görüş kesip takım savaşı."
+ ]
+}

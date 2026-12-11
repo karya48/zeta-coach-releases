@@ -1,0 +1,74 @@
+{
+ "id": "Rakan",
+ "yama": "26.24",
+ "kit": "17ddf7d76fb17da7",
+ "kimlik": "Müttefiklerine atılıp kalkan veren, büyük girişlerle rakipleri havaya kaldıran, R ile dokunduğu herkesi büyüleyen gösterişli destek.",
+ "plan": [
+  "Pasif: Belirli aralıklarla kalkan kazanırsın.",
+  "Q ilk değdiği rakibe hasar veren bir tüy atar; şampiyon veya destansı canavara değerse kısa süre sonra ya da bir müttefik şampiyona dokununca sen ve yakındaki müttefikler iyileşirsiniz.",
+  "W atılıp havada döner ve indiğin yerdeki rakipleri havaya kaldırırsın.",
+  "E bir müttefik şampiyona atılıp ona kalkan verirsin; kısa süre içinde bir kez daha kullanabilirsin.",
+  "R hız kazanırsın; dokunduğun her rakibe ilk temasta hasar verip büyülersin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Giriş",
+   "tuslar": [
+    "W",
+    "R"
+   ],
+   "aciklama": "W ile atılıp havaya kaldır, R ile hızlanıp etraftaki rakiplere dokunarak büyüle.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kaçışlı giriş",
+   "tuslar": [
+    "E",
+    "W",
+    "E"
+   ],
+   "aciklama": "Müttefiğine E ile atıl, W ile rakiplere gir ve ikinci E ile müttefiğe geri dön.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçralı giriş",
+   "tuslar": [
+    "F",
+    "W",
+    "AA",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Sıçra ile rakibin yanına geç ve hemen W kullan; ardından saldırı, Q ve E ile müttefiğine dön. Topluluk rehberlerinde seviye 6 öncesi sürpriz giriş olarak önerilir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E ile menzil",
+   "aciklama": "E müttefiğe atılmayı sağlar; arka hattaki müttefikten öne dalış yapmak için uzun bir giriş zinciri kurabilirsin."
+  },
+  {
+   "baslik": "R dokunuşları",
+   "aciklama": "R'de her rakibe yalnızca ilk temas büyüler; kalabalığın etrafında dolaşarak çok rakibe dokun."
+  },
+  {
+   "baslik": "Q iyileşmesi",
+   "aciklama": "Q isabet ettikten sonra bir müttefiğe dokunursan iyileşme hemen gelir."
+  },
+  {
+   "baslik": "Takımla birlikte",
+   "aciklama": "Rakan'ın girişleri takım hazırken anlamlıdır; tek başına girersen geri dönüşün olmaz."
+  }
+ ],
+ "hatalar": [
+  "E'yi kaçış için saklamadan iki kez kullanmak.",
+  "R ile hep aynı rakibe dokunup diğerlerini kaçırmak.",
+  "Takım hazır değilken W ile girmek."
+ ],
+ "guc": [
+  "Seviye 2-3: W girişleri.",
+  "Seviye 6: R ile toplu büyüleme.",
+  "Takım savaşında çoklu kontrol."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "Lux",
+ "yama": "26.24",
+ "kit": "e605e463508518ca",
+ "kimlik": "Işık bağıyla iki rakibi köke bağlayan, R lazeri ile uzaktan patlatan bir ışık büyücüsü.",
+ "plan": [
+  "Pasif: Hasar veren yeteneklerin hedefi birkaç saniye enerjiyle yükler; sonraki saldırın bu enerjiyi patlatıp ek büyü hasarı verir.",
+  "Q ilk iki rakibi köke bağlar ve hasar verir.",
+  "W asasını fırlatır; gidişte ve dönüşte geçtiği müttefiklere kalkan verir.",
+  "E bir ışık alanı oluşturur; yavaşlatır ve görünür kılar. Süre dolunca veya yeniden kullanınca patlar.",
+  "R bir çizgi boyunca uzun menzilli ışın atar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik kombo",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "AA"
+   ],
+   "aciklama": "Q ile köke bağla, E'yi üstüne at ve patlat, R ile bitir, pasifi saldırıyla patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dürtme",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "E ile uzaktan vur ve menzile girebiliyorsan pasifi saldırıyla patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzak bitirme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Haritada kaçan az canlı rakibe R gönder; uzun menzil ve hızlı yükleme vardır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q iki hedef",
+   "aciklama": "Q ilk iki rakibi köke bağlar; bir minyon araya girerse rakip yine köke bağlanabilir ama ilk hedef minyon olur."
+  },
+  {
+   "baslik": "Pasif patlatma",
+   "aciklama": "Her yetenekten sonra saldırı yapmak pasif hasarı alır; menzil izin veriyorsa patlat."
+  },
+  {
+   "baslik": "R ile pasif",
+   "aciklama": "R de pasifi uygular ve tüketir; köke bağlanan rakibe E, R ve saldırı ile tam hasar ver."
+  },
+  {
+   "baslik": "Kalkan dönüşü",
+   "aciklama": "W'nin dönüşünde de kalkan verir; asayı müttefiklerin üstünden geçecek şekilde at."
+  }
+ ],
+ "hatalar": [
+  "Q'yu ıskalayıp konumunu kaybetmek.",
+  "R'yi rakip köke bağlanmadan atıp ıskalamak.",
+  "Pasifi patlatmayı unutmak."
+ ],
+ "guc": [
+  "Seviye 6: Q-E-R ile uzaktan öldürme.",
+  "İlk büyü gücü eşyasıyla patlama.",
+  "Orta oyun: dürtme ve yakalama."
+ ]
+}

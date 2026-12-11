@@ -1,0 +1,69 @@
+{
+ "id": "Jinx",
+ "yama": "26.24",
+ "kit": "dd67ea5450f8c16f",
+ "kimlik": "Minigün ile roketatar arasında geçiş yapan, öldürmelerden sonra çılgına dönen bir nişancı.",
+ "plan": [
+  "Pasif: Bir şampiyon, destansı canavar veya yapı öldürmeye katıldığında çok büyük hareket ve saldırı hızı kazanırsın.",
+  "Q silah değiştirir: roketatar alan hasarı ve ek menzil verir ama mana harcar; minigün saldırıları biriken saldırı hızı verir.",
+  "W uzun menzilli bir şok atar; ilk değdiği rakibi yavaşlatır ve görünür kılar.",
+  "E üç tuzak bırakır; rakip şampiyona değince patlayıp köke bağlar.",
+  "R haritanın her yerine gidebilen bir roket atar; ilk değdiği şampiyonda patlar, eksik cana göre artan hasar verir ve ilk saniye boyunca hasarı artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Roket dürtmesi",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Roketatara geçip menzil avantajıyla rakibe ve yakınındaki minyonlara alan hasarı ver; sonra minigüne dön.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tuzak kilidi",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Tuzakları rakibin kaçış yoluna at; köke bağlanan rakibe W ile yavaşlatıp vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak bitirme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Az canlı ve kaçan rakibe R gönder; uzaktan atılan roket daha çok hasar verir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Silah seçimi",
+   "aciklama": "Dalga temizlemede ve dürtmede roketatar, tek hedef ve uzun dövüşte minigün kullan."
+  },
+  {
+   "baslik": "Çılgınlık zinciri",
+   "aciklama": "Bir öldürmeye katılmak pasifini açar; takım savaşında bir öldürmeden sonra hızlanıp bir sonraki hedefe geç."
+  },
+  {
+   "baslik": "Savunma tuzakları",
+   "aciklama": "Rakip üstüne atlayacakken E'yi kendi önüne at; dalan rakip köke bağlanır."
+  },
+  {
+   "baslik": "Mana",
+   "aciklama": "Roketatar saldırıları mana harcar; minigünü unutursan manasız kalırsın."
+  }
+ ],
+ "hatalar": [
+  "Roketatarda unutup manasız kalmak.",
+  "E'yi kaçış için saklamamak.",
+  "R'yi kendi takımının alacağı öldürmeye harcamak."
+ ],
+ "guc": [
+  "İki eşya sonrası takım savaşı gücü.",
+  "Pasif ile takım savaşında zincirleme öldürmeler.",
+  "Geç oyun: en yüksek sürekli hasar."
+ ]
+}

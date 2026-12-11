@@ -1,0 +1,87 @@
+{
+ "id": "Rengar",
+ "yama": "26.24",
+ "kit": "828bce8828fc9b64",
+ "kimlik": "Çalılıktan sıçrayan, yetenek kullandıkça Vahşet biriktirip güçlenmiş yetenek açan, R ile görünmez avlanan bir avcı.",
+ "plan": [
+  "Pasif: Çalılıktayken temel saldırınla hedefe sıçrarsın. Yetenek kullandıkça Vahşet biriktirirsin; Vahşet doluyken sonraki yeteneğin güçlenir. Şampiyon öldürmeleri kolyene ganimet ekler ve bonus saldırı gücü verir.",
+  "Q sonraki 2 saldırına saldırı hızı ekler, ilki ek hasar verir; güçlenmiş Q daha çok hasar ve saldırı hızı verir.",
+  "W kükreyip etrafa hasar verir ve son birkaç saniyede aldığın hasarın bir kısmını iyileştirir; güçlenmiş W ayrıca kontrol etkilerini temizler.",
+  "E bir bola atar; vurulan rakibi görünür kılıp yavaşlatır. Güçlenmiş E köke bağlar.",
+  "R hız ve en yakın rakip şampiyonun etrafında gerçek görüş verir; birkaç saniye sonra kamuflajlanıp çalılık olmadan da sıçrayabilirsin. En yakın şampiyona sıçramak ek hasar verir ve zırhını düşürür."
+ ],
+ "kombolar": [
+  {
+   "ad": "Çalılık sıçraması",
+   "tuslar": [
+    "AA",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Çalılıktan rakibe sıçra, havadayken Q'yu hazırla ve E ile yavaşlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Köklü giriş",
+   "tuslar": [
+    "AA",
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Vahşet doluyken sıçra, güçlenmiş E ile köke bağla, Q ve W ile bitir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "R avı",
+   "tuslar": [
+    "R",
+    "AA",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R ile görünmez yaklaş, rakibe sıçra (ek hasar ve zırh düşürme), E ve Q ile patlat.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Vahşet seçimi",
+   "aciklama": "Vahşet doluyken hangi yeteneği güçlendireceğin önemli: patlama için Q, kontrol için E, hayatta kalma ve kontrol temizleme için W."
+  },
+  {
+   "baslik": "Çalılıkları kullan",
+   "aciklama": "Çalılık olmayan yerde sıçrayamazsın; savaşı çalılık kenarında kur."
+  },
+  {
+   "baslik": "R görüşü",
+   "aciklama": "R en yakın rakibin etrafını gösterir; takip ettiğin rakibin konumunu takımına da iletebilirsin."
+  },
+  {
+   "baslik": "Kolye",
+   "aciklama": "Öldürmeler kolyene ganimet ekleyip kalıcı güç verir; erken öldürmeler Rengar'ı hızla güçlendirir."
+  }
+ ],
+ "hatalar": [
+  "Çalılık olmadan açık alanda dövüşmek.",
+  "Vahşeti yanlış yeteneğe harcamak.",
+  "R'yi kaçış yolu olmayan derin bölgelerde kullanmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile av.",
+  "İlk ölümcül eşya sonrası tek sıçrama öldürme.",
+  "Kolye ganimetleriyle kartopu."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Savagery"
+  }
+ ]
+}

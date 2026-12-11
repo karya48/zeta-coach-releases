@@ -1,0 +1,87 @@
+{
+ "id": "Nilah",
+ "yama": "26.24",
+ "kit": "bc341c9d219526ad",
+ "kimlik": "Müttefiklerinin iyileştirme ve kalkanlarını paylaşan, Q ile koni şeklinde vuran, R ile rakipleri kendine çeken bir yakın dövüş nişancı.",
+ "plan": [
+  "Pasif: Minyonlara son vuruş yapınca ek deneyim kazanırsın; yakındaki müttefiklerin iyileştirme ve kalkanlarını güçlendirip paylaşırsın.",
+  "Q pasif olarak zırh delme ve şampiyonlara karşı can çalma verir (fazla iyileşme kalkana döner). Aktif olarak bir rakibe veya yapıya değersen bir süre ek menzil, saldırı hızı ve koni şeklinde vuran saldırılar kazanırsın.",
+  "W sis içinde birkaç saniye saldırılardan kaçınırsın, hız kazanırsın ve daha az büyü hasarı alırsın; dokunduğun müttefikler de bu etkiyi alır.",
+  "E bir birimin içinden atılıp yoldaki rakiplere hasar verirsin.",
+  "R kılıcını döndürüp hasar verir, sonunda yakındaki rakipleri kendine çeker; şampiyonlara verilen hasarın bir kısmı seni ve yakındaki müttefikleri iyileştirir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q'yu bir minyona veya rakibe değdirip koni saldırılarını aç, E ile içeri gir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Nişancıya karşı",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Rakip nişancının saldırıları gelirken W aç; saldırılardan kaçınırken vurmaya devam et.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "E",
+    "E",
+    "R",
+    "Q"
+   ],
+   "aciklama": "E ile kalabalığa gir, R ile hepsini kendine çek, Q'lu koni saldırılarla devam et.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Destek uyumu",
+   "aciklama": "Kalkan ve iyileştirme veren desteklerle Nilah'ın pasifi çok değerlidir."
+  },
+  {
+   "baslik": "W kime",
+   "aciklama": "W'yi saldırı ağırlıklı rakiplere karşı kullan; dokunduğun müttefikler de saldırılardan kaçınır."
+  },
+  {
+   "baslik": "E iki yük",
+   "aciklama": "E'yi kaçış için de saklamayı düşün; birimlerin içinden atılabilir."
+  },
+  {
+   "baslik": "Son vuruş",
+   "aciklama": "Son vuruşlar ek deneyim verir; koridorda son vuruşa dikkat et."
+  }
+ ],
+ "hatalar": [
+  "W'yi büyü ağırlıklı rakiplere karşı yanlış zamanda kullanmak.",
+  "Destek olmadan erken çok agresif oynamak.",
+  "R'yi kalabalık yokken harcamak."
+ ],
+ "guc": [
+  "Seviye 2-3: destekle birlikte sert takas.",
+  "Seviye 6: R ile savaş.",
+  "İlk eşya sonrası takım savaşı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Slipstream"
+  }
+ ]
+}

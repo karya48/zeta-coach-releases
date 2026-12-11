@@ -1,0 +1,85 @@
+{
+ "id": "Zac",
+ "yama": "26.24",
+ "kit": "c39e68e4153a422c",
+ "kimlik": "Uzaktan sıçrayıp havaya kaldıran, yere düşen parçalarını toplayıp iyileşen, öldüğünde dört parçaya ayrılıp yeniden birleşebilen jöle tank.",
+ "plan": [
+  "Pasif: Bir rakibe yetenekle vurdukça kendinden bir parça düşer; parçayı toplarsan iyileşirsin. Ölümcül hasar alırsan dört parçaya ayrılırsın; parçalar hayatta kalırsa yeniden birleşip dirilirsin.",
+  "Q kolunu uzatıp ilk rakibe yapışır ve yavaşlatır; sonraki saldırın uzun menzilli olur. Bu saldırıyla farklı bir rakibe vurursan ikisini birbirine fırlatırsın.",
+  "W etrafına azami cana göre hasar veren bir patlama yapar; parça toplamak W'nin bekleme süresini kısaltır.",
+  "E kendini gerersin (şarj); bırakınca fırlayıp indiğin yerdeki rakipleri şarj süresine göre havaya kaldırırsın. Vurduğun her şampiyon ek parça düşürür.",
+  "R birkaç kez zıplarsın; her rakibe ilk temasta onu geri iter, sonraki temaslarda yavaşlatırsın. Zıplarken W kullanabilirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Uzak gank",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "E'yi çalılıktan uzun şarjla bırakıp rakiplerin üstüne in, Q ile yapış ve W ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çarpıştırma",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q'yu bir rakibe yapıştır, saldırınla farklı bir rakibe vur: ikisi birbirine çarpar ve havaya kalkar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "E",
+    "R",
+    "W"
+   ],
+   "aciklama": "Uzaktan E ile gir, R ile zıplayarak rakipleri dağıt ve itme yönünü takımına çevir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Parçaları topla",
+   "aciklama": "Düşen parçaları toplamak hem iyileştirir hem W'yi hızlandırır; savaş sırasında parçalara doğru hareket et."
+  },
+  {
+   "baslik": "E'yi sisten başlat",
+   "aciklama": "E'nin şarjı görünür; görüşün olmadığı yerden şarj et ki rakip hazırlanamasın."
+  },
+  {
+   "baslik": "Pasif diriliş",
+   "aciklama": "Parçalara ayrıldığında rakipler parçaları yok edebilir; diriliş garanti değildir."
+  },
+  {
+   "baslik": "R itme yönü",
+   "aciklama": "R ile rakipleri ilk temasta itersin; onları takımına doğru itecek açıdan zıpla."
+  }
+ ],
+ "hatalar": [
+  "E'yi görünür bir yerden şarj edip rakibi uyarmak.",
+  "Parçaları toplamayı ihmal etmek.",
+  "R ile rakipleri kendi takımlarına doğru itmek."
+ ],
+ "guc": [
+  "Seviye 3: uzun E gank'leri.",
+  "Seviye 6: R ile takım savaşı.",
+  "Tank eşyalarıyla dayanıklı başlatıcı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Stretching Strikes"
+  }
+ ]
+}

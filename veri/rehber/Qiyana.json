@@ -1,0 +1,72 @@
+{
+ "id": "Qiyana",
+ "yama": "26.24",
+ "kit": "647eff80a4b02e81",
+ "kimlik": "Çalılık, nehir ve duvarlardan element emerek silahını büyüleyen, R ile duvar boyunca patlayan bir suikastçı.",
+ "plan": [
+  "Pasif: Her rakibe ilk saldırın veya yeteneğin ek hasar verir.",
+  "Q büyü yokken kısa bir kesiktir. Büyülüyken menzili artar ve elemente göre etki ekler: Buz kısa süre köke bağlayıp yavaşlatır, Kaya düşük canlı birimlere ek hasar verir, Vahşi (çalılık) seni görünmez yapan ve hız veren bir iz bırakır.",
+  "W yakındaki çalılık, duvar veya nehre atılıp silahını o elementle büyüler ve Q'yu yeniler. Büyülüyken saldırı hızı ve ek hasar kazanırsın.",
+  "E bir rakibin içinden atılıp hasar verirsin.",
+  "R bir şok dalgası gönderir: rakipleri iter ve araziye çarpınca arazinin kenarı boyunca patlayıp sersemletir. Geçtiği nehir ve çalılıklar da patlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Element kombosu",
+   "tuslar": [
+    "W",
+    "Q",
+    "E",
+    "Q"
+   ],
+   "aciklama": "W ile element emerek Q'yu yenile, Q'yu kullan, E ile yaklaşıp yenilenen Q'yu tekrar at.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvar sersemletmesi",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "E ile rakibin yanına geç ve R'yi rakibi arkasındaki duvara itecek şekilde kullan: duvar boyunca patlayıp sersemletir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Buz kökü",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Nehirden Buz büyüsü al; Q ile kısa kök ve yavaşlatma vererek kombonu garantile.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Element seçimi",
+   "aciklama": "Buz kontrol, Kaya bitirme, Vahşi kaçış ve görünmezlik içindir; duruma göre W hedefini seç."
+  },
+  {
+   "baslik": "R yakın mesafe",
+   "aciklama": "R'nin sersemletmesi şok dalgasının katettiği mesafeyle azalır; duvara yakın rakiplere kullan."
+  },
+  {
+   "baslik": "Çok kişilik R",
+   "aciklama": "Duvar kenarında toplanmış takım savaşlarında R aynı anda birden fazla rakibi sersemletebilir."
+  },
+  {
+   "baslik": "Q yenileme",
+   "aciklama": "W her kullanıldığında Q'yu yeniler; W-Q-W-Q ritmi hasarını katlar."
+  }
+ ],
+ "hatalar": [
+  "R'yi duvardan uzak rakibe atıp kısa sersemletmek.",
+  "Yanlış element seçip ihtiyacın olan etkiyi kaçırmak.",
+  "E'yi kaçış için saklamamak."
+ ],
+ "guc": [
+  "Seviye 3: W-Q-E kombosu.",
+  "Seviye 6: R ile duvar sersemletmesi.",
+  "İlk ölümcül eşya sonrası yakalamalar."
+ ]
+}

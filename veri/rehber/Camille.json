@@ -1,0 +1,102 @@
+{
+ "id": "Camille",
+ "yama": "26.24",
+ "kit": "db533546fec12b3f",
+ "kimlik": "Duvarlara kanca atıp atılan, Q'nun ikinci vuruşuyla gerçek hasar veren hassas bir dövüşçü.",
+ "plan": [
+  "Pasif: Şampiyonlara saldırınca, o şampiyonun hasar türüne (fiziksel veya büyü) karşı kısa süreli bir kalkan kazanırsın.",
+  "Q bir sonraki saldırını güçlendirir; belirli bir süre içinde yeniden kullanabilirsin. İkinci vuruş ilkinden yeterince sonra gelirse daha güçlü olur ve hasarın bir kısmı gerçek hasara dönüşür.",
+  "W'nin dış yarısına denk gelen rakipler yavaşlar ve azami canlarına göre ek hasar alır; dış yarıdan vurursan bu ek hasarın bir kısmı seni iyileştirir.",
+  "E duvara kanca atar, ikinci kullanım duvardan rakibe atılır; ilk değdiğin şampiyonu sersemletirsin. Rakip şampiyona doğru atılma iki kat uzağa gider.",
+  "R ile hedeflenemez olup bir rakibe atlarsın; rakip kısa süre hiçbir şekilde çıkamayacağı bir alana kilitlenir, diğer rakipler savrulur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Q ile güçlü saldırı yap ve W'nin dış yarısını rakibe denk getirip geri çekil.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kanca girişi",
+   "tuslar": [
+    "E",
+    "E",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Duvara kanca at, rakibe atılıp sersemlet; sersemleme sırasında Q'lu saldırılarla hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Gerçek hasarlı ikinci Q",
+   "tuslar": [
+    "Q",
+    "AA",
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "İlk Q'dan sonra bekle; araya W gibi işler sıkıştırıp ikinci Q'yu güçlenmiş halde kullan.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kilit",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "R ile hedefi kilitle; alanın içinde kaçamaz. Saldırılar mevcut cana göre ek büyü hasarı verir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İkinci Q bekleme",
+   "aciklama": "İkinci Q'yu hemen kullanma; gösterge dolunca kullan ki gerçek hasar kısmını al."
+  },
+  {
+   "baslik": "Uzun kanca",
+   "aciklama": "E'nin ikinci kullanımı rakip şampiyona doğruysa iki kat uzağa gider; uzak duvarlardan bile giriş yapabilirsin."
+  },
+  {
+   "baslik": "Kalkanı akıllı kullan",
+   "aciklama": "Pasif kalkan rakibin hasar türüne göredir; uzun takasta saldırılarını aralıklı yaparak kalkanı yenile."
+  },
+  {
+   "baslik": "R kanalları keser",
+   "aciklama": "R kanal yeteneklerini keser; rakibin kanallı R'sini durdurmak için kullanılabilir."
+  }
+ ],
+ "hatalar": [
+  "İkinci Q'yu hemen kullanıp gerçek hasarı kaçırmak.",
+  "W'yi iç yarıyla vurmak.",
+  "Duvar yokken E'ye güvenmek."
+ ],
+ "guc": [
+  "Seviye 3: E ile ilk girişler.",
+  "Seviye 6: R ile kesin kilit.",
+  "İlk iki eşya sonrası yan koridor ve dalış."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Precision Protocol"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "MonkeyKing",
+ "yama": "26.24",
+ "kit": "64b0dbfa7ea87e12",
+ "kimlik": "Klonuyla rakibi şaşırtan, E ile birden fazla hedefe atılan, R ile iki kez dönerek takımı havaya kaldıran Wukong.",
+ "plan": [
+  "Pasif: Şampiyonlar ve canavarlarla savaşırken biriken zırh ve azami cana göre can yenilemesi kazanırsın.",
+  "Q sonraki saldırına (sen ve klonun) ek menzil ve hasar verir, zırhı düşürür; sen veya klonun her vuruşta Q'nun bekleme süresi kısalır.",
+  "W atılıp kısa süre görünmez olursun ve yerinde bir klon bırakırsın; klon son hasar verdiğin rakiplere saldırır ve R'ni taklit eder.",
+  "E bir rakibe atılır; klonlar yakındaki ek rakiplere de atılır. Sen ve klonun saldırı hızı kazanırsınız.",
+  "R dönerek hız kazanır, etrafındakileri havaya kaldırıp azami cana göre hasar verirsin; kısa süre içinde ikinci kez kullanılabilir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "E ile atıl, saldırı hızıyla vur ve Q ile zırhı düşürüp bitir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çift havaya kaldırma",
+   "tuslar": [
+    "E",
+    "R",
+    "R"
+   ],
+   "aciklama": "E ile kalabalığa gir, R'yi kullan, ilk dönüş bitince ikinci R ile tekrar havaya kaldır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Klon aldatmacası",
+   "tuslar": [
+    "W",
+    "R"
+   ],
+   "aciklama": "W ile görünmez ol ve yerine klon bırak; klon da R'yi taklit ettiği için takım savaşında çift R etkisi yaratır.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Klon ve R",
+   "aciklama": "W'nin klonu R'yi de taklit eder; savaş sırasında W kullanıp sonra R açarsan ikiniz de dönersiniz."
+  },
+  {
+   "baslik": "W ile savuşturma",
+   "aciklama": "W'nin görünmezliği hedefli yetenekleri bozar; rakip seni hedeflerken kullan."
+  },
+  {
+   "baslik": "Q kısalması",
+   "aciklama": "Q her vuruşta kısaldığı için uzun dövüşlerde çok sık kullanılır."
+  },
+  {
+   "baslik": "İkinci R zamanı",
+   "aciklama": "İkinci R'yi ilk havaya kaldırma bitince kullanarak kontrolü uzat."
+  }
+ ],
+ "hatalar": [
+  "İki R'yi aynı anda kullanıp kontrol süresini kısaltmak.",
+  "W'yi girişte harcayıp kaçamamak.",
+  "E'yi tek rakibe atıp klonların etkisini kaçırmak."
+ ],
+ "guc": [
+  "Seviye 3: E-Q ile güçlü takas.",
+  "Seviye 6: çift R ile takım savaşı.",
+  "İlk eşya sonrası dalışlar."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Crushing Blow"
+  }
+ ]
+}

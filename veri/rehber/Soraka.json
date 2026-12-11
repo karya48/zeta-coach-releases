@@ -1,0 +1,69 @@
+{
+ "id": "Soraka",
+ "yama": "26.24",
+ "kit": "8311c97c15b04385",
+ "kimlik": "Q isabetleriyle can kazanıp W ile müttefiklerini iyileştiren, E ile susturup R ile haritadaki tüm takımını iyileştiren yıldız çocuğu destek.",
+ "plan": [
+  "Pasif: Canı düşük yakın müttefiklere doğru daha hızlı koşarsın.",
+  "Q bir yıldız düşürür; hasar verip yavaşlatır. Bir rakip şampiyona değerse Yenilenme kazanırsın: zamanla can ve azalan hız.",
+  "W başka bir müttefik şampiyonu iyileştirir (senin canından harcar). Yenilenme etkisindeyken can maliyeti azalır ve hedef de Yenilenme kazanır.",
+  "E bir yıldız alanı oluşturur; içindeki rakipler susturulur, alan kaybolurken içerideki şampiyonlar köke bağlanır.",
+  "R haritanın her yerindeki tüm müttefik şampiyonları iyileştirir; canı %40'ın altındakilere daha çok."
+ ],
+ "kombolar": [
+  {
+   "ad": "Can döngüsü",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Önce Q'yu rakip şampiyona isabet ettir (Yenilenme), sonra W ile müttefiğini daha ucuza iyileştir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Susturma",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Rakip yetenek kullanacakken E ile sustur, Q ile yavaşlat.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Küresel iyileştirme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Haritada birden fazla müttefik zor durumdayken R kullan; düşük canlılara daha çok iyileştirir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q'yu isabet ettir",
+   "aciklama": "W'nin can maliyetini azaltmak için Q'nun şampiyona değmesi şart; boşa Q atma."
+  },
+  {
+   "baslik": "Kanal kesme",
+   "aciklama": "E'nin susturması kanallı yetenekleri durdurur; rakibin büyük kanalını kesmek için kullan."
+  },
+  {
+   "baslik": "Kendini koru",
+   "aciklama": "W kendine kullanılamaz; canın azsa Q ile Yenilenme kazanarak hayatta kal."
+  },
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'yi harita genelini izleyerek kullan; uzak koridordaki bir müttefiği de kurtarabilir."
+  }
+ ],
+ "hatalar": [
+  "Q'yu ıskalayıp W'yi pahalıya kullanmak.",
+  "Canın çok azken W ile müttefiği iyileştirip kendini öldürmek.",
+  "R'yi tek bir müttefik için erken harcamak."
+ ],
+ "guc": [
+  "Erken oyun: koridor sürdürme.",
+  "Seviye 6: R ile küresel iyileştirme.",
+  "Takım savaşında sürekli iyileşme."
+ ]
+}

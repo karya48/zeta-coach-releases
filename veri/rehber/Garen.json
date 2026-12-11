@@ -1,0 +1,85 @@
+{
+ "id": "Garen",
+ "yama": "26.24",
+ "kit": "4634e4ca6370c8d0",
+ "kimlik": "Basit ama etkili: susturan Q, dönen E ve eksik cana göre gerçek hasar veren R ile Demacia'nın kılıcı.",
+ "plan": [
+  "Pasif: Bir süre hasar veya rakip yeteneği almazsan her saniye canının bir yüzdesini yenilersin; takaslar arasında geri çekilip yenilen.",
+  "Q üzerindeki yavaşlatmaları kaldırır, hız verir ve sonraki saldırın susturur.",
+  "W pasif olarak zırh ve büyü direnci verir, birim öldürdükçe kalıcı direnç biriktirir. Aktif W hasarı azaltır, kalkan ve inat verir.",
+  "E kılıcını döndürür; en yakın rakip daha çok hasar alır ve yeterince vurulan şampiyonların zırhı düşer.",
+  "R eksik cana göre artan gerçek hasarla infaz eder."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q ile susturup vur, E ile dön ve rakip karşılık vermeden çekil.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzun dövüş",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "W",
+    "R"
+   ],
+   "aciklama": "Q ve E ile hasar ver, rakip karşılık verirken W ile hasarı azalt, canı düşünce R ile bitir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kaçış",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q yavaşlatmaları kaldırıp hız verdiği için kaçarken de kullanılır.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R'yi geç kullan",
+   "aciklama": "R'nin hasarı eksik canla artar; rakip yeterince düşmeden kullanma."
+  },
+  {
+   "baslik": "E'yi yeniden kullan",
+   "aciklama": "E'yi yeniden kullanarak erken bitirebilirsin; minyon yokken rakibin yanında dönmek daha çok hasar verir çünkü en yakın hedef bonusu rakibe gider."
+  },
+  {
+   "baslik": "Pasifle koridor",
+   "aciklama": "Hasar almadığında hızla yenilendiğin için kısa takaslardan sonra çekilmek Garen'in koridorunu kazandırır."
+  },
+  {
+   "baslik": "W'yi rakip yeteneğine sakla",
+   "aciklama": "W'nin inat ve hasar azaltmasını rakibin en önemli kontrol veya hasarına karşı kullan."
+  }
+ ],
+ "hatalar": [
+  "R'yi erken kullanıp öldürmemek.",
+  "Minyonların içinde E dönüp rakibe az hasar vermek.",
+  "Pasif dolmadan sürekli takasa girmek."
+ ],
+ "guc": [
+  "Seviye 1-3: güçlü kısa takaslar.",
+  "Seviye 6: R ile infaz.",
+  "İlk eşya sonrası yan koridor baskısı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Decisive Strike"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "Skarner",
+ "yama": "26.24",
+ "kit": "72fb95ccf6829a2c",
+ "kimlik": "Kaya taşıyıp fırlatan, E ile duvarları yok sayarak rakibi taşıyan, R ile üç şampiyonu birden bastıran kadim kristal akrep.",
+ "plan": [
+  "Pasif: Saldırıların ve Q ile R isabetlerin Sarsıntı yükü uygular; azami yükte rakip zamanla azami canına göre büyü hasarı alır.",
+  "Q yerden bir kaya söker: sonraki 3 saldırın saldırı hızı kazanır ve etrafa hasar verir, son saldırı azami cana göre ek hasar verip yavaşlatır. Yeniden kullanınca kayayı fırlatırsın.",
+  "W kalkan verir ve etrafta rakipleri yavaşlatan bir deprem oluşturur.",
+  "E ileri hücum eder, arazileri yok sayarsın; bir şampiyona veya büyük canavara çarparsan onu sürüklersin. Sürüklediğin rakiple bir duvara çarparsan hasar verip sersemletirsin.",
+  "R kuyruklarıyla vurup ilk 3 şampiyonu bastırır ve süre boyunca seninle sürüklenmelerini sağlarsın; bir şampiyon vurursan hız kazanırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Duvar çarpması",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E ile rakibi yakalayıp duvara çarptır (sersemler), Q'lu saldırılarla hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takımına taşıma",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "E ile rakibi yakala, duvarlardan geçerek takımına doğru sürükle ve R ile bastırıp takımının içine götür.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Kaya fırlatma",
+   "tuslar": [
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Q'yu aktif edip kaçan rakibe kayayı fırlatarak yavaşlat.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E duvarları yok sayar",
+   "aciklama": "E sırasında araziden geçebilirsin ama rakibi sersemletmek için çarpacağın bir duvar gerekir; rotayı planla."
+  },
+  {
+   "baslik": "R üç kişi",
+   "aciklama": "R ilk üç şampiyonu bastırır; takım savaşında kalabalığa kullan ve rakipleri takımına doğru sürükle."
+  },
+  {
+   "baslik": "Sarsıntı yükü",
+   "aciklama": "Azami Sarsıntı yükü azami cana göre hasar verir; uzun dövüşte rakibe sürekli vur."
+  },
+  {
+   "baslik": "Q önce R sonra",
+   "aciklama": "Q aktifken R kullanırsan Skarner önce kayayı fırlatır; kombonda bunu hesaba kat."
+  }
+ ],
+ "hatalar": [
+  "E'yi duvar olmayan yerde sersemletme bekleyerek kullanmak.",
+  "R ile rakipleri kendi takımlarının yanına sürüklemek.",
+  "Q'nun üçüncü saldırısını tamamlamadan kayayı fırlatmak."
+ ],
+ "guc": [
+  "Seviye 3: E ile duvar gank'leri.",
+  "Seviye 6: R ile taşıyıcı kaçırma.",
+  "Tank eşyalarıyla takım savaşı başlatma."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Shattered Earth"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "Warwick",
+ "yama": "26.24",
+ "kit": "0068d6e25e7aa356",
+ "kimlik": "Canı düşük rakipleri haritada hisseden, ısırarak iyileşen, R ile uzun mesafeden atlayıp bastıran kurt adam.",
+ "plan": [
+  "Pasif: Saldırıların ek büyü hasarı verir; canın %50'nin altındaysa aynı miktarda iyileşirsin, %25'in altındaysa iyileşme üç katına çıkar.",
+  "Q kısa basılırsa atılıp ısırır, azami cana göre hasar verip iyileşirsin. Basılı tutarsan hedefe kilitlenip arkasına atlarsın ve bıraktığında aynı hasarı verirsin; kilitliyken hedefin bütün hareketlerini takip edersin.",
+  "W pasif olarak canı %50'nin altındaki şampiyonları hissedip onlara doğru hız ve saldırı hızı kazanırsın (%25'in altında daha güçlü). Aktif olarak kısa süre tüm rakipleri hisseder ve en yakın şampiyona karşı can şartı olmadan bu etkiyi alırsın.",
+  "E bir süre hasar azaltma kazanırsın; bitince etrafındaki rakipleri korkutursun. Erken bitirmek için yeniden kullanılabilir.",
+  "R hareket hızınla ölçeklenen uzun bir mesafeye atlarsın; çarptığın ilk şampiyonu kanallayarak bastırırsın, üç kez saldırırsın ve verdiğin tüm hasar kadar iyileşirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile ısır, saldırılarla iyileş, E ile hasarı azaltıp sonunda korkut.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kilitli takip",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q'yu basılı tut: rakibe kilitlenip arkasına atlarsın ve onun atılmalarını bile takip edersin.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzun R",
+   "tuslar": [
+    "W",
+    "R",
+    "Q"
+   ],
+   "aciklama": "W hızıyla menzilini artırıp R ile uzaktan atla, bastırdığın rakibe sonra Q ile devam et.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kan izi",
+   "aciklama": "Canı düşük rakipleri haritada görmek gank'lerin için en iyi bilgidir; W pasifini takip ederek avlan."
+  },
+  {
+   "baslik": "R menzili hızla artar",
+   "aciklama": "R'nin atlama mesafesi hareket hızınla büyür; W veya hız eşyalarıyla uzaktan R."
+  },
+  {
+   "baslik": "E korkutması",
+   "aciklama": "E bitince etrafı korkutur; rakiplerin ortasındayken bitmesini bekle veya yeniden kullan."
+  },
+  {
+   "baslik": "Q kilidi kaçış önler",
+   "aciklama": "Basılı Q, rakibin atılma veya Sıçra kullanmasına rağmen seni onun arkasına taşır."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakip kontrolü hazırken kanallayıp kesilmek.",
+  "Q'yu kısa basıp kaçan rakibi kaybetmek.",
+  "Az canla geri çekilmek yerine pasifin iyileşmesinden faydalanmamak."
+ ],
+ "guc": [
+  "Seviye 3: güçlü erken gank.",
+  "Seviye 6: R ile kesin yakalama.",
+  "Erken-orta oyun penceresi."
+ ]
+}

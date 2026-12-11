@@ -1,0 +1,72 @@
+{
+ "id": "TahmKench",
+ "yama": "26.24",
+ "kit": "ddd2ba1d6b582150",
+ "kimlik": "Rakipleri yutabilen, müttefiklerini ağzında koruyabilen, kalın derisiyle hasarı biriktirip kalkana çeviren nehir kralı.",
+ "plan": [
+  "Pasif: Saldırıların toplam canına göre ek hasar verir. Rakip şampiyonlara hasar verdikçe Edinilmiş Tat yükü biriktirirsin; 3 yükte rakip şampiyonu R ile yutabilirsin.",
+  "Q dilini fırlatır: ilk vurulana hasar verip yavaşlatır. Şampiyona değerse eksik canına göre iyileşir ve bir yük eklersin; rakipte zaten 3 yük varsa sersemletir. Dil havadayken R'ye basarsan 3 yüklü rakibi uzaktan yutarsın.",
+  "W dalıp hedef noktada yeniden ortaya çıkarsın; alandaki rakipleri havaya kaldırırsın. En az bir şampiyon vurursan bekleme süresi ve mananın bir kısmı iade edilir. Yuttuğun müttefiği de götürebilirsin.",
+  "E pasif olarak aldığın hasarın bir kısmını biriktirir; bir süre hasar almazsan biriken değer hızla seni iyileştirir. Aktif olarak biriken tüm değeri kalkana çevirirsin.",
+  "R bir şampiyonu birkaç saniye yutar. Rakipse 3 yük gerekir ve azami cana göre hasar alır (sen yavaşlar ve yere bağlanırsın). Müttefikse ona kalkan verirsin ve istediğinde çıkabilir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yük ve yutma",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Q ve saldırılarla 3 yük biriktir, R ile rakibi yut ve takımına doğru yürü.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzaktan yutma",
+   "tuslar": [
+    "Q",
+    "R"
+   ],
+   "aciklama": "Rakipte 3 yük varken Q'yu at ve dil havadayken R'ye bas: dil değince rakibi uzaktan yutarsın.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Müttefik kurtarma",
+   "tuslar": [
+    "R",
+    "W"
+   ],
+   "aciklama": "Tehlikedeki müttefiğini R ile yut ve W ile güvenli bir yere dal.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E kalkan zamanı",
+   "aciklama": "E'nin kalkanı biriken hasara bağlıdır; büyük hasar aldıktan hemen sonra kullan."
+  },
+  {
+   "baslik": "Rakibi yutup taşı",
+   "aciklama": "Rakip yutulduğunda yavaşlarsın ve yere bağlı olduğun için W kullanamazsın; onu yalnızca yürüyerek takımına doğru taşıyabilirsin."
+  },
+  {
+   "baslik": "Müttefik yutma",
+   "aciklama": "Müttefiğini yutmak onu her şeyden korur; suikastçı dalışlarına karşı çok güçlüdür."
+  },
+  {
+   "baslik": "Q sersemletmesi",
+   "aciklama": "3 yüklü rakibe Q isabet ettirmek sersemletir; yutmak yerine sersemletmek bazen daha iyidir."
+  }
+ ],
+ "hatalar": [
+  "3 yük olmadan rakibi yutmaya çalışmak.",
+  "E'yi hasar birikmeden kullanmak.",
+  "Rakibi yutup kendini rakip takımın içine taşımak."
+ ],
+ "guc": [
+  "Seviye 2-3: Q ile güçlü koridor.",
+  "Seviye 6: R ile yutma.",
+  "Takım savaşında müttefik koruma."
+ ]
+}

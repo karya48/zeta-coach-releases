@@ -1,0 +1,72 @@
+{
+ "id": "Anivia",
+ "yama": "26.24",
+ "kit": "6dca311d580a1bf3",
+ "kimlik": "Duvarıyla haritayı bölen, yumurtasıyla ikinci bir hayatı olan, alan kontrolü yapan bir büyücü.",
+ "plan": [
+  "Q (buz kütlesi) yol boyunca değdiği rakiplere hasar verip dondurur (yavaşlatır). Menzil sonunda ya da tekrar bastığında patlayıp sersemletir.",
+  "E, donmuş (soğuk etkisindeki) rakiplere çok daha fazla hasar verir; E'yi her zaman donmuş hedefe at.",
+  "R zamanla büyür; tam büyüklüğe ulaşınca içerideki rakipleri dondurur. R açık kaldıkça mana harcar.",
+  "Pasif: Ölümcül hasar alınca yumurtaya dönüşürsün; yumurta kırılmazsa tam canla yeniden doğarsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Q'yu at ve rakibin yanındayken tekrar basıp patlat; sersemleyen ve donmuş rakibe E at.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvarlı yakalama",
+   "tuslar": [
+    "Q",
+    "W",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Q rakibe giderken arkasına W duvarı koy; rakip geri kaçamaz ve patlamanın içinde kalır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tam boy R",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "R'yi önceden aç; tam büyüklüğe ulaştığında içerideki rakipler donar ve E çok daha fazla hasar verir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Duvarla kesme",
+   "aciklama": "Kaçan rakibin yolunu W ile kapatmak, özellikle kule altına kaçışta kesin öldürme getirir."
+  },
+  {
+   "baslik": "R'yi önceden aç",
+   "aciklama": "R tam büyüklüğe ulaşınca dondurur; savaşın ortasında değil biraz önce aç."
+  },
+  {
+   "baslik": "Patlatma zamanı",
+   "aciklama": "Q'yu kendin patlatmazsan menzil sonunda patlar; rakip Q'dan kaçarken tam yanındayken bas."
+  },
+  {
+   "baslik": "Yumurta güvenliği",
+   "aciklama": "Yumurta kırılırsa ölürsün; rakibin hızlı hasarı varken yumurtaya güvenme."
+  }
+ ],
+ "hatalar": [
+  "W'yi yanlış koyup takım arkadaşının yolunu kesmek.",
+  "R'yi açık bırakıp manasız kalmak.",
+  "E'yi donmamış hedefe atmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile dalga temizliği ve alan kontrolü.",
+  "Mana eşyalarıyla R'yi uzun süre açık tutma.",
+  "Geç oyun: duvar ve R ile takım savaşı kontrolü."
+ ]
+}

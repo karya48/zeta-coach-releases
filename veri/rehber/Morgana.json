@@ -1,0 +1,69 @@
+{
+ "id": "Morgana",
+ "yama": "26.24",
+ "kit": "f049474d70c38614",
+ "kimlik": "Uzun köküyle rakibi yakalayan, kara kalkanıyla müttefiklerini kontrol yeteneklerinden koruyan bir büyücü-destek.",
+ "plan": [
+  "Pasif: Şampiyonlara, büyük minyonlara ve orta-büyük orman canavarlarına hasar verdikçe iyileşirsin.",
+  "Q ilk değdiği rakibi uzun süre köke bağlar.",
+  "W bir alanı yakar; eksik cana göre artan hasar verir. Pasifle iyileştikçe W'nin bekleme süresi kısalır.",
+  "E bir müttefiğe büyü kalkanı verir; kalkan kırılana kadar etkisizleştirme ve hareketsiz bırakma etkilerini engeller.",
+  "R yakındaki rakip şampiyonlara zincir bağlar, hasar verip yavaşlatır; zinciri koparamayanlar birkaç saniye sonra ek hasar alıp sersemler."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kök kombosu",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Q ile köke bağla, W'yi rakibin altına koy.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Koruma",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Rakibin kontrol yeteneği müttefiğine gelecekken E ver; kalkan kırılana kadar kontrol işlemez.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Kendine E verip kalabalığın ortasına gir ve R ile zincirle; kalkan seni kontrolden korurken zincirler tamamlanır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kalkan zamanlaması",
+   "aciklama": "E'yi rakibin kontrol yeteneği gelmeden hemen önce kullan; büyü hasarını da emer."
+  },
+  {
+   "baslik": "R hızı",
+   "aciklama": "R kullanırken hareket hızı kazanırsın; zincir menzilinde kalmak için rakiplerin peşinden git."
+  },
+  {
+   "baslik": "Q menzili",
+   "aciklama": "Q'nun kökü uzun sürdüğü için takımınla birlikteyken atmak öldürme garantisi verir."
+  },
+  {
+   "baslik": "W ile dalga",
+   "aciklama": "W eksik cana göre güçlendiği için az canlı minyonları ve rakipleri temizlemede etkilidir."
+  }
+ ],
+ "hatalar": [
+  "E'yi kontrol gelmeden çok önce boşa harcamak.",
+  "Q'yu minyonlara takılacak şekilde atmak.",
+  "R sonrası zincir menzilinde kalmamak."
+ ],
+ "guc": [
+  "Erken oyun: Q ile koridor yakalamaları.",
+  "Seviye 6: R ile takım savaşı.",
+  "Rakipte çok kontrol varsa E değeri artar."
+ ]
+}

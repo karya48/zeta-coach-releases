@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "dragonFirstSpawn": 300,
+  "dragonRespawn": 300,
+  "elderRespawn": 360,
+  "baronFirstSpawn": 0,
+  "baronRespawn": 360,
+  "inhibRespawn": 300,
+  "showDragon": true,
+  "showBaron": true,
+  "showInhib": true,
+  "timersAllowed": true,
+  "liveItemsAllowed": true,
+  "notice": ""
+}

@@ -1,0 +1,74 @@
+{
+ "id": "Vex",
+ "yama": "26.24",
+ "kit": "bfa29f308d7343b4",
+ "kimlik": "Atılma kullanan rakipleri işaretleyen, güçlenmiş yeteneğiyle korkutan, R ile hedefe atılıp öldürmelerle sıfırlanan kasvetli bir yordle.",
+ "plan": [
+  "Pasif: Belirli aralıklarla güçlenirsin; sonraki temel yeteneğin rakipleri korkutur ve atılmaları keser. Yakındaki bir rakip atılma yaptığında ona Kasvet işareti koyarsın; işareti tüketmek ek hasar verir ve güçlenme bekleme süresini kısaltır.",
+  "Q bir sis dalgası gönderir; bir süre sonra dalga küçülüp hızlanır. Kasvet işaretini tüketir.",
+  "W kalkan kazanır ve etrafına şok dalgası yayarsın; Kasvet işaretini tüketir.",
+  "E Gölge'yi bir noktaya gönderirsin; ilerledikçe büyür, varınca hasar verip yavaşlatır ve Kasvet işareti koyar. Bununla öldürmek güçlenme bekleme süresini kısaltır.",
+  "R Gölge ileri atılır, ilk vurduğu şampiyonu işaretler; yeniden kullanınca ona atılırsın. İşaretli şampiyon kısa süre içinde ölürse R'nin bekleme süresi geçici olarak sıfırlanır."
+ ],
+ "kombolar": [
+  {
+   "ad": "İşaretle ve patlat",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile Kasvet işareti koy, Q ve W ile işareti tüketip ek hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dalış karşıtı",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Pasif güçlüyken bir rakip üstüne atlarsa W ile korkut ve atılmasını kes.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıfırlamalı R",
+   "tuslar": [
+    "R",
+    "R",
+    "E",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "R ile işaretle ve atıl, kombonla öldür; R sıfırlanırsa sıradaki hedefe atıl.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Atılmalı rakipler",
+   "aciklama": "Vex, atılma kullanan şampiyonlara karşı çok güçlüdür; atılmaları kendi işaretini getirir."
+  },
+  {
+   "baslik": "Güçlenmiş yetenek",
+   "aciklama": "Pasif hazırken hangi yeteneği güçlendireceğini seç: uzak korku için Q, yakın savunma için W."
+  },
+  {
+   "baslik": "Q hızlanması",
+   "aciklama": "Q'nun ikinci yarısı daha hızlı ama dar; uzak hedeflerde zamanlamayı hesapla."
+  },
+  {
+   "baslik": "R sıfırlama",
+   "aciklama": "R'nin sıfırlanması için işaretli şampiyonun kısa süre içinde ölmesi gerekir; az canlı hedefleri seç."
+  }
+ ],
+ "hatalar": [
+  "Pasif hazırken korkutmayı yanlış yeteneğe harcamak.",
+  "R ile tam canlı hedefe atılıp sıfırlamayı kaçırmak.",
+  "Kasvet işaretlerini tüketmeden takası bitirmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile sıfırlamalı dalış.",
+  "İlk büyü gücü eşyası sonrası patlama.",
+  "Atılmalı rakiplere karşı takım savaşı."
+ ]
+}

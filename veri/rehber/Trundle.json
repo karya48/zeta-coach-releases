@@ -1,0 +1,86 @@
+{
+ "id": "Trundle",
+ "yama": "26.24",
+ "kit": "644e7b7a94d1fc34",
+ "kimlik": "Isırdıkça rakibin gücünü çalan, buz sütunuyla kaçışları kesen, R ile tankın dirençlerini emen trol kral.",
+ "plan": [
+  "Pasif: Yakınında bir rakip birim ölünce onun azami canının bir kısmı kadar iyileşirsin.",
+  "Q sonraki saldırını güçlendirir: hasar verir, kısa süre yavaşlatır; sen saldırı gücü kazanırsın, rakip saldırı gücü kaybeder.",
+  "W bir alanı dondurur; içindeyken hareket hızı, saldırı hızı ve artırılmış iyileşme kazanırsın.",
+  "E bir buz sütunu oluşturur; tam üstündeki rakipleri geri iter, etraftakileri yavaşlatır.",
+  "R bir rakip şampiyonun yaşam gücünü emer: azami cana göre hasar verir ve zırhının ve büyü direncinin bir kısmını çalarsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Q ile ısır, rakibin saldırı gücü düşerken sen güçlenmiş halde saldır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kaçış kesme",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Sütunu rakibin arkasına koy ki kaçamasın; ardından Q ile ısır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tank emme",
+   "tuslar": [
+    "W",
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W alanında R ile rakip tankın dirençlerini çal; artık sen tanksın, o kırılgan.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Sütun yerleşimi",
+   "aciklama": "E'yi rakibin arkasına (kaçış yoluna) koymak, önüne koymaktan çok daha etkilidir."
+  },
+  {
+   "baslik": "R hedefi",
+   "aciklama": "R'yi en dayanıklı rakibe kullanmak hem onu zayıflatır hem seni güçlendirir."
+  },
+  {
+   "baslik": "Kule kuşatması",
+   "aciklama": "Trundle yan koridorda kuleleri hızlı yıkar; W ile saldırı hızını artırıp kuleye vur."
+  },
+  {
+   "baslik": "Q her takasta",
+   "aciklama": "Q'nun bekleme süresi kısadır; her takası Q ile başlat."
+  }
+ ],
+ "hatalar": [
+  "E'yi rakibin önüne koyup kaçmasına yardım etmek.",
+  "R'yi kırılgan bir rakibe harcayıp tanka karşı güçsüz kalmak.",
+  "W alanının dışında dövüşmek."
+ ],
+ "guc": [
+  "Seviye 3: Q ile orman düelloları.",
+  "Seviye 6: R ile tank emme.",
+  "Yan koridorda kule baskısı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Chomp"
+  }
+ ]
+}

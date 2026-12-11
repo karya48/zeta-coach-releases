@@ -1,0 +1,87 @@
+{
+ "id": "Belveth",
+ "yama": "26.24",
+ "kit": "bf0039338fbdb4b0",
+ "kimlik": "Her yönde ayrı bekleme süresi olan atılmalarla dans eden, öldürmeleriyle kalıcı saldırı hızı kazanan Boşluk ormancısı.",
+ "plan": [
+  "Pasif: Büyük minyon, canavar ve şampiyon öldürmeleri kalıcı saldırı hızı yükü verir; her yetenekten sonra da geçici saldırı hızı kazanırsın.",
+  "Q (atılma) her yön için ayrı bekleme süresine sahiptir ve saldırı hızın arttıkça kısalır: dört farklı yöne art arda atılabilirsin.",
+  "W rakipleri havalandırıp yavaşlatır; bir şampiyona değerse o yöndeki Q'nun bekleme süresini yeniler.",
+  "E sırasında hasar azaltma ve can çalma kazanırsın; vuruşlar en az canlı rakibe gider. Başka bir yetenek kullanmak E'yi erken bitirir.",
+  "R pasif olarak saldırılarına biriken gerçek hasar ekler. Şampiyon ve destansı canavar öldürmeleri Boşluk Mercanı bırakır; R ile mercanı tüketip gerçek formuna geçersin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yönlü atılmalar",
+   "tuslar": [
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Her Q'dan sonra bir saldırı sıkıştır ve sonraki Q'yu farklı bir yöne kullan; aynı yön beklemede olur.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "W yenilemesi",
+   "tuslar": [
+    "Q",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Bir yöne Q at, W ile rakibi havalandır; W şampiyona değdiği için o yöndeki Q yenilenir ve tekrar aynı yöne atılabilirsin.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı temizliği",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Mercanı tüketip gerçek formuna geç, E ile en az canlı rakiplere vur, Q'larla pozisyon değiştir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Yönü düşün",
+   "aciklama": "Q'nun dört yönü ayrı sayılır; kaçış için bir yönü her zaman boş tut."
+  },
+  {
+   "baslik": "E'yi kesmek",
+   "aciklama": "E sırasında başka bir yetenek kullanmak E'yi bitirir; tehlikede E'yi Q ile kesip kaç."
+  },
+  {
+   "baslik": "Mercanı kaçırma",
+   "aciklama": "Destansı canavar veya öldürmeden sonra düşen mercanı alıp R kullanmak gerçek forma geçmenin yoludur; mercan sınırlı süre durur."
+  },
+  {
+   "baslik": "Boşluk canavarları",
+   "aciklama": "Boşluk destansı canavarlarından gelen mercan, yakında ölen minyonları Boşluk yaratıklarına çevirir; kuşatma için kullan."
+  }
+ ],
+ "hatalar": [
+  "Aynı yöne Q atmaya çalışıp bekleme süresine takılmak.",
+  "E'yi tehlikede kesmeyi unutmak.",
+  "Mercanı almadan bölgeden ayrılmak."
+ ],
+ "guc": [
+  "Saldırı hızı eşyalarıyla Q bekleme sürelerinin kısalması.",
+  "İlk destansı canavar sonrası gerçek form.",
+  "Geç oyun: biriken pasif yüklerle çok yüksek saldırı hızı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Her yön için ayrı Q olduğundan saldırılar arasına farklı yönlere Q sıkıştırabilirsin. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Void Surge"
+  }
+ ]
+}

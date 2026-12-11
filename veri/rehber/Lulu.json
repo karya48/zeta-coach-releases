@@ -1,0 +1,70 @@
+{
+ "id": "Lulu",
+ "yama": "26.24",
+ "kit": "0ad9d17088baf6c8",
+ "kimlik": "Peri arkadaşı Pix ile taşıyıcısını güçlendiren, rakipleri hayvana çeviren, R ile müttefiğini dev yapan bir destek.",
+ "plan": [
+  "Pasif: Pix, takip ettiği şampiyon saldırınca ek enerji mermileri atar; mermiler başka birimlerce engellenebilir.",
+  "Q, Lulu ve Pix'ten ayrı ayrı delici bir mızrak atar; hasar verip yavaşlatır.",
+  "W müttefiğe kullanılırsa hız ve saldırı hızı verir; rakibe kullanılırsa onu kısa süre zararsız bir hayvana çevirir.",
+  "E müttefiğe kullanılırsa Pix ona geçer ve şampiyonsa kalkan verir; rakibe kullanılırsa Pix ona yapışıp hasar verir ve görünür kılar.",
+  "R bir müttefiği devleştirir: etrafındaki rakipler havalanır, müttefik ek can kazanır ve etrafını yavaşlatır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Uzak Q",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "E ile Pix'i rakibe yapıştır, ardından Q at: Pix'in mızrağı rakibin yanından çıkar ve kesin isabet eder.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Dalışı bozma",
+   "tuslar": [
+    "W",
+    "R"
+   ],
+   "aciklama": "Taşıyıcına dalan rakibi W ile hayvana çevir, R ile taşıyıcını devleştirip etrafındakileri havaya kaldır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Taşıyıcıyı güçlendir",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Saldıran taşıyıcına E ile kalkan ve Pix ver, W ile saldırı hızını artır.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "W'nin iki yüzü",
+   "aciklama": "W'yi taşıyıcını güçlendirmek için mi, rakibi etkisizleştirmek için mi kullanacağın en önemli karardır; dalan suikastçılara karşı rakibe sakla."
+  },
+  {
+   "baslik": "Pix'ten Q",
+   "aciklama": "Pix rakibe yapışınca Q'nun ikinci mızrağı oradan çıkar; uzak menzilden kesin hasar."
+  },
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'yi müttefiğin canı bitmeden kullan; ek can ve havaya kaldırma birlikte hayat kurtarır."
+  },
+  {
+   "baslik": "Pix mermileri",
+   "aciklama": "Pix'in mermileri engellenebilir; minyonların arasında taşıyıcına Pix vermek hasarı azaltabilir."
+  }
+ ],
+ "hatalar": [
+  "W'yi taşıyıcıya harcayıp dalan suikastçıyı durduramamak.",
+  "R'yi müttefik öldükten sonra kullanmak.",
+  "E'yi rakip yokken boşa kullanmak."
+ ],
+ "guc": [
+  "Erken oyun: Q ve E ile dürtme.",
+  "Seviye 6: R ile taşıyıcı koruma.",
+  "Takım savaşında hiper taşıyıcı ile uyum."
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "Heimerdinger",
+ "yama": "26.24",
+ "kit": "1fa82ff8cb0ede86",
+ "kimlik": "Taretleriyle bölge kuran, E ile sersemletip R ile yeteneklerini yükselten bir mucit.",
+ "plan": [
+  "Pasif: Dost kulelerin ve kendi taretlerinin yakınında hareket hızı kazanırsın.",
+  "Q taret kurar (yükleri vardır); taretler yakındaki rakiplere saldırır ve zamanla şarj olup güçlü atış yapar. Çok uzaklaşırsan taretler bir süre sonra kapanır.",
+  "W roketler atar; şampiyona değen her roket yakındaki taretlerin şarjını artırır.",
+  "E bir el bombası atar; alanı yavaşlatır, merkezdekileri sersemletir. Bir şampiyona değerse yakındaki taretler tamamen şarj olur.",
+  "R bir sonraki (R olmayan) yeteneğini yükseltir: dev taret, roket sürüsü veya geliştirilmiş el bombası."
+ ],
+ "kombolar": [
+  {
+   "ad": "Taret bölgesi",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Koridorda taretleri birbirine yakın ve dalganın yanında kur; rakip yaklaşınca taretler birlikte ateş eder.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sersemletme + şarj",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "E ile sersemlet (taretler tamamen şarj olur) ve W roketleriyle hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Yükseltilmiş patlama",
+   "tuslar": [
+    "E",
+    "R",
+    "W"
+   ],
+   "aciklama": "E ile sersemlet, R ile W'yi yükselt ve roket sürüsüyle büyük hasar ver.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Taret menzili",
+   "aciklama": "Taretlerden çok uzaklaşma; uzaklaşırsan kapanırlar."
+  },
+  {
+   "baslik": "E merkezi",
+   "aciklama": "Sersemletme yalnızca merkezde olur; rakibin tam üstüne nişan al."
+  },
+  {
+   "baslik": "Savunma kurgusu",
+   "aciklama": "Kuşatılan kulenin önüne taret kurmak rakibin kuşatmasını çok zorlaştırır."
+  },
+  {
+   "baslik": "R seçimi",
+   "aciklama": "R ile hangi yeteneği yükselteceğin duruma göre değişir: bölge savunmasında dev taret, patlamada roket sürüsü."
+  }
+ ],
+ "hatalar": [
+  "Taretleri dağınık kurup ayrı ayrı yok ettirmek.",
+  "E'yi merkezle tutturamadan kullanmak.",
+  "Taretlerden uzak savaşmak."
+ ],
+ "guc": [
+  "Erken oyun: taretlerle koridor baskısı.",
+  "Seviye 6: yükseltilmiş yeteneklerle patlama.",
+  "Kuşatma ve savunmada bölge kontrolü."
+ ]
+}

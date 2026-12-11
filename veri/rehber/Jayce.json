@@ -1,0 +1,86 @@
+{
+ "id": "Jayce",
+ "yama": "26.24",
+ "kit": "1eecfe9b4ad51956",
+ "kimlik": "Çekiç ve top formu arasında geçiş yapan, kapıdan geçirdiği şok dalgasıyla uzaktan büyük hasar veren bir mucit.",
+ "plan": [
+  "Pasif: Silah değiştirdiğinde kısa süreli hareket hızı kazanırsın.",
+  "Çekiç formu: Q rakibe sıçrayıp etrafı yavaşlatır, W etrafına elektrik alanı oluşturur (çekiç saldırıları pasif olarak mana verir), E rakibi geri iter ve azami cana göre hasar verir.",
+  "Top formu: Q şok dalgası, W saldırı hızı patlaması, E hızlandırma kapısı. Kapıdan geçen şok dalgası hızlanır ve daha çok hasar verir.",
+  "R formlar arasında geçiş yapar; topa geçince sonraki saldırın zırh ve büyü direncini düşürür."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kapılı şok",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Top formunda kapıyı önüne koy ve şok dalgasını kapıdan geçir; uzaktan en güçlü dürtmendir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çekiç girişi",
+   "tuslar": [
+    "Q",
+    "W",
+    "E"
+   ],
+   "aciklama": "Çekiç formunda Q ile sıçra, W ile alan hasarı ver, E ile rakibi geri it.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Form değiştirmeli patlama",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "Q",
+    "W",
+    "E"
+   ],
+   "aciklama": "Topta kapılı şokla vur, çekice geçip sıçra ve alan hasarı ver, E ile it.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İki formun bekleme süresi",
+   "aciklama": "Formların yetenek bekleme süreleri ayrıdır; bir formda yetenekler beklemedeyken diğerine geçip devam et."
+  },
+  {
+   "baslik": "E ile kaçış",
+   "aciklama": "Çekiç E rakibi uzağa iter; üstüne atlayan rakibe karşı en iyi savunmandır."
+  },
+  {
+   "baslik": "Kapı hızı",
+   "aciklama": "Kapı müttefiklere de hız verir; kaçarken veya kovalarken kendi önüne koy."
+  },
+  {
+   "baslik": "Dürtme koridoru",
+   "aciklama": "Jayce'in koridor gücü kapılı şokla dürtmeye dayanır; rakibin canını düşürüp sonra çekiçle gir."
+  }
+ ],
+ "hatalar": [
+  "Bir forma takılıp diğerinin yeteneklerini kullanmamak.",
+  "Kapısız şok atıp düşük hasar vermek.",
+  "Çekiç formunda kaçış olmadan derine girmek."
+ ],
+ "guc": [
+  "Erken oyun: kapılı şokla güçlü dürtme.",
+  "İlk eşya ile koridor hakimiyeti.",
+  "Orta oyun: kuşatma öncesi dürtme."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Top formundaki W (Hyper Charge). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Hyper Charge"
+  }
+ ]
+}

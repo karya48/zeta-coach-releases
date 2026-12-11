@@ -1,0 +1,74 @@
+{
+ "id": "Lillia",
+ "yama": "26.24",
+ "kit": "fafaab71353a5789",
+ "kimlik": "Yetenek isabetleriyle hızlanan, rakipleri uykuya daldıran bir ormancı.",
+ "plan": [
+  "Pasif: Bir şampiyon veya canavara yetenekle vurmak, azami cana göre zamanla hasar veren Rüya Tozu uygular.",
+  "Q pasif olarak yetenek isabetlerinde hız verir (yük biriktirir); aktif olarak etrafa hasar verir, dış kenarda ek gerçek hasar.",
+  "W büyük bir vuruş hazırlar; merkezdeki rakipler çok daha fazla hasar alır.",
+  "E bir tohum fırlatır; düştüğü yere hasar verip yavaşlatır ve görünür kılar. Kimseye değmezse bir rakibe veya araziye çarpana kadar yuvarlanır.",
+  "R Rüya Tozu taşıyan tüm rakip şampiyonları önce uykulu yapar, sonra uyutur; hasarla uyananlar ek hasar alır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Hız birikimi",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Dalgada ve kamplarda Q'yu dış kenarla tuttur; yüklerle hızlanırsın.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile yavaşlat ve görünür kıl, Q'nun dış kenarını tuttur, W'nin merkezini rakibe denk getir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Toplu uyku",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "W"
+   ],
+   "aciklama": "Takım savaşında olabildiğince çok rakibe yetenek değdirip Rüya Tozu uygula, R ile hepsini uyut ve W ile uyananı patlat.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Dış kenar",
+   "aciklama": "Q'nun dış kenarı gerçek hasar verir; mesafeyi dış kenara göre ayarla."
+  },
+  {
+   "baslik": "Yuvarlanan tohum",
+   "aciklama": "E kimseye değmezse yuvarlanır; uzaktaki rakipleri yakalamak veya görüş almak için kullan."
+  },
+  {
+   "baslik": "R koşulu",
+   "aciklama": "R yalnızca Rüya Tozu olan şampiyonları uyutur; önce yeteneklerle işaretle."
+  },
+  {
+   "baslik": "Uyandırma hasarı",
+   "aciklama": "Uyuyan rakibe ilk büyük hasarı (W merkezi) vurursan ek hasar alır."
+  }
+ ],
+ "hatalar": [
+  "R'yi Rüya Tozu olmayan rakiplere güvenerek kullanmak.",
+  "W'nin merkezini ıskalamak.",
+  "Q yüklerini kaybedip yavaş kalmak."
+ ],
+ "guc": [
+  "Seviye 3: hızlı orman temizliği ve gank.",
+  "Seviye 6: R ile toplu uyku.",
+  "Büyü gücü eşyalarıyla takım savaşı."
+ ]
+}

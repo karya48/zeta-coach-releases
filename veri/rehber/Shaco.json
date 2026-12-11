@@ -1,0 +1,72 @@
+{
+ "id": "Shaco",
+ "yama": "26.24",
+ "kit": "fe57d81c21020073",
+ "kimlik": "Görünmezlik, kutu tuzakları ve klonuyla rakibi aldatan bir soytarı ormancı.",
+ "plan": [
+  "Pasif: Saldırıların ve E'n rakibin arkasından vurursa ek hasar verir.",
+  "Q ışınlanıp kısa süre görünmez olursun; W veya R kullanmak görünmezliği bozmaz. Görünmezken sonraki saldırın ek hasar verir, arkadan vurursan kritik olur.",
+  "W bir kutu tuzağı kurar; birkaç saniye sonra görünmez olur. Yakına gelen rakip şampiyonları korkutur, sonra yakındaki rakiplere birkaç saniye ateş eder.",
+  "E pasif olarak (bekleme süresinde değilken) saldırıların yavaşlatır; aktif olarak bir bıçak atıp hasar verir ve yavaşlatırsın. Canı düşük hedefe daha çok hasar verir.",
+  "R kısa süre kaybolup bir klonla geri dönersin; klon ölünce patlar ve hemen tetiklenen üç mini kutu bırakır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Görünmez saldırı",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q ile rakibin arkasına ışınlan, arkadan kritik saldırı yap, E ile bitir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kutu tuzağı",
+   "tuslar": [
+    "W",
+    "W",
+    "W"
+   ],
+   "aciklama": "Kutuları rakibin kaçış yoluna veya orman girişlerine önceden kur; korkutup hasar verirler.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Klon aldatmacası",
+   "tuslar": [
+    "R",
+    "Q"
+   ],
+   "aciklama": "R ile klonu çağır; klon ve sen farklı yönlere giderek rakibi şaşırtın, klon ölünce mini kutular tetiklenir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Arkadan vur",
+   "aciklama": "Pasif ve Q'nun kritik vuruşu arkadan gelince en güçlüdür; Q'yu rakibin arkasına ışınlanacak şekilde kullan."
+  },
+  {
+   "baslik": "Kutu kampları",
+   "aciklama": "Kutu tuzaklarını orman kamplarının yanına kurarak hızlı temizlik yapabilirsin."
+  },
+  {
+   "baslik": "Q ile kaçış",
+   "aciklama": "Q görünmezlik verdiği için kaçarken rakibi kafa karışıklığına sokar; W kurmak görünmezliği bozmaz."
+  },
+  {
+   "baslik": "Klonu yönet",
+   "aciklama": "Klonu ayrı yöne göndermek, rakibin gerçek Shaco'yu bulmasını zorlaştırır."
+  }
+ ],
+ "hatalar": [
+  "Q'yu rakibin önüne ışınlanacak şekilde kullanmak.",
+  "Kutuları görüş olan yerlere kurmak.",
+  "Klonu senin yanında bırakıp aldatma etkisini kaybetmek."
+ ],
+ "guc": [
+  "Seviye 2-3: erken gank ve kamp çalma.",
+  "Seviye 6: R ile aldatma.",
+  "Erken oyun baskısı en güçlü dönemidir."
+ ]
+}

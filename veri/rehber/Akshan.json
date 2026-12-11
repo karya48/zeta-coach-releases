@@ -1,0 +1,81 @@
+{
+ "id": "Akshan",
+ "yama": "26.24",
+ "kit": "1b93e5325568d707",
+ "kimlik": "Kancasıyla duvarların etrafında dönerek ateş eden, takım arkadaşlarını öldürenlerden intikam alan bir nişancı-suikastçı.",
+ "plan": [
+  "Pasif: Saldırı ve yeteneklerinle her üçüncü vuruş ek hasar verir; hedef şampiyonsa kalkan da kazanırsın.",
+  "Her saldırıda ikinci, daha zayıf bir atış yaparsın. İkinci atışı hareket ederek iptal edersen hareket hızı kazanırsın.",
+  "E'nin ilk kullanımı kancayı araziye takar, ikincisi etrafında döndürür (dönerken en yakın rakibe ateş edersin), üçüncüsü ipten atlatır. Şampiyon öldürmeye katılmak E'nin bekleme süresini yeniler.",
+  "R bir şampiyona kilitlenip mermi biriktirir; yeniden kullanınca mermiler rakibin eksik canına göre artan hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Saldırıyla başla, Q (bumerang) ile hasarı artır ve üçüncü vuruşu tamamlayıp kalkanı al.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kanca dönüşü",
+   "tuslar": [
+    "E",
+    "E",
+    "E"
+   ],
+   "aciklama": "Duvara kancanı at, dönerken otomatik ateş et ve uygun anda üçüncü E ile ipten atlayıp son atışı yap.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Bitirici",
+   "tuslar": [
+    "Q",
+    "E",
+    "R"
+   ],
+   "aciklama": "Q ile hasar ver, E ile güvenli açıya geç ve R'yi kaçan az canlı rakibe gönder.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İptal hızı",
+   "aciklama": "İkinci atışı iptal edip hız kazanmak hem takasta hem kaçarken mesafe kazandırır."
+  },
+  {
+   "baslik": "Kanca sadece araziye",
+   "aciklama": "E yalnızca araziye tutunur; savaştan önce yakındaki duvarları planla. Dönerken bir şampiyona veya araziye çarparsan dönüş erken biter."
+  },
+  {
+   "baslik": "Yenilenen E",
+   "aciklama": "Öldürmeye katıldığında E yenilenir; takım savaşında art arda kanca ile dolaşabilirsin."
+  },
+  {
+   "baslik": "W ve intikam",
+   "aciklama": "W ile takım arkadaşlarını öldüren rakipler işaretlenir; bu rakipleri öldürmek arkadaşlarını geri getirir. Savaş sonrası işaretlileri öncele."
+  }
+ ],
+ "hatalar": [
+  "Duvarsız açık alanda E'ye güvenip yakalanmak.",
+  "Üçüncü vuruşu tamamlamadan takası bırakmak.",
+  "W işaretlerini görmezden gelmek."
+ ],
+ "guc": [
+  "Erken seviyeler: pasif sayesinde güçlü takaslar.",
+  "İlk eşya ile dolaşma ve yakalamalar.",
+  "Takım savaşlarında arkadaş geri getirme ile dönüş."
+ ],
+ "iptaller": [
+  {
+   "ad": "İkinci atış iptali (resmi)",
+   "tuslar": [
+    "AA"
+   ],
+   "aciklama": "Riot'un pasif açıklamasına göre: saldırının ikinci, zayıf atışını hareket ederek iptal edersen hareket hızı kazanırsın. Takastan çıkarken kullan."
+  }
+ ]
+}

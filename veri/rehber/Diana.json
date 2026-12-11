@@ -1,0 +1,75 @@
+{
+ "id": "Diana",
+ "yama": "26.24",
+ "kit": "78f25e8720a52cc2",
+ "kimlik": "Q ile işaretlediği rakiplere E ile yeniden atılan, R ile birden çok rakibi çekip patlatan ay suikastçısı.",
+ "plan": [
+  "Pasif: Her üçüncü saldırın etrafa ek büyü hasarı verir; yetenek kullandıktan sonra 5 saniye saldırı hızı kazanırsın.",
+  "Q rakipleri Ay Işığı ile işaretler. E ile işaretli bir rakibe atılırsan E'nin bekleme süresi yenilenir.",
+  "W etrafında patlayan küreler ve kalkan oluşturur; son küre patlayınca ek kalkan kazanırsın.",
+  "R yakındaki rakipleri çekip yavaşlatır; en az bir şampiyon vurursan, çekilen her ek şampiyon için artan hasarlı bir patlama olur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel giriş",
+   "tuslar": [
+    "Q",
+    "E",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Q ile işaretle, E ile atıl (bekleme süresi yenilenir), W kürelerini patlat ve saldırılarla pasifi tetikle.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çift E",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "E"
+   ],
+   "aciklama": "Q ve E ile gir, R ile çek; yenilenen E'yi kaçan veya yeni işaretli rakibe kullan.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı dalışı",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "W"
+   ],
+   "aciklama": "İşaretli rakibe E ile kalabalığın ortasına atıl ve R ile birden çok şampiyonu çek; çekilen her ek şampiyon hasarı artırır.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İşaret olmadan E",
+   "aciklama": "İşaretsiz rakibe E atmak bekleme süresini yenilemez; kaçış ihtiyacın varsa E'yi sakla."
+  },
+  {
+   "baslik": "Q görüş verir",
+   "aciklama": "Ay Işığı işaretli (görünmez olmayan) rakipleri ortaya çıkarır."
+  },
+  {
+   "baslik": "Kalkan zamanı",
+   "aciklama": "W'yi hasar gelmeden önce aç; küreler patladıkça ek kalkan alırsın."
+  },
+  {
+   "baslik": "Kalabalık R",
+   "aciklama": "R'nin patlaması çekilen her ek şampiyonla güçlenir; tek kişi yerine kalabalığa kullan."
+  }
+ ],
+ "hatalar": [
+  "Q tutmadan E ile girip kaçış yolunu kaybetmek.",
+  "R'yi tek rakip için harcamak.",
+  "W'yi geç açıp kalkanı boşa harcamak."
+ ],
+ "guc": [
+  "Seviye 3: Q-E girişleri.",
+  "Seviye 6: R ile patlama.",
+  "İlk eşya sonrası takım savaşı dalışları."
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "Khazix",
+ "yama": "26.24",
+ "kit": "4c867796f02de789",
+ "kimlik": "Yalnız kalan rakipleri avlayan, yeteneklerini evrimleştiren Boşluk avcısı.",
+ "plan": [
+  "Pasif: Müttefiklerinden yalnız kalmış yakındaki rakipler işaretlenir. Rakip takım seni göremezken bir sonraki saldırın şampiyona ek hasar verir ve yavaşlatır.",
+  "Q yakındaki bir rakibi keser; yalnız kalmış rakiplere çok daha fazla hasar verir.",
+  "W bir diken atar; patlama alanının içindeysen iyileşirsin.",
+  "E zıplar ve indiğin yerde hasar verirsin.",
+  "R görünmez olup hız kazanırsın ve bir kez yeniden kullanabilirsin. R'yi yükselttikçe yeteneklerinden birini evrimleştirirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yalnız hedef",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Yalnız kalmış rakibe E ile zıpla, Q ile kes, saldırı ve W ile bitir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Görünmez giriş",
+   "tuslar": [
+    "R",
+    "AA",
+    "Q",
+    "E"
+   ],
+   "aciklama": "R ile görünmez yaklaş, görünmez saldırıyla ek hasar ver, Q ve E ile devam et.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıfırlama zinciri",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "E"
+   ],
+   "aciklama": "Evrimleşmiş E ile öldürme yaptığında E yenilenir; bir sonraki yalnız hedefe atla.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Evrim sırası",
+   "aciklama": "R'yi yükselttikçe evrim seçersin: Q evrimi yalnız hedeflere menzil ve bekleme süresi azaltması, W evrimi üç diken ve yavaşlatma, E evrimi daha uzun zıplama ve öldürmede yenilenme, R evrimi daha uzun görünmezlik getirir."
+  },
+  {
+   "baslik": "Yalnızlık işareti",
+   "aciklama": "Q'yu yalnız kalmış (işaretli) rakibe kullan; işaretsiz rakibe Q çok daha zayıftır."
+  },
+  {
+   "baslik": "W ile iyileş",
+   "aciklama": "W'yi kendi yanına düşecek şekilde at ki patlama alanında olup iyileş."
+  },
+  {
+   "baslik": "Görünmez saldırı",
+   "aciklama": "Pasifin görünmez saldırısı rakip seni görmediğinde hazır olur; çalılıktan saldırmak da işe yarar."
+  }
+ ],
+ "hatalar": [
+  "Yalnız olmayan rakibe dalıp ölmek.",
+  "Evrimleri oyun durumuna göre seçmemek.",
+  "E'yi kaçış için saklamamak."
+ ],
+ "guc": [
+  "Seviye 3: yalnız hedef gank'leri.",
+  "İlk evrim (genelde Q veya E).",
+  "Orta oyun: sıfırlamalı av."
+ ]
+}

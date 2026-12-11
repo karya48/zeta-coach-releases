@@ -1,0 +1,72 @@
+{
+ "id": "Vladimir",
+ "yama": "26.24",
+ "kit": "03a6b5f456a27b48",
+ "kimlik": "Canını harcayarak yetenek kullanan, kan havuzunda hedeflenemez olan, R ile takım savaşında patlayan kan büyücüsü.",
+ "plan": [
+  "Pasif: Bonus canın yetenek gücü, yetenek gücün de bonus can verir.",
+  "Q hedefin can gücünü emer: hasar verir ve iyileşirsin. İki kez kullandıktan sonra hız kazanır ve sonraki Q'nu güçlendirirsin (daha çok hasar ve eksik cana göre ek iyileşme).",
+  "W kan havuzuna girersin: kısa süre hedeflenemez olursun, hız kazanırsın; havuzdaki rakipler yavaşlar, onlardan hasar verip can emersin.",
+  "E kan biriktirirsin (can harcarsın); bırakınca etrafa kan mermileri atarsın. En az 1 saniye şarj edersen yavaşlatır.",
+  "R bir veba yaratır: etkilenen rakipler birkaç saniye tüm kaynaklardan daha çok hasar alır; süre bitince hasar verir ve vurduğun şampiyonlar için iyileşirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Güçlü Q",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "İki Q'dan sonra üçüncüsü güçlenir; güçlü Q'yu rakip şampiyona kullan.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "R ile rakipleri vebala, E ile kan mermileri at, Q ile iyileş ve tehlike gelince W ile hedeflenemez ol.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "W kaçışı",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Hedefli yetenekleri veya patlamayı W ile savuştur; havuzda kaldığın süre hedeflenemezsin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Can yönetimi",
+   "aciklama": "Yetenekler can harcar; E'yi kısa şarjla kullanmak daha az can harcar."
+  },
+  {
+   "baslik": "W savuşturma",
+   "aciklama": "W, rakibin en önemli yeteneğini (kanca, büyük hasar) boşa çıkarmanın en iyi yoludur."
+  },
+  {
+   "baslik": "R ile hasar artışı",
+   "aciklama": "R takımının da daha çok hasar vermesini sağlar; takım savaşında ilk iş R."
+  },
+  {
+   "baslik": "Ölçeklenme",
+   "aciklama": "Vladimir geç oyunda çok güçlenir; erken oyunda güvenli farm yap."
+  }
+ ],
+ "hatalar": [
+  "Erken oyunda canını yetenek spamıyla harcamak.",
+  "W'yi savuşturma için saklamadan girişte kullanmak.",
+  "R'yi tek rakibe harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile takım savaşı.",
+  "İlk büyü gücü eşyaları sonrası güçlenme.",
+  "Geç oyun: takım savaşı patlaması."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "Azir",
+ "yama": "26.24",
+ "kit": "f469551db2282157",
+ "kimlik": "Kum askerleri üzerinden saldıran Shurima imparatoru. Ustalığı asker konumlandırması ve topluluğun 'Shurima Shuffle' dediği kombodur.",
+ "plan": [
+  "W ile kum askeri çağırırsın (yükleri vardır). Bir askerin yakınındaki rakibe saldırınca saldırıyı asker yapar.",
+  "Q tüm askerlerini hedef noktaya yürütür; geçtikleri rakiplere hasar verip yavaşlatırlar.",
+  "E sana kalkan verir ve seni askerlerinden birine atar; yol üstünde bir rakip şampiyona çarparsan durur ve bir asker yükü kazanırsın.",
+  "R ileri hücum eden bir asker duvarı çağırır, rakipleri geri iter ve bir süre yollarını kapatır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel dürtme",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Askerini rakibin yakınına koy ve saldırılarını asker üzerinden yap.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Shurima Shuffle",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Askerini önüne koy, E ile askere atılırken Q'yu rakibin arkasına gönder; askerlerle birlikte rakibin arkasına geçersin. Ardından R ile rakibi kendi takımına doğru it.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Sıçralı Shuffle",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "F",
+    "R"
+   ],
+   "aciklama": "Mesafe yetmezse kombonun sonunda Sıçra ile rakibin arkasına geçip R'yi kullan.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E-Q zamanlaması",
+   "aciklama": "Q'yu E'nin atılması sırasında kullanmak Shuffle'ın temelidir; önce boş bir koridorda dene."
+  },
+  {
+   "baslik": "E şampiyona çarpınca durur",
+   "aciklama": "E yolunun üstünde rakip şampiyon varsa orada durursun; Shuffle açısını buna göre ayarla."
+  },
+  {
+   "baslik": "Asker süresi",
+   "aciklama": "Askerler bir süre sonra kaybolur; savaştan önce yük biriktir."
+  },
+  {
+   "baslik": "Kule kurma",
+   "aciklama": "Pasif: Yıkılmış dost veya düşman kule kalıntılarında Güneş Diski kurabilirsin; savunmada çok işe yarar."
+  }
+ ],
+ "hatalar": [
+  "Askerleri rakibin içine koyup E ile kendini öldürmek.",
+  "Shuffle'ı kaçış yolu hesaplamadan yapmak.",
+  "Asker yükü olmadan takasa girmek."
+ ],
+ "guc": [
+  "İlk eşya ile askerlerin hasarı.",
+  "Orta oyun: Shuffle ile taşıyıcı yakalama.",
+  "Geç oyun: güvenli sürekli hasar."
+ ]
+}

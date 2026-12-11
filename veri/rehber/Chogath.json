@@ -1,0 +1,83 @@
+{
+ "id": "Chogath",
+ "yama": "26.24",
+ "kit": "6359706914284124",
+ "kimlik": "Öldürdükçe büyüyen, R ile gerçek hasarlı ısırık atan Boşluk canavarı bir tank.",
+ "plan": [
+  "Pasif: Bir birim öldürünce can ve mana kazanırsın; değer seviyenle artar.",
+  "Q kısa bir gecikmeyle yeri yarar; alandaki rakipleri havalandırır ve yavaşlatır.",
+  "W rakipleri susturur; E sonraki 3 saldırını, rakibin azami canına göre hasar veren dikenlere çevirir.",
+  "R şampiyonlara gerçek hasar veren bir ısırıktır; bununla öldürürsen büyür ve kalıcı can kazanırsın (minyon ve küçük canavarlardan sınırlı yük)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel kontrol",
+   "tuslar": [
+    "Q",
+    "W",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile havalandır, inerken W ile sustur, E'li saldırılarla hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Bitirici ısırık",
+   "tuslar": [
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "Kontrol ettikten sonra rakip R menziline ve öldürme eşiğine girince R ile ye.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Objektif çalma",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R canavarlara da büyük gerçek hasar verir; ejderha veya Baron'u bitirmek için kullanabilirsin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q'nun gecikmesi",
+   "aciklama": "Q kısa bir süre sonra çıkar; rakibin gideceği yere at, olduğu yere değil."
+  },
+  {
+   "baslik": "Yük biriktir",
+   "aciklama": "Erken oyunda R'yi minyonlarda değil şampiyonlarda ve destansı canavarlarda kullan; minyon/küçük canavar yükleri sınırlıdır."
+  },
+  {
+   "baslik": "Pasifle sürdürme",
+   "aciklama": "Pasifin minyon öldürünce can ve mana verdiği için koridorda uzun kalırsın."
+  },
+  {
+   "baslik": "Susturma zamanı",
+   "aciklama": "W'yi rakibin kaçış veya kontrol yeteneğini kullanacağı ana sakla."
+  }
+ ],
+ "hatalar": [
+  "Q'yu rakibin mevcut konumuna atıp kaçırmak.",
+  "R'yi öldürmeyecek bir hasarla erken kullanmak.",
+  "Yükleri sadece minyonlarla biriktirmeye çalışmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile bitirme.",
+  "Biriken R yükleriyle büyük can havuzu.",
+  "Takım savaşında Q-W kontrolü."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Vorpal Spikes"
+  }
+ ]
+}

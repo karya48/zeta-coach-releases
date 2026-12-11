@@ -1,0 +1,69 @@
+{
+ "id": "Smolder",
+ "yama": "26.24",
+ "kit": "3e45f00ea8359117",
+ "kimlik": "Ejder Antrenmanı yükleri biriktirdikçe Q'su evrimleşen, geç oyunda yakarak infaz eden yavru ejder nişancı.",
+ "plan": [
+  "Pasif: Şampiyonlara yetenekle vurmak ve Q ile birim öldürmek Ejder Antrenmanı yükü verir; yükler temel yeteneklerinin hasarını artırır.",
+  "Q alev püskürtür; hedef ölürse mana iade edilir. Yük eşiklerinde evrimleşir: önce hedefin etrafına hasar verir, sonra hedefin ötesine patlamalar gönderir, en son hedefi yakarak azami cana göre gerçek hasar verir ve yanarken belirli bir canın altına düşen şampiyonları infaz eder.",
+  "W bir hapşırık; hasar verir ve yavaşlatır, şampiyona değerse patlar.",
+  "E uçarak hız kazanır ve araziyi yok sayarsın; uçarken en az canlı rakibi birkaç kez bombalarsın.",
+  "R annen gökyüzünden ateş püskürtür; merkezdeki rakipler daha çok hasar alıp yavaşlar. Seni vurursa iyileştirir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Yük biriktirme",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Minyonları Q ile öldürerek ve şampiyonlara yetenek değdirerek yük topla; evrim eşikleri Smolder'ın gücüdür.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "W ile yavaşlat, Q ile vur, saldırıyla devam et.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Anne kurtarması",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R'yi rakiplere doğru atarken kendi üzerinden geçecek açıda kullanırsan annen seni de iyileştirir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E ile kaçış",
+   "aciklama": "E araziyi yok saydığı için duvarların üstünden kaçmak için kullanılır; saldırıda harcama."
+  },
+  {
+   "baslik": "Erken oyunda sabır",
+   "aciklama": "Smolder yükler biriktikçe güçlenir; erken oyunda güvenli farm yap."
+  },
+  {
+   "baslik": "Q son vuruşu",
+   "aciklama": "Q ile öldürmeler hem mana iade eder hem yük verir; son vuruşlarda Q'yu tercih et."
+  },
+  {
+   "baslik": "Son evrim",
+   "aciklama": "En yüksek eşikte Q yakarak infaz eder; geç oyunda tanklara karşı bile etkili olur."
+  }
+ ],
+ "hatalar": [
+  "Yük toplamayı ihmal edip ölçeklenmemek.",
+  "E'yi saldırıda harcayıp kaçamamak.",
+  "Erken oyunda gereksiz takaslara girmek."
+ ],
+ "guc": [
+  "İlk Q evrimi ile dalga temizliği.",
+  "Orta eşikler: patlamalarla alan hasarı.",
+  "Son evrim: yakarak infaz."
+ ]
+}

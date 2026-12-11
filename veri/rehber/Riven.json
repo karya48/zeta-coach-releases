@@ -1,0 +1,119 @@
+{
+ "id": "Riven",
+ "yama": "26.24",
+ "kit": "dd24eb09a56bf303",
+ "kimlik": "Üç aşamalı Q atılmaları, sersemleten W'si ve kalkanlı E'siyle akıcı kombolar yapan sürgün kılıç ustası.",
+ "plan": [
+  "Pasif: Yeteneklerin kılıcını yükler; temel saldırıların bu yükleri harcayarak ek hasar verir. Yetenekler arasına saldırı sıkıştırmak hasarının temelidir.",
+  "Q üç kez kullanılabilir: ilk iki kullanım ileri atılıp hasar verir, üçüncüsü sıçrayıp yere vurarak etraftakileri havaya kaldırır.",
+  "W etrafına bir enerji patlaması yayıp sersemletir.",
+  "E hızla atılıp kısa süreli kalkan kazanırsın.",
+  "R kılıcını güçlendirir: saldırı gücü ve yetenek/saldırı menzili kazanırsın. Süre içinde yeniden kullanınca eksik cana göre artan hasarlı bir rüzgar kesiği atarsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Her Q'dan sonra bir saldırı yap; üçüncü Q ile havaya kaldırıp son saldırıyla bitir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sersemletme girişi",
+   "tuslar": [
+    "E",
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "E ile atılıp kalkan al, W ile sersemlet ve saldırıyla devam et.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak sersemletme",
+   "tuslar": [
+    "E",
+    "F",
+    "W"
+   ],
+   "aciklama": "E ile yaklaş, Sıçra ile rakibin yanına geç ve hemen W ile sersemlet; topluluğun yaygın sürpriz girişidir.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Patlama",
+   "tuslar": [
+    "E",
+    "R",
+    "W",
+    "AA",
+    "Q",
+    "R"
+   ],
+   "aciklama": "E ile gir, R ile güçlen, W ile sersemlet, saldırı ve Q ekle; rakip kaçarken ikinci R ile bitir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Saldırı aralıkları",
+   "aciklama": "Yetenekleri art arda kullanmak pasif yüklerini boşa harcar; yetenek ve saldırı sırasıyla oyna."
+  },
+  {
+   "baslik": "Q ile duvar aşma",
+   "aciklama": "Üçüncü Q sıçradığı için ince duvarları aşabilir; kaçış ve takip için kullan."
+  },
+  {
+   "baslik": "R menzili",
+   "aciklama": "R açıkken yeteneklerinin menzili artar; W'nin büyüyen alanı daha kolay sersemletir."
+  },
+  {
+   "baslik": "İkinci R zamanı",
+   "aciklama": "Rüzgar kesiği eksik cana göre artar; rakip düşük cana inince bitirici olarak kullan."
+  }
+ ],
+ "hatalar": [
+  "Yetenekler arasına saldırı sıkıştırmadan hepsini harcamak.",
+  "Kaçış için E veya Q bırakmadan girmek.",
+  "İkinci R'yi tam canlı rakibe harcamak."
+ ],
+ "guc": [
+  "Seviye 3: Q-W-E takasları.",
+  "Seviye 6: R ile öldürme gücü.",
+  "İlk ölümcül eşya sonrası yan koridor baskısı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Hızlı Q (Fast Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Saldır, hemen Q'yu kullan ve Q animasyonu başlar başlamaz yere sağ tıklayarak (hareket komutu) animasyonun son kısmını kes, sonra tekrar saldır. Riven oyuncularının en temel tekniğidir; birçok kaynakta aynı şekilde anlatılır.",
+   "dogrula": "Broken Wings"
+  },
+  {
+   "ad": "E iptali",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "E'yi kullanır kullanmaz R'ye (veya W ya da Q'ya) bas: E'nin animasyonu sırasında başka yetenek kullanmak iki animasyonu üst üste bindirir ve kombonu hızlandırır."
+  },
+  {
+   "ad": "E-Q-W",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E'den hemen sonra Q ve W'ye neredeyse aynı anda basmak Q animasyonunu keser; topluluk rehberlerinde E ile birlikte yapılması gerektiği vurgulanır."
+  }
+ ]
+}

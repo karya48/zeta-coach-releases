@@ -1,0 +1,70 @@
+{
+ "id": "Senna",
+ "yama": "26.24",
+ "kit": "e454088edee06672",
+ "kimlik": "Ruhları toplayarak kalıcı olarak güçlenen, menzili ve kritik şansı artan, takımını iyileştiren nişancı-destek.",
+ "plan": [
+  "Pasif: Yakında ölen birimlerin ruhları Kara Sis'e hapsolur; onlara saldırarak toplarsın. Topladığın sis kalıcı saldırı gücü, saldırı menzili ve kritik şansı verir. Saldırıların yavaş ateşlenir ama ek hasar verir.",
+  "Q bir müttefik veya rakibin içinden delici bir gölge atar: rakiplere hasar verip yavaşlatır, müttefikleri iyileştirir. Saldırıların Q'nun bekleme süresini kısaltır.",
+  "W ilk vurulan rakibe hasar verir; kısa gecikmeden sonra o ve yakınındakiler köke bağlanır.",
+  "E Kara Sis bulutuna dönüşürsün; sise giren müttefikler kamuflaj kazanır ve çıkınca hayalete dönüşür (hız, seçilemezlik, kimlik gizleme; yakında rakip şampiyon yoksa).",
+  "R bir ışın atar: vurduğu tüm rakip şampiyonlara hasar verir, daha geniş alandaki müttefiklere kalkan verir; haritanın her yerine gider."
+ ],
+ "kombolar": [
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Saldırı yap ve Q'yu rakibin içinden geçecek şekilde (gerekirse bir minyon veya müttefiğin içinden) at.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kök",
+   "tuslar": [
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "W ile rakibi köke bağla, saldırı ve Q ile hasar ver.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak destek",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Başka koridordaki müttefiğe kalkan vermek veya kaçan rakibi bitirmek için R'yi uzaktan at.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Ruh topla",
+   "aciklama": "Senna'nın ölçeklenmesi ruh toplamaya bağlıdır; minyon ölümlerinden sonra beliren ruhlara saldır."
+  },
+  {
+   "baslik": "Q ile iyileştir",
+   "aciklama": "Q'yu müttefiğin içinden rakibe atarsan aynı anda iyileştirir ve hasar verirsin."
+  },
+  {
+   "baslik": "E ile gizli geçiş",
+   "aciklama": "E ile takımın gizlice yer değiştirebilir; sürpriz saldırı ve kaçış için kullan."
+  },
+  {
+   "baslik": "Uzak R",
+   "aciklama": "R haritanın her yerine gittiği için uzak savaşlara kalkan ve hasarla katılabilirsin."
+  }
+ ],
+ "hatalar": [
+  "Ruhları toplamayı ihmal edip ölçeklenmemek.",
+  "Q'yu yalnızca rakibe atıp iyileştirme fırsatını kaçırmak.",
+  "R'yi kimseye değmeyecek şekilde kullanmak."
+ ],
+ "guc": [
+  "Toplanan sis ile sürekli güçlenme.",
+  "Seviye 6: R ile harita çapında destek.",
+  "Geç oyun: çok uzun menzilli taşıyıcı."
+ ]
+}

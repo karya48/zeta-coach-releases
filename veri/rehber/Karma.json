@@ -1,0 +1,70 @@
+{
+ "id": "Karma",
+ "yama": "26.24",
+ "kit": "3bcdd7ece2b94d75",
+ "kimlik": "Mantra (R) ile yeteneklerini güçlendiren, koridorda dürten ve takımına kalkan dağıtan bir büyücü-destek.",
+ "plan": [
+  "Pasif: Hasar veren yeteneklerin Mantra'nın bekleme süresini kısaltır.",
+  "Q bir enerji patlaması atar; ilk değdiği hedefe ve etrafına hasar verip yavaşlatır.",
+  "W bir şampiyona veya canavara bağlanır; bağ kopmazsa tekrar hasar verip köke bağlar.",
+  "E bir müttefiğe kalkan ve hız verir.",
+  "R (Mantra) sonraki yeteneğini güçlendirir: Q'ya yanan bir alan ekler, W'ye iyileşme ve daha uzun kök verir, E kalkanını çevre müttefiklere de yayar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Mantra dürtmesi",
+   "tuslar": [
+    "R",
+    "Q"
+   ],
+   "aciklama": "Mantra ile Q'yu güçlendir; yanan alan ek hasar ve yavaşlatma verir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Bağlı kök",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "W ile bağlan; bağın kopmaması için rakibe yakın dur ve Q ile yavaşlat.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım kalkanı",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "Takım savaşında Mantra ile E kullan; kalkan ve hız çevredeki tüm müttefiklere yayılır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Mantra sıklığı",
+   "aciklama": "Hasar veren yeteneklerle Mantra'nın bekleme süresini sürekli kısalt; Karma'nın gücü Mantra'yı sık kullanmaktadır."
+  },
+  {
+   "baslik": "W ile iyileşme",
+   "aciklama": "Mantralı W hem köke bağlar hem seni iyileştirir; kötü bir takastan çıkarken kullan."
+  },
+  {
+   "baslik": "E ile kaçış",
+   "aciklama": "E'nin hızı müttefiği veya kendini kaçırmak için kullanılır."
+  },
+  {
+   "baslik": "Q minyona takılır",
+   "aciklama": "Q ilk değdiği hedefte patlar; minyonların arkasındaki rakibe alan hasarı vermek için patlamanın yanına denk getir."
+  }
+ ],
+ "hatalar": [
+  "Mantra'yı bekletip boşa harcamak.",
+  "W bağını rakibe yakın durmadan kopartmak.",
+  "E'yi takas olmayan anda harcamak."
+ ],
+ "guc": [
+  "Seviye 1-3: Mantra'lı Q ile güçlü dürtme.",
+  "Mana eşyası sonrası sürekli dürtme.",
+  "Takım savaşında toplu kalkan ve hız."
+ ]
+}

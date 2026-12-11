@@ -1,0 +1,83 @@
+{
+ "id": "LeeSin",
+ "yama": "26.24",
+ "kit": "291b30a3006c525d",
+ "kimlik": "Totemlere atlayıp tekme ile rakibi takımına yollayan, mekanik olarak en çok çalışılan ormancılardan biri.",
+ "plan": [
+  "Pasif: Bir yetenek kullandıktan sonra sonraki 2 saldırın saldırı hızı kazanır ve enerji iade eder.",
+  "Q bir ses dalgası atar ve ilk vurulanı görünür kılar; yeniden kullanınca vurulan rakibe atılıp eksik cana göre hasar verirsin.",
+  "W bir müttefiğe veya toteme atılır (şampiyonsa ikinize kalkan); yeniden kullanınca can çalma kazanırsın.",
+  "E bir şok dalgasıyla hasar verip görünür kılar; yeniden kullanınca vurulanları yavaşlatır.",
+  "R rakibi tekme ile geri iter; tekmelenen rakibin çarptığı rakipler havalanır ve tekmelenenin bonus canına göre hasar alır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel gank",
+   "tuslar": [
+    "Q",
+    "Q",
+    "E",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Q ile vur ve atıl, E ile hasar ver, saldırıdan sonra E'yi yeniden kullanıp yavaşlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Totem tekme (insec)",
+   "tuslar": [
+    "Q",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "Q ile rakibe atıl, rakibin arkasına totem koyup W ile ona atla ve R ile rakibi kendi takımına doğru tekmele.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Sıçra tekme",
+   "tuslar": [
+    "R",
+    "F"
+   ],
+   "aciklama": "R'ye bas ve tekme animasyonu sırasında Sıçra kullan; tekme yeni konumdan atılır ve rakip beklenmedik yöne gider. Topluluğun bilinen ileri tekniğidir.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Totem kaçışı",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Kaçarken önüne totem koyup W ile ona atla; duvarların üstünden geçebilirsin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Enerji yönetimi",
+   "aciklama": "Yetenekler enerji harcar; pasifin iki saldırısı enerji iade eder. Yetenekler arasına saldırı sıkıştır."
+  },
+  {
+   "baslik": "Q görünür kılar",
+   "aciklama": "Q'nun işareti görünmez rakipleri de gösterir; ikinci Q ile kaçan rakibi takip et."
+  },
+  {
+   "baslik": "Tekme çarpışması",
+   "aciklama": "R'de tekmelenen rakip çarptığı diğer rakipleri havaya kaldırır; kalabalığa doğru tekmelemek çoklu kontrol sağlar."
+  },
+  {
+   "baslik": "Q2 eksik can",
+   "aciklama": "İkinci Q eksik cana göre artar; bitirici olarak kullan."
+  }
+ ],
+ "hatalar": [
+  "İnsec'i önce Antrenman Modu'nda çalışmadan oyunda denemek.",
+  "Enerjiyi bitirip savunmasız kalmak.",
+  "R'yi rakibi kendi takımından uzağa tekmeleyecek açıda kullanmak."
+ ],
+ "guc": [
+  "Seviye 2-3: erken oyunun en güçlü gank'çilerinden.",
+  "Seviye 6: tekme ile oyun değiştirme.",
+  "Erken-orta oyun penceresi en güçlü dönemidir."
+ ]
+}

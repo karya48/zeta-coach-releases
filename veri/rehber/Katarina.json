@@ -1,0 +1,86 @@
+{
+ "id": "Katarina",
+ "yama": "26.24",
+ "kit": "de5ee80133a02383",
+ "kimlik": "Yere düşen hançerleri toplayarak dönen, öldürmelerle bekleme sürelerini sıfırlayan bir suikastçı.",
+ "plan": [
+  "Pasif: Yakın zamanda hasar verdiğin bir şampiyon ölürse kalan bekleme sürelerin büyük ölçüde azalır. Yerdeki hançeri alırsan etrafındaki tüm rakipleri keserek hasar verirsin.",
+  "Q bir hançeri hedefe ve yakın rakiplere sektirir; hançer hedefin arkasına düşer.",
+  "W bir hançeri havaya atar ve hız kazanırsın.",
+  "E bir müttefik, rakip veya hançere ışınlanır; hedefin yakınında istediğin noktaya inebilirsin. Hançer almak E'nin bekleme süresini kısaltır.",
+  "R en yakın üç rakip şampiyona hızla bıçak atar; iyileşmeyi azaltan etki uygular."
+ ],
+ "kombolar": [
+  {
+   "ad": "Hançer toplama",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Q ile hançeri rakibin arkasına düşür, E ile hançere ışınlan ve topla: etrafı kesersin.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "W-E",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "W ile hançeri havaya at, E ile rakibe ışınlan, Q ile ikinci hançeri düşür ve havadaki hançer düşünce topla.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıfırlama zinciri",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R",
+    "E"
+   ],
+   "aciklama": "Hançerlerle hasar ver, R ile bitir; öldürme bekleme sürelerini azaltır, E ile sonraki hedefe atla.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E hedef serbestliği",
+   "aciklama": "E ile hedefin etrafında istediğin noktaya inebilirsin; hançerin düştüğü yere göre konum seç."
+  },
+  {
+   "baslik": "R kesilebilir",
+   "aciklama": "R kanallanırken kontrol yetenekleriyle kesilebilir; rakiplerin kontrolü harcanınca kullan."
+  },
+  {
+   "baslik": "Hançer düşme yeri",
+   "aciklama": "Q hançeri hedefin arkasına düşer; rakibin kaçacağı yönü düşünerek hedef seç."
+  },
+  {
+   "baslik": "Müttefikle kaçış",
+   "aciklama": "E müttefik şampiyonlara ve minyonlara da ışınlanır; kaçış yolu olarak kullan."
+  }
+ ],
+ "hatalar": [
+  "R'yi rakiplerin kontrol yetenekleri hazırken kullanmak.",
+  "Hançerleri toplamadan dövüşmek.",
+  "E'yi kaçış ihtiyacını düşünmeden girişte harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile takım savaşı temizliği.",
+  "İlk eşya sonrası sıfırlama zincirleri.",
+  "Orta oyun: dağınık savaşlarda çoklu öldürme."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Shunpo"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "Darius",
+ "yama": "26.24",
+ "kit": "ccd2a1ed0a6f41bd",
+ "kimlik": "Kanama yüklerini beşe çıkardığında öfkelenen, R ile öldürdükçe zincirleme infazlar yapan Noxus'un baltası.",
+ "plan": [
+  "Pasif: Saldırıların ve hasar veren yeteneklerin 5 kata kadar kanama uygular. Hedef 5 kata ulaşınca öfkelenir ve büyük saldırı gücü kazanırsın.",
+  "Q baltayı döndürür: kenar tam hasar verir ve vurduğun her şampiyon için eksik canının bir kısmını iyileştirir. Sapla vurulan rakip daha az hasar alır ve kanama yükü almaz.",
+  "W sonraki saldırını güçlendirip yavaşlatır; hedefi öldürürse manası iade edilir ve bekleme süresi kısalır.",
+  "E pasif olarak zırh delme verir; aktif olarak rakibi çeker, havaya kaldırır ve yavaşlatır.",
+  "R gerçek hasarlı infazdır; hedefteki her kanama katı hasarı artırır. Öldürürse kısa süre içinde yeniden kullanabilirsin; 3. seviyede öldürme R'yi tamamen yeniler."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Saldırı ve W ile kanama yükle, Q'yu kenarla vurup iyileş.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Çekme kombosu",
+   "tuslar": [
+    "E",
+    "AA",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile rakibi çek, yavaşlarken saldırı ve W ekle, Q'nun kenarını tutturmak için geri adım atıp vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İnfaz zinciri",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "R",
+    "R"
+   ],
+   "aciklama": "Beş kanama yükle ve R ile infaz et; öldürünce R'yi bir sonraki az canlı rakibe tekrar kullan.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kenarı tuttur",
+   "aciklama": "Q'nun içi (sapı) yük koymaz ve az vurur. Rakip içine girdiyse bir adım geri çekilip Q'yu kenarla vur."
+  },
+  {
+   "baslik": "R'yi yükle kullan",
+   "aciklama": "R'nin hasarı kanama katlarıyla artar; 5 kat olmadan R kullanmak öldürmeyebilir."
+  },
+  {
+   "baslik": "W ile son vuruş",
+   "aciklama": "W ile minyon öldürmek mana iade eder ve bekleme süresini kısaltır."
+  },
+  {
+   "baslik": "E'nin zamanı",
+   "aciklama": "E'nin bekleme süresi uzundur; rakibin kaçış yeteneğini harcamasını bekleyip E kullan."
+  }
+ ],
+ "hatalar": [
+  "Q'yu sapla vurup iyileşmeyi ve yükü kaçırmak.",
+  "E'yi ilk fırsatta harcayıp rakibin kaçmasına izin vermek.",
+  "R'yi yetersiz kanama yüküyle kullanmak."
+ ],
+ "guc": [
+  "Seviye 1-3: koridorda en güçlü takaslardan biri.",
+  "Seviye 6: R ile infaz.",
+  "İlk eşya sonrası 5 kat öfke ile yüksek hasar."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Crippling Strike"
+  }
+ ]
+}

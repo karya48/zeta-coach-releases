@@ -1,0 +1,76 @@
+{
+ "id": "Samira",
+ "yama": "26.24",
+ "kit": "47baaa9dd73419c9",
+ "kimlik": "Farklı vuruşlarla stil puanı biriktirip S seviyesinde R ile etrafındakileri biçen, havadaki rakiplere atılan nişancı.",
+ "plan": [
+  "Pasif: Bir önceki vuruştan farklı saldırı veya yeteneklerle vurarak stil zinciri kurarsın. Yakın mesafe saldırıların ek büyü hasarı verir. Hareketsiz bırakılmış rakiplere saldırırsan onlara atılırsın; havadaysa onları biraz daha havada tutarsın.",
+  "Q bir atış yapar; yakın mesafedeki rakibe doğru kullanırsan kılıçla keser.",
+  "W birkaç saniye etrafında dönerek iki kez hasar verirsin ve alana giren rakip mermilerini yok edersin.",
+  "E bir rakibin (yapılar dahil) içinden atılıp saldırı hızı kazanırsın; hasar verdiğin bir şampiyon 3 saniye içinde ölürse E sıfırlanır.",
+  "R yalnızca stil puanın S iken kullanılabilir: 2 saniyede etrafındaki tüm rakiplere 10 kez ateş edersin; atışlar kritik vurabilir ve can çalar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Stil zinciri",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA",
+    "E",
+    "W"
+   ],
+   "aciklama": "Her vuruşu farklı bir şeyle yap: saldırı, Q, saldırı, E, W. Böylece stil hızla S'ye çıkar.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Havadaki rakip",
+   "tuslar": [
+    "AA",
+    "E",
+    "W",
+    "R"
+   ],
+   "aciklama": "Takım arkadaşının havaya kaldırdığı rakibe saldırarak atıl, E ve W ile stil topla, R ile bitir.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıfırlamalı temizlik",
+   "tuslar": [
+    "E",
+    "R",
+    "E"
+   ],
+   "aciklama": "R ile kalabalığı biç; bir öldürme E'yi sıfırlar, E ile sonraki hedefe atıl.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Mermi savunması",
+   "aciklama": "W rakip mermilerini yok eder; nişancıların saldırılarını ve mermili yetenekleri engellemek için kullan."
+  },
+  {
+   "baslik": "Kontrol eden müttefik",
+   "aciklama": "Samira, rakibi havaya kaldıran veya sersemleten desteklerle çok güçlüdür; pasifi bu anlarda atılmayı tetikler."
+  },
+  {
+   "baslik": "Stili koru",
+   "aciklama": "Stil zinciri aynı vuruşu tekrarlayınca ilerlemez; sırayı değiştirerek vur."
+  },
+  {
+   "baslik": "E yapılardan",
+   "aciklama": "E yapıların içinden de atılabilir; kule veya minyon üzerinden kaçış yolu bulabilirsin."
+  }
+ ],
+ "hatalar": [
+  "Aynı vuruşu tekrarlayıp stili ilerletmemek.",
+  "R'yi S stil olmadan basmaya çalışmak.",
+  "Kontrol olmadan kalabalığa atılmak."
+ ],
+ "guc": [
+  "İlk eşya ile erken oyun baskısı.",
+  "Seviye 6: R ile takım savaşı.",
+  "Kontrollü desteklerle birlikte oyun kazanan dönem."
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "KogMaw",
+ "yama": "26.24",
+ "kit": "eadee61079657197",
+ "kimlik": "W ile menzilini uzatıp azami cana göre hasar veren, korunduğunda takım savaşını eriten Boşluk topçusu.",
+ "plan": [
+  "Pasif: Öldükten 4 saniye sonra patlayıp yakındaki rakiplere gerçek hasar verirsin.",
+  "Q pasif olarak saldırı hızı verir; aktif olarak ilk değdiği rakibe hasar verip zırhını ve büyü direncini düşürür.",
+  "W birkaç saniye saldırı menzili verir ve saldırılarına azami cana göre ek büyü hasarı ekler.",
+  "E bir safra atar ve yavaşlatan bir iz bırakır.",
+  "R bir alana asit atar; eksik cana göre artan hasar verir ve vurulanları görünür kılar. Kısa sürede art arda atılırsa mana maliyeti artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Uzun menzil",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "W açıkken menzilin çok uzar; ön hattın arkasından güvenle saldır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Q ile dirençleri düşür, W ile menzili açıp saldırılarla erit.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Bitirme",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R'yi az canlı rakiplere at; eksik cana göre hasarı artar. Art arda atışlarda manayı izle.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Korunma",
+   "aciklama": "Kog'Maw'ın kaçış yeteneği yoktur; destek ve tanklarına yakın dur."
+  },
+  {
+   "baslik": "W süresi",
+   "aciklama": "W'yi savaş başlarken aç; süre bitince menzil normale döner."
+  },
+  {
+   "baslik": "Ölüm patlaması",
+   "aciklama": "Öldükten sonra patladığın için son anda rakiplerin yanında ölmek ek hasar verir."
+  },
+  {
+   "baslik": "R mana",
+   "aciklama": "R'yi art arda atmak mana maliyetini katlar; savaş dışı R spamı yapma."
+  }
+ ],
+ "hatalar": [
+  "Korumasız bir şekilde öne çıkmak.",
+  "W'yi savaş başlamadan harcamak.",
+  "R spamıyla manasız kalmak."
+ ],
+ "guc": [
+  "İki eşya sonrası W ile çok yüksek hasar.",
+  "Geç oyun: korunursa takım savaşını eritir.",
+  "Seviye 6 sonrası R ile dürtme."
+ ]
+}

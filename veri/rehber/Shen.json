@@ -1,0 +1,81 @@
+{
+ "id": "Shen",
+ "yama": "26.24",
+ "kit": "d291c3cf9737afe6",
+ "kimlik": "Ruh Kılıcı ile alay ettiren, W ile müttefiklerine gelen saldırıları engelleyen, R ile haritanın her yerindeki müttefiğine kalkan verip ışınlanan bir ninja.",
+ "plan": [
+  "Pasif: Bir yetenek kullandıktan sonra kalkan kazanırsın; başka şampiyonları etkilemek bu kalkanın bekleme süresini kısaltır.",
+  "Q Ruh Kılıcı'nı yanına çağırır; çekişin değdiği rakipler senden uzaklaşırken yavaşlar. Sonraki birkaç saldırın azami cana göre ek hasar verir; kılıç bir şampiyona değdiyse daha çok hasar ve saldırı hızı kazanırsın.",
+  "W kılıcın bulunduğu yerde bir savunma alanı oluşturur; alandaki müttefik şampiyonlara gelen temel saldırılar engellenir.",
+  "E atılır, yoldaki şampiyon ve orman canavarlarını alay ettirir. Q veya E ile hasar vermek enerji yeniler.",
+  "R haritanın her yerindeki bir müttefiğe eksik canına göre artan kalkan verir; kanal bitince kılıcınla birlikte yanına ışınlanırsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kılıç takası",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Kılıcı rakibin içinden geçecek şekilde çek (güçlü Q), ardından saldırılarla azami cana göre hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Alay girişi",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E ile atılıp alay ettir, kılıcı çekip güçlü saldırılarla vur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıçra alay",
+   "tuslar": [
+    "E",
+    "F"
+   ],
+   "aciklama": "E'nin atılması sırasında Sıçra kullanmak, topluluğun bilinen tekniğidir: alay ettirme yeni konumdan devam eder ve rakip kaçamaz.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Harita kurtarma",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Başka koridorda ölmek üzere olan müttefiğe R ver: kalkan hemen gelir, sen de birkaç saniye sonra ışınlanıp savaşa katılırsın.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kılıcın konumu",
+   "aciklama": "Kılıç bıraktığın yerde kalır; W alanı kılıcın olduğu yerde açılır. Kılıcı takımının yanında tutarsan W ile onları koruyabilirsin."
+  },
+  {
+   "baslik": "W nişancılara karşı",
+   "aciklama": "W temel saldırıları engeller; nişancı ve saldırı ağırlıklı rakiplere karşı çok değerli."
+  },
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R kalkanı eksik cana göre büyür; müttefik biraz hasar aldıktan sonra ver ama ölmesini bekleme."
+  },
+  {
+   "baslik": "Enerji",
+   "aciklama": "Q ve E ile hasar vermek enerji yeniler; enerjin azken bile E'yi isabet ettirmek seni geri getirir."
+  }
+ ],
+ "hatalar": [
+  "R'yi müttefik öldükten sonra vermeye çalışmak.",
+  "Kılıcı uzakta unutup W'yi yanlış yerde açmak.",
+  "E'yi ıskalayıp koridorda takası kaybetmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile harita çapında yardım.",
+  "İlk eşya sonrası yan koridor baskısı.",
+  "Takım savaşında W ve E ile taşıyıcı koruma."
+ ]
+}

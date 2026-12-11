@@ -1,0 +1,72 @@
+{
+ "id": "Swain",
+ "yama": "26.24",
+ "kit": "437833fc6b5aad21",
+ "kimlik": "Kargalarıyla ruh parçası toplayan, E ile köke bağlayıp çeken, R ile şeytan formunda etrafından can emen Noxus generali.",
+ "plan": [
+  "Pasif: Kargaların ruh parçaları toplar; parçalar seni iyileştirir ve kalıcı azami can verir.",
+  "Q beş şeytani ışın atar; birden fazla ışın aynı hedefe değerse hasar artar.",
+  "W bir şeytan gözü açar: bir noktayı kısa süre görünür kılar, sonra hasar verip yavaşlatır. Vurulan şampiyonlar ruh parçası verir ve görünür olur.",
+  "E giden ve geri dönen bir dalga gönderir; dönüşte ilk rakipte patlayıp alanı köke bağlar. Bir şampiyonu köke bağlarsan yeniden kullanıp köke bağlı şampiyonları kendine çekersin.",
+  "R şeytanı serbest bırakır: etrafındaki rakiplerden saniyede can emersin. Şeytan enerjisi zamanla azalır ama şampiyonlardan can emdikçe dolar, öldürmeye katılınca tamamen dolar. Belirli süre sonra R içinde Demonflare ile hasar verip yavaşlatabilirsin."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kök ve çekme",
+   "tuslar": [
+    "E",
+    "E",
+    "Q"
+   ],
+   "aciklama": "E ile köke bağla, yeniden kullanıp çek ve Q ile yakın mesafeden tüm ışınları değdir.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzak W",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "W'yi uzak bir savaşa veya kaçan rakibe gönder; vurduğun şampiyon ruh parçası verir ve görünür olur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Şeytan formu",
+   "tuslar": [
+    "E",
+    "E",
+    "R",
+    "Q"
+   ],
+   "aciklama": "Rakipleri çekip R'yi aç, can emerek ayakta kal ve Demonflare ile bitir.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q yakından",
+   "aciklama": "Q'nun beş ışını yakın mesafede aynı hedefe değer; E ile çekip Q kullanmak en yüksek hasarı verir."
+  },
+  {
+   "baslik": "Ruh parçaları",
+   "aciklama": "Parçalar kalıcı can verir; W ve E ile şampiyonlara isabet ederek parça topla."
+  },
+  {
+   "baslik": "R'yi kalabalıkta aç",
+   "aciklama": "R ne kadar çok şampiyondan can emerse o kadar uzun sürer; kalabalığın ortasında aç."
+  },
+  {
+   "baslik": "E dönüşü",
+   "aciklama": "E'nin köke bağlaması geri dönüş yolunda olur; rakibin arkasına doğru atıp dönüşünü hesapla."
+  }
+ ],
+ "hatalar": [
+  "E'yi dönüşünü hesaplamadan atmak.",
+  "R'yi rakip yokken açıp enerjiyi boşa harcamak.",
+  "Q'yu uzaktan atıp ışınları dağıtmak."
+ ],
+ "guc": [
+  "Seviye 6: R ile dayanıklı savaşçı.",
+  "Ruh parçalarıyla artan can.",
+  "Takım savaşında can emerek ön hat."
+ ]
+}

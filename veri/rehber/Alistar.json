@@ -1,0 +1,80 @@
+{
+ "id": "Alistar",
+ "yama": "26.24",
+ "kit": "02b183e791f628c1",
+ "kimlik": "Kafa atma ve savurma ile rakibi takımına teslim eden, R ile hasarın çoğunu azaltan klasik bir başlatıcı destek.",
+ "plan": [
+  "W (kafa) ve Q (savurma) kombosu Alistar'ın temelidir; zamanlamayı Antrenman Modu'nda otur.",
+  "E açıkken etrafındaki şampiyonlara vurdukça yük kazanırsın; yükler dolunca bir sonraki saldırın sersemletir. E sırasında birimlerin içinden geçebilirsin.",
+  "Pasif: Rakipleri sersemletmek veya yerinden oynatmak (ya da yakında rakip ölmesi) kükremeni doldurur; dolunca sen ve yakındaki müttefikler iyileşirsiniz.",
+  "R tüm kontrol etkilerini anında temizler ve bir süre hasarı azaltır; giriş yaptıktan sonra rakipler sana yüklendiğinde aç."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik WQ",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "W ile rakibe kafa at ve W'nin atılması bitmeden Q'ya bas. Böylece rakip uzağa itilmeden havalanır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sıçra-Q",
+   "tuslar": [
+    "F",
+    "Q"
+   ],
+   "aciklama": "Rakibin yanına Sıçra ile gel ve hemen Q ile birden fazla kişiyi havaya kaldır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İçeri itme",
+   "tuslar": [
+    "F",
+    "W"
+   ],
+   "aciklama": "Rakibin arkasına Sıçra ile geç ve W ile onu kendi takımına doğru it. Taşıyıcıyı takımına teslim etmenin yolu.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Sersemletici E",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E açıkken rakibe yaklaş, WQ ile kontrol et; E yükleri dolunca saldırınla sersemletmeyi uzat.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "WQ zamanlaması",
+   "aciklama": "Q'yu W'den geç basarsan rakip Q menzilinin dışına itilmiş olur."
+  },
+  {
+   "baslik": "Kuleye doğru it",
+   "aciklama": "Rakibin arkasına geçip W ile kendi kulene doğru itersen kule rakibe saldırır."
+  },
+  {
+   "baslik": "R temizler",
+   "aciklama": "R kullandığın anda üzerindeki sersemletme gibi etkiler kalkar; kilitlendiğinde de R ile kurtulabilirsin."
+  },
+  {
+   "baslik": "Pasifi dürtmede kullan",
+   "aciklama": "Kontrol yeteneklerinle pasifini doldurup koridorda kendini ve taşıyıcını iyileştir."
+  }
+ ],
+ "hatalar": [
+  "W'yi yanlış açıyla atıp rakibi takımından uzağa itmek.",
+  "Q'yu W'den sonra geç basmak.",
+  "R olmadan çok derine girmek."
+ ],
+ "guc": [
+  "Seviye 2: WQ ile ilk giriş.",
+  "Seviye 6: R ile ön hatta uzun dayanma.",
+  "Dağınık takım savaşlarında çoklu Q."
+ ]
+}

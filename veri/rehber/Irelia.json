@@ -1,0 +1,77 @@
+{
+ "id": "Irelia",
+ "yama": "26.24",
+ "kit": "776d7b934e263727",
+ "kimlik": "Dengesiz hale getirdiği rakiplere Q ile tekrar tekrar atılan, minyonların üzerinden dans eden bir bıçak ustası.",
+ "plan": [
+  "Pasif: Yeteneklerinle rakiplere vurdukça biriken saldırı hızı kazanırsın; en yüksek yükte saldırıların ek hasar verir.",
+  "Q bir rakibe atılır ve seni iyileştirir. Hedef ölürse veya Dengesiz (Unsteady) ise Q'nun bekleme süresi yenilenir.",
+  "W şarj ederken hiçbir şey yapamazsın ama aldığın hasar ciddi azalır; bıraktığında şarj süresine göre artan hasar verirsin.",
+  "E bir bıçak bırakır, yeniden kullanınca ikinci bıçağı atar; bıçaklar birbirine doğru uçar, aradakileri sersemletir ve şampiyonları Dengesiz yapar.",
+  "R bir bıçak yağmuru atar; vurduklarını Dengesiz yapar ve ilk vurulan şampiyonun etrafında yavaşlatan bir kafes oluşur."
+ ],
+ "kombolar": [
+  {
+   "ad": "Minyon dansı",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Son vuruşa yakın minyonlara Q ile atılarak (öldürünce yenilenir) rakibe yaklaş veya kaç.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sersemletmeli giriş",
+   "tuslar": [
+    "E",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E bıçaklarını rakibin iki yanına koy, sersemletip Dengesiz yap ve yenilenen Q ile atıl.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tam kombo",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "R ile Dengesiz yap, Q ile atıl, E ile sersemlet ve tekrar Dengesiz olan rakibe ikinci Q'yu kullan.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q yenileme",
+   "aciklama": "Q yalnızca hedef ölürse veya Dengesizse yenilenir; Dengesiz olmayan şampiyona Q atmak uzun bekleme demektir."
+  },
+  {
+   "baslik": "Pasif yükü",
+   "aciklama": "Takasa girmeden önce minyonlara Q atarak pasif yükleri topla; en yüksek yükte daha güçlü vurursun."
+  },
+  {
+   "baslik": "W ile savuşturma",
+   "aciklama": "W şarj ederken hasar azalır; rakibin patlamasını W ile karşılayıp bırakarak karşılık ver."
+  },
+  {
+   "baslik": "R kafesi",
+   "aciklama": "R'nin kafesi içinden geçen rakipleri yavaşlatır; rakip taşıyıcının etrafına kurarsan kaçışı zorlaşır."
+  }
+ ],
+ "hatalar": [
+  "Dengesiz olmayan şampiyona Q atıp uzun bekleme süresine girmek.",
+  "E'yi ıskalayıp tüm komboyu kaybetmek.",
+  "Pasif yükü olmadan takasa girmek."
+ ],
+ "guc": [
+  "Seviye 2-3: minyon dansıyla güçlü koridor.",
+  "Seviye 6: R ile güvenli girişler.",
+  "İlk eşya sonrası yan koridor baskısı."
+ ]
+}

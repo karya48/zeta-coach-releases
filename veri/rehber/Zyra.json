@@ -1,0 +1,73 @@
+{
+ "id": "Zyra",
+ "yama": "26.24",
+ "kit": "777d046122542d22",
+ "kimlik": "Tohumlarından bitki büyüten, köke bağlayıp R ile bitkilerini öfkelendiren dikenlerin yükselişi.",
+ "plan": [
+  "Pasif: Etrafında belirli aralıklarla tohumlar belirir (seviyeyle hızlanır). Q veya E'yi tohumların yakınında kullanarak bitki büyütürsün; bitkiler senin için savaşır.",
+  "Q dikenleri patlatır; tohumun yakınında kullanırsan tohum menzilli bir Diken Tüküren'e dönüşür.",
+  "W bir tohum eker (2 yük); üstüne basan rakip şampiyonları kısa süre görünür kılar ama yok olur. Minyon/canavar öldürmek ve öldürmeler yük süresini kısaltır.",
+  "E sarmaşıklar gönderip köke bağlar; tohumun yakınından geçerse tohum yavaşlatan bir Sarmaşık Kırbacı'na dönüşür.",
+  "R bir çalılık büyütür; hasar verir, 2 saniye sonra sarmaşıklar yukarı fırlayıp havaya kaldırır. Alandaki bitkilerin öfkelenir: süreleri yenilenir, can ve hasar kazanırlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kök ve bitki",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Tohumu rakibin yakınına ek, E ile köke bağla (tohum kırbaca dönüşür), Q ile tüküren büyüt.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzak dürtme",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Tohumu rakibin yanına ek ve Q'yu oraya at: hem hasar hem bitki.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "E",
+    "R",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile köke bağla, R ile havaya kaldır ve bitkilerini öfkelendir, Q-W ile yeni bitkiler ekle.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Tohum yönetimi",
+   "aciklama": "W'nin iki yükünü savaş öncesi rakibin geleceği yere ek; tohumlar görüş de verir."
+  },
+  {
+   "baslik": "Bitki menzilleri",
+   "aciklama": "Diken Tüküren uzun menzilli, Sarmaşık Kırbacı kısa menzilli ve yavaşlatıcıdır; duruma göre seç."
+  },
+  {
+   "baslik": "R zamanlaması",
+   "aciklama": "R'nin havaya kaldırması 2 saniye sonra gelir; rakipler köke bağlıyken kullan."
+  },
+  {
+   "baslik": "Objektif kontrolü",
+   "aciklama": "Bitkiler ejderha ve Baron'a da hasar verir; objektif savaşlarında bölgeyi bitkilerle doldur."
+  }
+ ],
+ "hatalar": [
+  "Tohumları rastgele ekip bitki büyütmeyi kaçırmak.",
+  "E'yi tohum yakınından geçirmeyip kırbaçtan faydalanmamak.",
+  "R'yi rakipler kaçabilecekken kullanmak."
+ ],
+ "guc": [
+  "Seviye 3: E-Q-W ile koridor baskısı.",
+  "Seviye 6: R ile takım savaşı.",
+  "Büyü gücü eşyalarıyla bitki hasarı."
+ ]
+}

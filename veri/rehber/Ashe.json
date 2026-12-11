@@ -1,0 +1,86 @@
+{
+ "id": "Ashe",
+ "yama": "26.24",
+ "kit": "47d6768b12d4c000",
+ "kimlik": "Yavaşlatan oklarıyla rakibi kovalayan, haritanın her yerine R ile büyük ok atan bir nişancı-başlatıcı.",
+ "plan": [
+  "Pasif: Saldırıların rakibi yavaşlatır ve yavaşlamış hedeflere daha çok hasar verirsin. Kritik vuruşların ek hasar vermez, onun yerine daha güçlü yavaşlatır.",
+  "Saldırıların Q yükü biriktirir; yükler dolunca Q'yu açıp saldırı hızını ve hasarını artırırsın.",
+  "E (şahin) haritanın herhangi bir yerine 5 saniyelik görüş verir ve 2 yüke sahiptir; ejderha/Baron çukurlarını kontrol et.",
+  "R ilk değdiği şampiyonu sersemletir; ne kadar uzağa giderse sersemletme o kadar uzun sürer."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "W",
+    "AA"
+   ],
+   "aciklama": "W ile rakibi vur ve hemen saldır; yavaşlayan rakip takası kaçıramaz.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Q patlaması",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Saldırılarla Q yüklerini doldur, Q'yu açınca saldırı hızın artar.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak R",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "R'yi uzaktan gönder, sersemleyen rakibe W ve Q ile saldır.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kaçarken de saldır",
+   "aciklama": "Saldırıların yavaşlattığı için kaçarken bile ateş edersen rakip sana yetişemez."
+  },
+  {
+   "baslik": "Uzun mesafe R",
+   "aciklama": "Haritanın öbür ucundan gönderilen R çok uzun sersemletir; takım arkadaşlarının saldırısını başlatmak için kullan."
+  },
+  {
+   "baslik": "W tek sefer vurur",
+   "aciklama": "W'nin okları aynı rakibe birden fazla değse de yalnızca ilk ok hasar verir."
+  },
+  {
+   "baslik": "Bir şahin yükünü sakla",
+   "aciklama": "E'nin bir yükünü ejderha veya Baron kontrolü için elde tut."
+  }
+ ],
+ "hatalar": [
+  "R'yi görüş olmadan rastgele atmak.",
+  "Kaçarken saldırmamak.",
+  "E yüklerini boşa harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile savaş başlatma.",
+  "İki eşya sonrası takım savaşı hasarı.",
+  "Geç oyun: uzun menzilli kontrol."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Q yükleri dolduğunda. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Ranger's Focus"
+  }
+ ]
+}

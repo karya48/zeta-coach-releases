@@ -1,0 +1,83 @@
+{
+ "id": "Nautilus",
+ "yama": "26.24",
+ "kit": "33739a23b96ba4b5",
+ "kimlik": "Çapasıyla rakibe tutunan, ilk saldırısıyla köke bağlayan, R ile kesin sersemletme gönderen derin deniz tankı.",
+ "plan": [
+  "Pasif: Bir hedefe ilk saldırın ek hasar verir ve onu kısa süre köke bağlar (aynı hedefte belirli aralıklarla).",
+  "Q çapasını atar; bir rakibe değerse ikinizi birbirine çeker ve rakibi kısa süre sersemletir. Araziye değerse kendini araziye çekersin.",
+  "W kalkan verir; kalkan sürerken saldırıların hedefe ve etrafına ek büyü hasarı verir.",
+  "E etrafında üç dalga patlatır; hasar verip yavaşlatır.",
+  "R bir rakip şampiyonu kovalayan bir şok dalgası gönderir; onu ve yoldaki diğer rakipleri havaya kaldırıp sersemletir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Çapa girişi",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Çapayla çek, pasifli ilk saldırıyla köke bağla ve E ile yavaşlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Uzun kilit",
+   "tuslar": [
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Çapa ve pasif kökünden sonra R ile sersemletme gönder; kilit çok uzun sürer.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Duvar kaçışı",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Çapayı bir duvara at; kendini duvara çekip kaçabilir veya duvar aşabilirsin.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Pasif her hedefte",
+   "aciklama": "Pasif kök her rakip için ayrı çalışır; takım savaşında farklı rakiplere saldırarak çok sayıda kök uygula."
+  },
+  {
+   "baslik": "R kesin isabet",
+   "aciklama": "R hedefi kovalar; ıskalamaz ama yolundaki diğer rakipleri de vurur, kalabalığın içinden geçecek açıyla kullan."
+  },
+  {
+   "baslik": "W ile ön hat",
+   "aciklama": "W kalkanı alan hasarı verdirir; minyon dalgası temizlerken de kullanılır."
+  },
+  {
+   "baslik": "Çapa açısı",
+   "aciklama": "Çapa ilk değdiği birimde durur; minyonların arkasındaki rakibe atma."
+  }
+ ],
+ "hatalar": [
+  "Çapayı minyona takıp boşa harcamak.",
+  "Takımın arkada değilken çapayla girmek.",
+  "R'yi savaş bitmişken kullanmak."
+ ],
+ "guc": [
+  "Seviye 2: Q ve pasif ile ilk giriş.",
+  "Seviye 6: R ile uzun kilit.",
+  "Takım savaşında çoklu kök."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Titan's Wrath"
+  }
+ ]
+}

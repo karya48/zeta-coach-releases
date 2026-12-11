@@ -1,0 +1,87 @@
+{
+ "id": "Jax",
+ "yama": "26.24",
+ "kit": "67bb5f70f3e99f13",
+ "kimlik": "Her şeye atlayabilen, E ile saldırıları savuşturup sersemleten, uzun dövüşlerde ölümcül bir silah ustası.",
+ "plan": [
+  "Pasif: Art arda yaptığın temel saldırılar saldırı hızını sürekli artırır.",
+  "Q dost veya düşman bir birime ya da totene atlar; düşmansa hasar verir.",
+  "W sonraki saldırına veya Q'na ek büyü hasarı ekler.",
+  "E savunma duruşuna girer: temel saldırıları savuşturur, alan yeteneklerinden daha az hasar alır. Süre dolunca veya yeniden kullanınca etrafa hasar verip sersemletir; savuşturduğun her saldırı hasarı artırır.",
+  "R pasif olarak her üçüncü saldırına ek büyü hasarı ekler. Aktif R etrafa hasar verir; bir şampiyon vurursan zırh ve büyü direnci kazanırsın ve süre boyunca her ikinci saldırı ek hasar verir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA",
+    "E"
+   ],
+   "aciklama": "E ile savuşturmaya başla, Q ile atla, W'li saldırıyla vur ve E'yi yeniden kullanıp sersemlet.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Totem atlaması",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q totemlere de atlar; kendi totemini koyup ona atlayarak duvar aşabilir veya kaçabilirsin.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Q ile kalabalığa atla, E ile saldırıları savuştur, R ile dirençlerini artır ve uzun dövüşte kal.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E'yi yakın dövüşçüye karşı",
+   "aciklama": "E temel saldırıları savuşturur; yakın dövüşçü ve nişancılara karşı güçlüdür ama yetenek hasarına karşı yalnızca alan yeteneklerinden azaltma verir."
+  },
+  {
+   "baslik": "Erken sersemletme",
+   "aciklama": "E'yi rakip kaçmadan önce yeniden kullanarak sersemletmeyi erken tetikleyebilirsin."
+  },
+  {
+   "baslik": "Üçüncü vuruş",
+   "aciklama": "R'nin pasif ek hasarı her üçüncü saldırıda gelir; uzun takaslarda saldırılarını kesme."
+  },
+  {
+   "baslik": "Q ile kaçış",
+   "aciklama": "Q müttefik minyonlara da atlar; kule altından kaçarken kullan."
+  }
+ ],
+ "hatalar": [
+  "E'yi yetenek odaklı büyücülere karşı boşa harcamak.",
+  "Q'yu girişte kullanıp kaçış yolunu kaybetmek.",
+  "Uzun dövüşlerden kaçıp Jax'in gücünü kullanmamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile dövüş gücü.",
+  "İki eşya sonrası yan koridor canavarı.",
+  "Geç oyun: çok güçlü düellocu."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Empower"
+  }
+ ]
+}

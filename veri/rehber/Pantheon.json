@@ -1,0 +1,86 @@
+{
+ "id": "Pantheon",
+ "yama": "26.24",
+ "kit": "f685feaa1e6a0483",
+ "kimlik": "Erken oyunda çok sert, kalkanla bir yönden gelen tüm hasarı engelleyen, R ile haritanın öbür ucuna inen bir savaşçı.",
+ "plan": [
+  "Pasif: Birkaç yetenek veya saldırıdan sonra bir sonraki yeteneğin güçlenir.",
+  "Q kısa basılırsa mızrağını saplar ve bekleme süresinin bir kısmı iade edilir; basılı tutulursa mızrağı fırlatır. Canı düşük rakiplere karşı güçlenir.",
+  "W hedefe atlayıp sersemletir; güçlendirilmişse sonraki saldırın birden çok kez vurur.",
+  "E kalkanını bir yöne kaldırır: o yönden gelen kule dışı hasara bağışık olursun ve hasar verirsin; sonunda kalkanla vurursun.",
+  "R havaya sıçrar, yukarıdan mızrak atıp yavaşlatır, sonra hedef bölgeye meteor gibi inersin. R güçlendirilmiş pasifi anında hazırlar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "W ile atla ve sersemlet, saldırı ve kısa Q ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Güçlendirilmiş W",
+   "tuslar": [
+    "Q",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Yeteneklerle pasifi doldur, güçlendirilmiş W ile atlayıp çok vuruşlu saldırını yap.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Uzak iniş",
+   "tuslar": [
+    "R",
+    "W",
+    "E"
+   ],
+   "aciklama": "R ile uzak bir savaşa in (pasif hazır olur), güçlendirilmiş W ile sersemlet ve E ile hasarı engelle.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E yönü",
+   "aciklama": "E yalnızca seçtiğin yönden gelen hasarı engeller; rakiplerin hepsi tek taraftayken kullan. Kule hasarını engellemez."
+  },
+  {
+   "baslik": "Q tut veya bas",
+   "aciklama": "Yakın mesafede kısa Q bekleme süresi iadesi verir, uzaktaki rakibe basılı tutup fırlat."
+  },
+  {
+   "baslik": "R ile kaçış",
+   "aciklama": "R bir kaçış aracı olarak da kullanılabilir ama uzun bekleme süresine dikkat."
+  },
+  {
+   "baslik": "Erken penceren",
+   "aciklama": "Pantheon erken oyunda çok güçlü; o dönemde koridor ve orman yardımlarıyla avantaj topla."
+  }
+ ],
+ "hatalar": [
+  "E'yi rakipler her yönden saldırırken kullanmak.",
+  "Erken oyun avantajını kullanmadan pasif oynamak.",
+  "R ile yalnız bir bölgeye inmek."
+ ],
+ "guc": [
+  "Seviye 2-3: koridorun en güçlülerinden.",
+  "Seviye 6: R ile harita çapında iniş.",
+  "İlk eşya sonrası dolaşma."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Pasifle güçlendirilmiş W. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Shield Vault"
+  }
+ ]
+}

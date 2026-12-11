@@ -1,0 +1,71 @@
+{
+ "id": "Ivern",
+ "yama": "26.24",
+ "kit": "a0082c3f9436a109",
+ "kimlik": "Orman canavarlarına saldırmayan, kamplarda koru büyütüp onları serbest bırakan, müttefiklerini koruyan destek tadında bir ormancı.",
+ "plan": [
+  "Pasif: Destansı olmayan canavarlara saldıramazsın ve onlar da sana saldırmaz. Kamplarda koru oluşturursun; koru büyüyünce canavarları serbest bırakıp altın ve deneyim alırsın.",
+  "Q ilk değdiği rakibi köke bağlar; köke bağlı rakibe saldıran müttefikler onun yanına atılır. Yeniden kullanınca kendin atılırsın. Destansı olmayan canavarlara değerse bekleme süresi yarıya iner.",
+  "W çalılık oluşturur; çalılıktayken ve çıktıktan sonra kısa süre saldırıların ek hasar verir, yakın müttefikler de bundan faydalanır.",
+  "E bir müttefik şampiyona veya Daisy'ye kalkan verir; kalkan patlayınca etrafa hasar verip yavaşlatır.",
+  "R Daisy'yi çağırır; Daisy aynı şampiyona veya destansı canavara üçüncü ardışık saldırısında şok dalgasıyla rakipleri havaya kaldırır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Kök ve atılma",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Q ile köke bağla; müttefikin saldırınca rakibin yanına atılır. Gank'lerde koridor oyuncunu rakibe taşır.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Koruyucu kalkan",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Saldıran müttefiğine E ver ve W ile çalılık oluşturarak hasarını artır.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Daisy savaşı",
+   "tuslar": [
+    "R",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Daisy'yi savaşa gönder, Q ile köke bağla, E'yi Daisy'ye verip kalkan patlamasıyla yavaşlat.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kamp yönetimi",
+   "aciklama": "Koruların büyümesini bekleyip canavarları serbest bırakmak orman rotanı belirler; rakip ormancı korunu çalabilir, dikkat et."
+  },
+  {
+   "baslik": "Çalılık görüşü",
+   "aciklama": "W ile oluşturduğun çalılık görüş sağlar; ejderha ve Baron çevresinde görüş kontrolü için kullan."
+  },
+  {
+   "baslik": "Daisy'yi yönet",
+   "aciklama": "R'yi yeniden kullanarak Daisy'ye saldırı veya hareket emri verebilirsin."
+  },
+  {
+   "baslik": "Q müttefik atılması",
+   "aciklama": "Köke bağlı rakibe saldıran müttefikler yanına atılır; uzak menzilli taşıyıcılar bile rakibe gelir, dikkatli kullan."
+  }
+ ],
+ "hatalar": [
+  "Korular büyümeden kamp almaya çalışıp zaman kaybetmek.",
+  "Q'yu kötü bir rakibe atıp müttefiklerini tehlikeye atmak.",
+  "Daisy'yi yönetmemek."
+ ],
+ "guc": [
+  "Erken oyun: Q ile güçlü gank'ler.",
+  "Seviye 6: Daisy ile savaş kontrolü.",
+  "Takım savaşlarında taşıyıcıyı koruma."
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "Leblanc",
+ "yama": "26.24",
+ "kit": "1e661ce29c04e066",
+ "kimlik": "W ile atılıp geri dönen, R ile son yeteneğini taklit eden, ayna görüntüsüyle kafa karıştıran bir suikastçı büyücü.",
+ "plan": [
+  "Pasif: Canın %40'ın altına düşünce kısa süre görünmez olursun ve bir ayna görüntüsü oluşur.",
+  "Q bir işaret atar; işaretli rakibe başka bir yetenekle hasar verirsen işaret patlar. Q veya patlaması hedefi öldürürse mana ve bekleme süresinin bir kısmı iade edilir.",
+  "W bir noktaya atılıp hasar verir; kısa süre içinde yeniden kullanarak başladığın yere dönebilirsin.",
+  "E bir zincir atar; rakip belli bir süre zincirde kalırsa köke bağlanır.",
+  "R son kullandığın yeteneği daha güçlü olarak tekrar kullanır."
+ ],
+ "kombolar": [
+  {
+   "ad": "Klasik patlama",
+   "tuslar": [
+    "Q",
+    "R",
+    "W"
+   ],
+   "aciklama": "Q ile işaretle, R ile güçlü Q'yu kullan (ilk işareti patlatır), W ile atılıp ikinci işareti de patlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Güvenli takas",
+   "tuslar": [
+    "W",
+    "Q",
+    "W"
+   ],
+   "aciklama": "W ile atıl, Q ile işaretle ve hemen W'yi yeniden kullanıp başladığın yere dön.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Kök garantisi",
+   "tuslar": [
+    "E",
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E zincirini at, R ile ikinci zinciri ekle; köke bağlanan rakibe W ve Q ile patla.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İşaret patlatma",
+   "aciklama": "Q işaretini her zaman başka bir yetenekle patlat; patlatmadan bırakmak hasarın yarısını kaybetmektir."
+  },
+  {
+   "baslik": "W dönüşü",
+   "aciklama": "W'nin dönüş süresi kısadır; dönmeyi unutma ya da dönmeyeceksen bilinçli karar ver."
+  },
+  {
+   "baslik": "Ayna görüntüsü",
+   "aciklama": "Pasifin oluşturduğu ayna görüntüsüyle rakibi şaşırtıp farklı yöne kaç."
+  },
+  {
+   "baslik": "Son vuruş iadesi",
+   "aciklama": "Q ile minyon öldürmek mana ve bekleme süresinin bir kısmını iade eder."
+  }
+ ],
+ "hatalar": [
+  "Q işaretini patlatmadan bırakmak.",
+  "W'yi dönüş yolu güvensizken kullanmak.",
+  "R'yi zayıf bir yeteneği taklit etmek için harcamak."
+ ],
+ "guc": [
+  "Seviye 6: R ile patlama.",
+  "İlk büyü gücü eşyasıyla tek kombo.",
+  "Orta oyun: yan koridor yakalamaları."
+ ]
+}

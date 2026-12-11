@@ -1,0 +1,84 @@
+{
+ "id": "DrMundo",
+ "yama": "26.24",
+ "kit": "e3a697c4fc5f9205",
+ "kimlik": "Rakibin mevcut canının bir kısmını götüren bıçağıyla dürtüp, devasa can yenilemesiyle yürümeye devam eden bir tank.",
+ "plan": [
+  "Pasif: Sana gelen ilk hareketsiz bırakma etkisine direnirsin; bunun yerine can kaybedip yakına bir kutu düşürürsün. Kutuyu alınca can kazanır ve pasifin bekleme süresi kısalır. Can yenilemen de çok yüksektir.",
+  "Q (bıçak) ilk değdiği rakibin mevcut canına göre hasar verir ve yavaşlatır; şampiyon veya canavara değerse daha çok can kazanırsın.",
+  "W etrafına sürekli hasar verir ve aldığın hasarın bir kısmını gri can olarak saklar; yeniden kullanınca patlar ve bir şampiyona değerse gri canın daha büyük kısmını geri kazanırsın.",
+  "R eksik canına göre azami can, hareket hızı ve yenilenme verir; 3. seviyede yakındaki rakip şampiyon sayısıyla iyileşme artar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dürtme",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Koridorda Q'yu rakibe at; mevcut cana göre hasar verdiği için takas başında en güçlüdür.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Takas",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "W'yi aç, Q ile yavaşlat, saldırı ve E ile hasar ver; W'yi bir şampiyonun yanında patlatıp gri canı geri al.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Takım savaşı",
+   "tuslar": [
+    "R",
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "R ile azami can ve hız kazanıp ön hatta yürü, W ile gri canı yönet.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Kutuyu al",
+   "aciklama": "Pasifin düşürdüğü kutuyu alırsan can geri gelir ve pasif daha hızlı yenilenir; savaş sırasında kutuya doğru yürü."
+  },
+  {
+   "baslik": "W'yi şampiyona patlat",
+   "aciklama": "W'nin geri kazandırdığı gri can, patlama bir şampiyona değerse çok daha fazladır."
+  },
+  {
+   "baslik": "E eksik canla güçlenir",
+   "aciklama": "E'nin hasarı eksik canınla artar; az canlıyken E'li saldırı en güçlü vuruşundur."
+  },
+  {
+   "baslik": "Q her yerde",
+   "aciklama": "Q ile minyonlara da can kazanırsın; koridorda son vuruşta Q kullan."
+  }
+ ],
+ "hatalar": [
+  "W'yi şampiyondan uzakta patlatıp gri canı boşa harcamak.",
+  "Kutuyu almayı unutmak.",
+  "R'yi tam canla açıp değerini düşürmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile yürüyen tank.",
+  "Can eşyaları sonrası çok yüksek yenilenme.",
+  "Geç oyun: durdurulması zor ön hat."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Blunt Force Trauma"
+  }
+ ]
+}

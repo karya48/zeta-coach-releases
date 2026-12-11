@@ -1,0 +1,72 @@
+{
+ "id": "Urgot",
+ "yama": "26.24",
+ "kit": "fbe5f3b66bf3e365",
+ "kimlik": "Bacaklarından alev patlatan, makineli tüfeğiyle işaretli rakibe ateş eden, R ile az canlı rakibi kendine çekip infaz eden bir dövüşçü.",
+ "plan": [
+  "Pasif: Temel saldırıların ve W'n belirli aralıklarla bacaklarından alev patlaması tetikler (her bacağın kendi bekleme süresi vardır).",
+  "Q patlayıcı bir yük atar; hasar verip yavaşlatır.",
+  "W pasif olarak diğer yeteneklerinle son vurduğun şampiyonu işaretler. Aktif olarak en yakın rakibe (işaretli olana öncelik) makineli tüfekle ateş edersin; hareket edebilirsin ama yavaşlarsın. En yüksek seviyede süresiz açılıp kapatılabilir.",
+  "E ileri hücum edip kalkan kazanırsın; ilk vurduğun şampiyonu sersemletip arkana fırlatırsın.",
+  "R bir kimyasal matkap atar; ilk vurduğu şampiyona hasar verir ve eksik canına göre yavaşlatır. Rakibin canı belirli bir eşiğin altına düşerse yeniden kullanıp onu bastırarak kendine çekersin; sana ulaşınca ölür ve yakındakiler korkar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile rakibi sersemletip arkana fırlat, W ile işaretli rakibe ateş et, Q ile yavaşlat.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Bacak patlamaları",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "W ile ateş ederken rakibin etrafında dönerek farklı bacakların alev patlamalarını tetikle.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "İnfaz",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "R ile matkabı tuttur; rakip eşiğin altına düşünce yeniden kullanıp kendine çek ve infaz et, etraftakiler korkar.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E ile fırlatma",
+   "aciklama": "E ilk şampiyonu arkana fırlatır; rakibi kendi kulene veya takımına doğru fırlatacak açıyla kullan."
+  },
+  {
+   "baslik": "R eşiği",
+   "aciklama": "R'nin infazı için rakibin canının eşiğin altına düşmesi gerekir; matkap takılıyken hasar vermeye devam et."
+  },
+  {
+   "baslik": "W işareti",
+   "aciklama": "W işaretli rakibe öncelik verir; Q veya E ile vurduğun rakibe ateşi yönlendirmek için önce onu işaretle."
+  },
+  {
+   "baslik": "Uzun W",
+   "aciklama": "En yüksek seviyede W'yi açık bırakabilirsin; ama yavaşlattığı için kaçarken kapat."
+  }
+ ],
+ "hatalar": [
+  "E'yi rakibi kendi takımına doğru fırlatacak şekilde kullanmak.",
+  "R'yi eşiğe ulaşamayacak sağlıklı bir rakibe harcamak.",
+  "W'yi işaretsiz rastgele hedeflere açık bırakmak."
+ ],
+ "guc": [
+  "Seviye 3: E-W takası.",
+  "Seviye 6: R ile infaz.",
+  "İlk eşya sonrası yan koridor baskısı."
+ ]
+}

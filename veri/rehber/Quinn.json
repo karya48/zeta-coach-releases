@@ -1,0 +1,86 @@
+{
+ "id": "Quinn",
+ "yama": "26.24",
+ "kit": "db73de7e5fe97c3d",
+ "kimlik": "Kartalı Valor ile işaretlediği rakiplere ek hasar veren, E ile sıçrayıp geri tepen, R ile haritada hızla dolaşan bir menzilli üst koridor.",
+ "plan": [
+  "Pasif: Valor belirli aralıklarla rakipleri işaretler; işaretli hedefe ilk saldırın ek fiziksel hasar verir.",
+  "Q Valor'u daldırır: ilk vurulanı işaretler, görüşünü kısar ve etrafa hasar verir. İlk vurulan şampiyon değilse silahsızlandırır.",
+  "W pasif olarak işaretli hedefe saldırınca saldırı ve hareket hızı verir; aktif olarak geniş bir alanı görünür kılar.",
+  "E bir rakibe atılıp hasar verir ve onu işaretler, sonra geriye sıçrarsın; rakip hafifçe itilir ve yavaşlar.",
+  "R 2 saniye kanallayıp Valor ile birleşirsin; büyük hareket hızı kazanırsın. Saldırmak veya Q/E kullanmak R'yi otomatik bitirip etraftakilere hasar verir ve işaret koyar."
+ ],
+ "kombolar": [
+  {
+   "ad": "Temel takas",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Q ile işaretleyip pasifi tetikle, E ile atılıp yeni işaretle tekrar pasif hasarı ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Kovalama",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "E'nin yavaşlatmasıyla mesafeyi koru, işaretli saldırılarla hız kazan.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Hızlı dolaşma",
+   "tuslar": [
+    "R",
+    "AA"
+   ],
+   "aciklama": "R ile hızla başka koridora git, varınca saldırarak R'yi bitir ve etrafa hasar verip işaretle.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "İşareti tüket",
+   "aciklama": "Her yeni işareti bir saldırıyla tüketmek Quinn'in ana hasarıdır; Q ve E arasına saldırı sıkıştır."
+  },
+  {
+   "baslik": "E savunma",
+   "aciklama": "E ile atılıp geriye sıçradığın için dalan rakiplere karşı mesafe yaratır; rakibi de iter."
+  },
+  {
+   "baslik": "Görüş kısma",
+   "aciklama": "Q rakibin görüşünü kısar; yakın dövüşçülere karşı takası kolaylaştırır."
+  },
+  {
+   "baslik": "R güvenliği",
+   "aciklama": "R'nin kanalı 2 saniyedir; savaş içinde değil, güvenli bir yerde başlat."
+  }
+ ],
+ "hatalar": [
+  "E'yi girişte harcayıp kaçamamak.",
+  "İşaretleri tüketmeden yetenekleri arka arkaya kullanmak.",
+  "R'yi savaşın ortasında kanallamak."
+ ],
+ "guc": [
+  "Erken oyun: menzil ile koridor baskısı.",
+  "Seviye 6: R ile dolaşma.",
+  "Orta oyun: yan koridor ve kule baskısı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Vault"
+  }
+ ]
+}
