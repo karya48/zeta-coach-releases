@@ -76,5 +76,369 @@
   "Seviye 2: WQ ile ilk giriş.",
   "Seviye 6: R ile ön hatta uzun dayanma.",
   "Dağınık takım savaşlarında çoklu Q."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Alistar, en güvenilir giriş kombosuna sahip destek tanklarından biridir: W (Toslama) ile hedefe atılır, Q (Ezme) ile etraftaki herkesi havaya kaldırır ve sersemletir. R'si tüm kontrolü temizleyip gelen hasarı büyük oranda azaltır, böylece rakip takımın ortasında hayatta kalır. Doğru açıyla girdiğinde takım savaşını tek başına açar; aynı kombo tersine çevrilince taşıyıcısını korumanın da en iyi aracıdır.",
+   "zorluk": "Orta",
+   "ogrenme": "W-Q kombosunun zamanlamasını (Q'yu W atılımının ortasında basmak), Q-Sıçra ve hedefi takıma geri itme (insec) hareketini öğrenmek ilk maçların işidir. Asıl ustalık hangi anda girip hangi anda taşıyıcıyı koruyacağını bilmektir.",
+   "tavan": "Usta bir Alistar, çalılıklarda pusu kurup W-Q ile seçme yapar, rakibi duvara toslayarak kontrol zincirini uzatır, Q-Sıçra ile kimsenin beklemediği yerden girer, rakip taşıyıcıyı arkasına geçip kendi takımına toslar ve R ile rakibin bütün kontrolünü üzerine çeker.",
+   "guclu": [
+    "W-Q ile güvenilir çoklu havaya kaldırma",
+    "R ile kontrol temizleme ve yüksek hasar azaltma",
+    "Hem giriş hem koruma yapabilme",
+    "Pasifiyle koridorda ve savaşta iyileştirme"
+   ],
+   "zayif": [
+    "Kısa menzil: kötü konum çok pahalıya mal olur",
+    "Menzilli dürtücü destekler (Janna, Nami, Soraka) koridorda onu yorar",
+    "Sıçra yokken giriş açıları tahmin edilebilir",
+    "Kombosu dışında az fayda sağlar"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1",
+    "durum": "orta",
+    "not": "Yalnızca Q ya da W ile sınırlı; menzilli desteklere karşı sabırlı ol."
+   },
+   {
+    "evre": "Seviye 2",
+    "durum": "çok güçlü",
+    "not": "W-Q kombosu açılır. Seviye 2'ye önce ulaşırsan (nişancınla birlikte) koridorun en güçlü anlarından biri; Tutuşturma ile öldürme şansı yüksek."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "güçlü",
+    "not": "E (Ezgi) ile ek sersemletme gelir; nişancınla uyumluysa sürekli giriş tehdidi."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile kule dalışları ve rakibin ortasına giriş güvenli hale gelir."
+   },
+   {
+    "evre": "Orta ve geç oyun",
+    "durum": "güçlü",
+    "not": "Takımlar gruplaştıkça W-Q ile çoklu havaya kaldırma ve ön hat rolü öne çıkar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Q ya da W ile başla; menzilli desteklere karşı çok ileri gitme.",
+     "Nişancının seviye 2'ye ulaşma zamanını takip et: ilk dalga + ikinci dalganın 3 yakın dövüş minyonu."
+    ]
+   },
+   {
+    "evre": "Seviye 2",
+    "yap": [
+     "Seviye 2'ye önce ulaştığın an W-Q ile gir; nişancın hazırsa Tutuşturma ile öldürme şansı yüksektir.",
+     "Rakip seviye 2'ye senden önce ulaşacaksa geri çekil; onların seviye 2 baskınını yeme."
+    ]
+   },
+   {
+    "evre": "Seviye 3-6",
+    "yap": [
+     "E'yi kombodan önce ya da hemen sonra aç ki yük biriksin; 5 yükte bir sonraki saldırın ek sersemletme verir.",
+     "Rakip desteğin kontrol büyüsü (ör. Morgana kalkanı, Janna Q) bekleme süresindeyken gir.",
+     "Seviye 6 ile R hazırken kule dalışlarına öncülük et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Nişancın dalgayı yavaşça ittiriyorsa rakip kule menziline yakınken W-Q tehdidi daha güçlüdür; geri dönüşleri ve rakibin yanlış adımlarını izle.",
+   "Rakibin seviye 2 zamanlamasını bil: aynı anda ya da önce seviye 2 olmak koridorun kaderini belirler.",
+   "Ejder ya da Baron doğmadan önce çalılıklarda pusu (ölüm çalılığı) kur ve oradan geçen rakibi W-Q ile yakala.",
+   "Kalıcı göz (kontrol totemi) ile nehir ve tribünleri aydınlat; Alistar'ın girişi görüşle başlar."
+  ],
+  "takas": [
+   {
+    "ad": "W-Q zamanlaması",
+    "aciklama": "Q'yu W atılımının ortasında bas. Q'yu geç basarsan Toslama rakibi takımından uzağa iter; Q'yu atılım sırasında basarsan itme kısalır ve rakip yerinde havaya kalkar."
+   },
+   {
+    "ad": "E yükleme",
+    "aciklama": "E'yi kombodan hemen önce ya da hemen sonra aç: her tik rakibe vurdukça yük kazanırsın, 5 yükte bir sonraki saldırı ek sersemletme verir. Sersemletme zincirini uzatmanın en kolay yolu."
+   },
+   {
+    "ad": "Taşıyıcıyı koruma",
+    "aciklama": "Rakip suikastçı ya da dalıcı taşıyıcına atladığında Q ile etrafı havaya kaldır, W ile onu takımından uzağa toslat."
+   },
+   {
+    "ad": "Rakibin kontrolünü bekle",
+    "aciklama": "Zor desteklere karşı canını yüksek tut, onların bekleme sürelerini izle ve hatalarını cezalandır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "W-Q",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "W ile hedefe atıl ve atılımın ortasında Q bas: hedef ve çevresi havaya kalkar ve sersemler.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "W-E-Q",
+    "tuslar": [
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "W ile gir, E'yi açıp hemen Q at; E yükleri kontrol zincirini uzatır.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takıma geri itme (insec)",
+    "tuslar": [
+     "Q",
+     "F",
+     "W"
+    ],
+    "aciklama": "Q'yu bas, Q animasyonu sırasında Sıçra ile hedefin arkasına geç ve W ile hedefi kendi takımına doğru toslat.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q-Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'yu bas ve hemen Sıçra kullan: Q Sıçra'nın indiği yerde çıkar. Sıçra-Q (önce Sıçra) çok yavaştır, rakip tepki verir; doğru sıra Q sonra Sıçra.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Gruba toslama + Sıçra",
+    "tuslar": [
+     "W",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Bir rakibi gruba doğru toslat, Sıçra ile mesafeyi kapat ve Q ile birden fazla rakibi havaya kaldır. Takımının çok önüne geçebileceğin için yandan ya da arkadan yap.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Duvara toslama",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Rakibi duvara toslatırsan itme duvarda durur; çarpma anında E'yi aç ve Q ile devam et, ardından E yükleriyle sersemleten saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çift havaya kaldırma",
+    "tuslar": [
+     "W",
+     "F",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "W isabet edince Sıçra ile rakibin düşeceği yere git, düşmeden Q ve E kullan; ardından saldırı ve E yüklü saldırı.",
+    "seviye": "uzman",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W sırasında Q",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "Q, W atılımı sırasında önceden basılabilir ve atılım bitince daha kısa hazırlanma süresiyle çıkar. Bu durumda Toslama'nın itme mesafesi kısalır.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q sırasında Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q, Alistar'ın hazırlanma sonunda bulunduğu yerden çıkar; Q animasyonu sırasında Sıçra kullanmak Q'yu yeni konumdan attırır.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q'nun zamanlaması itmeyi belirler",
+    "aciklama": "W sırasında Q basarsan Toslama'nın itmesi 700 yerine 200 birime düşer. Rakibi takımına itmek istiyorsan Q'yu geç bas, yerinde kaldırmak istiyorsan atılım sırasında bas.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "İtmeye bağışıklık sersemletmeyi engellemez",
+    "aciklama": "Rakip itilmeye bağışık olsa bile Q ve W'nin sersemletmesi yine uygulanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Toslama duvardan geçirebilir",
+    "aciklama": "W rakibi ince arazilerin üzerinden itebilir; geçilmez duvarda ise itme durur ama sersemletme süresi değişmez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Atılım sonrası saldırı kilidi",
+    "aciklama": "W atılımı sırasında saldırı menzilin düşer, varışta hemen saldıramazsın; varış anını Q ile doldur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R sonrası tekrar kontrol yersin",
+    "aciklama": "R ilk anda tüm kontrolü temizler ama sonrasında yeni kontrollere karşı korumaz; R'yi ya rakibin ana kontrolünü yedikten sonra ya da hasar azaltma için kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R gerçek hasarı azaltmaz",
+    "aciklama": "R'nin hasar azaltması gerçek hasara işlemez; Vayne, Fiora gibi gerçek hasar verenlere karşı R ile fazla uzun kalma.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Pasif yükleri",
+    "aciklama": "Pasif, rakip şampiyonları sersemletip itmekten ve yakındaki ölümlerden yük kazanır; 7 yükte hem seni hem yakındaki takım arkadaşlarını iyileştirir. Rakip şampiyon ya da büyük canavar ölümü tek başına 7 yük verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ölüm çalılığı",
+    "aciklama": "Hedeflerden önce bir çalılığa gizlen ve oradan geçen rakibi W-Q ile yakala; biri ölünce hedefi al.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Janna",
+     "plan": "Q'su (kasırga) ve R'si girişini boşa çıkarır, E'siyle nişancını korur. Janna'nın Q'su yokken gir."
+    },
+    {
+     "sampiyon": "Morgana",
+     "plan": "Kara kalkanı (E) nişancısını kontrolüne karşı korur. Kalkanı harcanmadan W-Q kullanma; kalkanı başkasına harcamasını bekle."
+    },
+    {
+     "sampiyon": "Nami",
+     "plan": "Dürtmesi ve kabarcığıyla (Q) koridorda yorar. Canını yüksek tut, Q'su boşa gidince gir."
+    },
+    {
+     "sampiyon": "Soraka",
+     "plan": "İyileştirmeleri takaslarını boşa çıkarır; seviye 2 baskınıyla erken öldürmeyi dene, Tutuşturma iyileşmeyi azaltır."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "Q, E ve saldırılarıyla seni dürter ve E'siyle girişini tersine çevirir. E'sinden yana kaç, E'si yokken gir."
+    },
+    {
+     "sampiyon": "Brand",
+     "plan": "Uzaktan dürtme ve alan hasarıyla yorar; canını yüksek tut, yanlış adımını W-Q ile cezalandır."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si (duruş) atılımlarını, dolayısıyla W'ni durdurur. W'si bekleme süresindeyken gir."
+    },
+    {
+     "sampiyon": "Karma",
+     "plan": "Kalkanı ve hızlandırmasıyla girişleri boşa çıkarır; E'si yokken gir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Leona",
+     "plan": "O girdiğinde Q ile karşılık ver ya da W ile nişancından uzaklaştır; R ile onun kontrolünü temizleyebilirsin."
+    },
+    {
+     "sampiyon": "Blitzcrank",
+     "plan": "Kancası isabet edince W ile Blitzcrank'ı geri toslatıp nişancını kurtar."
+    },
+    {
+     "sampiyon": "Nautilus",
+     "plan": "Kancasına R ile karşılık ver; yakın mesafede W-Q ile üstünsün."
+    },
+    {
+     "sampiyon": "Braum",
+     "plan": "Pasifini doldurmasına izin verme; W-Q ile önce sen gir."
+    },
+    {
+     "sampiyon": "Pyke",
+     "plan": "Kancasını boşa çıkarmak için W ile araya gir; yakın mesafede kalınlığınla kazanırsın."
+    },
+    {
+     "sampiyon": "Rell",
+     "plan": "Girişine Q ile karşılık ver; R ile kontrolünü temizle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımın hazırsa girişi sen yap: yandan ya da arkadan W-Q ile birden fazla rakibi havaya kaldır.",
+   "Takımın girişe hazır değilse ya da rakipte dalıcı varsa taşıyıcını koru: Q ile etrafı kaldır, W ile dalıcıyı uzaklaştır.",
+   "R'yi rakip takımın ortasında hayatta kalmak için kullan; rakipler sana yeteneklerini harcadıkça takımın kazanır.",
+   "Girişten önce Sıçra'nın hazır olduğundan emin ol; Sıçra'sız giriş açıları tahmin edilebilir."
+  ],
+  "makro": [
+   "Seviye 2-3 sonrası orta koridora dolaşarak ormancınla birlikte baskın kur.",
+   "Hedeflerden önce görüş kur ve çalılıklarda pusu bekle.",
+   "Gruplaşma dönemi Alistar'ın en güçlü olduğu zamandır; takımınla birlikte hareket et ve seçme ara."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W-Q zamanlaması",
+    "hedef": "Antrenman Modu'nda W'nin ortasında Q basmayı ve geç Q basınca itmenin nasıl değiştiğini gözle."
+   },
+   {
+    "adim": "2. Q-Sıçra",
+    "hedef": "Q'ya bastıktan hemen sonra Sıçra kullanarak kuklayı uzaktan havaya kaldır."
+   },
+   {
+    "adim": "3. Insec",
+    "hedef": "Q - Sıçra ile kuklanın arkasına geç ve W ile onu belirlediğin yöne toslat."
+   },
+   {
+    "adim": "4. Duvar ve E",
+    "hedef": "Kuklayı duvara toslat, E'yi aç, Q ile devam et ve E yüklü saldırıyla sersemlet."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta seviye 2 zamanlamasını takip etmeye ve rakip desteğin kontrol büyüsü yokken girmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'den sonra Q'yu geç basıp rakibi takımından uzağa itmek.",
+   "Sıçra-Q (önce Sıçra) yapıp rakibe tepki süresi vermek.",
+   "Takımın gelemeyecekken tek başına girmek.",
+   "Rakip desteğin kalkan ya da kontrol büyüsü hazırken girişi harcamak.",
+   "R'yi gerçek hasar veren rakiplere karşı güvence sanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Alistar (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Alistar"
+   },
+   {
+    "ad": "League of Legends Wiki: Alistar/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Alistar/Strategy"
+   },
+   {
+    "ad": "You can't milk those! - A comprehensive Alistar guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/623299"
+   },
+   {
+    "ad": "Support Alistar by S4 Low Challenger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/alistar-support-417911"
+   },
+   {
+    "ad": "Mobalytics: Alistar kombolar ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/alistar/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
