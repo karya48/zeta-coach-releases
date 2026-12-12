@@ -66,5 +66,320 @@
   "Seviye 6: Sıçra-R ile tek seferde öldürme.",
   "İlk büyü gücü eşyasıyla anında patlama.",
   "Takım savaşlarında çoklu sersemletme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Annie, basit ama çok etkili bir patlama büyücüsüdür. Dört yetenek kullanınca pasifi dolar ve bir sonraki Q, W ya da R'si sersemletir. Seviye 6'da gelen Tibbers (R), Sıçra ile birleşince birden fazla rakibi aynı anda sersemletip savaşı anında bitirebilir. Yeni başlayanlar için çok uygun; ustalık ise sersemletmeyi doğru anda ve doğru hedefe saklamaktır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Pasif yüklerini saymak ve sersemletmeyi en önemli ana saklamak, Q'nun noktadan tıklamalı olduğunu kullanıp sersemletmeyi garantilemek ve Sıçra - Tibbers girişini öğrenmek yeterlidir.",
+   "tavan": "Usta bir Annie dördüncü yükü E ile sessizce hazırlar, rakibin kritik yeteneğini (Katarina R, Fiddlesticks R gibi) sersemletmeyle keser, Sıçra - Tibbers ile beş kişiyi sersemletip en tehlikeli hedefi eritir ve Tibbers'ı mermi engellemek, kule atışı almak ya da dönüşleri bozmak için kullanır.",
+   "guclu": [
+    "Garantili sersemletme ve yüksek ani hasar",
+    "Sıçra - Tibbers ile çoklu sersemletme",
+    "Kolay öğrenme",
+    "Seçme (pick) ve dolaşma gücü"
+   ],
+   "zayif": [
+    "Kısa menzil",
+    "Kaçış yeteneği yok",
+    "Mana ihtiyacı yüksek",
+    "Tibbers'ın hazırlanma süresi tahmin edilebilir; Sıçra olmadan kaçılabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Saldırı - Q ile kısa takaslar; sersemletme hazırken rakip yaklaşamaz. Q ile öldürdüğün minyon manayı ve bekleme süresinin yarısını geri verir."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "Tibbers ile en büyük güç sıçraması; Sıçra ve sersemletme ile öldürme ve dolaşma fırsatları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Gruplaşmalarda Tibbers ile çoklu sersemletme; kenar koridorlara dolaşarak seçme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler sağlamlaşınca ve dağınık durunca etkisi azalır; en tehlikeli hedefi tek seferde indirmeye odaklan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Temel saldırı menzilin yeteneklerinden uzundur; önce yürüyüp saldır, ardından Q.",
+     "Q ile son vuruş yap: Q ile öldürülen minyon manayı ve bekleme süresinin yarısını geri verir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Seviye 6 öncesinde sersemletmeyi W yerine Q ile kullan: Q noktadan tıklamalıdır, sersemletme garantidir.",
+     "Sersemletme hazırken rakip yakın dövüşçüyse ona yaklaşmaya cesaret edemez; dalgayı bu baskıyla kontrol et.",
+     "Erken baskı: sersemletme - Q - W - saldırı."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Dördüncü yükü E ile hazırla (E de yük verir, rakibe görünmez), sonra Tibbers - Tutuşturma - Q/W.",
+     "Rakibi öldüremiyorsan dalgayı ittirip Tibbers ile yan koridorlara dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile son vuruş yaparak manayı koru; Annie çok mana harcar.",
+   "W'yi dalgayı temizlemek için kullanırken yük biriktir; sersemletmeyi takasa sakla.",
+   "Seviye 6 sonrası dalgayı ittirip dolaş; Tibbers ile yan koridorlarda öldürme şansın yüksek.",
+   "Tibbers'ı kötü bir dalgayı temizlemek ya da kule atışlarını üzerine çekmek için de kullanabilirsin."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı - Q",
+    "aciklama": "Önce yürüyüp temel saldırı yap (menzili Q'dan uzun), sonra Q. En basit ve güvenli takas."
+   },
+   {
+    "ad": "Q ile garantili sersemletme",
+    "aciklama": "Kaçan bir hedefe sersemletmeyi Q ile ver: Q noktadan tıklamalıdır ve rakip Sıçra atsa bile onu takip eder."
+   },
+   {
+    "ad": "Q havadayken bekle",
+    "aciklama": "Sersemletmeli Q havadayken başka yetenek kullanma; sersemletme ilk isabet eden yeteneğe gider ve yanlış yeteneğe geçebilir."
+   },
+   {
+    "ad": "Sersemletmeyi sakla",
+    "aciklama": "Dört yükü doldurduktan sonra sersemletmeyi rakibin kritik yeteneğine (Katarina R, Fiddlesticks R, bir atılım) saklayabilirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Yürüyüp saldır, ardından Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Erken baskı",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Sersemletmeli Q, ardından W ve bir temel saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Dördüncü yükü E ile hazırla, Tibbers ile sersemlet, Tutuşturma ve yürüyüp W ve Q ile bitir (sıralama duruma göre).",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra - Tibbers",
+    "tuslar": [
+     "E",
+     "F",
+     "R",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Yükü E ile hazırla, Sıçra ile mesafeyi kapat ve hemen Tibbers ile sersemlet; ardından Q ve W. Tibbers'ın hazırlanma süresi tahmin edilebildiği için Sıçra ile birleştirmek gerekir.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra - Q (tek hedef)",
+    "tuslar": [
+     "F",
+     "Q"
+    ],
+    "aciklama": "Tek bir hedefi öldürmek için mesafe kapatman gerekiyorsa Sıçra - Q, Sıçra - Tibbers'tan daha güvenilirdir: rakip Tibbers'a tepki olarak Sıçra atabilir ama Q onu takip eder.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "E yük verir, rakip görmez",
+    "aciklama": "E de bir yetenek olduğu için pasif yükü verir. Sersemletmeyi rakibe göstermeden hazırlamak için dördüncü yükü E ile tamamla.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sersemletme ilk isabet edene gider",
+    "aciklama": "Sersemletme hazırken önce W isabet ederse sersemletme W'ye gider. Sersemletmeyi kimin alacağını yetenek sırasıyla kontrol et.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q iptali ücretsizdir",
+    "aciklama": "Q'nun hazırlanması sırasında hedef ölürse, hedeflenemez olursa ya da görüşten çıkarsa Q iptal olur ve bekleme süresi ya da mana harcamaz. Q ile öldürme ayrıca mana ve bekleme süresinin yarısını geri verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W arkana da vurur",
+    "aciklama": "W'nin konisi, yarıçapı koninin içine giren arkadaki hedeflere de vurur. W, Annie hazırlanma sonunda nerede duruyorsa oradan çıkar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tibbers ile yeteneği engelle",
+    "aciklama": "Tibbers bir birimdir: Zoe'nin uyku balonu gibi mermileri engellemek, kule atışlarını üzerine çekmek ya da rakibin dönüşünü bozmak için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tibbers intikamı",
+    "aciklama": "Tibbers aktifken ölürsen eksik canının yarısını yeniler, 10 saniye öfkelenir ve seni öldüreni kovalar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sersemletme Tibbers'ı öfkelendirir",
+    "aciklama": "Pasifin sersemletmesi bir şampiyona isabet edince Tibbers öfkelenir: hız kazanır ve birimlerin içinden geçer.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tibbers'ı yönlendirmek susturulmayla durmaz",
+    "aciklama": "Tibbers'a komut vermek (R'ye yeniden basmak) susturulmuşken bile çalışır ve dönüşünü (Recall) bozmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E saldıranı yakar",
+    "aciklama": "E'nin kalkanı aktifken kalkanlı hedefe saldıran rakipler büyü hasarı alır; E'yi nişancına ya da dalıcının hedefi olan arkadaşına at.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Seni geç oyunda geçer; erken baskın kur ve diğer koridorlara yardım et."
+    },
+    {
+     "sampiyon": "Diana",
+     "plan": "Seviye 2-3'ten itibaren tam takasları kazanabilir; onun kulesine kadar ittirme."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "E zincirine yakalanma ve takası kaybetme; yavaş oyna, E'sini harcat. R'ni çalarsa senin Tibbers'ını kullanır."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Duvar atlayışı ve hızlı girişleriyle seni yakalar; sersemletmeyi onun girişine sakla."
+    },
+    {
+     "sampiyon": "Brand",
+     "plan": "Menzili seninkinden uzun; dürtmesine karşı canını koru ve seviye 6 sonrası Sıçra - Tibbers ile cezalandır."
+    },
+    {
+     "sampiyon": "Cassiopeia",
+     "plan": "Uzun takasta güçlü; R'sine (taşlaşma) karşı arkanı dön ve kısa takaslarla oyna."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Uyku balonunu Tibbers ya da minyonlarla engelle; uzaktan dürtmesine sabır göster."
+    },
+    {
+     "sampiyon": "Galio",
+     "plan": "Erken öldürülemez; havaya kaldırmasından kaçın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Sersemletme hazırken yaklaşamaz; Q noktadan tıklamalıdır ve rüzgar duvarı onu durdurmaz."
+    },
+    {
+     "sampiyon": "Akshan",
+     "plan": "İstatistiklere göre çok rahat: E dalışına sersemletmeyle karşılık ver."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "Sisine girmeden önce sersemletmeyle cezalandır; R girişine sersemletmeyi sakla."
+    },
+    {
+     "sampiyon": "Ahri",
+     "plan": "Cazibe'sini (E) minyonların arkasında durarak engelle; sersemletmeyle kısa takas kazan."
+    },
+    {
+     "sampiyon": "Katarina",
+     "plan": "R'sini sersemletmeyle anında kes."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "En büyük tehdidi bul ve önce onu erit, sonra takımla birlikte kalanları temizle.",
+   "Sıçra'yı 5'e 5 ya da hedef savaşları için sakla; erken oyunda değersiz bir öldürmeye harcama.",
+   "Tibbers ile çoklu sersemletme rakip takım toplandığında en etkilidir.",
+   "Sıçra atmak üzere olan tek hedefe sersemletmeyi Q ile ver."
+  ],
+  "makro": [
+   "Seviye 6 sonrası dalgayı ittir ve Tibbers ile yan koridorlara dolaş.",
+   "Kaçışı olmadığı için görüş olmadan çalılıklara girme.",
+   "Manayı takip et; Annie mana bitince tehdit değildir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Yük sayma",
+    "hedef": "Antrenman Modu'nda dört yükü E ile tamamlamayı alışkanlık haline getir."
+   },
+   {
+    "adim": "2. Sıçra - Tibbers",
+    "hedef": "Kuklalara Sıçra ile yaklaşıp hemen Tibbers kullan; Sıçra'dan sonra çok kısa bir an beklemen gerekebilir."
+   },
+   {
+    "adim": "3. Sıçra - Q",
+    "hedef": "Tek hedefe Sıçra - Q ile sersemletme ver."
+   },
+   {
+    "adim": "4. Tibbers yönlendirme",
+    "hedef": "Tibbers'ı R'ye tekrar basarak farklı hedeflere yönlendir."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta sersemletmeyi önemli ana saklamaya ve Sıçra'yı değersiz öldürmelere harcamamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Görüş olmadan çalılıklara girmek; Annie'nin kaçışı yoktur.",
+   "Sıçra'yı erken oyunda değersiz bir öldürmeye harcamak.",
+   "Manayı bitirmek.",
+   "Yeteneklerin menzili dışında durmak.",
+   "Sersemletmeli Q havadayken başka yetenek kullanıp sersemletmeyi yanlış yeteneğe kaptırmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Annie (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Annie"
+   },
+   {
+    "ad": "Rank 1 Annie Complete Guide by xblademojo (MOBAFire, S16)",
+    "url": "https://www.mobafire.com/league-of-legends/build/610365"
+   },
+   {
+    "ad": "Annie Mid by S4 Low Challenger (MOBAFire, 15.19)",
+    "url": "https://www.mobafire.com/league-of-legends/build/annie-mid-by-s4-low-challenger-15-19-649137"
+   },
+   {
+    "ad": "Mobalytics: Annie rehberi ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/annie/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
