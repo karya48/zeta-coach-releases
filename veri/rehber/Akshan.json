@@ -77,5 +77,328 @@
    ],
    "aciklama": "Riot'un pasif açıklamasına göre: saldırının ikinci, zayıf atışını hareket ederek iptal edersen hareket hızı kazanırsın. Takastan çıkarken kullan."
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Akshan, orta ve üst koridorda oynanan yakın menzilli bir nişancı-suikastçıdır. Çift atışlı pasifiyle kısa takaslarda koridoru domine eder, E ile duvarlar etrafında sallanarak hem saldırır hem kaçar ve W ile takım arkadaşlarını öldüren rakipleri (Haydut) öldürüp onları diriltebilir. Kartopu etkisi yüksektir: erken öne geçen Akshan dolaşarak haritayı ele geçirir; geride kalınca ve sert kontrol yiyince etkisi çok düşer.",
+   "zorluk": "Zor",
+   "ogrenme": "İkinci atışı iptal edip hız kazanmayı, E'yi doğru duvar açısıyla kullanmayı ve R'yi rakip kontrol büyüsünü harcadıktan sonra kanalize etmeyi öğrenmek gerekir.",
+   "tavan": "Usta bir Akshan, koridorda her son vuruş denemesini çift atışla cezalandırır, Q'yu minyonlardan geçirip menzilini uzatarak dürter, duvar açılarını önceden planlayıp sisten sallanarak öldürür, öldürmelerle E'yi sıfırlayıp takım savaşında zincirleme hareket eder ve doğru Haydut'u öldürerek takımını diriltir.",
+   "guclu": [
+    "Kısa takaslarda güçlü erken koridor (çift atış + kalkan)",
+    "E ile duvarlar etrafında çok yönlü hareket, öldürmede sıfırlanma",
+    "W ile dolaşma ve takım arkadaşlarını diriltme",
+    "R ile uzak mesafeden infaz"
+   ],
+   "zayif": [
+    "Sert kontrol (Malphite R, Annie, Vex korkusu) onu durdurur",
+    "R kanalı kesilebilir",
+    "E'nin duvara ihtiyacı var; açık alanda zayıf",
+    "Geride kalınca etkisi hızla düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "güçlü",
+    "not": "Çift atışlı pasif ve kalkanla son vuruş yapmaya gelen rakibi kısa takaslarla cezalandırırsın."
+   },
+   {
+    "evre": "Seviye 3",
+    "durum": "güçlü",
+    "not": "Üç temel yetenek açılınca ilk güç sıçraması: E ile dalış ve kaçış başlar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kaçan ya da canı düşük rakipleri uzaktan infaz edersin; dolaşma gücü artar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Dolaşma, kenar koridor çatışmaları ve Haydut avıyla en etkili dönemi."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Sert kontrollü takımlara karşı ön hatta yaklaşamaz; seçme oyunu ve infaz rolüne çekilir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Rakibin son vuruş için yaklaştığı anlarda saldırı - Q - saldırı ile takas yap: üç yükte ek hasar ve kalkan gelir, kalkanla geri çekil.",
+     "Kalkan bekleme süresindeyken daha temkinli oyna."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q dalga temizliğinin ana aracıdır; erken yükselt.",
+     "E'ye girmeden önce rakibe Q, saldırı ya da Tutuşturma ile vur: E'nin mermileri önce pasif yükü olan rakiplere gider.",
+     "E'yi sisten ve görünmeyen açılardan kullan; görüş yokken E'yi harcamak tek uzun mesafeli hareket kabiliyetini boşa harcar."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi rakip kontrol büyüsünü harcadıktan sonra kanalize et; kesilirse 5 saniyelik bekleme süresine girer.",
+     "R kanalı sırasında E ile sallanarak engellerden ve yeteneklerden kaçabilirsin.",
+     "Dalgayı ittirip W ile çalılıklar ve duvar kenarlarından dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q her isabet ettiği düşmanla menzilini uzatır: minyonlardan geçirerek uzaktaki rakibi dürt.",
+   "İkinci atış minyonlara tam hasar verir; dalgayı saldırılarla hızla temizlersin.",
+   "Seviye 3'ten sonra dalgayı ittirip dolaş; Akshan'ın gücü haritadaki baskısındadır.",
+   "Zor menzilli eşleşmede dalgayı kendi tarafında tut ve rakibin hatasını bekle."
+  ],
+  "takas": [
+   {
+    "ad": "Kısa takas",
+    "aciklama": "Saldırı - Q - saldırı. Pasif üç yükte ek hasar ve kalkan verir; kalkanı alıp geri çekil."
+   },
+   {
+    "ad": "İkinci atışı iptal et",
+    "aciklama": "Saldırıdan hemen sonra hareket komutu verirsen ikinci atış iptal olur ve saldırı hızına göre kısa bir hız kazanırsın. Kovalamada ya da kaçışta ikinci atışı iptal etmek çoğu zaman hasardan değerlidir."
+   },
+   {
+    "ad": "E dalışı",
+    "aciklama": "Önce rakibe Q ya da saldırıyla yük koy, sonra E ile sallan: E'nin mermileri önce pasif yükü olan rakibe gider."
+   },
+   {
+    "ad": "Kalkan yokken",
+    "aciklama": "Pasif kalkanı birkaç saniyede bir gelir; kalkan yokken uzun takasa girme."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, Q, saldırı: üç pasif yükünü hızla doldurup ek hasar ve kalkan alırsın.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "E dalışı",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q ile yük koy, E ile duvara kanca at ve sallan, mermiler rakibe gider; inince saldırı, Q, saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Öldürme - E sıfırlama",
+    "tuslar": [
+     "E",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "E sırasında bir şampiyon öldürmesine katılırsan E'nin bekleme süresi 0,5 saniyeye iner. Takım savaşında öldürmelerle zincirleme sallanma yapabilirsin.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "R kanalında E",
+    "tuslar": [
+     "R",
+     "E",
+     "E",
+     "R"
+    ],
+    "aciklama": "R'yi kanalize ederken E ile sallanarak engellerden ve yeteneklerden kaç; kanal kesilmeden mermileri biriktir ve yeniden basarak ateşle.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "İkinci atış iptali",
+    "tuslar": [
+     "AA",
+     "Hareket"
+    ],
+    "aciklama": "Saldırıdan hemen sonra başka bir komut (hareket) vermek ikinci atışı iptal eder ve saldırı hızıyla artan kısa bir hız kazandırır.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Doğru Haydut'u seç",
+    "aciklama": "Takım arkadaşlarını öldüren rakipler Haydut olur. Bir Haydut'u hasar verdikten sonra 3 saniye içinde öldürürsen onun öldürdüğü arkadaşların dirilir; ama ilk öldürmeden sonra diğer rakiplerin Haydut işaretleri silinir. En çok arkadaşını öldüreni hedefle.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W kontrolde bozulmaz",
+    "aciklama": "W'nin kamuflajı hasar ve kontrol ile bozulmaz; yalnızca saldırı, yetenek ya da tekrar basma bozar. Çalılık ve duvar kenarında süresiz kalır: kaçışta çok güçlüdür.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E mermi önceliği",
+    "aciklama": "E'nin mermileri önce pasif yükü olan rakiplere, sonra yetenek ya da Tutuşturma ile yeni vurulanlara, sonra en yakındakine gider. E'den önce hedefini işaretle ki mermiler minyonlara gitmesin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E göstergesi kısa",
+    "aciklama": "E'nin kanca menzili göstergede görünenden biraz daha uzundur; sınırdaki duvarları da dene.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E iptal eden etkiler",
+    "aciklama": "Kanca havadayken atılma, ışınlanma, sabitleme, yere bağlama ya da dönüştürme tüm E'yi iptal eder; Sıçra da E'yi keser. Susturma ise sallanmayı ve atlamayı durdurmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R kesilmeyi bekle",
+    "aciklama": "R'yi rakip kontrol ya da kesme büyüsünü harcadıktan sonra kullan; kesilirse kısa bir bekleme süresine girer. R mermileri yolundaki ilk şeye (minyon, yapı) çarpar: açı temiz olmalı.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Q çalılık kontrolü",
+    "aciklama": "Q yolu boyunca çalılıkları kısa süre görünür kılar; çalılığa yürümeden önce Q ile kontrol et.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R yapılara da vurur",
+    "aciklama": "R'nin mermileri kulelere ve yapılara da hasar verir ve can çalma uygular.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Malphite",
+     "plan": "Zırhı ve R'si seni durdurur; erken baskı kurup kenar koridorda ve dolaşmada kazanç ara, takım savaşında R'sini harcatmadan girme."
+    },
+    {
+     "sampiyon": "Annie",
+     "plan": "Pasifi doluyken (sersemletme hazır) yaklaşma; sersemletmeyi minyona harcadığında takas yap."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Atılımların (E) onun korkusunu tetikler; E'yi korkusu bekleme süresindeyken kullan."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Dalgada atılımlarla sana yaklaşır; dalgayı ittirmesine izin verme ve E'yi kaçış için sakla."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "W'si (rüzgar duvarı) saldırılarını ve R mermilerini durdurur; R'yi W'si yokken kullan."
+    },
+    {
+     "sampiyon": "Diana",
+     "plan": "Kalkanlı dalışıyla kısa takası kazanır; Q'suna yakalanma, dalgayı tarafında tut."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Havuzu ve iyileşmesiyle takasları uzatır; Tutuşturma ve iyileşme azaltıcı işe yarar."
+    },
+    {
+     "sampiyon": "Lux",
+     "plan": "Q'su (kök) seni durdurur ve E dalışını cezalandırır; Q'su yokken gir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tristana",
+     "plan": "Kısa takaslarda üstünsün; E'sini harcattıktan sonra bastır."
+    },
+    {
+     "sampiyon": "Cassiopeia",
+     "plan": "Uzun menzilde dur, R'sine karşı arkanı dön; kısa takaslarla yıprat."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Kaçışı sınırlı; E'sini (uyku balonu) yan adımla atlat ve dal."
+    },
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Erken çok baskı kur; seviye 6 öncesi ona fırsat verme."
+    },
+    {
+     "sampiyon": "Yone",
+     "plan": "E'si bittiğinde döndüğü noktada bekle; uzun menzil avantajını kullan."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Kalkan ve çift atışla onun girişlerini cezalandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaşı uzaktan açma; rakibin kontrol büyüleri harcanınca duvar açısından E ile gir.",
+   "Öldürmelerle E'yi sıfırlayıp hedefler arasında sallan; ilk öldürme sonrası E'nin tekrar hazır olduğunu unutma.",
+   "Takım arkadaşı ölürse onu öldüren Haydut'u öncelikli hedef yap ve diriltmeyi kovala.",
+   "R'yi savaşın sonunda kaçan ya da canı düşük hedefleri infaz etmek için sakla."
+  ],
+  "makro": [
+   "Seviye 3 ve sonrasında dalgayı ittirip W ile dolaş; yan koridorlara baskın en büyük gücündür.",
+   "Akshan'ın gücü kartopudur; öne geçince ormanda ve kenar koridorda tek başına gezenleri avla.",
+   "Rakip takım Akshan yokken savaşmak ister; takımından uzaklaşma ki W'nin diriltmesi boşa gitmesin."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. İkinci atış iptali",
+    "hedef": "Antrenman Modu'nda saldırıdan hemen sonra hareket komutu vererek hız kazanmayı otomatikleştir."
+   },
+   {
+    "adim": "2. Q menzili",
+    "hedef": "Q'yu minyonlardan geçirerek uzaktaki kuklaya isabet ettir."
+   },
+   {
+    "adim": "3. E açıları",
+    "hedef": "Farklı duvarlarda kanca atıp sallan ve atlayış yönünü kontrol et; hangi duvarların iyi açı verdiğini öğren."
+   },
+   {
+    "adim": "4. R + E",
+    "hedef": "R'yi kanalize ederken E ile sallanıp sonra R'yi yeniden basarak ateşle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta kısa takas sonrası kalkanla geri çekilmeye ve E'yi görüş olmadan harcamamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Görüş olmadan E harcayıp tek uzun hareket kabiliyetini kaybetmek.",
+   "R'yi rakip kontrol büyüsü hazırken kanalize etmek.",
+   "Yanlış Haydut'u öldürüp diriltme şansını kaybetmek.",
+   "Kalkan bekleme süresindeyken uzun takasa girmek.",
+   "Açık alanda, duvar olmayan yerde savaşmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Akshan (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Akshan"
+   },
+   {
+    "ad": "In-Depth Akshan Guide (MOBAFire, 25.11)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-11-in-depth-akshan-guide-mid-top-632631"
+   },
+   {
+    "ad": "Mobalytics: Akshan nasıl oynanır ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/akshan/counters"
+   },
+   {
+    "ad": "Akshan eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/akshan/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
