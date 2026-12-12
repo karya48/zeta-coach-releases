@@ -78,5 +78,422 @@
   "İki kritik eşya sonrası güç sıçraması.",
   "Seviye 6: R ile takım savaşı.",
   "Havaya kaldıran takım arkadaşlarıyla takım savaşı."
- ]
+ ],
+ "derin": {
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "potansiyel": {
+   "ozet": "Yasuo, rakibin hatasını cezalandıran ve takım savaşını tek başına çevirebilen, mana kullanmayan bir dövüşçü-suikastçıdır. Gücü üç şeyden gelir: minyon dalgasını yol olarak kullanan hareketliliği (E), mermileri silen savunması (W) ve havaya kaldırılan herkese ulaşan R'si. Kötü oynandığında çok kırılgandır; iyi oynandığında rakibin her yanlış adımı ölümle biter.",
+   "zorluk": "Çok zor",
+   "ogrenme": "İlk 20-30 maç yalnızca dalga üzerinde E ile gezinmeyi, Q yüklerini saymayı ve W'yi doğru büyüye harcamayı öğrenmekle geçer. Sonra kombolar (Beyblade, Airblade) ve eşleşme bilgisi gelir.",
+   "tavan": "Üst seviyede Yasuo; rakibin kritik büyüsünü W ile siler, minyonlar üzerinden açı değiştirerek hiç hasar almadan takas yapar, kombolarla rakibin tepki veremeyeceği anda R'ye girer ve geç oyunda iki üç kişiyi aynı anda havaya kaldırıp savaşı bitirir.",
+   "guclu": [
+    "Sınırsız denebilecek hareketlilik (dalga varsa)",
+    "Mermi kullanan rakiplere karşı W",
+    "Takım arkadaşlarının havaya kaldırmalarıyla devasa takım savaşı",
+    "Mana yok: koridorda uzun kalabilir"
+   ],
+   "zayif": [
+    "Sert kontrol (sabitleme, sersemletme) ve noktadan tıklamalı büyüler",
+    "Dalga yokken kaçış yolu yok",
+    "Erken oyunda düşük temel değerler, hatayı affetmez",
+    "Mermi kullanmayan (dokunmatik) şampiyonlara W işe yaramaz"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "güçlü",
+    "not": "Q ve E ile birçok orta koridor şampiyonundan iyi takas yapar. Seviye 2'ye ilk ulaşan taraf olmak (ilk dalga + ikinci dalganın 3 yakın dövüş minyonu) çoğu zaman öldürme fırsatıdır."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "orta",
+    "not": "W ile rakibin ana büyüsünü silebildiğin için takaslar W'ye göre şekillenir. W bekleme süresindeyken risk alma."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile her havaya kaldırma öldürme tehdidine dönüşür. Ormancın havaya kaldırıyorsa 6'da baskın kur."
+   },
+   {
+    "evre": "1-2 eşya",
+    "durum": "güçlü",
+    "not": "Kritik şansı ikiye katlandığı için kritik eşyalarıyla hasarı hızla artar; Q bekleme süresi saldırı hızıyla kısalır (en fazla 1,33 sn)."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Tam kritik ve saldırı hızıyla Q neredeyse durmadan atılır; çoklu havaya kaldırmayla takım savaşını tek başına bitirebilir. Ama kontrol büyüsüne yakalanınca anında ölür."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Oyun başı",
+    "yap": [
+     "Yakın dövüşçüye ve kolay menzilliye karşı Doran Kılıcı, zor menzilliye karşı Doran Kalkanı ile başlamak yaygın.",
+     "İlk dakikalarda Q'yu rakibe değil minyonlara atarak yük biriktir; yük 6 saniye kalır, rakip yaklaşınca hortumu hazır tut."
+    ]
+   },
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Rakibin son vuruş için minyona yaklaştığı anlarda E-Q ile gir, kalkan (akış çubuğu dolu) varken takası kabul et.",
+     "Seviye 2'ye önce ulaşacaksan rakibe yakın dur; ulaştığın an E ile gir, saldırı-Q-saldırı ile uzun takas yap. Tutuşturma varsa öldürme şansı yüksek."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Takasları W'ye göre planla: rakibin takası kazandıran büyüsü (ör. Annie Q, Syndra E, Ahri E) W ile silinebiliyorsa o büyüyü bekle, sonra gir.",
+     "Rakibin önemli büyüsü bekleme süresindeyken E ile minyon üzerinden yaklaş, Q at, başka bir minyona E ile geri çık."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Hortumu hazır tutup rakibi minyonların arkasından tehdit et; hortum isabet ederse R ile takası bitir.",
+     "5. seviyedeyken hortumu hazırla; son minyonu E ile kesip 6 olduğun an saldırmak klasik bir hamledir."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalga Yasuo'nun yoludur: kaçış ve yaklaşma için E hedefi olarak her zaman birkaç minyon bırak, tüm dalgadan geçip boşta kalma.",
+   "Güçlü yakın dövüş rakiplerine (Renekton, Pantheon gibi) karşı dalgayı kendi kulene yakın tutmak hem ormancı baskınlarını azaltır hem de uzun takaslarda sana avantaj verir.",
+   "Kassadin, Nasus gibi erken zayıf rakiplere karşı dalgayı ittirip rakibin ormanına girmek ya da kuleye yakın dondurup baskın beklemek iki yaygın plan.",
+   "Rakibin dalga temizliği güçlüyse (ör. 9. seviyeden sonra Lux, Hwei) önce dalgayı it, sonra dolaş ya da çatışmaya katıl.",
+   "Kuleye karşı: W kule atışlarını durdurmaz; kule altına girerken buna güvenme."
+  ],
+  "takas": [
+   {
+    "ad": "Temel takas",
+    "aciklama": "E ile bir minyondan rakibe doğru gir, Q ile vur, başka bir minyona E ile geri çık. Akış çubuğun doluyken yap: gelen hasarın ilk kısmını kalkan emer."
+   },
+   {
+    "ad": "Kalkan takası",
+    "aciklama": "Akış çubuğu dolmadan uzun takasa girme. Takastan önce birkaç adım yürüyerek çubuğu doldurmak kalkanı hazırlar."
+   },
+   {
+    "ad": "W ile kazanılan takas",
+    "aciklama": "Rakibin takası kazandıran merminin yolunu W ile kapatıp hemen üzerine git; o büyü 5-15 saniye yokken sen takas yaparsın."
+   },
+   {
+    "ad": "Saldırıyı Q ile kesme",
+    "aciklama": "Temel saldırının hasarı çıktığı anda Q veya E kullanarak saldırının bitiş animasyonunu atla; aynı sürede daha fazla hasar verirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "E-Q (dairesel Q)",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile atılırken Q bas: Q, E bittiği yerde çevrendeki herkese vurur. 2 yükün varsa dairesel hortum çıkar ve etraftakileri havaya kaldırır.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q-Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'nun kısa hazırlanma süresi bitmeden Sıçra kullan: Q, Sıçra'nın indiği yerden çıkar. Rakip Q'yu göremeden yer.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Beyblade (E-Q-Sıçra)",
+    "tuslar": [
+     "E",
+     "Q",
+     "F"
+    ],
+    "aciklama": "2 Q yükü varken bir minyona ya da canavara E at, E sırasında Q bas ve E bitmeden Sıçra kullan. Dairesel hortum Sıçra'nın indiği yerde çıkar; uzaktaki rakibi beklemediği anda havaya kaldırırsın. Ardından R.",
+    "seviye": "ileri",
+    "kaynak": 6
+   },
+   {
+    "ad": "Airblade (havada Q)",
+    "tuslar": [
+     "Q",
+     "Q",
+     "Q",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Hortumla rakibi kaldır, hemen yakındaki bir hedefe E at, E sırasında Q bas ve Q çıkmadan R'ye bas. E-Q'nun hasarı R ile birlikte gelir; ayrıca Q yükü R iniş anında birikir, bir sonraki hortum için bir Q yeter.",
+    "seviye": "ileri",
+    "kaynak": 5
+   },
+   {
+    "ad": "Keyblade (Beyblade + Airblade)",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Beyblade ile rakibi havaya kaldır, ardından E-Q yapıp Q çıkmadan R'ye bas. Q bekleme süresinin kısalması için saldırı hızı ya da E ile Q sıfırlama (aşağıda) gerekir; en zor Yasuo kombosudur.",
+    "seviye": "uzman",
+    "kaynak": 5
+   },
+   {
+    "ad": "Son an R",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Havaya kaldırma 0,9 saniye sürer. Hemen R'ye basmak yerine önce bir saldırı ve Q sığdır, havaya kaldırma bitmek üzereyken R kullan. R zaten havadaki süreyi uzatır; arada verdiğin hasar bedavadır.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R sonrası Q",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "R biterken Q'ya önceden bas: Q, R animasyonu biter bitmez çıkar. R'den hemen sonra kısa bir süre temel saldırı yapamadığın için bu boşluğu Q ile doldurursun.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - Q/E iptali",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Temel saldırının hasarı çıktığı an Q veya E kullanmak saldırının geri kalan animasyonunu iptal eder. Wiki'ye göre Q saldırıyı tam kesmez ve saldırının ortasında zamanlanabilir.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E ile Q bekleme süresini bitirme",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Q'nun kalan bekleme süresi 0,5 saniyenin altındayken E kullanırsan Q hemen E-Q olarak atılabilir; ancak atlanan süre Q'nun bir sonraki bekleme süresine eklenir. Daha erken E atarsan Q gecikir.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q sırasında Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q, hazırlanma süresi sonunda Yasuo neredeyse oradan çıkar; Sıçra ile konumu değiştirip Q'yu yeni yerden attırabilirsin.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q yükünü önceden doldur",
+    "aciklama": "Yük 6 saniye kalır. Savaştan, ormancı baskınından ya da 6. seviyeden hemen önce minyon veya canavarlarla 2 yük biriktir ki savaşa hortumla gir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R kalkanı geri verir",
+    "aciklama": "R, akış çubuğunu tamamen doldurur. Kalkanın patladıktan sonra R'ye girersen yeni bir kalkanla savaşa devam edersin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E duvardan geçirir",
+    "aciklama": "İnce bir duvarın yanındaki canavara ya da şampiyona E atarak duvarın öbür tarafına geçebilirsin; E, hedefe varmadan önce ve sonra duvarı aşabilir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Duvar arkasından ses ve hortum",
+    "aciklama": "Sis içindeki rakibe hortumun isabet ettiğini sesinden anlarsın. Ardından o bölgeyi görürsen R atabilirsin; R, görüş alanındaki havadaki rakibe kullanılır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Takım arkadaşının havaya kaldırması da R'yi açar",
+    "aciklama": "R için havaya kaldırmanın senden gelmesi gerekmez: Malphite, Gragas, Alistar, Diana, Wukong, Jarvan, Nautilus gibi takım arkadaşlarının kaldırmaları, hatta arazi itmeleri (Taliyah, Trundle sütunu gibi) ve Ejder'in ilk itmesi de R'yi açar.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R kule menziline düşürmez",
+    "aciklama": "R'nin ışınlanma noktası rakip kule menzilinin içindeyse oyun seni menzilin dışına yerleştirir. Ama R'den sonra kuleye yürürsen kule seni vurur; kule altı rakibe R atmak kendi başına intihar değildir, sonrası öyledir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W kule atışını durdurmaz",
+    "aciklama": "Rüzgar duvarı kulenin mermilerini silmez. Kule altı oyunlarında W'yi rakip şampiyonların büyülerine sakla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W ile görüş",
+    "aciklama": "W'yi duvarın arkasına ya da çalılığa atarsan küçük bir alanı kısa süre görürsün; çalılıktaki rakibi bulup hortum atmak için kullan.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Rakibin kaçış atılımını W ile kes",
+    "aciklama": "Bazı atılımlar ve mermi şeklindeki kaçış büyüleri W'ye çarpınca durur ya da etkisi kaybolur. Ayrıca Lissandra E, Azir E, Akshan E gibi hedefe giden kaçışların varış noktasında durursan rakibin kaçış planını bozarsın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dans ile hortumu gizleme",
+    "aciklama": "Wiki'ye göre Q'nun hazırlanması sırasında dans hareketi yapmak büyüyü iptal etmeden animasyonu gizler; rakip hortumun geldiğini okuyamaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hortum bir mermidir",
+    "aciklama": "Hortum rakip Yasuo'nun W'sine ve benzeri mermi engelleyicilere takılır. Yasuo eşleşmesinde ya da Samira, Braum karşısında hortumu kalkanlar yokken at.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R sırasında kullanabildiğin büyüler",
+    "aciklama": "R animasyonu sırasında Sıçra kullanamazsın ama Tutuşturma, Bitkinlik, Arındır ve Bariyer kullanılabilir. R biterken Tutuşturma'yı basmak hasarı kesintisiz yapar.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Renekton",
+     "plan": "Seviye 1'de sen daha güçlüsün; sonra öfkesi dolmuşken ve E'si hazırken savaşma. Dalgayı kulene yakın tut, minyonlarla mesafe koru, Berserker Ayakkabıları'nı erken al."
+    },
+    {
+     "sampiyon": "Annie",
+     "plan": "Q'sunu W ile sil. Pasifinde 4 yük varken (sersemletme hazırken) asla yaklaşma; sersemletmeyi minyona harcadığı an gir."
+    },
+    {
+     "sampiyon": "Malzahar",
+     "plan": "Yaratıklarını öldür, dalgayı kulene yakın tut. R'si noktadan tıklamalıdır, W ile durmaz; yaratıkları E hedefi olarak kullanıp mesafe kapat."
+    },
+    {
+     "sampiyon": "Pantheon",
+     "plan": "Q menzili seninkinden uzun, onu Q ile uzaktan dövemezsin. Dalgayı kulene yakın tut; uzun menzilli Q'yu harcadığında uzun takasa gir."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Pasifi her atılımında güçlenir; E'yi dikkatli kullan. Korku W'sinin içinde savaşma, W bekleme süresindeyken takas yap."
+    },
+    {
+     "sampiyon": "LeBlanc",
+     "plan": "Q'sunu yalnızca E ile devam edemeyecekken W ile sil. W'sini boşa harcarsa hemen cezalandır."
+    },
+    {
+     "sampiyon": "Jax",
+     "plan": "E'sini (karşı saldırı) harcatmadan girme; E'yi bekleme süresine sokup üzerinden atıl. Çok zor bir eşleşme."
+    },
+    {
+     "sampiyon": "Azir",
+     "plan": "R'sini harcatmadan girme. E ile kaçışının varış noktasında durarak kaçışını boz."
+    },
+    {
+     "sampiyon": "Taliyah",
+     "plan": "9. seviyeye kadar Q baskısından kaç; Q'yu W ile silmek koşma hızı rünlerini de boşa çıkarır."
+    },
+    {
+     "sampiyon": "Lissandra",
+     "plan": "Arındır işe yarar. W'sini harcat, sonra takas yap; E kaçışını W ile kes."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Erken çok zayıf: dalgayı kule önünde dondur ya da ittirip ormanına gir."
+    },
+    {
+     "sampiyon": "Kayle",
+     "plan": "Tam kontrol sende. Dalgayı tut ve onu koridordan kov."
+    },
+    {
+     "sampiyon": "Aurelion Sol",
+     "plan": "Q'sunun içinde durma; E ile uçarak kaçarken havaya kaldır."
+    },
+    {
+     "sampiyon": "Diana",
+     "plan": "Q'su ile dürtülmezsen kolay. W'n varken onu yenmek neredeyse kesin."
+    },
+    {
+     "sampiyon": "Syndra",
+     "plan": "E'sini W ile silmek garantili takas demek; R'sini de W ile azaltabilirsin."
+    },
+    {
+     "sampiyon": "Katarina",
+     "plan": "Dalgayı kulene yakın dondur; Q, W ve R'sini W ile azalt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "İlk girişi sen yapma: takım arkadaşının havaya kaldırmasını ya da rakibin ana kontrol büyüsünün harcanmasını bekle, sonra R ile gir.",
+   "Takımında havaya kaldıran yoksa iki üç kişiye isabet edecek bir hortum ya da Beyblade ile arka hatta kendin girmen gerekir.",
+   "W'yi kendi arka hattını rakip nişancıdan korumak için kullanmak çoğu zaman en değerli kullanımdır.",
+   "R'yi ilk havaya kalkan hedefe panikle basma; mümkünse öncelikli hedefi (taşıyıcı) bekle.",
+   "Yandan (kanattan) gir: rakibin önündeki tanka değil, arkadaki taşıyıcıya ulaşacak bir açı bul."
+  ],
+  "makro": [
+   "Koridoru kazandıktan sonra iki yol var: kenar koridorda ittirip baskı kurmak ya da takımla gruplaşmak. Rakip gruplaşıyorsa sen de gruplaş.",
+   "Kenar koridorda ittirirken haritadan habersiz ilerleme: Yasuo çok kırılgandır ve tek bir kontrol büyüsüyle ölür.",
+   "Hedeften (ejder, Baron) önce dalgayı ittir ve Q yükünü canavar ya da minyonlarla hazırla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Antrenman Modu: dalga üzerinde gezinme",
+    "hedef": "Bir dalganın içinden E ile zikzak çiz, her E'den sonra hâlâ geri dönebileceğin bir minyon kaldığını kontrol et."
+   },
+   {
+    "adim": "2. Q yükü ve E-Q",
+    "hedef": "Minyonlarda 2 yük biriktir, E-Q ile dairesel hortumu birden fazla minyona isabet ettir. Q yükünün 6 saniyede düştüğünü say."
+   },
+   {
+    "adim": "3. Beyblade",
+    "hedef": "Hedef kuklası yanında bir minyon olacak şekilde E-Q-Sıçra yap. Sıçra'yı E bitmeden basmazsan hortum eski yerde çıkar."
+   },
+   {
+    "adim": "4. Airblade",
+    "hedef": "Kuklayı hortumla kaldır, yakındaki minyona E-Q yap ve Q çıkmadan R'ye bas. Hasar R ile birlikte geliyorsa doğru yaptın."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yalnızca W'yi doğru büyüye harcamaya ve akış çubuğu doluyken takas yapmaya odaklan; komboları sonra ekle."
+   }
+  ],
+  "hatalar": [
+   "Tüm dalganın içinden geçip kaçacak minyon bırakmamak.",
+   "W'yi önemsiz bir temel saldırıya harcayıp rakibin R'sine ya da kontrol büyüsüne karşı savunmasız kalmak.",
+   "Akış çubuğu boşken uzun takasa girmek.",
+   "İlk havaya kalkan rakibe düşünmeden R basmak.",
+   "Gösterişli kombo peşinde son vuruşları kaçırmak.",
+   "Kenar koridorda haritayı izlemeden çok ileri gitmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Yasuo (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Yasuo"
+   },
+   {
+    "ad": "League of Legends Wiki: Yasuo/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Yasuo/Strategy"
+   },
+   {
+    "ad": "KomariLoL Challenger Yasuo rehberi (MOBAFire, 25.13)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-13-komaris-challenger-yasuo-guide-639917"
+   },
+   {
+    "ad": "Yasperior GM Yasuo rehberi (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-8-updated-guide-to-yasuo-grandmaster-1-3-million-588155"
+   },
+   {
+    "ad": "Yasuo ileri teknikler (MOBAFire, 21 teknik)",
+    "url": "https://www.mobafire.com/league-of-legends/build/yasuo-top-mid-adc-updated-season-8-guide-to-kickin-butts-509529"
+   },
+   {
+    "ad": "Mobalytics: Yasuo eşleşme istatistikleri",
+    "url": "https://mobalytics.gg/lol/champions/yasuo/counters"
+   }
+  ],
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Sayısal değerler yamayla değişebilir."
+ }
 }

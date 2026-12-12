@@ -1,6 +1,6 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "0c697a5ff85edf133ba148213ac4d55cc3e667e40fc808b8d2b4a267b09791e3",
-  "notes": "Meta toplama hızlandırıldı (birden çok sunucu, ARAM: Şamata dahil); meta indirilemezse saat yerine birkaç dakikada tekrar deneniyor; boş meta sekmelerinde doğru açıklama; otomatik banda geç onay düzeltmesi; bilinen counterlar analizlerde doğru yazılıyor."
+  "sha256": "7cbe49c5e05fcab349f84ddba3aac8b42c54cd1c7cdc1baa2312ba8d10cc353a",
+  "notes": "Yeni derin şampiyon rehberi: potansiyel, güç eğrisi, koridor planı, takas, kombolar, animasyon iptalleri, usta incelikleri (kaynak sayısıyla), eşleşmeler, takım savaşı, alıştırma programı. İlk olarak Yasuo; diğer şampiyonlar sırayla ekleniyor."
 }
