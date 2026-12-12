@@ -80,5 +80,295 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Power Fist"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Blitzcrank, tek bir isabetle maçı değiştirebilen kanca desteğidir. Q (Roket Kancası) isabet ettiği ilk rakibi sersemletip yanına çeker, E ile havaya kaldırır, R ile etrafındaki kalkanları yok edip susturur. Her an bir kanca tehdidi olduğu için rakip koridor ve orman boyunca yürürken bile ondan korkar. İyi açı bulan bir Blitzcrank seçmelerle oyunu kazanır; kancası kaçınca baskısı bir süre düşer.",
+   "zorluk": "Orta",
+   "ogrenme": "Q'nun isabeti ve hangi hedefe atılacağı (tanka ya da giriş yapan desteğe değil) en önemli konudur. Kancanın arkasından E ve R'yi doğru sırada kullanmak ve görüş açılarını değerlendirmek ikinci adımdır.",
+   "tavan": "Usta bir Blitzcrank kancayı rakibin atılımından sonra ya da sisin içinden atar, kanca isabet edince E ile kaldırıp R ile Sıçra'sını ve kalkanını boşa çıkarır, ormanda ve nehirde görüş açılarıyla rakip taşıyıcıyı takımına çeker ve hiçbir zaman rakip tankı takımının ortasına çekmez.",
+   "guclu": [
+    "Tek kancayla seçme ve maç değiştirme",
+    "Seviye 2'de çok güçlü öldürme tehdidi",
+    "R ile kalkan kırma ve susturma",
+    "Sürekli tehdit: rakibi minyon arkasına saklanmaya zorlar"
+   ],
+   "zayif": [
+    "Kanca kaçınca uzun bekleme süresi",
+    "Yanlış hedefe kanca (tank, giriş desteği) kendi takımına zarar verir",
+    "Kalkan ve koruma veren desteklere karşı zayıf",
+    "Ölçeklenmesi düşük; geç oyunda tamamen kancaya bağımlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1",
+    "durum": "orta",
+    "not": "Seviye 1 istilalarında (invade) kanca çok tehlikelidir; takımınla çalılık ve orman girişlerini değerlendir."
+   },
+   {
+    "evre": "Seviye 2",
+    "durum": "çok güçlü",
+    "not": "Q ve E ile rakip destek ya da nişancıya kanca isabet ederse erken öldürme şansı çok yüksek."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kalkan kırma ve susturma; Sıçra kaçışlarını kesersin."
+   },
+   {
+    "evre": "Orta ve geç oyun",
+    "durum": "orta",
+    "not": "Gücü sayılarla değil kancanın tehdidiyle ölçeklenir; görüşle seçme fırsatları yarat."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Seviye 1 istilasında takımınla orman girişlerinde bekle; rakip görüş koymaya gelirse kanca at.",
+     "Koridorda minyon arkasında durmayan rakibi hedefle."
+    ]
+   },
+   {
+    "evre": "Seviye 2",
+    "yap": [
+     "Seviye 2'ye önce ulaşırsan rakip destek ya da nişancıya kanca at, E ile kaldır.",
+     "Rakip Alistar, Leona, Nautilus gibi giriş desteği ise onu kancalama: nişancına ulaşmasını kolaylaştırırsın; onun yerine nişancıyı hedefle."
+    ]
+   },
+   {
+    "evre": "Seviye 3-6",
+    "yap": [
+     "Kancayı rakibin atılım ya da hareket yeteneğini kullanmasından sonra at; hareket kabiliyeti olmayan hedefe kanca daha kolay isabet eder.",
+     "Kanca bekleme süresindeyken geri çekil; uzun bekleme süresi boyunca baskın yoktur.",
+     "Seviye 6 ile R'yi kanca sonrası Sıçra ve kalkan kesmek için sakla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Nişancınla dalgayı rakibin minyon arkasına saklanamayacağı şekilde yönet; ittirilmiş dalga rakibi minyon siperinden mahrum bırakır.",
+   "Kancayı minyonların arasından değil, minyon boşluklarından geçecek açılardan at.",
+   "Görüş: nehir ve orman girişlerine göz koy; kanca açıları sisin içinden gelir.",
+   "Kanca bekleme süresindeyken orta koridora ya da ormana göz kurmaya git."
+  ],
+  "takas": [
+   {
+    "ad": "Kanca - E",
+    "aciklama": "Kanca rakibi 0,65 saniye sersemletip yanına çeker; vardığı anda E'li saldırıyla 1 saniye havaya kaldır. Kontrol zinciri nişancına bol vuruş zamanı verir."
+   },
+   {
+    "ad": "Kanca hedefi",
+    "aciklama": "Tankı ya da girişi olan rakibi kancalama; taşıyıcıyı ya da kırılgan bir hedefi çek. Amumu gibi kontrolü olan birini kendi takımının ortasına çekmek savaşı kaybettirir."
+   },
+   {
+    "ad": "Atılımdan sonra kanca",
+    "aciklama": "Rakibin atılımını ya da hareket yeteneğini kullanmasını bekleyip sonra kanca atmak isabet şansını büyük oranda artırır."
+   },
+   {
+    "ad": "Kancasız tehdit",
+    "aciklama": "Kanca hazırken rakip minyon arkasına saklanır ve son vuruşları kaçırır; kancayı aceleyle atmak bu baskıyı bitirir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Klasik kombo",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Kanca ile çek, E'li saldırıyla havaya kaldır, R ile kalkanları kır ve sustur.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra - kanca",
+    "tuslar": [
+     "F",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Kısa mesafede ya da görüş dışından Sıçra ile açı değiştirip hemen kanca at. Kanca hazırlanırken Sıçra kullanılamaz; sıra her zaman önce Sıçra sonra kanca.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kalkan kırma - kanca",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "Hedefin önündeki kalkanları (ör. rakibin kalkanı) R ile kırıp sonra kanca at.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Kule altı kanca",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Kendi kulenin altında kanca isabet ederse kulenin hedefini sıfırlamak için E ile kaldır; kule rakibe vurmaya devam eder.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E saldırı sıfırlar",
+    "tuslar": [
+     "E",
+     "AA"
+    ],
+    "aciklama": "E'li saldırı temel saldırı zamanlayıcısını sıfırlar; E'yi bir saldırının hemen ardından kullanmak ek bir saldırı kazandırır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kanca sırasında hareket yok",
+    "aciklama": "Kanca havadayken ve isabetten sonra 0,25 saniye boyunca Blitzcrank hareket edemez ve saldıramaz; kancayı tehlikeli bir konumdan atarsan bu an seni savunmasız bırakır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kanca öldürürse çekmez",
+    "aciklama": "Kancanın hasarı hedefi öldürürse rakip çekilmez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R kalkanları kırar",
+    "aciklama": "R patladığında yakındaki rakip kalkanlarını yok eder (canavar kalkanları hariç), büyü hasarı verir ve 0,5 saniye susturur. Pasif olarak saldırılar hedefte yük biriktirip her saniye küçük hasar verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Pasif kalkan",
+    "aciklama": "Canın yüzde 30'a düşünce maksimum mananın yüzde 35'i kadar kalkan alırsın; kanca sonrası rakip takımın ortasında kalırsan bu kalkan seni kurtarabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E yapı ve gözleri tetiklemez",
+    "aciklama": "E'li saldırı yapılara, orman bitkilerine ve gözlere uygulanmaz; bu durumda E yükü harcanmaz ve bir sonraki şampiyona saklanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kanca zamanlamasını değiştir",
+    "aciklama": "Kancayı hep aynı ritimle atma; tahmin edilebilir zamanlamaya rakip kolayca yan adım atar. Kancayı tutarak rakibi gerginleştirmek de baskıdır.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Taric",
+     "plan": "Kalkanı ve sersemletmesiyle kancalarını cezalandırır; nişancısını kancalamak yerine yalnız kaldıkları anı bekle."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "Onu kancalama: nişancına gelmesini kolaylaştırırsın. Nişancıyı hedefle ve onun girişine R ile karşılık ver."
+    },
+    {
+     "sampiyon": "Braum",
+     "plan": "Kalkanı (E) kancanı engeller; E'si bekleme süresindeyken kanca at."
+    },
+    {
+     "sampiyon": "Rakan",
+     "plan": "Atılımlarıyla kancalarını boşa çıkarır ve kancaladığın hedefi kurtarır; W'si harcandıktan sonra kanca at."
+    },
+    {
+     "sampiyon": "Maokai",
+     "plan": "Fidanları kancanı engeller ve kendisi kancalanmak ister; onu kancalama."
+    },
+    {
+     "sampiyon": "Thresh",
+     "plan": "Fenerini kancaladığın hedefe atarak onu kurtarır; feneri bekleme süresindeyken kanca at."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Lux",
+     "plan": "Hareketsiz büyücü; kanca isabet ederse kaçamaz."
+    },
+    {
+     "sampiyon": "Karma",
+     "plan": "Kanca ile çektiğinde kalkanını R ile kır."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "Hareketsizdir; kanca ile çekip E ve R ile bitir."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "Kancana açık; R'ni çalmadan önce kancala."
+    },
+    {
+     "sampiyon": "Shaco",
+     "plan": "Kutularını R ile temizle ve kanca ile çek."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşında rakip tankı değil, taşıyıcıyı ya da kırılgan bir hedefi kancala.",
+   "Görüş ve sis açıları kullanarak savaştan önce bir seçme yap; 5'e 4 savaş kazanılmış savaştır.",
+   "Kanca isabet etmezse R ve E ile kendi nişancını koru.",
+   "Girişi olan rakibi (Amumu, Malphite gibi) kendi takımının ortasına çekme."
+  ],
+  "makro": [
+   "Kanca bekleme süresindeyken haritada göz kur, hazır olduğunda nehir ve orman açılarında pusu kur.",
+   "Seviye 2-3 sonrası ormancınla orta koridora baskın kur; kanca her koridorda tehdittir.",
+   "Hedeflerden önce rakip ormancıyı ya da taşıyıcıyı kancalamak hedefi bedavaya getirir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kanca menzili",
+    "hedef": "Antrenman Modu'nda hareket eden kuklalara kanca atarak menzil ve hızı ezberle."
+   },
+   {
+    "adim": "2. Kanca - E - R",
+    "hedef": "Kanca isabet eder etmez E ve R'yi akıcı şekilde kullan."
+   },
+   {
+    "adim": "3. Sıçra - kanca",
+    "hedef": "Sıçra ile açı değiştirip hemen kanca at."
+   },
+   {
+    "adim": "4. Minyon boşlukları",
+    "hedef": "Minyon dalgasının boşluklarından kanca geçirmeyi dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yalnızca doğru hedefe (taşıyıcı) kanca atmaya ve rakibin atılımından sonra atmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Tankı ya da giriş desteğini kancalayıp kendi takımına çekmek.",
+   "Kancayı aceleyle atıp baskıyı bitirmek.",
+   "Kanca sırasında Sıçra kullanmaya çalışmak (kanca hazırlanırken Sıçra kullanılamaz).",
+   "Kanca bekleme süresindeyken öne çıkmak.",
+   "Görüş olmadan kanca açısı aramak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Blitzcrank (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Blitzcrank"
+   },
+   {
+    "ad": "Loadingscreen Guide: Blitzcrank (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-15-loadingscreen-guide-greatest-support-575111"
+   },
+   {
+    "ad": "Pro Player Blitzcrank Guide by DIG IgNar (Dignitas)",
+    "url": "https://dignitas.gg/articles/pro-player-blitzcrank-guide-by-dig-ignar"
+   },
+   {
+    "ad": "Mobalytics: Blitzcrank ipuçları ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/blitzcrank/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
