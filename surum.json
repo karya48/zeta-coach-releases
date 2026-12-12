@@ -1,6 +1,6 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "330b48bf851fc6d5c9f02f664b27192114de7f505fbd321f3eabec8e1046609c",
-  "notes": "Counter önerileri bilinen counterlar ve en az 8 maçlık veriyle; Meta tablosu sütuna tıklayınca sıralanıyor; Şampiyonlar sayfasına rol filtresi, sıralama, tier/kazanma oranı ve Master+ build/eşleşme kartı; şampiyon seçimindeki günlük gibi mesajlar sade bir Hazırlık listesine dönüştü."
+  "sha256": "0c697a5ff85edf133ba148213ac4d55cc3e667e40fc808b8d2b4a267b09791e3",
+  "notes": "Meta toplama hızlandırıldı (birden çok sunucu, ARAM: Şamata dahil); meta indirilemezse saat yerine birkaç dakikada tekrar deneniyor; boş meta sekmelerinde doğru açıklama; otomatik banda geç onay düzeltmesi; bilinen counterlar analizlerde doğru yazılıyor."
 }
