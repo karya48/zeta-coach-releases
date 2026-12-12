@@ -66,5 +66,299 @@
   "Erken oyun: iyi silah çiftlerinde güçlü takas.",
   "İki eşya sonrası takım savaşı gücü.",
   "Geç oyun: R ile toplu hasar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aphelios, beş farklı silahı sırayla kullanan, oyunun en karmaşık nişancısıdır. Her an bir ana el ve bir yardımcı el silahı taşır; her silahın kendi saldırısı ve Q'su vardır, cephanesi bitince sıradaki silaha geçer. Doğru silah çiftini doğru savaşa denk getiren bir Aphelios takım savaşlarında rakipleri tek başına eritir; silah sırasını kontrol edemeyen bir Aphelios ise yanlış anda yanlış silahla kalır ve hareket kabiliyeti olmadığı için hızla ölür.",
+   "zorluk": "Çok zor",
+   "ogrenme": "Önce her silahın ne işe yaradığını ve başlangıç sırasını (Calibrum + Severum, sonra Gravitum, Infernum, Crescendum) ezberlemek gerekir. Sonra cephaneyi bilinçli harcayıp sırayı yönetmek ve her silahın R etkisini öğrenmek gelir.",
+   "tavan": "Usta bir Aphelios savaştan önce cephaneyi boşaltarak sırayı istediği çifte getirir, Gravitum kökünü Calibrum ya da Infernum ile birleştirir, Crescendum taretini doğru yere koyar, Severum R'sini dalış beklerken saklar ve Infernum R ile beş kişiye birden vurur.",
+   "guclu": [
+    "Silah çiftlerine göre her duruma uyabilen hasar",
+    "Infernum ile çok güçlü dalga temizliği ve alan hasarı",
+    "Calibrum ile uzun menzilli dürtme",
+    "R ile takım savaşında çoklu hasar ve etki"
+   ],
+   "zayif": [
+    "Hiç hareket kabiliyeti yok; dalışlara karşı çok kırılgan",
+    "Silah sırası yanlışsa savaşta güçsüz kalır",
+    "Öğrenmesi çok uzun",
+    "Erken oyunda birçok nişancıya göre zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1",
+    "durum": "zayıf",
+    "not": "Q seviye 2'de açılır; ilk seviyede yalnızca saldırı ve silah değiştirme (W) vardır."
+   },
+   {
+    "evre": "Seviye 2-5",
+    "durum": "orta",
+    "not": "Silahına göre güçlü ya da zayıfsın: Infernum ile takas ve dalga kontrolü iyi, Gravitum ile zayıf."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile her silaha özel etki gelir; doğru silahla savaşları çevirirsin."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Eşyalarla Crescendum ve Infernum gibi çiftler takım savaşlarını tek başına kazanır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Calibrum ile uzaktan dürt; Calibrum işaretli rakibe yardımcı el silahın uzaktan vurur.",
+     "Severum'u yardımcı el olarak minyonlara ve savaş aralarında can toplamak için kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Infernum koridorun en iyi silahıdır: dalga kontrolü ve güvenilir takaslar.",
+     "Gravitum ile öndeyken bile agresif takas yapma; hasarı düşüktür. Gravitum'un asıl değeri desteğine kök kurmaktır.",
+     "Destek kancası (Thresh, Blitzcrank) olan Gravitum Q'sundan sonra kolayca isabet eder."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Dalış bekleniyorsa Severum R'sini sakla: isabet başına sabit iyileşme verir ve düellolarda en iyi R'lerden biridir.",
+     "Calibrum R ile tek hedefe en yüksek patlama: işaret üzerinden iki ekstra saldırı."
+    ]
+   }
+  ],
+  "dalga": [
+   "Her silahta 50 cephane var: temel saldırı 1, Q 10 cephane harcar. R cephane harcamaz.",
+   "Q'yu 10'dan az cephaneyle de kullanabilirsin; kalan cephaneyi harcar. Bunu silahı erken bitirip sırayı istediğin silaha getirmek için kullan.",
+   "Infernum ile dalgayı hızla temizle; saldırıları yol boyunca tüm rakiplere vurur.",
+   "Severum'la minyonlara vurarak can topla; savaşta Severum ile saldırmak ise zayıf bir seçimdir."
+  ],
+  "takas": [
+   {
+    "ad": "Calibrum işareti",
+    "aciklama": "Calibrum saldırıları ve Q'su rakibi 4,5 saniye işaretler; yardımcı el silahın işaretli hedefe 1800 menzilden vurur ve işaretleri tüketir. Uzun menzilli dürtmenin temeli."
+   },
+   {
+    "ad": "Gravitum kökü",
+    "aciklama": "Gravitum saldırıları yavaşlatır; Gravitum Q'su haritadaki tüm yavaşlamış rakipleri 1 saniye köklendirir. Kökten sonra Calibrum ya da Infernum ile vur."
+   },
+   {
+    "ad": "Infernum dalgası",
+    "aciklama": "Infernum Q'su bir konide tüm rakiplere kilitlenir ve yardımcı el silahın her birine bir yaylım atar. Alan hasarı ve takas için en güçlü Q'lardan biri."
+   },
+   {
+    "ad": "Crescendum taret",
+    "aciklama": "Crescendum Q'su yardımcı el silahının kopyasıyla saldıran bir taret kurar. Crescendum'un bıçağı yakındayken daha hızlı döner: yakın mesafede en yüksek hasarı verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Gravitum + Calibrum",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Gravitum ile yavaşlat ve Q ile köklendir, W ile Calibrum'a geç ve işaretli hedefe vur.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Gravitum + Infernum",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Gravitum ile köklendir, Infernum'a geç ve kök altındaki rakiplere Infernum Q'su at.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Crescendum + Severum",
+    "tuslar": [
+     "Q",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Severum Q'su ile çakram biriktir, Crescendum'a geç ve yakın mesafede saldır. Takım savaşı ve hayatta kalma için en iyi çiftlerden biri.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Calibrum + Crescendum",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Düello ve hızlı Baron için en güçlü çiftlerden biri; Crescendum taretine Calibrum kopyası koyarak uzaktan işaretle.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Infernum R",
+    "tuslar": [
+     "R",
+     "AA"
+    ],
+    "aciklama": "Infernum ana eldeyken R'nin patlaması daha güçlüdür ve sonrasındaki saldırılar alan hasarı verir: takım savaşında beş kişiye birden vur.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Silah Q'larını önceden bas",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Tüm silahların Q'su önceden basılabilir (buffer); R ise önceden basılamaz.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Silah sırasını cephaneyle yönet",
+    "aciklama": "Savaştan önce istemediğin silahın cephanesini minyonlara ya da 10'dan az cephaneyle Q'ya harcayarak bitir; sıra istediğin çifte gelsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Yeni silah 1 saniye gelir",
+    "aciklama": "Cephane bitince sıradaki silah 1 saniyede gelir ve bu sürede silah değiştiremezsin; yeni silahın Q'su da 1,5 saniye bekleme süresinde başlar. Savaşın ortasında cephanenin bitmesine dikkat et.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Calibrum yardımcı eldeyken",
+    "aciklama": "Calibrum yardımcı eldeyse işaretli hedefe ana silahın güçlendirilmiş saldırıyı yapar; ayrıca Crescendum taretinin ve Infernum Q'sunun yardımcı el vuruşlarını güçlendirir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Gravitum'un zayıf eşi",
+    "aciklama": "Crescendum, Gravitum'un en zayıf eşidir: Gravitum Q'sunun yardımcı el etkisi yoktur ve çakram üretmez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Çakram üretimi",
+    "aciklama": "Crescendum çakramları diğer silahların yetenekleriyle birikir (en fazla 20); Severum ve Infernum Q'ları en çok çakram üretir. Crescendum mermisi yok edilirse yükler kaybolur.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Infernum kritik vuruşları",
+    "aciklama": "Infernum'un yan vuruşları, ana vuruş kritik olduğunda kritik sayılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Severum R'si sakla",
+    "aciklama": "Severum R'si isabet başına sabit iyileşme verir; dalış beklediğin savaşlarda hasar R'si yerine Severum R'sini kullanmak seni daha uzun hayatta tutar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yetenek puanı yok",
+    "aciklama": "Aphelios yeteneklerine puan vermez; seviye atladıkça ek saldırı gücü, saldırı hızı ya da öldürücülük seçersin. Q seviye 2'de, R seviye 6'da açılır.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Twitch",
+     "plan": "Görünmezliğiyle seni yakalar ve hareket kabiliyetin olmadığı için kaçamazsın. Kontrol totemi ve desteğinle birlikte hareket et."
+    },
+    {
+     "sampiyon": "Ziggs",
+     "plan": "Uzaktan dürter ve kuleyi hızla yıkar; Calibrum ile uzaktan karşılık ver, Infernum ile dalgayı temizle."
+    },
+    {
+     "sampiyon": "Nilah",
+     "plan": "Yakın mesafede çok güçlü; Gravitum kökü ya da desteğinle onu uzak tut."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Erken oyunda çok güçlü; Bitkinlik bu eşleşmede önerilir."
+    },
+    {
+     "sampiyon": "Tristana",
+     "plan": "Zıplamasıyla seni yakalar; Bitkinlik önerilir."
+    },
+    {
+     "sampiyon": "Varus",
+     "plan": "Uzaktan dürter ve R'si seni köklendirir; Arındır ya da Bitkinlik önerilir."
+    },
+    {
+     "sampiyon": "Ashe",
+     "plan": "Uzun menzilli ok ve R ile seni sabitler; Arındır işe yarar."
+    }
+   ],
+   "kolay": []
+  },
+  "takim_savasi": [
+   "Takım savaşından önce silah çiftini planla: alan hasarı için Infernum, tek hedef için Calibrum, hayatta kalma için Severum + Crescendum.",
+   "Hareket kabiliyetin yok; ön hattının arkasında kal ve desteğinin seni korumasına güven.",
+   "Gravitum yavaşlatması ve Q'su ile köklendirip takımının giriş yapmasını sağla.",
+   "Savaşın ortasında cephanen bitecekse bir sonraki silahın ne olduğunu bil ve geçişi güvenli bir anda yap."
+  ],
+  "makro": [
+   "Calibrum + Crescendum gibi güçlü çiftler geldiğinde Baron ya da ejder gibi hedeflere baskı kur.",
+   "Hareket kabiliyetin olmadığı için kenar koridorda tek başına uzun kalma.",
+   "Destek seçimi önemlidir: Braum, Thresh ve Rakan en iyi eşlerdir; Blitzcrank uzun menzilli koridorlarda güçlüdür."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Silahları tanı",
+    "hedef": "Antrenman Modu'nda her silahın Q'sunu ve saldırısını dene; başlangıç sırasını ezberle."
+   },
+   {
+    "adim": "2. Cephane yönetimi",
+    "hedef": "Bir silahın cephanesini bilinçli bitirip sıradaki silaha geçmeyi dene; 10'dan az cephaneyle Q kullan."
+   },
+   {
+    "adim": "3. Gravitum kökü",
+    "hedef": "Gravitum ile kuklayı yavaşlat, Q ile köklendir ve W ile Calibrum ya da Infernum'a geçerek vur."
+   },
+   {
+    "adim": "4. Crescendum taret",
+    "hedef": "Taret kurup yakın mesafede Crescendum ile saldırarak çakram birikimini gözle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta her savaştan önce hangi silah çiftinin geleceğini kontrol etmeyi alışkanlık yap."
+   }
+  ],
+  "hatalar": [
+   "Savaşta Severum ile saldırmak.",
+   "Dalış beklenen savaşta Severum'un iyileştiren R'si yerine hasar R'si kullanmak.",
+   "Gerideyken Gravitum ile agresif takasa girmek.",
+   "Savaşın ortasında cephanenin bitmesine hazırlıksız yakalanmak.",
+   "Hareket kabiliyeti olmadan ön hattın önüne geçmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aphelios (silah mekanikleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aphelios"
+   },
+   {
+    "ad": "The Book of Aphelios (MOBAFire, Vapora Dark)",
+    "url": "https://mobafire.com/league-of-legends/build/the-book-of-aphelios-629052"
+   },
+   {
+    "ad": "In-Depth Guide from an Aphelios OTP (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/in-depth-guide-from-an-aphelios-otp-patch-13-24-631340"
+   },
+   {
+    "ad": "Aphelios Guide by koog, Master (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/593621"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
