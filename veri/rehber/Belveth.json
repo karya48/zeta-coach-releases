@@ -83,5 +83,286 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Her yön için ayrı Q olduğundan saldırılar arasına farklı yönlere Q sıkıştırabilirsin. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Void Surge"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Bel'Veth, saldırı hızına sınır olmayan, öldürmelerle ve hedeflerle büyüyen bir ormancı-dövüşçüdür. Q ile dört yöne ayrı ayrı atılır, W ile çizgi boyunca havaya kaldırır, E ile yerinde dönerek hasar azaltır ve can çalar. Ejder, Herald, Baron ya da şampiyon öldürünce çıkan mercanı R ile yiyerek Gerçek Formu'na geçer: daha fazla can, menzil ve saldırı hızı kazanır. Doğru hedef kontrolüyle maçı tek başına taşır; sert kontrole karşı ise çok savunmasızdır.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'nun her yönünün ayrı bekleme süresine sahip olduğunu kullanarak orman temizlemek ve savaşmak, E'yi doğru anda açıp kapatmak ve mercanları kaçırmadan R ile almak ilk öğrenilecek şeylerdir.",
+   "tavan": "Usta bir Bel'Veth saldırı - Q - saldırı ritmiyle ormanı çok hızlı temizler, W ile isabet ettiği yönde Q'yu sıfırlar, hedeflerin mercanını güvenle yer, Gerçek Formu'nu yeni mercanlarla uzatır ve Baron'un güçlendirilmiş mercanıyla Boşluk Remora'larını kenar koridorlara salar.",
+   "guclu": [
+    "Saldırı hızına sınır yok; geç oyunda devasa sürekli hasar",
+    "Q'nun dört ayrı yönü ile yüksek hareketlilik",
+    "Gerçek Form ile hedef sonrası savaşlarda üstünlük",
+    "Güçlendirilmiş mercanla kenar koridor baskısı"
+   ],
+   "zayif": [
+    "Sert kontrol (sersemletme, bastırma) onu durdurur",
+    "Erken oyunda birçok ormancıdan zayıf",
+    "Q'lar araziden geçemez (Gerçek Form hariç)",
+    "Takım savaşında öldürme alamazsa Gerçek Form'a geçemez"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Erken oyun zayıf; verimli rota ve hızlı temizlemeye odaklan."
+   },
+   {
+    "evre": "İlk ana eşya",
+    "durum": "orta",
+    "not": "İlk ana eşyayla savaşabilirsin ama iki eşyaya kadar savaşları zorlamamak genelde daha iyidir."
+   },
+   {
+    "evre": "Seviye 6 ve hedefler",
+    "durum": "güçlü",
+    "not": "Ejder ya da Herald sonrası mercanla Gerçek Form; hedef sonrası savaşlarda çok güçlüsün."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Sınırsız saldırı hızı ve Baron mercanıyla maçı bitirebilirsin; kontrole yakalanmamak şart."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk tur",
+    "yap": [
+     "Bir tılsımdan (buff) başla ve Q'yu her saldırının hemen ardından kullanarak hızlı temizle: saldırı - Q - saldırı - saldırı - Q.",
+     "Q'yu duvara doğru kullanmak atılım animasyonunu iptal eder ve temizliği hızlandırır.",
+     "Kampları Q ile toplayıp aynı yerde temizle."
+    ]
+   },
+   {
+    "evre": "Baskınlar",
+    "yap": [
+     "Erken oyunda zorla baskın yerine çiftçilik ve hedef kontrolüne odaklan.",
+     "Koridorcunun kontrolü olan koridorlara baskın kur; senin kontrolün yalnızca W'dir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Hedeflerin (ejder, Herald, Boşluklar) mercanlarını almak için hedef etrafında savaş.",
+     "Mercanı aldığında Gerçek Form'da hemen bir savaş ya da kule baskısı ara."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q her yönde ayrı bekleme süresine sahiptir; temizlerken yönleri sırayla kullan.",
+   "E, yerinde durup kampları keserken hasar azaltır ve can çalar; sağlığını korumak için E'yi kamp başında aç.",
+   "Herald ve Baron güçlendirilmiş mercan bırakır: Gerçek Form uzar ve yakında ölen minyonlardan Boşluk Remora'ları çıkar; kenar koridoru ittirmek ve arka kapı için kullan.",
+   "Gerçek Form'dayken yeni mercan yersen form yenilenir; güçlendirilmiş formu böyle uzatabilirsin."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı - Q - saldırı",
+    "aciklama": "Q temel saldırı zamanlayıcısını sıfırlar; her Q'yu bir saldırının hemen ardından kullan."
+   },
+   {
+    "ad": "Yön yönetimi",
+    "aciklama": "Dört yönün ayrı bekleme süresi vardır; görünmez bir X-Y ekseni düşün: neredeyse aynı yöne iki kez atılabilirsin (çapraz olarak iki yönü birleştirerek)."
+   },
+   {
+    "ad": "W ile Q sıfırlama",
+    "aciklama": "W bir şampiyona isabet ederse vurulan rakiplerin yönündeki Q bekleme süreleri sıfırlanır; W - Q ile kovala."
+   },
+   {
+    "ad": "E'nin zamanı",
+    "aciklama": "E sırasında hareket edemezsin ama hasar azaltma ve can çalma kazanırsın; rakipler seni bitirmeye gelirken E'yi aç. Bir yetenek kullanmak E'yi bitirir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel kovalama",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Saldır, Q ile yaklaş, saldır, W ile havaya kaldır ve sıfırlanan yönde tekrar Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "W ile kanal kesme",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "W'nin havaya kaldırması Katarina R ya da Nunu R gibi kanalize edilen yetenekleri keser.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Hayatta kalma",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Takım savaşında hedef alındığında E ile hasar azalt ve can çal; tehlike geçince Q ile E'yi bitirip yer değiştir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Mercan yeme",
+    "tuslar": [
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Hedef ya da öldürme sonrası R ile mercana atıl: çevredeki rakipler yavaşlar ve patlama gerçek hasar verir; Gerçek Form'da savaşa devam et.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; her Q'yu bir saldırının hemen arkasından kullanmak en verimli ritimdir.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Duvara Q",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q'yu duvara doğru kullanmak atılım animasyonunu kısaltır ve orman temizliğini hızlandırır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q yönleri saldırı hızıyla hızlanır",
+    "aciklama": "Her yönün bekleme süresi ek saldırı hızıyla kısalır; geç oyunda Q'lar neredeyse sürekli kullanılabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Lavanta yükleri",
+    "aciklama": "Şampiyon ya da büyük canavar öldürmeleri (ve hasar verdikten 3 sn içinde ölen büyük minyonlar) kalıcı saldırı hızı yükleri verir: büyük birimler 1, şampiyonlar ve destansı canavarlar 2 yük.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Gerçek Form'da Q araziden geçer",
+    "aciklama": "Gerçek Form'dayken Q ile duvarların içinden atılabilirsin; kaçışta ve kovalamada büyük avantaj.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "80 yükte kalıcı form",
+    "aciklama": "80 Lavanta yüküne ulaşınca Gerçek Form ölene kadar sürer.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kontrol E'nin hasar azaltmasını bozmaz",
+    "aciklama": "Sert kontrol E'nin hasarını kesse bile hasar azaltma kısmı yine çalışır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sıçra E'yi keser",
+    "aciklama": "E sırasında Sıçra kullanmak E'yi bitirir; kaçman gerekiyorsa bunu bil.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sert kontrole dikkat",
+    "aciklama": "Hasarının çoğu Q, pasif ve temel saldırılardan gelir; sert kontrol yediğin an hasarın durur. Rakip kontrol büyüleri harcanmadan derine dalma.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Rammus",
+     "plan": "Alayı ve dikenli zırhı saldırı hızını cezalandırır; onunla düello yapma, hedefleri onun olmadığı tarafta al."
+    },
+    {
+     "sampiyon": "Jarvan IV",
+     "plan": "E-Q havaya kaldırması ve R'si seni hapseder; Q'larını R'sinin içinde değil dışında harca."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si atılımlarını durdurur ve duvara itmesi seni sersemletir; duvar kenarında savaşma."
+    },
+    {
+     "sampiyon": "Warwick",
+     "plan": "R'si bastırır ve can çalmasıyla erken düelloları kazanır; erken çatışmalardan kaçın."
+    },
+    {
+     "sampiyon": "Volibear",
+     "plan": "Erken oyunda güçlü ve sersemletir; ilk eşyalara kadar onunla savaşma."
+    }
+   ],
+   "kolay": []
+  },
+  "takim_savasi": [
+   "Rakibin sert kontrol büyüleri harcanmadan girme; kanattan ya da ön hattın arkasından gir.",
+   "Öldürme alıp mercan yemek Gerçek Form'u başlatır; savaşın ortasında ilk öldürmeyi hedefle.",
+   "E'yi hedef alındığın anda aç, sonra Q ile çık.",
+   "Baron mercanından sonra takımınla birlikte kuşat; Remora'lar kenar koridorlarda baskı kurar."
+  ],
+  "makro": [
+   "Erken oyunda verimli rota ve hızlı temizleme; iki eşyaya kadar savaşları zorlama.",
+   "Her hedef (ejder, Herald, Baron) bir mercan demektir; hedef savaşlarına hazırlıklı gel.",
+   "Baron'u almak, uzatılmış güçlendirilmiş Gerçek Form ile maçı belirleyebilir; ama yazı-tura bir Baron'u zorlama."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - Q ritmi",
+    "hedef": "Antrenman Modu'nda saldırı - Q - saldırı - saldırı - Q ritmini kamplarda tekrarla."
+   },
+   {
+    "adim": "2. Yön yönetimi",
+    "hedef": "Dört yönü sırayla kullanıp aynı yöne çapraz iki atılım yapmayı dene."
+   },
+   {
+    "adim": "3. W - Q",
+    "hedef": "W ile kuklaya isabet ettirip sıfırlanan yöne Q kullan."
+   },
+   {
+    "adim": "4. E zamanlaması",
+    "hedef": "E'yi aç ve bir yetenekle iptal et; ne kadar sürede açıp kapatabildiğini gör."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta hedef mercanlarını kaçırmamaya ve rakip kontrolü harcanmadan derine dalmamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda zorla savaşlara girmek.",
+   "Rakibin sert kontrolü hazırken derine dalmak.",
+   "Hedeflerin mercanlarını kaçırmak.",
+   "Q'ları saldırı arasında kullanmayıp hasar kaybetmek.",
+   "E sırasında gereksiz yere Sıçra kullanıp hasar azaltmayı kaybetmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Bel'Veth (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Bel%27Veth"
+   },
+   {
+    "ad": "Bel'Veth: Greetings from the Void (MOBAFire, 25.13)",
+    "url": "https://www.mobafire.com/league-of-legends/build/belveth-greetings-from-the-void-25-13-647487"
+   },
+   {
+    "ad": "Bel'Veth Ultimate Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-1-belveth-ultimate-guide-jungle-mid-top-614464"
+   },
+   {
+    "ad": "Skill Capped: Bel'Veth jungle",
+    "url": "https://www.skill-capped.com/lol/guides/builds/belveth"
+   },
+   {
+    "ad": "Mobalytics: Bel'Veth rehberi",
+    "url": "https://mobalytics.gg/lol/champions/belveth/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
