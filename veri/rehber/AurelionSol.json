@@ -65,5 +65,301 @@
   "Orta oyun: ilk büyük toz eşikleri.",
   "Geç oyun: güçlenmiş yeteneklerle takım savaşı hakimiyeti.",
   "R'nin büyük versiyona dönüştüğü an."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aurelion Sol, maç ilerledikçe sınırsız güçlenen bir ölçeklenme büyücüsüdür. Yetenekleri rakiplere vurdukça kalıcı Yıldız Tozu biriktirir; her toz Q'nun hasarını, W'nin uçuş menzilini, E'nin (kara delik) yarıçapını ve infaz eşiğini, R'nin etki alanını büyütür. Erken oyunda kırılgan ve yavaştır; geç oyunda ise kara deliği ve büyüyen göktaşlarıyla rakip takımı bölgeden siler.",
+   "zorluk": "Orta",
+   "ogrenme": "Q'yu kısa kısa kullanarak son vuruş yapmak, toz biriktirmek için yetenekleri rakibe isabet ettirmek ve W ile uçarken Q kullanmayı öğrenmek temel adımlardır.",
+   "tavan": "Usta bir Aurelion Sol erken oyunda güvenle toz biriktirir, dalgayı ittirip dolaşır, W uçuşu sırasında bekleme süresi olmadan Q ile hedefi takip eder, öldürmelerle W'yi sıfırlayıp yeni hedefe uçar ve geç oyunda dev kara delik ile infaz eder.",
+   "guclu": [
+    "Sınırsız ölçeklenme (Yıldız Tozu)",
+    "E ile alan kontrolü ve infaz",
+    "W uçuşunda bekleme süresiz Q ile kovalama",
+    "Güçlendirilmiş R ile hedef savaşlarında büyük alan etkisi"
+   ],
+   "zayif": [
+    "Erken oyunda büyük vuruş kutusu ve kısa menzil: kırılgan",
+    "Suikastçılara (Zed, Yone, Naafiri) karşı çok zayıf",
+    "E bekleme süresindeyken hareketsiz",
+    "Uçarken çok uzağa giderse yakalanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Q'yu kısa kısa kullanarak son vuruş yap, geride dur; ormancın yoksa suikastçılarla takasa girme. Seviye 5'e kadar en az iki dalga ittir."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "Q + R ile ormanda çatışmalar için havaya kaldırma; dalgayı ittirip alt ya da üst koridora dolaş."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Toz birikir, yetenekler büyür; hedef darboğazlarında E ve Q ile bölge kur."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Dev E ve güçlendirilmiş R ile takım savaşlarını alan kontrolüyle kazanırsın."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-5",
+    "yap": [
+     "Q'yu kısa dokunuşlarla kullanarak minyon son vuruşlarını al, ileri gitme.",
+     "Suikastçılara karşı ormancın yanında değilse takas yapma.",
+     "Seviye 5'e kadar en az iki dalga ittir ve erkenden dolaşmaya hazırlan."
+    ]
+   },
+   {
+    "evre": "Seviye 6",
+    "yap": [
+     "Q + R ile havaya kaldırarak ormanda çatışmalara katıl.",
+     "Dalgayı ittir, sonra alt ya da üst koridora dolaş."
+    ]
+   },
+   {
+    "evre": "Seviye 7 sonrası",
+    "yap": [
+     "Q ile dalgaları temizle, sayı avantajı yaratmak için dolaş.",
+     "Hedef darboğazlarında savaş: nehre E bırak, Q ile devam et, rakipler toplanınca R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Suikastçılara karşı dalgayı sürekli ittirme; kulene yakın tut.",
+   "Uzaktan dürten büyücülere (Xerath, Vel'Koz, Lux) karşı dürtme takasına girme: dalgayı hızla ittir ve dolaş.",
+   "E'nin içinde ölen minyon ve canavarlar da toz verir; dalgaları E ile temizleyerek ek toz biriktir.",
+   "Kule kuşatmasında uzaktan bekle; güçlendirilmiş R'yi kule altında ya da üs girişinde kullanarak oyunu bitir."
+  ],
+  "takas": [
+   {
+    "ad": "Q'nun patlaması",
+    "aciklama": "Q aynı hedefe her tam saniye boyunca isabet ettikçe ek patlama hasarı verir ve toz kazandırır; Q'yu bir rakibe kesintisiz tutmak en değerli takastır."
+   },
+   {
+    "ad": "E ile tut, Q ile yak",
+    "aciklama": "Önce E (kara delik) ile rakibi içe çek ve yavaşlat, sonra Q ile yak."
+   },
+   {
+    "ad": "Uçarken Q",
+    "aciklama": "W ile uçarken Q'nun bekleme süresi ve kanal sınırı yoktur ve düz hasarı artar; ama Q kanalize ederken uçuşun yavaşlar."
+   },
+   {
+    "ad": "Yone'ye dikkat",
+    "aciklama": "E'si bekleme süresinde değilse Yone'ye karşı Q'yu tam kanalize etme."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "E - R",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "Kara deliği bırak ve hemen güçlendirilmiş R ile vur.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - R - Q",
+    "tuslar": [
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "E ile çek, R ile kaldır ya da sersemlet, Q ile bitir.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uçarak giriş",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "W ile uç, E ve R'yi bırak, Q ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uçuşta Q",
+    "tuslar": [
+     "W",
+     "Q",
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "W ile uç ve uçarken Q ile hedefi takip et; sonra E, R ve tekrar Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra ile yer değiştir",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "F",
+     "Q"
+    ],
+    "aciklama": "E ve R ile başla, W ile uç, Sıçra ile konumunu düzelt ve Q ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Öldürme W'yi sıfırlar",
+    "aciklama": "Hasar verdiğin bir şampiyon 3 saniye içinde ölürse W'nin kalan bekleme süresi toplam sürenin yüzde 90'ı kadar azalır; takım savaşında öldürmeden sonra bir sonraki hedefe uç.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "İnfaz eşiği tozla büyür",
+    "aciklama": "E'nin merkezindeki rakipler belirli bir can yüzdesinin altında infaz edilir; bu eşik toz biriktikçe büyür (destansı canavarlar hariç).",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E'nin toz ödülü",
+    "aciklama": "E bittiğinde içinde kalan her şampiyon için saniyede 1 toz, içinde ölen şampiyon ya da destansı canavar için 2, büyük minyon ve canavarlar için de toz verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R'nin güçlenmesi",
+    "aciklama": "R her isabet eden şampiyon için toz verir; yeterli toz biriktiğinde bir sonraki R güçlenir: daha geç iner ama daha çok hasar verir, havaya kaldırır ve yavaşlatan bir şok dalgası yayar.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sıçra uçuşu ve Q'yu keser",
+    "aciklama": "Sıçra, W'nin uçuşunu ve Q'nun kanalını keser; Sıçra'yı Q'yu yeniden başlatmaya hazır olduğun anda kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E hareketsiz bırakır",
+    "aciklama": "E bekleme süresindeyken hareketsiz bir hedefsin; E'yi gereksiz yere harcama, ormancı baskınına karşı elinde tut.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Uçuşla aşırıya kaçma",
+    "aciklama": "W ile rakip tarafına çok derin uçmak seni öldürebilir; uçuşun sonunda nerede ineceğini önceden düşün.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Yone",
+     "plan": "En zor eşleşmelerden. Zhonya'nın Kum Saati ya da Arayıcının Kolluğu erken al, kuleye yakın dur ve R'yi kendini korumak için sakla."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Zhonya ile R'sini boşa çıkar; dalgayı kulene yakın tut."
+    },
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Köpekleri ve atlayışıyla seni yakalar; kuleye yakın dur, ormancı gelene kadar oyala."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Pasifi atılımları cezalandırır; W ile uçmayı onun korkusu hazırken yapma, Q'nun en uç menzilinden son vuruş yap."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Uzaktan dürter ve uyku balonu seni yakalar; Banshee'nin Peçesi işe yarar."
+    },
+    {
+     "sampiyon": "Akshan",
+     "plan": "Kısa takaslarda seni yener; Q menzilinin ucunda kal."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Dürtme takasına girme: Doran Kalkanı ve İkinci Rüzgar ile başla, dalgayı ittir ve dolaş."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yasuo",
+     "plan": "İstatistiklere göre rahat; rüzgar duvarı Q'nu durdurmaz, E ile yakaladığında Q ile yak."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "E (kara delik) ve Q ile girişini cezalandır; E ile kaçarken yakalanmasına dikkat et."
+    },
+    {
+     "sampiyon": "Ahri",
+     "plan": "Ölçeklenmede üstünsün; erken oyunda Cazibe'sinden minyonlarla korun."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Taşıyıcıları E ve yavaşlatma eşyalarıyla bölgeden uzak tut, Q ile yak.",
+   "R'yi ya nişancını korumak için ya da takımın takip edecekse giriş için kullan.",
+   "Hedef darboğazlarında E'yi rakibin geçeceği yere önceden bırak.",
+   "Öldürmeden sonra W'nin sıfırlanmasını kullanarak yeni hedefe uç ama derine gitme."
+  ],
+  "makro": [
+   "Erken oyunda toz biriktirmeye ve güvenli kalmaya odaklan; maç uzadıkça senin lehine.",
+   "Dalgayı ittirip sayı avantajı yaratmak için dolaş.",
+   "Geç oyunda uzaktan kuşat; güçlendirilmiş R ile kule altında ya da üs girişinde oyunu bitir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q son vuruşu",
+    "hedef": "Antrenman Modu'nda Q'yu kısa dokunuşlarla minyonlara kullanmayı dene."
+   },
+   {
+    "adim": "2. Uçuşta Q",
+    "hedef": "W ile uç ve uçarken Q ile kuklayı takip et; Q kanalize ederken uçuşun yavaşladığını gör."
+   },
+   {
+    "adim": "3. E - R",
+    "hedef": "Kara deliği bırakıp hemen R ile içindekilere vur."
+   },
+   {
+    "adim": "4. Toz takibi",
+    "hedef": "Toz sayacını izleyerek hangi yeteneğin ne kadar toz kazandırdığını gözle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta suikastçılara karşı E'yi kaçış için saklamaya ve seviye 5'e kadar iki dalga ittirmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi bekleme süresinde bırakıp baskına açık kalmak.",
+   "Suikastçılarla düelloya girmek.",
+   "Suikastçılara karşı dalgayı sürekli ittirmek.",
+   "Uzak menzilli büyücülerle dürtme takasına girmek.",
+   "W ile rakip tarafına çok derin uçmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aurelion Sol (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aurelion_Sol"
+   },
+   {
+    "ad": "Aurelion Sol Guide (MOBAFire, 25.17)",
+    "url": "https://www.mobafire.com/league-of-legends/build/patch-25-17-aurelion-sol-guide-649295"
+   },
+   {
+    "ad": "Mobalytics: Aurelion Sol kombolar",
+    "url": "https://mobalytics.gg/lol/champions/aurelionsol/combos"
+   },
+   {
+    "ad": "Aurelion Sol eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/aurelionsol/build/mid"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
