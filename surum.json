@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "84b856a1c9b465889a7e38e1928c0f59779a20286ff79528fc0f4a5fb7abf601",
-  "notes": "Otomatik ban ve seçim artık anında değil, insan gibi rastgele 5-13 saniye sonra (planlamadaki niyet 4-10 saniye sonra) yapılır; süre azalırsa beklemez."
+  "sha256": "e3ca851ad7ce8087d225c8f0caca6a8a33b7be66058defdd802a8cb6d2be57e8",
+  "notes": "Denetim düzeltmeleri: oyun içi bildirimlerde item ikonu artık görünüyor; Master+ ve Esnek rank yazımı düzeltildi; Oyun içi sayfası daha az yeniden çiziliyor."
 }
