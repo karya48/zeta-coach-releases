@@ -73,5 +73,305 @@
   "Seviye 2-3: Q sersemletmesiyle koridor girişleri.",
   "Seviye 6: R ile savaş kontrolü.",
   "Çan sayısı arttıkça meep'lerin güçlenmesi."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Bard, haritada dolaşarak oyunu etkileyen, öğrenme eğrisi çok dik bir destek oyuncusudur. Haritada çıkan çanları toplayarak güçlenir; Q ile duvara ya da ikinci bir rakibe çarptırıp sersemletir, W ile iyileştirme tapınakları kurar, E ile duvarlardan geçen bir geçit açar ve R ile bir alandaki her şeyi (dost, düşman, kule, destansı canavar) 2,5 saniye dondurur. Doğru kullanıldığında savaşları açar, takım arkadaşlarını kurtarır ve hedefleri durdurur; yanlış kullanıldığında kendi takımını savaştan çıkarır.",
+   "zorluk": "Çok zor",
+   "ogrenme": "Q'nun menzilini ve hızını, R'nin zamanlamasını ve ne zaman dolaşıp ne zaman koridorda kalacağını öğrenmek uzun sürer. Antrenman Modu'nda Q menzilini ezberlemek ilk iştir.",
+   "tavan": "Usta bir Bard dalga durumuna göre doğru anda dolaşır, Q'yu meep yavaşlatmasıyla garantiler, geçidin çıkışında rakibi duvara sersemletir, R ile takım arkadaşına bedava bir Zhonya verir, rakip ormancıyı R ile hedeften koparır ve kendi kulesini Herald'a karşı R ile korur.",
+   "guclu": [
+    "Harita genelinde dolaşma ve baskı",
+    "R ile benzersiz savaş açma, kurtarma ve hedef durdurma",
+    "Q ile çift sersemletme",
+    "E geçidiyle kaçış ve sürpriz girişler"
+   ],
+   "zayif": [
+    "Yanlış R takım savaşını kaybettirir",
+    "Dolaşmalar nişancıyı yalnız bırakır",
+    "Uzun takaslarda zayıf",
+    "Kalkan ve hızlandırma veren destekler (Karma, Lulu, Morgana) oyununu boşa çıkarır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "orta",
+    "not": "Koridordan önce 3 çan toplarsan seviye 2'ye erken ulaşıp taciz edebilirsin."
+   },
+   {
+    "evre": "5 çan",
+    "durum": "güçlü",
+    "not": "Meepler isabet edince yavaşlatır: önce meepli saldırı, sonra Q ile sersemletme kolaylaşır."
+   },
+   {
+    "evre": "İlk botlar ve seviye 6",
+    "durum": "güçlü",
+    "not": "Botlarla dolaşma gücü artar; R ile savaş açma ve kurtarma gelir."
+   },
+   {
+    "evre": "15 ve 35 çan",
+    "durum": "çok güçlü",
+    "not": "Meepler alan hasarı verir ve koni genişler; geç oyunda Bard'ın hasarı ve etkisi çanlarla birlikte büyür."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Koridora gelmeden yol üstündeki çanları topla.",
+     "Kısa ve patlamalı takaslar yap; uzun takaslar sana daha çok zarar verir.",
+     "En uzak ve tartışmasız çalılığı kontrol et; rakip çalılığa göz koyarsa geri çekil."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Yalnızca hazır bir meep ve iki Dünya Atlası yüküyle yaklaş; meepli saldırının yavaşlatmasıyla Q'yu isabet ettir.",
+     "Kötü bir takastan sonra tapınaklarla (W) toparlan.",
+     "Leona E, Blitzcrank kancası, Alistar/Rell kombosu gibi karşı girişlere dikkat et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 ve dolaşma",
+    "yap": [
+     "Dalga sana doğru itiliyorsa ya da kendi tarafında donmuşsa dolaş; rakip tarafta donmuş dalgadan dolaşma.",
+     "Nişancın bire iki dayanamayacaksa (ör. Vayne, Caitlyn-Karma'ya karşı) koridorda kal.",
+     "Üst koridora dolaşmak pahalıdır; en iyisi Herald sonrası ormancınla üç kişilik bir baskın."
+    ]
+   }
+  ],
+  "dalga": [
+   "Üsten her çıkışında nehirden yürüyerek alt nehre görüş kur; nehirdeki görüş hem koridorları hem ormancının rotalarını korur.",
+   "Çanları başka bir yere giderken topla (orta dolaşma, Herald); sadece çan için baskıyı bırakma.",
+   "Çan toplamadan önce koridorda manayı harca; çan manayı yeniler.",
+   "Nişancın kazanma koşuluysa alt koridorda kal ve büyücü destek gibi oyna."
+  ],
+  "takas": [
+   {
+    "ad": "Meep - Q",
+    "aciklama": "Meepli bir saldırıyla rakibi yavaşlat, ardından Q at: yavaşlamış hedefe Q çok daha kolay isabet eder."
+   },
+   {
+    "ad": "Q ile çift sersemletme",
+    "aciklama": "Q ilk hedefi yavaşlatır; ardından araziye ya da ikinci bir rakibe çarparsa ikisini de sersemletir. Q ilk hedeften sonra sabit bir mesafe devam eder: kenardan isabet edersen arkadaki ikinci hedefe ulaşabilir. Bir sersemletme üç yavaşlatmadan değerlidir."
+   },
+   {
+    "ad": "Geçit - Q",
+    "aciklama": "Rakip geçidin çıkışından çıkarken onu duvara karşı Q ile sersemlet."
+   },
+   {
+    "ad": "Kısa takas",
+    "aciklama": "Bard uzun takaslarda kaybeder; kısa ve patlamalı takas yap, sonra geri çekil."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Meepli saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Meepli saldırıyla yavaşlat, ardından Q ile duvara ya da ikinci hedefe sersemlet.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Geçit çıkışı sersemletmesi",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Geçidi aç, rakip geçidin çıkışından geçerken onu duvara karşı Q ile sersemlet.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Q",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "R ile rakipleri dondur ve donma bitmeden onların çıkacağı yere Q'yu hazırla; takımının takip hasarı hazırsa savaş açılır.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takım arkadaşına bedava Zhonya",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "Ölmek üzere olan takım arkadaşının üzerine R at: 2,5 saniye hasar almaz; bu sürede takımın gelir.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "R ile kuleyi Herald'dan koru",
+    "aciklama": "14. dakikadan önce Herald kulene çarpacakken kendi kuleni R ile dondurursan Herald'ın kuleye verdiği hasarı engellersin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R hedefleri ve kuleleri durdurur",
+    "aciklama": "R kontrol bağışıklığı olan destansı canavarları ve kuleleri de dondurur. Rakip Baron'u ya da ejderi bitirmek üzereyken canavarı dondurmak ya da kendi kuleni korumak için kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Rakip ormancıyı Çarp'tan kopar",
+    "aciklama": "Hedef savaşından önce rakip ormancıyı Q ile sersemletmek ya da R ile dondurmak, onun Çarp'ını savaştan çıkarır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile dönüşü (Recall) durdur",
+    "aciklama": "Kenar koridorda baskı kuran takım arkadaşın varken rakibin kule/inhibitör savunmasına dönüşünü R ile durdurabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Geçit herkese açık",
+    "aciklama": "Rakip şampiyonlar da E geçidini kullanabilir, ama müttefikler içinde daha hızlı hareket eder. Kaçarken en uzun geçidi seç; kuleye yakın girintilerden kaçış en güvenli yoldur.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Üsten geçitle çık",
+    "aciklama": "Üs (fountain) çıkışında E kullanarak haritaya daha hızlı dönebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tapınak düşmanla yok olur",
+    "aciklama": "W tapınakları üzerine basan rakiple yok olur; en fazla 3 tapınak tutabilirsin, iyileştirme zamanla büyür.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Çan yolları",
+    "aciklama": "Her çan maksimum mananın yüzde 12'sini, deneyim ve birikerek artan savaş dışı hız verir. 5, 15 ve 35 çanda meepler güçlenir.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Karma",
+     "plan": "Mantra Q'su seni koridorda ezer ve E'si yeteneklerini boşa çıkarır; yasaklanmaya değer. Sabırlı ol, onun E'si yokken gir."
+    },
+    {
+     "sampiyon": "Lulu",
+     "plan": "Hızlandırma ve dönüştürmesi R ve Q girişlerini durdurur. W'si (dönüştürme) bekleme süresindeyken gir."
+    },
+    {
+     "sampiyon": "Morgana",
+     "plan": "Kara kalkanı Q, sersemletme ve R'yi engeller. Kalkanı harcanmadan önemli yeteneklerini kullanma."
+    },
+    {
+     "sampiyon": "Thresh",
+     "plan": "Feneri R'lerini ve dalışları kurtarır; feneri bekleme süresindeyken savaş ara."
+    },
+    {
+     "sampiyon": "Zilean",
+     "plan": "Hızlandırmaları ve R'si seçmelerini boşa çıkarır; R'si bekleme süresindeyken oyna."
+    },
+    {
+     "sampiyon": "Blitzcrank",
+     "plan": "Kancalarından minyon arkasında durarak kaç."
+    },
+    {
+     "sampiyon": "Janna",
+     "plan": "Beceriye dayalı eşleşme; hatalarını cezalandır."
+    },
+    {
+     "sampiyon": "Maokai",
+     "plan": "Çalılık kontrolünü kaybedersin ve R'si karşı girişler yapar; dikkatli konumlan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Lux",
+     "plan": "Hareketsiz büyücüler: yeteneklerinden kaç ve kazan."
+    },
+    {
+     "sampiyon": "Brand",
+     "plan": "Yeteneklerinden kaçarak takas kazan."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Yeteneklerinden kaç; hareketsizliğini Q ile cezalandır."
+    },
+    {
+     "sampiyon": "Vel'Koz",
+     "plan": "Hareketsizdir; Q ile duvara sersemletmesi kolay."
+    },
+    {
+     "sampiyon": "Taric",
+     "plan": "Sersemletmesinden dik açıyla yürüyerek kaç."
+    },
+    {
+     "sampiyon": "Senna",
+     "plan": "Hareketsizdir; Q ile duvara karşı yakalanması kolay."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi takımın takip hasarı ya da kontrolü hazırken giriş için kullan; takımın hazır değilse R, rakibi kurtarır.",
+   "Zac gibi arka hatta atlayan rakipleri R ile kesip takımına zaman kazandır.",
+   "Takım arkadaşlarınla iç içe durup rakip girişlerine toplu yakalanma.",
+   "Q'yu yavaşlatma yerine sersemletmeye çevirecek açılar ara: duvar kenarları ve iki rakibin hizası."
+  ],
+  "makro": [
+   "Dalga senin lehine itiliyorken ya da kendi tarafında donmuşken dolaş; rakip tarafta donmuş dalgadan dolaşmadan önce dalgayı kuleye it ya da ormancını çağır.",
+   "Orta koridora dolaşma en verimli dolaşmadır; üst koridor ancak ormancınla birlikte değerlidir.",
+   "Derin göz koyarken kaçış için E'yi hazır tut."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q menzili",
+    "hedef": "Antrenman Modu'nda Q'nun menzilini ve hızını ezberle; duvar kenarındaki kuklalara sersemletme dene."
+   },
+   {
+    "adim": "2. Meep - Q",
+    "hedef": "Meepli saldırıyla yavaşlatıp hemen Q at."
+   },
+   {
+    "adim": "3. Geçit çıkışı",
+    "hedef": "Geçidi aç ve çıkışında duvara karşı Q ile sersemletmeyi dene."
+   },
+   {
+    "adim": "4. R zamanlaması",
+    "hedef": "R'nin uçuş süresini ve alanını farklı mesafelerde dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yalnızca dalga lehine itiliyorken dolaşmaya ve R'yi takımın hazırken kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Sadece çan toplamak için dolaşmak.",
+   "Rakip tarafta donmuş dalgadan dolaşmak.",
+   "Üsten nehri kullanmadan doğrudan alta yürümek.",
+   "Büyücü desteklerin her yeteneğini yemek.",
+   "Rakip girişlerine takım arkadaşlarıyla birlikte toplanmak.",
+   "Iskalanan Q ve R'lerden sonra moral bozmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Bard (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Bard"
+   },
+   {
+    "ad": "Beefy's Challenger Bard Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-s1-2-na-beefys-challenger-bard-guide-607952"
+   },
+   {
+    "ad": "Mobalytics: Bard rehberi",
+    "url": "https://mobalytics.gg/lol/champions/bard/guide"
+   },
+   {
+    "ad": "Bard LoL Guide (Strafe)",
+    "url": "https://www.strafe.com/articles/read/bard-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
