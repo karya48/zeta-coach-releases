@@ -1,6 +1,6 @@
 {
-  "version": "1.8.3",
+  "version": "1.9.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "8f8951246004c8da6cc6a30980bc40133fa55a3a81026c7ef27e45447cd8f7fc",
-  "notes": "Güncelleme kaynağı herkes için otomatik olarak yeni yayın deposuna ayarlandı; ayarlardan değiştirmeye gerek yok."
+  "sha256": "64890f5d84ec27df929319c080a79f90124020d2f0553c9896bef7c67ccc6ec9",
+  "notes": "Yeni 'Koçum' sayfası: şampiyon havuzu, sana uyan rün/item, kişisel ban, yama radarı, kayıp kalıpların ve rozetler. Maç sonunda en pahalı 3 ölümün mini haritada yeniden canlandırılır. Sırada bilgi testi, Antrenman Modu ısınması, sesli ölüm ipucu, mola kilidi ve kompakt mod."
 }
