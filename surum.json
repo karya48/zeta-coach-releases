@@ -1,6 +1,6 @@
 {
-  "version": "1.9.9",
+  "version": "2.0.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "99f3855867e6fcf7121bd524e0790b0e67a503089202a64e1da85a02f107884b",
-  "notes": "Geliştirici paneli: sahibi kendi parolasını belirleyebilir (parolanın yalnızca özeti kullanılır)."
+  "sha256": "85e1648647d82434d41453793c68e1acd15c5b9674c77b02e9337d0bc2d9b7d6",
+  "notes": "Küçük düzeltmeler ve güvenlik iyileştirmeleri."
 }
