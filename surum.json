@@ -1,6 +1,6 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6d9df241e1cc4ff6e422856024381e66f27f94efdb5aeb3d8d656fe33374fc71",
-  "notes": "Sesli öneriler açılınca Türkçe ses yüklü mü bakılır; yoksa izin istenir ve izin verilirse Windows'un resmi Türkçe ses paketi kurulur. 'Sesi dene' düğmesi. Ses artık Windows'un yeni konuşma motoruyla (daha doğal Türkçe) okunur."
+  "sha256": "c142bad812a489ccc7a41b7fe13cf9c068791e686406a6f3f51743fcd258cbde",
+  "notes": "Genel denetim düzeltmeleri: Ctrl+Shift+R rakip döngüsü, ölüm kartı + bildirim tekrarı, Türkçe karakter kesilmesi, bilgi testinde eksik adlar, İngilizce arayüz çevirileri."
 }
