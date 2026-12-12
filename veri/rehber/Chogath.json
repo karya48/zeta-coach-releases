@@ -79,5 +79,263 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Vorpal Spikes"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Cho'Gath, her yediği hedefle büyüyen ve kalıcı can kazanan bir tank-büyücüdür. Q ile uzaktan havaya kaldırır, W ile susturur, E ile saldırılarını minyonların arasından geçen dikenlere çevirir ve R (Ziyafet) ile gerçek hasarla rakibi infaz eder. Pasifi her öldürmede can ve mana verdiği için koridorda çok dayanıklıdır. Oyun uzadıkça Ziyafet yükleriyle büyür ve geç oyunda devasa bir ön hat olur.",
+   "zorluk": "Kolay-Orta",
+   "ogrenme": "Q'yu rakibin yürüyeceği yere tahminle atmak, son vuruşları pasif için kendin almak ve R'yi infaz göstergesi göründüğünde kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Cho'Gath Q'yu rakip son vuruş yaparken atar, W ile rakibin atılımını ya da kaçışını keser, W - Sıçra ile yakınındaki taşıyıcıyı susturur, R'yi Ejderha ve Baron'u çalmak ya da rakibi infaz etmek için saklar ve Ziyafet yüklerini canavarlardan güvenle toplar.",
+   "guclu": [
+    "Pasif ile koridorda çok yüksek dayanıklılık",
+    "R ile gerçek hasarlı infaz ve hedef çalma",
+    "Uzun menzilli Q ile kontrol ve dürtme",
+    "Ziyafet yükleriyle geç oyunda büyük ön hat"
+   ],
+   "zayif": [
+    "Kaçış yeteneği yok; atılımlı ve hareketli rakiplere karşı yavaş",
+    "Güçlü erken oyunlu rakiplere karşı koridorda zayıf",
+    "Q'nun gecikmesi hareketli rakiplere isabeti zorlaştırır",
+    "R'yi minyona harcamak uzun süre gerçek hasardan mahrum bırakır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf-orta",
+    "not": "Güvenli oyna; dalgayı kendi tarafına yakın tut ve son vuruşlarla pasif ile canını koru."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile infaz tehdidi başlar."
+   },
+   {
+    "evre": "Seviye 11",
+    "durum": "güçlü",
+    "not": "R'ye ikinci puan: daha yüksek candan infaz eder, öldürme baskısı belirgin artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Ziyafet yükleriyle büyük can ve menzil; takım savaşında güçlü ön hat."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Son vuruşları kendin al; pasif her öldürmede can ve mana verir.",
+     "Q'yu rakip son vuruş yapmaya geldiği anda at.",
+     "Rakip saldırgan oynarsa W ile sustur ve geri çekil."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile dikenleri minyonların arasından rakibe ulaştırarak dürt.",
+     "Q ve W'yi birlikte kullanma: biri bekleme süresindeyken rakip saldırabilir; birini savunma için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakibin canı R hasarının altına düşünce (yalnızca senin gördüğün infaz göstergesi) R ile bitir.",
+     "R'yi minyona harcama; rakip tehdidi yokken yalnızca güvenli yük topla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken oyunda dalgayı kendi tarafına yakın tut; ormancı baskınına açık olma.",
+   "E ile dalgayı hızla temizleyebilirsin; dikenler minyon sırasının içinden geçer.",
+   "Minyon ve küçük canavarlar en fazla 6 Ziyafet yükü verir; kalan yükleri şampiyonlardan ve büyük canavarlardan al.",
+   "Takım toplanmıyorsa kenar koridoru ittirip çiftçilik yap."
+  ],
+  "takas": [
+   {
+    "ad": "Q son vuruşta",
+    "aciklama": "Rakip son vuruş yapmak için öne çıktığında Q at; 0,627 saniyelik gecikmeyi rakibin yürüyeceği yere tahminle kapat."
+   },
+   {
+    "ad": "E dikenleri",
+    "aciklama": "E'den sonraki 3 saldırı 50 ek menzil kazanır ve minyonların arasından geçen, yavaşlatan dikenler fırlatır; dürtme ve takasın ana aracıdır. E saldırı zamanlayıcısını sıfırlar."
+   },
+   {
+    "ad": "W savunma",
+    "aciklama": "W rakibin girişini ya da kaçışını keser; rakip saldırgan oynadığında savunma için sakla."
+   },
+   {
+    "ad": "Q - W ayrı kullanma",
+    "aciklama": "Q ve W'yi aynı anda harcarsan rakip bekleme sürelerinde seni cezalandırır; birini her zaman elde tut."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q ile havaya kaldır, E menziline yürü, saldır, W ile sustur, saldır ve R ile infaz et.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "W - Sıçra",
+    "tuslar": [
+     "W",
+     "F",
+     "Q",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "W'yi başlatıp hemen Sıçra kullan; ardından hızla Q, E saldırısı ve R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - W - Sıçra - R",
+    "tuslar": [
+     "Q",
+     "W",
+     "F",
+     "R"
+    ],
+    "aciklama": "Q isabet edeceğini kesinleşince W ve Sıçra'yı peş peşe kullan, sonra R ile düşük canlı hedefi bitir.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E saldırı sıfırlar",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E saldırı zamanlayıcısını sıfırlar; E'yi bir saldırının hemen ardından basarak takasta ek saldırı kazan.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q ölünce de iner",
+    "aciklama": "Q'nun gecikmesi sırasında ölsen bile Q iner; ölmek üzereyken Q'yu takımın için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q yavaşlatması kalır",
+    "aciklama": "Rakip havaya kaldırmayı temizlese bile Q'nun yavaşlatması devam eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R iptal edilirse bedava",
+    "aciklama": "R kullanılırken hedef hedeflenemez olur, ölür ya da görüşten çıkarsa R bekleme süresi ve mana kaybetmeden iptal olur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hedef çalma",
+    "aciklama": "R şampiyon olmayan hedeflere 1200 gerçek hasar verir; Ejderha ve Baron'u çalmak ya da güvenceye almak için mükemmeldir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "İnfaz göstergesi",
+    "aciklama": "Rakip şampiyonun canı R hasarının altına düştüğünde yalnızca sana görünen bir gösterge belirir; R'yi o an kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W susturur",
+    "aciklama": "W şampiyonları 1,6 ila 2 saniye susturur; büyü kalkanı W'yi engeller. Bir yetenek bekleyen rakibe karşı W'yi önce kullan.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Güçlü erken oyunlular",
+     "plan": "Darius, Renekton gibi rakiplere karşı güvenli oyna ve ölçeklenmeye odaklan."
+    },
+    {
+     "sampiyon": "Hareketli dövüşçüler",
+     "plan": "Atılımlı rakipler Q'dan kaçar; W ile atılımlarını kes."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Malphite",
+     "plan": "Q'su ile seni dürterse W ile cezalandır; pasifinle canını yenile. Bu eşleşmede istatistikler genellikle Cho'Gath lehinedir."
+    },
+    {
+     "sampiyon": "Yavaş tanklar",
+     "plan": "E dikenleri ve pasifinle uzun koridorda üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Q ile savaşı başlat ya da bir rakibi yakala.",
+   "W ile rakip taşıyıcıyı ya da dalıcıyı sustur.",
+   "R'yi infaz için sakla; ön hattaki tanka harcama.",
+   "Geç oyunda takımından ayrılma; kaçışın olmadığı için yakalanırsan dört kişiyle savaşırsınız."
+  ],
+  "makro": [
+   "R hazırken ve bir rakip ölmüşken Baron ve Ejderha için çağrı yap; R ile hedefi güvenceye al.",
+   "Takım toplanmıyorsa kenar koridoru ittirip yük topla.",
+   "Oyun uzadıkça güçlenirsin; erken geride olsan da ölçeklenme avantajını koru."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q tahmini",
+    "hedef": "Antrenman Modu'nda hareket eden kuklaya Q'yu gecikmeyi hesaba katarak isabet ettir."
+   },
+   {
+    "adim": "2. E dikenleri",
+    "hedef": "Dikenleri minyon sırasının arkasındaki hedefe ulaştırmayı alıştır."
+   },
+   {
+    "adim": "3. W - Sıçra",
+    "hedef": "W'yi başlatıp hemen Sıçra ile yakına sustur."
+   },
+   {
+    "adim": "4. R infazı",
+    "hedef": "İnfaz göstergesini izleyip R'yi doğru anda kullan."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta son vuruşları kendin almaya ve R'yi minyona harcamamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi minyona harcayıp rakip saldırısında gerçek hasarsız kalmak.",
+   "Q ve W'yi birlikte harcayıp savunmasız kalmak.",
+   "Erken oyunda güçlü rakibe karşı savaşa girmek.",
+   "Geç oyunda takımdan ayrılıp yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Cho'Gath (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Cho%27Gath"
+   },
+   {
+    "ad": "Mobalytics: Cho'Gath Top rehberi",
+    "url": "https://mobalytics.gg/lol/champions/chogath/guide/top"
+   },
+   {
+    "ad": "Mobalytics: Cho'Gath kombolar",
+    "url": "https://mobalytics.gg/lol/champions/chogath/combos"
+   },
+   {
+    "ad": "OP.GG: Cho'Gath Top Master+ build",
+    "url": "https://op.gg/lol/champions/chogath/masters-build/top"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
