@@ -68,5 +68,359 @@
   "Seviye 3 gank: Q ve E ile güçlü.",
   "Seviye 6: R ile objektif savaşları.",
   "Tank eşyalarıyla takım savaşı başlatıcısı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Amumu, oyunun en güçlü alan kontrolü R'lerinden birine sahip, kolay öğrenilen ama etkisi çok yüksek bir ormancı tanktır. W ve E ile ormanı hızlı temizler, Q'nun iki yüküyle uzaktan sersemletip rakibe atılır ve R ile beş kişiyi birden yerinde dondurabilir. Yeni başlayan biri için en iyi ormancılardan biridir; asıl ustalık R'yi doğru anda ve doğru açıdan kullanmaktır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Orman rotası ve Q'nun isabeti ilk öğrenilecek şeylerdir. Q'yu minyon ya da canavarlara atarak hareket etmek, Q-R ve Q/R-Sıçra kombolarını öğrenmek ikinci adımdır.",
+   "tavan": "Usta bir Amumu R'yi hazır olduğu her an bir öldürmeye çevirir, Q'nun iki yükünü biri giriş biri takip için kullanır, R'yi Sıçra ile uzatarak rakip takımı toplu yakalar ve tank eşyalarıyla ön hatta ölmeden savaşı sürdürür.",
+   "guclu": [
+    "R ile oyunun en güçlü çoklu kontrollerinden biri",
+    "W ve E ile hızlı ve sağlıklı orman temizliği",
+    "Q'nun iki yükü: giriş ve takip",
+    "Hem tank hem büyü gücü eşyalarıyla esnek"
+   ],
+   "zayif": [
+    "Erken oyunda istilaya (invade) ve çatışmalara karşı zayıf",
+    "Kaçış yolu yok; Q kaçarsa giriş başarısız",
+    "Erken oyun düellolarında birçok ormancıya yenilir",
+    "R büyü kalkanıyla engellenir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Hızlı temizle ve rakip ormancıdan kaçın; skuttle ya da istila savaşlarını zorlama."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile her baskın öldürme tehdidi olur. R hazır olduğu anda bir koridora git."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Gruplaşmalarda R ile çoklu yakalama, hedef savaşlarında takımın girişi."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Tank olarak ön hatta R ile savaşı açar; istatistiklere göre maç uzadıkça güçlenir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk tur",
+    "yap": [
+     "W ve E ile kampları hızla temizle; seviye 6'ya erken ulaşmak için deneyim kaybetme.",
+     "Rakip ormancı istilacıysa (Lee Sin, Kindred gibi) rotanı onun olmadığı tarafa göre değiştir.",
+     "Erken oyunda skuttle ya da başka bir şey için kendini zorlamaya sokma."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5 baskınları",
+    "yap": [
+     "Kontrolü olan koridorcuların yanına baskın kur: Q isabet ederse koridorcunun hasarıyla öldürme şansı artar.",
+     "Q'yu kaçırırsan ikinci yükü kovalama için sakla; ilk Q kaçınca baskını zorlama."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R hazır olduğu her an bir koridora baskın kur; her R bir öldürmeyle sonuçlanmalı.",
+     "Q - havadayken W - inince saldırı - E - R ile öldür."
+    ]
+   }
+  ],
+  "dalga": [
+   "W ve E alan hasarıyla kampları birlikte topla ve temizle; W'nin yüzdesel hasarı tank canavarlara da etkilidir.",
+   "Ormandan çıkıp baskın yaparken Q'yu bir minyona ya da canavara atarak hızlıca yer değiştirebilirsin.",
+   "Ejder ve Boşluklar etrafında takımınla ol; R hedef savaşlarında en değerli aracındır.",
+   "W manayı sürekli yer; savaş dışında W'yi kapat."
+  ],
+  "takas": [
+   {
+    "ad": "Q isabeti",
+    "aciklama": "Q ilk çarptığı düşmanı sersemletir ve seni ona çeker. Minyonların arkasındaki rakibe değil, açık açıdaki rakibe at."
+   },
+   {
+    "ad": "İki Q yükü",
+    "aciklama": "Q'nun iki yükü var (aralarında 3 saniye bekleme). İlkini giriş için, ikincisini rakip kaçarken ya da Sıçra attığında kullan."
+   },
+   {
+    "ad": "E'nin bekleme süresi",
+    "aciklama": "Sana isabet eden her temel saldırı E'nin bekleme süresini 0,75 saniye kısaltır; nişancılar ve dövüşçüler sana vurdukça E'yi çok daha sık kullanırsın."
+   },
+   {
+    "ad": "Lanet ile hasar",
+    "aciklama": "Saldırıların ve R rakibi lanetler: lanetli rakip büyü hasarından ek gerçek hasar alır. Önce saldırı ya da R, sonra büyü hasarı."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Baskın kombosu",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ile rakibe atıl, havadayken W'yi aç, inince saldırı - E - saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Seviye 6 baskını",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "E",
+     "R",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Q ile atıl, havadayken W, inince saldırı, E ve hemen R; ardından saldırılar.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Toplu giriş (Q-R)",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "E"
+    ],
+    "aciklama": "Q ile gruba atıl ve havadayken R'yi önceden bas; inince W ve E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R'ye bas ve hazırlanma sırasında Sıçra kullan: R Sıçra'nın indiği yerde çıkar. Ardından W, Q ve E.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "R",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q'yu at ve hazırlanma sırasında Sıçra kullanarak menzili uzat; inince W ve R, ardından saldırı - E - saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Yakın mesafe",
+    "tuslar": [
+     "W",
+     "E",
+     "F",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Yakın dövüş menzilinin dışındaysan W ve E'yi birlikte aç, hemen Sıçra ve Q ile gir.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Hazırlanma sırasında Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "Q, E ve R, Amumu'nun hazırlanma sonunda bulunduğu yerden çıkar; hazırlanma sırasında Sıçra kullanmak yeteneği yeni konumdan attırır.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q atılımında W",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "W, Q atılımı sırasında açılabilir; inmeden hasar başlar.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q atılımını durdurmak zor",
+    "aciklama": "Q'nun atılımı sabitleme etkileriyle durmaz; Q isabet ettiyse rakibe varırsın. Rakip 2000 birimden fazla uzaklaşırsa onun eski konumuna atılırsın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kalkan Q atılımını durdurmaz",
+    "aciklama": "Büyü kalkanı Q'nun sersemletmesini engellese bile Amumu yine atılır; ama R büyü kalkanıyla tamamen engellenir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q ile hareket",
+    "aciklama": "Q'yu minyonlara ya da orman canavarlarına atarak hızlıca yer değiştirebilir, duvar kenarındaki kamplara ya da kaçış yoluna atılabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Lanet sırası",
+    "aciklama": "Lanet, onu uygulayan saldırının ya da R'nin hasarından sonra gelir; ek gerçek hasar yalnızca zaten lanetli hedefte çalışır. Takım savaşında önce R (lanetler), sonra büyü hasarlı yetenekler.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E hasar azaltır",
+    "aciklama": "E'nin pasifi her fiziksel hasar örneğini sabit bir miktar azaltır (en fazla yüzde 50); çok sayıda küçük vuruş yapan nişancılara ve minyonlara karşı çok etkilidir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile ölmek bile değer",
+    "aciklama": "İyi bir R'den sonra sen ölsen bile rakip takım 1,5 saniye kilitlenmiş olur; takımın hazırsa kendi hayatından çok R'nin isabet sayısını düşün.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W'yi kapatmayı unutma",
+    "aciklama": "W saniyede mana yakar ve mana bitince kendiliğinden kapanır; savaş dışında W'yi kapat ki R için mana kalsın.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kindred",
+     "plan": "Erken istila ve hızlı düellolarla seni geride bırakır. İstila yönünü tahmin edip koridorcularının yakınında temizle."
+    },
+    {
+     "sampiyon": "Karthus",
+     "plan": "Hızlı temizler ve R'siyle haritada baskı kurar. Onun baskınlarına karşı koridorlarına uyarı ver; ona doğrudan düello yerine baskın sayısında yarış."
+    },
+    {
+     "sampiyon": "Lillia",
+     "plan": "Hızı ve uzun menzilli uykusuyla Q'nu boşa çıkarır. Q'yu E (uyku) kullandıktan sonra at."
+    },
+    {
+     "sampiyon": "Gwen",
+     "plan": "W'si (sis) R'nin ve Q'nun etkisini sınırlar; sisinin içine girmesini bekle ya da sisi bitince kontrol et."
+    },
+    {
+     "sampiyon": "Udyr",
+     "plan": "Erken düelloda güçlü ve hızlı; erken çatışmalardan kaçın, seviye 6 sonrasına oyna."
+    },
+    {
+     "sampiyon": "Sejuani",
+     "plan": "Erken orman savaşlarında güçlü; hedef savaşlarında R'ni onun girişini karşılamak için kullan."
+    },
+    {
+     "sampiyon": "Rek'Sai",
+     "plan": "Erken istila ve baskınlarda çok güçlü. Rotanı ondan uzak planla ve erken görüş kur."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "Q ve R onun R'si dışında kalan anlarda onu kilitler; Yi'nin Q'su ile kaçmasına karşı R'yi Q sonrası kullan."
+    },
+    {
+     "sampiyon": "Graves",
+     "plan": "Saldırıları E'nin pasif hasar azaltmasıyla zayıflar; yakına girmesini bekle ve Q ile yakala."
+    },
+    {
+     "sampiyon": "Fiddlesticks",
+     "plan": "Çok kırılgandır; R ile girişini yakalarsan anında ölür."
+    },
+    {
+     "sampiyon": "Qiyana",
+     "plan": "Toplu savaşlarda R'n onun girişini cezalandırır."
+    },
+    {
+     "sampiyon": "Rengar",
+     "plan": "Atlayışına karşı E ve R ile karşılık ver."
+    },
+    {
+     "sampiyon": "Skarner",
+     "plan": "Gruplaşmalarda R'n daha geniş etki alanı sağlar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi mümkün olduğunca çok rakibe isabet ettir: rakip dar bir koridorda, ejder ya da Baron çukurunda toplandığında gir.",
+   "Q'nun iki yükünden birini girişe, diğerini R'den kaçan ya da Sıçra atan rakibe sakla.",
+   "Rakibin büyü kalkanı (Banshee, Morgana E, Sivir E) R'yi engeller; kalkan harcanmadan R'ye basma.",
+   "Girişten sonra W ve E ile alan hasarı ver, takımının hasar vermesine zaman tanı."
+  ],
+  "makro": [
+   "Seviye 6'ya mümkün olan en hızlı şekilde ulaş; R'nin olduğu her an bir baskın planla.",
+   "R bekleme süresindeyken ormanını temizle, R hazır olunca baskına dön.",
+   "Ejder, Boşluklar ve Baron savaşlarında takımınla birlikte ol; Amumu'nun asıl değeri toplu savaştadır."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Orman temizliği",
+    "hedef": "Antrenman Modu'nda W ve E ile kampları birlikte topla, ilk tam turu hızlı temizle."
+   },
+   {
+    "adim": "2. Q isabeti",
+    "hedef": "Hareket eden kuklalara Q at; iki yükü art arda kullanmayı dene."
+   },
+   {
+    "adim": "3. R - Sıçra ve Q - Sıçra",
+    "hedef": "Hazırlanma sırasında Sıçra kullanarak R ve Q'nun çıktığı yeri değiştir."
+   },
+   {
+    "adim": "4. Seviye 6 kombosu",
+    "hedef": "Q - W - saldırı - E - R sırasını akıcı yap."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R hazır olduğu her an bir baskın kurmaya ve erken istilalardan kaçınmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda skuttle ya da istila savaşlarına girmek.",
+   "Minyon arkasındaki rakibe Q atıp girişi kaçırmak.",
+   "R'yi tek bir rakip için harcamak ya da büyü kalkanına çarptırmak.",
+   "Savaş dışında W'yi açık bırakıp mana bitirmek.",
+   "R hazır olduğu halde baskın kurmayıp sadece orman temizlemek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Amumu (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Amumu"
+   },
+   {
+    "ad": "Mobalytics: Amumu rehberi, kombolar ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/amumu/combos"
+   },
+   {
+    "ad": "Amumu Jungle rehberi (Tacter)",
+    "url": "https://www.tacter.com/es/lol/guides/amumu-jungle-build-guides-runes-items-and-abilities-7f0371b4"
+   },
+   {
+    "ad": "Multiple Amumu Jungle Builds by Savagefy (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/multiple-amumu-jungle-builds-by-savagefy-573144"
+   },
+   {
+    "ad": "Amumu eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/amumu/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
