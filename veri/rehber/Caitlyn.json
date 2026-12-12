@@ -68,5 +68,319 @@
   "Seviye 1-5: menzille koridor baskısı.",
   "İlk kritik eşyalarla kafadan vuruş gücü.",
   "Kule ve objektif kuşatmasında tuzak kontrolü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Caitlyn, oyunun en uzun temel saldırı menziline sahip nişancısıdır ve koridoru bu menzille ezer. Her birkaç saldırıda bir (çalılıkta daha hızlı) Headshot ile ek hasar verir; tuzağa (W) basan ya da ağına (E) yakalanan rakibe de ücretsiz, iki kat menzilli Headshot vurur. Q ile uzaktan dürter, E ile geri sıçrar ve R ile kaçan rakibi uzaktan bitirir. Erken ve orta oyunda kule ve koridor baskısıyla oyunu kazanır; hareketi kısıtlı olduğu için ise dalışlara karşı dikkat ister.",
+   "zorluk": "Orta",
+   "ogrenme": "Menzil avantajını kullanarak rakibi son vuruşlardan uzak tutmak, Headshot sayacını takip etmek ve E - Q, E - W gibi temel kombolar ilk adımdır. Tuzak yerleşimi ikinci, en derin beceridir.",
+   "tavan": "Usta bir Caitlyn rakibin yürüyeceği yeri tahmin ederek tuzak koyar, E ile geri sıçrarken Q ve tuzak kullanır, tuzağa basan rakibe önce Q sonra Headshot ile tam hasar verir, kontrol yemiş rakiplerin altına tuzak bırakarak garantili Headshot alır ve kule plakalarını erken söküp haritayı açar.",
+   "guclu": [
+    "Oyunun en uzun temel saldırı menzili: koridor ve kule baskısı",
+    "Tuzak ve ağ ile ücretsiz, güçlü Headshot'lar",
+    "E ile geri sıçrama ve kaçış",
+    "R ile uzak mesafeden bitirme"
+   ],
+   "zayif": [
+    "Kısa menzilli bir dalış rakibe yakalanınca savunmasız",
+    "Q ve R sırasında yerinde durur; kontrolle kesilebilir",
+    "Gerideyse R'nin etkisi düşer",
+    "Bire bir düelloda ortalama"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "çok güçlü",
+    "not": "Menzil avantajıyla rakibi son vuruşlardan uzak tut ve çalılıkları kullanarak Headshot'ları hızlandır."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kaçan rakipleri bitirirsin; E - Q - W - R tam saldırısı."
+   },
+   {
+    "evre": "İlk eşyalar",
+    "durum": "güçlü",
+    "not": "Kule plakalarını söküp haritayı aç; orta oyunda kuşatma gücü yüksektir."
+   },
+   {
+    "evre": "Seviye 13 ve geç oyun",
+    "durum": "güçlü",
+    "not": "Headshot seviyeyle güçlenir; seviye 13'e hızlı ulaşmak önemlidir. Geç oyunda konumlanma her şeydir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Menzil avantajını kullan: rakibin son vuruş yapmaya geldiği anlarda saldır.",
+     "Çalılıkta Headshot yükleri iki kat hızlı birikir; takas öncesi çalılıkta yük topla.",
+     "Tuzakları rakip desteği çalılıktan ve nehir tarafına itecek şekilde koy."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Temel kısa takas: E - Q - saldırı.",
+     "Her zaman en az bir tuzak sakla; fırsat ya da kaçış için lazım olabilir.",
+     "Rakip seni kontrol ederse tuzakları ayağının altına koy."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: tuzak - saldırı - E - Q - R - saldırı.",
+     "Kule plakalarına baskı kur; menzilin kule kuşatmasında büyük avantajdır."
+    ]
+   }
+  ],
+  "dalga": [
+   "Menzilinle dalgayı ittirip kule plakalarını erken al.",
+   "Q'yu minyonlardan geçirerek rakibe at: ilk vurulan tam hasar, sonrakiler yüzde 60 alır. Minyonlar azken ya da rakip öndeyken at.",
+   "Tuzakları dalga kenarına ve çalılık girişlerine koyarak bölge kontrolü kur.",
+   "Rakip ormancının baskınına karşı tuzakları kendi kulenin önüne ve nehir girişine yerleştir."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q",
+    "aciklama": "E ile ağ at, geri sıçrarken hemen Q kullan. Ağa yakalanan rakibe ücretsiz Headshot ve Q birlikte vurur; en temel takas."
+   },
+   {
+    "ad": "Tuzak önce",
+    "aciklama": "Tuzağa basan rakip köklenir ve 3 saniye görünür olur; Q'yu önce at (tuzaktaki rakip tam hasar alır), sonra Headshot."
+   },
+   {
+    "ad": "Kontrol altına tuzak",
+    "aciklama": "Takım arkadaşının kontrolüne yakalanan (sersemletme, kök) rakibin ayağının altına tuzak koy: tuzak 1 saniyede kurulur ve kontrol bitince garantili köklenir."
+   },
+   {
+    "ad": "Hareketsiz kalma",
+    "aciklama": "Q ve R sırasında yerinde durursun; her eylemden sonra hareket et ve kendini gereksiz yere sabitleme."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "E - Q",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Ağ at, geri sıçrarken Q kullan, saldırıyla bitir.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "E - W",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Ağ ile yavaşlat ve geri sıçrarken rakibin altına tuzak koy; üst üste iki Headshot alabilirsin.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "Q",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Tuzağı rakibin altına koy, kökte saldır, E - Q ve hemen R; R bitince saldır.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'yu at ve hemen Sıçra kullan: Q eski konumundan çıkar, rakip seni başka yerde görür.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Uzak bitirme",
+    "tuslar": [
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E ile yana sıçra ve hemen Q ve R ile kaçan hedefi bitir.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E sırasında Q",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E'nin hazırlanması sırasında basılan Q, E'den hemen sonra başlar; geri sıçrama sırasında yetenek kullanabildiğin için Q'nun animasyonunun bir kısmı sıçramaya gömülür.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Saldırı iptali",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q, W ve E'yi bir saldırının hemen ardından kullanarak saldırının bitiş süresini yeteneklere harcarsın.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Zhonya ve Koruyucu Melek'e tuzak",
+    "aciklama": "Zhonya kullanan ya da Koruyucu Melek ile dirilen rakibin altına tuzak koy; hedeflenebilir olduğu an tuzak garantili isabet eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tuzak bağışıklığı",
+    "aciklama": "Tuzağa yakalanan rakip 3 saniye boyunca başka tuzaklara bağışıktır; aynı yere üst üste tuzak koyma.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hedef değiştirme bonusu",
+    "aciklama": "Saldırın bekleme süresindeyken tuzaklanmış ya da ağlanmış bir hedefe geçersen bekleme süresi kısmen iade edilir; iki hedef arasında hızlı iki saldırı yapabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Çalılıkta Headshot",
+    "aciklama": "Çalılıkta Headshot yükleri iki kat hızlı birikir (5 yerine 4 saldırıda patlar); takastan önce çalılıkta yük topla.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Tuzak sayısı",
+    "aciklama": "En fazla 3 ila 5 tuzak tutabilirsin; fazlasını koyarsan en eski tuzak yok olur. Tuzaklar 1 saniyede kurulur ve uzun süre kalır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R'yi müttefik keser",
+    "aciklama": "R'nin mermisini rakip takım arkadaşları önüne geçerek yakalayabilir; uzaktaki rakipte R'yi önünde kimse yokken kullan. R kesilirse kısa bir bekleme süresine girer.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sabit kalma",
+    "aciklama": "Q ve R sırasında hareket edemezsin; dalış tehdidi varken bu yetenekleri dikkatli kullan.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Samira",
+     "plan": "Yakına gelince seni hızla eritir; menzil avantajını kullan ve atılımına tuzak hazırla."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Erken oyunda güçlü; menzilinle balta yakalamasını engelle."
+    },
+    {
+     "sampiyon": "Kalista",
+     "plan": "Hareketli ve dürtücüdür; tuzaklarla atılımlarını kısıtla."
+    },
+    {
+     "sampiyon": "Sivir",
+     "plan": "Kalkanı Q ve ağını boşa çıkarabilir; E'sini harcattıktan sonra kombo yap."
+    },
+    {
+     "sampiyon": "Ezreal",
+     "plan": "Uzaktan dürter ve kaçar; menzilinle son vuruşlarını kes ve minyonların arkasından Q'larını engelle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Vayne",
+     "plan": "Kısa menzilli; erken oyunda koridordan kovabilirsin."
+    },
+    {
+     "sampiyon": "Kog'Maw",
+     "plan": "Erken oyunda zayıf ve hareketsiz; menzilinle sürekli dürt."
+    },
+    {
+     "sampiyon": "Twitch",
+     "plan": "Erken oyunda menzilinle baskı kur; görünmezliğine karşı tuzakları yollara koy."
+    },
+    {
+     "sampiyon": "Aphelios",
+     "plan": "Erken oyunda menzil avantajıyla ez."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Menzilinin sınırında kal ve en yakın hedefe vur; ön hatta yürüme.",
+   "Tuzakları rakibin dalış yollarına ve kendi önüne koy; dalıcılar tuzağa basar.",
+   "E'yi kaçış için sakla; saldırırken kullanırsan dalışa karşı savunmasız kalırsın.",
+   "R'yi savaşın sonunda kaçan rakipleri bitirmek için kullan."
+  ],
+  "makro": [
+   "Erken ve orta oyunda kule plakalarını ve kuleleri hızla sök; menzilin kuşatmada en büyük avantajındır.",
+   "Hedeflerden önce tuzakları canavar çukurunun girişlerine koy.",
+   "Geç oyunda takımının arkasında kal; menzilinle güvenli hasar ver."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda ağ atıp geri sıçrarken hemen Q kullan."
+   },
+   {
+    "adim": "2. E - W",
+    "hedef": "Ağ sırasında rakibin altına tuzak koyarak üst üste iki Headshot al."
+   },
+   {
+    "adim": "3. Headshot sayacı",
+    "hedef": "Sayacı izleyerek takasları Headshot hazırken başlat."
+   },
+   {
+    "adim": "4. Tuzak tahmini",
+    "hedef": "Hareket eden kuklanın yoluna tuzak koyarak tahminle isabet ettir."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta her zaman bir tuzak saklamaya ve her eylemden sonra hareket etmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Kendini Q ve R ile gereksiz yere sabitlemek.",
+   "Tüm tuzakları harcayıp kaçış ya da fırsat için tuzak bırakmamak.",
+   "E'yi saldırıda harcayıp dalışa karşı kaçışsız kalmak.",
+   "Menzil avantajına rağmen koridorda pasif oynamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Caitlyn (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Caitlyn"
+   },
+   {
+    "ad": "Caitlyn in Depth Guide by misterfirstblood (MOBAFire, 15.24)",
+    "url": "https://www.mobafire.com/league-of-legends/build/-459466"
+   },
+   {
+    "ad": "Caitlyn ADC (MOBAFire, nintendhoe)",
+    "url": "https://www.mobafire.com/league-of-legends/build/caitlyn-adc-638167"
+   },
+   {
+    "ad": "Challenger: How to play Caitlyn like a Pro (Tacter)",
+    "url": "https://www.tacter.com/es/lol/guides/challenger-or-patch-1410-or-how-to-play-caitlyn-like-a-pro-season-14-guide-2194e9a8"
+   },
+   {
+    "ad": "Caitlyn rehberi ve kombolar (Tacter)",
+    "url": "https://tacter.com/lol/guides/caitlyn-adc-build-guides-runes-items-and-abilities-657d8160"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
