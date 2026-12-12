@@ -80,5 +80,262 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Blunt Force Trauma"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Dr. Mundo, devasa can yenilenmesi ve dayanıklılığıyla geç oyunda neredeyse öldürülemez hale gelen bir tank-dövüşçüdür. Pasifi ilk hareketsiz bırakma etkisine direnir ve yere bir kutu düşürür; kutuyu toplarsa can kazanır. Q mevcut cana göre hasar verip yavaşlatır, W aldığı hasarın bir kısmını geri kazanılabilir gri cana çevirir, E saldırıyı sıfırlayıp eksik canıyla güçlenir ve minyon ya da canavarları rakibe fırlatabilir, R ise büyük can ve yenilenme verir. Erken oyunu zayıftır; ölçeklenip orta oyundan itibaren kenar koridoru ve takım savaşlarını domine eder.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q ile uzaktan son vuruş ve dürtme, E'yi saldırıdan sonra kullanma ve W'yi büyük hasar anlarına zamanlama ilk adımlardır.",
+   "tavan": "Usta bir Mundo W'yi rakibin en büyük hasar anına (ör. Sett W, Darius R) denk getirir, düşük canda önce R sonra W'yi patlatarak gri canı en verimli şekilde geri alır, E ile minyon ya da canavarları rakibe fırlatıp hasar verir ve kenar koridorda tek başına baskı kurar.",
+   "guclu": [
+    "Geç oyunda neredeyse öldürülemez dayanıklılık",
+    "Q ile uzaktan güvenli dürtme ve son vuruş",
+    "Pasif ile ilk hareketsiz bırakmaya direnç",
+    "E ile güçlü dalga temizliği"
+   ],
+   "zayif": [
+    "Erken oyunu çok zayıf",
+    "Yüzdesel can hasarı veren rakipler (Fiora, Sett, Gwen, Vayne) onu eritir",
+    "İyileşme azaltma etkileri yenilenmesini keser",
+    "Kaçış ve kontrol yeteneği kısıtlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Çoğu rakibe karşı savaş gücün yok; Q ve E ile dürt, dalgayı kendi tarafında tut."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile can yenilenmesi ve dayanıklılık artar; düellolara girebilirsin."
+   },
+   {
+    "evre": "İlk tank eşyaları",
+    "durum": "güçlü",
+    "not": "Can arttıkça R yenilenmesi de artar; kenar koridor baskısı başlar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşının ortasına girip arka hatta ulaşabilirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Dalgayı kendi tarafına yakın tut; ittirirsen rakip savaşı başlatır ya da çiftçiliğini engeller.",
+     "Q ile uzaktan son vuruş al; minyonu Q ile öldürürsen can maliyetinin tamamı geri gelir.",
+     "Rakip seni zorlarsa Q ile dürtüp geri çekil."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Önce saldırı, sonra E: E saldırı sıfırlar; ek hasar için önce temel saldırı yap.",
+     "W'yi rakibin büyük hasar kombosuna sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile kısa sürede büyük can yenile; düşük candaysan önce R sonra W kullan.",
+     "Ölçeklenene kadar zorlama; çiftçiliğe odaklan."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ile dalgayı hızla temizleyebilirsin; kenar koridordaki dalga baskıcıları durdurabilirsin.",
+   "Erken oyunda dalgayı kendi kuleye yakın tut.",
+   "Zor eşleşmelerde Q ile uzaktan son vuruş al.",
+   "Orta oyundan itibaren kenar koridoru ittir ve rakibi seni durdurmak için iki kişi göndermeye zorla."
+  ],
+  "takas": [
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W ilk 0,75 saniyede aldığın hasarın büyük kısmını gri cana çevirir; W'yi büyük bir hasar anına (Sett W, Volibear E, Gwen dolu Q, Darius R, Jax kombosu) denk getir."
+   },
+   {
+    "ad": "Saldırı - E",
+    "aciklama": "E saldırı zamanlayıcısını sıfırlar ve eksik canınla güçlenir; önce temel saldırı yap, ardından E."
+   },
+   {
+    "ad": "Q dürtmesi",
+    "aciklama": "Q mevcut cana göre büyü hasarı verir ve yavaşlatır; isabet ederse can maliyetinin bir kısmı geri gelir."
+   },
+   {
+    "ad": "Kutu toplama",
+    "aciklama": "Pasif ilk hareketsiz bırakma etkisine direnir ve bir kutu düşürür; kutuyu topla, rakip üzerine basarsa yok olur."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ile yavaşlat, yaklaş, saldır ve E ile sıfırla.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "W ile savunma takası",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "W"
+    ],
+    "aciklama": "Rakip kombosunu başlatınca W'yi aç, saldırı - E ile karşılık ver ve W'yi yeniden basarak gri canı geri al.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Düşük can kurtarma",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "Düşük candayken ve gri canın varken önce R'yi aç, sonra W'yi patlat; R'nin etkisiyle gri can daha verimli geri kazanılır.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E saldırı sıfırlar",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E temel saldırı zamanlayıcısını sıfırlar; her takasta saldırıdan hemen sonra E kullan.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E ile fırlatma",
+    "aciklama": "E ile bir minyona ya da canavara vurursan onu ileri fırlatırsın ve çarptığı rakiplere hasar verir; minyon arkasına saklanan rakibe ulaşmak için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q son vuruş iadesi",
+    "aciklama": "Q ile minyonu öldürürsen can maliyetinin tamamı geri gelir; zor eşleşmelerde Q ile çiftçilik yap.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yüzdesel hasara dikkat",
+    "aciklama": "Fiora, Sett, Gwen gibi rakiplerin ve Kai'Sa, Kog'Maw, Brand gibi yüzdesel can hasarı verenlerin hasarı yüksek canına rağmen seni eritir; bu rakiplere karşı dikkatli savaş.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kenar koridoru durdur",
+    "aciklama": "E'nin dalga temizliği sayesinde kenar koridorda dalga baskıcılarını tek başına durdurabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Trundle'a dikkat",
+    "aciklama": "Trundle'ın R'si ek canının bir kısmını çalar; bu eşleşmede dayanıklılığın belirgin düşer.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Fiora",
+     "plan": "Gerçek ve yüzdesel hasarıyla seni eritir; Q ile uzaktan çiftçilik yap, düelloya girme."
+    },
+    {
+     "sampiyon": "Gwen",
+     "plan": "Yüzdesel hasarı yüksektir; W'yi dolu Q'suna sakla."
+    },
+    {
+     "sampiyon": "Sett",
+     "plan": "W'si büyük hasar verir; Mundo W'ni onun W'sine denk getir."
+    },
+    {
+     "sampiyon": "Trundle",
+     "plan": "R'si ek canını çalar; uzun takaslardan kaçın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Erken oyunda Q ile dürt, ölçeklenince ona karşı çok dayanıklısın."
+    },
+    {
+     "sampiyon": "Rumble",
+     "plan": "Büyü hasarını yenilenmen ve W ile karşılarsın."
+    },
+    {
+     "sampiyon": "Udyr",
+     "plan": "Uzun takaslarda yenilenmenle üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşının ortasına girip rakibin dikkatini ve yeteneklerini üzerine çek.",
+   "R'yi savaşın başında aç; yenilenme ve hareket hızıyla arka hatta ulaş.",
+   "W'yi rakibin en büyük hasar anına sakla.",
+   "İyileşme azaltma etkilerine dikkat et; bu etkiler altındayken geri çekil."
+  ],
+  "makro": [
+   "Erken oyunda çiftçiliğe odaklan, ölçeklenmeyi bekle.",
+   "Orta oyundan itibaren kenar koridoru ittirip baskı kur.",
+   "Ormancı Mundo olarak E ve R ile Ejderha ve Alameti güvenceye alabilirsin."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q son vuruş",
+    "hedef": "Antrenman Modu'nda Q ile minyonları uzaktan son vuruşla al."
+   },
+   {
+    "adim": "2. Saldırı - E",
+    "hedef": "E'yi saldırıdan hemen sonra kullanmayı alıştır."
+   },
+   {
+    "adim": "3. W zamanlaması",
+    "hedef": "W'yi büyük hasar anına denk getirmeyi alıştır."
+   },
+   {
+    "adim": "4. R - W",
+    "hedef": "Düşük canda önce R sonra W patlatmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken oyunda zorlamamaya ve dalgayı kendi tarafında tutmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda güçlü rakibe karşı savaşa girmek.",
+   "W'yi rastgele açıp büyük hasar anında hazır olmamak.",
+   "Düşük canda W'yi R'den önce patlatmak.",
+   "İyileşme azaltma altındayken savaşta kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Challenger Dr. Mundo Top Guide by Federals1 (MOBAFire, 26.23)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-challenger-dr-mundo-top-guide-642014"
+   },
+   {
+    "ad": "In-depth Dr. Mundo Masterclass by Bonkk (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/652112"
+   },
+   {
+    "ad": "Dr. Mundo Top Lane OTP Guide (Tacter, PhoenixKola)",
+    "url": "https://tacter.com/lol/guides/dr-mundo-6da4538c"
+   },
+   {
+    "ad": "Mobalytics: Dr. Mundo Top rehberi",
+    "url": "https://mobalytics.gg/lol/champions/drmundo/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
