@@ -82,5 +82,300 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Q yükleri dolduğunda. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Ranger's Focus"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ashe, her saldırısı yavaşlatan, uzun menzilli bir nişancıdır. W ile koridorda dürter, Q ile saldırı hızını ve hasarını artırır, E (Şahin) ile haritanın herhangi bir yerini görür ve R'nin küresel okuyla haritanın öbür ucundaki rakibi sersemletebilir. Hareket kabiliyeti yoktur ama sürekli yavaşlatması ona doğal bir kaçma ve kovalama (kiting) gücü verir. İyi konumlanan bir Ashe takım savaşlarını hem başlatır hem kazanır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Temel oyunu kolaydır. Asıl beceri kiting (saldır - geri adım at), R'yi doğru hedefe ve doğru anda atmak ve Şahin'i bilgi toplamak için akıllıca kullanmaktır.",
+   "tavan": "Usta bir Ashe her saldırının arasında adım atarak rakibe dokunulmadan hasar verir, R'yi sisin içinden ve rakibin görmediği bir açıdan atar, Şahin ile ormancıyı takip ederek koridorunu korur ve R'yi hedeflerden önce saklayarak savaşları açar.",
+   "guclu": [
+    "Saldırılarla sürekli yavaşlatma: kovalama ve kaçmada üstünlük",
+    "R ile küresel sersemletme ve giriş",
+    "W ile güçlü erken dürtme",
+    "E (Şahin) ile bilgi ve görüş"
+   ],
+   "zayif": [
+    "Hiç hareket kabiliyeti yok",
+    "Dalıcılara ve suikastçılara karşı kırılgan",
+    "R kaçırıldığında uzun bekleme süresi",
+    "Kalkan ve arındırma etkileri R'yi boşa çıkarır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "güçlü",
+    "not": "600 menzil erken oyunda çoğu nişancıdan uzundur; W ile dürt ve rakibi dalgadan uzaklaştır. Seviye 2'de Şahin ile ormanı kontrol et."
+   },
+   {
+    "evre": "İlk geri dönüş",
+    "durum": "güçlü",
+    "not": "Yaklaşık 1100 altınla Berserker Ayakkabıları + Noonquiver önemli bir güç sıçramasıdır; ilk dönüşünü buna göre ayarla."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile küresel seçme ve koridorda giriş gücü gelir."
+   },
+   {
+    "evre": "Orta ve geç oyun",
+    "durum": "güçlü",
+    "not": "R'nin bekleme süresi kısaldıkça sık sık seçme yaparsın; takım savaşlarında arka hattan sürekli yavaşlatma."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Mümkünse ormancına kamp çektirmeye (leash) gitme: seviye 1 çalılığını kontrol et ve seviye 2'de Şahin ile ormanı izle.",
+     "Saldırılarını rakip yeteneklerden kaçacak şekilde aralıklı yap ve minyon saldırılarını üzerine çekme."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "W ana dürtme aracın: geniş konisi ve yavaşlatmasıyla rakibi dalgadan uzaklaştır. W'yi çok kullanırsan mana biter.",
+     "Yakın dövüş desteğin girişe hazırsa seviye 2'de Q almak daha iyi olabilir.",
+     "Şahin'i seviye 2'de rakip ormanı görmek için kullan; erken baskın yapan ormancıyı kırmızı tılsımında takip et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi rakip ormancının ya da destek kontrolünün olmadığı anlarda koridorda giriş için kullan.",
+     "Güç sıçramasından sonra dalgayı kulene yakın dondur ama çok büyümesine izin verme."
+    ]
+   }
+  ],
+  "dalga": [
+   "Güç sıçramana (Berserker + Noonquiver) göre ilk dönüşünü ayarla.",
+   "Sıçramadan sonra dalgayı kulene yakın dondur; rakip yaklaşmak zorunda kalır ve yavaşlatmanla onu cezalandırırsın.",
+   "W ile dalgayı ve rakibi aynı anda vur; ama manayı sadece minyonlara harcama.",
+   "Hedeflerden önce dalgayı ittir ve Şahin ile hedef çevresini kontrol et."
+  ],
+  "takas": [
+   {
+    "ad": "Kiting",
+    "aciklama": "Saldır, saldırı çıktığı an rakipten uzaklaşacak şekilde adım at, tekrar saldır. Her saldırı yavaşlattığı için yakın dövüşçüler sana yetişemez."
+   },
+   {
+    "ad": "Q yükleri",
+    "aciklama": "Her saldırı 4 saniyelik bir odak yükü verir; 4 yükte Q kullanılabilir. Q saldırı zamanlayıcısını sıfırlar: bir saldırıdan hemen sonra Q kullanarak fazladan bir saldırı kazanırsın."
+   },
+   {
+    "ad": "W dürtmesi",
+    "aciklama": "W'nin hasarı ilk oklarla gelir; koridorda dürtme ve bölge kontrolü için en güçlüdür. W kritik yavaşlatma uygular."
+   },
+   {
+    "ad": "En yakın hedef",
+    "aciklama": "Takım savaşında dalmak yerine sana en yakın hedefe vur ve takımınla birlikte geri adım atarak saldır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Güvenli takas",
+    "tuslar": [
+     "W",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W ile dürt, saldırılarla Q yüklerini doldur, Q ile hasarı artır ve geri adım atarak saldırmaya devam et.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Saldırı - Q sıfırlama",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı çıktıktan hemen sonra Q kullan: saldırı zamanlayıcısı sıfırlanır ve hemen ikinci bir saldırı yaparsın.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Şahin - R seçmesi",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "Şahin ile rakibi bul, sisin içinden ya da rakibin görmediği bir açıdan R at; uzaktan atılan R daha uzun sersemletir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Koruyucu R",
+    "tuslar": [
+     "R",
+     "AA"
+    ],
+    "aciklama": "Sana dalan rakibe yakın mesafeden R at; sersemlet ve yavaşlatmanla uzaklaş.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; saldırının hemen ardından kullanıldığında fazladan bir saldırı kazandırır.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R mesafeyle güçlenir",
+    "aciklama": "R'nin sersemletmesi katettiği mesafeyle 1 saniyeden 3,5 saniyeye çıkar ve ok giderek hızlanır. Uzaktan atılan R hem daha uzun sersemletir hem de daha hızlı varır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R'yi sisten at",
+    "aciklama": "Haritayı boydan boya geçen görünür çizgiler kolayca kaçınılır; R'yi sisin içinden ya da rakibin görüş alanı dışından at.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R hedef seçimi",
+    "aciklama": "Hareket kabiliyeti olmayan ya da atılımı bekleme süresinde olan rakiplere R at. Arındır, Cıva Kuşağı ya da Banshee'nin Peçesi olan rakiplere atma.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hedeflerden önce R'yi sakla",
+    "aciklama": "Baron ya da ejder doğmadan önceki 60 saniyede R'yi harcama; hedef savaşında ona ihtiyacın olacak.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R etrafı da yavaşlatır",
+    "aciklama": "R ilk çarptığı şampiyonun etrafındaki rakiplere de aynı hasarı verir ve onları yavaşlatır; etki çarpışma noktasında değil ilk vurulan şampiyonun üzerinde merkezlenir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Şahin her şeyi gösterir",
+    "aciklama": "Şahin uçtuğu yol boyunca ve vardığı yerde 5 saniye boyunca 1000 birimlik alanı gösterir; ortaya çıkardığın şampiyonlar için asist alırsın. İki yük taşıyabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q'ya düz hasar azaltma etkili",
+    "aciklama": "Q'nun beş oklu atışında her ok ayrı vurulur; ok başına düz hasar azaltma (ör. bazı zırh eşyaları) Q'yu zayıflatır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kritik vuruş yavaşlatmayı ikiye katlar",
+    "aciklama": "Kritik vuruşlar yavaşlatmayı iki katına çıkarır; kritik vuruş Ashe'de ek hasar yerine daha güçlü yavaşlatma ve saldırı gücü bonusu verir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Jhin",
+     "plan": "Uzun menzilli dürtmesi ve kökleriyle koridoru zorlaştırır; onun yerine desteğine odaklan."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Erken kartopunu engelle; baltalarını yakalamasına izin vermeyecek şekilde dürt ve takasa girme."
+    },
+    {
+     "sampiyon": "Varus",
+     "plan": "Dürtmesi ve R'si seni sabitler; desteğinle birlikte konumlan."
+    },
+    {
+     "sampiyon": "Miss Fortune",
+     "plan": "Ani hasarı yüksek; takım arkadaşlarına odaklan ve R'sinin menzilinden kaç."
+    },
+    {
+     "sampiyon": "Seraphine",
+     "plan": "Uzun menzilli dürtmesiyle koridorda zorlar; takım arkadaşlarına odaklan."
+    },
+    {
+     "sampiyon": "Bard",
+     "plan": "Kaçması zor; daha hareketli bir nişancı seçmek önerilir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Ezreal",
+     "plan": "Q'larından kaçacak şekilde aralıklı saldır; menzil ve yavaşlatmanla baskı kur."
+    },
+    {
+     "sampiyon": "Zeri",
+     "plan": "Yavaşlatmanla onu yakala; Q'larından uzak dur."
+    },
+    {
+     "sampiyon": "Jinx",
+     "plan": "Erken oyunda menzilin ve W dürtmenle baskı kur."
+    },
+    {
+     "sampiyon": "Xayah",
+     "plan": "Tüylerinden kaçacak şekilde konumlan ve uzaktan dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşında dalma; en yakın hedefe vur ve takımınla birlikte geri adım atarak saldır.",
+   "Rakibin girişini önceden tahmin et; yavaşlatman ve R ile kendini koruyabilirsin.",
+   "R hazır olduğunda savaş ara; R yokken ve gerideyken çiftçilik yapıp büyü.",
+   "Savaşta ilk ölen olma: Ashe arka hat şampiyonudur."
+  ],
+  "makro": [
+   "R'nin bekleme süresi en üst seviyede 60 saniyedir; sık sık seçme fırsatı ara.",
+   "Şahin'i hedef savaşları, kanattan gelen rakipleri ve harita bilgisini kontrol etmek için kullan.",
+   "Erken baskın yapan ormancıları kırmızı tılsımda takip et; tam temizleyen ormancılara karşı Şahin'i rotasını öğrenene kadar sakla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kiting",
+    "hedef": "Antrenman Modu'nda saldır - geri adım at hareketini sürekli tekrarla; saldırı animasyonunu iptal etmeden adım atmayı öğren."
+   },
+   {
+    "adim": "2. Q sıfırlama",
+    "hedef": "Saldırı çıkar çıkmaz Q basarak fazladan saldırıyı gözle."
+   },
+   {
+    "adim": "3. Uzun R",
+    "hedef": "Farklı mesafelerden kuklalara R at; sersemletme süresinin mesafeyle arttığını gör."
+   },
+   {
+    "adim": "4. Şahin kullanımı",
+    "hedef": "Maçın başında Şahin'i rakip ormancının olası yoluna atmayı alışkanlık yap."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'yi Arındır/Cıva Kuşağı olan hedeflere atmamaya ve hedeflerden önce saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Ormancıya kamp çektirip seviye 2 ormanı kontrol etme fırsatını kaçırmak.",
+   "Büyülü Ayakkabılar alıp asıl ayakkabı sıçramasını geciktirmek.",
+   "R'yi Arındır, Cıva Kuşağı ya da atılımı olan hedefe atmak.",
+   "R'yi görünür çizgiden ya da hedeflerden hemen önce atmak.",
+   "Takım savaşında ilk ölen olmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ashe (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ashe"
+   },
+   {
+    "ad": "Lionel's Challenger Ashe Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-19-lionels-challenger-ashe-guide-your-kiting-fantasy-618023"
+   },
+   {
+    "ad": "Master Ashe Guide by Trixiefix (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/master-ashe-guide-patch-14-13-628910"
+   },
+   {
+    "ad": "Vapora's Guide to Ashe (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/vaporas-guide-to-ashe-510645"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
