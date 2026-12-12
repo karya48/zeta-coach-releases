@@ -113,5 +113,373 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Umbral Dash"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aatrox, uzun takaslarda iyileşerek savaşan, Q'sunun uç noktalarını (tatlı nokta) isabet ettirdikçe korkunç hasar veren bir dövüşçüdür. Q'yu tutturan bir Aatrox rakibini sürekli havaya kaldırıp ezer; Q'yu kaçıran Aatrox ise yavaş ve kolay hedef olur. Orta oyunda kenar koridorda ve takım savaşında ön hatta en güçlü dönemini yaşar.",
+   "zorluk": "Zor",
+   "ogrenme": "Asıl beceri Q'nun üç vuruşunda tatlı noktayı tutturmaktır: birinci vuruşun ucu, ikinci vuruşun en uzaktaki çizgisi, üçüncü vuruşun dairesinin ortası. E'yi Q sırasında hizalama için kullanmayı öğrenmek ilk 20-30 maçı alır.",
+   "tavan": "Usta bir Aatrox, W ile rakibi sabitler, E ile her Q'nun tatlı noktasını hizalar, pasifini rakibin göremeyeceği anda kullanır ve R'yi doğru anda açıp öldürmelerle uzatarak takım savaşlarında ölümsüz gibi savaşır.",
+   "guclu": [
+    "Uzun takaslarda yüksek iyileşme (E pasifi, R)",
+    "Q tatlı noktalarıyla zincir havaya kaldırma",
+    "Orta oyunda kenar koridor ve kule baskısı",
+    "Takım savaşında ön hatta bölge kontrolü"
+   ],
+   "zayif": [
+    "Q'yu kaçırınca hasarı ve kontrolü çok düşer",
+    "İyileşme azaltıcı eşyalar (ağır yaralar) onu ciddi zayıflatır",
+    "Hareketli ve menzilli rakipler (Vayne, Kennen, Irelia) onu kolayca oyalar",
+    "R olmadan geç oyun savaşlarını kaybeder"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "zayıf",
+    "not": "Erken oyun güçsüzdür: son vuruşa odaklan, riskli takaslardan kaçın."
+   },
+   {
+    "evre": "Seviye 4",
+    "durum": "güçlü",
+    "not": "Q'ya ikinci puan büyük bir hasar sıçramasıdır; seviye 4 ilk önemli hedeftir."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile ek saldırı gücü, iyileşme ve hız gelir; çoğu eşleşmede öldürme tehdidi oluşur."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "En güçlü dönemi: kenar koridoru ittir, hedefleri al, göz kur."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Geç oyunda en güçlü üst koridorcu değildir; tek başına ittirmek yerine Baron ve Yaşlı Ejder etrafında taşıyıcıları koru."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Son vuruşa odaklan, rakibe saygı göster; seviye 4 ve 6 öncesi riskli takas yapma.",
+     "Zayıf taraftaysan dalgayı kulene yakın dondur ve nehre göz koy.",
+     "Rakip ileri adım atınca Q'nun ucuyla dürt; minyonlara erken Q harcama."
+    ]
+   },
+   {
+    "evre": "Seviye 4-5",
+    "yap": [
+     "Q'ya ikinci puanla takas gücün artar: W ile sabitle, ardından tatlı noktalı Q zinciri.",
+     "Rakibin atılım, kalkan ya da savuşturma büyüsünü (ör. Fiora W) harcatmadan tam takasa girme.",
+     "Boşlukları (Void Grubs) erken hedeflerden biri olarak planla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi her hedefe hemen açma; daha iyi bir an ya da öldürmeyle uzatabileceğin bir savaş bekle.",
+     "R açıkken minyonlar korkar ve yavaşlar; dalgayı hızla temizleyip rakibi kuleye kadar kovalayabilirsin."
+    ]
+   }
+  ],
+  "dalga": [
+   "Zayıf taraftaysan dalgayı kulene yakın dondur; rakip ormancının baskınına karşı nehre göz koy.",
+   "W minyonlara iki kat hasar verir; zor son vuruşları W ile alabilirsin.",
+   "Orta oyunda kenar koridoru ittirip hedeflere (kule, ejder, Herald) baskı kur.",
+   "Rakip minyonları arkasına saklanıyorsa W'yi minyona çarptırma; açık açı bekle."
+  ],
+  "takas": [
+   {
+    "ad": "Tatlı nokta takası",
+    "aciklama": "Q'nun iç kısmı az hasar verir. Her vuruşta rakibi uca (1. ve 2. vuruş) ya da dairenin ortasına (3. vuruş) denk getir; bu hem fazladan hasar hem kısa havaya kaldırma verir."
+   },
+   {
+    "ad": "W ile kurulum",
+    "aciklama": "W'nin zinciri tek başına güvenilir değildir ama rakibi yavaşlatır ve yerine bağlar. W'den sonra rakibin kaçacağı yönü tahmin edip Q'yu oraya at."
+   },
+   {
+    "ad": "Yan kaçan rakip",
+    "aciklama": "Yavaşlama alanından yana doğru kaçan rakibe Q ya da W atmak çoğu zaman kazanılan takas demektir."
+   },
+   {
+    "ad": "Pasif takası",
+    "aciklama": "Güçlendirilmiş saldırı hazır olduğunda rakip bunu görür ve duyar. Ya rakibi yem olarak geri çekilmeye zorla ya da saldırıları ve Q tatlı noktalarıyla bekleme süresini kısaltıp beklemediği anda kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q-E hizalama",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q'nun hazırlanması sırasında E kullan: Q iptal olmaz, Aatrox kaydığı yerden vurur. Rakip tatlı noktadan kaçarsa E ile onu tekrar uca denk getir.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Üçlü Q + E",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Takası uzatmak için üç Q'yu da kullan, son Q'yu tutturmak için E'yi sakla. Q'lar arasında saldırı ekle: pasifin bekleme süresi her saldırıda kısalır.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 3 dalış",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W'yi at, hemen E-Q ile rakibi yerinde tut; ardından saldırı-Q2 ve saldırı-Q3 ile devam et.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q-Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'nun hazırlanması sırasında Sıçra kullan: Q, Sıçra ile vardığın yerden çıkar. Doğru yapılınca rakibin tepki şansı neredeyse yoktur.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam kombo + Sıçra",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q",
+     "E",
+     "F"
+    ],
+    "aciklama": "W-E-Q art arda, sonra saldırı-Q2, saldırı-Q3; üçüncü Q havadayken E ve Sıçra ile tatlı noktayı garantile.",
+    "seviye": "uzman",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - E iptali",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E temel saldırı zamanlayıcısını sıfırlar: saldırının hasarı çıktığı an E kullanmak bitiş animasyonunu atlar ve hemen bir saldırı daha yaptırır.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q sırasında E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "E, Q'yu iptal etmeden Q'nun hazırlanması sırasında kullanılabilir (tersi de geçerli). Q, Aatrox'un hazırlanma sonunda bulunduğu yerden çıkar.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q sırasında Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Sıçra Q'nun hazırlanması sırasında kullanılabilir; Q'nun yönü sabit kalır ama konumu Sıçra'nın indiği yer olur.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Tatlı nokta pasifi hızlandırır",
+    "aciklama": "Şampiyonlara vuran saldırı ve yetenekler pasifin bekleme süresini 2 saniye, Q tatlı noktası ise 4 saniye kısaltır. Kalkan büyüsüne çarpsa bile kısaltma çalışır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q'yu erken bırak, bekleme süresi kısalsın",
+    "aciklama": "Q'nun bekleme süresi uzun ve üç vuruş da kullanılmazsa sonradan başlar. Sadece dürtmek istediğinde ilk Q'dan sonra devam etmezsen Q daha erken tekrar hazır olur.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "3. Q'nun merkezi önemli",
+    "aciklama": "1. ve 2. vuruş hasar alanının kenarına değmek yeterliyken tatlı nokta ve 3. vuruş için rakibin merkezinin alanın içinde olması gerekir; 3. Q'yu tam üstüne yerleştir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E duvar arasından kaydırır",
+    "aciklama": "E, dar duvar aralıklarından (ör. kuzgun kampı duvarları) geçebilir ve duvar üzerinden menzil 500'e çıkar. Kaçışta bu kısa yollar hayat kurtarır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q sırasında yana kayarak kaç",
+    "aciklama": "Q'yu hazırlarken yana ya da geri E atarak rakibin yeteneklerinden kaçabilir, aynı anda Q'yu yeni açıyla isabet ettirebilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R öldürmeyle uzar",
+    "aciklama": "R 10 saniye sürer; şampiyon öldürmesi süreyi 5 saniye uzatır (başlangıç süresini geçmez). Savaşın ortasında açıp öldürmelerle zinciri sürdür.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R canlanmada da geçerli",
+    "aciklama": "R'nin iyileşme artışı dirilme etkilerine de uygulanır; Koruyucu Melek gibi bir eşyayla dirilince R'nin artışı yeniden kazandığın cana eklenir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Pasifi elle aç",
+    "aciklama": "Pasif, W menzilinde rakip şampiyon olunca kendiliğinden güçlü duruşa geçer; istersen Ctrl+5 ile elle değiştirebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q'dan sonra kısa saldırı kilidi",
+    "aciklama": "Q'dan hemen sonra kısa bir süre temel saldırı yapamazsın; bu boşluğu E ile (E de saldırı zamanlayıcısını sıfırlar) ya da bir sonraki Q ile doldur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W'den kaçış hızı",
+    "aciklama": "W'nin zincirinden düz bir çizgide kaçabilmek için rakibin çok yüksek hıza ihtiyacı vardır; atılımı olmayan rakibe W isabet ettiysen zincirin geri çekmesi neredeyse kesindir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Irelia",
+     "plan": "Hareketliliği ve hasar azaltmasıyla en zor eşleşmelerden. E'sinden kaç, büyük minyon dalgasında Q'larınla atılımlarına fırsat verme ve asla fazla ileri gitme."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "Seni uzaktan döver ve Q'larından kaçar. İlk eşya olarak Gecenin Kıyısı gibi bir kalkan eşyası tercih edilir; dalgayı kulene yakın tut."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Hızlıdır ve kombolaması zordur. Cıva Ayakkabıları ve dayanıklılık eşyalarına kadar sabırlı ol; E'si (tek kaçışı) harcanınca saldır."
+    },
+    {
+     "sampiyon": "Fiora",
+     "plan": "W savuşturması Q'nu cezalandırır; W bekleme süresini takip et ve Q'yu W'si yokken at."
+    },
+    {
+     "sampiyon": "Riven",
+     "plan": "Mesafeni koru, W'sini (sersemletme) harcat, Tutuşturma'sına saygı göster."
+    },
+    {
+     "sampiyon": "Kled",
+     "plan": "Erken savaşma; Q'sundan yana kaçın, atından düşünce cezalandır."
+    },
+    {
+     "sampiyon": "Pantheon",
+     "plan": "Q'larından kaç, gerekirse kule altında son vuruş yap; uzun takası seviye 6 sonrası düşün."
+    },
+    {
+     "sampiyon": "Yone",
+     "plan": "W'sini (kalkan) harcat, sonra takas yap; aşırı ileri gitme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Dr. Mundo",
+     "plan": "Yakın kal ve sürekli Q ile döv; iyileşme azaltıcıyı erken alırsa dikkat et."
+    },
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "Yavaş tank; Q tatlı noktaları kolay isabet eder."
+    },
+    {
+     "sampiyon": "Sion",
+     "plan": "Q'sunu yana kayarak boşa çıkar ve tatlı noktalarla cezalandır."
+    },
+    {
+     "sampiyon": "Nasus",
+     "plan": "Erken baskı kur, yük biriktirmesine izin verme."
+    },
+    {
+     "sampiyon": "Olaf",
+     "plan": "Baltasından kaç, R'si açıkken savaşma; R biterken Q zinciriyle cezalandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Q'nun havaya kaldırmalarıyla rakip ön hattı ve dalışları durdur; tatlı noktalar takım savaşında da kontroldür.",
+   "R'yi savaşın ortasında aç ki öldürmelerle süresini uzatabilesin; R olmadan geç oyun savaşına girme.",
+   "Geç oyunda tek başına kenar koridorda kalmak yerine Baron ve Yaşlı Ejder etrafında taşıyıcılarını koru.",
+   "Geç oyunda ölmek takımını yaklaşık bir dakika eksik bırakır; ön hatta savaş ama gereksiz yere ölme."
+  ],
+  "makro": [
+   "Orta oyun en güçlü dönemin: kenar koridoru ittir, hedefleri al ve önemli noktalara göz kur.",
+   "Seviye 4 ve Boşluklar (Void Grubs) erken oyunun ana hedefleridir; ormancınla bunlara oyna.",
+   "Geç oyunda tek başına ittirmeyi bırak, takımla gruplaş."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Tatlı nokta",
+    "hedef": "Antrenman Modu'nda kuklaya üç Q'yu da tatlı noktadan vurmaya çalış; hasar sayılarındaki farkı gözle."
+   },
+   {
+    "adim": "2. Q-E hizalama",
+    "hedef": "Kukla tatlı noktanın dışındayken Q hazırlarken E ile kayarak onu uca denk getir."
+   },
+   {
+    "adim": "3. W kurulumu",
+    "hedef": "W'yi at, zincir dolarken kuklanın düşeceği yere Q tatlı noktasını yerleştir."
+   },
+   {
+    "adim": "4. Q-Sıçra",
+    "hedef": "Q'yu hazırlarken Sıçra kullanarak vuruş yerini değiştir; zamanlamayı otomatikleştir."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta tatlı nokta isabet oranına ve rakibin önemli büyüsünü harcatmadan girmemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Irelia, Vayne, Yone gibi rakiplere karşı fazla ileri gitmek.",
+   "Geç oyunda R hazır değilken savaşa girmek.",
+   "Q'yu kaçabilecek ya da hasarı engelleyebilecek (savuşturma, kalkan) rakiplere boşa atmak.",
+   "R'yi ilk fırsatta açıp öldürmeyle uzatamamak.",
+   "Geç oyunda gereksiz ölüm."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aatrox (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aatrox"
+   },
+   {
+    "ad": "Fundamentals of Aatrox, Season 16 (MOBAFire, 26.4)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-4-fundamentals-of-aatrox-season-16-guide-632525"
+   },
+   {
+    "ad": "Aatrox guide from JP Challenger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/aatrox-guide-from-jp-challenger-605029"
+   },
+   {
+    "ad": "D2 Aatrox OTP Complete guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/diamond-3-complete-season-14-aatrox-guide-630818"
+   },
+   {
+    "ad": "Mobalytics: Aatrox kombolar ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/aatrox/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
