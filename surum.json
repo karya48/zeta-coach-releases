@@ -1,6 +1,6 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "7cbe49c5e05fcab349f84ddba3aac8b42c54cd1c7cdc1baa2312ba8d10cc353a",
-  "notes": "Yeni derin şampiyon rehberi: potansiyel, güç eğrisi, koridor planı, takas, kombolar, animasyon iptalleri, usta incelikleri (kaynak sayısıyla), eşleşmeler, takım savaşı, alıştırma programı. İlk olarak Yasuo; diğer şampiyonlar sırayla ekleniyor."
+  "sha256": "29637f882faacc0c3a0338ec999f3c3e56b6019e7b78f02e150076b5de44c331",
+  "notes": "Illaoi derin rehberi eklendi; Illaoi counter listesi istatistiklere göre güncellendi (Mordekaiser, Vayne, Teemo, Kayle, Gwen, Pantheon, Sett)."
 }

@@ -83,5 +83,360 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Harsh Lesson"
   }
- ]
+ ],
+ "derin": {
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "potansiyel": {
+   "ozet": "Illaoi, savaşı kendi seçtiği alanda yapan bir bölge hakimidir. Duvarlara çıkan dokunaçları, ruhunu çektiği (E) rakibi sürekli döver ve her isabette onu iyileştirir. Doğru yerde, dokunaçların ortasında ve E isabet etmişken bire iki, hatta bire üç dövüşü kazanabilir; E kaçarsa ya da dokunaçlardan uzakta yakalanırsa sıradan ve yavaş bir yakın dövüşçüdür.",
+   "zorluk": "Orta",
+   "ogrenme": "Temel oyunu kolaydır ama ustalığı iki beceriye dayanır: E'yi isabet ettirmek ve dokunaçları doğru yere koymak (yerleşim zamanlaması). İlk maçlarda E'yi kaçırınca geri çekilmeyi öğrenmek en büyük adımdır.",
+   "tavan": "Usta bir Illaoi, dokunaç yerleşimini önceden planlar, rakibi E ile 'ruh ya da gemi' seçimine zorlar ve R'yi rakip kontrol büyüsünü atmak üzereyken kullanarak savaşı tek başına çevirir; kenar koridorda baskı kurarak rakip takımı ikiye bölür.",
+   "guclu": [
+    "Dokunaç alanı içinde inanılmaz uzun dövüş gücü ve iyileşme",
+    "E ile rakibe 'gel ya da ruhunu kaybet' ikilemi",
+    "R sonrası W bekleme süresi yarıya iner: kule ve şampiyon eritme",
+    "Bire çok dövüşte (1v2, 1v3) orta ve geç oyunda çok güçlü",
+    "Tanklara ve sabit savaşan yakın dövüşçülere karşı baskın"
+   ],
+   "zayif": [
+    "Atılımı yok; uzaktan dürten ve kaçan rakipler (Vayne, Teemo, Kayle, Kennen) onu yorar",
+    "Mordekaiser R'si onu dokunaçlarından ve ruhtan koparır",
+    "E kaçınca uzun süre takas gücü düşer",
+    "Erken oyunda (seviye 1-2) pasif oynamak zorunda kalabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "zayıf",
+    "not": "Takas yerine Q ile ilk minyonları al, rakibi uzaktan çiz. Seviye 2'de çok takas yapma."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "orta",
+    "not": "E açıldıktan sonra çoğu eşleşmede takas yapabilirsin; ama E'yi kaçırma, kaçırırsan geri çekil."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile kuşatma minyonlarını ve rakibi ezersin. R hazırken dalgayı ittir; ormancı gelirse çift öldürme çoğu zaman koridoru bitirir."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "İlk iki eşyayla kenar koridor baskısı ve bire çok dövüşler en güçlü dönemidir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşında ön hatta bölge kurar ama menzilli ve kontrol ağırlıklı takımlar onu uzaktan dağıtabilir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Q ile ilk üç minyonu al ve fırsat olursa rakibi Q'nun ucuyla çiz.",
+     "Erken oyun pasif geçer: son vuruş yap, dalgayı sana gelmeye bırak ve kulene yakın dondur."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "Seviye 3'te E açılınca çoğu eşleşmede takas yap, ama yalnızca dokunaçlarının yakınında.",
+     "Ornn, Sion gibi saf tanklar dışında erken uzun takastan kaçın.",
+     "Quinn gibi menzilli dürtücülere ve Darius gibi sert yakın dövüşçülere karşı dalga sana gelene kadar son vuruşları Q ile al.",
+     "Q'yu dikkatli at: gereksiz Q dalgayı rakip kulesine ittirir."
+    ]
+   },
+   {
+    "evre": "Seviye 6",
+    "yap": [
+     "R hazırken dalgayı ittir; kuşatma minyonlarını ve rakibi aynı anda eziyorsun.",
+     "Son vuruşa gelen rakibe E at; kaçarsa hemen geri çekil.",
+     "Rakip ormancının dikkatini çeken 'paratoner' ol: R'n hazırken ormancı gelirse dokunaçların ortasında savaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "İlk dokunacın geri kalanını belirler: kırmızı tarafta kulenin önüne koymaya çalış (nehirden dönerken zordur), mavi tarafta koridordan döndüğün için ona göre yerleştir.",
+   "Dokunaçların yakınında dur ve minyonları dokunacından uzaklaştır; rakip minyonları siper alarak E'ni engelleyemesin.",
+   "Pasifin bekleme süresini takip et: dokunaçlar birbirine çok yakın çıkamaz, yanlış yere çıkan bir dokunaç daha iyi bir yeri kapatır.",
+   "Seviye 5-6'ya kadar rakibi E ile 'gemi' yapmak yerine Q ile dürt; gemi olan rakibin etrafındaki minyonlara da dokunaçlar vurur ve dalga kontrolünü kaybedersin.",
+   "Dalgayı çok yeteneğe dayalı temizlediğin için mana kritik: Aklın Varlığı ya da Mana Akışı Bandı rünleri bu yüzden yaygındır."
+  ],
+  "takas": [
+   {
+    "ad": "Temel takas",
+    "aciklama": "E - saldırı - W - Q - saldırı. Q'yu bir saldırıdan ya da W'den hemen sonra at. Ruh menzilden çıkmak üzereyse W'den önceki saldırıyı atla ki ruh rakip kaçmadan ölsün."
+   },
+   {
+    "ad": "Ruh mu, gemi mi?",
+    "aciklama": "E isabet edince rakip seçim yapmak zorundadır: ruhunun yanında kalıp dövülür ya da kaçar ve ruh öldüğünde 'gemi' olur (dokunaçlar 4 saniye boyunca ona vurur ve yanında yeni dokunaçlar çıkar). Ruha odaklan; rakip gemi olursa takas çoğu zaman senindir."
+   },
+   {
+    "ad": "Q ile ruh + şampiyon",
+    "aciklama": "Ruhu çektikten sonra Q'yu ruhla rakip aynı çizgide olacak şekilde at: ruha giden hasarın bir kısmı rakibe de yansır, rakip ayrıca doğrudan vurulur."
+   },
+   {
+    "ad": "Rakip E'den kaçarsa",
+    "aciklama": "E kaçtığında 12-16 saniye boyunca takas gücün çok düşer; o süre boyunca dövüşe girme, sadece son vuruş yap."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Ruhu çek, saldırı ile başla, W ile dokunaçları ruha vurdur, Q'yu ruh ve rakip aynı çizgideyken at, bir saldırıyla bitir.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R takası",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Önce ruha hasar ver ki rakip menzile girmeye zorlansın, sonra R. Rakip gemi olunca az canlı ruh hemen ölür ve dokunaçlar ona kendiliğinden vurmaya başlar. R süresince W'nin bekleme süresi yarıya indiği için her saldırıdan sonra W bas.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R'nin animasyonu sırasında Sıçra kullan: inişi rakiplerin üzerine taşırsın. Önce Sıçra kullanırsan rakip tepki verir; sıra her zaman R sonra Sıçra.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "W ile mesafe kapat, E",
+    "tuslar": [
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W ile rakibe atıl; yakından E kaçırması zor. Rakip kaçarken E'yi geç atarsan ona tepki için daha az zaman kalır.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takım arkadaşının kontrolüyle E",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "Morgana Q, Thresh Q gibi bir kontrol büyüsü isabet edince E at: sabitlenmiş rakibe E neredeyse garantidir.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - W iptali",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "W, temel saldırı zamanlayıcısını sıfırlar. Yakın takasta önce saldır, hasar çıkar çıkmaz W bas: saldırının bitiş animasyonunu atlar ve hemen ikinci bir saldırı yaparsın.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Saldırı - Q iptali",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q da saldırının bitiş animasyonunu iptal edebilir; Q'yu bir saldırının hemen arkasından atmak takasın en verimli sırasıdır.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R anında W'yi spamle",
+    "aciklama": "R süresince W'nin bekleme süresi yarıya iner. R'den hemen sonra W kullanmak dokunaçların anında vurmasını sağlar; R boyunca her saldırıdan sonra W bas. Kule eritmek için de çok etkilidir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R ile kontrolü boşa çıkar",
+    "aciklama": "R'nin başında yerden itilme etkilerine karşı bağışıklık kazanırsın. Rakip seni havaya kaldırmak ya da itmek üzereyken R'ye bas.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R dokunaçlarının yeri",
+    "aciklama": "R her isabet eden şampiyon için bir dokunaç çıkarır (en fazla 6, 8 saniye). Dokunaçlar 700 birim uzağa, isabet sayısına göre farklı açılara çıkar; duvar varsa duvara yapışır. Ruh ve klonlar da sayılır: önce E ile ruhu çekip sonra R atarsan bir dokunaç fazladan gelir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Gemi tanka E",
+    "aciklama": "Takım savaşında E'yi rakip tanka atıp R'ye girmek, gemi olan tankın yanında sürekli dokunaç çıkmasını sağlar; tank savaştan kaçamaz ve dokunaçlar onun etrafındaki herkese baskı kurar.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W duvardan atlatır",
+    "aciklama": "W'nin atılımı küçük duvarları aşar. Kurbağa (Gromp) gibi canavarlara ya da bir totem gözüne W atarak kaçış ya da yaklaşma yolu açabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Çalılıktan E",
+    "aciklama": "Kontrol totemiyle çalılığı temizleyip ya da rakibin görmediği bir yerden E atmak isabet şansını artırır. Rakip seni görmüyorsa E'ye tepki veremez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Gemi ölümle temizlenir",
+    "aciklama": "Gemi olan rakip ancak seni öldürürse işaretinden kurtulur. Gemi işaretli rakip 4 saniye boyunca kaçamıyorsa dokunaçların ortasında kalmaya devam et.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q dokunaç hasarını düşürebilir",
+    "aciklama": "Aynı rakibe 0,66 saniye içinde birden fazla dokunaç vurursa sonraki vuruşların hasarı yüzde 50 azalır (en fazla yüzde 75). Q da dokunaç sayılır: W ile dokunaçlar vurduktan hemen sonra Q atmak Q'nun ve sonraki dokunaçların hasarını düşürür. Q'yu dokunaç vuruşlarının arasına yerleştir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ruh kuleden yarım hasar alır",
+    "aciklama": "Ruh kule atışlarından yarı hasar alır, iyileştirilemez ve kalkan alamaz. Kule altında E isabet ettirsen bile ruhu öldürmek normalden uzun sürer.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dokunaçların uyuması",
+    "aciklama": "Sen ya da gemi olan rakip 2000 birim yakında değilse dokunaçlar uykuya geçer ve 30 saniye sonra kaybolur. Kenar koridorda baskı kurarken dokunaç ağını korumak için çok uzaklaşma.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Mordekaiser",
+     "plan": "En zor eşleşmelerden: R'si seni dokunaçlarından ve ruhtan koparıp kendi alanına çeker, orada dokunacın yoktur. Q'sundan kaç, R'sini yemeden önce canını yüksek tut ve R'sini harcayana kadar uzun takasa girme. OTP rehberine göre bu eşleşmede Cıva Kuşağı almak işe yaramaz."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "Seni sürekli uzaktan vurur ve E'den takla ile kaçar. Takla atmasını bekleyip E at; dalgayı kulene yakın tut ve ormancıyla birlikte oyna."
+    },
+    {
+     "sampiyon": "Teemo",
+     "plan": "Kör edici ve hızlı; seni uzaktan yorar. Dokunaçlarının yanında kal, E'yi kör edilmediğin anlarda at, dalgayı kendi tarafında tut."
+    },
+    {
+     "sampiyon": "Kayle",
+     "plan": "Erken zayıftır ama koridorda seni dürterek oyalar; seviye 6 öncesinde E ile cezalandır, geç oyuna kadar baskıyı bırakma."
+    },
+    {
+     "sampiyon": "Gwen",
+     "plan": "W'si (sis) seni dışarıda bırakır ve dokunaçları atlatır; sisin içine dalma, sisten çıkmasını bekle."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Hareketliliği ve sersemletmeleriyle seni oyalar. Dalgayı kulene yakın tut, E'yi atılımı (E) yokken at."
+    },
+    {
+     "sampiyon": "Sett",
+     "plan": "W'sinin ortası gerçek hasar verir ve R'si seni dokunaçlarından uzağa sürükleyebilir. W'sinin ortasında durma, dokunaçlarından uzaklaşma."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Pasif iyileşmesi ve R'si iyileşmeye dayalı oyununu cezalandırır; canın düşükken savaşma."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Akali",
+     "plan": "Dokunaçlarının içine girmek zorunda kalır; sisini atıp yaklaştığında W-E ile cezalandır."
+    },
+    {
+     "sampiyon": "Jayce",
+     "plan": "Çekiç formunda yakına geldiğinde dokunaçların onu ezer."
+    },
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "Yavaş tank; E ve dokunaçlarla rahat kazanılan eşleşme."
+    },
+    {
+     "sampiyon": "Ornn",
+     "plan": "Saf tanklara karşı erken takas yapabildiğin nadir eşleşmelerden."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Hayatta kalabileceğin ve E'yi tetikleyebileceğin şekilde kendi dokunaçlarının içinde konumlan.",
+   "Her E isabeti rakibi ya ondan kaçmaya ya da dokunacı temizlemeye zorlar; bu, takımına birkaç değerli saniye kazandırır.",
+   "Senin hayatta kalman değil, savaşın kazanılması önemli: rakipleri üzerine çekmek taşıyıcılarının hasar vermesini sağlar.",
+   "Rakip dar bir koridorda toplanmışsa Sıçra + R (E olmasa bile) savaşı tek başına bitirebilir.",
+   "Leona, Rell, Diana gibi dalış takımlarına karşı takımında ön hat yoksa grupla oyna; sen bu takımlara karşı çok güçlü bir ön hatsın."
+  ],
+  "makro": [
+   "Üsse dönünce karar ver: kenar koridorda ittirmek mi, hedef için grupla oynamak mı.",
+   "Rakip üst koridorcu takım savaşında güçlüyse sen kenar koridoru ittir; rakip güçlü bir kenar koridorcuysa onun baskısına karşı dur.",
+   "Baron ya da ejder öncesinde baskı kur: Işınlan hazırsa rakip ya kuleyi ya hedefi kaybetmek zorunda kalır. Ejder için üstü, Baron için altı ittir.",
+   "Rakip sana iki üç kişi gönderirse ya Işınlan ile takımına katıl ya da orta-geç oyunda bire iki, bire üç dövüşü kabul et; Illaoi bunları kazanabilir.",
+   "İttirdiğin taraftaki ormanı bol göz koyarak aydınlat ki rakip rotasyonlarını erkenden gör."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Antrenman Modu: dokunaç yerleşimi",
+    "hedef": "Koridorda pasifin bekleme süresini izleyerek dokunaçların nereye çıktığını gözle, kule önüne ve çalılık yanlarına dokunaç ağı kurmayı dene."
+   },
+   {
+    "adim": "2. Temel takas",
+    "hedef": "Kuklaya E at, sonra saldırı - W - Q - saldırı sırasını akıcı yapana kadar tekrarla. Q'yu ruh ve kukla aynı çizgideyken at."
+   },
+   {
+    "adim": "3. R + W",
+    "hedef": "R'den hemen sonra W bas ve R boyunca her saldırıdan sonra W'yi tekrarla; W'nin bekleme süresinin yarıya indiğini gör."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R'ye bastıktan sonra animasyon sırasında Sıçra kullanarak inişi kaydır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi yalnızca isabet şansı yüksekken at ve E kaçınca geri çekilmeyi alışkanlık haline getir."
+   }
+  ],
+  "hatalar": [
+   "E'yi kaçırdıktan sonra savaşa devam etmek.",
+   "Dokunaçlardan uzakta, açık alanda savaşa girmek.",
+   "Erken seviyelerde rakibi gemi yapıp dalga kontrolünü kaybetmek.",
+   "Q'yu dokunaçlar vurduktan hemen sonra atıp hasarı düşürmek.",
+   "R'den önce Sıçra kullanıp rakibe tepki süresi vermek.",
+   "R boyunca W'yi kullanmayı unutmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Illaoi (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Illaoi"
+   },
+   {
+    "ad": "Illaoi OTP Advanced Guide (MOBAFire, 26.19)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-19-illaoi-otp-advanced-guide-618052"
+   },
+   {
+    "ad": "Ultimate Guide to Tentacle Domination (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s11-ultimate-guide-to-tentacle-domination-590897"
+   },
+   {
+    "ad": "Illaoi eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/illaoi/counter"
+   },
+   {
+    "ad": "Illaoi eşleşme istatistikleri (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/champions/illaoi/counters"
+   }
+  ],
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
