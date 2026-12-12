@@ -86,5 +86,345 @@
    ],
    "aciklama": "Riot'un pasif açıklamasına göre: bir yetenek kullanılırken saldırı veya hareket komutu verirsen yetenek bitince kısa bir atılma yaparsın ve sonraki saldırın güçlenir."
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ambessa, enerjiyle oynanan, her yetenekten sonra kısa bir atılım (pasif) yapabilen ve bu atılımlarla saldırılarını güçlendiren bir dövüşçü-suikastçıdır. Yetenek - atılım - güçlendirilmiş saldırı ritmini doğru kuran Ambessa uzun dövüşlerde çok güçlüdür ve R'siyle hattın en uzağındaki rakibi yakalayıp bastırır. Ritim bozulduğunda (enerji biterse, kontrol yerse) hasarı ve hareketliliği bir anda düşer.",
+   "zorluk": "Zor",
+   "ogrenme": "Asıl beceri her yetenekten sonra hareket ya da saldırı komutu vererek pasif atılımını yönlendirmek ve atılımlar arasında güçlendirilmiş saldırıları kaçırmamaktır. Enerji yönetimi ve Q'nun iki aşaması ikinci adımdır.",
+   "tavan": "Usta bir Ambessa, her yetenek sonrası atılımı rakibin yeteneklerinden kaçmak ya da açı değiştirmek için kullanır, W'nin kalkanını tam rakibin hasarına denk getirerek güçlü yer sarsıntısı yapar, Q'nun dış kenarıyla çift hasar verir ve R'yi arka hattaki taşıyıcıya atarak takım savaşını açar.",
+   "guclu": [
+    "Her yetenek sonrası atılımla çok yüksek hareketlilik",
+    "Uzun takaslarda güçlü (pasif saldırılar, R'nin pasif iyileşmesi)",
+    "R ile hattın en uzağındaki hedefi yakalayıp bastırma",
+    "Tanklara ve yavaş dövüşçülere karşı baskın"
+   ],
+   "zayif": [
+    "Atılımları araziden geçemez ve yere bağlama/sabitleme ile durur",
+    "Enerji bitince ritim çöker",
+    "Kısa takasta patlama yapan ve menzilli rakipler (Teemo, Kennen, Varus) onu yorar",
+    "R'nin hazırlanma süresi uzun; kalkan ve kontrol bağışıklığı boşa çıkarır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "orta",
+    "not": "Yetenek - atılım - saldırı ritmini kurarak kısa takaslar yap; menzilli rakiplere karşı sabırlı ol."
+   },
+   {
+    "evre": "Seviye 4",
+    "durum": "güçlü",
+    "not": "Ana saldırı yeteneğine ikinci puan ile ilk güç sıçraması."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile hem öldürme hem dalış gelir; R'nin pasifi yeteneklerinle iyileşmeni sağlar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Kenar koridor düellolarında ve kanattan dalışta güçlü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "İstatistiklere göre uzun maçlarda kazanma oranı yükselir; R ile arka hattı açmak ana görevi."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Her yetenekten sonra hareket ya da saldırı komutu vererek atıl ve güçlendirilmiş saldırıyı kullan; saldırı enerji yeniler.",
+     "Menzilli rakiplere karşı dalgayı kendi tarafında tut, yetenekleri boşa harcayıp enerjiyi bitirme."
+    ]
+   },
+   {
+    "evre": "Seviye 4-5",
+    "yap": [
+     "Q'nun dış kenarıyla vurmaya çalış (çift hasar); isabet edince 4 saniye içinde ikinci Q'yu kullanabilirsin.",
+     "Rakibin önemli yeteneği bekleme süresindeyken uzun takasa gir; uzun takaslar senindir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi rakip kalkan ya da kontrol bağışıklığı yokken kullan; aksi halde ona ışınlanırsın ama bastırma uygulanmaz.",
+     "R kule menziline düşecek gibiyse oyun seni menzilin dışına yerleştirir; kule altı rakibe R atabilirsin ama sonrasını planla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Enerjiyle oynadığın için dalgayı yeteneklerle değil saldırılarla temizlemeye çalış; yetenekleri takasa sakla.",
+   "Menzilli ve dürtücü rakiplere karşı dalgayı kulene yakın tut ve ormancınla oyna.",
+   "Tanklara ve yavaş dövüşçülere karşı dalgayı ittirip baskı kur; uzun takaslar senin lehinedir.",
+   "Orta oyunda kenar koridoru ittirip düelloları kabul et; geç oyunda takımla birlikte R ile arka hattı hedefle."
+  ],
+  "takas": [
+   {
+    "ad": "Yetenek - atılım - saldırı",
+    "aciklama": "Her yetenek bir pasif yükü verir (4 saniye, en fazla 3). Yetenekten sonra atıl ve hemen saldır: güçlendirilmiş saldırı ek menzil, saldırı hızı, hasar ve enerji verir. Bu ritmi kesmeden sürdürmek Ambessa'nın özüdür."
+   },
+   {
+    "ad": "W kalkanını zamanla",
+    "aciklama": "W'yi rakibin hasarı gelmeden hemen önce kullan: hazırlanma sırasında kalkan şampiyon, büyük canavar ya da kule hasarı emerse yer sarsıntısının hasarı artar. Erken basarsan kalkan boşa gider."
+   },
+   {
+    "ad": "E ile yavaşlat, Q ile bitir",
+    "aciklama": "E yavaşlatır ve atılımdan sonra bedavaya bir kez daha döner; E ile rakibi yavaşlatıp Q'nun ikinci vuruşunu (çizgi) isabet ettir."
+   },
+   {
+    "ad": "Kısa takaslara karşı",
+    "aciklama": "Rakip kısa takas yapıp çekiliyorsa peşinden atılımlarla git ama enerjini takip et; enerji bitince geri çekil."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q - saldırı - W - saldırı - E",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Q ile başla, her yetenekten sonra atılıp saldır, W ve E ile devam et, ikinci Q ve gerekiyorsa R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E açılışı",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E ile yavaşlatarak başla; ardından Q, W ve ikinci Q ile her yetenek arasında güçlendirilmiş saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "W atılımı",
+    "tuslar": [
+     "W",
+     "Atılım"
+    ],
+    "aciklama": "W sırasında atılırsan yer sarsıntısı atılımın vardığı yerde olur; rakibe yaklaşırken ya da kaçan rakibe W'yi taşı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E çift dönüş",
+    "tuslar": [
+     "E",
+     "Atılım"
+    ],
+    "aciklama": "E'den sonra atılırsan vardığın yerde bedavaya bir kez daha dönersin: iki kez hasar ve yavaşlatma.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R sonrası atılım",
+    "tuslar": [
+     "R",
+     "Atılım",
+     "AA"
+    ],
+    "aciklama": "R'nin sonunda pasif atılımı önceden basılabilir; bastırma biter bitmez atılıp güçlendirilmiş saldırı yaparsın.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Yetenek sırasında atılımı önceden bas",
+    "tuslar": [
+     "Q",
+     "Atılım"
+    ],
+    "aciklama": "Q, E ve R'de atılım, yeteneğin kilit süresi sırasında önceden basılabilir ya da kilit bittikten sonraki 0,275 saniye içinde başlatılabilir; W'de bu pencere 0,25 saniyedir. Birden fazla komut verirsen son verdiğin hareket/saldırı komutu atılımın yönünü belirler.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Kilit sırasında Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q, W ve E'nin kilit süresinde Sıçra kullanılabilir (R'de kullanılamaz).",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Yetenek komutu atılımı iptal eder",
+    "aciklama": "Atılım için hareket ya da saldırı dışında bir komut (ör. başka bir yetenek) verirsen atılım iptal olur. Atılımı istiyorsan yetenekten sonra önce hareket/saldırı ver.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Atılım araziden geçmez",
+    "aciklama": "Pasif atılımı duvarlardan geçemez ve sabitlenince ya da yere bağlanınca kullanılamaz; kaçış planını açık alanda yap.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q'nun dış kenarı çift vurur",
+    "aciklama": "İlk Q'nun (yay şeklinde savurma) dış kenarı çift hasar verir; ikinci Q (çizgi) ise isabet ettiği ilk rakibe çift hasar verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R en uzaktakini yakalar",
+    "aciklama": "R, çizgideki en uzak rakip şampiyonun arkasına ışınlanır ve onu bastırır. Önde tank varsa bile arkadaki taşıyıcıyı hedefleyebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R kalkan ve bağışıklığa çarpınca",
+    "aciklama": "Hedefte büyü kalkanı, kontrol ya da itme bağışıklığı varsa R yine ışınlar ama bastırma, hasar ve sersemletme uygulanmaz. Bu durumlarda R'yi bekle.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R'nin pasifi iyileştirir",
+    "aciklama": "R öğrenildiğinde pasif olarak zırh delme ve aktif yeteneklerinle verdiğin hasarın bir kısmı kadar iyileşme sağlar; uzun takasların gücü buradan gelir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R sırasında Sıçra yok",
+    "aciklama": "R hazırlanırken ve bastırma sırasında Sıçra, Işınlan ve eşyalar kullanılamaz; R'den önce konumunu ayarla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R kule menziline indirmez",
+    "aciklama": "R'nin ışınlanma noktası rakip kule menzilindeyse oyun seni menzilin dışına yerleştirir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Teemo",
+     "plan": "Kör edişi güçlendirilmiş saldırılarını boşa çıkarır ve seni uzaktan yorar. Q kör ediciyi kullandıktan sonra gir."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Menzili ve sersemletmesiyle seni durdurur. Sersemletme işareti doluyken yaklaşma, E'si (kaçış) bitince gir."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Koridorun ilk 15 dakikasında çok baskı kurar; dalgada atılımlarıyla sana uzun takas dayatır. Pasifi dolu değilken takas yap."
+    },
+    {
+     "sampiyon": "Warwick",
+     "plan": "Can çalması ve R'si (bastırma) uzun takasta seni yener. Canını yüksek tut, R'sini harcatmadan derin girme."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si atılımlarını durdurur ve duvara itmesi seni yakalar. W'si bekleme süresindeyken gir, duvar kenarında durma."
+    },
+    {
+     "sampiyon": "Camille",
+     "plan": "Düelloda güçlü ve R'si seni kapana kıstırır. Kısa takas yap, R'si hazırken uzun düelloya girme."
+    },
+    {
+     "sampiyon": "Varus",
+     "plan": "Uzaktan dürter ve E'si iyileşmeni azaltır. Dalgayı kendi tarafında tut ve ormancınla oyna."
+    },
+    {
+     "sampiyon": "Pantheon",
+     "plan": "Noktadan tıklamalı sersemletmesi ritmini keser. W'si bekleme süresindeyken takas yap."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Trundle",
+     "plan": "Uzun takaslarda üstünsün; sütununu atılımlarla aş."
+    },
+    {
+     "sampiyon": "Dr. Mundo",
+     "plan": "Tanklara karşı R'nin zırh delmesi ve uzun takas gücün avantaj sağlar."
+    },
+    {
+     "sampiyon": "Cho'Gath",
+     "plan": "Q'sundan atılımla kaç ve uzun takasla döv."
+    },
+    {
+     "sampiyon": "Rumble",
+     "plan": "Q alevinden atılımla çık; aşırı ısındığında saldır."
+    },
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "Yavaş tank; ritmini kesecek bir şeyi yok."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi rakip takımın arkasındaki taşıyıcıya at: R hattın en uzağındaki şampiyonu yakalar.",
+   "R'den önce rakibin kontrol büyülerinin ve kalkanların harcanmasını bekle.",
+   "Savaşın içinde her yetenekten sonra atılarak yer değiştir; sabit durursan kontrol yersin.",
+   "Enerjini takip et: enerji bitince birkaç güçlendirilmiş saldırıyla enerji toplamadan yeni bir girişe kalkma."
+  ],
+  "makro": [
+   "Orta oyunda kenar koridorda düelloları kabul et; uzun takaslarda çoğu üst koridorcuyu yenersin.",
+   "Geç oyunda takımla birlikte ol; R ile arka hattı açmak tek başına ittirmekten değerlidir.",
+   "Rakibin menzilli dürtücüsü varsa erken oyunda ormancınla baskın planla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Atılım ritmi",
+    "hedef": "Antrenman Modu'nda her yetenekten sonra farklı yönlere hareket komutu vererek atılımı yönlendir ve hemen saldır."
+   },
+   {
+    "adim": "2. Q dış kenarı",
+    "hedef": "İlk Q'yu kuklanın tam kenarına denk getir, ikinci Q'yu çizgi olarak isabet ettir."
+   },
+   {
+    "adim": "3. W zamanlaması",
+    "hedef": "Kuklaya değil, saldıran bir rakibe karşı W'yi hasar gelmeden hemen önce kullan; güçlü sarsıntıyı gör."
+   },
+   {
+    "adim": "4. Tam kombo",
+    "hedef": "Q - saldırı - W - saldırı - E - saldırı - Q - R sırasını enerjin bitmeden tamamla."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta güçlendirilmiş saldırıları kaçırmamaya ve enerjiyi bitirmeden geri çekilmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yetenekten sonra atılım için hareket/saldırı yerine başka bir yetenek basıp atılımı iptal etmek.",
+   "Güçlendirilmiş saldırıları kullanmadan yetenek spamleyip enerjiyi bitirmek.",
+   "W'yi rakip hasarı gelmeden çok önce kullanıp kalkanı boşa harcamak.",
+   "R'yi kalkanlı ya da kontrol bağışık hedefe atmak.",
+   "Menzilli ve kör eden rakiplere karşı uzun takası zorlamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ambessa (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ambessa"
+   },
+   {
+    "ad": "In-depth Guide For Top & JG Ambessa (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/in-depth-guide-for-top-amp-jg-ambessa-ambessa-build-lol-extra-details-for-all-items-listed-643789"
+   },
+   {
+    "ad": "Mobalytics: Ambessa nasıl oynanır ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/ambessa/counters"
+   },
+   {
+    "ad": "Ambessa eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/ambessa/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
