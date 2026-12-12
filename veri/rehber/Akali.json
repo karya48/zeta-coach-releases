@@ -78,5 +78,361 @@
   "Seviye 6: R ile tek başına öldürme gücü.",
   "İlk eşya sonrası koridor ve yan bölge baskısı.",
   "Orta oyun yakalamaları."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Akali, enerjiyle çalışan, görünmezlik sisi (W) ve üç ayrı atılımıyla (E, iki aşamalı R) rakibin arka hattına dalıp çıkan bir suikastçıdır. Gücünü pasifindeki halkadan çıkınca gelen güçlendirilmiş saldırıdan ve sisin içinde görünmez kalmaktan alır. İyi oynandığında koridorda rakibini sürekli taciz eder ve takım savaşında iki üç hedefi tek başına öldürür; noktadan tıklamalı kontrol ve görünmezliği açan yeteneklere karşı ise çok kırılgandır.",
+   "zorluk": "Çok zor",
+   "ogrenme": "Önce pasif halkasının ne zaman oluştuğunu ve halkadan çıkıp güçlü saldırıyı nasıl alacağını, sonra E'nin iki aşamasını (geri takla ve işaretli hedefe dönüş) ve R'nin ikinci atılımını doğru canda kullanmayı öğrenmek gerekir.",
+   "tavan": "Usta bir Akali, takastan önce halkayı oluşturup güçlü saldırıyı hazırlar, sisini rakibin görünmezliği açan yeteneklerinden uzak kurar, E ile kendi sisine dönerek kaçar, R'nin iki atılımını Sıçra ile uzatıp arka hatta öldürür ve rakibin hiç göremediği yerden savaşa girer.",
+   "guclu": [
+    "Üç atılım ve görünmezlikle çok yüksek hareketlilik",
+    "Kısa takaslarda çok güçlü ani hasar",
+    "Sisin içinde takım savaşında hayatta kalma",
+    "Koridorda hem orta hem üst koridorda oynanabilme"
+   ],
+   "zayif": [
+    "Noktadan tıklamalı kontrol (Malzahar R, Lissandra R) ona karşı çok etkili",
+    "Görünmezliği açan yetenekler sisini boşa çıkarır",
+    "Erken oyunda enerji sınırlı; yanlış takas uzun süre geri dönmez",
+    "Tank ve sağlam takımlara karşı geç oyunda etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "orta",
+    "not": "Yakın dövüşçülere karşı pasif saldırı - Q - saldırı ile takas yapabilirsin; menzilli büyücülere karşı sabırlı ol."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "güçlü",
+    "not": "W ve E ile takas uzar ve kaçış gelir; rakibin önemli büyüsü bekleme süresindeyken gir."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R'nin iki atılımıyla öldürme menzili ve ikinci şans gelir; birçok eşleşmede ilk öldürme fırsatıdır."
+   },
+   {
+    "evre": "İlk eşya",
+    "durum": "çok güçlü",
+    "not": "İlk ana eşyayla (çoğunlukla Hextech Silahkılıç) dolaşma ve öldürme tehdidi zirveye çıkar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakip sağlamlaştıkça tek hedefi indirme gücü azalır; arka hatta yalnızca doğru anda gir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Takastan önce rakibe bir yetenekle halka oluştur ve halkadan çıkarak güçlendirilmiş saldırıyı hazırla.",
+     "Yakın dövüşçüye: güçlendirilmiş saldırı - Q - saldırı. Menzilli büyücüye karşı Q'larını boşa harcama, enerjin sınırlı."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Takas: güçlendirilmiş saldırı - Q - rakibe doğru W - saldırı - (seviye 3 sonrası) E.",
+     "E genellikle kombonun sonunda kullanılır; ölmek üzere olan bir minyonla E'yi sıfırlayabiliyorsan erken kullan.",
+     "Rakibin dalış ya da kontrol büyüsü bekleme süresindeyken gir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R1 ile gir, Q ve saldırılarla hasar ver, rakip canı düşünce R2 ile bitir (R2 eksik cana göre artar).",
+     "Sıçra + R menzilini bil; rakip güvende sandığı yerden yakalanır.",
+     "Sisin içinde seviye atlayıp rakibi şaşırtabilirsin."
+    ]
+   }
+  ],
+  "dalga": [
+   "Enerji sınırlı olduğu için dalgayı saldırılarla temizle, Q'yu takas ve dalga için dengeli kullan.",
+   "Rakibin ormancısı görünmüyorsa ve rakip görünmezliği açan bir yeteneğe sahipse sisin içinde fazla ileri gitme.",
+   "İlk eşyandan sonra dalgayı ittir ve yan koridorlara dolaş: Akali'nin en güçlü olduğu an kenar koridor çatışmalarıdır.",
+   "Zor menzilli eşleşmelerde Doran Kalkanı ve sabırlı son vuruş, kazanılmış bir koridordan iyidir."
+  ],
+  "takas": [
+   {
+    "ad": "Halka hazırlığı",
+    "aciklama": "Bir yetenekle rakibe vurduğunda etrafında görünmez bir halka çıkar. Halkadan çıkınca hız ve iki kat menzilli güçlendirilmiş saldırı kazanırsın. Takasa girmeden önce halkayı oluşturup çıkarak saldırıyı hazırla."
+   },
+   {
+    "ad": "Kısa takas",
+    "aciklama": "Güçlendirilmiş saldırı - Q - geri çekil. Enerji yerine geldikçe tekrarla."
+   },
+   {
+    "ad": "Sis takası",
+    "aciklama": "Q at, rakibe doğru W kur, saldır ve gerekirse E ile çık. Sisin içinde rakip seni göremez ama saldırı ya da yetenek kullanınca kısa süre görünürsün."
+   },
+   {
+    "ad": "Rakibin büyüsünü harcat",
+    "aciklama": "Akali'nin takası, rakibin önemli büyüsü (Lissandra W, Galio E, Vex korkusu gibi) harcanınca başlar; o büyü hazırken içeri girme."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Seviye 1 takası",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Güçlendirilmiş saldırı ile başla, Q at, bir saldırıyla bitir. Yakın dövüşçülere karşı işe yarar.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çatışma kombosu",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile işaretle ve rakibe dön, güçlendirilmiş saldırı, Q, W ve tekrar güçlendirilmiş saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Suikast kombosu",
+    "tuslar": [
+     "R",
+     "E",
+     "AA",
+     "Q",
+     "R"
+    ],
+    "aciklama": "R1 ile gir, E ile işaretle, saldırı ve Q ile canı düşür, R2 ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R'nin iki atılımı da Sıçra ile uzatılabilir: atılım sırasında Sıçra kullanırsan atılım kesilir ama indiğin yerde temas ettiğin rakiplere yine hasar verirsin. Rakibin güvende sandığı mesafeden yakalarsın.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "R2 sırasında Q",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "İkinci R atılımı sırasında Q atarak hasarı atılımla aynı anda bindir.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "E2 sırasında Q ve R",
+    "tuslar": [
+     "E",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E'nin ikinci atılımı sırasında Q ve R kullanılabilir; hedefe varırken hasarı önceden yükle.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E2 sırasında yetenek",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E'nin işaretli hedefe dönüş atılımı sırasında Q ve R kullanılabilir; atılım bitmesini beklemeden hasar başlar.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kendi sisine E at",
+    "aciklama": "E'nin shurikeni ilk çarptığı rakibi ya da sisi işaretler. E'yi kendi sisine atarsan E2 ile sise geri dönebilirsin: hem kaçış hem görünmezliğe dönüş yolu.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E ile duvar atlama",
+    "aciklama": "E'nin geri taklası araziye çarpacaksa Akali sağa ya da sola kayar ya da duvara yapışır. Doğru açıyla durarak ince duvarları E ile atlayabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sisi açan yetenekleri bil",
+    "aciklama": "Bazı yetenekler sisin içindeki Akali'yi gerçek görüşle ortaya çıkarır: Twisted Fate R, Lee Sin Q ve R, Morgana R, Fizz R, Karma E, Kled Q ve E, Vex E, Malzahar R, Thresh Q, Caitlyn tuzak ve R, Illaoi E, Kai'Sa R, Mordekaiser R, Sett R, Yasuo R. Bu yetenekler hazırken sise güvenme.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Takastan önce halka",
+    "aciklama": "Takasa girmeden önce rakibe bir yetenekle vurup halkayı oluştur ve çık; böylece takası güçlendirilmiş saldırıyla açarsın ve ikinci güçlendirilmiş saldırıya da zaman kalır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R2 eksik cana göre vurur",
+    "aciklama": "R2'nin hasarı rakibin eksik canına göre yüzde 0'dan yüzde 200'e çıkar. R1'den sonra 2,5 saniye beklemek zorundasın ve 10 saniye içinde kullanmalısın: önce Q ve saldırılarla canı düşür, R2'yi en son kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sise geri girme gecikmesi",
+    "aciklama": "Sisin içinde saldırı ya da yetenek kullanınca kısa bir süre (seviyeye göre 1 ile 0,625 sn) tekrar görünmez olamazsın. Rakip bu anda yetenek atar; sisin içinde art arda saldırmak yerine vur ve kısa bir an bekle.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W enerji ve hız verir",
+    "aciklama": "W anında enerji yeniler ve hız verir; enerjin bittiğinde W ile hem kaçabilir hem de yeni bir takas için enerji kazanırsın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Atılım sırasında görünmez değilsin",
+    "aciklama": "Sisin içinde bile atılırken (E, R) ve geri dönüş (Recall) yaparken görünür olursun.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q'nun ucu yavaşlatır",
+    "aciklama": "Q'nun en uç menzilindeki rakipler kısa süre yavaşlar; kaçan rakibe Q'yu menzilin ucundan isabet ettir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Galio",
+     "plan": "W'si (alay) ve E'si girişlerini cezalandırır, R'si takımına destek olur. W'sini ve E'sini harcatmadan girme; koridorda sabırlı ol, kenar koridorda baskı kur."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Her atılımında pasifi güçlenir ve korku verir; E'si sisini açar. Korkusu hazırken atılma, takası korku bekleme süresindeyken yap."
+    },
+    {
+     "sampiyon": "Malzahar",
+     "plan": "R'si noktadan tıklamalı ve sisini açar; dalgayı temizlemen zorlaşır. R'si hazırken öldürme peşine düşme, Cıva Ayakkabıları ya da büyü direnci düşün."
+    },
+    {
+     "sampiyon": "Lissandra",
+     "plan": "W kökü ve R'si girişlerini durdurur. W'yi harcatmadan girme; R'sini taşıyıcına değil sana harcaması iyi bir takastır."
+    },
+    {
+     "sampiyon": "Twisted Fate",
+     "plan": "R'si sisini açar ve dolaşmalarıyla haritada baskı kurar. Erken koridorda baskı kur ve dolaştığında haber ver."
+    },
+    {
+     "sampiyon": "Taliyah",
+     "plan": "E'si (mayın tarlası) atılımlarını cezalandırır. E'si yokken gir, mayınların içine E ya da R ile atılma."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Üst koridorda menzili ve sersemletmesiyle seni yorar. Sersemletme yükü doluyken (3 işaret) yaklaşma."
+    },
+    {
+     "sampiyon": "Pantheon",
+     "plan": "Noktadan tıklamalı sersemletmesi (W) sisinde bile seni yakalar. W'si bekleme süresindeyken takas yap."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Yakın mesafeye gelmek zorunda; halka ve sis takasında üstünsün."
+    },
+    {
+     "sampiyon": "Yone",
+     "plan": "Q'larından E ile kaç, E'si (ruh) bitince geri döndüğü noktayı cezalandır."
+    },
+    {
+     "sampiyon": "Viktor",
+     "plan": "Hareketliliği az; W'si (kafes) dışında kalarak dal."
+    },
+    {
+     "sampiyon": "Azir",
+     "plan": "Askerlerinin dışından girip R'sini harcattıktan sonra öldür."
+    },
+    {
+     "sampiyon": "Orianna",
+     "plan": "Topu uzaktayken dal; R'sini sisinle boşa çıkarmaya çalış."
+    },
+    {
+     "sampiyon": "Ziggs",
+     "plan": "Kaçışı sınırlı; W'sinin (patlayıcı) bekleme süresinde dal."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaşı ilk sen açma: rakibin kontrol büyüleri ve görünmezliği açan yetenekleri harcanınca arka hatta gir.",
+   "Sisini rakip takımın tam ortasına değil, kenarına kur; görünmezliği açan yeteneklerin menzilinden uzak tut.",
+   "R1'i taşıyıcıya, R2'yi canı en düşük hedefe kullan; ikinci R hem öldürür hem çıkış yoludur.",
+   "E'yi kendi sisine ya da kaçış yönündeki bir rakibe atarak çıkış yolunu her zaman hazır tut."
+  ],
+  "makro": [
+   "İlk eşyadan sonra kenar koridorlara dolaş ve ormanda tek başına gezen rakipleri avla.",
+   "Kenar koridorda baskı kurarken rakibin dalga temizleyicisi gelirse sisle kaç; tek başına iki kişiyle savaşma.",
+   "Geç oyunda tek hedefi indirme gücün azalır; seçme oyununa ve takımın girişini takip etmeye odaklan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Halka ve güçlendirilmiş saldırı",
+    "hedef": "Antrenman Modu'nda kuklaya Q at, halkadan çık ve güçlendirilmiş saldırının iki kat menzilini gör."
+   },
+   {
+    "adim": "2. E2 dönüşü",
+    "hedef": "E'yi kuklaya ve kendi sisine atıp E2 ile dönmeyi dene; E2 sırasında Q kullan."
+   },
+   {
+    "adim": "3. R1 - R2",
+    "hedef": "R1 ile gir, 2,5 saniyeyi bekleyip R2'yi canı düşük kuklaya kullan; R2'nin eksik cana göre arttığını gör."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R atılımı sırasında Sıçra kullanarak menzili uzat; hangi mesafeden yakalayabildiğini öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta rakibin görünmezliği açan yeteneklerini ve kontrol büyülerini takip etmeye, onlar yokken girmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Rakibin görünmezliği açan yeteneği hazırken sise güvenmek.",
+   "Enerjiyi bitirip takasın ortasında savunmasız kalmak.",
+   "R2'yi rakip canı yüksekken erken kullanmak.",
+   "E'yi kombonun başında harcayıp kaçış yolunu kaybetmek.",
+   "Noktadan tıklamalı kontrolü hazır olan rakibe dalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Akali (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Akali"
+   },
+   {
+    "ad": "The Ultimate Guide to Akali the Rogue Assassin (MOBAFire, 26.18)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-ultimate-guide-to-akali-the-rogue-assassin-587802"
+   },
+   {
+    "ad": "Challenger Mid/Top Akali guide by Daito (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-23-challenger-mid-top-akali-guide-by-daito-in-depth-627712"
+   },
+   {
+    "ad": "Akali Top guide (MOBAFire, Xiott)",
+    "url": "https://www.mobafire.com/league-of-legends/build/akali-top-guide-614566"
+   },
+   {
+    "ad": "Akali eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/akali/counter"
+   },
+   {
+    "ad": "Akali eşleşme istatistikleri (lolalytics)",
+    "url": "https://lolalytics.com/lol/akali/counters/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
