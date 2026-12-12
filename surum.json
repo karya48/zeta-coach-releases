@@ -1,6 +1,6 @@
 {
-  "version": "1.9.7",
+  "version": "1.9.8",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c085e5f834b4706dd38e8d8f82f873f27ee0b7eb3a86008a260d171717c156df",
-  "notes": "Geliştirici paneli artık parolayla korunuyor."
+  "sha256": "3dc1837840b3ae48878dab90d634e10213d7a050539731b990cf755b43619b8a",
+  "notes": "Otomatik kabul: 'Kaçıncı saniyede kabul etsin' çubuğu (1 = hemen, 10 = kapanmadan 2 sn önce), sadece otomatik kabul açıkken görünür. Denetim düzeltmeleri."
 }
