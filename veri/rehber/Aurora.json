@@ -68,5 +68,331 @@
   "Seviye 6: R ile yakalama.",
   "İlk eşya sonrası yan koridor baskısı.",
   "Takım savaşında W sıfırlamalarıyla temizlik."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aurora, orta ve üst koridorda oynanan hareketli bir büyücüdür. Q ile işaretleyip geri çağırarak eksik cana göre artan hasar verir, W ile zıplayıp kısa süre görünmez olur, E ile rakibi yavaşlatıp kendini geri iter ve R ile kenarlarından diğer tarafa atlayabildiği bir alan yaratır. Pasifi rakiplerden kopardığı ruhlarla onu iyileştirir. Rakibin bekleme sürelerini harcatıp doğru anda giren bir Aurora, hem koridoru hem dolaşmaları domine eder.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'nun ikinci aşamasını hemen değil, rakibin canı düştükten sonra ya da en çok hedefe isabet edeceği anda kullanmak ve W'yi yalnızca net bir giriş ya da kaçış için harcamak ilk öğrenilecek şeylerdir.",
+   "tavan": "Usta bir Aurora Q ile minyonları ve rakibi aynı anda işaretleyip rakip dikkatsizken önüne geçerek geri çağırır, sert kontrolleri E ile tamponlar, R'nin kenarlarından atlayarak rakibin arkasına geçer ve öldürmelerle W'yi sıfırlayıp art arda giriş yapar.",
+   "guclu": [
+    "W ile zıplama ve kısa görünmezlik",
+    "R alanında kenarlardan karşıya atlama",
+    "Q ile eksik cana göre artan hasar ve güçlü dalga temizliği",
+    "Pasif ruhlarıyla iyileşme"
+   ],
+   "zayif": [
+    "Seviye 1-2'de en zayıf dönemi",
+    "Yetenekleri kısa menzilli; menzilli büyücüler zorlar",
+    "W ve R bekleme süresindeyken savunmasız",
+    "Suikastçılara karşı kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "zayıf",
+    "not": "En zayıf dönemi; Q'yu rakip son vuruşa gelirken minyonlarla birlikte işaretleyerek kullan."
+   },
+   {
+    "evre": "Seviye 4-5",
+    "durum": "orta",
+    "not": "Q ile dalga temizliği başlar; seviye 5'te Q ve saldırıyla dalgayı tek seferde temizleyip görüş ve hedefler için kullan."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Rakibi yarı cana kadar dürtüp R ile tam saldırı yaparsın."
+   },
+   {
+    "evre": "İlk eşya",
+    "durum": "güçlü",
+    "not": "Kayıp Bölüm (Lost Chapter) mana sorununu çözer; ilk eşyadan sonra çok daha agresif oynarsın."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R alanı ve W sıfırlamalarıyla takım savaşında çoklu hedef."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Seviye 1'de Q genellikle E'den iyidir: rakip son vuruşa gelirken Q'yu rakibe ve dalgaya birlikte at.",
+     "Yakın dövüşçülere karşı Q ile ikisini birden işaretleyip hızla geri çağırarak pasif yüklerini doldur.",
+     "Dalgaya erken saldırılarla vurarak öncelik ve dalga kontrolünü al."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Rakip son vuruş yaparken takas yap; mana ya da can azsa dürtmek yerine üsse dön.",
+     "Öncelik yoksa kuzgun kampına ya da orta çalılığa erken göz koy.",
+     "Seviye 4'te yaklaşık 1200 altınla Kayıp Bölüm için dön."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakibi yarı cana kadar dürtüp R ile gir.",
+     "Dalgayı tek seferde temizleyip görüş kur ve siste dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken oyunda dalgaya saldırılarla vur; öncelik ve dalga kontrolü sende olsun.",
+   "Seviye 7'de Q, Q geri çağırma ve E ile menzilli minyonları tek seferde öldürebilirsin.",
+   "Orta koridor önceliği sürekli sendeyse göz yerine Kahin Merceği'ne (Oracle Lens) geç.",
+   "Xerath ve Zoe gibi uzun menzilli rakiplere karşı koridorda bir göz tut."
+  ],
+  "takas": [
+   {
+    "ad": "Q'yu bekleterek geri çağır",
+    "aciklama": "Q'nun geri dönüşü rakibin eksik canına göre artar. Rakibe isabet ettikten sonra geri çağırmayı olabildiğince geciktir; önce canını düşür, sonra geri çağır."
+   },
+   {
+    "ad": "Minyon işaretli Q",
+    "aciklama": "Q'yu rakip ve minyonlara birlikte at. İlk vuruş rakibi kaçırsa bile geri çağırmayı bekle, rakip dikkatsizken önüne geç ve geri çağır: işaretli tüm minyonlardan dönen enerji rakibe büyük hasar ve yük verir."
+   },
+   {
+    "ad": "E tamponu",
+    "aciklama": "Kanca, Sion Q, Azir R ya da itme gibi sert kontrollere yakalandığın an E kullan; E geri itilmeni ve rakibi yavaşlatmanı sağlar."
+   },
+   {
+    "ad": "W'yi net girişe sakla",
+    "aciklama": "W'yi net bir tam saldırı ya da takas yoksa rakibin üzerine kullanma; kaçış aracın odur."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q - saldırı - Q",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q ile işaretle, saldırıyla pasif yükü ekle, Q'yu geri çağır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'nun hazırlanması sırasında Sıçra kullanarak Q'yu yeni konumdan at (Ahri'nin E - Sıçra'sı gibi).",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "W - Sıçra ve E - Sıçra",
+    "tuslar": [
+     "W",
+     "F"
+    ],
+    "aciklama": "W ve E de Sıçra ile birleştirilebilir; zıplamanın ya da itmenin yönünü son anda değiştirirsin.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R kenarından arkaya geçiş",
+    "tuslar": [
+     "R",
+     "W",
+     "W"
+    ],
+    "aciklama": "R alanını kur, W ya da E ile kenara çarparak rakibin arkasına geç; öldürme ile W sıfırlanırsa kenara tekrar W atıp öbür tarafa dön.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Seviye 6 tam saldırı",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Rakibi yarı cana kadar dürt, R ile gir; Q ve E'yi biraz geciktir ki rakip paniğe kapılıp kenara çarpsın (kenara çarpan rakip yavaşlar), sonra Q'yu geri çağır.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q geri çağırma tamponu",
+    "tuslar": [
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Q'nun geri çağırması, ilk atıştan kısa süre sonra açılır ve 0,66 saniyeye kadar önceden basılabilir; işaret kalmasa bile tampon çalışır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Öldürmeden önce W",
+    "aciklama": "W, hasar verdiğin bir şampiyon 3 saniye içinde ölünce sıfırlanır. Öldürmek üzereyken W'yi önceden kullan ki sıfırlanınca tekrar kullanabilesin (mana yine harcanır).",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sisten W ile tam görünmezlik",
+    "aciklama": "W'yi çalılıkta ya da sisin içinde kullanıp sonra rakibe yürürsen tamamen görünmezsin; görüş alanının içinde kullanırsan kısa bir an görünebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W duvar atlatır",
+    "aciklama": "W ile orta ve küçük duvarların üzerinden zıplayarak kaçabilir ya da kovalayabilirsin. R de küçük ve orta duvarları aşar.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R kenarı kontrolde bile çalışır",
+    "aciklama": "R alanının kenarına çarpmak seni sabitlenmiş ya da yere bağlanmış olsan bile karşı tarafa atıştırır; ilk R ise bu etkiler altında kullanılamaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kendi kendine dönen Q pasifi yeniler",
+    "aciklama": "Q'nun kendiliğinden geri dönmesi pasif yükünün 4 saniyelik süresini yeniler ve rakibi iki yükte bırakır; bir sonraki vuruşta ek hasar patlar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q'yu hemen geri çağır: ne zaman?",
+    "aciklama": "Rakipte İkinci Rüzgar ve Doran Kalkanı varsa ya da geri dönüş yolunda başka minyon ve şampiyonlara isabet edebileceksen Q'yu hemen geri çağır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R sırasında Sıçra yok",
+    "aciklama": "R'nin atılımı ve kenar atlamaları sırasında Sıçra kullanılamaz ve yetenek önceden basılamaz; Tutuşturma, Bitkinlik, Bariyer gibi diğer büyüler kullanılabilir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Katarina",
+     "plan": "W'yi E'si bekleme süresinde değilse ya da onu yemleyemiyorsan kullanma; R'sini E ya da Q ile kesmeye çalış."
+    },
+    {
+     "sampiyon": "Syndra",
+     "plan": "E'si hazırken W ile girme; Q ya da E'si bekleme süresindeyken gir ve seviye 6'ya kadar hayatta kal."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "E'sini (uyku balonu) attığında W ile kaç; tam saldırıya girerse R ile karşılık ver."
+    },
+    {
+     "sampiyon": "Orianna",
+     "plan": "Topunun karşı tarafında dur, topu kullandıktan hemen sonra baskı kur; Q-W kombosundan W ya da E ile kaç."
+    },
+    {
+     "sampiyon": "Viktor",
+     "plan": "Q ya da E'si bekleme süresindeyken W ile gir; seviye 6'ya kadar hayatta kal."
+    },
+    {
+     "sampiyon": "Annie",
+     "plan": "Sersemletildiğinde E ile onu yavaşlat; Tibbers'ı kaçırırsa W ile gir."
+    },
+    {
+     "sampiyon": "Tristana",
+     "plan": "E ya da Q'su yokken agresif ol; tam saldırı yoksa W ile girme."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "İstatistiklere göre zor; erken W kullanma, dalgayı koru ve canın azsa Işınlan ile dön."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Twisted Fate",
+     "plan": "Onunla sürekli takas yap; altın kart çekmeye çalışırken Q ile vur."
+    },
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Q'su bekleme süresindeyken takas yap; Q'dan sonra hemen geri çağırma."
+    },
+    {
+     "sampiyon": "Galio",
+     "plan": "E'sini kendi E'nle tamponla; uzun takaslar senin lehine."
+    },
+    {
+     "sampiyon": "Hwei",
+     "plan": "Q ya da E'sini yemle; W ya da E'si yokken ve canı yüzde 65'in altındaysa tam saldırı."
+    },
+    {
+     "sampiyon": "Lux",
+     "plan": "Q ve E bekleme sürelerine göre oyna; mesafe hatası yaparsa W ile gir."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "E'sine (12 sn) saygı göster; minyonların arkasında E'sini yemle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Rakibin bekleme sürelerini harcatmadan girme; Aurora'nın gücü doğru anda girmektedir.",
+   "R'yi rakipler toplandığında kur; alan kenarına çarpan rakipler yavaşlar ve sen kenarlardan atlayarak sürekli yer değiştirirsin.",
+   "Öldürmelerle W'yi sıfırlayıp bir sonraki hedefe geç.",
+   "Sert kontrollere karşı E'yi tampon olarak sakla."
+  ],
+  "makro": [
+   "Seviye 6 sonrası dalgayı tek seferde temizleyip görüş kur ve siste dolaş.",
+   "Dalgayı temizleyip hedefler için ormancına katıl.",
+   "Gerideyken dürtmeye çalışma; üsse dön ve eşyanı tamamla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q bekletme",
+    "hedef": "Antrenman Modu'nda Q'yu kuklaya at ve geri çağırmayı farklı zamanlarda yap; eksik cana göre hasarın arttığını gör."
+   },
+   {
+    "adim": "2. Minyon Q'su",
+    "hedef": "Q'yu minyon dalgasına at, kuklanın önüne geçip geri çağır; işaretli minyonlardan dönen hasarı gözle."
+   },
+   {
+    "adim": "3. R kenar atlaması",
+    "hedef": "R alanını kurup W ve E ile kenara çarparak karşı tarafa geç."
+   },
+   {
+    "adim": "4. W ile duvar",
+    "hedef": "Farklı duvarların üzerinden W ile zıplamayı dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q'yu erken geri çağırmamaya ve W'yi net bir giriş olmadan harcamamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu geri dönüş hasarı için bekletmek yerine hemen geri çağırmak.",
+   "Manan azken takası çok geciktirmek.",
+   "Net bir tam saldırı ya da takas olmadan W ile rakibe girmek.",
+   "Gerideyken dürtmeye çalışıp üsse dönmemek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aurora (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aurora"
+   },
+   {
+    "ad": "10x Challenger Peng's Aurora Guide (MOBAFire, 25.22)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-22-10x-challenger-pengs-aurora-guide-649256"
+   },
+   {
+    "ad": "Aurora rehberi (Tacter)",
+    "url": "https://tacter.com/lol/guides/new-aurora-guide-aurora-is-broken-new-bunny-mage-in-league-of-legends-41edb5f0"
+   },
+   {
+    "ad": "Aurora eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/aurora/counter"
+   },
+   {
+    "ad": "Mobalytics: Aurora eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/aurora/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
