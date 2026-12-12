@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5aa5654856262bf909ff90315162edb5fcc54099a5dc06e266688e95cad17075",
-  "notes": "Oyunda köşe bildirimleri ve sesli öneriler (ayrı ayrı açılır, varsayılan kapalı). Menü sadeleşti: Maç sırasında / Gelişimin / Kütüphane. Uygulama aşamaya göre doğru ekranı kendisi açar. Ban önerileri 'Sana göre' ve 'Meta' olarak ayrıldı, kaynağı yazar; ban sırasında tek tıkla istemcide işaretlenir."
+  "sha256": "6d9df241e1cc4ff6e422856024381e66f27f94efdb5aeb3d8d656fe33374fc71",
+  "notes": "Sesli öneriler açılınca Türkçe ses yüklü mü bakılır; yoksa izin istenir ve izin verilirse Windows'un resmi Türkçe ses paketi kurulur. 'Sesi dene' düğmesi. Ses artık Windows'un yeni konuşma motoruyla (daha doğal Türkçe) okunur."
 }
