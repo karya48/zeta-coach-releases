@@ -1,0 +1,73 @@
+{
+ "surum": "16.24.1",
+ "onceki": "16.23.1",
+ "sampiyonlar": {
+  "Ekko": {
+   "ad": "Ekko",
+   "key": "245",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Can yenileme",
+     "eski": 9,
+     "yeni": 8,
+     "yon": -1
+    }
+   ]
+  },
+  "Leona": {
+   "ad": "Leona",
+   "key": "89",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Zırh",
+     "eski": 43,
+     "yeni": 38,
+     "yon": -1
+    }
+   ]
+  },
+  "MonkeyKing": {
+   "ad": "Wukong",
+   "key": "62",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "R",
+     "ad": "Cyclone",
+     "eski": "130/110/90",
+     "yeni": "130/120/110",
+     "yon": -1
+    }
+   ]
+  },
+  "Nocturne": {
+   "ad": "Nocturne",
+   "key": "56",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına zırh",
+     "eski": 4.2,
+     "yeni": 4.6,
+     "yon": 1
+    }
+   ]
+  },
+  "Ziggs": {
+   "ad": "Ziggs",
+   "key": "115",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Mana",
+     "eski": 480,
+     "yeni": 420,
+     "yon": -1
+    }
+   ]
+  }
+ },
+ "itemler": {}
+}
