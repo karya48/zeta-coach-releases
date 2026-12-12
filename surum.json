@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e3ca851ad7ce8087d225c8f0caca6a8a33b7be66058defdd802a8cb6d2be57e8",
-  "notes": "Denetim düzeltmeleri: oyun içi bildirimlerde item ikonu artık görünüyor; Master+ ve Esnek rank yazımı düzeltildi; Oyun içi sayfası daha az yeniden çiziliyor."
+  "sha256": "a951d61a8d6110555bc61ff9d8e845d3a52e8eef58165d48a3d573b1ba49d604",
+  "notes": "Otomatik ban düzeltildi: rolün belli olmadığı seçimlerde de ban atıyor, istemci onayı reddederse sıra bitene kadar tekrar deniyor, kendi işaretlediğin banı kilitliyor."
 }
