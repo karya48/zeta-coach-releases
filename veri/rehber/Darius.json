@@ -85,5 +85,302 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Crippling Strike"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Darius, kanama yükleriyle rakibi eriten ve R ile gerçek hasarla infaz edip sıfırlanan bir dövüşçüdür. Saldırıları ve yetenekleri kanama yükü bırakır; 5 yüke ulaşınca Noxus Gücü ile büyük ek saldırı gücü kazanır. Q'nun dış kenarı rakibe isabet edince iyileşir, W saldırıyı sıfırlayıp rakibi neredeyse durdurur, E rakibi kendine çeker ve R öldürünce yenilenir. Erken oyunun en güçlü koridor dövüşçülerinden biridir ve tek bir iyi savaşta takımı silebilir.",
+   "zorluk": "Orta",
+   "ogrenme": "Q'nun dış kenarını isabet ettirmek, 5 kanama yükünü saymak ve R'yi doğru anda kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Darius Q sırasında Sıçra ile dış kenarı ayarlar, saldırı - W - Q ile W animasyonunu gizler, E ile rakibin atılım ve yeteneklerini keser, R ile öldürdükten sonra atlayış sırasında bir sonraki hedefe Sıçra yapar ve takım savaşında R sıfırlamalarıyla zincirleme öldürür.",
+   "guclu": [
+    "Erken oyunun en güçlü koridor gücü",
+    "R sıfırlamalarıyla zincirleme öldürme",
+    "Q dış kenarıyla iyileşme",
+    "5 yükte Noxus Gücü ile devasa hasar"
+   ],
+   "zayif": [
+    "Atılımı yok; menzilli ve hareketli rakipler onu uzaktan döver",
+    "Hayalet ya da Sıçra olmadan hedefe ulaşmakta zorlanır",
+    "E bekleme süresindeyken kaçışlara karşı savunmasız",
+    "Geç oyunda takım savaşına girişte kontrolle durdurulabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "çok güçlü",
+    "not": "Seviye 2'den itibaren çoğu yakın dövüşçüyü koridordan kovarsın; ormancınla birlikte erken baskı kur."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "çok güçlü",
+    "not": "5 yükle her uzun takası kazanırsın; Hayalet ile kovalamayı sürdür."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile infaz ve sıfırlama; 5 yükte R çok yüksek gerçek hasar verir."
+   },
+   {
+    "evre": "Seviye 16 ve geç oyun",
+    "durum": "güçlü",
+    "not": "R'nin üçüncü seviyesinde mana maliyeti ve tekrar kullanım süresi kalkar; takım savaşında zincirleme R sıfırlamaları."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Rakip yakın dövüşçüyse seviye 2'de saldır; çoğu eşleşmeyi kazanırsın.",
+     "Çalılıktan pusu ya da rakibi üç yakın dövüşçü minyonundan uzak tutma ile baskı kur."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Kısa takas: Q, hedefe ulaşınca saldırı - W.",
+     "Uzun takas: E ile çek, saldırı - W, hemen Q, saldırı ve 5 yük.",
+     "Menzilli rakiplere karşı sabırlı ol; Q dış kenarıyla iyileşerek koridorda kal."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi 5 yük ya da Noxus Gücü sonrası kullan; erken R'yi boşa harcar.",
+     "R sıfırlanırsa bir sonraki hedefe hemen atla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken oyunda dalgayı kontrol edip rakibi deneyim ve altından mahrum bırak.",
+   "Canın düşükse Gromp, Kurbağalar ya da Boşluk Kurtçukları gibi büyük canavarlara Q dış kenarı ile vurarak iyileş.",
+   "Ormancınla birlikte erken baskınlar kur; Darius erken oyunda en etkili ortaklardandır.",
+   "Kenar koridorda baskı kur; bire bir düelloda çok az rakip seni yener."
+  ],
+  "takas": [
+   {
+    "ad": "Q dış kenar",
+    "aciklama": "Q'nun dış kenarı (bıçak) isabet ettiği her şampiyon için eksik canına göre iyileştirir ve kanama yükü verir; sap kısmı daha az hasar verir ve yük vermez. Q sırasında hareket ederek mesafeyi ayarla."
+   },
+   {
+    "ad": "Saldırı - W - Q",
+    "aciklama": "Saldırı ardından W ve hemen Q kullanarak W'nin animasyonunu gizle; Q, W'nin saldırı animasyonunu iptal eder ama saldırı yine isabet eder."
+   },
+   {
+    "ad": "5 yük",
+    "aciklama": "5 yüke ulaşınca Noxus Gücü ile ek saldırı gücü kazanırsın ve çevredeki rakipler anında 5 yük alır; uzun takaslar bu yüzden senin lehinedir."
+   },
+   {
+    "ad": "E kesme",
+    "aciklama": "E ile rakibin atılımını ya da kanallı yeteneğini kesebilirsin; kaçış ve iptal için sakla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q ile başla, hedefe ulaşınca saldırı ve W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E ile çek, saldırı - W, hemen Q, saldırı ile 5 yük ve R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - W - Q dış kenar",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E ile çek, W'li saldırı, sonra geri adım atarak Q'nun dış kenarını isabet ettir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "W",
+     "R"
+    ],
+    "aciklama": "Q sırasında Sıçra kullanarak dış kenarı rakibin üzerine getir; sonra saldırı - W ve R ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra zinciri",
+    "tuslar": [
+     "R",
+     "F",
+     "AA",
+     "R"
+    ],
+    "aciklama": "R ile öldürdükten sonra atlayışın inişinde bir sonraki hedefe Sıçra yap, saldır ve sıfırlanan R ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W animasyonunu Q ile gizle",
+    "tuslar": [
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "W'den hemen sonra Q basarak W'nin saldırı animasyonunu iptal edersin; saldırı yine isabet eder ve rakip W'yi geç fark eder.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q sırasında hareket",
+    "aciklama": "Q'nun 0,75 saniyelik hazırlanmasında hareket edebilirsin ama saldıramaz, E ya da R kullanamazsın; dış kenar için mesafeyi bu sürede ayarla.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sıçra tahmini",
+    "aciklama": "Rakibin Sıçra yapacağı yeri tahmin ederek Q - Sıçra ile dış kenarı oraya getirebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W sıfırlama",
+    "aciklama": "W ile öldürürsen bekleme süresinin yarısı ve mana iade edilir; son vuruşlarda W'yi kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R sıfırlama zamanlaması",
+    "aciklama": "R hedef kısa süre içinde ölürse sıfırlanır; R'yi 5 yük ya da Noxus Gücü sonrası kullan, erken R düşük gerçek hasar verir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E zırh delme",
+    "aciklama": "E'nin pasifi zırh delme verir; bu sayede tanklara karşı da etkilisin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hayalet ile kovala",
+    "aciklama": "Hayalet Darius'un en büyük kovalama aracıdır; kaçınılmaz savaşlarda kullan, rakibin kaçışını gördükten sonra aç.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Fiora",
+     "plan": "Hareketli ve savuşturması E'ni ya da W'ni cezalandırır; savuşturmasını harcattıktan sonra gir."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "Seni uzaktan kovalar; Hayalet olmadan ona ulaşmak zordur."
+    },
+    {
+     "sampiyon": "Quinn",
+     "plan": "Menzilli ve hareketlidir; dalgayı kulene yakın tut ve ormancınla birlikte oyna."
+    },
+    {
+     "sampiyon": "Kayle",
+     "plan": "Erken oyunda koridordan kov; geç oyunda çok güçlenir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Nasus",
+     "plan": "Yük toplamak için güvenli çiftçilik ister; seviye 2'den itibaren sürekli savaşa zorla."
+    },
+    {
+     "sampiyon": "Sion",
+     "plan": "Yavaş ve tahmin edilebilir; uzun takaslarda yükleri kolayca istiflersin."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Yakın dövüşçüdür; Q dış kenarı ile iyileşip uzun takaslarda üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaşın ana başlatıcısı olma; rakip yeteneklerini harcadıktan sonra gir.",
+   "E ile rakibi çek, saldırı - W - Q ile çevredeki herkese yük istifle, sonra R zincirlerini başlat.",
+   "R ile öldürünce atlayışın inişinde bir sonraki hedefe Sıçra ya da yürüyerek geç.",
+   "Kontrol yeteneklerine dikkat et; Hayalet ile ön hattı geçip taşıyıcılara ulaş."
+  ],
+  "makro": [
+   "Erken oyunda koridoru kazanıp kule plakalarını al.",
+   "Kenar koridorda baskı kur; rakibi seni durdurmak için iki kişi göndermeye zorla.",
+   "Kanatlardan girerek takım savaşında R zincirleri için fırsat yarat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q dış kenar",
+    "hedef": "Antrenman Modu'nda Q sırasında hareket ederek dış kenarı isabet ettir."
+   },
+   {
+    "adim": "2. Saldırı - W - Q",
+    "hedef": "W animasyonunu Q ile gizlemeyi alıştır."
+   },
+   {
+    "adim": "3. E - W - Q",
+    "hedef": "E ile çekip geri adım atarak dış kenarı isabet ettir."
+   },
+   {
+    "adim": "4. Q - Sıçra",
+    "hedef": "Q sırasında Sıçra ile dış kenarı ayarla."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'yi 5 yük sonrası kullanmaya ve E'yi kaçışlar için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu sap kısmıyla isabet ettirip iyileşmeyi kaçırmak.",
+   "R'yi 5 yükten önce kullanıp sıfırlamayı kaçırmak.",
+   "Hayalet olmadan menzilli rakibi kovalamak.",
+   "E'yi girişte harcayıp kaçan rakibi durduramamak.",
+   "Takım savaşını tek başına başlatıp kontrol altında kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Darius (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Darius"
+   },
+   {
+    "ad": "Challenger Darius Top Guide (MOBAFire, 26.20)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-challenger-darius-top-guide-636714"
+   },
+   {
+    "ad": "Lumijo's Darius Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/lumijos-darius-guide-592161"
+   },
+   {
+    "ad": "Mobalytics: Darius kombolar",
+    "url": "https://mobalytics.gg/lol/champions/darius/combos"
+   },
+   {
+    "ad": "Darius Build Guide 26.9 (Eneba)",
+    "url": "https://www.eneba.com/hub/games-guides/darius-build/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
