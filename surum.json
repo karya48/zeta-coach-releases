@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "85e1648647d82434d41453793c68e1acd15c5b9674c77b02e9337d0bc2d9b7d6",
-  "notes": "Küçük düzeltmeler ve güvenlik iyileştirmeleri."
+  "sha256": "84b856a1c9b465889a7e38e1928c0f59779a20286ff79528fc0f4a5fb7abf601",
+  "notes": "Otomatik ban ve seçim artık anında değil, insan gibi rastgele 5-13 saniye sonra (planlamadaki niyet 4-10 saniye sonra) yapılır; süre azalırsa beklemez."
 }
