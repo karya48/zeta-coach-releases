@@ -1,6 +1,6 @@
 {
-  "version": "1.9.5",
+  "version": "1.9.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "efdee2338e97a8fadef1f4dcf2b39c54329a98f6346845edd724ff2e678a2334",
-  "notes": "Otomatik ban düzeltildi (ikinci maçtan itibaren çalışmıyordu; liste boşsa Zeta önerisini kullanır; oynayacağın şampiyonu asla banlamaz). 'Maç bulundu' geri sayımı ve 'bu maçı otomatik kabul etme' düğmesi. Eksik ayar açıklamaları eklendi."
+  "sha256": "2406ecd246dd41e2e1af833078113145d59d6a3a63b5b9b0e6d9ceca706ac813",
+  "notes": "Riot anahtarı alanı kaldırıldı: hiçbir kullanıcının anahtara ihtiyacı yok, tüm veriler LoL istemcisinden ve merkezi meta verisinden gelir."
 }
