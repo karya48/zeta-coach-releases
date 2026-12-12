@@ -71,5 +71,324 @@
   "İlk eşya ile askerlerin hasarı.",
   "Orta oyun: Shuffle ile taşıyıcı yakalama.",
   "Geç oyun: güvenli sürekli hasar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Azir, kum askerleri aracılığıyla saldıran bir büyücüdür: askerinin menzilindeki rakibe saldırdığında asker onun yerine bir çizgi boyunca vurur. Bu ona güvenli mesafeden sürekli hasar ve büyük bölge kontrolü verir. En ünlü hamlesi 'Shurima Shuffle'dır: rakibin arkasına geçip R'nin duvarıyla onu kendi takımına iter. Öğrenmesi oyunun en uzun süren işlerinden biridir; ustalaşınca hem koridoru hem takım savaşlarını yönetir.",
+   "zorluk": "Çok zor",
+   "ogrenme": "Asker yerleşimi (W'nin iki yükü), asker menzilinden saldırmak ve E - Q ile atılımı uzatmak ilk adımlardır. Shuffle ve varyasyonları ileri seviyedir; erken oyunda zayıf olduğu için sabırlı oynamayı da öğrenmek gerekir.",
+   "tavan": "Usta bir Azir askerlerini rakip girişlerini önceden kesecek yerlere koyar, W - E ile kaçarken askerle kalkan kazanır, Q'yu E atılımının ortasında kullanıp atılımı uzatır, Sıçra ile shuffle'ı uzatır ve takım savaşında rakip taşıyıcıyı kendi takımının ortasına iter.",
+   "guclu": [
+    "Askerlerle güvenli mesafeden sürekli hasar",
+    "R duvarıyla benzersiz giriş ve koruma (shuffle)",
+    "E - Q ile uzun atılım ve kaçış",
+    "Bölge kontrolü ve kule kuşatma"
+   ],
+   "zayif": [
+    "Erken oyunda zayıf, ilk dönüşe kadar sabır ister",
+    "Öğrenmesi çok uzun",
+    "Askersiz yakalanırsa savunmasız",
+    "Asker yerleşimi yanlışsa hasar ve kaçış ikisi birden kaybolur"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "İlk dönüşe kadar çok takas yapma; son vuruş ve hayatta kalmaya odaklan."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile shuffle ve koruma gelir; ormancınla birlikte öldürme tehdidi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "orta",
+    "not": "Asker saldırılarıyla dürterek koridor avantajı kur, sonra tam saldırı ya da dolaşma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Görüşle kanat açıları bulup rakip arka hattı shuffle ile takımına it; sürekli hasarla takım savaşında güçlü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Azir'in kendi temel saldırısı askerinkinden kısa animasyonludur; seviye 1-2'de son vuruşları kendi saldırınla al ve askeri rakip dalgasına koyma.",
+     "Yakın dövüşçü ve suikastçılara karşı dalganın sana gelmesine izin ver."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Asker menzilinden saldırarak dürt ama tam takasa girme.",
+     "Kaçış için her zaman bir W yükünü ya da yerleştirilmiş bir askeri E için elde tut.",
+     "Rakip ormancısının seviye 3 baskın zamanlamasını takip et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Dalgayı ittir ve asker saldırılarıyla rakibi koridorda cezalandır; öne geçince tam saldırı ya da dolaşma.",
+     "Shuffle'ı ancak rakibi takımına ya da kulene itebileceksen kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Askerler dalgayı hızla temizler; ama erken oyunda dalgayı rakip kulesine ittirmek suikastçılara karşı tehlikelidir.",
+   "Kule yıktıktan sonra pasif Güneş Diski'ni kur: senin dalgan rakibe doğru gidiyorsa rakip dalgayı disk menzilinde dondurabilirsin.",
+   "Güneş Diski büyü hasarı verir ve temel delme gücü yoktur; birkaç eşyaya kadar normal kuleden zayıftır.",
+   "Askerler rakip kule yakınında daha hızlı kaybolur; kule kuşatmasında bunu hesaba kat."
+  ],
+  "takas": [
+   {
+    "ad": "Asker saldırısı",
+    "aciklama": "Askerin menzilindeki rakibe saldırdığında asker çizgi boyunca vurur. Rakibin asker menzilinde kalmasını sağlayacak yerlere asker koy ve uzaktan saldır."
+   },
+   {
+    "ad": "W - E kaçışı",
+    "aciklama": "Tehlikede yeni bir askeri kaçış yönüne koy ve E ile ona atıl; E kısa süre kalkan verir."
+   },
+   {
+    "ad": "Rakibin girişini yemle",
+    "aciklama": "Atılımlı rakiplerin (Yone E+Q3, Zed Q, Vex E) girişini menzilinin sınırında ileri geri yürüyerek yemle; bekleme süresine girince cezalandır."
+   },
+   {
+    "ad": "Rüzgar duvarı",
+    "aciklama": "Azir'in kendi temel saldırısı mermi değildir, Yasuo'nun rüzgar duvarı onu durdurmaz; ama Q askerleri rüzgar duvarı gibi etkilerle durur."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "W - saldırı",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "Asker koy ve menzilindeki rakibe saldır; temel takas.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Shurima Shuffle",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Rakibin arkasına (ya da yanına) asker koy, E ile askere atıl, atılım sırasında Q'yu kendi takımına doğru kullanarak atılımı uzat ve rakibin arkasına geç, ardından R ile duvarı takımına doğru çıkar: rakip takımına itilir.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Shuffle + Sıçra",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "E - Q atılımının sonunda Sıçra ile rakibin tam arkasına geç ve R'yi takımına doğru çıkar; menzil daha uzun olur.",
+    "seviye": "uzman",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam hasar kombosu",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "Q",
+     "R",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Asker koy ve saldır, E - Q ile gir, R ile it ve yeni asker koyup saldırmaya devam et; R sonrası Q bekleme süresinde olacağı için R'yi kullanırken yeni askeri rakibin düşeceği yere koy.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "E sırasında Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "AA"
+    ],
+    "aciklama": "E atılımı sırasında Sıçra kullanarak ek bir saldırı kazanabilir ya da konumunu düzeltebilirsin.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E sırasında yetenek",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E atılımı sırasında diğer yetenekler kullanılabilir; Q askerleri yeni hedefe taşırken Azir'in atılımı da onlarla birlikte uzar.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E şampiyona çarpınca durur",
+    "aciklama": "E atılımı yolda bir rakip şampiyona çarparsa orada durur ve sana bir W yükü verir; shuffle'da rakibin üzerinden geçecek açı seç.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R, Azir'in konumundan çıkar",
+    "aciklama": "R'nin duvarı Azir'in hazırlanma başındaki konumundan çıkar ve rakipleri iter; müttefikler duvardan geçebilir. Azir hazırlanma sırasında ölse bile R iptal olmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Çift asker Q'su",
+    "aciklama": "Q askerleri yelpaze gibi dağıtır; çift sayıda asker varsa hedef noktayı ortalayıp ıskalayabilir. Q'nun hedefini buna göre ayarla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q, rüzgar duvarına takılır",
+    "aciklama": "Q askerleri Yasuo W, Samira W gibi mermi engelleyicilerle durur; E atılımı da mermi sayılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Askerler görüş verir",
+    "aciklama": "Rakip askerlerinden birini görebiliyorsa senin yaklaştığını da anlar; kanattan girişte askerleri sisin içine koy.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zhonya ile shuffle",
+    "aciklama": "R'den hemen sonra Zhonya'nın Kum Saati kullanarak rakip takımın ortasında hayatta kalabilirsin; Sıçra ile birleşen varyasyonu en zorudur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Shuffle'ı tek başına yapma",
+    "aciklama": "Shuffle, rakibi takımına ya da kulene itebildiğin zaman değerlidir; takımın uzaktayken yapılan shuffle seni rakip takımın ortasında bırakır.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Lissandra",
+     "plan": "W kökü ve R'si girişlerini keser; E'yi kaçış için sakla, onun R'sini harcatmadan derin girme."
+    },
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Köpekleri ve atlayışıyla seni askersiz yakalar; her zaman bir W - E kaçışı hazır tut."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "E'sini (korku) minyonlara yöneliyormuş gibi yaparak yemle; korkusu hazırken E ile atılma."
+    },
+    {
+     "sampiyon": "Malzahar",
+     "plan": "R'si noktadan tıklamalıdır; Cıva Kuşağı ya da büyü direnci düşün, askerlerle yaratıklarını temizle."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Menzili seninkinden uzun; uzaktan dürtmesine karşı can koru ve seviye 6 sonrası dolaş."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Havuzu asker saldırılarından kaçar ve uzun takası kazanır; iyileşme azaltıcı al."
+    },
+    {
+     "sampiyon": "Ekko",
+     "plan": "W'si (sersemletme alanı) ve E atılımıyla seni yakalar; W alanından uzak dur."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Temel saldırın rüzgar duvarına takılmaz; E + Q3'ünü menzil sınırında yemleyip E bekleme süresindeyken cezalandır."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Menzilinle dalgayı kendi tarafında dondur; minyonlardaki pasif yüklerini izle."
+    },
+    {
+     "sampiyon": "Qiyana",
+     "plan": "W + Q'sunu yemle; R'siyle duvara itilmeye dikkat et."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Düşük canlı bir minyona yürüyüp geri çekilerek Q'sunu yemle."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "İstatistiklere göre rahat; uzaktan asker saldırılarıyla dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Önden arkaya savaşta: önünde bir takım arkadaşı tut ve geri adım atarak askerlerle vur.",
+   "Giriş rolündeyken kanat açılarını ve görüşü takip et; görüşle rakip arka hattı takımına shuffle'la.",
+   "Düellocu rolündeyken kenarda dur ve yalnız kalan rakip nişancıyı hedefle.",
+   "R'yi koruma için de kullan: takımına dalan rakipleri duvarla geri it."
+  ],
+  "makro": [
+   "Erken oyunda sabırlı ol; Azir'in gücü ilk eşyalar ve seviye 6 ile gelir.",
+   "Kule yıktıkça Güneş Diski'ni dalga kontrolü için kullan.",
+   "Geç oyunda Tarayıcı (Oracle) ve görüşle kanat yolları aç ve shuffle fırsatı ara."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Asker menzili",
+    "hedef": "Antrenman Modu'nda askerleri farklı yerlere koyup asker menzilinden kuklaya saldır."
+   },
+   {
+    "adim": "2. E - Q atılımı",
+    "hedef": "Askere E ile atılırken Q kullanarak atılımı uzat; ne kadar uzağa gidebildiğini gör."
+   },
+   {
+    "adim": "3. Shuffle",
+    "hedef": "Kuklanın arkasına asker koy, E - Q ile arkasına geç ve R ile kuklayı belirlediğin yöne it."
+   },
+   {
+    "adim": "4. Shuffle + Sıçra",
+    "hedef": "E - Q sonunda Sıçra ile menzili uzatıp R kullan."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta her zaman bir kaçış askeri bırakmaya ve erken oyunda gereksiz takastan kaçınmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda çok takas yapıp geride kalmak.",
+   "Kaçış için asker ya da W yükü bırakmamak.",
+   "Takımın uzaktayken tek başına shuffle yapmak.",
+   "Seviye 1-2'de askeri rakip dalgasına koyup dalgayı ittirmek.",
+   "Askerleri görüş alanına koyup kanat girişini belli etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Azir (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Azir"
+   },
+   {
+    "ad": "The Most In-Depth Azir Guide Ever (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-most-in-depth-azir-guide-ever-645628"
+   },
+   {
+    "ad": "Shok's Rank 1 Challenger Azir Guide (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/14-9-shoks-rank-1-challenger-azir-guide-636495"
+   },
+   {
+    "ad": "Azir guide (MOBAFire, LewisBlawk)",
+    "url": "https://www.mobafire.com/league-of-legends/build/azir-13-16-623609"
+   },
+   {
+    "ad": "Mobalytics: Azir eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/azir/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
