@@ -69,5 +69,302 @@
   "Seviye 1-3: pasif sersemletmesiyle güçlü koridor.",
   "Seviye 6: R ile savaş başlatma.",
   "Takım savaşında E ile taşıyıcıyı koruma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Braum, takımını koruyan bir destek tankıdır. Pasifi saldırılarıyla rakipte yük biriktirir; ilk yükten sonra takım arkadaşlarının saldırıları da yük ekler ve dört yükte rakip sersemler. W ile takım arkadaşına ya da minyona atılıp ikisine de direnç verir, E kalkanıyla bir yönden gelen mermileri yakalar ve hasarı azaltır, R ile bir çizgi boyunca havaya kaldırır. Giriş yapan ve suikastçı rakiplere karşı nişancısının en iyi bodyguard'ıdır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q isabeti ve pasif yüklerini nişancınla birlikte doldurmak ilk adımdır. E'yi doğru anda ve doğru yöne kaldırmak, W ile minyona atılarak takas başlatmak ikinci adımdır.",
+   "tavan": "Usta bir Braum W ile rakibe yakın bir minyona atılıp hemen yük biriktirmeye başlar, E'yi tam rakibin kritik mermisine (Ashe R, Jinx R, Caitlyn R) kaldırır, R'nin ilk hedefinin daha uzun havada kaldığını kullanarak taşıyıcıyı hedefler ve nişancının saldırılarıyla sersemletmeyi zamanlar.",
+   "guclu": [
+    "Giriş desteklerine ve suikastçılara karşı çok güçlü koruma",
+    "E ile mermileri yakalama ve hasar azaltma",
+    "Pasif sersemletmesi takım saldırılarıyla birleşir",
+    "W ile hızlı yer değiştirme"
+   ],
+   "zayif": [
+    "Koridorları kazanmaktan çok nötralize eder",
+    "Uzun menzilli dürtücülere karşı Q isabeti zorlaşır",
+    "E bitince savunmasız",
+    "Hasarı düşük"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "orta",
+    "not": "Q ile yük koyup nişancının saldırılarıyla sersemletme kur."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "güçlü",
+    "not": "E ve W ile takas savunması tamamlanır; giriş desteklerine karşı koridoru nötralize edersin."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koruma ve giriş: dalıcıları ya da toplu rakipleri havaya kaldır."
+   },
+   {
+    "evre": "Orta ve geç oyun",
+    "durum": "güçlü",
+    "not": "Ön hatta taşıyıcıları koruyan bir kalkan: E ve W ile hasarı emer."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Rakibe ilk yükü Q ya da saldırıyla koy, nişancının saldırılarıyla sersemletmeyi tamamla.",
+     "Rakip nişancı hasar almaya başladığında pasifi nişancına tetiklet."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W ile rakibe yakın bir minyona atıl ve hemen yük biriktirmeye başla.",
+     "Koridoru kazanmaya değil nötralize etmeye çalış; kaybetme ve diğer koridorları etkilemeye bak.",
+     "Rakip giriş desteği (Nautilus, Alistar) girişini yaptığında Q ve pasifle hemen karşılık ver."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi dalan rakiplere ya da toplu rakiplere kullan; ilk vurulan hedef daha uzun havada kalır."
+    ]
+   }
+  ],
+  "dalga": [
+   "Nişancınla birlikte hareket et; W ile her an yanına atılabileceğin mesafede kal.",
+   "Rakip dürtücüyse minyonlar arasından Q isabeti zorlaşır; dalga ittirilmişken açılar ara.",
+   "Göz kurarken nişancından çok uzaklaşma; W'nin hedefi olacak bir müttefik ya da minyon yakında olsun.",
+   "Hedef savaşlarından önce ön hatta durup gelen yetenekleri E ile karşılamaya hazırlan."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif zinciri",
+    "aciklama": "İlk yükü sen koy (Q ya da saldırı); ardından nişancının her saldırısı da yük ekler. Dört yükte rakip sersemler ve hasar alır. Sersemleyen rakip kısa süre yeni yük alamaz ama senin saldırılarından ek hasar alır."
+   },
+   {
+    "ad": "W - minyon takası",
+    "aciklama": "Rakibe yakın bir müttefik minyona W ile atıl ve hemen saldırıp yük biriktir; nişancın da katılırsa sersemletme gelir."
+   },
+   {
+    "ad": "E ile mermi yakalama",
+    "aciklama": "E kaldırdığın yönden gelen mermileri yakalar ve ilk şampiyon hasarını tamamen siler; kule hasarını engellemez."
+   },
+   {
+    "ad": "Kalkanı boşa harcama",
+    "aciklama": "E'yi önemsiz mermilere harcamak yerine kritik yeteneklere (nişancı R'leri, kancalar, büyücü patlamaları) sakla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q - saldırılar",
+    "tuslar": [
+     "Q",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Q ile yavaşlat ve ilk yükü koy; hıza sahip olduğun için rakibe yetişip saldırılarla (ve nişancının saldırılarıyla) dört yükü doldur.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "W - E kurtarma",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "Tehlikedeki takım arkadaşına W ile atıl ve atılım sırasında E'yi kaldır: hem direnç hem mermi kalkanı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Minyondan dalış",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Rakibe yakın bir minyona W ile atıl, saldır ve Q ile yavaşlatıp yükleri tamamla.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Q",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R ile havaya kaldır, düşerken Q ile yavaşlat ve saldırılarla sersemletmeyi tamamla.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Atılımda E",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "E, W atılımı sırasında kullanılabilir; atılım sonunda kalkan hazır olur.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E kule hasarını engellemez",
+    "aciklama": "E'nin kalkanı mermileri yakalar ama kule atışlarını durdurmaz; kule altı savaşlarda buna güvenme.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W rakip arasına girer",
+    "aciklama": "W ile atıldığın müttefikin yakınında rakip şampiyon varsa Braum ikisinin arasına yerleşir; atılım kesilirse direnç bonusu iptal olur. Gözler ve görünmez tuzaklar geçerli hedef değildir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q hız verir",
+    "aciklama": "Q isabet ettiğinde hedefe doğru kısa bir hız kazanırsın; bu, pasif yüklerini doldurmak için menzile girmeni sağlar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Pasifi takımına yaptır",
+    "aciklama": "Takım arkadaşlarının temel saldırıları da yük ekler (ilk yük senden gelmek şartıyla). Takım savaşında Q ile ilk yükü koy, takımın sersemletmeyi tamamlasın.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E'yi nişancının kalkanı için bırak",
+    "aciklama": "Destek eşyandan gelen kalkanla birlikte, E'yi küçük mermilere kullanmak yerine nişancının kalkanının işini yapmasına izin ver; aksi halde tüm hasarı tek başına emersin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R'nin ilk hedefi",
+    "aciklama": "R'de ilk vurulan hedef daha uzun havada kalır ve çizgi 4 saniye yavaşlatan buz bırakır; R'yi en tehlikeli hedefi ilk vuracak açıyla kullan. R hazırlanırken Sıçra kullanılamaz.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "Dayanıklılığı ve yutması pasif zincirlerini boşa çıkarır; uzun takaslardan kaçın."
+    },
+    {
+     "sampiyon": "Taric",
+     "plan": "Kalkanı ve sersemletmesiyle girişlerini cezalandırır; sersemletmesinden yana kaç."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si atılımları (senin W'ni) durdurur; W'si bekleme süresindeyken atıl."
+    },
+    {
+     "sampiyon": "Senna",
+     "plan": "Uzun menzilden dürter; Q'nu minyon arkasından isabet ettirmek zor. E'yi kökü (W) için sakla."
+    },
+    {
+     "sampiyon": "Vel'Koz",
+     "plan": "Uzaktan dürter; E ile Q ve E'lerini yakala ama kalkanı R'sine sakla."
+    },
+    {
+     "sampiyon": "Heimerdinger",
+     "plan": "Taretleri koridoru çok zorlaştırır; taretlerin menzili dışında kal."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Nautilus",
+     "plan": "Girişine Q ve pasifle anında karşılık ver; kancasını E ile yakala."
+    },
+    {
+     "sampiyon": "Alistar",
+     "plan": "W-Q girişinden sonra Q ve pasifle onu sersemlet."
+    },
+    {
+     "sampiyon": "Neeko",
+     "plan": "Kök (E) ve R'sini E ile yakala ve zayıflat."
+    },
+    {
+     "sampiyon": "Sona",
+     "plan": "Kırılgandır; W ile minyondan atılıp hızla yük biriktir."
+    },
+    {
+     "sampiyon": "Lulu",
+     "plan": "Kırılgandır; Q ve saldırılarla baskı kur."
+    },
+    {
+     "sampiyon": "Milio",
+     "plan": "Kırılgandır; minyondan atılıp baskı kur."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hatta taşıyıcılarının önünde dur ve E ile gelen yetenekleri karşıla.",
+   "Dalış yapan rakiplere Q ve pasifle hemen karşılık ver; takım arkadaşlarının saldırıları sersemletmeyi tamamlar.",
+   "R'yi ya dalıcıları ya da toplu rakipleri havaya kaldırmak için kullan.",
+   "Takımından ayrılma: korumazsan rakip sen yokken savaşı başlatır."
+  ],
+  "makro": [
+   "Koridoru kazanmaya değil kaybetmemeye ve diğer koridorları etkilemeye odaklan.",
+   "Ön hatta kal; taşıyıcılarının yanında olmayan Braum etkisizdir.",
+   "Hedeflerden önce görüş kur ama nişancından çok uzaklaşma."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - saldırı",
+    "hedef": "Antrenman Modu'nda Q'dan sonra gelen hızla kuklaya yetişip dört yükü doldur."
+   },
+   {
+    "adim": "2. W - E",
+    "hedef": "Müttefik minyona W ile atılırken E'yi kaldır."
+   },
+   {
+    "adim": "3. E yönü",
+    "hedef": "E'yi farklı yönlere kaldırarak hangi açıları kapattığını gör."
+   },
+   {
+    "adim": "4. R ilk hedef",
+    "hedef": "R'yi en uzaktaki ya da en önemli hedefe ilk isabet edecek açıyla kullan."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi yalnızca kritik yeteneklere kullanmaya ve nişancından uzaklaşmamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi önemsiz mermilere harcamak.",
+   "Nişancından uzaklaşıp onu dalışlara açık bırakmak.",
+   "Koridoru zorla kazanmaya çalışmak.",
+   "Minyon arkasındaki rakibe Q atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Braum (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Braum"
+   },
+   {
+    "ad": "League of Legends Wiki: Braum/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Braum/Strategy"
+   },
+   {
+    "ad": "Braum guide by Aerenax (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/628355"
+   },
+   {
+    "ad": "Skill Capped: Braum support",
+    "url": "https://www.skill-capped.com/lol/guides/builds/braum/support"
+   },
+   {
+    "ad": "Mobalytics: Braum eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/braum/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
