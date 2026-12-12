@@ -1,6 +1,6 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a951d61a8d6110555bc61ff9d8e845d3a52e8eef58165d48a3d573b1ba49d604",
-  "notes": "Otomatik ban düzeltildi: rolün belli olmadığı seçimlerde de ban atıyor, istemci onayı reddederse sıra bitene kadar tekrar deniyor, kendi işaretlediğin banı kilitliyor."
+  "sha256": "330b48bf851fc6d5c9f02f664b27192114de7f505fbd321f3eabec8e1046609c",
+  "notes": "Counter önerileri bilinen counterlar ve en az 8 maçlık veriyle; Meta tablosu sütuna tıklayınca sıralanıyor; Şampiyonlar sayfasına rol filtresi, sıralama, tier/kazanma oranı ve Master+ build/eşleşme kartı; şampiyon seçimindeki günlük gibi mesajlar sade bir Hazırlık listesine dönüştü."
 }
