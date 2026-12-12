@@ -68,5 +68,322 @@
   "Seviye 6: R ile dalga temizliği ve alan kontrolü.",
   "Mana eşyalarıyla R'yi uzun süre açık tutma.",
   "Geç oyun: duvar ve R ile takım savaşı kontrolü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Anivia, haritanın en güçlü bölge kontrolcülerinden biri olan bir büyücüdür. Q ile uzaktan sersemletir, W ile geçilmez buz duvarı kurar, E ile donmuş rakibe iki kat hasar verir ve R'nin büyüyen fırtınasıyla dalgaları ve rakipleri eritir. Pasifi (yumurta) ona bir ölümü affettirir. Doğru elde, rakip takımın nereye gidebileceğine o karar verir; hareketliliği olmadığı için ise konumu her şeydir.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'yu doğru anda patlatmak ve Q-E zamanlamasıyla çift hasar vermek ilk adımdır. Duvarı (W) yerinde kullanmak, özellikle atılımları kesmek için kullanmak şampiyonun en zor becerisidir.",
+   "tavan": "Usta bir Anivia rakibin kaçış yolunu duvarla kapatıp Q'ya yürütür, atılımları havada keser, R ve W ile rakibi fırtınasının içine geri iter, iki çift hasarlı E'yi tek bir rotasyona sığdırır ve hedef savaşlarında duvarla rakip takımı ikiye böler.",
+   "guclu": [
+    "Duvar (W) ile benzersiz bölge kontrolü ve atılım kesme",
+    "R ile çok hızlı dalga temizliği ve alan hasarı",
+    "Pasif yumurta ile ikinci şans",
+    "Q sersemletmesi ve çift hasarlı E ile ani hasar"
+   ],
+   "zayif": [
+    "Hiç hareketliliği yok; suikastçılara karşı kırılgan",
+    "Erken oyunda mana sıkıntısı",
+    "Yetenekleri yavaş ve tahmin edilebilir; hareketli rakipler kaçar",
+    "Kenar koridorda tek başına ittirmeye uygun değil"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Son vuruşa ve rakibin hata yapmasına odaklan; Elektrikle Ölüm ve Tutuşturma ile seviye 2'den itibaren hataları cezalandırabilirsin."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile dalga temizliği ve alan kontrolü gelir; R + W ile rakibi fırtınaya hapsedebilirsin."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dalgayı hızla temizleyip ormancınla birlikte ilerle; hedeflerde duvarla bölge kur."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşında duvar ve fırtınayla rakip takımın hareketini belirlersin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Son vuruş yap ve rakibin menzile girmesini ya da ormancının baskınını bekle.",
+     "Yakın dövüşçülere temel saldırıyla taciz et.",
+     "Seviye 2 kombosu: saldırı - E - saldırı - Q - saldırı - saldırı - E (Elektrikle Ölüm ve Tutuşturma varsa sürpriz takas)."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q ile E'yi aynı anda isabet ettirecek şekilde art arda kullan; rakip karşılık vermeden hasar verirsin.",
+     "Suikastçılara (Zed, Fizz, LeBlanc) karşı Q bekleme süresindeyken çok dikkatli ol."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile dalgayı hızla temizle; manayı izle, manasız Anivia tehdit değildir.",
+     "R + W ile rakibi fırtınaya geri it, ardından çift hasarlı E ve Q."
+    ]
+   }
+  ],
+  "dalga": [
+   "R'yi dalgaya bırakıp tam boyutuna ulaşmasını bekle; büyüyen fırtına üç kat tik hasarı verir.",
+   "Duvarı kulenin yanına koyarak rakip dalgayı engelleyip kule altına çekebilir, güvenle son vuruş yapabilirsin.",
+   "Bir iki duvar engellemesiyle rakibin dondurduğu dalgayı bozabilirsin.",
+   "Ormancın yakında değilse ya da rakip ormancı ve destek görünmüyorsa dalgayı ittirme; orta koridorda kal."
+  ],
+  "takas": [
+   {
+    "ad": "Q-E aynı anda",
+    "aciklama": "Q'yu at ve E'yi Q rakibe ulaşacakken bas; ikisi birlikte isabet ederse E çift hasar verir ve rakip karşılık veremez. Q'nun dondurma etkisi E çarptığı anda hâlâ sürmeli."
+   },
+   {
+    "ad": "Saldırı ekle",
+    "aciklama": "Her komboya mümkünse temel saldırı ekle; Elektrikle Ölüm ya da Faz Hücumu tetiklenir."
+   },
+   {
+    "ad": "Duvar ile Q",
+    "aciklama": "Rakibin yolunu duvarla kapatıp Q'ya yürüt ya da duvarla Q'ya doğru it."
+   },
+   {
+    "ad": "Mana takibi",
+    "aciklama": "Mana bittiğinde ne dalga temizleyebilir ne takas yapabilirsin; mavi tılsımı (blue buff) mümkün olduğunca al."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q-E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q'yu at, Q rakibe varırken E'yi bas: ikisi aynı anda çarpar ve E çift hasar verir.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 2 sürprizi",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Elektrikle Ölüm ve Tutuşturma ile erken sürpriz takas: saldırılar arasına E ve Q yerleştir.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Fırtınaya hapis",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R'yi rakibin üzerine bırak, W ile kaçış yolunu kapatıp onu fırtınaya geri it; fırtına tam boyutta dondurur, E çift hasar verir, Q ile sersemlet.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çift E",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "E"
+    ],
+    "aciklama": "Q ile dondur ve E at; R tam boyuta ulaşınca rakip yeniden donar, E bekleme süresi dolar dolmaz ikinci çift hasarlı E'yi at.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Atılım kesme",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "Atılan rakibin önüne duvar koyarak atılımını yarıda kes (ör. Lee Sin Q2, Zac E, Pantheon, Rek'Sai). Şampiyonun en zor tekniğidir.",
+    "seviye": "uzman",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Duvar kanalları keser",
+    "aciklama": "Duvar, altında kalan rakibi iter ve Işınlan, Geri dönüş (Recall) ve Taliyah R gibi kanalize edilen yetenekleri kesebilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Duvar görüşü engellemez",
+    "aciklama": "Duvar geçilmez arazidir ama görüşü kapatmaz; arkasındaki rakibi görmeye ve yetenek atmaya devam edersin. Büyü kalkanı da duvarı engellemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Duvar iter",
+    "aciklama": "Duvarın altında kalan şampiyonlar yaklaşık 120 birim yana itilir; doğru yerleştirince rakibi istediğin tarafa (fırtınaya ya da Q'ya) itebilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E iptal olursa bekleme süresine girmez",
+    "aciklama": "E'nin hazırlanması sırasında hedef hedeflenemez olursa, ölürse ya da görüşten çıkarsa E iptal olur, ama mana harcamaz ve bekleme süresine girmez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dondurma havadayken biterse",
+    "aciklama": "E havadayken rakibin dondurma etkisi biterse çift hasar uygulanmaz; Q'nun yavaşlatması 3 saniye sürer, E'yi bu süre bitmeden çarptır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fırtınanın izi görünmezleri gösterir",
+    "aciklama": "R'nin yavaşlatma izi görünmez rakiplerde bile görünür; Akali, Evelynn, Twitch gibi şampiyonları fırtınayla takip edebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fırtınadan uzaklaşma",
+    "aciklama": "R, fırtınadan çok uzaklaşırsan, manan biterse ya da kanalı kesen bir kontrol yersen kapanır. Zhonya'nın Kum Saati ise fırtınayı kapatmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yumurtada Işınlan devam eder",
+    "aciklama": "Yumurta halindeyken Işınlan kanalı devam eder, diğer kanallar kesilir. Yumurta bağları (tether) koparır.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Erken zayıf ama R'siyle duvarını ve Q'nu kolayca atlar. Erken baskı kur, seviye 6 sonrası duvarı kaçış için sakla."
+    },
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Köpekleri ve atılımıyla sana kolayca ulaşır. Atılımını duvarla kesmeye çalış, Q'yu atılımından sonra at."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Zhonya'nın Kum Saati ve Mejai yolu önerilir; R'sini Zhonya ile boşa çıkar."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Duvar atlayışı ve dolaşmalarıyla seni ve haritayı cezalandırır; Zhonya erken alınmalı."
+    },
+    {
+     "sampiyon": "Syndra",
+     "plan": "Menzili seninkinden uzun ve patlama hasarı yüksek. R'sini Banshee ile azaltmayı düşün."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Uzaktan dürtme menzili seninkinden uzun; canını koru ve seviye 6 sonrası dalga baskısına oyna."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Uyku balonunu (E) duvarla engellemeye çalış; uzaktan dürtmesine karşı sabırlı ol."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Dalgada atılımlarla sana ulaşır; duvarla atılım zincirini kesmeye çalış."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Malzahar",
+     "plan": "Hareketliliği yok; fırtına ve duvarla onu kolayca hapsedersin."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Havuzu bittiğinde duvar ve fırtınayla cezalandır."
+    },
+    {
+     "sampiyon": "Tristana",
+     "plan": "Zıplamasını duvarla kes ve Q ile yakala."
+    },
+    {
+     "sampiyon": "Ziggs",
+     "plan": "İstatistiklere göre rahat; dalgayı R ile hızlı temizle."
+    },
+    {
+     "sampiyon": "Ryze",
+     "plan": "Kısa menzilli; Q-E ile dürt ve duvarla girişini engelle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımın girdiğinde kontrol zincirini takip edecek mesafede ol: Q, W, R ile rakip takımı yerinde tut.",
+   "Rakip girdiğinde hedefi koru ya da duvar ve fırtınayla rakip arka hattın gelmesini geciktir.",
+   "Hedef savaşlarında (ejder, Baron) duvarla rakibin geliş yolunu kapat ve Q ile bölge kur.",
+   "R ve E ile hedefleri (ejder, Baron) de hızla eritebilirsin."
+  ],
+  "makro": [
+   "Kenar koridorda tek başına ittirmekten kaçın; ormancın yanında değilse ya da rakip ormancı ve destek görünmüyorsa ittirme.",
+   "Mümkün olduğunca orta koridorda kal; alt koridorcun ortaya gelmek zorundaysa kenar dalgaları sen al.",
+   "Dalga rakip kule altında donmuşsa derin göz kurmaya ya da ormancına yardım etmeye git.",
+   "Kule plakalarını yalnızca başka yapacak bir şey yokken ve güvendeyken al."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q-E zamanlaması",
+    "hedef": "Antrenman Modu'nda Q'yu kuklaya at ve E'yi ikisi aynı anda çarpacak şekilde bas; çift hasarı gör."
+   },
+   {
+    "adim": "2. Q patlatma",
+    "hedef": "Q'yu hareket eden kuklanın yanından geçerken elle patlatarak sersemletmeyi isabet ettir."
+   },
+   {
+    "adim": "3. Duvar itmesi",
+    "hedef": "Duvarı kuklanın üzerine koyarak onu istediğin tarafa itmeyi dene."
+   },
+   {
+    "adim": "4. Atılım kesme",
+    "hedef": "Bir arkadaşınla ya da patlama çiçeği (blast cone) ile duvarın atılımları nasıl kestiğini dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta manayı izlemeye ve ormancın yokken dalgayı ittirmemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Ormancın yokken ve rakip görünmüyorken dalgayı ittirmek.",
+   "Kenar koridorda tek başına ittirmeye çalışmak.",
+   "Manayı bitirip ne dalga temizleyememek ne takas yapamamak.",
+   "Duvarı rastgele kullanıp kaçış ya da atılım kesme için elde tutmamak.",
+   "Suikastçılara karşı Q bekleme süresindeyken öne çıkmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Anivia (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Anivia"
+   },
+   {
+    "ad": "Challenger Anivia guide by Poliko (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/606139"
+   },
+   {
+    "ad": "ArticunoGod's Anivia Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/6-10-updated-freelo-anivia-guide-mid-top-468008"
+   },
+   {
+    "ad": "Mobalytics: Anivia rehberi ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/anivia/counters/mid"
+   },
+   {
+    "ad": "Anivia eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/anivia/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
