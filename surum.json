@@ -1,6 +1,6 @@
 {
-  "version": "1.9.4",
+  "version": "1.9.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d1b0471398f6fdc4db3bebb7439efdfd4a7157303180f0b348ac5e0b2ae13db7",
-  "notes": "Ban önerileri takımın banladığı, seçtiği ya da işaretlediği şampiyonları anında çıkarır. İsteğe bağlı otomatik ban ve otomatik seçim: listeni sen belirlersin, sıra gelince uygulanır (kendin seçersen karışmaz)."
+  "sha256": "efdee2338e97a8fadef1f4dcf2b39c54329a98f6346845edd724ff2e678a2334",
+  "notes": "Otomatik ban düzeltildi (ikinci maçtan itibaren çalışmıyordu; liste boşsa Zeta önerisini kullanır; oynayacağın şampiyonu asla banlamaz). 'Maç bulundu' geri sayımı ve 'bu maçı otomatik kabul etme' düğmesi. Eksik ayar açıklamaları eklendi."
 }
