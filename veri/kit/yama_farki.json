@@ -1,6 +1,7 @@
 {
  "surum": "16.24.1",
  "onceki": "16.23.1",
+ "dil": "tr_TR",
  "sampiyonlar": {
   "Ekko": {
    "ad": "Ekko",
@@ -35,7 +36,7 @@
     {
      "tur": "bekleme",
      "tus": "R",
-     "ad": "Cyclone",
+     "ad": "Burgaç",
      "eski": "130/110/90",
      "yeni": "130/120/110",
      "yon": -1
@@ -69,5 +70,15 @@
    ]
   }
  },
- "itemler": {}
+ "itemler": {
+  "773222": {
+   "ad": "Mikael'in Kazanı",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti"
+    }
+   ]
+  }
+ }
 }
