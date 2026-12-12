@@ -67,5 +67,255 @@
   "Seviye 6: R ile dürtme gücü.",
   "İlk eşya sonrası takas gücü.",
   "Orta oyun: uzaktan kuşatma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Corki, uzaktan dürten karma hasarlı bir nişancı-büyücüdür. Temel saldırıları ek gerçek hasar verir, Q ile alan hasarı ve görüş sağlar, W ile ileri atılıp arkasında yanan bir iz bırakır, E ile önündeki koniye sürekli ateş edip zırh ve büyü direncini düşürür ve R'nin roketleriyle sürekli dürter; her üçüncü roket daha büyük ve daha uzaktır. Orta oyunda roketler ve Sheen eşyaları ile güçlü bir dürtme-hasar kaynağıdır.",
+   "zorluk": "Orta",
+   "ogrenme": "R roketlerini saldırıların arasına serpiştirmek (Sheen ve Üçlü Güç etkisini tetiklemek), Q ile dürtmek ve W'yi kaçış için saklamak ilk adımlardır.",
+   "tavan": "Usta bir Corki saldırı - yetenek - saldırı ritmiyle her Sheen etkisini kullanır, R'nin Büyük roketini sayarak zamanlar, şampiyonlara vurduğu saldırılarla roket şarjını hızlandırır ve E ile W'yi birlikte kullanarak hem ileri atılıp hem hasar verir.",
+   "guclu": [
+    "Uzun menzilli R roketleriyle sürekli dürtme",
+    "Karma hasar: saldırıların bir kısmı gerçek hasar",
+    "W ile atılım: kaçış ya da tam saldırı",
+    "Q ile alan hasarı ve görüş"
+   ],
+   "zayif": [
+    "Koridor erken evrede orta düzeyde",
+    "W tek kaçışı; harcanınca dalışa savunmasız",
+    "Eşyalara bağımlı; erken geride kalırsa zorlanır",
+    "Kısa menzilli dalıcılar yakalarsa savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Dürtme ile son vuruş arasında denge kur; Q ve saldırılarla takas yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R roketleri ile sürekli dürtme başlar."
+   },
+   {
+    "evre": "İlk Sheen eşyası",
+    "durum": "güçlü",
+    "not": "Saldırı - yetenek - saldırı ritmiyle takas hasarı belirgin artar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Birden fazla eşya ile roketlerin ve Q'nun dürtmesi takım savaşlarını başlamadan kazandırır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Konumlanma her şey; ön hattın arkasından dürt."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile hem dürt hem dalgayı temizle; ikisi arasında denge kur.",
+     "Rakip yakın dövüşçüyse saldırılarınla son vuruşlarını kes."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Sheen etkisi için saldırı - Q - saldırı ritmini kullan.",
+     "W'yi kaçış için sakla; rakip ormancının yerini bilmeden W ile saldırma."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi saldırıların arasına serpiştirerek sürekli dürt.",
+     "Rakibin canı düşükse W - E ile ileri atılıp tam saldırı yap."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve E ile dalgayı hızla temizle, ardından R ile rakibi dürt.",
+   "Dalgayı ittirip dolaş ya da hedeflere katıl; R roketleri uzaktan yardım eder.",
+   "R roketlerinin şarj sayısını ve bir sonraki Büyük roketi takip et.",
+   "Kaçışın tek W olduğundan ormancının yerini bilmeden ileri gitme."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı - yetenek - saldırı",
+    "aciklama": "Sheen etkisini tetiklemek için her yetenekten sonra bir saldırı yap; R roketleri bunun için mükemmeldir."
+   },
+   {
+    "ad": "Büyük roket",
+    "aciklama": "Her üçüncü roket Büyük rokettir: iki kat hasar, daha uzun menzil ve daha geniş patlama. Önemli takası Büyük roket hazırken başlat."
+   },
+   {
+    "ad": "Roket şarjı",
+    "aciklama": "Şampiyonlara isabet eden saldırıların R şarj süresini azaltır; takasta saldırılarını ihmal etme."
+   },
+   {
+    "ad": "E yönü",
+    "aciklama": "E başladığında imleç yönüne döner; bir rakibe saldırı emri verirsen anında o yöne dönersin, saldırarak-hareket emri ise döndürmez."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel dürtme",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Saldırıların arasına Q ve R serpiştirerek her Sheen etkisini kullan.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Q ile zırhını aç, W ile ileri atıl ve atılım sırasında E başlat, saldırılar ve R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Atılım sırasında E",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "W'nin atılımı sırasında E kullanılabilir; ileri atılırken hem ateş eder hem rakibin direncini düşürürsün.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Roket serpiştirme",
+    "tuslar": [
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "R'yi bir saldırının hemen ardından kullanarak saldırının bitiş süresini rokete harca ve Sheen etkisini tetikle.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E zırh ve direnç düşürür",
+    "aciklama": "E'nin her isabeti 4 yüke kadar zırh ve büyü direncini düşürür; tam saldırıdan önce E'yi başlat.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q görüş verir",
+    "aciklama": "Q isabet ettiği şampiyonları ve isabet alanını 6 saniye görünür kılar; çalılıkları ve nehir girişlerini Q ile kontrol et.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Büyük roket ölümde korunur",
+    "aciklama": "Büyük rokete doğru ilerlemen ölünce sıfırlanmaz; döndüğünde sayaca göre plan yap.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W ateş izi",
+    "aciklama": "W'nin bıraktığı yanan alanlar 2,5 saniye kalır ve alandan çıktıktan sonra 1 saniye daha hasar verir; dar alanlarda kovalayanları W iziyle cezalandır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Pasif gerçek hasar",
+    "aciklama": "Saldırıların AD'nin yüzde 20'si kadar ek gerçek hasar verir ve kritik vuruşla ölçeklenir; zırh dizen rakiplere karşı bile etkilisin.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "Xerath ve Vel'Koz gibi rakiplere karşı menzilinin dışında kal ve R ile karşılık ver."
+    },
+    {
+     "sampiyon": "Dalıcı suikastçılar",
+     "plan": "W'yi kaçış için sakla; rakip atılımını harcamadan W ile saldırma."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Menzil avantajı ve R dürtmesiyle son vuruşlarını kes."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hattın arkasında kal ve R ile savaş başlamadan rakipleri dürt.",
+   "E ile rakibin ön hattının direncini düşür, takımının hasarını artır.",
+   "W'yi kaçış için sakla; savaşın sonunda düşük canlı rakibi bitirmek için kullan.",
+   "Kaçışın kısıtlı olduğundan konumlanmana dikkat et."
+  ],
+  "makro": [
+   "Dalgayı R ile ittir ve dolaşarak çatışmalara katıl ya da hedefleri güvenceye al.",
+   "Orta oyunda takım savaşlarını dürtme ile kazanmaya çalış; hedeflerden önce rakibi R ile yıprat.",
+   "Kuşatmalarda menzilinden yararlan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Roket serpiştirme",
+    "hedef": "Antrenman Modu'nda saldırı - R - saldırı ritmini alıştır."
+   },
+   {
+    "adim": "2. Büyük roket sayacı",
+    "hedef": "Roket sayacını takip edip Büyük roketi önemli anlara sakla."
+   },
+   {
+    "adim": "3. W - E",
+    "hedef": "Atılım sırasında E başlatmayı alıştır."
+   },
+   {
+    "adim": "4. Q görüş",
+    "hedef": "Q ile çalılık ve nehir girişlerini kontrol et."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W'yi kaçış için saklamaya ve her yetenekten sonra saldırı yapmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yetenekleri arka arkaya kullanıp Sheen etkisini kaçırmak.",
+   "W'yi saldırıda harcayıp kaçışsız kalmak.",
+   "Roketleri rastgele harcayıp Büyük roketi önemsiz hedefe atmak.",
+   "Dalgayı fazla ittirip ormancıya yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Corki (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Corki"
+   },
+   {
+    "ad": "Off Meta Trinity Corki 26.07 (MOBAFire, NikMelon05)",
+    "url": "https://www.mobafire.com/league-of-legends/build/off-meta-trinity-corki-26-07-636057"
+   },
+   {
+    "ad": "Corki Mid Lane In-depth Guide (Tacter, PhoenixKola)",
+    "url": "https://tacter.com/lol/guides/corki-6b9bb32b"
+   },
+   {
+    "ad": "Mobalytics: Corki Mid rehberi",
+    "url": "https://mobalytics.gg/lol/champions/corki/guide/mid"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
