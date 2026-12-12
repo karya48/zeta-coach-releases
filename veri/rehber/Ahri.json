@@ -80,5 +80,369 @@
   "Seviye 6: R ile ilk öldürme ve dolaşma penceresi.",
   "İlk büyü gücü eşyasıyla dalgayı hızlı temizleme.",
   "Orta oyun: R ve E ile yan koridor yakalamaları."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ahri, çok hareketli bir büyücü-suikastçıdır: Q ile uzaktan dürter ve dalga temizler, E (Cazibe) ile tek hedefi kilitler, R'nin üç atılımıyla hem öldürür hem kaçar. Gücü çatışmalardan çok seçme (pick) oyunu, dolaşma ve kenar koridor baskısıdır. E isabet ettiğinde her rakibi tek komboyla indirebilir; E kaçınca ve R yokken savunmasızdır.",
+   "zorluk": "Orta",
+   "ogrenme": "Q'nun dönüşte gerçek hasar verdiğini kullanmak, E'yi minyon arkasında olmayan anlarda ve gizlenmiş açılardan atmak ve R'yi kaçış için saklamayı öğrenmek ilk 20 maçın işidir.",
+   "tavan": "Usta bir Ahri E'yi sisten ya da R atılımının ortasından atar, R ile Q'nun dönüş yolunu rakibe denk getirir, öldürmelerle R'yi yenileyip takım savaşında arka hatta üç dört atılım yapar ve haritada sürekli dolaşarak kenar koridorlarda kazanç üretir.",
+   "guclu": [
+    "R ile oyundaki en güvenli hareket kabiliyetlerinden biri",
+    "Q'nun dönüşünde gerçek hasar ve güçlü dalga temizliği",
+    "E ile güvenilir seçme ve atılım kesme",
+    "Dolaşma ve kenar koridor baskısı"
+   ],
+   "zayif": [
+    "Erken oyunda yüksek bekleme süreleri ve mana tüketimi",
+    "E ve Q zor isabet ettirilen yeteneklerdir",
+    "R ve Sıçra yokken kaçışı yoktur",
+    "Suikastçılara (Zed, Talon, Kassadin) karşı kırılgandır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Bekleme süreleri ve mana maliyetleri yüksek; en zayıf dönemi. Rakibin son vuruşları arasında saldırı ve Q ile dürt ama manayı boşa harcama."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile hem öldürme hem kaçış gelir; R hazırken çok daha güvenli oynarsın."
+   },
+   {
+    "evre": "Seviye 9",
+    "durum": "güçlü",
+    "not": "Q büyücü minyonlarını tek vuruşta öldürmeye başlar; dalga temizliği ve dolaşma kolaylaşır."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Hareketlilik ve ani hasarla seçmeler, dolaşmalar ve kenar koridor baskısı en güçlü olduğu dönem."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Arka hattı R ile kanattan avlar; ama yakalanırsa tek kontrol büyüsüyle ölür."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Takas: saldırı - W - saldırı. W'nin alevleri önce şampiyona gider.",
+     "Rakibin son vuruş için yaklaştığı anlarda saldırı ve Q ile dürt."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "Dalgayı kulene yakın ama kule altına girmeyecek şekilde tut: güvenle son vuruş yaparsın, ormancın için baskın kurulur.",
+     "Q'nun dönüş yolu gerçek hasar verir; Q'yu rakibin arkasına düşecek şekilde at ki dönüşte de vursun.",
+     "E'yi rakip minyonların arkasındayken atma; açık açı bekle."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R hazırken daha agresif oyna: E isabet ederse R ile mesafe kapat.",
+     "Dalgayı ittirip dolaş: yan koridorlara baskın ya da rakip ormana giriş için R'yi ve W'nin hızını kullan.",
+     "R'yi rakip ormancının baskınından kaçmak için sakla; R bekleme süresindeyken temkinli ol."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q dönüşte gerçek hasar verdiği için Q'yu dalganın arkasına doğru at; gidiş ve dönüşte iki kez vurur.",
+   "Seviye 9'dan sonra Q büyücü minyonlarını tek vuruşta öldürür: dalgayı hızla temizleyip dolaş.",
+   "Pasif yükleri için manayı boşa harcama; pasifin iyileşmesi küçüktür, ona güvenme.",
+   "Hedef yoksa kenar koridorda altın topla; dolaşma ve kenar koridor Ahri'nin ana gelir kaynağıdır."
+  ],
+  "takas": [
+   {
+    "ad": "Temel takas",
+    "aciklama": "E - Q - W - saldırı. Tüm büyük kombolarının temeli budur; E isabet etmezse geri kalanını kullanmak çoğu zaman gereksiz mana kaybıdır."
+   },
+   {
+    "ad": "Q dürtmesi",
+    "aciklama": "Rakip son vuruşa yaklaşırken Q'yu ona doğru at ama Q'nun geri döneceği yolu da rakibin üzerinden geçirmeye çalış: dönüş gerçek hasardır."
+   },
+   {
+    "ad": "W ile hedefleme",
+    "aciklama": "W'nin alevleri önce Cazibe'ye yakalanan rakibe, sonra şampiyonlara, sonra öldürebileceği minyonlara gider. Rakip minyonların arasındaysa W'den hemen önce rakibe bir saldırı yap ki alevler minyonlara kaçmasın."
+   },
+   {
+    "ad": "Saldırı - W",
+    "aciklama": "Seviye 1'de saldırı - W - saldırı ile kısa takas yap; W ayrıca anlık hız verir, karşı takastan kaç."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel kombo",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Cazibe ile kilitle, hemen Q at, W ve bir saldırıyla bitir. Tüm büyük kombolarının temeli.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 3 dalış",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E'den hemen sonra Q, ardından W ve saldırıyı aynı anda yap.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Gizli Cazibe (E-R)",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E'yi at ve hemen R ile atıl: E'nin animasyonu atılımın içinde kaybolur. Havadayken W, inince Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sürpriz E-Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "R",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E'yi at ve hazırlanma sırasında Sıçra kullan: Cazibe Sıçra'nın indiği yerden çıkar, rakip görmeden yer. Ardından Q, Q biter bitmez R, havada W ve inince saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile Q dönüşü",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "Q'yu attıktan sonra R ile rakibin arkasına geç: Q sana döndüğü için dönüş yolu rakibin üzerinden geçer ve gerçek hasar verir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Seviye 6 tam saldırı",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "R",
+     "W",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "R ile E için açı yarat, E-Q at; ikinci R ile Q'nun dönüşünü rakibe denk getir, W ve saldırılarla bitir, son R'yi kaçış ya da kovalama için kullan.",
+    "seviye": "uzman",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E/Q sırasında Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E ve Q, Ahri'nin hazırlanma süresi sonunda bulunduğu yerden çıkar. Hazırlanma sırasında Sıçra kullanmak yeteneği yeni konumdan attırır.",
+    "kaynak": 2
+   },
+   {
+    "ad": "R atılımında W",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "W, R atılımı sırasında kullanılabilir; zaman kaybetmeden alevleri havadayken çıkar.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R öldürmeyle yenilenir",
+    "aciklama": "R sırasında bir şampiyon öldürmesine katılırsan R'nin süresi uzar ve ek bir atılım kazanırsın (en fazla 3 birikir). Takım savaşında öldürmelerle 4-5 atılım yapmak mümkündür.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Cazibe atılımları keser",
+    "aciklama": "E atılım halindeki rakibi durdurur ve yere indirir; LeBlanc, Akali, Irelia gibi atılımlı rakiplere karşı E'yi atılım anına sakla.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Cazibe yavaşlama bağışıklığını delebilir",
+    "aciklama": "E, normalde yavaşlamaya bağışık olan rakiplere de yavaşlatma uygulayabilir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Çalılığa Q at",
+    "aciklama": "Q'yu çalılığa atınca isabet ederse ses çıkar; körlemesine çalılığa girmek yerine bununla kontrol et.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile çalılığa atılma",
+    "aciklama": "R atılımlarını görmediğin çalılıklara yapma: sisin kısa görüş gecikmesi yüzünden R'nin okları hedef bulamayabilir ve rakip seni orada bekliyor olabilir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W'nin hızı ile kaçınma",
+    "aciklama": "W kullanınca anında yüzde 40 hız gelir ve 2 saniyede azalır; rakibin yetenek atışlarından kaçmak için W'yi önceden bas.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q sen ölsen de döner",
+    "aciklama": "Q havadayken ölsen bile Q geri dönmeye ve hasar vermeye devam eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q sana döner, hedefe değil",
+    "aciklama": "Q, attığın yere değil senin konumuna döner. Q attıktan sonra yana yürüyerek dönüş yolunu rakibin üzerinden geçirebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Geç oyunda dalgayla iyileşme",
+    "aciklama": "Yeterli yetenek gücüyle Q'yu bir minyon dalgasına atarak pasif yüklerini hızla doldurup iyileşebilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Erken zayıftır ama seviye 6 sonrası ve geç oyunda seni avlar. Erken baskı kur, seviye 6 sonrası R'yi kaçış için sakla."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "E'si (direk) Cazibe'ni boşa çıkarır. E'sini harcattıktan sonra Cazibe at; Zhonya'nın Kum Saati çok değerlidir."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Zhonya'nın Kum Saati ikinci eşya olarak neredeyse zorunlu. R'sini Zhonya ya da R atılımıyla boşa çıkar."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Dolaşmalarını takip et ve haber ver; Zhonya'nın Kum Saati şart."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Havuzu Cazibe'nden kaçar ve seni uzun takasta yener. Tutuşturma ve iyileşme azaltıcı (Morellonomicon) işe yarar."
+    },
+    {
+     "sampiyon": "Annie",
+     "plan": "Pasifi doluyken yaklaşma; Banshee'nin Peçesi patlama hasarını azaltır."
+    },
+    {
+     "sampiyon": "LeBlanc",
+     "plan": "Cazibe'yi W atılımını kesmek için sakla; Banshee'nin Peçesi değerlidir."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "R'ni çalabilir; E'sini (zincir) harcatmadan uzun takasa girme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Galio",
+     "plan": "Yavaş ve tahmin edilebilir; Q ile sürekli dürt, E'sinden yana kaç."
+    },
+    {
+     "sampiyon": "Azir",
+     "plan": "Erken dürterek baskı kur; R'n ile duvarından kaçabilirsin."
+    },
+    {
+     "sampiyon": "Anivia",
+     "plan": "Erken oyunda dürt ve dolaş; Işınlan ile son vuruşları kaçırma."
+    },
+    {
+     "sampiyon": "Malzahar",
+     "plan": "İstatistiklere göre rahat: dalgayı temizle ve R ile dolaşarak baskı kur."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "Atılımlarını Cazibe ile kes; sisinin içine E atma."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Önce rakip ön hattı ve taşıyıcıları yokla; sonra R ile kanattan arka hatta atıl.",
+   "R'nin oklarının yalnızca görülen şampiyonlara gittiğini unutma; sise atılma.",
+   "Cazibe'yi rakibin dalış atılımını kesmek için kullanmak çoğu zaman bir öldürmeden değerlidir.",
+   "Öldürmelerle R'yi yenile ve savaşın sonunda kaçanları temizle."
+  ],
+  "makro": [
+   "Öldürme ve ejderden önce kulelere öncelik ver; ilk orta kuleyi takımınla al.",
+   "Hedef ya da savaş yoksa kenar koridorda altın topla ya da dolaş.",
+   "Geç oyunda öncelik sırası: Ejder Ruhu, sonra Baron, sonra Yaşlı Ejder."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q dönüşü",
+    "hedef": "Antrenman Modu'nda Q attıktan sonra yana yürüyerek dönüş yolunu kuklanın üzerinden geçirmeyi dene."
+   },
+   {
+    "adim": "2. Temel kombo",
+    "hedef": "E - Q - W - saldırı sırasını gecikmesiz yapana kadar tekrarla."
+   },
+   {
+    "adim": "3. E-Sıçra ve E-R",
+    "hedef": "E'nin hazırlanması sırasında Sıçra ve R kullanarak Cazibe'yi gizlemeyi dene."
+   },
+   {
+    "adim": "4. R ile Q yolu",
+    "hedef": "Q'yu at, R ile kuklanın arkasına geç ve dönüşün kuklaya isabet ettiğini gör."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi yalnızca minyon arkasında olmayan rakibe at ve R'yi kaçış için saklamayı alışkanlık yap."
+   }
+  ],
+  "hatalar": [
+   "Pasif yükü için manayı boşa harcamak ve pasifin iyileşmesine güvenmek.",
+   "R ile görmediğin çalılıklara atılmak.",
+   "Q ve E'yi aceleyle kaçırmak.",
+   "Sıçra ya da R yokken ileri oynamak.",
+   "Minyon arkasındaki rakibe Cazibe atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ahri (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ahri"
+   },
+   {
+    "ad": "How to use Charm (MOBAFire, Fruxo)",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-use-charm-546803"
+   },
+   {
+    "ad": "Mobalytics: Ahri kombolar",
+    "url": "https://mobalytics.gg/lol/champions/ahri/combos"
+   },
+   {
+    "ad": "Ahri eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/ahri/counter"
+   },
+   {
+    "ad": "Ahri eşleşme istatistikleri (lolalytics)",
+    "url": "https://lolalytics.com/lol/ahri/counters/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
