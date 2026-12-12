@@ -98,5 +98,311 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Precision Protocol"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Camille, duvarlara kanca atıp rakibe atlayan, tek hedefi izole edip yok eden bir dövüşçü-suikastçıdır. Q'nun ikinci vuruşunu doğru zamanda yapınca gerçek hasar verir, W'nin dış kenarıyla dürtüp iyileşir, E ile duvara kanca atıp rakibe atlayarak sersemletir ve R ile hedefini kaçamayacağı bir alana hapseder. Kenar koridorda baskı kurup taşıyıcıları yakalayan bir Camille maçı tek başına taşır.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'nun ikinci vuruşunu yaklaşık 1,5 saniye bekleyip gerçek hasarla kullanmak, W'nin dış kenarını isabet ettirmek ve E için duvar açılarını öğrenmek ilk adımlardır.",
+   "tavan": "Usta bir Camille her bölgedeki duvar açılarını ezbere bilir, E havadayken W kullanarak kombo kurar, E - Sıçra ile kanca menzilini uzatır, Q2'yi gerçek hasar penceresine denk getirir ve R'yi taşıyıcıyı takımından koparmak için doğru anda kullanır.",
+   "guclu": [
+    "E ile duvardan atlayarak sürpriz giriş ve kaçış",
+    "Q2'nin gerçek hasarı ile tanklara bile etkili",
+    "R ile tek hedefi izole etme",
+    "Kenar koridor baskısı ve düello gücü"
+   ],
+   "zayif": [
+    "Duvar olmayan açık alanda girişi sınırlı",
+    "Uzun süreli kontrol ve menzilli dürtücülere karşı zorlanır",
+    "Erken takaslarda yanlış zamanlanmış Q2 hasarı çok düşürür",
+    "Geç oyunda hasar düşer; kartopuna dayanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Kısa takaslar: saldırı - Q ve geri çekil. Zor eşleşmelerde W ile başla ve dış kenardan dürterek iyileş."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile rakibi izole edip öldürme tehdidi."
+   },
+   {
+    "evre": "İlk ana eşya",
+    "durum": "çok güçlü",
+    "not": "İlk ana eşyayla (çoğunlukla bir Spellblade eşyası) düellolar çok güçlenir."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Kenar koridor baskısı ve taşıyıcı avı en güçlü dönemi."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Hasar düşer; ama R ile taşıyıcıyı izole etmek hâlâ çok değerlidir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Rakip dalgaya kötü yürüyorsa Q ile başla; menzildeyse E ile başla; aksi halde W ile başla.",
+     "W ile başladıysan rakip seni Q ile dürttükten sonra W ile karşılık ver: hem canını geri alırsın hem rakibin Q'su bekleme süresindedir."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "Kısa takas: saldırı - Q - Q ve geri çekil.",
+     "Dalgayı yavaşça ittirip üçüncü ya da dördüncü dalgada kuleye vurdur.",
+     "Pasif kalkanın bekleme süresindeyken uzun takasa girme."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - W - E ile gir, saldır, Q, R, saldırılar ve Q2 ile bitir.",
+     "Rakibin tehlikeli yeteneğini (ör. Yasuo'nun üçüncü Q'su) R ile atlat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı yavaşça ittirip kuleye vurdur, sonra dolaş ya da göz kur.",
+   "Kenar koridorda baskı kurarken çevredeki duvarları kaçış için aklında tut.",
+   "Zor eşleşmelerde dalgayı kulene yakın dondur, ormancınla baskın kur.",
+   "Orta oyunda kenar koridoru ittirip rakibi seni durdurmak için iki kişi göndermeye zorla."
+  ],
+  "takas": [
+   {
+    "ad": "Q2 zamanlaması",
+    "aciklama": "Q'yu bir saldırıyla kullan, ikinci Q'yu yaklaşık 1,5 saniye bekleyip kullan: hasarı iki katına çıkar ve büyük kısmı gerçek hasar olur. Erken basılan Q2 bu bonusu kaybeder."
+   },
+   {
+    "ad": "W dış kenar",
+    "aciklama": "W'nin konisinin dış yarısındaki rakipler yavaşlar, ek hasar alır ve sen o ek hasar kadar iyileşirsin. W'yi rakibi dış kenarda tutacak mesafeden at."
+   },
+   {
+    "ad": "Pasif kalkan",
+    "aciklama": "Şampiyona isabet eden saldırı rakibin en çok verdiği hasar türüne göre kalkan verir; takası kalkan hazırken başlat."
+   },
+   {
+    "ad": "E ile kısa takas",
+    "aciklama": "Rakibin önemli yeteneği bekleme süresindeyken E ile atla, saldırı - Q - Q yap ve geri çekil."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldır, Q ile saldırıyı sıfırla, ikinci Q'yu gerçek hasar penceresinde kullan.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - W - E",
+    "tuslar": [
+     "E",
+     "W",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Kancayı duvara at, havadayken W kullan, ikinci E ile rakibe atla; inişte saldırı ve Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "R",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E - W - E ile gir, saldırı - Q, R ile hapset, saldırılar ve gerçek hasarlı Q2 ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kanca - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "E"
+    ],
+    "aciklama": "Kanca duvara tutunduğunda Sıçra kullan: duvar bağlantısı sırasında Sıçra'dan sonra 0,3 saniye içinde ikinci E yapılabilir ve atlama menzili uzar.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile kaçınma",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "R'nin atlayışında hedeflenemezsin; tehlikeli bir yeteneği (ör. havaya kaldırma) R ile atlatıp aynı anda rakibe yapışabilirsin.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q saldırı sıfırlar",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q'nun iki vuruşu da temel saldırı zamanlayıcısını sıfırlar; her Q'yu bir saldırının hemen ardından kullan.",
+    "kaynak": 2
+   },
+   {
+    "ad": "E havadayken W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "Kanca atılımı sırasında W kullanarak W'nin uzun animasyonunu havada geçirirsin; inişte hemen saldırabilirsin.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q2 penceresi esnek",
+    "aciklama": "Q2'nin güçlenmesi için gereken süre yaklaşık 1,5 saniyedir ve bu pencere 0,25 saniyeye kadar esneyebilir; sayarak değil ritimle öğren.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Duvarlarda tutunma",
+    "aciklama": "Kanca her araziye tutunur ve 1 saniye bekler; bu sürede ikinci E'yi yönlendirebilirsin. Kancayı rakibin beklemediği duvarlardan at.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E çok hedefi sersemletir",
+    "aciklama": "Atlayış bir şampiyona isabet ederse çevresindeki tüm rakip şampiyonları iter ve 0,75 saniye sersemletir; ayrıca saldırı hızı kazanırsın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sıçra atlayışı keser",
+    "aciklama": "İkinci E'nin atlayışı sırasında Sıçra kullanırsan atlayış iptal olur; Sıçra'yı kancadan sonra, atlayıştan önce kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R alanından kaçış yok",
+    "aciklama": "R'nin hedefi alandan çıkamaz, diğer rakipler dışarı itilir; alanda saldırıların ek büyü hasarı verir. Alanı terk edersen ya da ölürsen biter.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W ile çoklu iyileşme",
+    "aciklama": "W'nin dış kenarı birden fazla şampiyona isabet ederse büyük iyileşme alırsın; takım savaşında W'yi birden çok rakibe at.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Jax",
+     "plan": "E'si (karşı saldırı) atlayışını ve saldırılarını boşa çıkarır; E'si bekleme süresindeyken gir."
+    },
+    {
+     "sampiyon": "Renekton",
+     "plan": "Erken takaslarda güçlü; öfkesi doluyken savaşma, kısa takaslarla yetin."
+    },
+    {
+     "sampiyon": "Teemo",
+     "plan": "Kör edişi ve uzaktan dürtmesiyle seni yorar; kör edici kullandıktan sonra E ile gir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Sion",
+     "plan": "Yavaş ve büyük; Q2'nin gerçek hasarı ile onu kolayca yıpratırsın."
+    },
+    {
+     "sampiyon": "Cho'Gath",
+     "plan": "Q'sundan kaçarak Q2 gerçek hasarıyla döv."
+    },
+    {
+     "sampiyon": "Gnar",
+     "plan": "Mini formdayken E ile atla; mega formuna geçmeden takası bitir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşına kanattan ve duvar açılarından gir; R ile taşıyıcıyı takımından kopar.",
+   "E ile sersemletmeyi birden fazla rakibe isabet ettirecek açılar ara.",
+   "R'yi tehlikeli bir yeteneği atlatmak için de kullan.",
+   "Kenar koridorda baskı kurup rakibi bölmek çoğu zaman takım savaşına katılmaktan değerlidir."
+  ],
+  "makro": [
+   "Orta oyunda kenar koridoru ittir ve rakibi iki kişi göndermeye zorla.",
+   "Kenar koridordayken duvar açılarını kaçış için kullan; Camille'in kaçışı E'dir.",
+   "Kartopuna dayanırsın: erken öne geçince taşıyıcıları avlamaya başla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q2 ritmi",
+    "hedef": "Antrenman Modu'nda Q'dan sonra gerçek hasar penceresini yakalayana kadar Q2'yi tekrar et."
+   },
+   {
+    "adim": "2. W dış kenar",
+    "hedef": "W'yi kuklayı dış kenarda tutacak mesafeden at ve iyileşmeyi gözle."
+   },
+   {
+    "adim": "3. Duvar açıları",
+    "hedef": "Her bölgede farklı duvarlara kanca atıp atlayış açılarını ezberle."
+   },
+   {
+    "adim": "4. E - W - E ve E - Sıçra",
+    "hedef": "Kanca havadayken W kullan; duvar tutunmasında Sıçra ile menzili uzat."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q2'yi gerçek hasar penceresinde kullanmaya ve E'yi kaçış için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q2'yi erken basıp gerçek hasarı kaçırmak.",
+   "W'yi rakibi iç kenarda tutacak şekilde atmak.",
+   "E'yi girişte harcayıp kaçışsız kalmak.",
+   "Duvar olmayan açık alanda savaşa zorlanmak.",
+   "R'yi takımın uzaktayken rakip takımın ortasındaki hedefe kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Camille (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Camille"
+   },
+   {
+    "ad": "League of Legends Wiki: Camille/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Camille/Strategy"
+   },
+   {
+    "ad": "Queen Rane's Camille Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-24-spicy-ranes-camille-guide-590294"
+   },
+   {
+    "ad": "Camille Handbook (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/camille-handbook-646146"
+   },
+   {
+    "ad": "Mobalytics: Camille kombolar",
+    "url": "https://mobalytics.gg/lol/champions/camille/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
