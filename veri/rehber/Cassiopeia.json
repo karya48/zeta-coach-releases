@@ -74,5 +74,302 @@
   "Seviye 6: R ile savaş kontrolü.",
   "Mana eşyası sonrası sürekli takas.",
   "Geç oyun: çok yüksek sürekli hasar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Cassiopeia, zehirleyip ardından çok kısa bekleme süreli E (İkiz Diş) ile sürekli hasar veren bir sürekli hasar büyücüsüdür. Ayakkabı alamaz ama pasifi hareket hızı bonuslarını güçlendirir. Q ve W ile rakibi zehirler, zehirli hedefe E'yi art arda basarak hem büyük hasar verir hem iyileşir. W rakibin atılım yeteneklerini engeller, R ise yüzü ona dönük rakipleri sersemletir. Uzun savaşlarda ve takım savaşlarında en yüksek hasarı veren büyücülerden biridir.",
+   "zorluk": "Zor",
+   "ogrenme": "Önce Q'yu isabet ettirip ardından E'yi art arda basmayı öğren; mana yönetimi ve W yerleşimi ikinci adımdır. Hareket ederken E basmak (E hareket emrini kesmez) en temel kaçma tekniğidir.",
+   "tavan": "Usta bir Cassiopeia hareket ederken sürekli E basarak rakibi kaçırır, W'yi dalıcıların atılım yollarına koyarak onları kilitler, R - Sıçra ile beklenmedik sersemletmeler yapar ve takım savaşında R ile birden fazla rakibi taşlaştırır.",
+   "guclu": [
+    "Zehirli hedefe çok kısa bekleme süreli E ile en yüksek sürekli hasar",
+    "W ile atılım yeteneklerini engelleme (yere çakılma)",
+    "R ile alan sersemletmesi ve güçlü baskın karşıtı",
+    "E iyileşmesiyle uzun savaşlarda dayanıklılık"
+   ],
+   "zayif": [
+    "Kaçış yeteneği yok",
+    "Ayakkabı alamaz; uzun menzilli dürtücülere karşı zorlanır",
+    "Mana tüketimi yüksek",
+    "Q isabet etmezse hasarı çok düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 2",
+    "durum": "güçlü",
+    "not": "Q ve E ile güçlü bir tam saldırı potansiyeli; güçlü eşleşmede kırılgan rakibe erken saldır."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile tam saldırı ve baskın karşıtı."
+   },
+   {
+    "evre": "İlk ana eşyalar",
+    "durum": "çok güçlü",
+    "not": "Mana sorunu azalır; sürekli hasarı ile düello ve takım savaşı gücü artar."
+   },
+   {
+    "evre": "Seviye 11 ve geç oyun",
+    "durum": "çok güçlü",
+    "not": "R'ye ikinci puanı koyunca bekleme süresi azalır; geç oyunda takım savaşının en tehlikeli büyücülerinden biridir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile rakibi zehirle, ardından E'yi art arda bas.",
+     "Manana dikkat et: yeteneklerin kısa bekleme süreli olduğu için mana sandığından hızlı biter.",
+     "Son vuruşları E ile al; E bir hedefi öldürürse mana geri gelir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Yakın dövüşçü rakiplere karşı menzil avantajıyla Q ve W ile alanı kontrol et.",
+     "Menzilli büyücülere karşı zehir ve E ile tam saldırı fırsatlarını kolla.",
+     "Uzun takaslar senin lehinedir; E'nin hasarı ve iyileşmesi birikerek artar."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: R - W - E - E - Q - E - E - E.",
+     "Ormancı baskınını R ile karşıla; R çok güçlü bir baskın karşıtıdır."
+    ]
+   }
+  ],
+  "dalga": [
+   "Son vuruşları E ile al; öldürülen minyonda mana iade edilir.",
+   "Q ve W ile dalgayı hızlı temizleyip dolaşmaya ya da hedeflere hazırlan.",
+   "Kaçış yeteneğin olmadığı için ormancının yerini bilmeden dalgayı fazla ittirme.",
+   "Uzun menzilli dürtücülere karşı dalgayı kulene yakın tut."
+  ],
+  "takas": [
+   {
+    "ad": "Önce zehir",
+    "aciklama": "E zehirli hedefe ek hasar verir ve seni iyileştirir; E'yi her zaman zehirlenmiş rakibe sakla."
+   },
+   {
+    "ad": "Q - E bekleme",
+    "aciklama": "Q'dan hemen sonra E basarsan E, Q'nun patlamasını bekler; böylece ilk E de zehir bonusuyla vurur."
+   },
+   {
+    "ad": "Hareket ederken E",
+    "aciklama": "E hareket emrini kesmez; geri çekilirken ya da kovalarken sürekli E basarak koşma ve hasar vermeyi birleştir."
+   },
+   {
+    "ad": "Uzun takas",
+    "aciklama": "Uzun takaslar senin lehinedir; kısa takaslarla rakibin yeteneklerini harcatıp sonra uzun savaşa gir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "Q ile zehirle, E'yi art arda bas.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - W - E",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "W",
+     "E",
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q ile başla, E'leri bas, W ile yavaşlat ve yere çak, E'lere devam, ikinci Q ve E ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile tam saldırı",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "E",
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "R ile sersemlet, W ile kilitle, ardından E ve Q ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "R'yi başlat ve hemen Sıçra kullan: R, bitiş anında bulunduğun konumdan çıkar. Rakip kaçtığını düşünürken arkasından Sıçra yapıp sersemletebilirsin.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Hareket ederken E",
+    "tuslar": [
+     "E",
+     "sağ tık"
+    ],
+    "aciklama": "E'nin 0,125 saniyelik çok kısa kullanım süresi var ve hareket emrini kesmez; E'yi hareket ederken basarak koşma ve vurmayı birleştir.",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R kullanılırken Sıçra yapılabilir; yetenek Sıçra sonrası konumundan çıkar.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W atılımı engeller",
+    "aciklama": "W'nin bulutlarındaki rakipler yere çakılır (atılım yeteneği kullanamaz) ve yavaşlar; dalıcıların ve kaçan rakiplerin yollarına W koy. Bu etkiler temizlenemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rüzgar Duvarı",
+    "aciklama": "Yasuo'nun Rüzgar Duvarı W'nin yok ettiği kısmını engeller; W'yi duvarın arkasına doğru atma.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R yön tahmini",
+    "aciklama": "Yüzü sana dönük rakipler sersemler, sırtı dönük olanlar yavaşlar. İyi oyuncular R'yi görünce dönerler; R'ye tam güvenme, rakip sana doğru gelirken kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E menzili",
+    "aciklama": "E'nin merkez menzili 700 olsa da kenar menzili yaklaşık 570'tir ve temel saldırı menzilinle neredeyse aynıdır; kaçarken bu mesafeyi koru.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q hareket hızı",
+    "aciklama": "Q bir şampiyona isabet ederse azalan bir hareket hızı kazanırsın; pasifin bunu güçlendirir. Kovalarken ve kaçarken Q'yu bu hız için de kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Mana iadesi",
+    "aciklama": "E bir hedefi öldürürse mana iade edilir; son vuruşları E ile alarak manayı koru.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Syndra",
+     "plan": "Uzun menzilli dürtmesiyle seni zorlar; menzil dışında kal ve tam saldırı fırsatı kolla."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Çok uzun menzilli dürtücüdür; dalgayı kulene yakın tut."
+    },
+    {
+     "sampiyon": "Vel'Koz",
+     "plan": "Uzaktan dürter; yeteneklerinden kaçıp yaklaştığında tam saldırı yap."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Rüzgar Duvarı Q dışında W'yi de engeller; duvarı harcattıktan sonra saldır."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Menzil avantajıyla Q ve W ile alanı kontrol et; W atılımlarını engeller."
+    },
+    {
+     "sampiyon": "Singed",
+     "plan": "Zehrinden sonra E kullanabilirsin; hareket hızı almasan da ek hasarı alırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımının arkasında kal ve en yakın hedefe zehir ve E ile sürekli hasar ver.",
+   "W'yi dalıcıların atılım yollarına koy; yere çakılan rakip sana ulaşamaz.",
+   "R'yi birden fazla rakibe isabet ettirmeye çalış; beş kişiyi taşlaştırmak takım savaşını kazandırır.",
+   "Kaçış yeteneğin olmadığı için ön hatta yürüme."
+  ],
+  "makro": [
+   "Orta oyunda R'nin ikinci puanıyla güçlü bir öldürme tehdidin olur; dolaş ve fırsat yarat.",
+   "Kaçış yeteneğin olmadığı için görüşü olmayan bölgelere tek başına girme.",
+   "Hedeflerden önce takımla birlikte konumlan; takım savaşları senin güçlü yanındır."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "Antrenman Modu'nda Q'yu isabet ettirip E'yi art arda bas."
+   },
+   {
+    "adim": "2. Hareket ederken E",
+    "hedef": "Kuklanın çevresinde dolaşırken E basmayı ve hareketin kesilmediğini gözle."
+   },
+   {
+    "adim": "3. W yerleşimi",
+    "hedef": "W'yi bir dalıcının atılım yoluna koymayı alıştır."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R'yi başlatıp hemen Sıçra yapmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta mana yönetimine ve E'yi yalnızca zehirli hedefe kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi zehirlenmemiş hedefe basmak.",
+   "Mana yönetimini ihmal edip savaşın ortasında manasız kalmak.",
+   "Kaçış yeteneği yokken görüşsüz alanlara girmek.",
+   "R'ye fazla güvenip rakibin döneceğini hesaba katmamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Cassiopeia (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Cassiopeia"
+   },
+   {
+    "ad": "Cassiopeia Mid Guide In-Depth (MOBAFire, bboyxje123)",
+    "url": "https://www.mobafire.com/league-of-legends/build/cassiopeia-mid-guide-in-depth-650519"
+   },
+   {
+    "ad": "Cassiopeia OTP Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/cassiopeia-guide-554593"
+   },
+   {
+    "ad": "Mobalytics: Cassiopeia rehber ve kombolar",
+    "url": "https://mobalytics.gg/lol/champions/cassiopeia/guide"
+   },
+   {
+    "ad": "Tacter: Cassiopeia rehberi",
+    "url": "https://www.tacter.com/lol/guides/cassiopeia-mid-lane-build-guides-runes-items-and-abilities-94564ecf"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
