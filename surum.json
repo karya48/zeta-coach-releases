@@ -1,6 +1,6 @@
 {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c142bad812a489ccc7a41b7fe13cf9c068791e686406a6f3f51743fcd258cbde",
-  "notes": "Genel denetim düzeltmeleri: Ctrl+Shift+R rakip döngüsü, ölüm kartı + bildirim tekrarı, Türkçe karakter kesilmesi, bilgi testinde eksik adlar, İngilizce arayüz çevirileri."
+  "sha256": "d1b0471398f6fdc4db3bebb7439efdfd4a7157303180f0b348ac5e0b2ae13db7",
+  "notes": "Ban önerileri takımın banladığı, seçtiği ya da işaretlediği şampiyonları anında çıkarır. İsteğe bağlı otomatik ban ve otomatik seçim: listeni sen belirlersin, sıra gelince uygulanır (kendin seçersen karışmaz)."
 }
