@@ -67,5 +67,309 @@
   "Seviye 3: E-Q sersemletmesi.",
   "Seviye 6: R ile alan hasarı.",
   "İlk büyü gücü eşyasıyla takım savaşı patlaması."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Brand, yanma (Blaze) pasifiyle çalışan, alan hasarı çok yüksek bir büyücüdür; destek, orta ve hatta ormanda oynanır. Her yetenek rakibi yakar; yanan rakibe Q sersemletme verir, W daha çok vurur, E yayılır ve R öncelikle yanan şampiyonlara seker. Üç yanma yüküne ulaşan rakip kısa süre sonra patlar. Toplu duran rakip takıma karşı R ile tek başına savaş kazanabilir; hareketsiz olduğu için ise suikastçılara ve dalışlara karşı çok kırılgandır.",
+   "zorluk": "Orta",
+   "ogrenme": "Sersemletme için Q'dan önce rakibi yakmak (E ya da W ile) ve R'yi toplu rakiplere atmak temel adımlardır. Manayı ve konumu yönetmek ikinci adımdır.",
+   "tavan": "Usta bir Brand E - Q ile garantili sersemletme yapar, Q'yu atıp havadayken E ile yakarak sürpriz sersemletme kurar, R'yi kendine sekecek şekilde konumlanır, rakibin kanalize ettiği yetenekleri sersemletmeyle keser ve takım savaşında W + E yayılımıyla tüm takımı yakar.",
+   "guclu": [
+    "Çok yüksek alan hasarı ve yüzdesel yanma",
+    "R ile takım savaşlarında çoklu hasar",
+    "E - Q ile güvenilir sersemletme",
+    "Güçlü dürtme ve dalga temizliği"
+   ],
+   "zayif": [
+    "Hareketsiz: suikastçı ve dalışlara karşı kırılgan",
+    "Mana sıkıntısı",
+    "Q sersemletmesi için önce yakma gerekir",
+    "Dağınık duran rakiplere karşı R'nin etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "güçlü",
+    "not": "W ile dürtmek ve E - Q ile sersemletme erken oyunda güçlüdür; destekte Alistar gibi giriş desteklerine karşı seviye 6 öncesi agresif ol."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile koridorda ve çatışmalarda çok yüksek patlama hasarı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Takımlar toplanınca R ve E yayılımıyla savaşları kazanırsın."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Yüzdesel yanma tanklara karşı da etkilidir; ama konum hatası anında ölümdür."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "W ile dürt ama manayı izle.",
+     "Rakip dalgaya yakınken W'yi dalgaya at ve E ile yayılımı rakibe taşı."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Temel kombo: E - Q (sersemletme) - W.",
+     "Rakibin kanalize ettiği ya da R'sine başladığı anda sersemletmeyle kesmek için E/R + Q'yu sakla (ör. Qiyana, Fiddlesticks)."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - Q - W - R ile tam saldırı; R'nin sana sekmesi için rakibe biraz yaklaş, sonra saldır.",
+     "Dalgayı W + E ile temizleyip ormancına ya da hedeflere katıl."
+    ]
+   }
+  ],
+  "dalga": [
+   "W ve E ile dalgayı hızla temizlersin; E yanan hedeflerde iki kat menzille yayılır.",
+   "Ormanda oynuyorsan seviye 2'de Q - W ile kampları üç yükle patlatarak hızlı temizle.",
+   "Destekte dalga ittirilmişken W + E ile dalga ve rakibe birlikte vurarak dürt.",
+   "Manayı dalga temizliği ve takas arasında dengeli kullan."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q",
+    "aciklama": "E ile yak, hemen Q at: yanan hedefe Q sersemletir. En güvenilir kombo."
+   },
+   {
+    "ad": "Sürpriz sersemletme",
+    "aciklama": "Q'yu at ve Q havadayken E kullan: Q vardığında rakip zaten yanıyor olur ve sersemler."
+   },
+   {
+    "ad": "W ile dürtme",
+    "aciklama": "W kısa bir gecikmeyle patlar; rakibin yürüyeceği yere at. Yanan hedeflere ek hasar verir."
+   },
+   {
+    "ad": "Üç yük",
+    "aciklama": "Üç yanma yükü olan rakip 2 saniye sonra patlar ve yüzdesel hasar alır; aynı rakip 4 saniye içinde tekrar patlatılamaz."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "E - Q - W",
+    "tuslar": [
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E ile yak, Q ile sersemlet, sersemleme sırasında W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - E sürprizi",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Q at, Q varmadan E ile yak; sersemleyen rakibe W ve R, sonra saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Alan hasarı",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ve W ile toplu rakipleri yak, hemen R ve Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "W"
+    ],
+    "aciklama": "Menzil dışındaysan Q'yu at ve hazırlanma sırasında Sıçra kullan; Q varmadan E ve ardından W.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R'yi kendine seket",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Seviye 6 sonrası E - Q, ardından W - R; R'nin sana sekmesi için ileri adım at, saldırıyla bitir. Tek hedefte R sana ve rakibe sekerek daha çok vurur.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "R kendine de seker",
+    "aciklama": "R'nin sekme önceliği: yanan rakip şampiyonlar, diğer rakip şampiyonlar, geçerli diğer hedefler ve son olarak Brand'in kendisi. Tek rakip varsa R sana ve rakibe sekerek ona birden çok kez vurur.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Yanma ölümden sonra da devam eder",
+    "aciklama": "Yanma, Brand ölse bile hasar vermeye devam eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E yayılımı kaçışta bile vurur",
+    "aciklama": "E'nin yayılımı başladıktan sonra rakipler uzaklaşsa bile isabet eder; yanan hedefte yayılım menzili iki katına çıkar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sersemletmeyle kanal kes",
+    "aciklama": "Rakibin R'sini (Qiyana, Fiddlesticks, Katarina gibi) E/R + Q ile sersemleterek kesebilirsin; bu yetenekleri onlar için sakla.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Mana yenilemesi",
+    "aciklama": "Yanan bir rakibi öldürmek ya da bir yetenekle herhangi bir rakibe vurmak mana yeniler.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fizz ve Zed'e R atma",
+    "aciklama": "Fizz'in E'si ya da Zed'in R'si sırasında atılan R kaybolabilir; R'yi onlar yeteneklerini kullandıktan sonra at.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Qiyana",
+     "plan": "Orta koridorda en zor eşleşmelerden: nehir elementiyle köklenip ani hasar yersin. Seviye 6 sonrası R'sini kullanırken Q ile sersemleterek kes."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "E'si yeteneklerini boşa çıkarır; E + Q ya da R + Q'yu onun R'sini kullanmasından sonraya sakla."
+    },
+    {
+     "sampiyon": "Pyke",
+     "plan": "Kancası ve görünmezliğiyle seni yakalar; minyon arkasında dur."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "Girişi seni yakalar; E - Q ile girişini cezalandır, uzakta dur."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "R'ni çalabilir ve girişlerle seni yakalar; E zincirinden kaçın."
+    },
+    {
+     "sampiyon": "Galio",
+     "plan": "Büyü hasarına dayanıklıdır ve girişi seni yakalar; uzakta dur."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Menzili seninkinden uzun; can koru."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Alistar",
+     "plan": "Seviye 6 öncesinde E - Q ile sürekli dürt ve sersemlet."
+    },
+    {
+     "sampiyon": "Ryze",
+     "plan": "İstatistiklere göre rahat; menzil avantajını kullan."
+    },
+    {
+     "sampiyon": "Sion",
+     "plan": "Yavaş ve büyük; yanma yüzdesel hasarı onu eritir."
+    },
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Erken oyunda W ve E ile dürterek baskı kur."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "Uzaktan dürt ve E zincirine yakalanma."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi rakipler toplandığında at; R yanan şampiyonlara öncelik verdiği için önce E ve W ile yak.",
+   "İkinci hatta dur; rakip dalıcılara karşı sersemletmeyi kendini korumak için sakla.",
+   "Ölmek üzereysen R - E - W - Q ile en hızlı hasarı bırak.",
+   "Önden arkaya savaşta E - Q ile koruma, sonra W ve R."
+  ],
+  "makro": [
+   "Dalgayı hızla temizleyip hedef savaşlarına katıl; Brand toplu savaşlarda en değerlidir.",
+   "Görüş olmadan yalnız dolaşma; hareketsizliğin seni kolay hedef yapar.",
+   "Rakip dağınık dururken R yerine E - Q - W ile tek hedefe odaklan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E ile yakıp hemen Q ile sersemletmeyi otomatikleştir."
+   },
+   {
+    "adim": "2. Q havadayken E",
+    "hedef": "Q'yu at ve Q varmadan E ile yakarak sersemletmeyi dene."
+   },
+   {
+    "adim": "3. R sekmesi",
+    "hedef": "Tek kuklaya R at ve sana sekmesi için konumlan; kaç kez isabet ettiğini say."
+   },
+   {
+    "adim": "4. W isabeti",
+    "hedef": "Hareket eden kuklalara W'nin gecikmesini hesaplayarak isabet ettir."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q'yu yakmadan atmamaya ve suikastçılara karşı ikinci hatta durmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yakmadan Q atıp sersemletmeyi boşa harcamak.",
+   "Manayı dürtmeye harcayıp tam saldırıda manasız kalmak.",
+   "Ön hatta durup suikastçılara yakalanmak.",
+   "R'yi dağınık rakiplere ya da tek hedefe uzak mesafeden atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Brand (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Brand"
+   },
+   {
+    "ad": "Brand Mid/APC Guide (MOBAFire, 25.20)",
+    "url": "https://www.mobafire.com/league-of-legends/build/brand-mid-apc-guide-patch-25-20-649510"
+   },
+   {
+    "ad": "Brand: Burning a path to Masters (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/in-progress-brand-14-burning-a-path-to-masters-634172"
+   },
+   {
+    "ad": "Mobalytics: Brand kombolar ve eşleşmeler",
+    "url": "https://mobalytics.gg/lol/champions/brand/combos"
+   },
+   {
+    "ad": "CounterStats: Brand",
+    "url": "https://www.counterstats.net/league-of-legends/brand"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
