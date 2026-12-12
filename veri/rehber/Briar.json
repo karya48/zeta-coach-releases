@@ -90,5 +90,307 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. W ve W'nin ikinci kullanımı (Snack Attack) da sıfırlar. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Head Rush"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Briar, her yeteneği can harcayan ama vurdukça iyileşen, kontrolü zor bir ormancı-dalıcıdır. W ile çılgınlığa girer: en yakın rakibe (önce şampiyonlara) kendiliğinden saldırır, saldırı ve hız kazanır. Q ile atlayıp sersemletir, E ile çığlık atıp iter (duvara çarpanı sersemletir) ve R ile haritanın öbür ucuna kafatası tekmeleyip isabet ettiği rakibe uçar. Doğru hedefe girdiğinde durdurulamaz; çılgınlıkta yanlış hedefe kilitlenirse kendini ölüme sürükler.",
+   "zorluk": "Zor",
+   "ogrenme": "W çılgınlığının en yakın hedefe saldırdığını ve E ile kesilebildiğini öğrenmek en önemli adımdır. Q ile doğru hedefe girmek ve R'yi yalnızca kazanılacak savaşlarda kullanmak ikinci adımdır.",
+   "tavan": "Usta bir Briar W'yi tam olarak hedefin yanında açar ki çılgınlık doğru rakibe kilitlensin, E'yi rakibin havaya kaldırması sırasında doldurup onu duvara iter, R'yi kaçan rakibin varacağı yere atar ve kötü bir girişten E ile çılgınlığı kesip iyileşerek çıkar.",
+   "guclu": [
+    "Çok yüksek iyileşme ve sürekli hasar",
+    "R ile harita genelinde giriş",
+    "Q ve E ile kontrol",
+    "Eksik cana göre artan iyileşme"
+   ],
+   "zayif": [
+    "Çılgınlık sırasında kontrolü sınırlı; yanlış hedefe kilitlenebilir",
+    "Yetenekleri can harcar",
+    "Kaçışı yalnızca E ile sınırlı",
+    "Hızlı temizleyen ve etkileşimden kaçan ormancılara (Karthus) karşı zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "güçlü",
+    "not": "W ve pasifin iyileşmesiyle erken düellolarda güçlüsün; ama çılgınlıkta kule altına girme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile harita genelinde baskın; her koridor tehdit altındadır."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Ejder ve Herald etrafındaki çatışmalarda en güçlü dönemin."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakip kontrolü ve iyileşme azaltıcılar arttıkça girişlerin daha riskli hale gelir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk tur",
+    "yap": [
+     "Bir tılsımla (buff) başla; W ile çılgınlığa girerek kampları hızlı temizle.",
+     "Çılgınlık kampı bitirince kendiliğinden kapanmaz: Snack Attack (W ikinci basış) ile iyileş ya da E ile çılgınlığı kes."
+    ]
+   },
+   {
+    "evre": "Baskınlar",
+    "yap": [
+     "Q ile hedefe atla ve sersemlet, ardından W.",
+     "Erken oyunda çılgınlıkla kule altına dalma; çılgınlık seni kulenin içinde tutabilir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi yalnızca sonucundan emin olduğun savaşlarda kullan; R seni hedefe kilitler ve geri dönüş yoktur.",
+     "Kaçan rakibin varacağı yere R at."
+    ]
+   }
+  ],
+  "dalga": [
+   "Pasifin hiç temel can yenilemesi yoktur ama eksik canına göre tüm iyileşmen artar; düşük canda iyileşmen en yüksektir.",
+   "Her yetenek mevcut canının yüzde 5'ini harcar; kampları temizlerken can yönetimini çılgınlığın iyileşmesine bırak.",
+   "Ejder ve Herald etrafında çatışmalar için hazırlıklı ol; Briar'ın orta oyun gücü buradadır.",
+   "Hızlı temizleyen rakip ormancılara (Karthus) karşı onun olduğu tarafta koridorlarına baskın kurarak tempo yarışını kazan."
+  ],
+  "takas": [
+   {
+    "ad": "Çılgınlık hedefi",
+    "aciklama": "W, yakınında rakip varsa en yakın rakibe (önce şampiyonlara) saldırmaya zorlar. W'yi istediğin hedefin yanında aç; yanlış yerde açarsan tank ya da minyona kilitlenirsin."
+   },
+   {
+    "ad": "E ile çılgınlığı kes",
+    "aciklama": "E, W çılgınlığını keser ve R'nin Hematomania'sını da erken bitirir. Kötü bir girişte E ile çılgınlığı kesip hasar azaltarak iyileş ve geri çekil."
+   },
+   {
+    "ad": "Duvara çığlık",
+    "aciklama": "E'yi tam doldurunca rakipler itilir; araziye çarpan rakip ek hasar alır ve daha uzun sersemler. Duvar kenarındaki rakibe E'yi doldurarak at."
+   },
+   {
+    "ad": "Can maliyeti",
+    "aciklama": "Her yetenek mevcut canının yüzde 5'ini harcar; çok düşük canda yetenek spamlemek yerine çılgınlığın iyileşmesine güven."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel giriş",
+    "tuslar": [
+     "W",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "W ile çılgınlığa gir, Snack Attack ile iyileş, Q ile sersemlet ve E ile bitir.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra - W",
+    "tuslar": [
+     "F",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Sıçra ile hedefe yaklaşıp W'yi aç (doğru hedefe kilitlenir), ardından Q ve E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E doldurarak başla",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E'yi doldur, Q ile atla, saldır, W ve Snack Attack ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "Q",
+     "W",
+     "W",
+     "E"
+    ],
+    "aciklama": "R ile hedefe uç, Q ile sersemlet, W ile yer değiştirip Snack Attack ve E ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Havaya kaldırma sırasında E",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "Rakip seni havaya kaldırırken E'yi doldur; inince onu duvara iterek sersemlet ve güvenle iyileş.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q ve W saldırı sıfırlar",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q ve W temel saldırı zamanlayıcısını sıfırlar; bir saldırının hemen ardından kullanarak ek saldırı kazan.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E kanalında Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E'yi doldururken Sıçra kullanılabilir; çığlığı yeni konumdan atarsın.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R haritanın öbür ucuna gider",
+    "aciklama": "R'nin kafatası 12000 menzile kadar gider ve isabet ettiği ilk rakip şampiyonu işaretler ve gösterir; Briar ona uçar, etraftakileri korkutur ve hedefe odaklanırken direnç, can çalma ve hız kazanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q dirençleri düşürür",
+    "aciklama": "Q hedefin zırhını ve büyü direncini 5 saniye düşürür; takım arkadaşlarının hasarı da artar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ölümsüz hedefte iyileşme yok",
+    "aciklama": "Pasif kanaması hasar alamayan (ör. Zhonya, Kayle R) hedeflerde iyileştirmez; o hedefe kilitlenmek boşa can harcatır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile kaçanı yakala",
+    "aciklama": "Elise gibi kaçış yeteneğiyle uzaklaşan rakibe, onun ineceği yere R atarak garantili öldürme alabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rek'Sai R'si ve çılgınlık",
+    "aciklama": "Seviye 6 sonrası Rek'Sai'ye karşı W'yi müttefiklerin ya da canavarların yanında aç ki onun R'si çılgınlığını boşa çıkarmasın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kötü R hedefleri",
+    "aciklama": "R'yi rakip takımın ortasındaki tanka ya da kontrol yeteneği hazır olan hedefe atmak savaşı kaybettirir; kırılgan ve izole hedefleri seç.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Rek'Sai",
+     "plan": "Toprağa girip havaya kaldırması girişini keser, R'si iyileşmeni bitirir. Takımına girdiğinde hemen W ile gir; seviye 6 sonrası W'yi müttefik ya da canavar yanında aç."
+    },
+    {
+     "sampiyon": "Karthus",
+     "plan": "Daha hızlı temizler, 6'ya önce ulaşır ve seninle etkileşime girmez. Tempo ve baskın sayısıyla yarış, onun olduğu tarafın tersindeki koridorlara baskın kur."
+    },
+    {
+     "sampiyon": "Elise",
+     "plan": "W - Q'yu körlemesine yapma: havada seni kozalayabilir ya da iple kaçabilir. Yalnızca W - Q menzilinde cezalandır; iple kaçarsa ineceği yere R at."
+    },
+    {
+     "sampiyon": "Shaco",
+     "plan": "Görünmezliği ve klonu çılgınlığını yanlış hedefe kilitler; Q ya da E'yi görünmezlikten çıktığı ana sakla ve nişancını koru."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "İstatistiklere göre rahat: Q ve E kontrolün onun Q'sundan sonra onu yakalar."
+    },
+    {
+     "sampiyon": "Nasus",
+     "plan": "Erken oyunda yavaş; erken düellolarla geride bırak."
+    },
+    {
+     "sampiyon": "Sejuani",
+     "plan": "Erken düellolarda üstünsün."
+    },
+    {
+     "sampiyon": "Kayn",
+     "plan": "Form almadan önce erken baskıyla geride bırak."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Önce Q ile kırılgan ve öncelikli hedefe gir, sonra W ile çılgınlığa geç.",
+   "R'yi takımın takip edebileceği savaşlarda kullan; tek başına R ile takımın ortasına uçma.",
+   "Kötü girişte E ile çılgınlığı kes, hasar azaltarak iyileş ve geri çekil.",
+   "E'yi toplu rakipleri itmek ve takımını korumak için de kullanabilirsin."
+  ],
+  "makro": [
+   "Erken düello gücünü rakip ormanına istila ve skuttle savaşlarında kullan.",
+   "Seviye 6 sonrası R ile harita genelinde baskın tehdidi kur.",
+   "Ejder ve Herald etrafındaki çatışmalarda öne çık; orta oyun en güçlü dönemindir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Çılgınlık kontrolü",
+    "hedef": "Antrenman Modu'nda W'yi farklı hedeflerin yanında açıp hangi hedefe kilitlendiğini gözle."
+   },
+   {
+    "adim": "2. E ile kesme",
+    "hedef": "Çılgınlık sırasında E ile kesip geri çekilmeyi dene."
+   },
+   {
+    "adim": "3. Duvar çığlığı",
+    "hedef": "Kuklayı duvar kenarına getirip E'yi doldurarak duvara iter ve uzun sersemletmeyi gör."
+   },
+   {
+    "adim": "4. R isabeti",
+    "hedef": "Uzak hedeflere R atarak kafatasının hızını ve menzilini öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W'yi doğru hedefin yanında açmaya ve R'yi yalnızca kazanılacak savaşlarda kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi yanlış yerde açıp tanka ya da minyona kilitlenmek.",
+   "Çılgınlıkla erken kule altına dalmak.",
+   "R'yi tank ya da rakip takımın ortasındaki hedefe atmak.",
+   "Düşük canda yetenek spamleyip can maliyetiyle ölmek.",
+   "Kötü girişte E ile çılgınlığı kesmeyi unutmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Briar (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Briar"
+   },
+   {
+    "ad": "Ultimate Briar Jungle Guide (MOBAFire, 25.21)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-briar-jng-guide-25-21-643257"
+   },
+   {
+    "ad": "Mobalytics: Briar kombolar",
+    "url": "https://mobalytics.gg/lol/champions/briar/combos"
+   },
+   {
+    "ad": "Briar eşleşme istatistikleri (u.gg)",
+    "url": "https://u.gg/lol/champions/briar/build/jungle"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
