@@ -1,6 +1,6 @@
 name: Meta topla
 
-# Her 3 saatte bir Master+ dereceli maçlarını toplayıp veri/ klasörüne kaydeder.
+# Her 3 saatte bir birden çok sunucunun (EUW, KR, NA, EUNE, TR) Master+ dereceli maçlarını toplayıp veri/ klasörüne kaydeder.
 # Riot anahtarı depo ayarlarındaki gizli değişkenden (RIOT_API_KEY) gelir; hiçbir dosyaya yazılmaz.
 # Toplayıcı (arac/zc-toplayici) kaynak depodan derlenip buraya otomatik kopyalanır.
 on:
@@ -40,7 +40,7 @@ jobs:
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
           ZETA_DATA_DIR: ${{ github.workspace }}/calisma
-          ZETA_PLATFORM: tr1
+          ZETA_PLATFORM: euw1,kr,na1,eun1,tr1
           ZETA_SURE: 55m
         run: ./zc --toplayici
       - name: Kaydet
