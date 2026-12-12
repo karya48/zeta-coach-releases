@@ -71,5 +71,293 @@
   "Seviye 3: Q-E girişleri.",
   "Seviye 6: R ile patlama.",
   "İlk eşya sonrası takım savaşı dalışları."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Diana, Ay Işığı işaretiyle E'sini sıfırlayıp hedeflere peş peşe atılan bir dövüşçü-suikastçıdır. Q yay çizerek ilerler ve isabet ettiği rakipleri Ay Işığı ile işaretler; işaretli hedefe atılan E neredeyse anında yenilenir. W kalkan ve patlayan küreler verir, R ise çevredeki rakipleri çeker ve çektiği her ek şampiyon için daha fazla hasar verir. Orta koridor ve ormanda oynanır; tek hedefi patlatmakta ve kalabalık rakipleri R ile toplamakta ustadır.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q, sonra E sırasını oturtmak (E'nin sıfırlanması için), W'yi savaştan önce açmak ve pasifin üçüncü saldırı patlamasını kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Diana Q iki hedefe isabet ederken ilkine E atıp Q ikinci hedefe değmeden ikinci E'yi yapar ve üç E zinciri kurar, R - Sıçra ile beklenmedik mesafeden çekiş yapar, Q - Sıçra ile Q'nun menzilini uzatır ve takım savaşında R ile birden fazla taşıyıcıyı yakalar.",
+   "guclu": [
+    "Ay Işığı ile sıfırlanan E sayesinde yüksek hareketlilik",
+    "R ile birden fazla rakibi çekme ve yüksek patlama hasarı",
+    "W kalkanı ile dahili dayanıklılık",
+    "Güçlü orman temizliği ve dalga temizliği"
+   ],
+   "zayif": [
+    "Q isabet etmezse E uzun bekleme sürelidir",
+    "R, Sıçra ya da atılımla kaçılabilir",
+    "Kontrol yeteneği kısıtlı",
+    "R olmadan kaçışı zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dalgayı temizle ve dürt; Q isabet ettiyse Q - E ile kısa takas yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "Q - E - W - R ile tam saldırı; kırılgan rakipleri tek kombo ile öldürürsün."
+   },
+   {
+    "evre": "İlk ana eşya",
+    "durum": "çok güçlü",
+    "not": "Patlama hasarı ve dolaşma gücü artar."
+   },
+   {
+    "evre": "Orta ve geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşında R ile birden fazla rakibi çekmek oyunu çevirir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dalgayı temizle ve rakibi dürt.",
+     "E'yi yalnızca Ay Işığı işaretli hedefe kullan; aksi halde uzun bekleme süresine girer.",
+     "Pasif ile üç saldırıda bir alan hasarı verirsin; kısa takaslarda bunu kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - E - W ile kısa takas yap ve geri çekil.",
+     "Minyonlara ya da canavarlara Q atıp E ile kaçış veya giriş sağlayabilirsin."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: Q - E, havada W, inişte saldırı - R - saldırı, sonra E ve saldırı.",
+     "Yan koridorda yalnız çiftçilik yapan taşıyıcıya dolaşarak R ile bitir."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve W ile dalgayı hızlı temizle, ardından dolaşma fırsatlarını kolla.",
+   "Ormanda Q önce, sonra W kampı hızlandırır; E'yi Ay Işığı işaretli canavarlara kullan.",
+   "Dalgayı ittirip yan koridorlara baskın kur.",
+   "R hazırken hedeflerden önce takımınla birlikte konumlan."
+  ],
+  "takas": [
+   {
+    "ad": "Önce Q, sonra E",
+    "aciklama": "Ay Işığı işaretli hedefe atılan E bu işareti tüketir ve E'nin bekleme süresi 0,25 saniyeye düşer. E'yi işaretsiz hedefe kullanırsan uzun bekleme süresine girer."
+   },
+   {
+    "ad": "W kalkanı",
+    "aciklama": "W kalkan verir ve üç küre oluşturur; üçü de patlarsa kalkan yeniden uygulanır ve istiflenir. Savaşa girmeden önce W'yi aç."
+   },
+   {
+    "ad": "Pasif patlaması",
+    "aciklama": "Pasif saldırılarının yük biriktirir; iki yükten sonraki saldırı çevredeki rakiplere büyü hasarı verir. Yetenek kullandıktan sonra saldırı hızın da geçici olarak artar."
+   },
+   {
+    "ad": "Minyon üzerinden giriş",
+    "aciklama": "Rakip menzildeyken bir minyona Q at ve E ile minyona atla; ardından rakibe ikinci E için Q'nun ikinci hedefine isabetini kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q ile işaretle, E ile atıl, W ve saldırı ile takası bitir.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q - E ile atıl, havada W kullan, inişte saldırı, R ile çek, saldırı, sonra E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R'yi başlat ve hemen Sıçra kullan; uzak mesafeden beklenmedik çekiş yaparsın. Sonra Q, W ve saldırı - E ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "W - Sıçra - E - Q",
+    "tuslar": [
+     "W",
+     "F",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Düşük canlı hedefi patlatmak için W aç, Sıçra ile yaklaş, E ve Q'yu çok hızlı kullan.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Üçlü E",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "Q iki hedefe isabet edecekken Q ikinci hedefe değmeden ilk hedefe E at; böylece Q henüz ilerlerken ek E sıfırlamaları elde edersin.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E sırasında Q",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E'nin atılımı sırasında kullanılan Q, ilerlerken birden fazla hedefi işaretleyebilir ve E'yi birden fazla kez sıfırlayabilir.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'yu başlatıp animasyon sırasında Sıçra kullanırsan Q uzatılmış menzille çıkar; kaçan hedefleri yakalamak için idealdir.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ay Işığı görüş verir",
+    "aciklama": "Q'nun işaretlediği rakipler 3 saniye görünür olur; çalılıktaki rakipleri Q ile ortaya çıkar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ek hasar",
+    "aciklama": "R bir şampiyonu çekerse gecikmeli bir ay ışını vurur; çektiği her ek şampiyon için hasar artar. R'yi kalabalığın ortasında kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R'den kaçış",
+    "aciklama": "R kısa bir süre sonra iner ve Sıçra ya da atılımla kaçılabilir; rakibin kaçış yeteneği harcandıktan sonra kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yalnız taşıyıcı avı",
+    "aciklama": "Yan koridorda yalnız çiftçilik yapan nişancıya Q - E - R ile tek kombo yapabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q önce, E sonra",
+    "aciklama": "Q isabet etmezse E'yi kullanma; E uzun bekleme süresine girer ve kaçışsız kalırsın.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "Seni uzaktan dürterler; dalgayı Q ile temizle ve seviye 6'da tam saldırı fırsatı kolla."
+    },
+    {
+     "sampiyon": "Kontrol ağırlıklı rakipler",
+     "plan": "E atılımında kesilebilirsin; rakibin kontrol yeteneğini harcattıktan sonra gir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçü suikastçılar",
+     "plan": "W kalkanı ve pasifinle kısa takaslarda üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Önce taşıyıcılara ulaşmaya çalış: Q ile işaretle, E ile atıl, R ile çevredeki herkesi çek.",
+   "R - Sıçra ile beklenmedik bir açıdan birden fazla rakibi çek.",
+   "W'yi savaşa girmeden önce aç; kalkan hayatta kalmanı sağlar.",
+   "Rakibin kontrol yetenekleri harcanmadan girme."
+  ],
+  "makro": [
+   "Orta koridordan dolaşarak yan koridorlarda öldürme fırsatları yarat.",
+   "Ormancı Diana olarak seviye 6'dan sonra baskınlar çok güçlenir.",
+   "Hedeflerden önce R hazırken takımınla birlikte savaşa hazırlan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "Antrenman Modu'nda Q isabet ettikten sonra E'nin sıfırlandığını gözle."
+   },
+   {
+    "adim": "2. Tam saldırı",
+    "hedef": "Q - E - W - saldırı - R - saldırı - E kombosunu akıcı hale getir."
+   },
+   {
+    "adim": "3. R - Sıçra",
+    "hedef": "R'yi başlatıp hemen Sıçra yapmayı alıştır."
+   },
+   {
+    "adim": "4. Üçlü E",
+    "hedef": "Q iki hedefe isabet ederken ilk hedefe E atmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi yalnızca işaretli hedefe kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q isabet etmeden E kullanıp uzun bekleme süresine girmek.",
+   "R'yi rakibin kaçış yeteneği hazırken kullanmak.",
+   "W'yi savaşa girdikten sonra açmak.",
+   "Tam saldırıyı rakip taşıyıcının yerine ön hattaki tanka harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Diana (yetenek etkileşimleri)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Diana"
+   },
+   {
+    "ad": "#1 Diana Mid Guide by Xalt (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-15-diana-mid-guide-567503"
+   },
+   {
+    "ad": "Mobalytics: Diana rehberi (eski rank 1 Diana ipuçları)",
+    "url": "https://mobalytics.gg/blog/lol-s12-diana-guide/"
+   },
+   {
+    "ad": "Mobalytics: Diana kombolar",
+    "url": "https://mobalytics.gg/lol/champions/diana/combos"
+   },
+   {
+    "ad": "Tacter: Diana Mid rehberi",
+    "url": "https://www.tacter.com/lol/guides/diana-mid-lane-build-guides-runes-items-and-abilities-4a1b9b42"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
