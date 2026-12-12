@@ -1,6 +1,6 @@
 {
-  "version": "1.9.8",
+  "version": "1.9.9",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3dc1837840b3ae48878dab90d634e10213d7a050539731b990cf755b43619b8a",
-  "notes": "Otomatik kabul: 'Kaçıncı saniyede kabul etsin' çubuğu (1 = hemen, 10 = kapanmadan 2 sn önce), sadece otomatik kabul açıkken görünür. Denetim düzeltmeleri."
+  "sha256": "99f3855867e6fcf7121bd524e0790b0e67a503089202a64e1da85a02f107884b",
+  "notes": "Geliştirici paneli: sahibi kendi parolasını belirleyebilir (parolanın yalnızca özeti kullanılır)."
 }
