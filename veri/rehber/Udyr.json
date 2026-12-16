@@ -71,5 +71,249 @@
   "Seviye 3: E ile gank.",
   "Orta seviyeler: duruşlar güçlendikçe Uyanış etkileri büyür.",
   "Orta oyun: dayanıklı dövüşçü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Udyr (2022'de yenilendi), dört duruş arasında geçiş yapan ve dört temel yeteneği olan bir ormancıdır; R'si de temel yetenek gibi seviye alır. Pasifi Uyanmış Ruh: etkin duruşunu belirli aralıklarla yeniden kullanarak 'Uyandırırsın' ve etkisini güçlendirirsin; Uyandırma bekleme süresi duruşlar arasında ortaktır. Keşiş Eğitimi: her duruşa girdiğinde ya da Uyandırdığında sonraki iki saldırın saldırı hızı kazanır ve Uyandırma bekleme süresini kısaltır. Q (Vahşi Pençe) saldırı hızı ve sonraki iki saldırına ek hasar verir; Uyandırılınca saldırılar hedeften altı kez seken şimşekler çıkarır ve yalnız hedeflere çok hasar verir. W (Demir Pelerin) kalkan verir, sonraki iki saldırın iyileştirir; Uyandırılınca kalkan büyür ve maksimum canının bir kısmını yenilersin. E (Alevli Hücum) azalan bir hız verir; bu duruşta bir rakibe ilk saldırında üzerine atılıp onu sersemletirsin. Uyandırılınca daha fazla hız ve kısa süre sabitlenme ve devre dışı bırakma etkilerine bağışıklık kazanırsın. R (Kanatlı Fırtına) etrafında rakipleri yavaşlatıp hasar veren bir fırtına oluşturur; Uyandırılınca fırtına bir hedefe saldırır ve onu takip eder.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce duruşlar arasında geçişi ve her duruştan sonra iki saldırı yapmayı (Keşiş Eğitimi) öğren. E ile girip sersemlet, sonra hasar ya da hayatta kalma için doğru duruşa geç.",
+   "tavan": "Usta bir Udyr Uyandırma'yı duruma göre seçer: kovalarken ya da kontrolden kaçarken Uyandırılmış E, ani hasar için Uyandırılmış Q, hayatta kalmak için Uyandırılmış W. Duruş değişimlerini aralarına iki saldırı sıkıştırarak yapar ve orman temizliğini R ve W ile hızlı ve sağlıklı tutar.",
+   "guclu": [
+    "Yüksek temel değerlerle güçlü erken düello",
+    "E ile güvenilir sersemletme ve kovalama",
+    "W ile yüksek dayanıklılık ve iyileşme",
+    "Hızlı orman temizliği"
+   ],
+   "zayif": [
+    "Menzilli kontrol yok",
+    "Kitelenmeye açık",
+    "Uyandırılmış E savaş gücünü düşürür",
+    "Geç oyunda tek hedefe yapışma zorlaşabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Yüksek temel değerler ve güçlü düello."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Uyandırma ile güçlü kombinasyonlar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Baskınlar ve nesne kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Ön hat ve yan koridor."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "R ve W ile hızlı ve sağlıklı temizlik.",
+     "Erken istila ve düellolara gir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile baskına gir ve sersemlet.",
+     "Sonra Q ya da R ile hasar ver."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Uyandırılmış E ile kontrolden kaçıp yapış.",
+     "Uyandırılmış Q ile ani hasar."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kamplar arasında hız için E kullan.",
+   "Nesneleri hızla al.",
+   "Yan koridorlarda düello ara.",
+   "Kiting yapan takımlara karşı E'yi sakla."
+  ],
+  "takas": [
+   {
+    "ad": "İki saldırı",
+    "aciklama": "Her duruş değişiminden sonra iki saldırı yap; saldırı hızı ve Uyandırma bekleme süresi azalması kazanırsın."
+   },
+   {
+    "ad": "Uyandırma seçimi",
+    "aciklama": "Kovalama/kaçış için E, ani hasar için Q, hayatta kalma için W."
+   },
+   {
+    "ad": "Uyandırılmış E",
+    "aciklama": "Kontrol bağışıklığı verir ama savaş gücünü önemli ölçüde düşürür."
+   },
+   {
+    "ad": "Q yalnız hedef",
+    "aciklama": "Uyandırılmış Q şimşekleri yalnız hedeflere çok daha fazla hasar verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Baskın",
+    "tuslar": [
+     "E",
+     "AA",
+     "R",
+     "AA",
+     "AA",
+     "W",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E ile sersemlet, R ile fırtına, iki saldırı, W ve iki saldırı.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Ani hasar",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E ile gir, saldırı, Q ve Uyandırılmış Q ile şimşekli saldırılar.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Kaçış",
+    "tuslar": [
+     "E",
+     "E"
+    ],
+    "aciklama": "E ve Uyandırılmış E ile ek hız ve kontrol bağışıklığı.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Uyandırma ortak",
+    "aciklama": "Uyandırma bekleme süresi tüm duruşlar arasında ortaktır; hangi duruşu Uyandıracağını iyi seç.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Uyandırılmış E bedeli",
+    "aciklama": "Uyandırılmış E kontrol bağışıklığı verir ama savaş gücünü düşürür; yalnızca gerektiğinde kullan.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Q güçlenmesi",
+    "aciklama": "Q'nun yalnızca şimşek hasarı güçlendirilir; isabet hasarı artmaz (beklenmedik etkileşim).",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R maks",
+    "aciklama": "Çoğu oyuncu R'yi önce geliştirir; geç oyunda Q'nun yerini büyük ölçüde alır.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kiting yapan menzilliler",
+     "plan": "E'yi saklayıp kontrol harcatınca gir."
+    },
+    {
+     "sampiyon": "Ağır kontrollü takımlar",
+     "plan": "Uyandırılmış E ile kontrol bağışıklığını kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Erken zayıf ormancılar",
+     "plan": "İstila et ve düelloda yen."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile kilit hedefi sersemlet.",
+   "R fırtınasıyla rakipleri yavaşlat.",
+   "W ile dayanıklı kal.",
+   "Uyandırılmış E ile kontrol zincirinden kaç."
+  ],
+  "makro": [
+   "Erken istila ve düello.",
+   "Nesneleri hızla al.",
+   "Baskınlarla avantaj kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Duruşlar",
+    "hedef": "Antrenman Modu'nda duruş değişimi ve iki saldırıyı alıştır."
+   },
+   {
+    "adim": "2. E sersemletme",
+    "hedef": "E ile atılıp sersemletmeyi alıştır."
+   },
+   {
+    "adim": "3. Uyandırma",
+    "hedef": "Duruma göre doğru Uyandırmayı seçmeyi alıştır."
+   },
+   {
+    "adim": "4. Temizlik",
+    "hedef": "R ve W ile hızlı temizliği alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Uyandırma seçimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Duruşlar arasında saldırmadan geçmek.",
+   "Uyandırılmış E'yi gereksiz kullanmak.",
+   "Kiting yapan takımlara E olmadan koşmak.",
+   "Erken düello avantajını kullanmamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "NME: Udyr rework",
+    "url": "https://www.nme.com/news/gaming-news/league-of-legends-udyr-rework-brings-a-scrappy-spiritual-fighter-3286075"
+   },
+   {
+    "ad": "League of Legends: Udyr VGU",
+    "url": "https://www.leagueoflegends.com/en-gb/news/dev/udyr-vgu-rebuilding-the-spirit-walker/"
+   },
+   {
+    "ad": "OP.GG: Udyr ipuçları",
+    "url": "https://op.gg/lol/champions/udyr/tips/jungle?type=flex"
+   },
+   {
+    "ad": "ClutchPoints: Udyr rework abilities",
+    "url": "https://clutchpoints.com/udyr-rework-abilities-skins/"
+   },
+   {
+    "ad": "OP.GG: Udyr orman",
+    "url": "https://www.op.gg/lol/champions/udyr/build/jungle?type=flex"
+   },
+   {
+    "ad": "League of Legends Wiki: Udyr",
+    "url": "https://wiki.leagueoflegends.com/Udyr"
+   },
+   {
+    "ad": "TheGamer: Udyr Guide",
+    "url": "https://www.thegamer.com/league-of-legends-udyr-build-tips-tricks-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
