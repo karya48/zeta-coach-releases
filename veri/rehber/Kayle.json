@@ -79,5 +79,250 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Starfire Spellblade"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kayle, seviye atladıkça dört formdan geçen ve seviye 16'da oyunun en güçlü geç oyun taşıyıcılarından birine dönüşen bir dövüşçü-büyücüdür. Pasifi seviye 1, 6, 11 ve 16'da yetenek puanı harcadığında yeni bir forma geçirir: saldırıların saldırı hızı yükü verir ve yükler dolunca Yüceltilmiş olursun; seviye 6'da menzilli olursun (525), seviye 11'de Yüceltilmişken saldırıların ateş dalgaları atar, seviye 16'da kalıcı olarak Yüceltilmiş olursun ve menzilin 625'e çıkar. Q bir kılıç fırlatıp yavaşlatır ve dirençleri düşürür. W seni ve en yaralı müttefiki iyileştirip hızlandırır. E pasif olarak ek büyü hasarı verir; aktif olarak bir sonraki saldırına eksik cana göre hasar ekler. R bir müttefiki kısa süre yenilmez yapar ve çevreye hasar verir.",
+   "zorluk": "Orta",
+   "ogrenme": "Erken oyunda hayatta kalıp çiftçilik yapmak, seviye 11 ve 16 güç sıçramalarına ulaşmak ve R'yi kendini ya da müttefiki kurtarmak için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Kayle zor eşleşmelerde dalgayı kuleye yakın tutup deneyimi kaçırmadan ölçeklenir, seviye 2'de Q - E ile takasları kazanır, uzun savaşlarda E'yi hemen kullanıp ikinci kez kullanmak için bekleme süresine sokar, R'yi taşıyıcısına ya da kendine öldürücü hasar anında verir ve seviye 16'dan sonra menzilli dalga hasarıyla tüm takımları eritir.",
+   "guclu": [
+    "Seviye 16'da oyunun en güçlü taşıyıcılarından",
+    "R ile kendini ya da müttefikini yenilmez yapma",
+    "Seviye 11 ateş dalgalarıyla alan hasarı",
+    "Q ile direnç düşürme ve yavaşlatma"
+   ],
+   "zayif": [
+    "Erken oyunda çok zayıf; yakın dövüş ve kısa menzil",
+    "Kaçış yeteneği yok (W hızı dışında)",
+    "Çiftçiliğe ve deneyime bağımlı",
+    "Seviye 6'ya kadar zor eşleşmelerde ezilebilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Hayatta kal ve çiftçilik yap; seviye 2'de Q - E ile kısa takas yapabilirsin."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "Menzilli olursun; çiftçilik kolaylaşır."
+   },
+   {
+    "evre": "Seviye 11",
+    "durum": "güçlü",
+    "not": "Ateş dalgalarıyla dalga temizliği ve hasar artar; çekirdek eşyalarla düello gücü yükselir."
+   },
+   {
+    "evre": "Seviye 16",
+    "durum": "çok güçlü",
+    "not": "Kalıcı Yüceltilmiş form ve 625 menzil; takım savaşlarını tek başına kazanabilirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Güvenli çiftçilik yap; rakibin saldırgan olması bekleniyor.",
+     "Seviye 2'de rakipten önce ulaşırsan Q - E ile takası kazanabilirsin."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "En uzun takas genellikle Q, iki saldırı ve E'dir; sonra geri çekil.",
+     "Dalgayı kendi kulene yakın tut ve deneyim kaybetme."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Menzilli saldırılarla güvenle çiftçilik yap.",
+     "Rakip tam saldırıya geçerse R ile kendini kurtar ve karşılık ver."
+    ]
+   }
+  ],
+  "dalga": [
+   "Deneyim almak için yalnız çiftçilik yap; başkalarının deneyimini paylaşma.",
+   "Önemli hedefler yokken seviye 11 ve 16'ya ulaşmak için çiftçiliğe odaklan.",
+   "Seviye 11'den sonra ateş dalgalarıyla dalgaları hızla temizle.",
+   "Seviye 16'dan sonra takım savaşlarına zorla."
+  ],
+  "takas": [
+   {
+    "ad": "Kısa takas",
+    "aciklama": "Erken oyunda Q, iki saldırı ve E ile yük biriktirip geri çekil."
+   },
+   {
+    "ad": "E kullanımı",
+    "aciklama": "E eksik cana göre hasar verir ve saldırıyı sıfırlar. Uzun savaşlarda E'yi hemen kullan ki ikinci kez kullanmaya hazır olsun; kısa savaşlarda bitirmek için sakla."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R müttefiki kısa süre yenilmez yapar; öldürücü hasar gelirken kullan. Öndeysen R'yi kendine, nişancı öndeyse ona sakla."
+   },
+   {
+    "ad": "W ile kovalama",
+    "aciklama": "W seni ve en yaralı müttefiki iyileştirip hızlandırır; kovalamak ya da kaçmak için kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Seviye 2 takası",
+    "tuslar": [
+     "Q",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ile yavaşlat ve dirençleri düşür, iki saldırı ve E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Savunma",
+    "tuslar": [
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Rakip tam saldırıya geçtiğinde R ile yenilmez ol, saldır ve E ile bitir.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Kovalama",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W ile hızlan, Q ile yavaşlat, saldır ve E.",
+    "seviye": "temel",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E saldırı sıfırlar",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E saldırı zamanlayıcısını sıfırlar; saldırıdan hemen sonra kullan.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Form geçişi",
+    "aciklama": "Formlar ilgili seviyeye ulaşıp bir yetenek puanı harcadığında açılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R kullanım süresi",
+    "aciklama": "R'nin kullanım süresi hareketini kesmez ve Kayle ölse bile tamamlanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rün etkileşimi",
+    "aciklama": "Seviye 6'dan sonra tüm saldırıların, rünler açısından menzilli sayılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zor eşleşmeler",
+    "aciklama": "Anivia ve Azir gibi rakipler erken oyunda seni ezer; Doran's Shield ve İkinci Rüzgar gibi seçimlerle seviye 6'ya ulaş.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Erken saldırgan üst koridorcular",
+     "plan": "Darius, Renekton gibi rakiplere karşı dalgayı kulene yakın tut ve seviye 6'ya ulaş. Seviye 11 ve 16'da eşleşme döner."
+    },
+    {
+     "sampiyon": "Anivia",
+     "plan": "Erken oyunda seni ezer; Bariyer ile kombosundan kurtulup seviye 6'ya ulaş."
+    },
+    {
+     "sampiyon": "Ahri",
+     "plan": "R'siyle seni kovalar; erken uzun takaslara girme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Darius",
+     "plan": "Erken oyunu atlatırsan geç oyunda kolayca kazanırsın; istatistikler bu eşleşmede genellikle Kayle lehinedir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Seviye 16'dan önce dikkatli ol; sonra takım savaşlarını domine et.",
+   "R'yi kendini ya da taşıyıcını kurtarmak için kullan.",
+   "Ön hattın arkasında kal ve menzilli dalga hasarıyla tüm takıma vur.",
+   "Q ile dirençleri düşürerek takımının hasarını artır."
+  ],
+  "makro": [
+   "Erken oyunda ölçeklenmeye odaklan.",
+   "Önemli hedefler yokken çiftçilik yapıp seviye 11 ve 16'ya ulaş.",
+   "Seviye 16'dan sonra oyunu sen taşıyacaksın; takım savaşlarına zorla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "Antrenman Modu'nda Q - saldırı - E kombosunu alıştır."
+   },
+   {
+    "adim": "2. R zamanlaması",
+    "hedef": "R'yi öldürücü hasar anında kullanmayı alıştır."
+   },
+   {
+    "adim": "3. Son vuruş",
+    "hedef": "Erken oyunda yakın dövüş saldırılarıyla son vuruş al."
+   },
+   {
+    "adim": "4. Form farkları",
+    "hedef": "Seviye 6, 11 ve 16 formlarının farkını gözle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken oyunda ölmemeye ve çiftçiliğe odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda gereksiz savaşlara girip geride kalmak.",
+   "Deneyimi başkalarıyla paylaşıp güç sıçramalarını geciktirmek.",
+   "R'yi erken kullanıp kritik anda hazır olmamak.",
+   "Seviye 16'dan önce riskli takım savaşlarına girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kayle",
+    "url": "https://wiki.leagueoflegends.com/Kayle"
+   },
+   {
+    "ad": "Complete Kayle Guide by Dixon (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/complete-kayle-guide-by-dixon-576852"
+   },
+   {
+    "ad": "From Mortal to Angel: GM Kayle Scaling Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/from-mortal-to-angel-grand-master-kayle-scaling-guide-649528"
+   },
+   {
+    "ad": "UJard Rank 1 Kayle OTP Matchup Spreadsheet",
+    "url": "https://docs.google.com/spreadsheets/d/1xxu7pVNnshjdwiSmwZrs9K4rEwfhIQL3"
+   },
+   {
+    "ad": "Skill Capped: Kayle Top Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kayle/top"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
