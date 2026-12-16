@@ -1,6 +1,6 @@
 {
-  "version": "2.0.9",
+  "version": "2.0.10",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "61b3e8c4ff2c09541f6c233c18e8c84fadba93f77c5ac1e14fafe694c4005953",
-  "notes": "Yapay zeka yanıtları artık beklemeden, yazıldıkça ekrana geliyor (Beni göm/öv, analizler, draft, rehberler). Beni göm dostça ve her espriden sonra bir gelişim ipucu veriyor. Kompakt mod kapatınca pencere eski boyutuna dönüyor, yüksek çözünürlüklü ekranlarda doğru boyutta açılıyor. F11 ile tam ekran. Rün önerisi Master+ oyuncuların gerçekten en çok kullandığı sayfaya göre seçiliyor. Doğal ve akıcı Türkçe ses (isteğe bağlı, çevrimdışı). Yeni: Hata Klipleri, ölüm anlarını video klip olarak kaydedip üzerine koçluk notları ekliyor (isteğe bağlı)."
+  "sha256": "959f25eba59e577182177f0c34cc92ea458b2ae88545cfee5dc3e62fceed2496",
+  "notes": "Hata Klipleri: yapay zeka artık klibin videosunu izleyerek zaman damgalı koç yorumu yapıyor (Gemini videoyu doğrudan izler, Claude karelere bakar). Ayarlar'a 'Kayıt kontrolü' eklendi: video aracı, disk, ekran, oyun görüntü modu, donanım kodlayıcı ve 3 saniyelik deneme kaydını otomatik test edip kayda uygun olup olmadığını ve sorunların nasıl düzeltileceğini söylüyor."
 }
