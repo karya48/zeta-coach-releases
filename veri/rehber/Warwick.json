@@ -68,5 +68,283 @@
   "Seviye 3: güçlü erken gank.",
   "Seviye 6: R ile kesin yakalama.",
   "Erken-orta oyun penceresi."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Warwick, kan kokusunu takip eden ve canı azalan rakipleri avlayan bir orman dövüşçüsüdür; üst koridorda da oynanabilir. Pasifi Ebedi Açlık: saldırıların ek büyü hasarı verir; canın yarının altındayken saldırıların seni iyileştirir, çok düşük candayken iyileşme artar. Q (Canavarın Çeneleri) rakibe atılıp ısırırsın, verdiğin hasarın bir kısmı kadar iyileşirsin. Tuşa kısa basarsan ısırır ve saldırı menziline gelirsin; basılı tutarsan hedefe tutunup arkasına atlarsın, hedef atılma yaparsa onu takip edersin. W (Kan Avı) canı yarının altına düşen rakiplere karşı saldırı hızı kazanırsın ve onların kan izini görüp onlara doğru hızlanırsın; savaş dışında bu hız çok daha yüksektir. Aktif kullanımda en yakın rakip şampiyonu bir süre işaretleyip ona doğru koşabilirsin. E (İlkel Uluma) kısa süre aldığın hasarı azaltır; süre bitince ya da tekrar basınca ulur ve yakındaki rakipleri kısa süre korkutursun. R (Sonsuz Baskı) hareket hızına bağlı mesafede ileri atılırsın; ilk vurduğun şampiyonu bastırır, hasar verirsin ve iyileşirsin.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce Q'ya kısa basma ile basılı tutma farkını, sonra E - saldırı - Q - saldırı - E (tekrar) ritmini öğren. R'nin menzilinin hareket hızına bağlı olduğunu unutma.",
+   "tavan": "Usta bir Warwick Q'yu basılı tutup rakibin arkasına geçer ve E ile rakibi kendi takımına doğru korkutur, Q'yu basılı tutarak rakibin Sıçra ya da atılmasını takip eder, W hızıyla R menzilini uzatır ve E korkusu bitmeden R ile kontrolü zincirler.",
+   "guclu": [
+    "Erken oyunda güçlü düello",
+    "İyi pusu kurulumu (hız + kontrol)",
+    "Büyük canavarları kolay alır",
+    "Kan izi ile canı azalan rakipleri takip eder"
+   ],
+   "zayif": [
+    "Tek başına oyunu taşıyamaz",
+    "E'nin bekleme süresi uzun",
+    "Savaşa girince kaçmak zor (Sıçra ya da R gerekir)",
+    "Q, atılmalı rakiplere karşı yem olabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Güçlü düello ve çiftçilik."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile garantili pusular."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Nesneler ve gezintiler."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Doğru eşyalar ve takım odaklı oyunla etkili kalır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Erken düellolardan çekinme.",
+     "Q ile canavarlarda can yenile."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Pusu: W hızıyla yaklaş, E, saldırı, Q, saldırı, E.",
+     "Rakibi E korkusuyla takım arkadaşına yönlendir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile garantili pusular.",
+     "Canı azalan rakipleri kan izinden takip et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ormancı olarak minyon dalgalarına göre pusu zamanla.",
+   "Arkadan pusu kurarken rakibin sana atılıp kaçmasına dikkat et.",
+   "Tiamat orman temizleme hızını artırır.",
+   "Canı azalan rakipleri W izinden takip et."
+  ],
+  "takas": [
+   {
+    "ad": "Q basılı tutma",
+    "aciklama": "Q'yu basılı tutarsan hedefin arkasına geçersin ve atılmalarını takip edersin."
+   },
+   {
+    "ad": "E iki aşama",
+    "aciklama": "E önce hasar azaltma verir; süre sonunda ya da tekrar basınca korkutur."
+   },
+   {
+    "ad": "R menzili",
+    "aciklama": "R'nin menzili hareket hızına bağlıdır; W hızı menzili uzatır."
+   },
+   {
+    "ad": "Canı azalan rakip",
+    "aciklama": "Canı yarının altına düşen rakiplere karşı saldırı hızı ve hız kazanırsın."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Temel kombo",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "E ile hasar azalt, saldırı, Q, saldırı ve E tekrar ile korkut.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Arkaya geçip korkut",
+    "tuslar": [
+     "E",
+     "Q (basılı)",
+     "E",
+     "R"
+    ],
+    "aciklama": "E'yi aç, Q'yu basılı tutarak rakibin arkasına geç, E ile takıma doğru korkut ve korku bitmeden R.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Sıçra tam saldırı",
+    "tuslar": [
+     "W",
+     "E",
+     "F",
+     "Q",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "W, E, Sıçra, Q, E, saldırı ve R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q saldırı arası",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q saldırıları arasında kullanılarak hasar artırılır.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q takibi",
+    "tuslar": [
+     "Q (basılı)"
+    ],
+    "aciklama": "Q'yu basılı tutarak rakibin atılma ve ışınlanmalarını takip et.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q basılı takip",
+    "aciklama": "Q'yu basılı tutarsan rakibin atılma ya da ışınlanmalarını (Sıçra gibi) takip edersin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yem olma",
+    "aciklama": "Atılmalı rakipler Q'yu kullanarak seni kendi kulelerinin altına çekebilir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Korku yönü",
+    "aciklama": "Pusularda rakibin arkasına geç ve E ile takım arkadaşına doğru korkut.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Q önce E",
+    "aciklama": "E'yi Q'dan hemen önce aç; ısırırken korku tetiklenir.",
+    "kaynak": 8
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılmalı rakipler",
+     "plan": "Q'yu kule altında kullanmaktan kaçın."
+    },
+    {
+     "sampiyon": "Ağır Yaralar",
+     "plan": "İyileşmeye güvenme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kaçışsız rakipler",
+     "plan": "R ile garantili kontrol."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile kilit hedefi bastır.",
+   "E ile hasar azalt ve korkut.",
+   "Canı azalan rakipleri takip et.",
+   "Önce kilit yeteneklerin harcanmasını bekle."
+  ],
+  "makro": [
+   "Erken düelloları kazan ve nesneleri al.",
+   "Kan izini kullanarak pusular kur.",
+   "Takım odaklı oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q basılı",
+    "hedef": "Antrenman Modu'nda Q'yu basılı tutup hedefin arkasına geçmeyi alıştır."
+   },
+   {
+    "adim": "2. E - Q",
+    "hedef": "E'yi Q'dan önce açmayı alıştır."
+   },
+   {
+    "adim": "3. R menzili",
+    "hedef": "W hızıyla R menzilini alıştır."
+   },
+   {
+    "adim": "4. Pusu",
+    "hedef": "Arkadan pusuları alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken düellolara odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi rastgele kullanmak.",
+   "Q'yu atılmalı rakiplere kule altında kullanmak.",
+   "R'yi kısa menzilden kaçırmak.",
+   "Geç oyunda tek başına oyunu taşımaya çalışmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Textwall Quickstart Tryhard Warwick",
+    "url": "https://www.mobafire.com/league-of-legends/build/textwall-quickstart-tryhard-warwick-jungle-guide-648929"
+   },
+   {
+    "ad": "MOBAfire: Warwick Jungle patch 26.23",
+    "url": "https://www.mobafire.com/league-of-legends/build/warwick-jungle-patch-26-23-570255"
+   },
+   {
+    "ad": "Mobalytics: Warwick kombolar",
+    "url": "https://mobalytics.gg/lol/champions/warwick/combos?iRole=ADC"
+   },
+   {
+    "ad": "MOBAfire: Generic Warwick Jungle Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-19-generic-warwick-jungle-guide-642118"
+   },
+   {
+    "ad": "MOBAfire: Warwick JG Easy LP",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-22-warwick-jg-easy-lp-read-notes-604183"
+   },
+   {
+    "ad": "Mobalytics: Warwick rehberi",
+    "url": "https://mobalytics.gg/lol/champions/warwick/guide"
+   },
+   {
+    "ad": "MOBAfire: S11 Warwick Full Guide",
+    "url": "https://mobafire.com/league-of-legends/build/s11-warwick-full-guide-toplane-and-jungle-599755"
+   },
+   {
+    "ad": "MOBAfire: Jungle Warwick OP OP",
+    "url": "https://www.mobafire.com/league-of-legends/build/template-536978"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

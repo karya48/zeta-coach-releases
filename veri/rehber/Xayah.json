@@ -72,5 +72,284 @@
   "İlk eşya ile takas gücü.",
   "Seviye 6: R ile savuşturma.",
   "Takım savaşında çoklu kök."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Xayah, yere bıraktığı tüyleri geri çağırarak rakipleri kökleyen bir nişancıdır; alt koridorda oynanır. Pasifi Temiz Kesik: bir yetenek kullandıktan sonraki birkaç saldırın yolundaki tüm hedeflere vurur ve yere bir tüy bırakır. Q (Çift Hançer) iki hançer fırlatır; hasar verir ve iki tüy bırakır. Menzili saldırı menzilinden uzundur. W (Ölümcül Tüyler) kısa süre saldırı hızın ve hasarın artar; bir şampiyona saldırırsan hız kazanırsın. E (Bıçak Çağırıcı) yerdeki tüm tüyleri kendine çağırırsın; geçtikleri rakiplere hasar verir, bir rakibe en az üç tüy çarparsa onu köklersin. R (Tüy Fırtınası) kısa süre havaya sıçrayıp hedeflenemez olursun ve önüne yelpaze şeklinde hançer atarsın; hasar verip bir sıra tüy bırakırsın. Gizli bir özellik: Rakan ile birlikte üsse dönebilirsiniz.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q - saldırı - E hızlı kökleme kombosunu, sonra W - saldırı - Q - saldırı - E takasını öğren. R'yi hasar için değil, önemli yetenekleri savuşturmak için saklamayı alış.",
+   "tavan": "Usta bir Xayah tüylerinin yerini her an takip eder, rakibin arkasına tüy dizip E ile köklemek için konum alır, E'yi çağırdıktan sonra Sıçra ile yan açıya geçerek tüylerin dönüş yolunu değiştirir ve R ile Zed işareti ya da Malphite R gibi yetenekleri savuşturup indikten hemen sonra E ile karşı saldırı yapar.",
+   "guclu": [
+    "R ile hedeflenemezlik",
+    "E ile kendi kontrolü",
+    "Güçlü dalga temizleme",
+    "Rakan ile güçlü sinerji"
+   ],
+   "zayif": [
+    "Atılma yeteneği yok",
+    "Tüy yönetimi zorlu",
+    "R kullanınca savunmasız",
+    "Uzun menzilli nişancılara karşı zorlanabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme ve kökleme tehdidi."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile savuşturma ve patlama."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Saldırı hızı eşyalarıyla güçlenir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşlarında toplu kökleme."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dürt ve tüy bırak.",
+     "Destekçin bekleme yaparken pasifle dalga temizle."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W - saldırı - Q - saldırı - E takası.",
+     "Q - saldırı - E hızlı kökleme."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi önemli yetenekleri savuşturmak için sakla.",
+     "Dalış yiyince R ile kaç ve inince E ile kökle."
+    ]
+   }
+  ],
+  "dalga": [
+   "Pasif saldırıları ve Q dalgayı hızla temizler.",
+   "Tüylerin yerini unutma; onlar senin hasarındır.",
+   "Her yetenek arasında saldırı yap.",
+   "Rakan ile birlikte üsse dön."
+  ],
+  "takas": [
+   {
+    "ad": "Üç tüy",
+    "aciklama": "Bir rakibi köklemek için en az üç tüyün ona çarpması gerekir."
+   },
+   {
+    "ad": "Q menzili",
+    "aciklama": "Q'nun menzili saldırı menzilinden uzundur; dürtme için kullan."
+   },
+   {
+    "ad": "R savuşturma",
+    "aciklama": "R ile hedeflenemez olursun; Zed R, Malphite R ya da Fizz R gibi yetenekleri savuştur."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Yetenek sonrası saldırılar yolundaki tüm hedefleri vurur ve tüy bırakır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı kökleme",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q iki tüy, saldırı bir tüy bırakır; E ile hepsini çağır.",
+    "seviye": "temel",
+    "kaynak": 7
+   },
+   {
+    "ad": "Standart takas",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W, saldırı, Q, saldırı ve E ile kökle.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R ile yakalama",
+    "tuslar": [
+     "R",
+     "E",
+     "F"
+    ],
+    "aciklama": "R, E ve hemen Sıçra ile rakibi kökle.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R hasarı",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "AA",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R, E, W, üç saldırı, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Sıçra yol değişimi",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E'yi başlat ve Sıçra ile yan açıya geç; tüyler sana doğru dönerken yolları değişir.",
+    "kaynak": 7
+   },
+   {
+    "ad": "Q saldırı arası",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q'yu saldırılar arasında kullan; her yetenek arasında saldırı yap.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Dalışa karşı R",
+    "aciklama": "Dalış yediğinde R ile ilk kontrolü savuştur, havadayken tüyleri dizecek şekilde hareket et ve iner inmez E ile kökle.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "R zamanlaması",
+    "aciklama": "R'yi Zed işareti, Syndra küreleri ya da Fizz köpekbalığı patlamadan hemen önce kullanarak savuştur.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Tüy takibi",
+    "aciklama": "Tüylerin yerini her an aklında tut; onlar senin hasarın.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Rakan sinerjisi",
+    "aciklama": "Rakan ile birlikte üsse dönebilirsiniz; Rakan'ın E'si sana daha uzun menzilli.",
+    "kaynak": 8
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Q ile karşılık ver ve R'yi sakla."
+    },
+    {
+     "sampiyon": "Dalışçı destekler",
+     "plan": "R ile ilk kontrolü savuştur."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli nişancılar",
+     "plan": "Q ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Toplu rakiplere tüy dizip E ile kökle.",
+   "R ile kilit yetenekleri savuştur.",
+   "W ile saldırı hızı ve hız kazan.",
+   "Rakan ya da dalış destekçisiyle girişi takip et."
+  ],
+  "makro": [
+   "Saldırı hızı eşyalarıyla dalga temizle.",
+   "Tüy yönetimiyle takım savaşı kazan.",
+   "Destekçinle koordineli oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - AA - E",
+    "hedef": "Antrenman Modu'nda hızlı köklemeyi alıştır."
+   },
+   {
+    "adim": "2. W kombo",
+    "hedef": "W - saldırı - Q - saldırı - E takasını alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra",
+    "hedef": "Tüylerin yolunu değiştirmeyi alıştır."
+   },
+   {
+    "adim": "4. R savuşturma",
+    "hedef": "R'yi savuşturmak için zamanlamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta tüylerin yerine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Tüylerin yerini unutmak.",
+   "R'yi yalnızca hasar için harcamak.",
+   "Saldırı yapmadan yetenek kullanmak.",
+   "Konum almadan E kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Red Bull: Xayah Guide",
+    "url": "https://www.redbull.com/ie-en/xayah-guide-league-of-legends"
+   },
+   {
+    "ad": "Red Bull: Xayah Guide (PH)",
+    "url": "https://www.redbull.com/ph-en/xayah-guide-league-of-legends"
+   },
+   {
+    "ad": "Mobalytics: Xayah kombolar",
+    "url": "https://mobalytics.gg/lol/champions/xayah/combos?tl=80"
+   },
+   {
+    "ad": "MOBAfire: How to use feathers",
+    "url": "https://www.mobafire.com/league-of-legends/build/537621"
+   },
+   {
+    "ad": "MOBAfire: How to use feathers (ipuçları)",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-use-feathers-537621"
+   },
+   {
+    "ad": "MOBAfire: How to Xayah",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-xayah-s14-635051"
+   },
+   {
+    "ad": "wzstats: Xayah Guide",
+    "url": "https://wzstats.gg/lol/en/champions/xayah/guide"
+   },
+   {
+    "ad": "MOBAfire: Complete Xayah Guide",
+    "url": "https://www.MOBAFIRE.com/league-of-legends/build/14-9-complete-xayah-guide-to-dominate-your-games-597706"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
