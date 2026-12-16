@@ -67,5 +67,270 @@
   "Seviye 6: Q-E-R ile uzaktan öldürme.",
   "İlk büyü gücü eşyasıyla patlama.",
   "Orta oyun: dürtme ve yakalama."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lux, uzun menzilden kök, yavaşlatma ve çok uzun menzilli R lazeriyle patlama hasarı veren bir topçu büyücüdür; orta koridorda ve destek rolünde oynanır. Pasifi Aydınlatma: hasar veren yetenekleri rakibe bir işaret koyar; saldırın ya da R bu işareti patlatıp ek büyü hasarı verir. Q en fazla iki rakibi kökleyen bir ışık küresi atar; ikinci hedefe etkisi daha zayıftır. W asasını fırlatır; gidişte ve dönüşte dokunduğu müttefiklere (ve kendine) kalkan verir. E bir alana ışık küresi atar, çevresini yavaşlatıp görünür kılar; yeniden basarak ya da süresi dolunca patlatırsın. R kısa bir hazırlıktan sonra çok uzun bir ışın atar; vurduğu rakiplerdeki işaretleri patlatır ve yeniler.",
+   "zorluk": "Orta",
+   "ogrenme": "Q ile kökleyip E ve R'yi garantilemek, her yetenekten sonra saldırıyla pasifi patlatmak ve uzaktan oynamak ilk adımlardır.",
+   "tavan": "Usta bir Lux E ile yavaşlattıktan sonra R atar ve R ışını isabet etmeden E'yi patlatarak pasifi iki kez tetikler, R sırasında Sıçra ile konumunu değiştirir, W'yi kaçış yönüne atarak kalkanın daha hızlı dönmesini sağlar ve E ile çalıları kontrol eder.",
+   "guclu": [
+    "Çok uzun menzilli patlama hasarı",
+    "Q ile kök ve iki hedef",
+    "W ile takım kalkanı",
+    "E ile görüş ve alan kontrolü"
+   ],
+   "zayif": [
+    "Hareketliliği yok",
+    "Yetenekleri ıskalarsa savunmasız",
+    "Pusulara karşı çok zayıf",
+    "Yüksek mana maliyeti"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "E ve Q ile dürt."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "Q - E - R ile tek kombo öldürmeler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "R ile uzaktan öldürmeler ve fırsat yakalama."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Uzaktan dürtme ve nesnelerde alan kontrolü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E ve saldırılarla dürt; E ile çalıları kontrol et.",
+     "Q'yu rakibin kaçış yolunu kesecek şekilde at."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - saldırı - E - saldırı ile takas yap; ikinci saldırı isabet etmeden E'yi patlat.",
+     "Uzak mesafede oyna; pusulara dikkat et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q ile kökle, E ve R ile tam kombo.",
+     "R'yi uzaktaki düşük canlı rakipleri bitirmek için kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ile dalgaları temizle ama manayı izle.",
+   "R ile yan koridorlardaki düşük canlı rakipleri bitir.",
+   "E ile çalıları kontrol ederek görüş sağla.",
+   "Nesnelerde uzaktan dürt."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif patlatma",
+    "aciklama": "Her yetenekten sonra bir saldırı vurarak işareti patlat; R de işareti patlatıp yeniler."
+   },
+   {
+    "ad": "E - R",
+    "aciklama": "E ile yavaşlat, hemen R at ve R isabet ettikten sonra E'yi patlatarak pasifi iki kez tetikle."
+   },
+   {
+    "ad": "W yönü",
+    "aciklama": "Kaçarken W'yi kaçış yönüne at; kalkanın dönüşü sana daha hızlı ulaşır."
+   },
+   {
+    "ad": "Q iki hedef",
+    "aciklama": "Q en fazla iki rakibi kökler; ikinci hedefe etkisi daha zayıftır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q, saldırı ve hemen E; saldırı ve saldırı isabet etmeden E'yi patlat.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Maksimum hasar",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "R",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q - saldırı, hemen E - R, iki saldırı ve ikinci saldırı isabet etmeden E'yi patlat.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra ile mesafe kapatma",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "R",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, hemen Sıçra ile yaklaş, E - R; R sırasında E'yi patlat ve saldır.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tehlikede",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "F",
+     "E"
+    ],
+    "aciklama": "Q - E - R hemen, R animasyonu sırasında Sıçra ile kaç ve E'yi patlat.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R sırasında Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R hazırlanırken Sıçra kullanabilirsin.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R işaret yenileme",
+    "aciklama": "R kullanıldığında yakındaki işaretli rakiplerin işaret süresi yenilenir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Büyü kalkanı",
+    "aciklama": "Büyü kalkanı R'nin işareti patlatmasını engeller ama saldırıyla patlatılan pasif hasarı engellemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E görüş",
+    "aciklama": "E uçarken ve dururken bulunduğu alanı gösterir; aynı anda iki çalıyı kontrol edebilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R uyarısı",
+    "aciklama": "R'den önce kırmızı bir hedefleme ışını görünür; rakipler yana kaçabilir.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "Hareketliliğin yok; Q'yu kendini korumak için sakla."
+    },
+    {
+     "sampiyon": "Hareketli rakipler",
+     "plan": "Yeteneklerinden kaçarlar; Q'yu atılımlarından sonra at."
+    },
+    {
+     "sampiyon": "Sert girişçi destekçiler",
+     "plan": "Uzaktan oyna ve W ile korun."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Uzun menzilinle dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Arka hatta kal ve uzaktan dürt.",
+   "Q ile öncelikli hedefleri kökle.",
+   "W ile takımına kalkan ver.",
+   "R ile birden fazla rakibe vur."
+  ],
+  "makro": [
+   "R ile haritadaki düşük canlı rakipleri bitir.",
+   "E ile görüş sağla.",
+   "Nesnelerde uzaktan alan kontrolü yap."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Pasif",
+    "hedef": "Antrenman Modu'nda her yetenekten sonra saldırıyla pasifi patlatmayı alıştır."
+   },
+   {
+    "adim": "2. E - R",
+    "hedef": "E - R - E zamanlamasını alıştır."
+   },
+   {
+    "adim": "3. Q",
+    "hedef": "Q'yu rakibin kaçış yoluna atmayı alıştır."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R sırasında Sıçra ile konum değiştirmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta uzaktan oynamaya ve mana yönetimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu ıskalayıp savunmasız kalmak.",
+   "Pasifi patlatmayı unutmak.",
+   "Pusulara yakalanmak.",
+   "Manayı dalga temizliğine harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lux",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lux"
+   },
+   {
+    "ad": "League of Legends Wiki: Lux Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lux/Strategy"
+   },
+   {
+    "ad": "Mobalytics: Lux kombolar",
+    "url": "https://mobalytics.gg/lol/champions/lux/combos"
+   },
+   {
+    "ad": "MGG: Lux",
+    "url": "https://us.millenium.gg/games/game-18/entity-2715"
+   },
+   {
+    "ad": "Lighting Your Way to Challenger: Lux Guide (EarlyGame)",
+    "url": "https://earlygame.com/lol/lol-lux-guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
