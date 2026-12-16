@@ -70,5 +70,287 @@
   "Seviye 6: R ile patlama.",
   "İlk büyü gücü eşyasıyla tek kombo.",
   "Orta oyun: yan koridor yakalamaları."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "LeBlanc, işaretler ve geri dönen atılımlarla anında patlama hasarı verip güvenle kaçan bir orta koridor suikastçısıdır. Pasifi Ayna Görüntüsü: canı %40'ın altına düştüğünde (60 saniyede bir) kısa süre görünmez olur ve hasar vermeyen bir klon oluşturur; klonu Alt tuşuyla yönetebilirsin. Q hedefe bir işaret koyar; işaretli hedefe başka bir yetenekle hasar verirsen işaret patlayıp aynı hasarı tekrar verir. W bir konuma atılıp hasar verir ve birkaç saniye içinde yeniden basarak başlangıç noktasına dönebilirsin. E bir zincir fırlatır; rakip bir süre zincirde kalırsa kökler. R son kullandığın temel yeteneği daha güçlü bir kopya olarak tekrar kullanır (Taklit) ve onun işaretleri patlatabilir.",
+   "zorluk": "Zor",
+   "ogrenme": "Q işaretini başka bir yetenekle patlatmak, W ile girip işini bitirince geri dönmek ve R'yi son kullandığın yeteneğe göre seçmek ilk adımlardır.",
+   "tavan": "Usta bir LeBlanc E'yi atıp hemen W ile kullanım animasyonunu saklar (görünmez zincir), iki W ile hem girip hem çıkar, klonunu rakibi yanıltmak için yönetir ve rakibin W dönüş noktasına yetenek atmasını önlemek için dönüş zamanını oynar.",
+   "guclu": [
+    "Çok yüksek patlama hasarı",
+    "W ile güvenli giriş ve çıkış",
+    "Pasif klonla yanıltma",
+    "Dolaşma ve yan koridor baskısı"
+   ],
+   "zayif": [
+    "Kırılgan; kontrole açık",
+    "Geç oyunda tanklara karşı zayıf",
+    "Zor kombolar",
+    "Rakip önce saldırırsa çoğu kombosu boşa gider"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q - W ile dürt ve W ile geri dön."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tek kombo öldürmeler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Dolaş ve kırılgan hedefleri öldür."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Tanklara karşı zayıflar; fırsat öldürmelerine odaklan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile işaret koy ve W ile patlat; W ile geri dön.",
+     "Nehir görüşünü kontrol et."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - W - E ile takas yap; E ile uzun takasları garantile.",
+     "W dönüşünde rakip yetenek atabilir; dönüş noktasına dikkat et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R (W taklidi) ile menzile gir ve Q - W - E kombosuyla öldür.",
+     "Yan koridorlara dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı temizle ve yan koridorlara dolaş.",
+   "Yalnız kırılgan hedefleri ara.",
+   "Takım savaşlarında başlangıçta girme; fırsat bekle.",
+   "Ejderha ve Baron'da görüş kontrolüyle arka hattı tehdit et."
+  ],
+  "takas": [
+   {
+    "ad": "Q işareti",
+    "aciklama": "Q işareti başka bir yetenekle patlar ve aynı hasarı yeniden verir; R (Q taklidi) işareti çift hasarla patlatır."
+   },
+   {
+    "ad": "W dönüşü",
+    "aciklama": "W ile girip birkaç saniye içinde yeniden basarak geri dönersin; dönüş noktasına yetenek atabilecek rakiplere dikkat et."
+   },
+   {
+    "ad": "E zinciri",
+    "aciklama": "E rakibe bir süre bağlı kalırsa köklenir; Q ve E'yi zincirleme kullanarak atılım sahiplerini kilitleyebilirsin."
+   },
+   {
+    "ad": "Klon",
+    "aciklama": "Pasif klonun hasar vermez ama rakipleri yanıltır; Alt tuşuyla yönet."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q ve W ile hedefe, indiğin an E; saldırılar ve W ile geri dön.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Nişancı öldürme",
+    "tuslar": [
+     "W",
+     "R",
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "W ile yaklaş, hemen R ve Q - E - W'yi olabildiğince hızlı kullan.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 6 öldürme",
+    "tuslar": [
+     "R",
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "R (W taklidi) ile menzile gir ve Q - W - E kombosu.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Çift zincir",
+    "tuslar": [
+     "W",
+     "E",
+     "W",
+     "R",
+     "Q"
+    ],
+    "aciklama": "W ile yaklaş, hemen E, W ile geri dön, R ile ikinci zincir ve Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Gizli Sıçra zinciri",
+    "tuslar": [
+     "E",
+     "F",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E, hemen Sıçra ve W ile zinciri sakla; zincir bitmeden Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Görünmez zincir",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E'den hemen sonra W kullanırsan E'nin kullanım animasyonu gizlenir; rakip zinciri köklenene kadar fark etmeyebilir.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Yetenek sırası",
+    "tuslar": [
+     "W",
+     "R"
+    ],
+    "aciklama": "W ile R'yi sıraya koyabilirsin; W dönüş noktaları birbirinden bağımsızdır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "İki dönüş noktası",
+    "aciklama": "W ve R (W taklidi) bağımsız dönüş noktaları bırakır; ikisine de dönebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Klon ve E",
+    "aciklama": "Pasif tetiklendiğinde E ile bir hedefe bağlıysan klon sahte zincir oluşturmaz; rakipler gerçeği ayırt edebilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q ve R işaretleri",
+    "aciklama": "Q ve R (Q taklidi) birbirlerinin işaretlerini patlatabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dönmemek",
+    "aciklama": "Fazla hasar almayacağından eminsen W ile geri dönmeyip kalmak daha güvenli olabilir.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sert kontrol sahipleri",
+     "plan": "Kırılgansın; kontrollerini harcamalarını bekle."
+    },
+    {
+     "sampiyon": "Tank ağırlıklı takımlar",
+     "plan": "Geç oyunda etkin azalır; kırılgan hedeflere odaklan."
+    },
+    {
+     "sampiyon": "Dönüş noktasına yetenek atanlar",
+     "plan": "Ziggs gibi rakipler W dönüş noktasını cezalandırır; dönüş zamanını değiştir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kaçış yeteneği olmayan büyücüler",
+     "plan": "Q - W - E ile kolayca öldür."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Başlangıçta girme; kırılgan arka hattı ara.",
+   "W ile gir, öldür ve geri dön.",
+   "E ile atılım sahiplerini kilitle.",
+   "Klonla rakipleri yanılt."
+  ],
+  "makro": [
+   "Dolaşarak koridorlarda baskı yap.",
+   "Yan koridorlarda yalnız hedefleri ara.",
+   "Görüş kontrolüyle arka hattı tehdit et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - W",
+    "hedef": "Antrenman Modu'nda Q işaretini W ile patlatmayı alıştır."
+   },
+   {
+    "adim": "2. W dönüşü",
+    "hedef": "W ile girip dönmeyi alıştır."
+   },
+   {
+    "adim": "3. Görünmez zincir",
+    "hedef": "E - W kombosunu alıştır."
+   },
+   {
+    "adim": "4. R seçimi",
+    "hedef": "Duruma göre hangi yeteneği taklit edeceğini öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta güvenli dürtme ve dolaşmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi dönüşü düşünmeden kullanmak.",
+   "Tank ağırlıklı takımlara girip ölmek.",
+   "Q işaretini patlatmayı unutmak.",
+   "Kontrol yeteneklerine yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: LeBlanc",
+    "url": "https://wiki.leagueoflegends.com/LeBlanc"
+   },
+   {
+    "ad": "Challenger BobqinXD's Rank 1 LeBlanc Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-bobqinxds-ultimate-rank-1-leblanc-guide-550660"
+   },
+   {
+    "ad": "Mobalytics: LeBlanc kombolar",
+    "url": "https://mobalytics.gg/lol/champions/leblanc/combos"
+   },
+   {
+    "ad": "LeBlanc Guide (Scribd)",
+    "url": "https://www.scribd.com/document/353188927/Leblanc-Guide"
+   },
+   {
+    "ad": "LeBlanc Tips (MetaBot)",
+    "url": "https://metabot.gg/league/champion/Leblanc/tips"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
