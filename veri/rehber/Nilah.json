@@ -83,5 +83,284 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Slipstream"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nilah, alt koridorda oynanan yakın dövüş bir taşıyıcıdır; destekçisinin iyileştirme ve kalkanlarından güç alır. Pasifi Bitmeyen Neşe: son vuruş yaptığın minyonlardan sen ve en yakın müttefikin paylaşım yüzünden kaybedilecek deneyimin bir kısmını geri kazanırsınız; yakındaki müttefiklerin iyileştirme ve kalkanları seni de etkiler. Q kamçı kılıcıyla bir çizgide hasar verir; bir rakibe isabet ederse kısa süre saldırı menzili ve hızı kazanırsın, saldırıların koni şeklinde yayılır. Q pasif olarak zırh deler ve verdiğin hasarın bir kısmı kadar iyileştirir; fazla iyileşme kalkana dönüşür. W kısa süre hız verir, büyü hasarını azaltır ve tüm saldırılardan kaçmanı sağlar; dokunduğun müttefiklere de aynı etkiyi verir. E iki yüklü bir atılımdır; bir birimin içinden sabit mesafe geçersin, saldırıyı sıfırlar ve atılım sırasında Q ve R kullanabilirsin. R kılıcını etrafında döndürür; hasar verir ve rakipleri merkeze çeker, kritik vuruş şansına göre artan iyileşme ve kalkan sağlar.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'yu isabet ettirmeden savaşa girmemek, E - Q ile dalga oluşturmak ve W'yi saldırı ağırlıklı rakiplerin hasarını boşa çıkarmak için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Nilah E'nin bir yükünü girmek, diğerini hedefe yapışmak ya da kaçmak için saklar, E sırasında Q kullanarak atılım yolu boyunca ek dalga gönderir, W'yi Twisted Fate W'si ya da Tristana E yükleri gibi saldırı tabanlı etkilere karşı kullanır ve R'yi E ile gireceği anda kullanarak rakipleri çeker.",
+   "guclu": [
+    "Destekçi iyileştirmelerinden ve kalkanlardan güç alır",
+    "W ile saldırılardan kaçma",
+    "E'nin iki yükü ile hareketlilik",
+    "R ile toplu çekme ve iyileşme"
+   ],
+   "zayif": [
+    "Yakın dövüş nişancı; koridorda dürtülür",
+    "Q olmadan çok zayıf",
+    "Takımının koordinasyonuna bağımlı",
+    "R sırasında atılım yapamaz"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Pasif deneyimiyle seviye avantajı al."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile toplu çekme ve patlama."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Çatışmalarda iyileşme ve alan hasarı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Kritik eşyalarla güçlü sürekli hasar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile son vuruş yap ve dalgayı itiş; Q kulelere de vurur.",
+     "Dürtmeden kaçınmak için W kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q isabet etmeden savaşa girme; Q yokken sıradan bir yakın dövüşçüsün.",
+     "E ile minyonlar üzerinden yaklaş ve Q ile güçlen."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile gir, R ile çek, saldırılar ve Q.",
+     "Seviye 6 güç sıçramasına ulaşmak için dalgayı it."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile güvenli mesafeden çiftçilik ve kule hasarı.",
+   "Pasif deneyimiyle seviye avantajı kazan.",
+   "Ejderha ve Rift Herald savaşlarında R ile gir.",
+   "Görüş olmadan aşırı ileri gitme."
+  ],
+  "takas": [
+   {
+    "ad": "Q'suz savaş yok",
+    "aciklama": "Q isabet etmeden savaşa girme; menzil ve saldırı hızın Q'ya bağlıdır."
+   },
+   {
+    "ad": "E yükleri",
+    "aciklama": "Bir yükü yaklaşmak, diğerini yapışmak ya da kaçmak için kullan."
+   },
+   {
+    "ad": "E - Q dalgası",
+    "aciklama": "E sırasında Q kullanırsan atılım yolunda ek bir dalga gönderirsin."
+   },
+   {
+    "ad": "W",
+    "aciklama": "W tüm saldırılardan kaçmanı sağlar; saldırı tabanlı etkilere ve nişancılara karşı kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "AA",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Bir hedefin içinden E, saldırı, hedefe E ve Q, ardından R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Güvenli giriş",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W, E - Q, saldırı, R, saldırılar, Q, saldırı ve E.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "E",
+     "R",
+     "AA",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ve hemen Sıçra ile isabet ettir, saldırı, E - R, saldırılar, Q, saldırı ve E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Gir ve çık",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "E"
+    ],
+    "aciklama": "Rakiplerin içinden E ve R, sonra W ile güvenli bölgeye E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E saldırı sıfırlama",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E saldırıyı sıfırlar; saldırıdan hemen sonra kullan.",
+    "kaynak": 4
+   },
+   {
+    "ad": "E sırasında Q ve R",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E atılımı sırasında Q ve R kullanabilirsin; R sırasında ise atılım yapamazsın.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E ile kaçınma",
+    "aciklama": "E seni rakibin arkasına geçirir; Xayah'ın E'si gibi yeteneklerden kaçmak için kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W müttefik",
+    "aciklama": "W ile müttefikine dokunarak ona da aynı etkiyi ver; müttefikler 6 saniyede bir etkilenebilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q kule",
+    "aciklama": "Q kulelere vurur; kuleleri daha güvenli mesafeden yık.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Paylaşılan kalkan",
+    "aciklama": "Yakındaki müttefikler kalkan aldığında Nilah da normal bir kalkan alabilir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücü nişancılar",
+     "plan": "Seni yıpratırlar; W ile kaç ve seviye 6'yı bekle."
+    },
+    {
+     "sampiyon": "Sert kontrol destekçileri",
+     "plan": "E yüklerini kaçış için sakla."
+    },
+    {
+     "sampiyon": "Twisted Fate ve Tristana",
+     "plan": "Saldırı tabanlı etkilerine W ile karşılık ver."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Saldırı ağırlıklı nişancılar",
+     "plan": "W ile saldırılarını boşa çıkar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile gir ve R ile birden fazla rakibi çek.",
+   "Q'yu isabet ettirdikten sonra savaş.",
+   "W ile takımını koru.",
+   "Destekçinin iyileştirme ve kalkanlarından yararlan."
+  ],
+  "makro": [
+   "Pasifle seviye avantajı al.",
+   "Nesne savaşlarında R ile gir.",
+   "İyileştirme ve kalkan veren destekçilerle oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E sırasında Q kullanmayı alıştır."
+   },
+   {
+    "adim": "2. E yükleri",
+    "hedef": "İki E yükünü giriş ve çıkış için kullanmayı alıştır."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "W ile saldırılardan kaçmayı alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "E - R kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q isabet etmeden savaşa girmemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q olmadan savaşa girmek.",
+   "İki E yükünü birden girişte harcamak.",
+   "R sırasında atılım yapmaya çalışmak.",
+   "Görüşsüz ileri gitmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nilah",
+    "url": "https://wiki.leagueoflegends.com/Nilah"
+   },
+   {
+    "ad": "Complete Nilah Guide for an Enjoyable Match (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-3-complete-nilah-guide-for-an-enjoyable-match-615750"
+   },
+   {
+    "ad": "Mobalytics: Nilah kombolar",
+    "url": "https://mobalytics.gg/lol/champions/nilah/combos"
+   },
+   {
+    "ad": "How to Play Nilah (Mobalytics)",
+    "url": "https://mobalytics.gg/?p=49545"
+   },
+   {
+    "ad": "Nilah ADC Guide by MisterFirstBlood (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-3-nilah-adc-guide-by-misterfirstblood-615268"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
