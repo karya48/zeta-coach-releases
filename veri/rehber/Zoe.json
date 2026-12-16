@@ -79,5 +79,282 @@
    "aciklama": "Temel saldırın isabet eder etmez R'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Portal Jump"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Zoe, uzaktan tek atışla rakibi silebilen, oyunbaz bir büyücüdür; orta koridorda oynanır. Pasifi Daha Fazla Parıltı: bir yetenek kullandıktan sonraki saldırın ek büyü hasarı verir. Q (Kürek Yıldızı!) bir yıldız fırlatırsın; uçarken tekrar basarak yönünü değiştirebilirsin. Yıldız ne kadar uzun yol giderse o kadar çok hasar verir. W (Büyü Hırsızı) rakiplerin kullandığı sihirdar büyülerinden ve eşya aktiflerinden kalan parçaları toplayıp bir kez kendin kullanırsın. E (Uykulu Bela Balonu) bir balon atarsın; vurduğu rakip önce uyuşur, ardından uykuya dalar. Uyuyan rakibe gelen ilk hasar sınırlı bir miktara kadar ek gerçek hasar olarak ikiye katlanır. Balon bir duvarın içinden geçerse menzili duvarın uzunluğu kadar uzar. Balon yere düşerse tuzak gibi bekler. R (Portal Atlayışı) yakındaki bir noktaya ışınlanırsın; bir saniye orada kalır, sonra başlangıç noktana dönersin. Bu sürede hareket edemezsin ama yetenek kullanabilir ve saldırabilirsin.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce E - Q (geriye) - R - Q (ileri) kombosunu, sonra E'yi duvarların içinden atmayı öğren. Her yetenekten sonra pasif için saldırı yap.",
+   "tavan": "Usta bir Zoe Q'yu arkasına atıp R ile ileri ışınlanarak Q'yu en uzun mesafeden hedefe çevirir, E'yi uzun duvarların içinden beklenmedik açılarla atar, R'nin içindeyken Sıçra ya da W ile çalınan Sıçra kullanarak Q menzilini uzatır, R ile rakip yetenekleri savuşturur ve korunan büyü parçalarını R ile güvenle toplar.",
+   "guclu": [
+    "Uzaktan tek atış",
+    "E ile uzun menzilli uyutma",
+    "W ile ek büyüler",
+    "R ile yetenek savuşturma"
+   ],
+   "zayif": [
+    "Çok kırılgan",
+    "İsabetli atışlara bağımlı",
+    "Tank takımlara karşı zayıf",
+    "Mekanik olarak zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Q-Q-R ile tek atış."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "E ile yakalama."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Tanklara karşı zorlanır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu geriye atıp yönlendirerek dürt.",
+     "Her yetenekten sonra pasifli saldırı yap."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q - Q kombosu.",
+     "Rakibin büyü parçalarını W ile topla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - Q (geriye) - R - Q (ileri) - saldırı.",
+     "R ile rakip yetenekleri savuştur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Çok duvarlı dar alanlarda oyna.",
+   "E'yi duvarların içinden at.",
+   "Pasifli saldırıları unutma.",
+   "Tank takımlara karşı dikkatli ol."
+  ],
+  "takas": [
+   {
+    "ad": "Q mesafesi",
+    "aciklama": "Q'nun hasarı uçtuğu mesafeyle artar; arkaya atıp öne çevir."
+   },
+   {
+    "ad": "E duvar",
+    "aciklama": "E duvardan geçerse menzili uzar; ne kadar uzun duvar o kadar uzun menzil."
+   },
+   {
+    "ad": "Uyku",
+    "aciklama": "Uyuyan rakibe ilk hasar sınırlı miktarda gerçek hasar olarak ikiye katlanır."
+   },
+   {
+    "ad": "W değişimi",
+    "aciklama": "Elindeki büyüyü beğenmezsen başka bir parçanın üstüne gelip W ile değiştir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel tek atış",
+    "tuslar": [
+     "E",
+     "Q (geriye)",
+     "R",
+     "Q (ileri)",
+     "AA"
+    ],
+    "aciklama": "E ile uyut, Q'yu geriye at, R ile ileri ışınlan, Q'yu hedefe çevir ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 6
+   },
+   {
+    "ad": "Q-Q-R",
+    "tuslar": [
+     "Q",
+     "Q",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Q, Q ile yönlendir, R ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Duvar E",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R ile yakındaki bir duvara ışınlan ve E'yi duvarın içinden at.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra'lı",
+    "tuslar": [
+     "R",
+     "F",
+     "E",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "R, E'den önce Sıçra, ardından Q ve Q.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Portal içinde Sıçra",
+    "tuslar": [
+     "Q",
+     "R",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Portala girdiğinde Sıçra kullanarak Q'ya ek mesafe kazandır.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Yetenek - saldırı",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Her yetenekten sonra pasif hasarı için saldır.",
+    "kaynak": 6
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Dar alanlar",
+    "aciklama": "Çok duvarlı dar alanlarda oyna; E ile savaşları duvarların üzerinden kontrol edersin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R kullanımları",
+    "aciklama": "R ile yetenek savuştur, korunan büyü parçalarını topla ve Q ile E'ye ek mesafe ver.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "E pratiği",
+    "aciklama": "Duvar üzerinden E açılarını ve Q-Q-R kombosunu dereceli oyundan önce alıştır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q - R - Q",
+    "aciklama": "En yüksek hasar Q-Q-R ile gelir; ama görüş gerektiğinde Q-R-Q da kullanılabilir.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Taşıyıcıları hedef al."
+    },
+    {
+     "sampiyon": "Atılmalı suikastçılar",
+     "plan": "R ile savuştur ve E ile karşılık ver."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "E ve Q ile tek atış."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Arka hatta kal.",
+   "E ile taşıyıcıyı uyut.",
+   "Q ile uzaktan tek atış.",
+   "R ile yetenekleri savuştur."
+  ],
+  "makro": [
+   "Dar alanlarda savaş.",
+   "Gezintilerle tek atış ara.",
+   "Göz kontrolü kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q yönlendirme",
+    "hedef": "Antrenman Modu'nda Q'yu arkaya atıp çevirmeyi alıştır."
+   },
+   {
+    "adim": "2. E duvar",
+    "hedef": "E'yi duvarlardan atmayı alıştır."
+   },
+   {
+    "adim": "3. Q-Q-R",
+    "hedef": "Tam hasar kombosunu alıştır."
+   },
+   {
+    "adim": "4. W",
+    "hedef": "Büyü parçalarını toplamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçı dereceli olmayan oyunlarda oyna."
+   }
+  ],
+  "hatalar": [
+   "Q'yu kısa mesafeden atmak.",
+   "Pasifli saldırıları unutmak.",
+   "Açık alanlarda savaşmak.",
+   "R'yi gereksiz harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Red Bull: Zoe Guide",
+    "url": "https://www.redbull.com/in-en/lol-zoe-build-guide-global-games"
+   },
+   {
+    "ad": "Red Bull: Zoe Guide (CA)",
+    "url": "https://www.redbull.com/ca-en/lol-zoe-build-guide-global-games"
+   },
+   {
+    "ad": "Mobalytics: Zoe kombolar",
+    "url": "https://mobalytics.gg/lol/champions/zoe/combos"
+   },
+   {
+    "ad": "Mobalytics: Zoe kombolar (orta)",
+    "url": "https://mobalytics.gg/lol/champions/zoe/combos?igrole=mid"
+   },
+   {
+    "ad": "MOBAfire: Zoe Guide Cupolatte",
+    "url": "https://Mobafire.Com/league-of-legends/build/zoe-guide-cupolatte-10-3-558929"
+   },
+   {
+    "ad": "1v9: Zoe Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-zoe-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "GosuGamers: Zoe Mechanics Explained",
+    "url": "https://gosugamers.net/lol/news/45754-zoe-mechanics-explained-x-post-from-r-summonerschool"
+   },
+   {
+    "ad": "Mobalytics: Zoe Mid Expert Video Guide",
+    "url": "https://mobalytics.gg/lol/champions/zoe/expert-videoguide/mid"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
