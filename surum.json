@@ -1,6 +1,6 @@
 {
-  "version": "2.0.11",
+  "version": "2.0.12",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "24536f8550dff5694168d1a6b06790ce6734c8d3730e270fb72787802836811e",
-  "notes": "Zayıf bilgisayarlar için 'Maç sonu tekrardan klip': oyun sırasında hiçbir şey kaydedilmez; maç bitince League'in kendi tekrarı açılıp ölümler oyunun kendi video kaydedicisiyle akıcı şekilde kaydedilir, aynı koçluk notları ve videoyu izleyen yapay zeka yorumuyla. Kayıt kontrolü bu modu da test ediyor ve oyun sırasında kayıt yetişmiyorsa bu moda geçmeyi öneriyor."
+  "sha256": "b5f8b5321a309731e0b475ab26b7ea602e980da9fc55373e07efc1430ea93c88",
+  "notes": "Maç sonu tekrardan klip artık varsayılan olarak otomatik ve sistemi yormadan çalışıyor: oyunda/sıradayken asla, sadece bilgisayar boşta (2 dk kullanılmıyor, işlemci boş) iken ve düşük öncelikte. Replay API oyun kapalıyken kendiliğinden (yedek alınarak) açılıyor."
 }
