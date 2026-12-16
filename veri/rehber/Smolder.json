@@ -65,5 +65,235 @@
   "İlk Q evrimi ile dalga temizliği.",
   "Orta eşikler: patlamalarla alan hasarı.",
   "Son evrim: yakarak infaz."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Smolder, yük biriktirerek oyun boyunca güçlenen bir ejderha yavrusu nişancıdır; alt koridorda (bazen orta ve üstte) oynanır. Pasifi Ejderha Talimi: yeteneklerinle bir rakip şampiyona isabet ettiğinde ya da Q ile bir minyon veya canavarı son vuruşla aldığında yük kazanırsın; yükler tüm yeteneklerinin hasarını artırır. Q (Süper Kavurucu Nefes) hedefli bir ateş topudur; hedefe hasar verir ve saldırı etkilerini uygular. Yük sayısına göre gelişir: 25 yükte hedefin çevresine de hasar verir, 125 yükte ek bir patlama ekler, 225 yükte hedefi yakar ve canı çok düşen rakipleri infaz eder. W (Hapşırık!) uzun menzilli bir dikdörtgen beceri atışıdır; önce hızlı gider, sonra yavaşlar. Vurduğu rakiplere hasar verip onları yavaşlatır; bir şampiyona isabet ederse çevredeki rakiplere de hasar verir. E (Çırp, Çırp, Çırp) havalanmanı sağlar: hız patlaması kazanırsın, arazi üzerinden uçarsın ve yakındaki en düşük canlı rakibe ateş edersin. R (ANNEEE!) annesine bir ateş dalgası gönderttirir; dalga rakiplere hasar verip yavaşlatır, ortası daha çok hasar verir. Smolder dalganın içinde kalırsa iyileşir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q ile minyonları son vuruşla alarak yük biriktirmeyi öğren; erken oyunda gereksiz takaslardan kaçın. E'yi kaçış için sakla.",
+   "tavan": "Usta bir Smolder hangi minyonu Q ile alacağını planlayarak yükleri hızla biriktirir, 25 yükten sonra Q'nun alan hasarıyla arka hattaki birden fazla hedefe vurur, R'yi gerektiğinde kendi arkasına atarak hem hasar hem iyileşme alır ve geç oyuna 225 yükle girer.",
+   "guclu": [
+    "Sınırsız ölçeklenme",
+    "Q ile alan hasarı ve infaz",
+    "E ile arazi üzerinden kaçış",
+    "R ile uzun menzilli hasar ve kendini iyileştirme"
+   ],
+   "zayif": [
+    "Çok kırılgan",
+    "Erken oyunda zayıf",
+    "Altın ve yük ihtiyacı yüksek",
+    "E bekleme süresindeyken savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Çiftçilik ve yük biriktirme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile ek hasar ve iyileşme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "25 ve 125 yükte Q güçlenir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "225 yük ile infaz yanığı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Minyonları Q ile son vuruşla alarak yük biriktir.",
+     "Ormancın desteği yoksa güvenli oyna."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E bekleme süresindeyken dikkatli ol.",
+     "W ile güvenli mesafeden dürt."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Saldırı - R - saldırı - Q - saldırı - W - saldırı ile tam saldırı.",
+     "Yükleri nesnelerde ve toplu dalgalarda hızlandır."
+    ]
+   }
+  ],
+  "dalga": [
+   "Yükleri her şeyin önüne koy; birkaç minyon kaçırmak kötü bir takastan iyidir.",
+   "Nesneler ve toplu dalgalar birden fazla hedefe vurarak yük kazanma fırsatıdır.",
+   "25 yükten sonra Q'nun alan hasarıyla arka hattaki birden fazla hedefe vur.",
+   "E'yi kaçış için sakla."
+  ],
+  "takas": [
+   {
+    "ad": "Yük kaynakları",
+    "aciklama": "Şampiyona isabet eden her yetenek ve Q ile son vuruşla alınan minyon ya da canavar yük verir."
+   },
+   {
+    "ad": "Q gelişimi",
+    "aciklama": "25 yükte alan hasarı, 125 yükte ek patlama, 225 yükte infaz eden yanık."
+   },
+   {
+    "ad": "R iyileşmesi",
+    "aciklama": "Smolder R dalgasının içinde kalırsa iyileşir; zor durumda R'yi kendi üzerinden geçir."
+   },
+   {
+    "ad": "E",
+    "aciklama": "E arazi üzerinden uçmanı sağlar; bekleme süresindeyken savunmasızsın."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "AA",
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Saldırı, R, saldırı, Q, saldırı, W, saldırı ve E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W ile yavaşlat, saldır ve Q.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Arkaya R",
+    "tuslar": [
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Bazı eşleşmelerde R'yi kendi arkana atarak hasarı hızlandır ve iyileş.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Q ile son vuruş",
+    "aciklama": "Pasif yalnızca Q ile son vuruşla alınan minyonlardan yük verir; saldırıyla alınanlar yük vermez.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "225 yük",
+    "aciklama": "Geç oyun takım savaşlarına en az 225 yükle girmek kalıcı bir Kadim Ejderha güçlendirmesi gibi etki yaratır.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Erken güvenlik",
+    "aciklama": "E bekleme süresindeyken dikkatli ol; ormancın yardımı yoksa çiftçiliğe odaklan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W'nin alanı",
+    "aciklama": "W bir şampiyona isabet ederse çevresindeki tüm rakiplere hasar verir.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Erken saldırgan koridorlar",
+     "plan": "Yük biriktirmeye odaklan ve kule yakınında kal."
+    },
+    {
+     "sampiyon": "Uzun menzilli dalışçılar",
+     "plan": "E'yi kaçış için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Pasif koridorlar",
+     "plan": "Rahatça yük biriktir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Arkada kal ve Q'yu birden fazla rakibe vur.",
+   "R'yi rakip takıma, gerekirse kendi üzerinden geçecek şekilde kullan.",
+   "W ile yavaşlat.",
+   "E ile tehlikeden kaç."
+  ],
+  "makro": [
+   "Nesnelerde yük topla.",
+   "Geç oyuna kadar güvenli oyna.",
+   "Takımının korumasına güven."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q son vuruş",
+    "hedef": "Antrenman Modu'nda Q ile minyon son vuruşunu alıştır."
+   },
+   {
+    "adim": "2. W",
+    "hedef": "W'yi uzak mesafeden isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. R",
+    "hedef": "R dalgasının içinde kalarak iyileşmeyi alıştır."
+   },
+   {
+    "adim": "4. E",
+    "hedef": "E ile arazi üzerinden kaçmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta 225 yüke ulaşmayı hedefle."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda kötü takaslarla ölmek.",
+   "Minyonları Q yerine saldırıyla alıp yük kaçırmak.",
+   "E'yi saldırı için harcayıp kaçışsız kalmak.",
+   "Öne çıkıp yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: How to Play Smolder",
+    "url": "https://mobalytics.gg/blog/lol-how-to-play-smolder/"
+   },
+   {
+    "ad": "MOBAfire: Actioner's Smolder Bot Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-actioners-smolder-bot-guide-634544"
+   },
+   {
+    "ad": "MOBAfire: Actioner's Smolder Guide (26.21)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-21-actioners-smolder-bot-guide-634544"
+   },
+   {
+    "ad": "MOBAfire: Actioner's Challenger Smolder Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-s1-3-actioners-challenger-smolder-guide-634544"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
