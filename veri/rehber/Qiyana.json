@@ -235,11 +235,6 @@
     "kaynak": 6
    },
    {
-    "baslik": "R'ye R ile karşılık",
-    "aciklama": "Bazı eşleşmelerde rakibin R'sini bekleyip kendi R'nle karşılık vermek, onun komboyu bozabilir.",
-    "kaynak": 5
-   },
-   {
     "baslik": "Pasif sıfırlaması",
     "aciklama": "Yeni element aldığında pasifin tüm hedefler için sıfırlanır; uzun savaşta W'yi bu yüzden de kullan.",
     "kaynak": 1
@@ -247,10 +242,6 @@
   ],
   "eslesmeler": {
    "zor": [
-    {
-     "sampiyon": "Yasuo",
-     "plan": "Rüzgar Duvarı Q ve R'yi engeller; önce harcat."
-    },
     {
      "sampiyon": "Dayanıklı orta koridorcular",
      "plan": "Gezintilere odaklan."
@@ -260,6 +251,10 @@
     {
      "sampiyon": "Hareketsiz büyücüler",
      "plan": "E ile atılıp tam kombo uygula."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Dikkatli oynarsan yönetilebilir; Rüzgar Duvarı Q ve R'yi engellediği için önce onu harcat, dalgayı kulene yakın tut."
     }
    ]
   },
@@ -320,7 +315,7 @@
     "url": "https://www.mobafire.com/league-of-legends/build/s13-qiyana-handbook-mid-jgl-top-in-depth-all-matchups-guide-621745"
    },
    {
-    "ad": "MOBAfire: Qiyana rehberleri (Exah, Qiyana Bible)",
+    "ad": "MOBAfire: Exah Season 13 Guide to Qiyana",
     "url": "https://www.mobafire.com/league-of-legends/build/exah-season-13-guide-to-qiyana-617810"
    },
    {
