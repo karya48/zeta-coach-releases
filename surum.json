@@ -1,6 +1,6 @@
 {
-  "version": "2.0.8",
+  "version": "2.0.9",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "812fa8d989e675d5bc043274641e7f94e3beb52dd726b842bef511edccb11f1d",
-  "notes": "173 şampiyonun tamamı için derin rehberler tamamlandı. Karşı seçim (counter) listeleri rehberlerdeki zor eşleşmelerle hizalandı: 89 şampiyonun listesi güncellendi, liste uzunluğu 8'e çıktı."
+  "sha256": "61b3e8c4ff2c09541f6c233c18e8c84fadba93f77c5ac1e14fafe694c4005953",
+  "notes": "Yapay zeka yanıtları artık beklemeden, yazıldıkça ekrana geliyor (Beni göm/öv, analizler, draft, rehberler). Beni göm dostça ve her espriden sonra bir gelişim ipucu veriyor. Kompakt mod kapatınca pencere eski boyutuna dönüyor, yüksek çözünürlüklü ekranlarda doğru boyutta açılıyor. F11 ile tam ekran. Rün önerisi Master+ oyuncuların gerçekten en çok kullandığı sayfaya göre seçiliyor. Doğal ve akıcı Türkçe ses (isteğe bağlı, çevrimdışı). Yeni: Hata Klipleri, ölüm anlarını video klip olarak kaydedip üzerine koçluk notları ekliyor (isteğe bağlı)."
 }
