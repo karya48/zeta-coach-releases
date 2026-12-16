@@ -82,5 +82,274 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Thundering Smash"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Volibear, fırtına gücüyle düşmanlarına dalan ve kuleleri susturan bir dövüşçüdür; üst koridorda ve ormanda oynanır. Pasifi Dinmeyen Fırtına: saldırıların ve yeteneklerin sana yük olarak saldırı hızı verir; azami yükte saldırıların yakındaki rakiplere sıçrayan ek büyü hasarı verir. Q (Gök Gürültüsü Darbesi) rakiplere doğru giderken hız kazanırsın; saldırdığın ilk rakibi sersemletir ve hasar verirsin. Q sırasında sabitlenirsen bekleme süresi sıfırlanır. Q saldırı sıfırlaması olarak da kullanılabilir. W (Kudurmuş Pençe) bir rakibe hasar verir, isabette etkileri uygular ve onu işaretler; işaretli hedefe tekrar W kullanırsan ek hasar verir ve kendini iyileştirirsin. E (Gök Yarıcı) kısa gecikmeden sonra bir noktaya şimşek düşürür; hasar verip yavaşlatır, sen alanın içindeysen kalkan kazanırsın. R (Fırtına Getiren) uzak bir noktaya sıçrayıp iner, çevreye hasar verip yavaşlatırsın; yakındaki kuleleri bir süre devre dışı bırakırsın.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce Q ile koşup hedefe ulaşmadan hemen önce E basmayı, sonra Q saldırısı - saldırı - W - saldırı - W ritmini öğren. R'yi kule dalışlarında kuleyi susturmak için kullan.",
+   "tavan": "Usta bir Volibear E'yi gecikmesini hesaba katarak rakibin gideceği yere atar, W'yi saldırılar arasına sıkıştırarak pasif yüklerini hızla doldurur, R ile kuleyi susturup dalış yapar ve R'nin kuleyi devre dışı bırakırken hedef seçimini ya da hasar artışını tamamen sıfırlamadığını bilerek dalışı planlar.",
+   "guclu": [
+    "Güçlü erken koridor ve düello",
+    "Q ile garantili sersemletme",
+    "R ile kule dalışları",
+    "W ile iyileşme"
+   ],
+   "zayif": [
+    "Seviye 1 zayıf (W ve Doran's Blade hariç)",
+    "Kitelenmeye açık",
+    "Ağır Yaralar etkisi W iyileşmesini azaltır",
+    "Geç oyunda ani hasara açık"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Seviye 2'den itibaren Q + E ile güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile kule dalışları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dalışlar ve nesne kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Ani hasara karşı dikkatli ol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Seviye 2'de Q ve E ile takasa başla.",
+     "Seviye 1'de W başlangıcıyla agresif olunabilir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q ile koş, temas etmeden hemen önce E, Q saldırısı, saldırı ve W.",
+     "W'yi işaretli hedefe tekrar kullanarak iyileş."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile kuleyi devre dışı bırakıp dalış yap.",
+     "Orta ve alt koridora gezinti."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken avantajı kartopuna çevir.",
+   "R ile kule dalışlarını kolaylaştır.",
+   "Yan koridorda 2'ye 1 ve 3'e 1 riskini hesapla.",
+   "Ağır Yaralar karşısında dikkatli ol."
+  ],
+  "takas": [
+   {
+    "ad": "Q + E",
+    "aciklama": "Q ile koş ve temas etmeden hemen önce E bas; E'nin kullanım süresi yoktur."
+   },
+   {
+    "ad": "W ikinci vuruş",
+    "aciklama": "İşaretli hedefe tekrar W ek hasar ve iyileşme sağlar."
+   },
+   {
+    "ad": "Q sıfırlanması",
+    "aciklama": "Q sırasında sabitlenirsen Q'nun bekleme süresi sıfırlanır."
+   },
+   {
+    "ad": "R kule",
+    "aciklama": "R kuleyi devre dışı bırakır ama kule hedefini ve hasar artışını tamamen sıfırlamaz."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Standart takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "AA",
+     "W",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q ile koş, temas etmeden E, Q saldırısı, saldırı, W, saldırı ve tekrar W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Garantili Q",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile yavaşlat ve Q ile sersemletmeyi garantile.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Kule dalışı",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "W"
+    ],
+    "aciklama": "R ile kuleyi sustur ve in, Q, saldırı, W, saldırı, E ve W.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q saldırı sıfırlaması",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı sıfırlaması olarak kullanılabilir.",
+    "kaynak": 6
+   },
+   {
+    "ad": "W ara eylemi",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "W saldırı sıfırlaması değildir ama saldırılar arasındaki boşluğu doldurmak için kullanılabilir ve pasif yüklerini hızlandırır.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Sabitlenme sıfırlaması",
+    "aciklama": "Q'yu kullanırken sabitlenirsen Q'nun bekleme süresi sıfırlanır.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "R ve kule",
+    "aciklama": "R kuleyi devre dışı bırakırken kulenin hedefini ve hasar artışını tamamen sıfırlamaz; dalışa göre planla.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Seviye 1",
+    "aciklama": "Volibear'ın seviye 1'i zayıftır; W başlangıcı ve Doran's Blade ile güçlenir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Seviye 2 bekle",
+    "aciklama": "Takaslar için genelde seviye 2'yi ve Q + E'yi bekle.",
+    "kaynak": 8
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kiting yapan menzilliler",
+     "plan": "E ile yavaşlat ve Q ile yakala."
+    },
+    {
+     "sampiyon": "Ağır Yaralar kullanan rakipler",
+     "plan": "W iyileşmesine güvenme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yavaş, kaçışsız rakipler",
+     "plan": "Q + E ile kolay takas."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile arka hatta sıçra.",
+   "Q ile kilit hedefi sersemlet.",
+   "E ile kalkan ve yavaşlatma sağla.",
+   "W ile iyileş."
+  ],
+  "makro": [
+   "Erken avantajla kartopu kur.",
+   "R ile kule dalışları yap.",
+   "Gezintilerle diğer koridorlara baskı kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q + E",
+    "hedef": "Antrenman Modu'nda Q koşusu sırasında E zamanlamasını alıştır."
+   },
+   {
+    "adim": "2. W ritmi",
+    "hedef": "Saldırılar arasına W sıkıştırmayı alıştır."
+   },
+   {
+    "adim": "3. E konumu",
+    "hedef": "E'yi rakibin gideceği yere atmayı alıştır."
+   },
+   {
+    "adim": "4. R dalışı",
+    "hedef": "R ile kule dalışını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken takaslara odaklan."
+   }
+  ],
+  "hatalar": [
+   "Seviye 1'de gereksiz takas.",
+   "E'yi gecikmesini hesaplamadan atmak.",
+   "R'yi kule dalışı yokken boşa harcamak.",
+   "Kitelenip uzun kovalamalara girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "OP.GG: Volibear üst",
+    "url": "https://op.gg/lol/champions/volibear/skills/top"
+   },
+   {
+    "ad": "The Spike: Volibear",
+    "url": "https://www.thespike.gg/league-of-legends/champions/volibear"
+   },
+   {
+    "ad": "MOBAfire: Challenger Volibear Top Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-05-challenger-volibear-top-guide-609641"
+   },
+   {
+    "ad": "Dot Esports: Volibear",
+    "url": "https://dotesports.com/?p=263052"
+   },
+   {
+    "ad": "MOBAfire: Challenger Volibear Top Guide (26.23)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-challenger-volibear-top-guide-609641"
+   },
+   {
+    "ad": "MOBAfire: Foxdrop's Volibear Jungle Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/578669"
+   },
+   {
+    "ad": "Dexerto: Volibear Guide",
+    "url": "https://www.dexerto.com/league-of-legends/lol-volibear-guide-best-runes-items-build-tips-tricks-1370582"
+   },
+   {
+    "ad": "MOBAfire: Challenger Volibear Top Guide (26.20)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-challenger-volibear-top-guide-609641"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
