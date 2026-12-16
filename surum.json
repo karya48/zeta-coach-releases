@@ -1,6 +1,6 @@
 {
-  "version": "2.0.10",
+  "version": "2.0.11",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "959f25eba59e577182177f0c34cc92ea458b2ae88545cfee5dc3e62fceed2496",
-  "notes": "Hata Klipleri: yapay zeka artık klibin videosunu izleyerek zaman damgalı koç yorumu yapıyor (Gemini videoyu doğrudan izler, Claude karelere bakar). Ayarlar'a 'Kayıt kontrolü' eklendi: video aracı, disk, ekran, oyun görüntü modu, donanım kodlayıcı ve 3 saniyelik deneme kaydını otomatik test edip kayda uygun olup olmadığını ve sorunların nasıl düzeltileceğini söylüyor."
+  "sha256": "24536f8550dff5694168d1a6b06790ce6734c8d3730e270fb72787802836811e",
+  "notes": "Zayıf bilgisayarlar için 'Maç sonu tekrardan klip': oyun sırasında hiçbir şey kaydedilmez; maç bitince League'in kendi tekrarı açılıp ölümler oyunun kendi video kaydedicisiyle akıcı şekilde kaydedilir, aynı koçluk notları ve videoyu izleyen yapay zeka yorumuyla. Kayıt kontrolü bu modu da test ediyor ve oyun sırasında kayıt yetişmiyorsa bu moda geçmeyi öneriyor."
 }
