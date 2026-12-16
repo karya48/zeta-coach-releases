@@ -83,5 +83,288 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Savagery"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rengar, çalılardan sıçrayıp hedefini tek kombo ile öldürmeye çalışan bir suikastçıdır; çoğunlukla ormanda, bazen üst koridorda oynanır. Pasifi Görünmez Avcı: çalıdayken (ve çalıdan çıktıktan sonra çok kısa bir süre) temel saldırın hedefe sıçramana dönüşür. Her temel yetenek 1 Vahşet kazandırır; 4 Vahşete ulaşınca sonraki yeteneğin güçlenir. Vahşet savaş dışında bir süre sonra sıfırlanır. Ayrıca rakip şampiyonları öldürdükçe Kemik Diş Kolye'ye ganimet eklenir ve kalıcı saldırı gücü kazanırsın. Q sonraki saldırını ek hasarlı bir bıçaklamaya çevirir; güçlendirilmiş Q daha fazla hasar ve saldırı hızı verir. W hasar verir ve yakın zamanda aldığın hasarın bir kısmını iyileştirir; güçlendirilmiş W ayrıca tüm kitle kontrol etkilerini temizler. E bir bola fırlatıp ilk vurduğu hedefi yavaşlatır; güçlendirilmiş E köke alır. R (Avın Heyecanı) bir süre en yakın rakip şampiyonu görmeni sağlar; kısa süre sonra kamufle olursun ve çalı olmadan da sıçrayabilirsin.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce temel tek atış kombosunu öğren: sıçramadan hemen önce Q, havadayken E, inerken W, ardından güçlendirilmiş Q. Sonra Vahşeti hangi yeteneğe harcayacağını öğren: öldürmek için Q, hayatta kalmak için W, kaçan hedef için E.",
+   "tavan": "Usta bir Rengar savaşa 4 Vahşetle gelir; sıçramadan hemen önce güçlendirilmiş Q basarak 'üçlü Q' ile çok yüksek ani hasar verir, rakibin kontrolünü bekleyip güçlendirilmiş W ile temizler, R sırasında hareket hızı artışıyla sıçrama mesafesini uzatır ve haritadaki çalıları ezbere bilir.",
+   "guclu": [
+    "Tek kombo ile öldürme",
+    "Çalılar ve R ile ani erişim",
+    "Kolye ile kartopu etkisi",
+    "Güçlendirilmiş W ile kontrol temizleme"
+   ],
+   "zayif": [
+    "Geride kalınca çok zayıflar",
+    "Açık alanda erişimi sınırlı",
+    "Sıçramayı kesen kontrollere karşı kırılgan (ör. Poppy W)",
+    "Yüksek mekanik talep"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 3 sonrası çalılardan baskın."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile her yerden erişim."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Kolye ve eşyalarla tek atış."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler dayanıklılaşınca ve toplu dolaşınca zorlanır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Küçük kamplarda 4 Vahşet biriktir.",
+     "Ormanda çalılara yakın savaş."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Çalılardan baskın yap: Q - sıçra - E - W - güçlendirilmiş Q.",
+     "Kaçan hedefe güçlendirilmiş E ile kök uygula."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile yalnız hedefleri avla.",
+     "Savaşa 4 Vahşetle gir."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kamplar arasında Vahşeti 4'te tut ve savaşa öyle gir.",
+   "Haritadaki çalıları sıçrama noktası olarak kullan.",
+   "Kolye ganimetleri için öldürmelere öncelik ver.",
+   "Geride kalırsan takımınla dolaş."
+  ],
+  "takas": [
+   {
+    "ad": "Vahşet kullanımı",
+    "aciklama": "Öldürmek için Q, hayatta kalmak ve kontrol temizlemek için W, kaçan ya da atılımlı hedef için E."
+   },
+   {
+    "ad": "4. Vahşeti bekletme",
+    "aciklama": "Rakibin kontrolü harcanana kadar 4. Vahşeti tut; gelen kontrolü W ile temizle."
+   },
+   {
+    "ad": "Çalı süresi",
+    "aciklama": "Çalıdan çıktıktan sonra çok kısa bir süre hâlâ sıçrayabilirsin."
+   },
+   {
+    "ad": "Hız ve sıçrama",
+    "aciklama": "Hareket hızın arttıkça sıçrama mesafen uzar."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Tek atış",
+    "tuslar": [
+     "Q",
+     "Sıçra",
+     "E",
+     "W",
+     "Q+"
+    ],
+    "aciklama": "Sıçramadan hemen önce Q, havadayken hedefe yaklaşırken E ve W, sonra güçlendirilmiş Q.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Üçlü Q",
+    "tuslar": [
+     "Q+",
+     "Sıçra",
+     "E",
+     "W",
+     "Q",
+     "Q+"
+    ],
+    "aciklama": "4 Vahşetle güçlendirilmiş Q'yu sıçramadan hemen önce bas, sıçradıktan hemen sonra E, iniş sırasında W, sonra Q ve tekrar güçlendirilmiş Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kök kombosu",
+    "tuslar": [
+     "Sıçra",
+     "Q",
+     "E",
+     "E+",
+     "W"
+    ],
+    "aciklama": "Sıçra, Q, E, güçlendirilmiş E ile kök, sonra W. Ezreal ya da Lucian gibi kaçan hedefler için.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "Q",
+     "Sıçra",
+     "E",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "R'yi kullan, Q'yu hazırla, saldırı komutuyla sıçra, E, W, saldırı ve Q.",
+    "seviye": "orta",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Havada güçlendirilmiş Q",
+    "tuslar": [
+     "Sıçra",
+     "Q+",
+     "AA"
+    ],
+    "aciklama": "Güçlendirilmiş Q'yu sıçrama sırasında basmak, sıçra - saldırı - güçlendirilmiş Q sırasından daha hızlı hasar verir.",
+    "kaynak": 6
+   },
+   {
+    "ad": "Yarım animasyonda W",
+    "tuslar": [
+     "Sıçra",
+     "W"
+    ],
+    "aciklama": "3 Vahşetle sıçrama animasyonunun ortasında W basmak kilit süresini kaldırır.",
+    "kaynak": 7
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Yeni yamada üçlü Q",
+    "aciklama": "2026 yaması üçlü Q'yu öldürmedi ama gevşek tuş girişlerini cezalandırıyor; ani hasar pencereni sıçramayla başlat ve komutları temiz sıraya koy.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Vahşet kilidi",
+    "aciklama": "Q ya da E ile 4 Vahşete ulaşınca güçlendirilmiş hâlini çok kısa bir süre kullanamazsın; tuşa art arda basarken dikkat.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "Poppy",
+    "aciklama": "Poppy'nin W'si sıçramanı keser; Gece Kenarı al ve W'sini kullanmasını bekle.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kule hasarı",
+    "aciklama": "Q'yu açıp kuleye sıçrarsan kuleye daha fazla hasar verirsin.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si sıçramanı keser; W'sini harcamasını bekle."
+    },
+    {
+     "sampiyon": "Toplu dolaşan takımlar",
+     "plan": "Yalnız hedefleri bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz taşıyıcılar",
+     "plan": "Çalılardan tek atış."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kilit taşıyıcıyı çalı ya da R ile yakala.",
+   "Savaşa 4 Vahşetle gir.",
+   "Kontrol geldiğinde güçlendirilmiş W ile temizle.",
+   "Önden girme; rakipler yeteneklerini harcadıktan sonra gir."
+  ],
+  "makro": [
+   "R ile yalnız rakipleri avla.",
+   "Kolye ganimetleri için öldürmelere odaklan.",
+   "Görüş kontrolüyle çalıları kendi lehine kullan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Tek atış",
+    "hedef": "Antrenman Modu'nda Q - sıçra - E - W - güçlendirilmiş Q dizisini alıştır."
+   },
+   {
+    "adim": "2. Vahşet",
+    "hedef": "Kamplar arasında 4 Vahşeti korumayı alıştır."
+   },
+   {
+    "adim": "3. Üçlü Q",
+    "hedef": "Güçlendirilmiş Q'yu sıçramadan hemen önce basmayı alıştır."
+   },
+   {
+    "adim": "4. Kök kombosu",
+    "hedef": "Güçlendirilmiş E ile kaçan hedefi köke almayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Vahşeti doğru yeteneğe harcamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "4 Vahşeti savaştan önce boşa harcamak.",
+   "Açık alanda sıçrama araması.",
+   "Rakip kontrolünü beklemeden tüm kiti harcamak.",
+   "Geride kalınca tek başına dalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Rengar Jungle In Depth Guide (Chall peak Rengar OTP)",
+    "url": "https://www.mobafire.com/league-of-legends/build/rengar-jungle-full-in-depth-guide-chall-peak-rengar-otp-645366"
+   },
+   {
+    "ad": "MOBAfire: In-Depth Grandmaster Rengar Jungle Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-4-in-depth-grandmaster-rengar-jungle-guide-577089"
+   },
+   {
+    "ad": "MOBAfire: Rengar Mastery Guide 2026 (Rengar OTP)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-5-rengar-2026-mastery-in-depth-jungle-amp-top-guide-updates-incoming-650588"
+   },
+   {
+    "ad": "Mobalytics: Rengar kombolar",
+    "url": "https://mobalytics.gg/lol/champions/rengar/combos"
+   },
+   {
+    "ad": "MOBAfire: Assassin One-Shot Rengar JG Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/assassin-one-shot-rengar-jg-guide-618175"
+   },
+   {
+    "ad": "MOBAfire: In-Depth Rengar Top Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-3-in-depth-rengar-top-guide-557138"
+   },
+   {
+    "ad": "MOBAfire: Beginner Guide Rengar",
+    "url": "https://www.mobafire.com/league-of-legends/build/beginner-guide-rengar-535481"
+   },
+   {
+    "ad": "League of Legends Wiki: Rengar",
+    "url": "https://wiki.leagueoflegends.com/Rengar"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
