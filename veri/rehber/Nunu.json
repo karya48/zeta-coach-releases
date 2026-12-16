@@ -67,5 +67,290 @@
   "Seviye 3: kar topu gank'leri.",
   "Seviye 6: R ile takım savaşı.",
   "Objektif kontrolünde Q gücü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nunu ve Willump, dev kartopuyla haritanın her yerinden baskın yapan ve Q'su ile nesneleri garanti altına alan bir orman tankıdır. Pasif Freljord'un Çağrısı: bir rakip şampiyona, büyük canavara ya da yapıya verdiğin ilk hasar sana ve en yüksek saldırı hızına sahip yakın müttefiğe hız ve saldırı hızı verir; etki aktifken Willump'ın saldırıları çevresine de vurur. Q bir birimi ısırır; canavarlara ve minyonlara gerçek hasar, şampiyonlara büyü hasarı verir ve seni iyileştirir (canın azken daha çok). W yuvarladıkça büyüyen ve hızlanan bir kartopu oluşturur; çarptığı rakibe hasar verip onu havaya kaldırır ve sersemletir. Oyunun ilk 15 saniyesinde kullanılamaz. E üç kez kullanılabilen kartopu yağmuru atar; isabet edilen rakipler yavaşlar ve yetenek bittiğinde yakındakiler köklenir. R kanallanan bir alan oluşturur; içindekileri yavaşlatır, sana kalkan verir ve kanallama ne kadar uzun sürerse sonunda o kadar büyük hasar verir. Erken iptal edilebilir ve çalıdan ya da sisten kullanıldığında seni göstermez.",
+   "zorluk": "Kolay",
+   "ogrenme": "W ile beklenmedik açılardan baskın yapmak, Q ile nesneleri Çarpma ile birlikte almak ve R'yi rakipler köklenmişken kanallamak ilk adımlardır.",
+   "tavan": "Usta bir Nunu kartopunu duvarlardan uzak tutup çalılardan ve açılı yollardan rakibin üzerine sürer, kartopu çarparken Sıçra ile açıyı genişletir, E köklemesiyle R kanallamasını uzatır ve Q ile Çarpma'yı birleştirerek nesne çalınmasını imkansız hale getirir.",
+   "guclu": [
+    "Q + Çarpma ile neredeyse garantili nesne kontrolü",
+    "W ile beklenmedik baskınlar",
+    "Çok fazla kontrol",
+    "R ile yüksek alan hasarı"
+   ],
+   "zayif": [
+    "Takımının takibine bağımlı",
+    "R kolayca kesilebilir",
+    "Gerideyken zayıf",
+    "Hareketli rakiplere karşı kartopu ıskalanabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Erken W baskınları ve hızlı temizlik."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile toplu hasar ve nesne savaşları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Nesne kontrolü ve fırsat yakalama."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Önden geriye oyna ve taşıyıcılarını koru."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Seviye 1 Q, seviye 2 W en yaygın sıralamadır.",
+     "Kaçış yeteneği olmayan koridorlara W ile baskın yap."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Kartopunu duvarlardan uzak tut; duvara çarparsa patlar.",
+     "Kartopu çarptıktan sonra E, Q ve saldırılar."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile kökle ve hemen R; kök biterken R'yi iptal et ya da tam kanalla.",
+     "Nesnelerde Q ve Çarpma birlikte."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve Çarpma ile nesneleri garantile.",
+   "Ejderha ve Herald için her R + Çarpma + Q penceresini kullan.",
+   "Kartopuyla dolaş.",
+   "Geç oyunda önden geriye oyna."
+  ],
+  "takas": [
+   {
+    "ad": "Kartopu açıları",
+    "aciklama": "Kartopunu açık alanlardan değil, çalılardan ve çapraz yollardan sür."
+   },
+   {
+    "ad": "E kök",
+    "aciklama": "E'nin üç kullanımı biter bitmez yakındaki rakipler köklenir; R'yi bu sırada başlat."
+   },
+   {
+    "ad": "R iptali",
+    "aciklama": "R'yi iki kez basma; ilk basış kanallamayı başlatır, ikincisi iptal edip düşük hasar verir."
+   },
+   {
+    "ad": "Q nesne",
+    "aciklama": "Q canavarlara gerçek hasar verir; Çarpma ile birlikte rakibin Çarpma'sından çok daha fazla hasar verirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Kartopuyla gir, E, Q ve R.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Kartopu girişi",
+    "tuslar": [
+     "W",
+     "W",
+     "E",
+     "Q",
+     "E",
+     "AA",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Kartopuyla çarp, hemen E, Q - E, saldırı, son E, saldırı ve R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "E",
+     "F",
+     "AA",
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E, hemen Sıçra ile saldırı - Q, E, saldırı - W, üçüncü E ve R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sürpriz yakalama",
+    "tuslar": [
+     "W",
+     "F",
+     "R"
+    ],
+    "aciklama": "Kartopu çarparken Sıçra ile açıyı genişlet, ardından R kanalla.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R erken iptal",
+    "tuslar": [
+     "R",
+     "R"
+    ],
+    "aciklama": "R'yi erken iptal edebilirsin; köklenme biterken iptal ederek kaçmadan önce hasarı al.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Kartopu bırakma",
+    "tuslar": [
+     "W",
+     "W"
+    ],
+    "aciklama": "Kartopu kanallaması sırasında 0,5 saniye sonra yeniden basarak bırakabilirsin; kanallama kesilirse otomatik bırakılır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Gizli R",
+    "aciklama": "R'yi çalıdan ya da sisten kanallamak seni göstermez.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Kartopu ve yavaşlatma",
+    "aciklama": "Kartopu başladığında üzerindeki yavaşlatmalar temizlenir.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Pasif işaret",
+    "aciklama": "Pasifi tetikleyebilecek rakiplerin üzerinde bir işaret görünür.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Erken seviye baskını",
+    "aciklama": "Mavi tılsımı aldığında Q ve W hazırsa, diğerleri hala seviye 2'deyken çok güçlü bir baskın yapabilirsin.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "Q ile kartopundan ve R'den kaçabilir."
+    },
+    {
+     "sampiyon": "Hareketli rakipler",
+     "plan": "Kartopundan kaçabilirler; çalılardan yaklaş."
+    },
+    {
+     "sampiyon": "Erken istilacılar",
+     "plan": "Kampları güvenle temizle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kaçış yeteneği olmayan koridorcular",
+     "plan": "Kartopuyla kolay baskın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile kökle ve R'yi rakip grubunun içinde kanalla.",
+   "Kartopuyla rakip taşıyıcıyı ayır.",
+   "Q ile iyileş.",
+   "Geç oyunda taşıyıcılarını koru."
+  ],
+  "makro": [
+   "Nesneleri Q ve Çarpma ile kontrol et.",
+   "Kartopuyla haritanın her yerine baskın yap.",
+   "Takımının takip edebileceği anlarda gir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kartopu",
+    "hedef": "Antrenman Modu'nda kartopunu duvarlardan uzak sürmeyi alıştır."
+   },
+   {
+    "adim": "2. Q + Çarpma",
+    "hedef": "Nesnelerde Q ve Çarpma zamanlamasını alıştır."
+   },
+   {
+    "adim": "3. E - R",
+    "hedef": "E köklemesinin hemen ardından R kanallamayı alıştır."
+   },
+   {
+    "adim": "4. Sıçra açısı",
+    "hedef": "Kartopu sırasında Sıçra ile açıyı genişletmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta nesne kontrolüne odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi iki kez basıp iptal etmek.",
+   "Kartopunu açık alandan sürmek.",
+   "Takım takibi olmadan baskın yapmak.",
+   "Nesnelerde Q'yu unutmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nunu & Willump",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nunu"
+   },
+   {
+    "ad": "MOBAFire News: Nunu & Willump rework",
+    "url": "https://www.mobafire.com/league-of-legends/forum/news/42638"
+   },
+   {
+    "ad": "Nunu & Willump Jungle Build Guide (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/nunu-and-willump-jungle-build-guide-41ab7cef"
+   },
+   {
+    "ad": "Rolling Over the Competition (Dignitas)",
+    "url": "https://dignitas.gg/articles/blogs/Unknown/14830/rolling-over-the-competition-an-in-depth-guide-on-nunu-and-willump"
+   },
+   {
+    "ad": "Mobalytics: Nunu kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Nunu/combos"
+   },
+   {
+    "ad": "Nunu & Willump Guide (Wild Rift Core)",
+    "url": "https://wildriftcore.com/en/champions/nunu-willump/tips/"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom, zh): Nunu",
+    "url": "https://leagueoflegends.fandom.com/zh/wiki/%E5%8A%AA%E5%8A%AA/LoL"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
