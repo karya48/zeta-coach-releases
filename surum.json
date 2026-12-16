@@ -1,6 +1,6 @@
 {
-  "version": "2.0.17",
+  "version": "2.0.18",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "38be2e97bbb40b07447a2a4932741aa6a81c59e0a1e42e9eba5b64a5df270f63",
-  "notes": "Dördüncü denetim: arka plandaki işlerden birinde beklenmedik hata olursa uygulama artık kapanmıyor, hatayı günlüğe yazıp o işi yeniden başlatıyor; çöküp yeniden açınca önceki günlük kaybolmuyor ve sorun raporuna ekleniyor; günlük saatlerce açık kalınca şişmiyor; maç geçmişinde rolü boş gelen oyuncuların rolleri (özellikle destek) doğru tamamlanıyor; klip hazırlama veya kurulum yarıda kalırsa 'sürüyor' durumunda takılı kalmıyor; oturum kartındaki düğmeler yenilenirken tıklama kaybolmuyor; mola kilidi ayarlar ekranını bekletmiyor."
+  "sha256": "dff42102bb004f4f09740ff75e58f2bfa131dc9d95f58f46a8502be4b4f935c1",
+  "notes": "Beşinci denetim: ayarlar aynı anda iki yerden değişince (ör. sunucu otomatik algılanırken sen kaydederken) biri kaybolmuyor ve diske hep son hâli yazılıyor; meta verisi kapanışta ve periyodik kayıtta aynı anda yazılsa bile bozulmuyor; LP geçmişi yarım yazılmıyor; yapay zeka önbellek klasörü aylar içinde şişmiyor; istemci kapanıp eski bağlantı dosyası kalınca günlük gereksiz yere dolmuyor."
 }
