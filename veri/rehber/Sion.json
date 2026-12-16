@@ -65,5 +65,263 @@
   "Seviye 6: R ile savaş başlatma.",
   "W pasifiyle biriken can havuzu.",
   "Geç oyun: çok dayanıklı ön hat."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Sion, öldükten sonra bile savaşmaya devam eden ve sınırsız can biriktiren bir tanktır; üst koridorda, bazen ormanda ve destekte oynanır. Pasifi Ölümdeki Şan: öldüğünde kısa süre hızla azalan bir canla yeniden canlanırsın; bu sırada saldırıların çok hızlanır, seni iyileştirir ve hedefin maksimum canına göre ek hasar verir. Q (Kasap Darbesi) şarj edilir; bırakınca önündeki alana vurur. Ne kadar uzun şarj edersen o kadar çok hasar verir ve tam şarjda rakipleri havaya kaldırıp sersemletir. Şarj sırasında hareket edemez ve Sıçra gibi hareket büyülerini kullanamazsın. W (Ruh Ocağı) pasif olarak minyon ve canavar öldürdükçe kalıcı can kazandırır (büyük hedefler ve şampiyonlar daha fazla verir); aktif olarak kalkan kazanırsın ve kısa süre sonra yeniden basarak kalkanı patlatıp çevreye hasar verebilirsin. E (Gürleyiş) bir şok dalgası fırlatır, hasar verir, yavaşlatır ve zırh azaltır; bir minyon ya da canavara çarparsa onu geri iter ve itilen birim çarptığı rakiplere de etki eder. R (Durdurulamaz Saldırı) bir yöne hızlanarak koşarsın, durdurulamazsın; bir şampiyona ya da duvara çarptığında çevredeki rakipleri havaya kaldırır ve yavaşlatırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce W ile minyon keserek can biriktirmeyi ve E ile yavaşlatıp Q'yu tam şarjla isabet ettirmeyi öğren. W kalkanını doğru zamanda açıp patlatmak sonraki adımdır.",
+   "tavan": "Usta bir Sion Q'yu çalıdan ya da sisten şarj ederek rakibin alan göstergesini görmesini engeller, R ile görüş dışından uzun mesafe giriş yapıp hemen Q - W - E ile devam eder, E'yi uzun menzilli bir minyona çarptırarak menzilini uzatır ve pasifinde bile kilit hedefin peşinden gider.",
+   "guclu": [
+    "W ile sınırsız can birikimi",
+    "Q ve R ile alan kontrolü",
+    "Pasifle ölümden sonra bile tehdit",
+    "Yan koridor itişi ve kule hasarı"
+   ],
+   "zayif": [
+    "Q şarjı öngörülebilir",
+    "Uzun süren kovalamada yavaş",
+    "Yüzde can hasarına karşı zayıf",
+    "Menzilli ve atılımlı rakiplere karşı Q tutturmak zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Pasifle seviye 1 baskısı; W ile can biriktir."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile uzak mesafe giriş ve gezinti."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Biriken can ve takım savaşı kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Çok dayanıklı ön hat ve girişçi."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Pasifinle seviye 1'de baskı kur.",
+     "W'yi aldıktan sonra her minyonu son vuruşla al."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile yavaşlat, sonra Q'yu tam şarj et.",
+     "Atılımlı rakiplere karşı Q'yu yarım şarjla kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile görüş dışından gir, hemen Q - W - E.",
+     "Diğer koridorlara R ile katıl."
+    ]
+   }
+  ],
+  "dalga": [
+   "W ile her minyonu keserek can biriktir.",
+   "E'yi menzilli minyonlara çarptırıp yakın dövüş minyonlarıyla hizala, sonra tam şarjlı Q ile dalgayı temizle.",
+   "Yan koridorda itiş ve kule baskısı yap.",
+   "Nesne savaşlarında ölsen bile pasifinle savaşa katkı ver."
+  ],
+  "takas": [
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "Kalkanı çok erken açarsan rakip geri çekilip bekler; çok geç açarsan işe yaramadan kırılır."
+   },
+   {
+    "ad": "Q şarjı",
+    "aciklama": "Q şarjı sırasında hareket edemez ve Sıçra kullanamazsın; kontrol ya da yavaşlatmadan sonra şarj et."
+   },
+   {
+    "ad": "E menzili",
+    "aciklama": "E'yi bir minyon ya da canavara çarptırırsan itilen birim daha uzaktaki rakipleri etkiler."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Ölmeden hemen önce E ya da R ile rakibi yavaşlat; pasifinde ona yetişirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı dürtme",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile yavaşlat ve zırhını azalt, hemen kısa Q ile vur.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q'yu şarj et, W kalkanı, saldırı, E, saldırı ve gerekirse R.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "R ile uzaktan gir, iner inmez Q - W - E ile devam et.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Dalga temizliği",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E'yi menzilli minyona çarptır, minyonları hizala, tam şarjlı Q, W kalkanı ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W eşzamanlı",
+    "tuslar": [
+     "Q / R",
+     "W"
+    ],
+    "aciklama": "W'yi Q şarjı ya da R koşusu sırasında ve saldırılarla aynı anda kullanabilirsin.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Görünmez Q",
+    "aciklama": "Çalıdan ya da sisten Q şarj edersen rakip alan göstergesini göremez.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Q sırasında Sıçra yok",
+    "aciklama": "Q şarjı sırasında hareket edemez ve Sıçra gibi hareket büyülerini kullanamazsın.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Yavaşlat sonra şarj",
+    "aciklama": "E ya da R ile kontrol uygula, sonra daha uzun şarjlı Q isabet ettir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Uzun R",
+    "aciklama": "Uzak bir minyona E ile çarparak rakibi yavaşlat; böylece daha uzun mesafeli R isabet ettirebilirsin.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "E'yi önce geliştir ve mesafeyi koru; Q'yu şarj etmeye çalışma."
+    },
+    {
+     "sampiyon": "Yüzde can hasarlı rakipler",
+     "plan": "Kısa takaslar yap, W ile hasarı yut."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareket yeteneği olmayan büyücüler",
+     "plan": "E ile yavaşlat ve yakından tam şarjlı Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile kilit hedefe ya da arka hatta gir.",
+   "Tam şarjlı Q ile birden fazla rakibi sersemlet.",
+   "W ile kalkanını aç ve patlat.",
+   "Ölsen bile pasifinle hasar vermeye devam et."
+  ],
+  "makro": [
+   "Can biriktirmek için minyonları kesmeyi ihmal etme.",
+   "R ile diğer koridorlara gezinti yap.",
+   "Yan koridorda kuleleri baskıla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q şarjı",
+    "hedef": "Antrenman Modu'nda tam şarjlı Q'yu isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "2. E çarpması",
+    "hedef": "E'yi minyona çarptırarak uzaktaki rakibe vurmayı alıştır."
+   },
+   {
+    "adim": "3. R yönlendirme",
+    "hedef": "R'yi duvar ve şampiyonlara çarptırmayı alıştır."
+   },
+   {
+    "adim": "4. W zamanlaması",
+    "hedef": "Kalkanı açıp doğru anda patlatmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W ile her minyonu son vuruşla almaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu kontrol olmadan uzun şarj edip rakibin kaçmasına izin vermek.",
+   "W'yi çok erken ya da çok geç açmak.",
+   "Minyon kesmeyi ihmal edip can kaybetmek.",
+   "R'yi rakiplerin görebileceği açıdan kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Strafe: Sion Guide",
+    "url": "https://www.strafe.com/articles/read/sion-guide/"
+   },
+   {
+    "ad": "Invenglobal: KR Master Sion Guide (3000+ oyun)",
+    "url": "https://invenglobal.com/lol/guide/Sion/10/kr-master-the-guide-you-were-looking-for-3000-games-played-with-sion"
+   },
+   {
+    "ad": "MOBAfire: Sion Rework Advanced Overview",
+    "url": "https://www.mobafire.com/league-of-legends/build/league-101-sion-rework-diamond-advanced-overview-guide-399622"
+   },
+   {
+    "ad": "League of Legends Wiki: Sion Q dokümantasyonu",
+    "url": "https://wiki.leagueoflegends.com/en-us/User:CaenenLoL/SionQDocumentation"
+   },
+   {
+    "ad": "1v9: Sion Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-sion-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "MOBAfire: Strategically Minded Sion (Thebausffs)",
+    "url": "https://mobafire.com/league-of-legends/build/strategically-minded-sion-challenger-thebausffs-builds-strategy-584534/discussion"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
