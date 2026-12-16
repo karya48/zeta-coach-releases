@@ -83,5 +83,264 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kart karıştırmayı başlatmak ve kart seçmek de sıfırlar. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Pick a Card"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Twisted Fate, haritanın her yerine ışınlanabilen ve altın kartla sersemleten bir büyücüdür; orta koridorda oynanır. Pasifi Şanslı Zarlar: bir birimi öldürdüğünde zar atar ve 1 ile 6 arasında ek altın kazanırsın. Q (Vahşi Kartlar) üç kartı yelpaze şeklinde fırlatır; geçtikleri rakiplere hasar verir. W (Kart Seç) kartları sırayla döndürür; tekrar basarak birini seçersin ve sonraki saldırın onu kullanır: Mavi Kart ek hasar verir ve mana yeniler, Kırmızı Kart alana hasar verip yavaşlatır, Altın Kart hedefi sersemletir. E (Hileli Deste) pasif olarak saldırı hızı verir ve her dördüncü saldırın ek hasar verir. R (Kader) tüm rakip şampiyonları görünür kılar; ikinci kullanımda (Kapı) kısa kanalizasyonla haritada seçtiğin bir yere ışınlanırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce W ile Altın Kart'ı hızlı ve doğru seçmeyi, sonra Altın Kart - saldırı - Q kombosunu öğren. Dalgayı Kırmızı Kart ve Q ile temizleyip R ile gezintiye çıkmayı çalış.",
+   "tavan": "Usta bir Twisted Fate kart döngüsünü R'den önce başlatıp Kapı sırasında Altın Kart'ı seçer, iner inmez sersemletir, rakibin kalkanını önce kartla kaldırıp sonra Altın Kart vurur, Zhonya's Hourglass ile Kapı'yı iptal etmenin farkındadır, Sıçra ile Altın Kart menzilini uzatır ve dalgayı itip R ile diğer koridorlara baskı kurar.",
+   "guclu": [
+    "R ile harita çapında gezinti",
+    "Altın Kart ile hedefli sersemletme",
+    "Hızlı dalga temizliği",
+    "Yan koridor ve itiş baskısı"
+   ],
+   "zayif": [
+    "Erken koridorda zayıf olabilir",
+    "Hareketliliği yok",
+    "Kart seçimi pratik ister",
+    "Atılımlı suikastçılara karşı kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme ve güvenli çiftçilik."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile diğer koridorlara gezinti."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Harita baskısı ve yakalamalar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Altın Kart ile yakalamalar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ve saldırılarla güvenle çiftçilik ve dürtme yap.",
+     "Uzun takaslardan kaçın."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Altın Kart - saldırı - Q ile takas.",
+     "Mavi Kart ile minyon keserek mana yenile."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Dalgayı it ve R ile yan koridorlara gezinti yap.",
+     "Kapı'dan önce kart döngüsünü başlat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kırmızı Kart ve Q ile dalgayı hızla temizle.",
+   "Dalgayı itip R ile gezintiye çık; kulen güvende kalır.",
+   "Mavi Kart ile mana yenile.",
+   "Işınlanma ile R'yi birlikte kullanarak harita baskısını artır."
+  ],
+  "takas": [
+   {
+    "ad": "Kart seçimi",
+    "aciklama": "Sersemletme için Altın, dalga ve yavaşlatma için Kırmızı, mana için Mavi."
+   },
+   {
+    "ad": "Altın Kart - Q",
+    "aciklama": "Sersemletme Q isabetini garantiler."
+   },
+   {
+    "ad": "Kart döngüsü",
+    "aciklama": "Kart seçimi sabit bir sırayla döner; seçilen kart sınırlı süre tutulabilir."
+   },
+   {
+    "ad": "Lich Bane",
+    "aciklama": "Saldırı - Q - saldırı ile Lich Bane hasarını iki kez tetikle."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "W",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Altın Kart'ı seç, saldır, hemen Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R baskını",
+    "tuslar": [
+     "R",
+     "R",
+     "W",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R ve Kapı, havadayken W ile Altın Kart'ı seç, saldır, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzak Altın Kart",
+    "tuslar": [
+     "W",
+     "W",
+     "Q",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Altın Kart'ı seç, Q, animasyon sırasında Sıçra ve hemen saldır.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kaçış",
+    "tuslar": [
+     "W",
+     "R",
+     "W",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Kuşatıldığında W ve hemen R, Altın Kart'ı seçip saldır ve Kapı ile kaç.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Kapı sırasında kart",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "Kapı kanalizasyonu sırasında W ile kart döngüsünü başlatabilirsin; Altın Kart'ı daha hızlı hazırlarsın.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kalkan kaldırma",
+    "aciklama": "Önce bir kart ya da yetenekle rakibin büyü kalkanını kaldır, sonra Altın Kart vur.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Zhonya ve Kapı",
+    "aciklama": "Zhonya's Hourglass ya da Kronometre kullanmak Kapı'yı iptal eder.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Kartı önceden kilitleme",
+    "aciklama": "Seçilen kart yalnızca birkaç saniye tutulur; Kapı'dan önce kilitlemek yerine döngüyü önceden başlat.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "Altın Kart'ı savunma için sakla."
+    },
+    {
+     "sampiyon": "Erken saldırgan koridorlar",
+     "plan": "Güvenli çiftçilik yap ve seviye 6'yı bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Altın Kart - Q ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Altın Kart ile kilit hedefi sersemlet.",
+   "Q ile toplu rakiplere hasar ver.",
+   "R ile yan taraftan katıl.",
+   "Zhonya's Hourglass ile hayatta kal."
+  ],
+  "makro": [
+   "R ile harita çapında baskı kur.",
+   "Dalgayı itip gezintiye çık.",
+   "Yan koridorlarda yakalamalar ara."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Altın Kart",
+    "hedef": "Antrenman Modu'nda Altın Kart'ı hızla seçmeyi alıştır."
+   },
+   {
+    "adim": "2. Temel kombo",
+    "hedef": "Altın Kart - saldırı - Q dizisini alıştır."
+   },
+   {
+    "adim": "3. R baskını",
+    "hedef": "Kapı sırasında kart seçmeyi alıştır."
+   },
+   {
+    "adim": "4. Sıçra",
+    "hedef": "Uzak Altın Kart kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R gezintilerine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Kart seçimini geç yapmak.",
+   "Dalgayı itmeden gezintiye çıkmak.",
+   "R'yi tehlikeli yere kullanmak.",
+   "Altın Kart'ı gereksiz harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Twisted Fate Guide Emerald",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-12-twisted-fate-guide-emerald-648191"
+   },
+   {
+    "ad": "Mobalytics: Twisted Fate kombolar",
+    "url": "https://mobalytics.gg/lol/champions/twistedfate/combos"
+   },
+   {
+    "ad": "MOBAfire: AP Twisted Fate Dex0n's Build",
+    "url": "https://Www.Mobafire.com/league-of-legends/build/ap-twisted-fate-dex0ns-build-248502"
+   },
+   {
+    "ad": "MOBAfire: Phoenix Approved Twisted Fate",
+    "url": "https://www.mobafire.com/league-of-legends/build/phoenix-approved-twisted-fate-stacking-your-deck-529875"
+   },
+   {
+    "ad": "MOBAfire: Twisted Fate (562914)",
+    "url": "https://www.mobafire.com/league-of-legends/build/562914"
+   },
+   {
+    "ad": "MOBAfire: Victorious Twisted Fate Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-14-victorious-twisted-fate-guide-for-season-15-jammed-642489"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
