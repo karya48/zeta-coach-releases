@@ -76,5 +76,288 @@
   "Seviye 3: üç konu açıkken ilk güçlü kombolar.",
   "Seviye 6: R ile alan kontrolü.",
   "Büyü gücü eşyalarıyla uzaktan patlama."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Hwei, üç konu başlığı altında toplam dokuz farklı büyü kullanan bir kontrol ve uzun menzil büyücüsüdür. Önce bir konu seçersin (Q Felaket: hasar, W Huzur: destek, E Eziyet: kontrol), ardından ikinci tuşla o konudaki üç büyüden birini kullanırsın. Pasifi, iki ayrı hasar büyüsüyle vurulan rakibin altına gecikmeli patlayan bir imza bırakır. R rakibe yapışan ve çevresindekileri yavaşlatıp hasar veren bir umutsuzluk girdabı fırlatır. Doğru anda doğru büyüyü seçmek Hwei'nin tüm gücüdür.",
+   "zorluk": "Çok zor",
+   "ogrenme": "QQ ile son vuruş ve dürtme, WE ile dalga temizliği ve mana, EQ ile korkutma ve ardından QQ ile bitirme ilk adımlardır. Q, W, E tuşlarına basıp R ile konuyu ücretsiz iptal edebileceğini öğren.",
+   "tavan": "Usta bir Hwei kontrol büyüsünü isabet ettirdikten sonra QW'yi hareketsiz rakibe atarak eksik cana göre ek hasar verir, QE ve EE ile dalgayı tek seferde temizler, EW'yi dar geçitlere koyarak kökleme garantiler, WW kalkanıyla takımını korur ve iki ayrı hasar büyüsüyle pasifi sürekli tetikler.",
+   "guclu": [
+    "Dokuz büyü ile çok yönlü: dürtme, kontrol, dalga temizliği, destek",
+    "Uzun menzilli QW ile hareketsiz rakiplere büyük hasar",
+    "Pasif ile takım savaşında toplu rakiplere ek hasar",
+    "R ile takım savaşı yavaşlatma ve hasar"
+   ],
+   "zayif": [
+    "Mekanik olarak çok zor; her durumda doğru büyüyü seçmek gerekir",
+    "Hareketliliği yok; suikastçılara karşı savunmasız",
+    "Kenar koridorda ve tek başına zayıf",
+    "Mana yoğun"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "QQ ile dürt ve son vuruş al, WE ile mana ve dalga temizle."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Eziyet büyüsüyle yakalayıp R ile öldürme fırsatları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşında QE, EW ve R ile alan kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Uzun menzilli QW ve kontrol büyüleriyle takım savaşlarını yönetir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "QQ ile dürt ve son vuruş al; hızlı bir alan hasarı patlamasıdır.",
+     "WE ile dalga temizlerken mana kazan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Hızlı dalga temizliği: WE, QE, EE ile minyonları topla ve temizle; ama EE için yanlış konumlanma rakibe fırsat verir.",
+     "Kule plakaları için WE ile kuleye saldır."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Bir Eziyet büyüsü isabet ettir ve R ile devam et.",
+     "Ormancınla birlikte EQ ile korkut, ardından QQ ile bitir."
+    ]
+   }
+  ],
+  "dalga": [
+   "QE en iyi dalga temizleme büyüsüdür ama son vuruşları kaçırabilir; zamanlamaya dikkat et.",
+   "WE ile ek hasar ve mana alarak dalgayı temizle.",
+   "Dalgayı ittirip dolaşma ya da üsse dönme fırsatı yarat.",
+   "Kenar koridorda tek başına zayıfsın; takımınla birlikte hareket et."
+  ],
+  "takas": [
+   {
+    "ad": "Konu iptali",
+    "aciklama": "Bir konu seçtikten sonra R ile mana ve bekleme süresi harcamadan konuyu iptal edebilirsin."
+   },
+   {
+    "ad": "Pasif tetikleme",
+    "aciklama": "Pasif için iki ayrı hasar büyüsü gerekir: WE ile güçlendirilmiş saldırılar, tek bir QE'nin patlama ve yanma kısımları ya da tek başına R pasifi tetiklemez."
+   },
+   {
+    "ad": "QW hareketsiz hedef",
+    "aciklama": "QW hareketsiz ya da yalnız rakiplere eksik cana göre ek hasar verir; kontrol büyüsünden sonra QW kullan."
+   },
+   {
+    "ad": "Konu seçimi",
+    "aciklama": "Her konudaki üç büyünün ayrı bir amacı vardır; durumun gerektirdiği büyüyü seç."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "W",
+     "E",
+     "E",
+     "Q",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "WE ile güçlen, EQ ile korkut, QQ ile bitir.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile tam saldırı",
+    "tuslar": [
+     "W",
+     "E",
+     "E",
+     "Q",
+     "R",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "WE ile güçlen, EQ ile korkut, R kullan ve QQ ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "R",
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "R ile başla, QE ile alanı kapla ve EE ile rakipleri sıkıştır.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "EQ - Sıçra",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "R",
+     "W",
+     "E",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "EQ'yu at ve Sıçra ile menzili ayarla, R, WE, QQ ve saldırı ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Dalga temizliği",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "WE, QE ve EE ile dalgayı tek seferde temizle; pasif minyonlara ve rakibe de hasar verir.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Konu iptali",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "Yanlış konu seçtiysen R ile ücretsiz iptal edip doğru konuyu seç.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "EW dar geçitler",
+    "aciklama": "EW'yi dar geçitlere koymak toplanma ya da kaçış sırasında garantili kökleme sağlar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "QE ön hattı keser",
+    "aciklama": "İyi yerleştirilmiş bir QE rakibin ön hattını keser ya da ağır hasar verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "WE kuşatma",
+    "aciklama": "Korumasız bir kuleyi WE ile kuşatarak plaka altını alabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "WW kalkan",
+    "aciklama": "WW alanındaki müttefikler hemen kalkan alır ve alanda kaldıkça kalkan büyür; savunmada kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Seviye 6 yakalama",
+    "aciklama": "Seviye 6'da bir Eziyet büyüsüyle rakibi yakalayıp R ile devam ederek ilk öldürmeyi al.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "Hareketliliğin olmadığı için EQ ya da EW'yi atılımlarına karşı sakla."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Dalgayı WE ve QE ile temizle ve takım savaşlarına odaklan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "QW ve QQ ile uzaktan dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımının arkasında kal ve uzaktan QW ile dürt.",
+   "EW ya da EE ile rakipleri kilitle, ardından QE ve R ile alan hasarı ver.",
+   "WW ile takımını koru.",
+   "Pasifi tetiklemek için iki ayrı hasar büyüsünü toplu rakiplere at."
+  ],
+  "makro": [
+   "Dalgayı WE ile temizleyip dolaş.",
+   "Kenar koridorda tek başına kalma; takımınla birlikte hareket et.",
+   "Hedeflerden önce EW ve QE için uygun açılar hazırla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Konu ve büyüler",
+    "hedef": "Antrenman Modu'nda dokuz büyünün her birini dene ve amacını öğren."
+   },
+   {
+    "adim": "2. EQ - QQ",
+    "hedef": "Korkutup QQ ile bitirmeyi alıştır."
+   },
+   {
+    "adim": "3. QW",
+    "hedef": "Kontrol büyüsünden sonra QW'yi isabet ettir."
+   },
+   {
+    "adim": "4. Dalga temizliği",
+    "hedef": "WE, QE ve EE ile dalgayı tek seferde temizle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta pasifi iki ayrı hasar büyüsüyle tetiklemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yanlış konuyu seçip R ile iptal etmeyi unutmak.",
+   "EE için yanlış konumlanıp rakibe öldürme fırsatı vermek.",
+   "QW'yi hareketli rakibe atıp ıskalamak.",
+   "Kenar koridorda tek başına kalıp yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Hwei",
+    "url": "https://wiki.leagueoflegends.com/en-us/Hwei"
+   },
+   {
+    "ad": "Your True Colors: Complete Hwei Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-your-true-colors-complete-hwei-guide-631817"
+   },
+   {
+    "ad": "Hwei Abilities Rundown, Riot Emizery (League of Legends)",
+    "url": "https://www.leagueoflegends.com/en-us/event/hwei-abilities-rundown/"
+   },
+   {
+    "ad": "Mobalytics: Hwei kombolar",
+    "url": "https://mobalytics.gg/lol/champions/hwei/combos"
+   },
+   {
+    "ad": "Mobalytics: How to Play Hwei",
+    "url": "https://mobalytics.gg/blog/lol-how-to-play-hwei-abilities/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
