@@ -65,5 +65,270 @@
   "Erken oyun: E ve W ile koridor sürdürme.",
   "Seviye 6: R ile kontrol temizleme.",
   "Takım savaşında hiper taşıyıcı koruma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Milio, takım arkadaşlarına menzil, kalkan ve iyileşme veren, R'siyle kontrol etkilerini temizleyen bir büyücü destekçidir. Pasifi Ateşli!: yetenekleri dokunduğu müttefikleri ateşler; o müttefikin sonraki hasarı ek hasar verip hedefi yakar. Q bir ateş topu tekmeler; ilk vurduğu rakibi geri itip kısa süre sersemletir, sonra top sekip patlayarak çevresini yavaşlatır. Top bir minyona çarparsa daha uzağa iter ve daha büyük patlar; şampiyona isabet ederse manasının bir kısmı geri gelir. W bir müttefike ya da kendine bir kamp ateşi alanı oluşturur; alan o müttefiki takip eder, iyileştirir ve içindekilere saldırı menzili verir. E iki yükü olan bir kalkan ve hız verir. R çevrendeki müttefikleri iyileştirir, kontrol etkilerinin çoğunu temizler ve onlara kontrol direnci verir.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q'yu rakip girişlerini engellemek için saklamak, W ile nişancına menzil vermek ve R'yi müttefikin kontrol altındayken kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Milio Q'yu Rengar R'si, Kha'Zix zıplaması, Zac E'si ya da Amumu Q'su gibi girişleri tam zamanında keserek boşa çıkarır, Q'yu minyonların içinden rakibe atar, E'nin bir yükünü her zaman yedekte tutar ve Sıçra - R ile uzaktaki müttefiklerini kurtarır.",
+   "guclu": [
+    "R ile toplu kontrol temizleme",
+    "W ile nişancıya menzil",
+    "Q ile giriş kesme",
+    "E'nin iki yükü"
+   ],
+   "zayif": [
+    "Kısa menzil",
+    "Kırılgan",
+    "Çok kişilik dalışlara karşı zorlanır",
+    "Q dışında kendini koruma aracı yok"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürt ama savunma için sakla."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kontrol temizleme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Taşıyıcını W ve E ile güçlendir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Kontrol ağırlıklı takımlara karşı R ile takım savaşlarını kazan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu rastgele dürtme için harcama; rakip girişleri için hazır tut.",
+     "Nişancının arkasında kal."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Takas: E, Q, saldırı, W, saldırı, E ve saldırılar.",
+     "W ile nişancına menzil vererek kuleye uzaktan vurmasını sağla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Nişancın kontrol altındayken R kullan.",
+     "E'nin bir yükünü yedekte tut."
+    ]
+   }
+  ],
+  "dalga": [
+   "W ile nişancının menzilini artırarak kuleye uzaktan vurmasını sağla.",
+   "Görüş sağla.",
+   "Taşıyıcının yanında kal.",
+   "Takım savaşlarında arka hatta kal."
+  ],
+  "takas": [
+   {
+    "ad": "Q savunma",
+    "aciklama": "Q tek gerçek savunma aracındır; rakip girişleri için tut."
+   },
+   {
+    "ad": "W menzil",
+    "aciklama": "W'nin verdiği menzil çoğu zaman iyileşmeden daha değerlidir; taşıyıcın menzil avantajını kullanabileceği anlarda aç."
+   },
+   {
+    "ad": "E yükleri",
+    "aciklama": "İki yükü sebepsiz harcama; birini yedekte tut. Hız kalkan kadar önemlidir."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R temizlemesi anında uygulanır; rakip kontrolü geldiği anda kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E, Q, saldırı, W, saldırı, E ve saldırılar.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kendini güçlendir",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Kendine E, R, W ve Q.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra kurtarma",
+    "tuslar": [
+     "F",
+     "R",
+     "Q",
+     "E",
+     "W",
+     "E"
+    ],
+    "aciklama": "Sıçra ile müttefiklere R, ardından Q, E, W ve E.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra Q kurtarma",
+    "tuslar": [
+     "F",
+     "Q",
+     "R",
+     "E",
+     "E",
+     "W"
+    ],
+    "aciklama": "Sıçra ile Q, R, iki E ve W ile takımı kurtar.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q gecikmesi",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q'nun gecikmesi sırasında başka yetenek kullanamazsın; zamanlamayı buna göre ayarla.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Giriş kesme",
+    "aciklama": "Q; Rengar R'si, Kha'Zix zıplaması, Zac E'si ya da Amumu Q'su gibi tahmin edilebilir girişleri tamamen engelleyebilir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q minyon",
+    "aciklama": "Q bir minyona çarparsa daha uzağa iter ve daha büyük patlar; Q'yu minyonların içinden atmak rakibin kaçmasını zorlaştırır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W menzili kalır",
+    "aciklama": "W'nin menzil artışı, müttefik alandan çıksa bile süresi boyunca devam eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R kontrol altında",
+    "aciklama": "Kullanımı engelleyen kontroller altındayken R kullanılamaz; kontrolden önce kullan.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Pyke",
+     "plan": "Q'suna dikkat et; E'sini Q ile kesebilirsin ama hızlı olmalısın."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "E'sini Q ile, R'sini R ile karşıla."
+    },
+    {
+     "sampiyon": "Çok kişilik dalışlar",
+     "plan": "Q yalnızca bir rakibi durdurur; konumuna dikkat et."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kontrol ağırlıklı takımlar",
+     "plan": "R ile kontrolleri temizle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Taşıyıcının yanında kal.",
+   "R ile kontrolleri temizle.",
+   "Q ile dalışçıları geri it.",
+   "W ile taşıyıcının menzilini artır."
+  ],
+  "makro": [
+   "Taşıyıcının yanında kal.",
+   "Görüş kontrolü sağla.",
+   "Kontrol ağırlıklı takımlara karşı seç."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q",
+    "hedef": "Antrenman Modu'nda Q'yu minyonların içinden atmayı alıştır."
+   },
+   {
+    "adim": "2. W",
+    "hedef": "W'yi taşıyıcıya bağlamayı alıştır."
+   },
+   {
+    "adim": "3. R zamanlaması",
+    "hedef": "R'yi kontrol geldiği anda kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Sıçra - R",
+    "hedef": "Sıçra - R kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q'yu giriş kesmeye saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu dürtmeye harcayıp girişe açık kalmak.",
+   "E'nin iki yükünü birden boşa harcamak.",
+   "R'yi kontrolden önce ya da çok geç kullanmak.",
+   "Taşıyıcıdan uzak kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Milio",
+    "url": "https://wiki.leagueoflegends.com/en-us/Milio"
+   },
+   {
+    "ad": "Milio Support In-Depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-milio-support-in-depth-guide-653599"
+   },
+   {
+    "ad": "Mobalytics: Milio kombolar",
+    "url": "https://mobalytics.gg/lol/champions/milio/combos"
+   },
+   {
+    "ad": "Designing Milio: Friends and Flames (Riot)",
+    "url": "https://www.leagueoflegends.com/en-us/news/dev/designing-milio-friends-and-flames/"
+   },
+   {
+    "ad": "Milio Compendium (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/milio-compendium-wip-638705"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
