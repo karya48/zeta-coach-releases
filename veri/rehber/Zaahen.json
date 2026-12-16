@@ -86,5 +86,279 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "The Darkin Glaive"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Zaahen, uzun savaşlarda güçlenen ve ölümden dönebilen bir Darkin dövüşçüsüdür; esas olarak üst koridorda, ayrıca orta koridor ve ormanda oynanır. Pasifi Savaşın Yetiştirilmesi: rakip şampiyonlara yaptığın saldırılar ve yeteneklerin sana Kararlılık yükü verir, her yük saldırı gücünü artırır. Yükler dolunca bonus ikiye katlanır ve ölümcül hasar aldığında belirli aralıklarla diriltme durumuna girip savaşa geri dönersin. Q (Darkin Kılıcı) sonraki saldırın iki kez keser, ek hasar verir ve seni iyileştirir; kısa süre içinde tekrar kullanırsan sonraki saldırın daha fazla hasar verip hedefi havaya kaldırır. Saldırı zamanlayıcısını sıfırladığı için önce saldırı sonra Q kullan. W (Korkunç Dönüş) bir yöne saplama yaparsın; vurduğun rakiplere hasar verip onları kendine çekersin. E (Altın Hücum) bir noktaya atılır ve etrafını biçersin. R (Acı Kurtuluş) havalanıp yere çakılırsın; vurduğun rakiplere hasar verir, iyileşir ve vurduğun her şampiyon için Kararlılık kazanırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce saldırı - Q - saldırı ritmini ve Q'nun ikinci kullanımıyla havaya kaldırmayı öğren, sonra W ile rakibi çekip E ile yapışmayı öğren. Kararlılık dolmadan tam savaşa girmemeyi alış.",
+   "tavan": "Usta bir Zaahen W, E ve R'yi birden fazla şampiyona vurarak Kararlılık'ı çok hızlı doldurur, diriltme hazırken agresif savaşlara girer, W ile rakip taşıyıcıyı takımına doğru çeker ve diriltmenin olumsuz etkileri temizleyip yükleri koruduğunu bilerek ikinci yaşamında savaşı çevirir.",
+   "guclu": [
+    "Diriltme ile ikinci şans",
+    "Uzun savaşlarda güçlenir",
+    "Q ile iyileşme",
+    "Çoklu hedefe vurarak hızlı yük"
+   ],
+   "zayif": [
+    "Hedefe yapışmak için güçlü araçları az",
+    "Kitelenmeye açık",
+    "Kısa takaslarda zayıf",
+    "Yükleri düşerse güçsüzleşir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile takas ve iyileşme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile Kararlılık ve diriltme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Çatışmalarda diriltme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında çoklu yük."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile başla ve saldırı - Q - saldırı takası.",
+     "Uzun takaslarla Kararlılık biriktir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W ile çek, E ile yapış, Q ile havaya kaldır.",
+     "Rakip yüklerin düşmesini beklerse geri çekil."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile tam saldırı.",
+     "Diriltme hazırken agresif ol."
+    ]
+   }
+  ],
+  "dalga": [
+   "Uzun savaşları tercih et.",
+   "Kararlılık dolmadan tam saldırıya girme.",
+   "Kiting yapan rakiplere karşı dikkatli ol.",
+   "Takım savaşlarında birden çok hedefe vur."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı - Q",
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; önce saldır."
+   },
+   {
+    "ad": "Q ikinci kullanım",
+    "aciklama": "Q'yu kısa süre içinde tekrar kullanırsan sonraki saldırın havaya kaldırır."
+   },
+   {
+    "ad": "Çoklu yük",
+    "aciklama": "W, E ve R birden çok şampiyona vurursa yükler çok daha hızlı dolar."
+   },
+   {
+    "ad": "Diriltme",
+    "aciklama": "Diriltme olumsuz etkileri temizler ve dolu yükleri korur."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Havaya kaldırma",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, Q, saldırı ve tekrar Q ile havaya kaldır.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Çekme",
+    "tuslar": [
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W ile çek, E ile yapış, saldırı, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile gir, W ile çek, R ile birden çok hedefe vur ve Q ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar.",
+    "kaynak": 4
+   },
+   {
+    "ad": "E - W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E ile atıl ve hemen W ile çek.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Diriltme agresifliği",
+    "aciklama": "Diriltme olumsuz etkileri temizler ve dolu yükleri korur; diriltme hazırken agresif takım savaşı başlat.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "W hedefi",
+    "aciklama": "W ile tankı ya da savaş başlatıcısını değil, rakip taşıyıcıyı takımına çek.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Takım savaşında saldırı",
+    "aciklama": "Takım savaşlarında diriltmeyi almak için olabildiğince saldırmaya devam et.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Çoklu vuruş",
+    "aciklama": "W, E ya da R'yi birden fazla şampiyona vurmak Kararlılık'ı çok hızlı doldurur.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kiting yapan menzilliler",
+     "plan": "W ile çek ve E ile yapış."
+    },
+    {
+     "sampiyon": "Ağır Yaralar",
+     "plan": "Q iyileşmesine güvenme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Uzun savaşa giren yakın dövüşçüler",
+     "plan": "Kararlılık ile uzun savaşı kazan."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile birden çok hedefe vur.",
+   "W ile taşıyıcıyı çek.",
+   "Diriltme hazırken agresif ol.",
+   "Sürekli saldırarak yükleri koru."
+  ],
+  "makro": [
+   "Uzun savaşları tercih et.",
+   "Çatışmalarda diriltmeyi kullan.",
+   "Yan koridorda baskı kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. AA - Q",
+    "hedef": "Antrenman Modu'nda saldırı - Q'yu alıştır."
+   },
+   {
+    "adim": "2. Q ikinci",
+    "hedef": "Q ikinci kullanımla havaya kaldırmayı alıştır."
+   },
+   {
+    "adim": "3. W - E",
+    "hedef": "W ile çekip E ile yapışmayı alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "R ile birden çok hedefe vurmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Kararlılık yönetimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Kararlılık dolmadan tam savaşa girmek.",
+   "Kiting yapan rakipleri uzun süre kovalamak.",
+   "W ile tankı çekmek.",
+   "Diriltme yokken aşırı agresif olmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LoL Wiki: Zaahen",
+    "url": "https://wiki.leagueoflegends.com/Zaahen"
+   },
+   {
+    "ad": "U.GG: Zaahen hakkında",
+    "url": "https://u.gg/lol/news/everything-you-need-to-know-about-zaahen"
+   },
+   {
+    "ad": "Dot Esports: Zaahen yetenekleri",
+    "url": "https://dotesports.com/zaahen-abilities-lol"
+   },
+   {
+    "ad": "Mobalytics: How to Play Zaahen",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-zaahen"
+   },
+   {
+    "ad": "OP.GG: Zaahen üst",
+    "url": "https://op.gg/lol/champions/zaahen/runes/top"
+   },
+   {
+    "ad": "GosuGamers: Zaahen",
+    "url": "https://www.gosugamers.net/lol/news/77564-zaahen-a-sustained-combat-top-laner-who-can-revive-comes-to-league-of-legends-patch-25-23"
+   },
+   {
+    "ad": "PCGamesN: Zaahen",
+    "url": "https://www.pcgamesn.com/league-of-legends/zaahen-reveal"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
