@@ -81,5 +81,301 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. E ayrıca bir mermi yükler. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Quickdraw"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Graves, iki fişekli pompalı tüfeğiyle yakın mesafeden büyük hasar veren, saldırılarıyla E'sini sürekli yenileyen bir nişancı ormancıdır. Pasifi tüfeğine iki fişek verir; her saldırı bir koni içinde birden fazla saçma atar, saçmalar birimlerin içinden geçmez ve şampiyon olmayan birimleri geri iter. İki saldırıdan sonra uzun bir yeniden doldurma gerekir. Q bir mermi atar; mermi süre sonunda ya da duvara çarptığında hemen geri patlayarak ikinci hasar verir. W duman bulutuyla yavaşlatır ve içindekilerin dışarıyı görmesini engeller. E atılıp bir fişek doldurur ve zırh yükü verir; saldırıdaki her saçma isabeti E'yi hızlandırır. R büyük bir mermi atıp seni geri iter.",
+   "zorluk": "Orta-zor",
+   "ogrenme": "Saldırı - E - saldırı ritmini (E bir fişek doldurur ve saldırıyı sıfırlar) ve Q'yu duvara doğru atıp hızlı patlatmayı öğrenmek ilk adımlardır.",
+   "tavan": "Usta bir Graves her saldırı arasında yetenek kullanarak animasyonları iptal eder, iki fişek doluyken E kullanmaz (bir saldırıyı boşa harcar), Q'yu dar alanlarda duvara atıp çift hasarı garantiler, R'nin geri itmesiyle E'yi birleştirip duvarları aşar ve kampları itip yürüyerek kayıpsız temizler.",
+   "guclu": [
+    "Hızlı ve sağlıklı orman temizliği",
+    "Yakın mesafede yüksek patlama hasarı",
+    "E ile hareketlilik ve zırh",
+    "Dar orman alanlarında Q ile güçlü çatışma"
+   ],
+   "zayif": [
+    "Kısa menzilli nişancı; menzilli rakiplere karşı zorlanır",
+    "Yeniden doldurma sırasında savunmasız",
+    "Q ve R isabetine bağımlı",
+    "Zırh dizen rakiplere karşı hasarı düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Hızlı temizlik ve güçlü erken çatışma; rakip ormancıyı istila edebilirsin."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile bitirme ve kaçış."
+   },
+   {
+    "evre": "İlk eşyalar",
+    "durum": "çok güçlü",
+    "not": "Kırılgan hedefleri iki saldırı ile öldürebilirsin."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta-güçlü",
+    "not": "Menzilin kısa olduğu için takım savaşında konumlanmaya dikkat."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Kamp temizliği",
+    "yap": [
+     "Kampları saldırılarınla geri iterek yürürken saldır; canın yüksek kalır.",
+     "Q'yu kampın arkasındaki duvara at; hızlı patlar.",
+     "Zırh yüklerini (E) kamplarda tazelemeye devam et."
+    ]
+   },
+   {
+    "evre": "Baskın",
+    "yap": [
+     "W ile yavaşlat, E ile yaklaş, saldır ve saldırı arasında Q, tekrar saldır, R ile bitir.",
+     "Rakip kaçarken W ile yavaşlat ve hemen E ile animasyonu iptal et."
+    ]
+   },
+   {
+    "evre": "Çatışma",
+    "yap": [
+     "Dar orman koridorlarında Q'yu duvara atarak çift hasar ver.",
+     "Fişeksizken asla girme; önce E ile bir fişek doldur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Hızlı temizliğinle rakip ormancıyı istila et ve kamplarını çal.",
+   "Kampları geri iterek yürürken temizle; böylece daha az hasar alırsın.",
+   "Kontrol gözü ve Oracle Lens ile rakip görüşünü temizle.",
+   "Hedeflerden önce görüş kur ve çatışmaya hazır ol."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı - E - saldırı",
+    "aciklama": "E bir fişek doldurur ve saldırıyı sıfırlar. İki fişek doluyken E kullanma; bir saldırıyı boşa harcarsın. Birinci saldırıdan sonra E ile hemen ikinci ve üçüncü saldırıyı yap."
+   },
+   {
+    "ad": "E yenileme",
+    "aciklama": "Saldırıdaki her saçma isabeti E'nin bekleme süresini 0,5 saniye azaltır; yakın mesafeden tek saldırıyla 1,5 saniye kazanabilirsin."
+   },
+   {
+    "ad": "Q duvar",
+    "aciklama": "Q duvara çarparsa 0,2-0,25 saniyede patlar; duvara yakın rakiplere Q'yu duvara doğru at."
+   },
+   {
+    "ad": "E zırh",
+    "aciklama": "E zırh yükü verir; rakip şampiyona doğru atılırsan iki yük alırsın. Saldırılar yükleri tazeler."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Saldır, Q ve E ile animasyonu iptal edip fişek doldur, tekrar saldır.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Baskın",
+    "tuslar": [
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "W ile yavaşlat, E ile yaklaş, saldır, saldırı arasında Q, saldır ve R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı patlama",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "W ve Q ile başla, saldırı - E - saldırı, R ve son saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzaktan bitirme",
+    "tuslar": [
+     "Q",
+     "E",
+     "F",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q at, hemen E ve Sıçra ile menzile gir, saldırı ve R ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kaçış",
+    "tuslar": [
+     "W",
+     "Q",
+     "E",
+     "R",
+     "F"
+    ],
+    "aciklama": "W ve Q at, uzağa E kullan; E bitmek üzereyken R ile geri itil ve R animasyonu sırasında Sıçra ile mesafeyi aç.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı iptali",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E saldırı animasyonunu iptal eder; saldırıdan hemen sonra E kullan.",
+    "kaynak": 3
+   },
+   {
+    "ad": "W iptali",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "W'nin animasyonu Q, E ya da Sıçra ile iptal edilebilir; W'den hemen sonra E kullan.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Duvara E",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "E'yi duvara doğru kullanırsan atılım animasyonu kısalır; kamplarda daha hızlı saldırırsın.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Fişeksiz girme",
+    "aciklama": "Fişeksizken savaşa girme; hareket ederken yeniden doldur, sonra E - saldırı ile gir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile duvar aşma",
+    "aciklama": "R'nin geri itmesi ve E birlikte duvarları aşmak için kullanılabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Duman ve yakın görüş",
+    "aciklama": "W, hedeflenemeyen birimleri de yakın görüş etkisine sokar; büyü kalkanı hasarı ve yavaşlatmayı engeller ama bulutu engellemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ekstra zırh yükü",
+    "aciklama": "E sırasında önünde 1300 menzil içinde görünür bir rakip şampiyon varsa ek zırh yükü alırsın; klonlar da sayılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Diana'ya dikkat",
+    "aciklama": "Diana gibi arkana geçebilen rakipler saçmalarının etkisini azaltır; konumlanmana dikkat et.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Diana",
+     "plan": "Arkana geçip patlama hasarı verir; dikkatli oyna ve E'yi kaçış için sakla."
+    },
+    {
+     "sampiyon": "Zırh dizen ormancılar",
+     "plan": "Rammus gibi rakiplere karşı hasarın düşer; ortak savaşlara odaklan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Erken zayıf ormancılar",
+     "plan": "Hızlı temizliğinle istila et ve kamplarını çal."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Menzilin kısa olduğu için ön hattın hemen arkasında kal.",
+   "E ile zırh yüklerini koru ve saldırılarla E'yi yenile.",
+   "W ile rakibin görüşünü kes ve hedefli yeteneklerini boz.",
+   "R'yi birden fazla rakibe isabet ettir ya da kaçış için kullan."
+  ],
+  "makro": [
+   "Rakip ormanını istila edip kamplarını çal.",
+   "Görüşü kontrol edip çatışmalara hazırlan.",
+   "Hedeflerden önce görüş kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - E - saldırı",
+    "hedef": "Antrenman Modu'nda saldırı - E - saldırı ritmini alıştır."
+   },
+   {
+    "adim": "2. Q duvar",
+    "hedef": "Q'yu duvara atıp hızlı patlamayı alıştır."
+   },
+   {
+    "adim": "3. Kamp temizliği",
+    "hedef": "Kampları geri iterek temizlemeyi alıştır."
+   },
+   {
+    "adim": "4. R - E",
+    "hedef": "R ve E ile duvar aşmayı dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta iki fişek doluyken E kullanmamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "İki fişek doluyken E kullanıp saldırı kaybetmek.",
+   "Fişeksizken savaşa girmek.",
+   "Q'yu açık alanda atıp geç patlatmak.",
+   "Takım savaşında ön hatta girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Graves",
+    "url": "https://wiki.leagueoflegends.com/en-us/Graves"
+   },
+   {
+    "ad": "Graves Jungle 12.3 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/graves-jungle-12-3-609316"
+   },
+   {
+    "ad": "Graves Build Guide S13.18 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s13-18-graves-build-guide-628926"
+   },
+   {
+    "ad": "Top 10 Tips to Get Better at Graves (Blog of Legends)",
+    "url": "https://blogoflegends.com/2020/05/04/league-of-legends-guide-top-10-tips-graves"
+   },
+   {
+    "ad": "Mobalytics: Graves kombolar",
+    "url": "https://mobalytics.gg/lol/champions/graves/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
