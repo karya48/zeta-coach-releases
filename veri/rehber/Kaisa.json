@@ -79,5 +79,263 @@
    "aciklama": "Temel saldırın isabet eder etmez R'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Killer Instinct"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kai'Sa, aldığı eşyalara göre yeteneklerini evrimleştiren ve yalnız hedefleri avlayan karma hasarlı bir nişancı-suikastçıdır. Pasifi saldırılarına ve W'ye Plazma yükleri ekler; beşinci yükte eksik cana göre büyük bir patlama olur. Müttefiklerinin hareketsiz bırakma etkileri de yük ekler. Q çevredeki hedeflere füze yağdırır; tek bir hedef yalnızsa tüm füzeler ona gider. W uzun menzilli bir ışın atar, hedefi görünür kılar ve Plazma ekler. E şarj olurken hız, sonra saldırı hızı verir. R Plazma yüklü bir rakibin yanına atılıp kalkan verir. Q 100 ek saldırı gücüyle, W 100 yetenek gücüyle, E 100 ek saldırı hızıyla evrimleşir.",
+   "zorluk": "Orta-zor",
+   "ogrenme": "Yalnız hedeflere Q atmak, saldırı - Q - saldırı ile Plazma'yı hızla patlatmak ve R'yi saldırı için değil güvenli bir anda kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Kai'Sa evrim eşiklerini planlayarak eşya alır, E evrildikten sonra görünmezken W kullanıp R ile girerek suikastçı gibi oynar, Q'yu E şarjı sırasında kullanarak saldıramadığı süreyi füzelerle doldurur, R'yi duvarların üzerinden geçmek için de kullanır ve takım arkadaşlarının kontrolüyle Plazma yüklerini birleştirir.",
+   "guclu": [
+    "Q evrimiyle yalnız hedeflere çok yüksek patlama",
+    "R ile esnek giriş ve kalkan",
+    "Evrimlerle yetenek ve oyun tarzı esnekliği",
+    "E evrimiyle görünmezlik"
+   ],
+   "zayif": [
+    "İlk evrimden önce koridoru zayıf",
+    "R dışında gerçek kaçışı yok; E şarjı zaman ister",
+    "Eşya ve evrimlere bağımlı",
+    "Kalabalık takım savaşlarında Q dağılır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf-orta",
+    "not": "İlk evrimden önce koridor zayıf; güvenli çiftçilik yap ve kısa takaslarla yetin."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile desteğinin kontrolünü takip edip öldürme."
+   },
+   {
+    "evre": "İlk evrim (genellikle Q)",
+    "durum": "güçlü",
+    "not": "Yalnız hedeflere Q ile büyük hasar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Kırılgan şampiyonları iki saldırı ve Q ile öldürebilirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Güvenli çiftçilik yap; Kai'Sa'nın erken koridoru zayıftır.",
+     "Kısa takas: saldırı - Q - saldırı ile Plazma'yı hızla patlat."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Desteğin rakibi kontrol altına alırsa Plazma yükleri artar; takip et.",
+     "W ile dürt ve görüş kazan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: W ile Plazma ekle, R ile gir, saldırı - Q - saldırı.",
+     "R'yi asıl giriş aracı olarak değil, takip ve kaçış için kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q evrimi dalga temizliğini de güçlendirir.",
+   "Yan koridorlarda ve hedeflerde yalnız kalan rakipleri avla.",
+   "Kalabalık takım savaşları yerine küçük çatışmaları tercih et.",
+   "W evrimiyle dürtme ve görüş kontrolü yap."
+  ],
+  "takas": [
+   {
+    "ad": "Yalnız Q",
+    "aciklama": "Q'nun tüm füzeleri yalnız bir hedefe giderse en yüksek patlamayı verir; minyonlardan uzak rakiplere at."
+   },
+   {
+    "ad": "Plazma patlaması",
+    "aciklama": "Beşinci Plazma yükü eksik cana göre büyük bir patlama yapar; W 2 (evrimde 3) yük ekler."
+   },
+   {
+    "ad": "W görüş",
+    "aciklama": "W isabet ettiği şampiyonu 4 saniye görünür kılar; görünmezlik kullanan rakiplere karşı değerlidir."
+   },
+   {
+    "ad": "E şarjı",
+    "aciklama": "E şarj olurken saldıramazsın ama hızlanırsın; Q füzeleri E şarjı sırasında da atılmaya devam eder."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldır, Q ve saldır; Plazma yüklerini hızla doldur.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "W",
+     "R",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W ile uzaktan Plazma ekle, R ile atıl, saldırı - Q - saldırı.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Görünmez suikast",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E evrimiyle görünmezken W at, R ile gir, saldırı ve Q.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - E",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R'yi bas ve hemen E kullan; evrimli E ile uzun mesafeli görünmez bir atılım elde edersin.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q'yu at ve hemen E ile şarja başla: E sırasında saldıramadığın sürede füzeler hasar vermeye devam eder.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Evrim eşikleri",
+    "aciklama": "Q 100 ek saldırı gücü, W 100 yetenek gücü, E 100 ek saldırı hızı ile evrilir; eşya sırasını hangi evrimi istediğine göre planla.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Ölürken evrim",
+    "aciklama": "Evrim süresi sırasında ölsen bile evrimi alırsın; ayrıca henüz öğrenmediğin bir yeteneği de evrimleştirebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile duvar",
+    "aciklama": "R hemen her duvarın üzerinden geçebilir; konum değiştirmek ve ulaşılmaz olmak için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W - Sıçra",
+    "aciklama": "W'yi tam zamanında Sıçra ile birleştirirsen mermi animasyonu rakiplerin arasından geçip başka bir hedefe isabet eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Nilah'a karşı",
+    "aciklama": "Nilah'a R ile girme; R'yi onun R'sinden kaçmak için sakla.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Draven",
+     "plan": "Erken saldırganlığına dayanamazsın; güvenli çiftçilik yap."
+    },
+    {
+     "sampiyon": "Nilah",
+     "plan": "Yakın dövüşte güçlüdür; R'yi kaçış için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Vayne",
+     "plan": "Q ve W ile onu açığa çıkarırsın ve dürtmesine dürtmeyle karşılık verirsin."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hattın arkasından dürt, yalnız kalan taşıyıcıya R ile gir.",
+   "R'yi takımının kontrolünden sonra kullan.",
+   "Kalabalık savaşlarda Q dağılır; mümkünse yalnız hedefleri seç.",
+   "R'yi gerektiğinde kaçış için sakla."
+  ],
+  "makro": [
+   "Evrimlere göre eşya planla.",
+   "Yan koridor ve hedeflerde yalnız rakipleri avla.",
+   "Küçük çatışmaları büyük takım savaşlarına tercih et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - Q - saldırı",
+    "hedef": "Antrenman Modu'nda Plazma'yı hızla patlatmayı alıştır."
+   },
+   {
+    "adim": "2. Yalnız Q",
+    "hedef": "Minyonlardan uzak kuklaya tüm füzeleri gönder."
+   },
+   {
+    "adim": "3. W - R",
+    "hedef": "W ile Plazma ekleyip R ile gir."
+   },
+   {
+    "adim": "4. R duvar",
+    "hedef": "R ile duvarların üzerinden geçmeyi dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'yi asıl giriş olarak kullanmamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "İlk evrimden önce agresif takaslara girmek.",
+   "R'yi ana giriş aracı olarak kullanıp ölmek.",
+   "Q'yu minyon kümesi içindeki rakibe atmak.",
+   "E zamanlamasını yanlış yapıp şarj sırasında yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kai'Sa",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kai%27Sa"
+   },
+   {
+    "ad": "The Ultimate Kai'Sa Guide (MOBAFire)",
+    "url": "https://www.Mobafire.com/league-of-legends/build/the-ultimate-kaisa-guide-599696"
+   },
+   {
+    "ad": "Challenger: How to play Kai'Sa like a Pro (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/challenger-or-patch-148-or-how-to-play-kaisa-like-a-pro-season-14-guide-da631b53"
+   },
+   {
+    "ad": "Best Kai'Sa Build and Guide 2026 (Dodge.gg)",
+    "url": "https://www.dodge.gg/lol/news/kaisa-build-2026"
+   },
+   {
+    "ad": "Kai'Sa Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kaisa-guide-647628"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
