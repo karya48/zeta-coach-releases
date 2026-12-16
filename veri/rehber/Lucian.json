@@ -83,5 +83,299 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Relentless Pursuit"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lucian, kısa menzilli ama çok hareketli, yetenekler arasında çift atışlarla patlama hasarı veren bir nişancıdır. Pasifi Işık Atıcı: her yetenek kullanımından sonraki saldırın iki kez ateş eder; ikinci atış daha az hasar verir. Bir müttefik seni iyileştirir ya da kalkan verirse veya yakındaki bir rakip şampiyon hareketsiz kalırsa (Uyanıklık), sonraki iki saldırın ek büyü hasarı verir. Q bir hedefin içinden geçen bir ışın atar; bir minyona atıp arkasındaki rakibe vurabilirsin. W yıldız şeklinde patlayan bir mermi atar ve rakipleri işaretler; işaretli rakiplere hasar verdiğinde hız kazanırsın. E kısa bir atılımdır; çift atışlar E'nin bekleme süresini azaltır (şampiyonlarda iki kat). R tek yöne uzun süre hızlı atış yapar; bu sırada hareket edebilir ve E kullanabilirsin.",
+   "zorluk": "Orta",
+   "ogrenme": "Her yetenekten sonra çift atışı vurmak, Q'yu minyonların üzerinden rakibe atmak ve E'yi hem saldırı hem kaçış için doğru kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Lucian her yeteneği çift atışın ilk mermisinden hemen sonra kullanarak ikinci atış animasyonunu iptal eder, E'yi kısa kullanıp aynı yere atılarak daha hızlı çift atış yapar, E'yi çift atışlarla sürekli yeniler ve R sırasında E ile konumunu ayarlar.",
+   "guclu": [
+    "Yüksek patlama hasarı ve erken oyun gücü",
+    "E ile çok hareketli",
+    "Çift atışlarla E'yi sürekli yenileme",
+    "Koruyucu destekçilerle güçlü sinerji"
+   ],
+   "zayif": [
+    "Kısa menzil",
+    "Geç oyunda diğer nişancılara göre zayıflar",
+    "Mana sorunu",
+    "Tanklara karşı etkisi düşük"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Saldırı - Q - saldırı ile güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile ek hasar ve kovalama."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Hareketlilik ve patlama hasarıyla çatışmaları kazan."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Kısa menzil nedeniyle dikkatli konumlan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Çoğu oyunda Q ile başla; seviye 1 kombosu saldırı - Q - saldırı.",
+     "Seviye 1 çatışma bekleniyorsa W ile başlamak işe yarar."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "Seviye 2 kombosu: E - saldırı - Q ya da yürü-saldır, kısa E, saldırı - Q.",
+     "Q'yu minyonların üzerinden rakibe at."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - saldırı, W - Q, saldırı, R ve saldırı ile tam saldırı.",
+     "Mana durumunu izle; Q'nun maliyeti artar."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile birden fazla minyonu öldür ve dalgayı it.",
+   "Ormancı baskınlarından E ile kaç.",
+   "Kuleleri hızla yık.",
+   "Koruyucu destekçilerle güçlü takaslar yap."
+  ],
+  "takas": [
+   {
+    "ad": "Çift atış iptali",
+    "aciklama": "Her yeteneği çift atışın ilk mermisinden hemen sonra kullanarak ikinci atış animasyonunu iptal et."
+   },
+   {
+    "ad": "E yenileme",
+    "aciklama": "Çift atışlar E'nin bekleme süresini azaltır; şampiyonlara karşı iki katı."
+   },
+   {
+    "ad": "Q minyon",
+    "aciklama": "Q'yu minyona atıp arkasındaki rakibe vurabilirsin."
+   },
+   {
+    "ad": "Uyanıklık",
+    "aciklama": "Müttefik iyileştirme ya da kalkan ya da yakında hareketsiz bir rakip, sonraki iki saldırına ek hasar verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Seviye 1",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, Q ve çift atış.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 2",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile yaklaş, saldırı, Q ve çift atış.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile gir, her yetenekten sonra çift atış.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Seviye 6 all-in",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "E - saldırı, W - Q, saldırı, R ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra sürprizi",
+    "tuslar": [
+     "W",
+     "F",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W ve hemen Sıçra ile saldır; ilk atıştan sonra E, saldırı, Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Çift atış iptali",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "Çift atışın ilk mermisinden hemen sonra yeteneği kullanarak ikinci atış animasyonunu iptal et.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kısa E",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "E'yi kısa kullanarak aynı yere atıl ve daha hızlı çift atış yap.",
+    "kaynak": 3
+   },
+   {
+    "ad": "R sırasında E",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R'nin yönü değiştirilemez ama R sırasında E ile konumunu ayarlayabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q erken bitiş",
+    "aciklama": "İlk hedef ölürse Q'nun kullanım süresi erken biter ve hemen saldırabilir ya da W/R kullanabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E duvarlar",
+    "aciklama": "E duvarların içinden geçebilir ama hedef nokta duvarın içindeyse uzatılmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W işaret",
+    "aciklama": "Büyü kalkanı W'nin işaretini engellemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E kullanımı",
+    "aciklama": "Ormancıyı E ile kaçmak yerine normal hareketle yemle ve E'yi kaçış için sakla.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli nişancılar",
+     "plan": "Kısa menzilin dezavantaj; destekçinle girme fırsatı ara."
+    },
+    {
+     "sampiyon": "Tank ağırlıklı takımlar",
+     "plan": "Hasarın tanklara karşı düşük; arka hatta odaklan."
+    },
+    {
+     "sampiyon": "Sert kontrol",
+     "plan": "E'yi kontrol yeteneklerinden kaçmak için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Ağır girişçi takımlar",
+     "plan": "Hareketliliğinle girişlerden kaçarsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile konumlan ve kontrol yeteneklerinden kaç.",
+   "En yakın hedefe vur ve çift atışlarla E'yi yenile.",
+   "R ile kaçanları kovala.",
+   "Arka hatta güvenli kal."
+  ],
+  "makro": [
+   "Erken ve orta oyunda baskı yap.",
+   "Kuleleri hızla yık.",
+   "Koruyucu destekçilerle oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Çift atış iptali",
+    "hedef": "Antrenman Modu'nda her yetenekten sonra çift atışı vurmayı alıştır."
+   },
+   {
+    "adim": "2. Q minyon",
+    "hedef": "Q'yu minyonun üzerinden rakibe atmayı alıştır."
+   },
+   {
+    "adim": "3. Kısa E",
+    "hedef": "Kısa E ile hızlı çift atış yapmayı alıştır."
+   },
+   {
+    "adim": "4. R - E",
+    "hedef": "R sırasında E ile konumlanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta çift atışları kaçırmamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Çift atışı kaçırıp yetenekleri art arda kullanmak.",
+   "E'yi erken kullanıp kaçış yolu bırakmamak.",
+   "Manayı erken tüketmek.",
+   "Tanklara hasar vermeye çalışmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lucian",
+    "url": "https://wiki.leagueoflegends.com/Lucian"
+   },
+   {
+    "ad": "Mobalytics: Lucian kombolar",
+    "url": "https://mobalytics.gg/lol/champions/lucian/combos"
+   },
+   {
+    "ad": "Challenger Comprehensive Lucian Guide by llTrigger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-12-challenger-comprehensive-lucian-guide-by-lltrigger-620216"
+   },
+   {
+    "ad": "How to make Lucian your own pocket pick (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/9-14-how-to-make-lucian-your-own-pocket-pick-554848"
+   },
+   {
+    "ad": "Lucian Guide (MobaChampion)",
+    "url": "https://www.mobachampion.com/blog/lucian-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
