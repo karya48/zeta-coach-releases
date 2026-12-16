@@ -82,5 +82,269 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Top formundaki W (Hyper Charge). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Hyper Charge"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jayce, çekiç (yakın) ve top (menzilli) formları arasında geçiş yapan, uzaktan güçlü dürtmesi ve yakın dövüşte patlama hasarı olan bir koridor şampiyonudur. Pasifi her form değişiminde kısa süre hareket hızı ve birimlerin içinden geçme verir. Top formunda Q bir enerji topu atar; E ile oluşturduğun hızlandırma kapısından geçerse hızı, menzili, alanı ve hasarı artar (E - Q). W kısa süre saldırı hızını maksimuma çıkarır. Çekiç formunda Q hedefe atlayıp yavaşlatır, W çevreye hasar verir ve saldırılar mana verir, E hedefin maksimum canına göre hasar verip geri iter. R formlar arasında geçiş yapar.",
+   "zorluk": "Zor",
+   "ogrenme": "Top formunda E - Q ile dürtmek, çekiç formunda Q - saldırı - E ile kısa takas yapmak ve form değiştirdikten sonraki ilk saldırının bonuslarını kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Jayce E - Q açılarını birden fazla rakibe isabet ettirecek şekilde ayarlar, çekiç formuna yalnızca net avantajı varken geçer, rakip girişine çekiç E ile itme cevabı verir, formlar arasında bekleme sürelerini birbirine göre yönetir ve dalışa karşı çekiç formunun ek direncini kullanır.",
+   "guclu": [
+    "E - Q ile çok güçlü uzun menzilli dürtme",
+    "İki form sayesinde esneklik",
+    "Çekiç E ile itme ve maksimum cana göre hasar",
+    "Koridor baskısı ve kuşatma"
+   ],
+   "zayif": [
+    "Yetenek isabetine çok bağımlı",
+    "Kırılgan ve gerçek bir kaçışı yok",
+    "Çekiç formunda girdikten sonra çıkışı zor",
+    "Geç oyunda dürtme yetmezse etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Yakın dövüşçülere karşı top formuyla koridoru zorla."
+   },
+   {
+    "evre": "İlk eşya bileşeni",
+    "durum": "güçlü",
+    "not": "E - Q ile dürtüp ardından patlama takaslarına geçebilirsin."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Tam eşyayla kırılgan hedefleri tek E - Q ile öldürebilirsin."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Savaştan önce dürtmeyi kullan; çekiçle zorla girme."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Yakın dövüşçülere karşı top formunda dürt.",
+     "Rakip sana E ile gelirse çekiç formuna geç ve E ile it."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q ile dürt; minyonlara çarpmayacak açılar seç.",
+     "Kısa çekiç takası: Q ile atla, saldırı ve E ile it, sonra top formuna geç."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakibi E - Q ile dürt, canı düşünce çekiç ile bitir.",
+     "Dalga temizleyip dolaşma ya da hedeflere yardım."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı rakibe yakın tutarak top formuyla baskı kur.",
+   "Rakip dolaşabiliyorsa dalgayı kendi tarafına yakın tut ama görüş kur.",
+   "E - Q ile dalgayı temizleyip rakibi aynı anda vur.",
+   "Kuşatmada top formunun menzilinden yararlan."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q açısı",
+    "aciklama": "Q hızlandırma kapısından geçince hız, menzil, alan ve hasar artar; açıları birden fazla rakibe isabet edecek şekilde ayarla."
+   },
+   {
+    "ad": "Çekiç E itme",
+    "aciklama": "Çekiç E hedefin maksimum canına göre büyü hasarı verir ve geri iter; giren rakiplere karşı savunma için sakla. Çekiç E'den sonra kısa süre Q kullanılamaz."
+   },
+   {
+    "ad": "Form ilk saldırısı",
+    "aciklama": "Top formuna geçince ilk saldırı rakibin zırh ve büyü direncini azaltır; çekiç formuna geçince ilk saldırı ek hasar verir."
+   },
+   {
+    "ad": "Çekiç direnç",
+    "aciklama": "Çekiç formunda ek zırh ve büyü direnci kazanırsın; dalış yiyorsan çekiç formuna geç."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Top formunda kapıyı at ve Q'yu kapıdan geçir.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kısa çekiç takası",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Çekiç Q ile atla, saldır ve E ile it.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "Q",
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "E"
+    ],
+    "aciklama": "Top formunda E - Q ile dürt, R ile çekiç formuna geç, Q ile atla, saldırı, W ve E ile it.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Top bitirme",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Çekiç Q ile atla, W ve saldırı, R ile top formuna geç, saldırı ile direnç düşür, E ile kaçışa geç.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q sırasında W",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Çekiç Q atlayışı sırasında çekiç W kullanabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Form hızı",
+    "aciklama": "Her form değişiminde kısa süre hareket hızı ve birimlerin içinden geçme kazanırsın; kaçarken ve kovalarken form değiştir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fizz'e karşı",
+    "aciklama": "Fizz seviye 6'da sana girerse çekiç formuna geçerek ek direnç kazan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rakip giriş",
+    "aciklama": "Rakip E gibi bir atılımla üzerine gelirse çekiç formuna geç ve E ile it.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Çekiçle zorlama",
+    "aciklama": "Net bir avantajın yokken çekiçle girme; Jayce'in en sık hatası budur.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Galio",
+     "plan": "Dayanıklı ve büyü kalkanlıdır; E - Q ile yıpratmak zor."
+    },
+    {
+     "sampiyon": "Atılımlı dövüşçüler",
+     "plan": "Kaçışın yok; çekiç E'yi savunma için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Top formunun menziliyle koridoru zorla."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "Takasların çoğunu kazanırsın; seviye 6 baskınlarına dikkat et."
+    },
+    {
+     "sampiyon": "Anivia",
+     "plan": "Seviye 6'dan önce zayıftır; son vuruşlarda öne geç."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaştan önce E - Q ile rakipleri dürt.",
+   "Kapıyı takımın için hızlandırma olarak da kullan.",
+   "Çekiç formuna yalnızca düşük canlı rakibi bitirmek için geç.",
+   "Kaçışın olmadığı için konumlanmana dikkat et."
+  ],
+  "makro": [
+   "Koridor baskısını kule plakalarına çevir.",
+   "Dolaşarak yan koridorlara yardım et.",
+   "Hedeflerden önce rakipleri dürterek savaşı başlamadan kazan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E - Q'yu farklı açılardan isabet ettir."
+   },
+   {
+    "adim": "2. Çekiç takası",
+    "hedef": "Q - saldırı - E kombosunu alıştır."
+   },
+   {
+    "adim": "3. Form geçişleri",
+    "hedef": "Form değişiminden sonraki ilk saldırı bonuslarını kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Savunma E",
+    "hedef": "Giren kuklayı çekiç E ile itmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta çekiçle yalnızca net avantajda girmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Net avantaj yokken çekiçle girip kaçışsız kalmak.",
+   "Savaştan önce E - Q ile dürtmemek.",
+   "Çekiç formunda fazla kalmak.",
+   "E - Q'yu minyonlara çarpacak açıdan atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jayce",
+    "url": "https://wiki.leagueoflegends.com/en-us/Jayce?veaction=edit"
+   },
+   {
+    "ad": "Shok's Rank 1 Challenger Jayce Mid Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/14-9-shoks-rank-1-challenger-jayce-mid-guide-636422"
+   },
+   {
+    "ad": "Sanun's Diamond Jayce Guide (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/sanuns-diamond-jayce-guide-top-amp-mid-544239"
+   },
+   {
+    "ad": "Mobalytics: Jayce kombolar",
+    "url": "https://mobalytics.gg/lol/champions/jayce/combos"
+   },
+   {
+    "ad": "Mobalytics: Jayce rehberi",
+    "url": "https://mobalytics.gg/lol/champions/Jayce/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
