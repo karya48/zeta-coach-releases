@@ -83,5 +83,299 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Phase Dive"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ekko, zamanı geri saran, yüksek hareketlilikli bir büyü gücü suikastçısıdır. Q ileri gidip geri dönen bir cihaz fırlatır, W birkaç saniye sonra açılan bir alan oluşturur ve Ekko bu alana girerse içindekileri sersemletip kalkan kazanır. E kısa bir atılımdan sonra uzaktan hedefe ışınlanan güçlü bir saldırı verir, R ise Ekko'yu birkaç saniye önceki konumuna geri götürüp iyileştirir ve çevreye hasar verir. Pasifi aynı hedefe üç isabette ek hasar ve hız verir. Orta koridor ve ormanda oynanır, taşıyıcıları avlayıp R ile kaçmakta ustadır.",
+   "zorluk": "Zor",
+   "ogrenme": "E - Q - E saldırısı temel kombosunu, W'nin gecikmesini ve R'nin seni nereye geri götüreceğini (arkandaki gölge) takip etmek ilk adımlardır.",
+   "tavan": "Usta bir Ekko W'yi rakibin göremeyeceği yerden atıp tam açılırken E ya da R ile alana girerek sersemletir, E atılımını Sıçra ile iptal ederek mesafeyi uzatır, R animasyonunu Q dönüşü ve E saldırısıyla gizler ve W'yi Zhonya ile birleştirip büyük oyunlar çıkarır.",
+   "guclu": [
+    "Yüksek hareketlilik ve patlama hasarı",
+    "R ile neredeyse her savaştan kaçış ve iyileşme",
+    "W ile alan sersemletmesi",
+    "Pasif ile kısa takaslarda güçlü hasar"
+   ],
+   "zayif": [
+    "Ard arda kontrol yeteneklerine karşı çok savunmasız",
+    "Erken hasarı düşük, 2-3 eşyaya kadar orta düzeyde",
+    "Asıl kontrolü W'ye bağımlı; W kaçırılırsa etkisi düşer",
+    "E ile girdikten sonra kaçış yoksa kolay cezalandırılır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dalgayı ve rakibi birlikte vur; pasif ile kısa takas yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile hem hasar hem kaçış; daha cesur girişler yapabilirsin."
+   },
+   {
+    "evre": "2-3 eşya",
+    "durum": "çok güçlü",
+    "not": "Patlama hasarı taşıyıcıları tek komboyla öldürecek seviyeye ulaşır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Kanattan girip taşıyıcıları avla; kontrol yeteneklerine karşı dikkatli ol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile hem minyonları hem rakibi vurmaya çalış; geri dönüşte ikinci hasar gelir.",
+     "Pasif üç isabette tetiklenir; saldırı - Q ile kısa takaslar yap."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q - E saldırısı ile hızlı takas yap ve geri çekil.",
+     "W'yi rakibin duracağı yere at; alana girersen sersemletirsin."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: W, ardından E - Q - E saldırısı ile alana gir, saldırılarla bitir; tehlikedeysen R ile geri dön.",
+     "R'nin seni götüreceği konumu (gölgeni) her zaman takip et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı temizleyip dolaşma fırsatlarını kolla.",
+   "Ormanda kamp ortasında dur, üsse dön, eşya al ve R ile ormana geri dön: R kısa bekleme süreli bir ışınlanma gibi kullanılabilir.",
+   "Ormancı Ekko olarak çiftçilik, baskın ve W ile yakalama arasında denge kur.",
+   "Görüşün olmayan yerlere tek başına girme; kontrol yeteneklerine karşı savunmasızsın."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif üç isabet",
+    "aciklama": "Aynı hedefe üç isabette ek hasar ve hareket hızı alırsın; Q, E saldırısı ve saldırı ile pasifi hızla tetikle."
+   },
+   {
+    "ad": "W gecikmesi",
+    "aciklama": "W birkaç saniye sonra açılır ve rakipler göstergeyi 2 saniye sonra görür. Ekko alana girerse içindekiler sersemler ve sen kalkan alırsın; R ile alanın içinden geçmek de sersemletir."
+   },
+   {
+    "ad": "E saldırı sıfırlar",
+    "aciklama": "E temel saldırı zamanlayıcısını sıfırlar ve atılım sırasında tüm yeteneklerini kullanabilirsin."
+   },
+   {
+    "ad": "Duvardan E",
+    "aciklama": "E'nin atılımı duvarın ötesine hedeflenirse 550 birime kadar uzar; duvarlardan beklenmedik girişler ve kaçışlar yap."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E ile atıl, atılım sırasında Q kullan, ışınlanan saldırı ve bir saldırı daha ile pasifi tetikle.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "W ile tam saldırı",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "R"
+    ],
+    "aciklama": "W'yi rakibe at, alan açılırken E ile alana gir ve sersemlet, Q ve saldırılarla bitir; gerekirse R ile geri dön.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Saldır, Q ve E'yi hızla kullan, E'nin yuvarlanma animasyonunu Sıçra ile iptal et ve hemen saldır; uzak hedeflere ulaşırsın.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "R ile W sersemletmesi",
+    "tuslar": [
+     "W",
+     "R",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W'yi at, R'nin seni götüreceği yeri alanın içinden geçecek şekilde ayarla: R ile alandan geçmek de sersemletir. Sonra E saldırısı, Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Gizli R",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Q'yu at ve uzaklaş, Q geri dönerken E ile atıl ve animasyonun ortasında R kullan, hemen saldır; R animasyonu gizlenir.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E ile Q animasyonu",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E atılımı sırasında Q kullanırsan Q'nun animasyonu atılıma gömülür.",
+    "kaynak": 2
+   },
+   {
+    "ad": "E ile W animasyonu",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E sırasında W kullanmak W'nin animasyonunu iptal eder.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E yuvarlanmasını Sıçra ile kes",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E'nin yuvarlanmasının sonunu Sıçra ile iptal ederek mesafeyi uzatırsın.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W'yi görünmeden at",
+    "aciklama": "Rakip W göstergesini 2 saniye sonra görür; W'yi sis içinden ya da rakip başka yere bakarken at.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Kökte E menzili",
+    "aciklama": "Köklendiğinde ya da yere çakıldığında E'nin ek saldırı menzilini kaybedersin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile ışınlanma",
+    "aciklama": "Ormanda bir kampın yanında dur, üsse dön ve eşya aldıktan sonra R ile kampa geri dön; R'nin bekleme süresi kısa olduğundan erken ve orta oyunda kullanılabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zhonya ile oyun",
+    "aciklama": "Derin bir girişten sonra Zhonya kullanmak rakiplerin atılım ve kontrollerini boşa harcatır; ardından R ile geri dön.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kaçarken W",
+    "aciklama": "Kovalanırken E ile uzaklaş, atılım sırasında W at, Q ile karşılık ver ve W açılırken R ile geri dönüp sersemlet.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrol ağırlıklı büyücüler",
+     "plan": "Ard arda kontrol seni öldürür; rakibin kontrol yeteneği harcandıktan sonra gir."
+    },
+    {
+     "sampiyon": "Erken güçlü rakipler",
+     "plan": "2-3 eşyaya kadar güvenli oyna ve Q ile dalgayı temizle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "E - Q ile kısa takaslar ve W ile tam saldırı fırsatları yarat."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kanattan gir ve taşıyıcıları hedefle; ön hatta takılma.",
+   "W'yi birden fazla rakibin bulunacağı yere at ve alana girerek hepsini sersemlet.",
+   "R'yi kaçış ve ikinci giriş için sakla; R ile geri dönüp tekrar savaşa girebilirsin.",
+   "Rakibin kontrol yetenekleri harcanmadan girme."
+  ],
+  "makro": [
+   "Orta koridordan dolaşarak yan koridorlarda öldürme fırsatları yarat.",
+   "Ormancı Ekko olarak baskın, çiftçilik ve W yakalamaları arasında denge kur.",
+   "Görüş olmadan rakip ormanına girme."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q - E",
+    "hedef": "Antrenman Modu'nda E atılımı sırasında Q kullanıp ışınlanan saldırıyla pasifi tetikle."
+   },
+   {
+    "adim": "2. W zamanlaması",
+    "hedef": "W'yi atıp alan açılırken E ile girmeyi alıştır."
+   },
+   {
+    "adim": "3. R gölgesi",
+    "hedef": "R'nin seni götüreceği konumu takip et ve R ile W alanından geçmeyi dene."
+   },
+   {
+    "adim": "4. E - Sıçra",
+    "hedef": "E yuvarlanmasını Sıçra ile iptal etmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R gölgesini her zaman takip etmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "R gölgesini takip etmeyip R ile tehlikeli bir yere geri dönmek.",
+   "W'yi rakibin gördüğü yerden atıp kaçmasına izin vermek.",
+   "Kontrol yetenekleri hazırken taşıyıcıya girmek.",
+   "E ile girip kaçış yoksa hiçbir şey kazanmadan ölmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ekko",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ekko"
+   },
+   {
+    "ad": "Ekko Mid and Jungle Guide by OSG Rewynd (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ekko-mid-and-jungle-guide-613291"
+   },
+   {
+    "ad": "Mobalytics: Ekko kombolar",
+    "url": "https://mobalytics.gg/lol/champions/ekko/combos"
+   },
+   {
+    "ad": "Tacter: Ekko Jungle rehberi",
+    "url": "https://tacter.com/lol/guides/ekko-jungle-build-guides-runes-items-and-abilities-766670f2"
+   },
+   {
+    "ad": "Ekko Mid Lane Guide (Wombo Combo)",
+    "url": "https://www.wombocombo.gg/blog/champion-guides/ekko-mid-guide-2025"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
