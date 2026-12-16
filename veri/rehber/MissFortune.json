@@ -66,5 +66,278 @@
   "Erken oyun: Q sekmesiyle güçlü dürtme.",
   "Seviye 6: R ile takım savaşı.",
   "Kritik eşyalarla R'nin güçlenmesi."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Miss Fortune, hedef değiştirerek ek hasar veren ve R'siyle takım savaşlarında büyük alan hasarı yapan bir nişancıdır. Pasifi Aşk Dokunuşu: yeni bir hedefe saldırdığında ek fiziksel hasar verirsin (minyonlara yarı hasar); hedef değiştirmek hem hasarı artırır hem W'nin bekleme süresini 2 saniye kısaltır. Q bir hedefe ateş eder ve mermi arkasındaki bir hedefe seker; ilk hedef ölürse seken mermi kritik vurur. W pasif olarak hasar almadığında hareket hızı verir, aktif olarak saldırı hızı verir. E bir alana mermi yağdırıp yavaşlatır. R kanallanarak koni şeklinde birçok mermi dalgası atar.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q'yu düşük canlı bir minyonu öldürüp arkasındaki rakibe kritik vurmak için kullanmak, hedefler arasında geçiş yaparak pasifi tetiklemek ve E ile yavaşlatıp R'yi kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Miss Fortune saldırı - Q - saldırı ile pasifi iki kez tetikler, iki hedef arasında saldırarak W'yi neredeyse sürekli açık tutar, minyonu önce saldırıyla Q'nun öldürme menziline indirir ve R'yi müttefik kontrolü yere indiğinde kullanır.",
+   "guclu": [
+    "Güçlü koridor baskısı",
+    "Q sekmesiyle kritik dürtme",
+    "R ile takım savaşlarında büyük alan hasarı",
+    "Kolay öğrenilir"
+   ],
+   "zayif": [
+    "Hareketliliği yok",
+    "R kesilebilir",
+    "Mana yoğun",
+    "Suikastçılara karşı kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q sekmesi ve pasifle koridoru domine et."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "E - R ile büyük alan hasarı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında R ile toplu hasar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "R takım kontrolüyle birleşirse etkili."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Rakip düşük canlı bir minyonun arkasındaysa Q ile minyonu öldürüp sekmeyle kritik vur.",
+     "Saldırı - Q - saldırı ile pasifi iki kez tetikle."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Takas: E, W, saldırı - Q - saldırı.",
+     "Hedefler arasında geçiş yaparak W'yi sürekli aç tut."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile yavaşlat ve hemen R kullan.",
+     "Destekçinin kontrolü yere indiğinde R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile minyonları öldürüp sekmeyle rakibe vur.",
+   "Manayı izle; Q ve E çok mana harcar.",
+   "Takım savaşlarında R için iyi bir açı bul.",
+   "Kuleleri W saldırı hızıyla hızla yık."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif ritmi",
+    "aciklama": "Hedef değiştirmek pasif hasarı ve W yenilemesi demektir; tek hedefe takılma."
+   },
+   {
+    "ad": "Q sekmesi",
+    "aciklama": "İlk hedef ölürse seken mermi kritik vurur; minyonu önce saldırıyla Q menziline indir."
+   },
+   {
+    "ad": "W hareket hızı",
+    "aciklama": "Herhangi bir rakip saldırısı W'nin pasif hızını kaldırır."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R, rakipler hareket edemezken en etkilidir; müttefik kontrolü yere indiğinde kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, Q ve saldırı ile pasifi iki kez tetikle.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile yavaşlat, W ve saldırı, hemen Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "R maksimum",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "E ile yavaşlat ve hemen R.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 6 all-in",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "R"
+    ],
+    "aciklama": "W, saldırı - Q - saldırı ve E - R birlikte.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Düello",
+    "tuslar": [
+     "W",
+     "AA",
+     "AA",
+     "E",
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "W, iki saldırı, E - Q; Q animasyonunun başında Sıçra ile uzaklaş ve güvenle R.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R iptali",
+    "tuslar": [
+     "R",
+     "Hareket"
+    ],
+    "aciklama": "Rakip menzilden çıkarken R'yi hareket ederek iptal edip son bir saldırı vurabilirsin.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Minyon infazı",
+    "aciklama": "Q'nun öldüremeyeceği bir minyonu önce saldırıyla öldürme menziline indir, sonra Q.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sekme kritik",
+    "aciklama": "Q'nun seken mermisi kritik vurabilir; ilk hedef ölürse sekme her zaman kritik vurur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E temizlenemez",
+    "aciklama": "E'nin yavaşlatması Gangplank'in W'si ile temizlenemez.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R hesabı",
+    "aciklama": "R'nin her dalgasının hasarı dalga hedefe ulaştığında hesaplanır.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "Hareketliliğin yok; konumuna dikkat et."
+    },
+    {
+     "sampiyon": "R'yi kesen rakipler",
+     "plan": "Kontrol yetenekleri harcanmadan R kullanma."
+    },
+    {
+     "sampiyon": "Uzun menzilli nişancılar",
+     "plan": "Q sekmesiyle karşılık ver."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Minyonların arkasında duran rakipler",
+     "plan": "Q sekmesiyle cezalandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi müttefik kontrolü yere indiğinde kullan.",
+   "E ile rakipleri yavaşlat.",
+   "Hedefler arasında geçiş yaparak pasifi tetikle.",
+   "Arka hatta güvenli kal."
+  ],
+  "makro": [
+   "Koridorda baskı kur.",
+   "Takım savaşlarında R için iyi açı bul.",
+   "Kontrol ağırlıklı takımlarla oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q sekmesi",
+    "hedef": "Antrenman Modu'nda minyonu Q ile öldürüp sekmeyle vurmayı alıştır."
+   },
+   {
+    "adim": "2. Pasif",
+    "hedef": "Saldırı - Q - saldırı kombosunu alıştır."
+   },
+   {
+    "adim": "3. Hedef geçişi",
+    "hedef": "İki hedef arasında saldırarak W'yi yenilemeyi alıştır."
+   },
+   {
+    "adim": "4. E - R",
+    "hedef": "E - R kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q sekmesi ve pasif ritmine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Tek hedefe takılıp pasifi kaybetmek.",
+   "R'yi kontrol harcanmadan kullanmak.",
+   "Manayı tüketmek.",
+   "Q'yu saldırıdan önce kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Miss Fortune",
+    "url": "https://wiki.leagueoflegends.com/en-us/Miss_Fortune"
+   },
+   {
+    "ad": "MF Beginners Guide: Combos & Mechanics",
+    "url": "https://acuria.github.io/docs/mf-beginners-guide/combos--mechanics"
+   },
+   {
+    "ad": "Mobalytics: Miss Fortune kombolar",
+    "url": "https://mobalytics.gg/lol/champions/MissFortune/combos"
+   },
+   {
+    "ad": "Miss Fortune ADC Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/miss-fortune-adc-build-guides-runes-items-and-abilities-8e97c6dc"
+   },
+   {
+    "ad": "The Bounty Hunter Queen: Miss Fortune (Strafe)",
+    "url": "https://www.strafe.com/news/read/the-bounty-hunter-queen-miss-fortune-in-league-of-legends/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
