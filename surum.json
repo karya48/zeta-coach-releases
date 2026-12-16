@@ -1,6 +1,6 @@
 {
-  "version": "2.0.16",
+  "version": "2.0.17",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "21231c5a27e8b74da5d7b233454bd3e9481350600efdc1411f655776c8d5b599",
-  "notes": "Üçüncü denetim: klip hazırlanırken (oturum sonu kapatma dahil) otomatik güncelleme araya girmiyor; rehberlerdeki kaynak işaretleri artık dayandığı kaynağı doğru gösterip tıklanınca açıyor; Wild Rift ve zayıf kaynaklar resmi wiki ile değiştirildi; meta detayı ve ayarlarda hata olunca ekran takılı kalmıyor; ölüm sahnelerinde görsel karışması giderildi."
+  "sha256": "38be2e97bbb40b07447a2a4932741aa6a81c59e0a1e42e9eba5b64a5df270f63",
+  "notes": "Dördüncü denetim: arka plandaki işlerden birinde beklenmedik hata olursa uygulama artık kapanmıyor, hatayı günlüğe yazıp o işi yeniden başlatıyor; çöküp yeniden açınca önceki günlük kaybolmuyor ve sorun raporuna ekleniyor; günlük saatlerce açık kalınca şişmiyor; maç geçmişinde rolü boş gelen oyuncuların rolleri (özellikle destek) doğru tamamlanıyor; klip hazırlama veya kurulum yarıda kalırsa 'sürüyor' durumunda takılı kalmıyor; oturum kartındaki düğmeler yenilenirken tıklama kaybolmuyor; mola kilidi ayarlar ekranını bekletmiyor."
 }
