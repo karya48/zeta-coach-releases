@@ -76,5 +76,258 @@
   "Seviye 6: R ile harita çapında öldürmeler.",
   "Büyü gücü eşyalarıyla Q'ların güçlenmesi.",
   "Geç oyun: takım savaşında ruh formu hasarı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Karthus, öldükten sonra bile birkaç saniye yetenek kullanmaya devam eden ve R ile haritadaki tüm rakip şampiyonlara aynı anda hasar veren bir büyücüdür; çoğunlukla ormanda oynanır. Pasifi öldüğünde bir ruh formuna geçirir; bu sürede yeteneklerini ücretsiz kullanırsın. Q gecikmeli bir patlama yapar; yalnız bir hedefe isabet ederse çok daha fazla hasar verir ve bekleme süresi çok kısadır. W bir duvar oluşturur; içinden geçenler yavaşlar ve büyü dirençleri düşer. E açıp kapatılabilen bir alan hasarıdır; mana harcar, öldürdüğü birimlerden mana iade eder. R 3 saniyelik kanal sonrası haritadaki tüm rakip şampiyonlara hasar verir.",
+   "zorluk": "Orta-zor",
+   "ogrenme": "Kampları Q ve E ile hızla temizlemek, Q'yu yalnız hedeflere isabet ettirmek ve R'yi düşük canlı rakipleri bitirmek için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Karthus kampları son kampa yalnız Q isabet edecek şekilde temizler, Krug'larda büyük ve küçük taşları dönüşümlü vurur, savaşa E açık girip yanma etkili eşyalarla herkese hasar verir, ölümünde W - Q - Q - Q - R sırasını uygular ve her savaşta ölmeye zorlanmadan gerçek bir taşıyıcı gibi hayatta kalarak hasar verir.",
+   "guclu": [
+    "Ormanın en hızlı temizleyicilerinden",
+    "R ile haritanın her yerinden öldürme",
+    "Ölümden sonra bile hasar vermeye devam etme",
+    "Q ve E ile takım savaşlarında yüksek alan hasarı"
+   ],
+   "zayif": [
+    "Hareketli rakiplere karşı Q isabeti zor",
+    "Ağır kontrole karşı savunmasız",
+    "Erken istilalara karşı zayıf",
+    "Kaçış yeteneği yok"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Tam temizlik yaparak hızla güçlen; yalnızca kesin öldürmeler için savaşa katıl."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile haritanın her yerinden düşük canlı rakipleri bitir."
+   },
+   {
+    "evre": "Seviye 9",
+    "durum": "güçlü",
+    "not": "Q tam seviyeye ulaşır; yalnız yakalanan rakipler büyük hasar alır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Q ve E ile takım savaşlarında çok yüksek alan hasarı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Kamp temizliği",
+    "yap": [
+     "E'yi açık tut, son kamp kalınca kapat ki Q yalnız hedef bonusu alsın.",
+     "Krug'larda Q'yu yalnızca büyüğe isabet edecek şekilde at; büyük taşları aynı anda düşürmek için yalnız ve toplu Q'ları dönüşümlü yap.",
+     "Mavi taraftan başlamak daha güçlü bir yardım sağlar."
+    ]
+   },
+   {
+    "evre": "Seviye 6'ya kadar",
+    "yap": [
+     "Tam temizlik, üsse dönüş, tekrar tam temizlik ritmini koru.",
+     "Koridordaki rakipler düşük candaysa ya da takım arkadaşının kontrolü varsa baskın yap."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Haritayı izle ve düşük canlı rakipleri R ile bitir.",
+     "Hedefler doğar doğmaz Q ile hızla al."
+    ]
+   }
+  ],
+  "dalga": [
+   "Tam temizlik yaparak ölçeklen.",
+   "Hedefleri doğar doğmaz al; Q ile hızla temizlersin.",
+   "Takım savaşlarında R ile tüm takıma hasar ver.",
+   "İstila edilmeye karşı W ve Q'yu doğru kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Yalnız Q",
+    "aciklama": "Q yalnız bir hedefe isabet ederse çok daha fazla hasar verir; rakibi minyonlardan uzakta yakala."
+   },
+   {
+    "ad": "Q buffer",
+    "aciklama": "Q patlarken bastığın Q, bekleme süresi bitince otomatik kullanılır."
+   },
+   {
+    "ad": "E yönetimi",
+    "aciklama": "E mana harcar; ama öldürdüğü birimlerden mana iade eder. Savaşa E açık gir."
+   },
+   {
+    "ad": "W ile yavaşlatma",
+    "aciklama": "W içinden geçen rakipleri yavaşlatır ve büyü dirençlerini düşürür; Q isabetini kolaylaştırır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Giriş",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "F",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Q, W ve E'yi hızla kullan, ardından Sıçra ile ileri atıl ve olabildiğince çok Q at.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Orta mesafe",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Q ve W'yi hemen kullan, E aç, saldır ve her saldırıya iki Q ekle.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Ölüm sonrası",
+    "tuslar": [
+     "W",
+     "Q",
+     "Q",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Öldüğünde W ile yavaşlat, Q'ları art arda at ve R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q buffer",
+    "tuslar": [
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Q patlarken yeni Q komutu verirsen bekleme süresi bitince otomatik çıkar.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ölümden sonra R",
+    "aciklama": "Ruh formunun kalan süresi 3 saniyeden azsa R'ye başlayamazsın; R'yi erken başlat.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ruh formunda E",
+    "aciklama": "Ruh formunda E otomatik açılır ve kapatılamaz; yetenekler ücretsizdir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q animasyonu",
+    "aciklama": "Q'nun animasyonu sis içinden her iki takım tarafından görülebilir ve hedef alanını patlayana kadar görünür kılar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Her savaşta ölme",
+    "aciklama": "Her savaşta beş kişinin ortasına koşup ölmek zorunda değilsin; hayatta kalan bir taşıyıcı gibi oynamak genellikle daha iyidir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ölümde mavi güçlendirme",
+    "aciklama": "Öldüğünde mavi güçlendirmeyi korursun.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "İstilacı ormancılar",
+     "plan": "Hecarim ve Lee Sin gibi rakiplere karşı ilk temizliği güvenle bitir; W ve Q ile karşılık ver."
+    },
+    {
+     "sampiyon": "Hareketli dalıcılar",
+     "plan": "Q isabeti zorlaşır; W ile yavaşlat."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Sylas",
+     "plan": "Erken orman temizliğinde zorlanır; seviye farkı yarat."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaşa E açık gir ve Q ile en yalnız hedefe odaklan.",
+   "W ile dalıcıları yavaşlat.",
+   "Öldüğünde de hasar vermeye devam et ve R ile bitir.",
+   "Kontrol yeteneklerine karşı konumlanmana dikkat et."
+  ],
+  "makro": [
+   "Tam temizlikle ölçeklen ve R ile haritanın her yerine etki et.",
+   "Hedefleri doğar doğmaz al.",
+   "Düşük canlı rakipleri R ile bitirmek için haritayı izle."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kamp temizliği",
+    "hedef": "Antrenman Modu'nda Q ve E ile temizlik ritmini alıştır."
+   },
+   {
+    "adim": "2. Yalnız Q",
+    "hedef": "Hareket eden kuklaya yalnız Q isabet ettir."
+   },
+   {
+    "adim": "3. W - Q",
+    "hedef": "W ile yavaşlatıp Q isabetini kolaylaştır."
+   },
+   {
+    "adim": "4. Ölüm sırası",
+    "hedef": "Ruh formunda W - Q - Q - Q - R sırasını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta tam temizlik ve hedef kontrolüne odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu minyon kümesinin içindeki rakibe atıp yalnız bonusunu kaçırmak.",
+   "Erken istilalarda savunmasız kalmak.",
+   "Her savaşta gereksiz yere ölmeye koşmak.",
+   "Ruh formunda R'yi geç başlatmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Karthus (Classic)",
+    "url": "https://wiki.leagueoflegends.com/en-us/League_Classic/Karthus"
+   },
+   {
+    "ad": "Skill Capped: Karthus Jungle Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/karthus/jungle"
+   },
+   {
+    "ad": "Challenger Karthus Jungle Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-13-challenger-karthus-jgl-guide-560458"
+   },
+   {
+    "ad": "The Karthus Community Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-karthus-community-guide-500770"
+   },
+   {
+    "ad": "Mobalytics: Karthus kombolar",
+    "url": "https://mobalytics.gg/lol/champions/karthus/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
