@@ -84,5 +84,294 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Relentless Force"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Vi, kilit hedefi R ile yakalayıp kendisine bağlayan bir ormancı dövüşçüdür. Pasifi Patlama Kalkanı: belirli aralıklarla bir rakibe yeteneğinle vurunca kendine kalkan kazanırsın. Q (Kasa Kırıcı) basılı tutarak şarj edersin; bıraktığında ileri atılır, ilk vurduğun rakip şampiyonu ve yolundakileri hasar vererek geri itersin. Şarj sırasında yavaşlarsın. W (Göçük Darbeler) pasif olarak aynı hedefe üçüncü saldırın maksimum cana bağlı ek hasar verir, zırhını azaltır ve sana saldırı hızı verir. E (Amansız Güç) saldırı zamanlayıcını sıfırlar; sonraki saldırın hedefin arkasındaki koniye de hasar verir. R (Dur ve Vazgeç) bir rakip şampiyonu hedef alıp ona doğru durdurulamaz biçimde koşarsın; yolundakileri kenara itersin ve hedefi havaya kaldırıp bastırırsın.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce saldırı - E - saldırı (saldırı sıfırlaması) ritmini, sonra Q'yu şarj edip isabet ettirmeyi öğren. R'yi kilit taşıyıcıyı yakalamak için kullan.",
+   "tavan": "Usta bir Vi Q'yu şarj ederken Sıçra kullanarak menzilini ve açısını değiştirir, Q > saldırı > E > saldırı > E ile Fatih yüklerini hızla doldurur, sonra R > saldırı > Q > saldırı ile bitirir, R sonrası hedefin arkasına indiği için Q ile onu takımına doğru iter ve Q'yu yalnızca isabet edeceğinden emin olduğunda kullanır.",
+   "guclu": [
+    "R ile garantili kilit hedef yakalama",
+    "Güçlü baskınlar (Q - Sıçra)",
+    "Saldırı sıfırlamalarıyla yüksek ani hasar",
+    "Kalkanla dayanıklılık"
+   ],
+   "zayif": [
+    "Geç oyunda düşer",
+    "Q kaçarsa savaşın ortasında kalkansız kalabilirsin",
+    "Q şarjı kesilebilir",
+    "Kitelenmeye açık"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ile güçlü baskınlar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile garantili yakalama."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Kilit hedefe dalış."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler dayanıklılaşınca koruma ya da yan saldırı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W ve E ile hızlı seviye 2 temizliği.",
+     "Q ile baskına çık."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - saldırı - E - saldırı - saldırı ile W'yi tetikle.",
+     "Q'yu yalnızca isabet edeceğinden eminken kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile kilit hedefe gir, sonra saldırı - E - Q.",
+     "R sonrası Q ile hedefi takımına doğru it."
+    ]
+   }
+  ],
+  "dalga": [
+   "Baskınlar için Q - Sıçra kullan.",
+   "Nesneleri hızla al.",
+   "Takım savaşında R ile kilit taşıyıcıyı yakala.",
+   "Geç oyunda taşıyıcını koru ya da yandan gir."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı sıfırlaması",
+    "aciklama": "Her saldırıdan sonra hemen E bas; animasyonun geri kısmını iptal edip tekrar vurursun."
+   },
+   {
+    "ad": "Üç vuruş",
+    "aciklama": "Aynı hedefe üçüncü saldırı W'yi tetikler; saldırı hızı Vi'de çok değerlidir."
+   },
+   {
+    "ad": "Q riski",
+    "aciklama": "Q kaçarsa savaşın ortasında kalkansız kalırsın."
+   },
+   {
+    "ad": "R konumu",
+    "aciklama": "R'den sonra hedefin arkasına inersin; Q ile onu takımına doğru it."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Q, saldırı, E, iki saldırı ile W'yi tetikle.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Fatih yükleme",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "E",
+     "R",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q, saldırı, E, saldırı, E ile yükleri doldur; sonra R, saldırı, Q, saldırı.",
+    "seviye": "orta",
+    "kaynak": 6
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Q'yu şarj et, Sıçra ve bırak, sonra R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R, saldırı, E, saldırı, Q, saldırı, E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - E",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E saldırı sıfırlamasıdır; saldırıdan hemen sonra basarak animasyonu iptal et.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q (şarj)",
+     "F"
+    ],
+    "aciklama": "Q şarj ederken Sıçra kullanabilirsin; iyi zamanlarsan havada bile Sıçra yapılabilir.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q'yu emin ol",
+    "aciklama": "Q'yu kaçırırsan savaşın ortasında kalkansız kalırsın; yalnızca isabet edeceğinden eminken kullan.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Q önce",
+    "aciklama": "Vi R ile uzaktan girmeyi sever ama öldürmeler için ideal kalıp hep Q ile başlamaktır.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R durdurulamaz",
+    "aciklama": "R'nin koşusu sırasında durdurulamazsın.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "R sonrası Q",
+    "aciklama": "R ile hedefin arkasına indiğinde Q ile onu takımına doğru it.",
+    "kaynak": 9
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kiting yapan takımlar",
+     "plan": "R ile kilit hedefi yakala."
+    },
+    {
+     "sampiyon": "Güçlü erken düellocular",
+     "plan": "Bire bir dövüşme; baskınlara odaklan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz taşıyıcılar",
+     "plan": "R ile garantili yakala."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile kilit taşıyıcıyı yakala.",
+   "Q ile birden fazla rakibi it.",
+   "Saldırı sıfırlamalarıyla ani hasar ver.",
+   "Geç oyunda taşıyıcını koru."
+  ],
+  "makro": [
+   "Erken baskınlarla öne geç.",
+   "Nesneleri kontrol et.",
+   "Q - Sıçra ile sürpriz yakalamalar."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - E",
+    "hedef": "Antrenman Modu'nda saldırı sıfırlamasını alıştır."
+   },
+   {
+    "adim": "2. Q şarjı",
+    "hedef": "Q'yu farklı mesafelerde isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. Q - Sıçra",
+    "hedef": "Şarj sırasında Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. R - Q",
+    "hedef": "R sonrası Q ile takıma itmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta baskın zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu kaçırıp kalkansız kalmak.",
+   "E'yi saldırı sıfırlaması olarak kullanmamak.",
+   "R'yi tank hedeflere harcamak.",
+   "Geç oyunda tek başına dalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Vi kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Vi/combos"
+   },
+   {
+    "ad": "MOBAfire: Vi Matchups, Tips & Tricks",
+    "url": "https://www.mobafire.com/league-of-legends/build/vi-matchup-notes-tips-amp-tricks-updated-14-15-639887"
+   },
+   {
+    "ad": "League of Legends Wiki: Vi Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Vi/Strategy?veaction=edit"
+   },
+   {
+    "ad": "Tips and Tricks for Playing as LoL Vi",
+    "url": "https://eathealthy365.com/tips-and-tricks-for-playing-as-lol-vi/"
+   },
+   {
+    "ad": "Tacter: Vi Jungle Guide",
+    "url": "https://www.tacter.com/lol/guides/vi-jungle-build-guides-runes-items-and-abilities-2a4be6f5"
+   },
+   {
+    "ad": "Skill Capped: Vi",
+    "url": "https://www.skill-capped.com/lol/guides/builds/vi"
+   },
+   {
+    "ad": "MOBAfire: Diamond OTP Vi Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/9-6-diamond-otp-vi-guide-547183"
+   },
+   {
+    "ad": "Tips and Tricks for Playing as LoL Vi (R)",
+    "url": "https://eathealthy365.com/tips-and-tricks-for-playing-as-lol-vi/"
+   },
+   {
+    "ad": "Millenium: Vi Jungle Guide",
+    "url": "https://www.millenium.gg/guide/26094.html"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
