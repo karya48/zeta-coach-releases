@@ -68,5 +68,281 @@
   "Seviye 3: W-Q gank'leri.",
   "Seviye 6: R ile takım savaşı başlatma.",
   "Tank eşyalarıyla bölge kontrolü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Maokai, art arda kontrol yetenekleri ve çok uzun menzilli R'siyle takım savaşlarını başlatan bir tanktır; destek, orman ve üst koridorda oynanır. Pasifi Öz Büyüsü: belirli aralıklarla bir sonraki saldırın ek hasar verir ve seni iyileştirir; her yetenek kullanımında ya da bir rakip yeteneğiyle vurulduğunda bekleme süresi kısalır. Q önündeki rakipleri geri iter, hasar verir ve yavaşlatır; arkanda da küçük bir etki alanı vardır. W hedeflenemez bir kök kütlesine dönüşüp hedef rakibe atılır ve onu kökler. E bir fidan fırlatır; fidan bekler, yaklaşan rakiplere doğru koşup patlar ve yavaşlatır. Çalıya atılan fidanlar daha güçlüdür ve daha uzun sürer. R çok uzun menzilli, yavaşça ilerleyen bir diken duvarı gönderir; çarptığı rakipleri kökler, ne kadar uzağa gittiyse kök süresi o kadar uzun olur.",
+   "zorluk": "Orta",
+   "ogrenme": "W ile hedefi seçip köklemek, E fidanlarını çalılara atarak görüş ve hasar sağlamak ve R'yi uzaktan birden fazla rakibe göndermek ilk adımlardır.",
+   "tavan": "Usta bir Maokai W ile hedefe varınca bir adım ileri atıp Q'yu arkasına kullanarak rakibi takımına doğru iter, R'yi önce gönderip Sıçra - W ile kök süresini uzatır, Q ile rakip atılımlarını keser ve fidanları rakip ormana koyarak ormancının yolunu izler.",
+   "guclu": [
+    "Art arda kontrol yetenekleri",
+    "W ile hedefli kök",
+    "Fidanlarla görüş ve dürtme",
+    "R ile uzun menzilli toplu kök"
+   ],
+   "zayif": [
+    "Erken oyunda düşük hasar",
+    "Mana maliyeti yüksek",
+    "Takımının hasarına bağımlı",
+    "Gerideyken oynaması zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 2'de W - Q ile tam saldırı; fidanlarla dürt."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile uzaktan toplu kök."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Fidanlarla görüş ve fırsat yakalama."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R ve kontrol zinciriyle takım savaşlarını başlat."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E'yi çalıya at, W ile rakibe atıl, saldırı ve Q ile rakibi fidana doğru it.",
+     "Fidanlarla dürt; ne kadar isabet ederse giriş o kadar başarılı olur."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Hızlı takas: W ve hemen Q, saldırı.",
+     "Q ile rakip atılımlarını kes."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Uzaktan R gönder, E ve hemen W; kök bitince Q.",
+     "Destek olarak dolaş ve ormancıya yardım et."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ve Q ile dalgayı yavaş ya da hızlı itebilirsin.",
+   "Fidanları orman çalılarına koyarak görüş sağla.",
+   "Botlarla erken dolaş.",
+   "Takım savaşlarını R ile başlat."
+  ],
+  "takas": [
+   {
+    "ad": "Fidan çalıda",
+    "aciklama": "Çalıya atılan fidanlar daha güçlüdür ve daha uzun sürer; rakip yaklaştığında patlar."
+   },
+   {
+    "ad": "Q geri itme",
+    "aciklama": "Q rakipleri geri iter ve atılımlarını keser; Maokai'nin arkasında da etki alanı vardır."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Her yetenek kullanımı ve aldığın rakip yetenekleri pasifin bekleme süresini kısaltır."
+   },
+   {
+    "ad": "R mesafesi",
+    "aciklama": "R ne kadar uzağa giderse kök süresi o kadar uzun olur."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı takas",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W ve varınca hemen Q, saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Fidan takası",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E'yi çalıya at, W ile rakibe atıl, saldırı ve Q ile rakibi fidana doğru it.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzaktan giriş",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R gönder, W'den hemen önce E; kök bitene kadar saldır, sonra Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Maksimum kök",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R gönder, Sıçra ile menzile gir, W; varınca E ve rakibi R'ye doğru Q ile it.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Insec Q",
+    "tuslar": [
+     "W",
+     "Q",
+     "R"
+    ],
+    "aciklama": "W ile varınca bir adım ileri at, Q'yu ana hedefin tersine kullan ve önündeki rakiplere R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q animasyonu sırasında Sıçra, hemen W ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q ile kesme",
+    "aciklama": "Q birçok şampiyonun atılımını keser; örneğin Jarvan IV'ün E - Q kombosunu durdurabilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Fidan görüşü",
+    "aciklama": "Fidanı fırlattığında hedef konumu uçuş sırasında bile görürsün.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fidan hızı",
+    "aciklama": "Fidanların hareket hızı Maokai'nin botlarına göre artar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Pasif ve fidan",
+    "aciklama": "Fidan bir rakip şampiyona ya da büyük canavara isabet ederse pasifin bekleme süresi ek olarak azalır.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Gangplank",
+     "plan": "Fıçılarından kaç; W'si kontrolünü temizler, yeteneklerini katmanla."
+    },
+    {
+     "sampiyon": "Camille",
+     "plan": "Atılımları ve R'si seni hapseder; dikkatli ol."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Mana maliyetin yüksek; dikkatli takas yap."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Atılım bağımlı rakipler",
+     "plan": "Q ile atılımlarını kes."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile uzaktan toplu kök.",
+   "W ile öncelikli hedefi kökle.",
+   "Q ile dalışçıları geri it.",
+   "Fidanlarla alanı kontrol et."
+  ],
+  "makro": [
+   "Fidanlarla görüş sağla.",
+   "Fırsat yakalamaya odaklan.",
+   "Takımınla birlikte gir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W - Q",
+    "hedef": "Antrenman Modu'nda W - Q kombosunu alıştır."
+   },
+   {
+    "adim": "2. Fidan",
+    "hedef": "Fidanları çalılara atmayı alıştır."
+   },
+   {
+    "adim": "3. Insec Q",
+    "hedef": "W sonrası adım atıp Q ile rakibi takımına itmeyi alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "R'yi uzaktan birden fazla rakibe göndermeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta görüş ve kontrol zincirine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Fidanları açık alana atıp boşa harcamak.",
+   "Q ile rakibi kendi takımından uzağa itmek.",
+   "R'yi kısa mesafeden kullanıp kısa kök almak.",
+   "Manayı boşa harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Maokai Patch history",
+    "url": "https://wiki.leagueoflegends.com/en-us/Maokai/LoL/Patch_history"
+   },
+   {
+    "ad": "Maokai Support Guide (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/champions/maokai/guide/support"
+   },
+   {
+    "ad": "Mobalytics: Maokai kombolar",
+    "url": "https://mobalytics.gg/lol/champions/maokai/combos"
+   },
+   {
+    "ad": "Nature's Finest Toplaner (Inven Global)",
+    "url": "https://invenglobal.com/lol/guide/Maokai/63/natures-finest-toplaner"
+   },
+   {
+    "ad": "Maokai LoL Skills (MetaSRC)",
+    "url": "https://www.metasrc.com/lol/mayhem/champions/maokai/info"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
