@@ -83,5 +83,294 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Three Talon Strike"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Xin Zhao, mızrağıyla düşmanlarına atılıp onları havaya kaldıran, erken oyunda güçlü bir orman dövüşçüsüdür. Pasifi Kararlılık: her üçüncü saldırın ek hasar verir ve seni iyileştirir. Q (Üç Pençe Darbesi) sonraki üç saldırın ek hasar verir ve diğer yeteneklerinin bekleme süresini azaltır; üçüncü saldırı rakibi havaya kaldırır. Q saldırı zamanlayıcısını sıfırlar. W (Rüzgar Şimşek Olur) mızrağınla önünde bir yay çizip ardından ileri saplarsın; saplamanın vurduğu rakipler yavaşlar ve meydan okunmuş olarak işaretlenir. E (Cüretkar Saldırı) bir rakibe atılıp çevreye hasar verir ve kısa süre yavaşlatırsın; ardından saldırı hızı kazanırsın. Meydan okunmuş hedeflere karşı menzili uzundur. R (Hilal Muhafızı) mızrağını etrafında savurursun; rakiplere mevcut canlarına bağlı hasar verir ve meydan okunmuş hedef dışındaki herkesi geri itersin. Kısa süre alan dışındaki şampiyonlardan gelen hasarı engellersin.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce E - saldırı - Q - saldırı - saldırı - W takasını, sonra R'yi doğru hedefi izole etmek için kullanmayı öğren.",
+   "tavan": "Usta bir Xin Zhao W ile hedefi meydan okunmuş olarak işaretleyip E menzilini uzatır, R ile o hedef dışındaki herkesi iterek hedefi izole eder, R ve hemen arkasından Sıçra ile rakibin arkasına geçip onu takımına doğru iter, W sonrası Sıçra ile W menzilini uzatır ve canavarları temizlerken W'yi Q'dan önce kullanarak Q'nun bekleme süresi azaltmasından yararlanır.",
+   "guclu": [
+    "Çok güçlü erken oyun pusuları",
+    "Q ile havaya kaldırma",
+    "R ile hedef izole etme",
+    "E ile atılma"
+   ],
+   "zayif": [
+    "Geç oyunda düşüş",
+    "Kitelenmeye açık",
+    "E kullanınca kaçış zor",
+    "Uzun savaşlarda kontrol etkilerine açık"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Seviye 3'te Q, W, E ile pusu."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile izole etme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Nesneler ve çatışmalar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Arka hatta dalış."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Canavar temizlerken E, W, Q sırasını kullan.",
+     "Seviye 3'te pusu fırsatı ara."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Pusu: E, Q, saldırılar ve W.",
+     "Pusu yoksa üsse dönüp eşya tamamla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile hedefi izole et.",
+     "Nesneleri al."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ormancı olarak pusu ve çiftçiliği dengele.",
+   "Sürekli pusu yaparak deneyimde geri kalma.",
+   "Seviye 3 güçlü bir pusu zamanıdır.",
+   "E'yi minyonlara atılarak kaçmak için de kullanabilirsin."
+  ],
+  "takas": [
+   {
+    "ad": "Q sıfırlama",
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; önce saldırı sonra Q."
+   },
+   {
+    "ad": "Meydan okuma",
+    "aciklama": "W ile işaretlenen hedefler E'den uzun menzil alır ve R'nin geri itmesinden etkilenmez."
+   },
+   {
+    "ad": "R hasar engeli",
+    "aciklama": "R sonrası kısa süre alan dışındaki şampiyonlardan gelen hasar engellenir."
+   },
+   {
+    "ad": "E minyona",
+    "aciklama": "E ile minyonlara atılarak kaç ya da konum değiştir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Erken takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile atıl, Q, üç saldırı, W ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tam kombo",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "W",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "E, saldırı, Q, saldırılar, W, saldırı, R ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "İzole etme",
+    "tuslar": [
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "E ile hedefe atıl, saldırı, R ile diğerlerini it.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "İnsec",
+    "tuslar": [
+     "R",
+     "F",
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R ve hemen Sıçra ile rakibin arkasına geçip onu takımına doğru it, E, Q, saldırılar ve W.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W - Sıçra",
+    "tuslar": [
+     "W",
+     "F"
+    ],
+    "aciklama": "W'den hemen sonra Sıçra kullanarak W'nin menzilini uzat.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; önce saldır, sonra Q.",
+    "kaynak": 6
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Çiftçilik sırası",
+    "aciklama": "Canavarlarda E, W, Q kullan; Q'nun bekleme süresi azaltması için W'yi Q'dan önce kullan.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Geç oyun kombosu",
+    "aciklama": "Geç oyunda E, R, Q, W ya da W, E, R, Q.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Seviye 3",
+    "aciklama": "Seviye 3'te Q, W ve E ile Sıçra zorlayabilir ya da öldürebilirsin; pusu yoksa üsse dön.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Deneyim dengesi",
+    "aciklama": "Sürekli pusu yaparak deneyimde geri kalma; çiftçilik ve nesnelerle dengele.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kiting yapan rakipler",
+     "plan": "E ile atılmayı doğru zamanla."
+    },
+    {
+     "sampiyon": "Güçlü geç oyun ormancıları",
+     "plan": "Erken avantajı kartopuna çevir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Zayıf erken ormancılar",
+     "plan": "Erken istila ve düellolar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile hedefi izole et.",
+   "Arka hatta E ile atıl.",
+   "Q ile havaya kaldır.",
+   "R ile dış hasarı engelle."
+  ],
+  "makro": [
+   "Erken pusularla kartopu kur.",
+   "Nesneleri kontrol et.",
+   "Geç oyunda arka hatta dalış."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E - Q - saldırılar takasını alıştır."
+   },
+   {
+    "adim": "2. W - Sıçra",
+    "hedef": "W menzilini uzatmayı alıştır."
+   },
+   {
+    "adim": "3. R - Sıçra",
+    "hedef": "R ile insec alıştır."
+   },
+   {
+    "adim": "4. Orman sırası",
+    "hedef": "E, W, Q çiftçiliğini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta seviye 3 pusularına odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi hedef izole etmeden kullanmak.",
+   "Sürekli pusu yapıp deneyimde geri kalmak.",
+   "E'yi kaçış için saklamamak.",
+   "Geç oyunda tek başına dalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Xin Zhao kombolar",
+    "url": "https://mobalytics.gg/lol/champions/xinzhao/combos?igrole=adc"
+   },
+   {
+    "ad": "Mobalytics: Xin Zhao kombolar (üst)",
+    "url": "https://mobalytics.gg/lol/champions/xinzhao/combos?c_role=top"
+   },
+   {
+    "ad": "Mobalytics: Xin Zhao kombolar (genel)",
+    "url": "https://mobalytics.gg/lol/champions/xinzhao/combos"
+   },
+   {
+    "ad": "Mobalytics: Xin Zhao kombolar (erken)",
+    "url": "https://mobalytics.gg/lol/champions/xinzhao/combos?tl=40"
+   },
+   {
+    "ad": "Tacter: Xin Zhao Jungle Build Guide",
+    "url": "https://www.tacter.com/lol/guides/xin-zhao-jungle-build-guide-19dd064b"
+   },
+   {
+    "ad": "Strafe: Xin Zhao Playbook",
+    "url": "https://www.strafe.com/news/read/the-complete-league-of-legends-xin-zhao-playbook/"
+   },
+   {
+    "ad": "Mobalytics: Xin Zhao Jungle Guide",
+    "url": "https://mobalytics.gg/lol/champions/xinzhao/guide?tl=40"
+   },
+   {
+    "ad": "LoL Esports: How to play Xin Zhao like an LEC pro",
+    "url": "https://lolesports.com/en-GB/news/how-to-play-xin-zhao-like-an-lec-pro"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
