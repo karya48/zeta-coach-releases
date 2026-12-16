@@ -1,6 +1,6 @@
 {
-  "version": "2.0.20",
+  "version": "2.0.21",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "fd99383286661cca817319d23d0f0673fcb0a78933a787efaf9b6ff9ce41d2bb",
-  "notes": "Yedinci denetim: Tam Gaz lobisinde rün ve büyü aktarımı istemciye anlık bir hatayla kaydedilemezse bir kez daha deneniyor (önceden hiç denenmiyordu)."
+  "sha256": "803f2f667bce43a3ce1014fbad27fa4371d345b17fbc6ded5deb377b22d54974",
+  "notes": "Sekizinci denetim: kurulum ya da kayıt sırasında bilgisayar kapanırsa kalan yarım dosyalar (video aracı indirmesi gibi yüzlerce MB olabilir) açılışta kendiliğinden temizleniyor; yama değişiklikleri önbelleği yarım yazılmıyor."
 }
