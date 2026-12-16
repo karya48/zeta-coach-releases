@@ -1,6 +1,6 @@
 {
-  "version": "2.0.13",
+  "version": "2.0.14",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "50f005ac3a5d14007d862ee9ce9162407bee3f2ecf6e7b9c0c923ca5f8a9edba",
-  "notes": "Saatlerce arka arkaya oynayanlar için: oynanan her maç kalıcı bir sıraya alınıyor (uygulama kapansa da kaybolmaz). Oynamayı bitirince ana sayfadaki 'Hazırla ve bilgisayarı kapat' düğmesi tüm maçların kliplerini hazırlıyor ve bitince bilgisayarı kapatıyor (90 sn içinde iptal edilebilir). Bilgisayar boşta kalırsa sıra kendiliğinden de işleniyor."
+  "sha256": "f72cf59b565a39778758155c90f950f346468163e20af5c5f8b014f02913b4a1",
+  "notes": "Kapsamlı denetim düzeltmeleri: klip izlerken videonun sıfırlanması, draft yapay zeka yazısının yarıda kaybolması, tekrardan klip çıkarırken tekrarın canlı oyun sanılması ve pencerenin hata durumunda açık kalması, kayıt başlarken kısa donma, hatalı meta verisinde olası çökme giderildi."
 }
