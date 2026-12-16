@@ -83,5 +83,243 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Emberstrike"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Shyvana, Mart 2026'da (Yama 26.06) yenilenen yarı ejderha dövüşçüdür; ormanda ve üst koridorda oynanır. Mana kullanmaz, Ejderha Öfkesi biriktirir: saldırıların ve yeteneklerin Öfke kazandırır; yenilenen hâlinde Öfke zamanla, öldüğünde bile yavaş yavaş dolar. Öfke dolunca R ile ejderhaya dönüşebilirsin. Pasifi Pul Zırh: rakip şampiyon, büyük minyon ve büyük canavar öldürmelerinden (asistler dahil) kalıcı yükler kazanırsın; her yük zırh ve büyü direnci verir. Q (Kor Vuruşu) pasif olarak saldırılarına ek büyü hasarı ekler; aktif olarak sonraki saldırın hedefe ve çevresine vurur, menzili artar ve yeteneği tekrar kullanabilirsin. Saldırıların Q'nun bekleme süresini kısaltır. Ejderhayken Q bir kez daha kullanılabilir ve bu son vuruş tek hedefe çok yüksek hasar verir. W (Cehennem Kalkanı) kalkan ve hız verir (rakiplere doğru giderken daha çok), kısa süre sonra etrafında patlar; ejderhayken patlama bir şampiyon ya da canavara değerse seni iyileştirir. E (Erimiş Patlama) bir ateş topu fırlatır; ilk vurduğu şampiyonda ya da azami menzilde patlar, hasar verir ve yavaşlatır. Ejderhayken rakiplerin içinden geçer, şampiyonlarda patlar ve yerde yanan bir iz bırakır. R (Ejderhanın İnişi) ejderhaya dönüşüp ileri atılırsın; yolundaki rakipler korkar. Ejderhayken büyürsün ve temel yeteneklerin güçlenir.",
+   "zorluk": "Orta",
+   "ogrenme": "Yenilenen Shyvana'da önce Q'nun tekrar kullanım düzenini ve W'nin kalkan + patlama zamanlamasını öğren; Öfkeyi savaştan önce doldurup R ile giriş yapmayı sonra çalış.",
+   "tavan": "Usta bir Shyvana Öfkeyi nesne savaşlarına göre biriktirir, R'nin yönünü kaçış yollarını kesecek şekilde seçer (korkutma yol boyunca uygulanır), ejderha E'sini orman koridorlarına atarak kaçışları keser ve Q'nun son vuruşunu kilit hedefe saklar.",
+   "guclu": [
+    "Pul Zırh ile ölçeklenen dayanıklılık",
+    "Ejderha formunda güçlü alan hasarı",
+    "R korkutmasıyla güçlü giriş",
+    "Mana sorunu yok"
+   ],
+   "zayif": [
+    "Yenilenen kit; topluluk bilgisi hâlâ gelişiyor",
+    "Ejderha formu dışında kontrolü sınırlı",
+    "Öfke dolmadan R yok",
+    "Menzilli kitlerce uzaklaştırılabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ve W ile sağlıklı temizlik."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile korkutarak giriş."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Pul Zırh yükleri ve nesne savaşları."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Dayanıklılık ve ejderha formu alan hasarı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Kamplarda Q ve W ile sağlıklı temizlik yap.",
+     "Büyük canavarlardan Pul Zırh yükü topla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile yavaşlatıp Q tekrarlarıyla baskın yap.",
+     "W'nin hızıyla rakibe yaklaş."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Öfke doluyken R ile rakiplerin kaçış yolunu kesecek şekilde gir.",
+     "Ejderhayken Q'nun son vuruşunu kilit hedefe kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Öfkeyi nesne savaşlarından önce doldur.",
+   "Büyük minyon ve canavarlardan Pul Zırh topla.",
+   "Ejderha E'sini koridorlara atarak bölge kontrol et.",
+   "Takım savaşlarında R'yi rakip takımın içinden geçecek şekilde kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Q tekrarları",
+    "aciklama": "Q insan formunda iki, ejderha formunda üç kez kullanılır; saldırıların tekrarı hızlandırır."
+   },
+   {
+    "ad": "W",
+    "aciklama": "Kalkan anında gelir, patlama gecikmelidir; rakibe yakın kalarak patlamayı isabet ettir."
+   },
+   {
+    "ad": "Ejderha E'si",
+    "aciklama": "İçinden geçer, şampiyonda patlar ve yanan iz bırakır; kaçış yollarını kesmek için orman koridorlarına at."
+   },
+   {
+    "ad": "R yönü",
+    "aciklama": "Korkutma yol boyunca uygulanır; R'yi rakiplerin arasından geçecek şekilde kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E ile yavaşlat, W ile kalkan ve hızla yaklaş, Q ile güçlendirilmiş saldırı, saldırı ve Q tekrarı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Ejderha girişi",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "R ile korkutarak gir, W ile kalkan ve iyileştiren patlama, ejderha E'si, Q tekrarları ve son vuruş.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q saldırı sıfırlaması",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı sıfırlaması özelliğini korur; saldırıdan hemen sonra Q basarak hasarı hızlandır.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ölüyken Öfke",
+    "aciklama": "Yenilenen Shyvana Öfkeyi her zaman, öldüğünde bile yavaşça biriktirir; buna karşılık Öfke kazanımı biraz yavaşlatıldı.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Pul Zırh kaynakları",
+    "aciklama": "Şampiyon başına 1, destansı canavar başına 3 yük kazanırsın.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "E ve bekleme süresi",
+    "aciklama": "E'nin kullanım süresi ejderha formunda başlarsa bekleme süresine girmeyebilir; wiki bunu beklenmedik etkileşim olarak not ediyor, ileride düzeltilebilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Eski alışkanlıklar",
+    "aciklama": "Eski Shyvana'nın koni şeklindeki ejderha Q'su yok; ejderha Q'su artık tek hedefe son vuruş.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "W hızıyla yaklaş ve E ile yavaşlat."
+    },
+    {
+     "sampiyon": "Erken istilacı ormancılar",
+     "plan": "Pul Zırh birikene kadar karşılaşmalardan kaçın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Toplu dövüşen takımlar",
+     "plan": "Ejderha E'si ve W patlamasıyla alan hasarı ver."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip takımı korkutarak gir.",
+   "Ejderha E'siyle kaçış yollarını kes.",
+   "W ile kalkan ve iyileşme sağla.",
+   "Q'nun son vuruşunu kilit hedefe kullan."
+  ],
+  "makro": [
+   "Nesne savaşlarında Öfkeyi hazır tut.",
+   "Pul Zırh için büyük canavarlara öncelik ver.",
+   "Takım savaşları etrafında oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q tekrarları",
+    "hedef": "Antrenman Modu'nda Q tekrarlarını saldırılarla birleştirmeyi alıştır."
+   },
+   {
+    "adim": "2. W patlaması",
+    "hedef": "W patlamasını rakibe isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. Ejderha E'si",
+    "hedef": "Ejderha E'sini koridorlara atmayı alıştır."
+   },
+   {
+    "adim": "4. R yönü",
+    "hedef": "R ile rakiplerin arasından geçmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Öfkeyi savaş öncesi doldurmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Eski Shyvana alışkanlıklarıyla oynamak.",
+   "Öfke dolu değilken savaşa girip R'siz kalmak.",
+   "Ejderha E'sini boş alana atmak.",
+   "W patlamasını rakipten uzakta harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Shyvana",
+    "url": "https://wiki.leagueoflegends.com/en-us/Shyvana"
+   },
+   {
+    "ad": "Mobalytics: Reworked Shyvana Ability Reveal",
+    "url": "https://mobalytics.gg/lol/guides/shyvana-ability-reveal"
+   },
+   {
+    "ad": "Esports.net: Shyvana Rework Explained",
+    "url": "https://www.esports.net/wiki/guides/shyvana-rework-explained/"
+   },
+   {
+    "ad": "Sheep Esports: Shyvana's Reworked Kit",
+    "url": "https://www.sheepesports.com/us/lol/articles/shyvana-s-reworked-kit-revealed-ahead-of-patch-26-06/en"
+   },
+   {
+    "ad": "Insider Gaming: Shyvana VGU",
+    "url": "https://insider-gaming.com/league-of-legends-shyvanna-rework-vgu-fixes-her-most-frustrating-feature/"
+   },
+   {
+    "ad": "Mobalytics: How to Play New Shyvana",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-shyvana"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
