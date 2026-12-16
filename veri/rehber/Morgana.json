@@ -65,5 +65,271 @@
   "Erken oyun: Q ile koridor yakalamaları.",
   "Seviye 6: R ile takım savaşı.",
   "Rakipte çok kontrol varsa E değeri artar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Morgana, uzun süreli kökü, kontrol bağışıklığı veren kalkanı ve R'siyle rakipleri kilitleyen bir büyücüdür; destek, orta koridor ve ormanda oynanır. Pasifi Ruh Sömürüsü: şampiyonlara, büyük minyonlara ve orta ile büyük canavarlara verdiğin büyü hasarının bir kısmı kadar iyileşirsin. Q bir karanlık küre atar; ilk vurduğu rakibe hasar verip onu uzun süre kökler. W bir alanı birkaç saniye boyunca bozar; içindeki rakipler zamanla hasar alır ve bu hasar rakibin eksik canı arttıkça yükselir. Pasif her tetiklendiğinde W'nin bekleme süresi kısalır. E bir müttefike ya da kendine büyü hasarını emen bir kalkan verir; kalkan kırılana kadar hedef kontrol etkilerine bağışıktır. R yakındaki rakip şampiyonlara zincir bağlar, hasar verip yavaşlatır; birkaç saniye içinde zincirlerden kopamayanlar hasar alıp sersemler.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q'yu isabet ettirip W'yi üzerine atmak, E'yi müttefikini tehlikeli bir kontrolden korumak için saklamak ve R'yi Zhonya ile birlikte kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Morgana Q'yu rakibin kaçış yolunu kesecek şekilde atar, W'yi köklenen rakibin biraz arkasına koyar, E'yi rakip destekçinin kanca ya da sersemletmesi gibi kilit kontrolüne zamanlar, Sıçra ile rakip grubunun içine girip R ve Zhonya ile zincirleri koruyarak toplu sersemletme yapar.",
+   "guclu": [
+    "Q ile çok uzun kök",
+    "E ile kontrol bağışıklığı",
+    "R ile toplu sersemletme",
+    "W ile düşük canlı rakiplere yüksek hasar"
+   ],
+   "zayif": [
+    "Hareketliliği yok",
+    "Uzun bekleme süreleri",
+    "Q'ya bağımlı",
+    "Kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ile kökle ve W ile hasar ver."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile toplu sersemletme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Zhonya ile R kombinasyonu."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "E ile taşıyıcıyı koru ve R ile takım savaşlarını başlat."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Alistar, Blitzcrank, Leona ya da Nautilus gibi güçlü seviye 1 destekçilerine karşı E ile başla.",
+     "Diğer durumlarda Q ile başla."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "Q isabet ettiğinde W'yi rakibin biraz arkasına at.",
+     "E'yi rakip destekçinin kilit kontrolüne sakla; Thresh'e karşı Q'su mu E'si mi geleceğini düşün."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Sıçra ile gir, R ve Zhonya.",
+     "R'yi yalnız taşıyıcılara karşı da kullanabilirsin."
+    ]
+   }
+  ],
+  "dalga": [
+   "W ile dalga temizle ve çalıları kontrol et.",
+   "Görüş sağla.",
+   "Takım savaşlarında R ile toplu sersemletme.",
+   "Taşıyıcılarını E ile koru."
+  ],
+  "takas": [
+   {
+    "ad": "Q - W",
+    "aciklama": "Q kökü sırasında W'yi rakibin altına at; W eksik cana göre daha fazla hasar verir."
+   },
+   {
+    "ad": "E zamanlaması",
+    "aciklama": "E'yi rakibin kilit kontrolüne sakla; iki kontrol etkisi olan yeteneklerde ilk etki kalkanı kırarsa ikincisi uygulanabilir."
+   },
+   {
+    "ad": "R ve Zhonya",
+    "aciklama": "Hedeflenemez olmak R'nin zincirlerini koparmaz; Zhonya sırasında da ikinci aşama sersemletir."
+   },
+   {
+    "ad": "Pasif ve W",
+    "aciklama": "Pasifin her tetiklenmesi W'nin bekleme süresini kısaltır; W kendi bekleme süresini de kısaltabilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Q ile kökle ve W'yi rakibin altına at.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Sıçra Q",
+    "tuslar": [
+     "F",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Sıçra ve hemen Q; Q'nun isabet edeceğini görünce W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzaktan giriş",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "F",
+     "R",
+     "AA",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q - W, kendine E, hemen Sıçra ve R; zinciri korurken saldır ve W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "F",
+     "Q",
+     "W",
+     "R",
+     "Zhonya"
+    ],
+    "aciklama": "Sıçra ile rakip grubuna gir, Q - W, R ve Zhonya.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Menzildeyken R, hemen Sıçra - Q - W ve saldırılar.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q başlangıç noktası",
+    "aciklama": "Q her zaman ilk kullanıldığı konumdan atılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E ve kendi kontrolü",
+    "aciklama": "E kendi ya da müttefik kontrollerine ve yakın görüşe karşı koruma sağlamaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W çalı kontrolü",
+    "aciklama": "W ile çalıları güvenli bir mesafeden kontrol edebilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Zoe uyutması",
+    "aciklama": "E'yi Zoe'nin uyutması gibi kilit kontrollere karşı kullan.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Hareketliliğin yok; Q'yu doğru zamanda at."
+    },
+    {
+     "sampiyon": "Kontrolsüz ve hareketli rakipler",
+     "plan": "E'nin değeri düşer; Q'yu atılımlarından sonra at."
+    },
+    {
+     "sampiyon": "Thresh",
+     "plan": "E'yi Q'suna mı E'sine mi saklayacağını düşün."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kontrol ağırlıklı girişçiler",
+     "plan": "E ile girişlerini boşa çıkar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile taşıyıcıyı rakip kontrolünden koru.",
+   "Q ile öncelikli hedefi kökle.",
+   "R ve Zhonya ile toplu sersemletme.",
+   "W ile düşük canlı rakipleri bitir."
+  ],
+  "makro": [
+   "Görüş sağla.",
+   "Q ile fırsat yakala.",
+   "Takım savaşlarında E'yi doğru zamanda kullan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - W",
+    "hedef": "Antrenman Modu'nda Q - W kombosunu alıştır."
+   },
+   {
+    "adim": "2. E zamanlaması",
+    "hedef": "E'yi gelen kontrole zamanlamayı alıştır."
+   },
+   {
+    "adim": "3. Sıçra - R",
+    "hedef": "Sıçra - R - Zhonya kombosunu alıştır."
+   },
+   {
+    "adim": "4. Q açısı",
+    "hedef": "Q'yu rakibin kaçış yoluna atmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi kilit kontrollere saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi rastgele kullanıp kilit kontrole karşı hazır olmamak.",
+   "Q'yu rastgele atmak.",
+   "R'yi Zhonya olmadan riskli girişlerde kullanmak.",
+   "Konumunu kaybetmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Morgana",
+    "url": "https://wiki.leagueoflegends.com/en-us/Morgana"
+   },
+   {
+    "ad": "OP.GG: Morgana Support",
+    "url": "https://www.op.gg/champions/morgana/build/support"
+   },
+   {
+    "ad": "Mobalytics: Morgana kombolar",
+    "url": "https://mobalytics.gg/lol/champions/morgana/combos"
+   },
+   {
+    "ad": "Actioner's Morgana Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-actioners-morgana-support-guide-589276"
+   },
+   {
+    "ad": "Morgana Support Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/morgana-support-build-guides-runes-items-abilities-and-more-patch-1420-434b3716"
+   },
+   {
+    "ad": "The Fallen: Morgana Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-8-the-fallen-morgana-support-492777"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
