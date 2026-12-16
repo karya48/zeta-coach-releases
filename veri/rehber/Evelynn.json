@@ -70,5 +70,254 @@
   "Seviye 6: kamuflaj ile gerçek güç başlangıcı.",
   "İlk büyü gücü eşyasıyla tek kombo öldürme.",
   "Orta oyun: görünmez yakalamalar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Evelynn, seviye 6'dan sonra kamuflajla görünmez dolaşan ve tek kombo ile taşıyıcıları öldüren bir büyü gücü suikastçı ormancıdır. Pasifi savaş dışında Şeytan Gölgesi verir: düşük candayken hızla iyileşirsin ve seviye 6'dan itibaren kamufle olursun. W (Cazibe) hedefi lanetler; lanet yeterince beklerse bir sonraki saldırın ya da yeteneğin onu büyüler ve büyü direncini düşürür, erken tetiklersen yalnızca yavaşlatır. E Gölge'den kullanıldığında güçlenip seni hedefe çeker, R ise düşük canlı rakipleri infaz edip seni geriye ışınlar.",
+   "zorluk": "Zor",
+   "ogrenme": "Seviye 6'ya kadar güvenle çiftçilik yapmak, W lanetinin tam yüklenmesini beklemek ve R'yi infaz eşiğinde kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Evelynn W'yi kamuflajdayken atar (W kamuflajı bozmaz), lanet dolunca güçlendirilmiş E ile girip garantili büyüleme yapar, R'yi geriye doğru kullanarak E menziline ışınlanır, rakibin kontrol gözlerini ve kuleleri hesaba katarak dolaşır ve R ile Çarp'ı birleştirerek Ejderha ve Baron çalar.",
+   "guclu": [
+    "Seviye 6'dan sonra kamuflaj ile görünmez baskınlar",
+    "R ile alan infazı ve kaçış",
+    "W ile büyüleme ve büyü direnci düşürme",
+    "Aynı koridora tekrar tekrar baskın yapabilme"
+   ],
+   "zayif": [
+    "Seviye 6'ya kadar çok zayıf; erken istilalara açık",
+    "W'nin tam etkisi zaman ister",
+    "Kontrol gözü ve gerçek görüş kamuflajını bozar",
+    "Takım savaşlarında ön hatta etkisiz"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Güçlü erken ormancılardan (Lee Sin, Xin Zhao) kaçın, çiftçiliğe odaklan; yalnızca kontrol yeteneği güçlü müttefiklerle baskın yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "Kamuflaj ve R ile gerçek bir suikastçıya dönüşürsün."
+   },
+   {
+    "evre": "İlk eşyalar",
+    "durum": "çok güçlü",
+    "not": "Kırılgan hedefleri tek kombo ile öldürürsün."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler toplu gezer; yakalama fırsatları azalır. R ile alan hasarı ve hedef çalma değerlidir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-5",
+    "yap": [
+     "Q ile başla ve kampları hızla temizle; Q bekleme süresindeyken W - Q ile kampı büyüleyip hızlandır.",
+     "Kontrol yeteneği güçlü bir müttefik varsa W ile rakibi büyüleyip Sıçra harcatmaya zorla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 baskını",
+    "yap": [
+     "Kamuflajda yaklaş, W at ve lanetin dolmasını bekle.",
+     "Lanet dolunca Gölge'den güçlendirilmiş E ile gir ve büyüle, Q ile hasar ver, R ile bitir."
+    ]
+   },
+   {
+    "evre": "Kaçış",
+    "yap": [
+     "R ile hasar verirken geriye ışınlanırsın; tehlikedeysen R'yi kaçış için kullan.",
+     "R'nin hasarı W lanetini tetikler; kaçarken rakibi yavaşlat ya da büyüle."
+    ]
+   }
+  ],
+  "dalga": [
+   "Seviye 6'ya kadar çiftçilik ve Nehir Yengeci öncelikli.",
+   "Seviye 6'dan sonra koridorları sürekli dolaş; baskın yapılan koridora tekrar geri dönmekten çekinme.",
+   "Rakibin kontrol gözlerini ve kulelerini takip et; bunlar kamuflajını bozar.",
+   "R ve Çarp ile Ejderha ve Baron'u çalmaya hazır ol."
+  ],
+  "takas": [
+   {
+    "ad": "Lanet zamanlaması",
+    "aciklama": "W lanetinin dolması için yaklaşık 2,5 saniye bekle; erken tetiklersen yalnızca yavaşlatır, beklersen büyüler ve büyü direncini düşürür. Lanetli hedefin peşinden koşmak yerine güçlendirilmiş E'yi kullan."
+   },
+   {
+    "ad": "W kamuflajı bozmaz",
+    "aciklama": "Cazibe'yi kullanmak Şeytan Gölgesi'ni bozmaz; W'yi gizlenmişken at."
+   },
+   {
+    "ad": "Güçlendirilmiş E",
+    "aciklama": "Şeytan Gölgesi'ne girince E bekleme süresinden çıkar ve güçlenir: ek hasar verir ve seni hedefe çeker. Gölge'nin algılama menzili E'den biraz uzun olduğu için zamanlamaya dikkat et."
+   },
+   {
+    "ad": "R yönü",
+    "aciklama": "R hasarı imleç yönüne verir ve sen ters yöne ışınlanırsın; hem infaz hem kaçış için yönü bilinçli seç."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel baskın",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Lanet dolunca güçlendirilmiş E ile gir ve büyüle, Q ile hasar ver, R ile bitir.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Geriye R ile giriş",
+    "tuslar": [
+     "W",
+     "R",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Lanet dolarken R'yi rakibe doğru kullanıp E menziline ışınlan; E lanetini tetikler ve garantili Q gelir.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Kaçış R",
+    "tuslar": [
+     "W",
+     "R"
+    ],
+    "aciklama": "Lanetli rakibe R kullan: R hasarı laneti tetikler, rakip yavaşlar ya da büyülenir ve sen uzaklaşırsın.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R sonrası Gölge",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "R, Şeytan Gölgesi'nin bekleme süresini kısaltır; R'den yaklaşık 0,75 saniye sonra yeniden gizlenirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Büyü direnci düşürme",
+    "aciklama": "Büyüleme tetiklendiğinde rakip şampiyonlar 4 saniye boyunca büyü direncinin büyük kısmını kaybeder; tam kombonu bu pencerede yap.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W mana iadesi",
+    "aciklama": "Büyüleme tam dolu tetiklendiğinde W'nin mana maliyeti iade edilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Erken istilalar",
+    "aciklama": "Kamuflaj seviye 6'dan önce yoktur ve W kurulum ister; istilaya açık olduğunu bilerek seviye 3'te W al.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Hedef çalma",
+    "aciklama": "R ile Çarp'ı birlikte doğru zamanda kullanarak Ejderha ve Baron'u çalabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tekrar baskın",
+    "aciklama": "Aşırı saldırgan koridorcuları, baskından sonra tekrar tekrar ziyaret ederek cezalandır.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Lee Sin",
+     "plan": "Erken oyunda istila eder; seviye 6'ya kadar savaşa girme."
+    },
+    {
+     "sampiyon": "Xin Zhao",
+     "plan": "Erken düelloda çok güçlüdür; kamplarını koru ve takımından destek iste."
+    },
+    {
+     "sampiyon": "Görüş ağırlıklı takımlar",
+     "plan": "Kontrol gözleri kamuflajını bozar; görüşsüz alanlardan dolaş."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Çiftçi ormancılar",
+     "plan": "Seviye 6'dan sonra sürekli koridorlara baskın yaparak oyunu aç."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşında ön hatta girme; kamuflajla kanattan yaklaş ve taşıyıcıyı hedefle.",
+   "R'yi birden fazla düşük canlı rakibe isabet ettir ve geriye ışınlanarak çık.",
+   "Rakip toplu gezerken yalnız kalan hedefleri bekle.",
+   "Kaçış R'si için her zaman bir çıkış yolu bırak."
+  ],
+  "makro": [
+   "Seviye 6'ya kadar çiftçiliğe odaklan, ardından sürekli dolaş.",
+   "Kontrol gözlerini ve kuleleri takip ederek görünmeden hareket et.",
+   "Hedeflerde R ve Çarp ile çalma fırsatlarını kolla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Lanet zamanlaması",
+    "hedef": "Antrenman Modu'nda W atıp lanetin dolmasını bekleyip E ile tetikle."
+   },
+   {
+    "adim": "2. Güçlendirilmiş E",
+    "hedef": "Gölge'ye girip E menzilini öğren."
+   },
+   {
+    "adim": "3. R yönü",
+    "hedef": "R'yi farklı yönlere kullanıp ışınlanma yönünü öğren."
+   },
+   {
+    "adim": "4. Kamp temizliği",
+    "hedef": "Q - E - W - Q sırasıyla kampları hızla temizle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta seviye 6'ya kadar savaşa girmemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Seviye 6'dan önce güçlü ormancılarla savaşmak.",
+   "W lanetini erken tetikleyip büyüleme yerine yavaşlatma almak.",
+   "Lanetli rakibin peşinden yürümek.",
+   "Kontrol gözlerini görmezden gelip açığa çıkmak.",
+   "R'yi kaçış yolu bırakmadan kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Evelynn",
+    "url": "https://wiki.leagueoflegends.com/en-us/Evelynn"
+   },
+   {
+    "ad": "League of Legends Wiki: Evelynn/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Evelynn/Strategy"
+   },
+   {
+    "ad": "Colingogo's Challenger Evelynn Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s12-colingogos-challenger-evelynn-guide-581002"
+   },
+   {
+    "ad": "Stalk and Seduce by PsiGuard (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/stalk-and-seduce-515648"
+   },
+   {
+    "ad": "Mobalytics: Evelynn rehberi ve kombolar",
+    "url": "https://mobalytics.gg/blog/evelynn-rework-guide-builds-combos-synergies/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
