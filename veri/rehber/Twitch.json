@@ -72,5 +72,267 @@
   "Seviye 2-6: Q ile pusu gank'leri.",
   "İki eşya sonrası takım savaşı.",
   "Geç oyun: R ile delici çoklu hasar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Twitch, görünmezlikten saldıran ve zehir yükleriyle hasar veren bir nişancıdır; alt koridorda, bazen ormanda ve destekte oynanır. Pasifi Ölümcül Zehir: saldırıların hedefe zehir yükü koyar (en fazla 6); zehir zamanla gerçek hasar verir. Q (Pusu) kısa gecikmeden sonra görünmez olursun ve hız kazanırsın; saldırmak, W ya da E kullanmak görünmezliği bitirir. Görünmezlikten çıkınca kısa süre saldırı hızı kazanırsın. W (Zehir Fıçısı) bir noktaya fıçı atar; patlayınca alandaki rakiplere zehir yükü koyar, onları yavaşlatır ve alanı görünür kılar. E (Bulaştır) çevredeki zehirli tüm rakiplere yük sayısına göre artan hasar verir. R (Ateş ve Dua Et) bir süre saldırı gücü ve büyük saldırı menzili kazanırsın; saldırıların yolundaki tüm rakiplere vuran delici oklara dönüşür.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce W ve saldırılarla zehir yüklerini 6'ya çıkarıp E ile patlatmayı öğren. Sonra Q ile görünmez yaklaşıp savaşa yandan ya da arkadan girmeyi çalış.",
+   "tavan": "Usta bir Twitch Q ile görünmezken rakip arka hattın yanına geçer, W - R ile girip delici oklarla birden fazla hedefe vurur, E'yi saldırı animasyonunun ortasında kullanarak beklenmedik ani hasar verir, baskın yediğinde görünmezliğe girerken son anda yön değiştirir ve seviye 2 baskın gücünü (ormanda) kullanır.",
+   "guclu": [
+    "Q ile görünmez girişler",
+    "R ile takım savaşlarında delici saldırılar",
+    "E ile çok hedefe ani hasar",
+    "Geç oyunda yüksek hasar"
+   ],
+   "zayif": [
+    "Kırılgan",
+    "Erken koridorda zayıf",
+    "Mana bağımlı",
+    "Görünmezlik kontrol totemleriyle bozulabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Destek kontrolüyle Q - W ile saldırı."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridor savaşları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Görünmez gezinti ve takım savaşları."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "R ile toplu hasar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W ve saldırılarla zehir yükle, 6'da E.",
+     "Desteğin kontrolünü bekle."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q ile görünmez yaklaşıp saldırı - W ile gir.",
+     "Baskın yersen Q ile görünmezliğe gir ve son anda yön değiştir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q - W - R - saldırı ve azami yükte E.",
+     "Görünmez gezintilere çık."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile görünmez gezinti ve baskın yap.",
+   "Eve dönerken Q ve hemen eve dön ile görünmez geri dön.",
+   "Takım savaşlarında yandan ya da arkadan gir.",
+   "Toplayıcı (The Collector) zehir hasarıyla infaz sağlar."
+  ],
+  "takas": [
+   {
+    "ad": "Zehir yükü",
+    "aciklama": "E'den önce olabildiğince çok yük biriktir; erken kullanmak etkisini düşürür."
+   },
+   {
+    "ad": "Görünmez giriş",
+    "aciklama": "Q ile yaklaş; ilk saldırı görünmezliği bitirir ama saldırı hızı kazandırır."
+   },
+   {
+    "ad": "R delme",
+    "aciklama": "R sırasında saldırıların yolundaki tüm rakiplere vurur; rakipleri çizgide yakala."
+   },
+   {
+    "ad": "Kontrol totemi",
+    "aciklama": "Kontrol totemleri ve Kehanet Merceği görünmezliğini bozar."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "W",
+     "AA",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W ve azami zehir yüküne kadar saldır, sonra E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Görünmez açılış",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ile görünmez yaklaş, saldır ve W, saldırılara devam et, E ile ani hasar.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "Q",
+     "W",
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q, görünmezken W ve hemen R, saldırılar ve azami yükte E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzaktan giriş",
+    "tuslar": [
+     "W",
+     "R",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W, R ve Q'yu hızla kullan, saldır ve azami yükte E.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı ortasında E",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E'yi saldırı animasyonunun ortasında kullanarak beklenmedik ani hasar ver.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Görünmez eve dönüş",
+    "aciklama": "Q'yu kullan ve görünmez olmadan önce eve dönüşü başlat; dönüş sırasında görünmez kalırsın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Son kare yön değişimi",
+    "aciklama": "Baskın yersen bir yöne koş ve tam görünmez olmadan önceki son anda ters yöne dön.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Toplayıcı",
+    "aciklama": "Pasif tek başına çok hasar vermez ama The Collector ile ölümcül bir infaz aracına dönüşür.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Ormanda seviye 2",
+    "aciklama": "Orman Twitch'in seviye 2'si çok güçlüdür; orta ya da üst koridora erken baskın yap.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücü nişancılar",
+     "plan": "Desteğinle seviye 6'ya kadar güvenli oyna."
+    },
+    {
+     "sampiyon": "Kontrol totemiyle görüş kuran takımlar",
+     "plan": "Görünmezlik rotanı değiştir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz nişancılar",
+     "plan": "Görünmez yandan girişle tam saldırı."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Q ile görünmez yandan ya da arkadan gir.",
+   "R ile rakipleri çizgide yakalayıp delici saldırılarla vur.",
+   "E ile birden fazla rakibe ani hasar ver.",
+   "W ile yavaşlat ve kiting yap."
+  ],
+  "makro": [
+   "Görünmez gezintilerle diğer koridorlara baskı kur.",
+   "Geç oyuna doğru ölçeklen.",
+   "Takım savaşlarında doğru açıyı bekle."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Zehir yükü",
+    "hedef": "Antrenman Modu'nda 6 yük ve E'yi alıştır."
+   },
+   {
+    "adim": "2. Görünmez giriş",
+    "hedef": "Q ile görünmez yaklaşıp girmeyi alıştır."
+   },
+   {
+    "adim": "3. R açısı",
+    "hedef": "R ile rakipleri çizgide yakalamayı alıştır."
+   },
+   {
+    "adim": "4. Eve dönüş",
+    "hedef": "Q + eve dönüş hilesini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta takım savaşı açısına odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi az yükle kullanmak.",
+   "Görünmezken kontrol totemine yakalanmak.",
+   "Takım savaşının önünden girmek.",
+   "Manayı tüketmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Twitch kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Twitch/combos"
+   },
+   {
+    "ad": "Mobalytics: Twitch kombolar (temel)",
+    "url": "https://mobalytics.gg/lol/champions/twitch/combos"
+   },
+   {
+    "ad": "MOBAfire: Wunonn's Rank 1 Twitch Bible",
+    "url": "https://www.mobafire.com/league-of-legends/build/wunonns-rank-1-twitch-bible-adc-guide-patch-15-10-645460"
+   },
+   {
+    "ad": "Strafe: Twitch Guide",
+    "url": "https://www.strafe.com/articles/read/twitch-guide/"
+   },
+   {
+    "ad": "Mobalytics: Twitch Jungle Expert Guide",
+    "url": "https://mobalytics.gg/lol/champions/twitch/expert-videoguide/jungle"
+   },
+   {
+    "ad": "MOBAfire: Twitch AP Support",
+    "url": "https://www.mobafire.com/league-of-legends/build/twitch-ap-support-the-invisible-ambush-master-642653"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
