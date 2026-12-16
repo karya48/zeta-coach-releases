@@ -72,5 +72,264 @@
   "Seviye 2-3: E ile koridor baskısı.",
   "İlk eşya ile kule kuşatması.",
   "Geç oyun: uzun menzilli taşıyıcı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Tristana, seviye atladıkça menzili artan ve roket atlayışıyla zincir öldürmeler yapabilen bir nişancıdır; çoğunlukla alt koridorda, bazen ortada oynanır. Pasifi Nişan Al: seviye atladıkça saldırı, E ve R menzilin artar. Q (Seri Ateş) kısa süre saldırı hızını büyük ölçüde artırır; bombalı hedefe vurdukça bekleme süresi kısalır. W (Roket Atlayışı) bir noktaya sıçrar, inişte hasar verip yavaşlatırsın; şampiyon öldürmesi ya da asisti ile ve azami yüklü bombayı patlatarak bekleme süresi sıfırlanır. Atlarken kontrol yersen atlayış kesilir. E (Patlayıcı Yük) pasif olarak bir birimi öldürdüğünde çevreye şarapnel hasarı verir; aktif olarak bir rakibe ya da kuleye bomba koyarsın. Bomba kısa süre sonra patlar; saldırıların ve yeteneklerin her vuruşta onu güçlendirir. R (Yok Edici Atış) bir rakibe dev bir gülle atarak hasar verir ve onu geri iter.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E'yi koyup Q ile hızla yükleyerek patlatmayı öğren; W'yi bir kaçış için sakla ve yalnızca sıfırlama garantiliyse saldırı için kullan.",
+   "tavan": "Usta bir Tristana W ile atlarken havada E koyar, bombayı azami yüke getirip W sıfırlamasıyla zincir öldürme yapar, W - E - R - Sıçra ile rakibi kendi takımına iter (insec), R'yi rakip dalışçıyı uzaklaştırmak için savunmada kullanır ve E ile kuleleri hızla yıkar.",
+   "guclu": [
+    "W sıfırlamalarıyla zincir öldürmeler",
+    "Geç oyunda uzun menzil ve yüksek hasar",
+    "Kuleleri hızla yıkma",
+    "R ile kendini koruma"
+   ],
+   "zayif": [
+    "W kontrolle kesilir",
+    "Sıfırlama olmadan saldırgan W tehlikeli",
+    "Pasif nedeniyle dalgayı dondurmak zor",
+    "Orta oyunda biraz zayıflar"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "E ve W ile güçlü erken saldırılar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile tam saldırı ve koruma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "orta",
+    "not": "Kule ve nesne baskısı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Uzun menzil ve saldırı hızı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E ile dalgayı güvenle temizle.",
+     "Desteğin kontrol uyguladığında E - Q ile tam saldırı."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Ormancı baskın yaparsa W ile rakip nişancıya atla.",
+     "Bir W'yi kaçış için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - Q ve bomba patlamadan hemen önce R.",
+     "Rakip dalışçıyı R ile uzaklaştır."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ile kuleleri hızla yık.",
+   "Pasif şarapnel nedeniyle dalgayı dondurmak zordur; dalga yönetimini buna göre planla.",
+   "Geç oyunda menzilini kullanarak arka hattan saldır.",
+   "W'yi yalnızca sıfırlama garantiliyse saldırgan kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Bomba yükleme",
+    "aciklama": "E koyduktan sonra Q ile saldırarak bombayı hızla yükle."
+   },
+   {
+    "ad": "W sıfırlaması",
+    "aciklama": "Şampiyon öldürmesi, asisti ve azami yüklü bomba patlaması W'yi sıfırlar."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R'yi bomba patlamak üzereyken kullan; bomba itme bitene kadar patlamaz."
+   },
+   {
+    "ad": "W kesilmesi",
+    "aciklama": "Atlarken kontrol yersen atlayış kesilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E, Q, saldırılar ve R ile bitir.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Giriş",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Hedefe W ile atlarken E ve R, sonra saldırılar.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Insec",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "F",
+     "Q",
+     "AA",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "W, E, R ve Sıçra ile rakibi takımına it; Q, saldırılar, sıfırlanan W ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Havada E",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "W sırasında yetenek, sihirdar büyüsü ve eşya kullanabilirsin; havada E koyarak girişi hızlandır.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Klon sıfırlaması",
+    "aciklama": "Klonları öldürmek ya da onlarda bomba patlatmak da W'yi sıfırlar; bu kasıtsız olabilir.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Bombalı R",
+    "aciklama": "Bomba itme bitene kadar patlamaz; R'yi bomba patlamak üzereyken kullan.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Bir W'yi sakla",
+    "aciklama": "Sıfırlama garanti değilse her zaman bir W'yi kaçış için sakla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Savunma R",
+    "aciklama": "Rakip dalışçı üzerine atladığında R ile onu geri it.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sert kontrollü destekler",
+     "plan": "W kesilebilir; kontrollerini harcatmadan atlama."
+    },
+    {
+     "sampiyon": "Uzun menzilli nişancılar (erken)",
+     "plan": "E ile dalgayı temizleyip seviye bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz nişancılar",
+     "plan": "W - E - R ile tam saldırı."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Arka hatta uzun menzilden saldır.",
+   "W sıfırlamalarıyla zincir öldürme ara.",
+   "R ile dalışçıları uzaklaştır.",
+   "Bombayı kilit hedefe koy."
+  ],
+  "makro": [
+   "E ile kuleleri hızla yık.",
+   "Geç oyuna doğru ölçeklen.",
+   "Ormancınla erken baskınlarda W ile katıl."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda bombayı hızla yüklemeyi alıştır."
+   },
+   {
+    "adim": "2. Havada E",
+    "hedef": "W sırasında E koymayı alıştır."
+   },
+   {
+    "adim": "3. Insec",
+    "hedef": "W - E - R - Sıçra dizisini alıştır."
+   },
+   {
+    "adim": "4. R zamanlaması",
+    "hedef": "Bomba patlamadan R kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta bir W'yi kaçış için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Sıfırlama garantisi olmadan saldırgan W kullanmak.",
+   "Kontrol yeteneklerine atlamak.",
+   "R'yi rakibi kendi takımından uzaklaştırmak için yanlış kullanmak.",
+   "E'yi kule baskısı için kullanmayı unutmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Tristana Guide (649607)",
+    "url": "https://www.mobafire.com/league-of-legends/build/649607"
+   },
+   {
+    "ad": "League of Legends Wiki: Tristana",
+    "url": "https://wiki.leagueoflegends.com/en-us/Tristana?oldid=3992210"
+   },
+   {
+    "ad": "Tacter: Tristana ADC Guide",
+    "url": "https://tacter.com/lol/guides/tristana-adc-build-guides-runes-items-and-abilities-641102d3"
+   },
+   {
+    "ad": "Mobalytics: Tristana kombolar",
+    "url": "https://mobalytics.gg/lol/champions/tristana/combos?iRole=ADC"
+   },
+   {
+    "ad": "League of Legends Wiki: Tristana notları",
+    "url": "https://wiki.leagueoflegends.com/en-us/Tristana"
+   },
+   {
+    "ad": "MOBAfire: A Bronzie's In-Depth Guide to Tristana",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-bronzies-in-depth-guide-to-tristana-in-season-13-604436"
+   },
+   {
+    "ad": "MOBAfire: Tristana Best Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/tristana-best-guide-for-season-8-unkillable-518657"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
