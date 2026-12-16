@@ -82,5 +82,266 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Devastating Charge"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Hecarim, hareket hızıyla saldırı gücü kazanan ve haritada en hızlı koşan şampiyonlardan biri olan bir ormancı dövüşçüdür. Pasifi ek hareket hızının bir kısmını saldırı gücüne çevirir. Q çevresindeki rakiplere hasar verir ve isabet ettikçe yük kazanıp daha fazla hasar verir ve bekleme süresi kısalır. W birkaç saniye çevreye hasar verir, direnç kazandırır ve yakındaki rakiplerin aldığı hasarın bir kısmı kadar iyileştirir. E giderek hızlanır ve birimlerin içinden geçer; bir sonraki saldırı koşulan mesafeye göre daha fazla hasar verip rakibi geri iter. R hayalet süvarilerle ileri atılır ve inişte rakipleri korkutur.",
+   "zorluk": "Orta",
+   "ogrenme": "Kampları hızla temizleyip Q yüklerini savaştan önce doldurmak ve E ile koşup saldırıyla rakibi takımına doğru itmek ilk adımlardır.",
+   "tavan": "Usta bir Hecarim kampları sürükleyerek temizler, savaştan önce Q yüklerini canavar ya da minyonlarda doldurur, E'yi rakip Sıçra yapsa bile hâlâ aktif olacak şekilde zamanlar, R ve E atılımları sırasında Q ve W kullanır ve R'yi toplu rakiplere uzun mesafeden atarak korkutma süresini artırır.",
+   "guclu": [
+    "Haritanın en hızlı şampiyonlarından; baskın ve dolaşma gücü yüksek",
+    "R ile toplu korkutma ve takım savaşı başlatma",
+    "W ile savaşlarda yüksek iyileşme",
+    "Hızlı ve sağlıklı orman temizliği"
+   ],
+   "zayif": [
+    "Yavaşlatma ve kontrol yetenekleri hızını keser",
+    "Geç oyunda etkisi düşer (40 dakika sonrası en zayıf)",
+    "Kökte ya da yere çakılmışken E'nin ek menzilini kaybeder",
+    "Çok saldırgan oynanırsa takımdan kopup ölür"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Hızlı temizlik ve seviye 3'ten itibaren saldırgan baskınlar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile uzaktan baskın ve toplu korkutma."
+   },
+   {
+    "evre": "İlk eşyalar",
+    "durum": "çok güçlü",
+    "not": "Hız ve hasar birlikte artar; en güçlü dönemi 0-25 dakika."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Etkisi azalır; kontrol yeteneklerine karşı dikkatli ol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Kamp temizliği",
+    "yap": [
+     "Kampları sürükleyerek temizle; Q yüklerini koru.",
+     "Tam temizlik, ardından tek bir eylem (baskın, istila ya da hedef) ve üsse dönüş ritmini kullan."
+    ]
+   },
+   {
+    "evre": "Baskın",
+    "yap": [
+     "E'yi rakibin Sıçra'sından sonra da aktif kalacak kadar erken aç ve rakibi koridorcuna doğru it.",
+     "Hayalet ile gözlerin yanından geçip baskın yapabilirsin."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile koş, R ile gir, havada W, saldırı, Q ve saldırı.",
+     "R'nin korkutma süresi koşulan mesafeyle artar; uzaktan kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kampları hızla temizle ve sürükleyerek Q yüklerini koru.",
+   "Güçlü düellocu olduğun için zayıf ormancıları istila et.",
+   "Savaştan önce Q yüklerini kamp, minyon ya da hedef üzerinde doldur.",
+   "En güçlü döneminde (0-25 dakika) oyunu bitirmeye çalış."
+  ],
+  "takas": [
+   {
+    "ad": "Q yükleri",
+    "aciklama": "Q bir rakibe isabet ettikçe yük kazanır; yükler hasarı artırır ve bekleme süresini kısaltır. Yüklü Q, yüksüz Q'dan çok daha güçlüdür."
+   },
+   {
+    "ad": "E mesafesi",
+    "aciklama": "E ne kadar uzun koşarsan bir sonraki saldırı o kadar çok hasar verir ve rakibi o kadar uzağa iter."
+   },
+   {
+    "ad": "W iyileşme",
+    "aciklama": "W sırasında yakındaki rakiplerin aldığı hasarın bir kısmı kadar iyileşirsin; takım savaşında en değerli anı budur."
+   },
+   {
+    "ad": "Atılım sırasında yetenek",
+    "aciklama": "Hecarim atılımları sırasında tüm yeteneklerini kullanabilir; R ve E sırasında Q ve W kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel savaş",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile hedefe koş, menzile girince W, saldırı ile it, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile kısa savaş",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile koş, R ile gir, havada W, saldırı, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Arkadan itme",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile koş ve rakibin arkasına geç, W ve Q kullan, saldırıyı ancak arkasındayken yap: rakibi takımına doğru itersin.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "R sırasında Q",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "R animasyonu sırasında Q kullanarak Phase Rush, Black Cleaver ya da Conqueror yüklerini toplarsın.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Atılım sırasında yetenek",
+    "tuslar": [
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "R ve E sırasında diğer yeteneklerini kullanabilirsin; R inerken W ve Q'yu bitirmiş olursun.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q yükü önceden",
+    "aciklama": "Savaştan önce Q yüklerini kamplarda, minyonlarda ya da hedeflerde doldur; tam yükle girmek bekleme süresini ciddi azaltır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R ile duvar",
+    "aciklama": "R ince duvarlardan geçebilir; beklenmedik girişler ve kaçışlar için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E kökte çalışmaz",
+    "aciklama": "Köklendiğinde ya da yere çakıldığında E'nin ek saldırı menzilini kaybedersin ve köklüyken güçlendirilmiş saldırı kullanılmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hayalet ile baskın",
+    "aciklama": "Erken baskınlarda Hayalet ile gözlerin yanından geçip E'yi Sıçra sonrasında da aktif kalacak şekilde aç.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Jarvan IV'e karşı",
+    "aciklama": "Jarvan IV'ün E - Q kombosundan kaçarsan eşit eşyalarla ve Q yükleriyle düelloyu kazanırsın.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrol ağırlıklı ormancılar",
+     "plan": "Yavaşlatma ve köklenme hızını keser; kontrol yeteneklerini harcattıktan sonra gir."
+    },
+    {
+     "sampiyon": "Jarvan IV",
+     "plan": "Yüksek elolarda zor; E - Q kombosundan kaçarsan kazanırsın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Zayıf erken ormancılar",
+     "plan": "İstila edip kamplarından çıkar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile toplu rakiplere uzun mesafeden gir.",
+   "W ile iyileşerek ön hatta dayan.",
+   "E ile rakip taşıyıcıyı takımına doğru it.",
+   "Kontrol yetenekleri harcanmadan girme."
+  ],
+  "makro": [
+   "Tam temizlik, bir eylem, üsse dönüş ritmini koru.",
+   "En güçlü döneminde oyunu bitirmeye çalış.",
+   "Hızınla haritanın her yerinde baskı kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kamp sürükleme",
+    "hedef": "Antrenman Modu'nda kampları sürükleyerek temizlemeyi alıştır."
+   },
+   {
+    "adim": "2. Q yükü",
+    "hedef": "Q yüklerini koruyarak hasarı gözle."
+   },
+   {
+    "adim": "3. E itme açısı",
+    "hedef": "Kuklanın arkasına geçip istediğin yöne itmeyi alıştır."
+   },
+   {
+    "adim": "4. R sırasında yetenek",
+    "hedef": "R sırasında W ve Q kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta savaştan önce Q yüklerini doldurmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yüksüz Q ile savaşa girmek.",
+   "E'yi çok erken açıp rakibe ulaşmadan bitmesi.",
+   "Takımdan kopup derine girmek.",
+   "R'yi kontrol yetenekleri hazırken kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Hecarim",
+    "url": "https://wiki.leagueoflegends.com/Hecarim"
+   },
+   {
+    "ad": "Doaenel's Hecarim Guide, 4M mastery (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/4-000-000-mastery-doaenels-season-11-hecarim-guide-588782"
+   },
+   {
+    "ad": "Challenger Hecarim Build Guide by Huncho1v9 (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/14-8-challenger-hecarim-build-guide-by-huncho1v9-636454"
+   },
+   {
+    "ad": "Tacter: Hecarim Jungle rehberi",
+    "url": "https://www.tacter.com/lol/guides/hecarim-jungle-build-guides-runes-items-and-abilities-6d5cd83f"
+   },
+   {
+    "ad": "Mobalytics: Hecarim kombolar",
+    "url": "https://mobalytics.gg/lol/champions/hecarim/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
