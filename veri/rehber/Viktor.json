@@ -68,5 +68,229 @@
   "İlk yükseltme (genelde E).",
   "Seviye 6: R ile alan hasarı.",
   "Geç oyun: tüm yükseltmelerle güçlü büyücü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Viktor (Aralık 2024'te yenilendi), yeteneklerini yükselterek güçlenen bir büyücüdür; orta koridorda oynanır. Pasifi Görkemli Evrim: rakipleri öldürdükçe Hex Parçası kazanırsın (top minyonları, süper minyonlar ve destansı canavarlar daha fazla, şampiyonlar çok daha fazla verir). Her 100 parçada bir yeteneğin kalıcı olarak güçlenir; tüm temel yetenekler güçlendikten sonra 100 parça daha toplayarak R'yi güçlendirirsin. Q (Güç Emme) bir rakibe hasar verir ve sonraki saldırını güçlendirir. W (Yerçekimi Alanı) bir alan kurar; alandaki rakipler yavaşlar ve içinde kalanlar sersemler. Güçlendirilmiş hâli rakipleri içe doğru toplar. E (Hextech Işını) bir çizgide ışın çizer ve hasar verir; güçlendirilmiş hâli ışın yolunda ikinci bir patlama ekler. R (Gizemli Fırtına) bir alanda fırtına çağırır; zamanla hasar verir ve kanalize yetenekleri keser. Tekrar basarak fırtınayı yönlendirebilirsin; güçlendirilmiş hâli öldürmelerle büyür ve uzar.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E ile dalgayı temizleyip dürtmeyi ve W'yi dalışçılara karşı savunmada kullanmayı öğren. Parça kazanmak için minyon ve kamp öldürmelerini ihmal etme.",
+   "tavan": "Usta bir Viktor E'yi birden fazla rakibe çarpacak açılardan çizer, W'yi rakibin geleceği yere önceden koyar, R ile rakibin kanalize yeteneklerini (ör. Katarina R) keser, takımının yapısına göre W toplama güçlendirmesini değerlendirir ve parça birikimini ve güçlendirme sırasını takip eder.",
+   "guclu": [
+    "E ile güçlü dürtme ve dalga temizliği",
+    "W ile savunma kontrolü",
+    "R ile alan hasarı ve kanalize kesme",
+    "Güçlendirmelerle ölçeklenme"
+   ],
+   "zayif": [
+    "Hareketsiz",
+    "Erken oyunda nispeten zayıf ve mana bağımlı",
+    "Suikastçılara ve baskınlara açık",
+    "Parça birikimine bağımlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "E ile dürtme ve dalga kontrolü."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridor tam saldırıları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Güçlendirmelerle hasar artışı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Alan hasarıyla takım savaşları."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E ile sürekli baskı kur ve dalgayı temizle.",
+     "Q ile güçlendirilmiş saldırı takası."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Dalışlara karşı W ile karşılık ver.",
+     "Manayı dikkatli kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "W > E > Q > saldırı > R ile tam saldırı.",
+     "Parça biriktirmeye devam et."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ile dalgayı temizle ve parça topla.",
+   "Takım savaşlarında arkada kal.",
+   "W'yi dalış yollarına kur.",
+   "R'yi kanalize yetenekleri kesmek için de kullan."
+  ],
+  "takas": [
+   {
+    "ad": "E açısı",
+    "aciklama": "E'yi birden fazla rakibe ve minyonlara çarpacak açılardan çiz."
+   },
+   {
+    "ad": "W savunma",
+    "aciklama": "W'yi rakip dalış yaptığında karşılık olarak kullan."
+   },
+   {
+    "ad": "Q ve saldırı",
+    "aciklama": "Q sonrası güçlendirilmiş saldırıyı kaçırma."
+   },
+   {
+    "ad": "Parça",
+    "aciklama": "Kampları ve minyonları öldürmek parça verir; güçlendirmeler büyük güç sıçramalarıdır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "E ile rakibi ve dalgayı birlikte vur.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ile güçlendirilmiş saldırı, saldır ve E.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "W ile yavaşlat ve sersemlet, E, Q, saldırı ve R.",
+    "seviye": "orta",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "R kesmesi",
+    "aciklama": "R kanalize yetenekleri keser; Katarina R gibi yetenekleri durdurmak için sakla.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "W toplama",
+    "aciklama": "Takımında toplu hasar kombosu varsa W'nin güçlendirilmiş hâli rakip takımı toplar.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Parça kaynakları",
+    "aciklama": "Top minyonları, süper minyonlar ve destansı canavarlar daha fazla Hex Parçası verir.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "W'yi dalışa sakla."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "E ile karşılık ver ve dalgayı yönet."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçü orta koridorcular",
+     "plan": "E ile dürt ve W ile girişlerini cezalandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E'yi birden fazla rakibe çarpacak açıdan çiz.",
+   "W ile dalışçıları sersemlet.",
+   "R ile alan hasarı ver ve kanalize yetenekleri kes.",
+   "Arkada kal."
+  ],
+  "makro": [
+   "Parça biriktir ve güçlendirmeleri al.",
+   "Dalgayı temizleyip takımına katıl.",
+   "Geç oyuna doğru ölçeklen."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E açıları",
+    "hedef": "Antrenman Modu'nda E'yi farklı açılardan çizmeyi alıştır."
+   },
+   {
+    "adim": "2. W",
+    "hedef": "W'yi önceden koymayı alıştır."
+   },
+   {
+    "adim": "3. Tam saldırı",
+    "hedef": "W > E > Q > saldırı > R'yi alıştır."
+   },
+   {
+    "adim": "4. R yönlendirme",
+    "hedef": "R fırtınasını yönlendirmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta parça birikimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Manayı erken oyunda tüketmek.",
+   "W'yi rastgele harcayıp dalışa savunmasız kalmak.",
+   "Parça toplamayı ihmal etmek.",
+   "Öne çıkmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "OP.GG: Viktor",
+    "url": "https://www.op.gg/lol/champions/viktor/build"
+   },
+   {
+    "ad": "League of Legends Wiki: Viktor Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Viktor/Strategy"
+   },
+   {
+    "ad": "MOBAfire: Viktor Set-Up 14.24",
+    "url": "https://www.mobafire.com/league-of-legends/build/viktor-set-up-14-24-meta-amp-off-meta-theorycrafting-645177"
+   },
+   {
+    "ad": "Tacter: Viktor Mid Lane Guide",
+    "url": "https://tacter.com/lol/guides/viktor-mid-lane-build-guides-runes-items-and-abilities-6bd856cd"
+   },
+   {
+    "ad": "The Spike: Viktor",
+    "url": "https://www.thespike.gg/league-of-legends/champions/viktor"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
