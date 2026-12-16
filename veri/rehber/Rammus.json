@@ -68,5 +68,268 @@
   "Seviye 3: Q-E gank'leri.",
   "Seviye 6: uzun menzilli R.",
   "Zırh eşyalarıyla saldırı ağırlıklı takımlara karşı güç."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rammus, güvenilir baskınları ve kışkırtmasıyla bilinen bir tank ormancıdır. Pasifi Dikenli Kabuk: temel saldırıların zırhına bağlı ek büyü hasarı verir. Q (Güç Topu) ile top şeklinde yuvarlanıp giderek hızlanırsın; bir rakibe çarpınca durur, hasar verir, çevredekileri geri iter ve yavaşlatırsın. Q'yu 1 saniye sonra yeniden basarak bitirebilirsin; Q sürerken saldıramaz ve E kullanamazsın, W kullanırsan Q biter. W (Savunma Topu) kısa süre zırh ve büyü direnci kazandırır, pasifinin hasarını artırır ve sana temel saldırı yapan rakiplere hasar yansıtır. E (Kızdırıcı Kışkırtma) bir rakip şampiyonu ya da canavarı kışkırtıp sana saldırmaya zorlar ve sana saldırı hızı verir. R (Uçan Darbe) havaya zıplayıp yere çarpar, hasar verir ve kısa süre artçı sarsıntılar oluşturur; Q sırasında kullanırsan Q'nun hasarı da eklenir.",
+   "zorluk": "Düşük",
+   "ogrenme": "Q ile yan taraftan yaklaşıp E ile kışkırtmayı, W'yi de hasar gelmeden hemen önce açmayı öğrenmek yeterli bir başlangıçtır.",
+   "tavan": "Usta bir Rammus Q'yu sisten ve beklenmedik açılardan getirir, Sıçra ile Q'nun çarpışmasını garanti eder, R'yi Q sırasında hedefin arkasına kullanarak kaçış yolunu keser, kışkırtmayı rakibin Sıçra'sını bekleyerek ya da hemen kullanarak doğru zamanlar ve Diken Zırhı ile W - E birleşimiyle fiziksel hasar taşıyıcılarını eritir.",
+   "guclu": [
+    "Çok güvenilir baskınlar",
+    "Fiziksel hasar taşıyıcılarına karşı aşırı dayanıklı",
+    "Hızlı harita dolaşımı (Q)",
+    "Basit kit"
+   ],
+   "zayif": [
+    "Büyü hasarına karşı W dışında daha kırılgan",
+    "Q sonrası hareketsiz kalır",
+    "Minyon arkasındaki rakibe Q zor",
+    "Uzaktan kontrol ve yavaşlatmayla kaçılabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "E'yi aldıktan sonra (seviye 2-3) baskına çıkabilir."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kaçış yollarını kesme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Zırh eşyalarıyla fiziksel hasar taşıyıcılarını cezalandırır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Takımı korur ve kilit hedefi kışkırtır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W ile başla; kırmızı canavara saldırmadan hemen önce aç.",
+     "E'yi aldıktan sonra ilk baskını planla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Minyon azken baskına çık; rakip minyon arkasında Q'yu bloklayabilir.",
+     "Q - E - W ile baskın yap."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q - R (hedefin arkasına) - E - W ile kaçış yolunu kes.",
+     "Karşı baskın için Q ile hızla yetiş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ormanı W ile güvenli temizle; temel saldırılar W süresini uzatır.",
+   "E'nin saldırı hızı başka bir yeteneğin sürerken yenilenir; önce W sonra E kullan.",
+   "Güçlü tarafın ormanını temizle, baskın ya da karşı baskın ara.",
+   "Hayalet ve Q hızını birleştirerek çok hızlı dolaş."
+  ],
+  "takas": [
+   {
+    "ad": "Q yaklaşımı",
+    "aciklama": "Q'yu yandan ya da sisten getir; Q sürerken başka yetenek kullanamazsın."
+   },
+   {
+    "ad": "Kışkırtma zamanlaması",
+    "aciklama": "Rakipler genelde hemen Sıçra kullanır; arınma ya da Cıva Kuşağı yoksa hemen kışkırt."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi hasar gelmeden hemen önce aç; kışkırtılan rakip sana saldırdıkça yansıyan hasarı alır."
+   },
+   {
+    "ad": "Garen'e dikkat",
+    "aciklama": "Garen'in Q'su seni susturup Q'yu durdurabilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Standart baskın",
+    "tuslar": [
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "Q ile yuvarlan, çarpınca E ile kışkırt ve W.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "W"
+    ],
+    "aciklama": "Q ile yaklaş ve çarpışmayı garantilemek için Sıçra, sonra E ve W.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Kaçış kesme",
+    "tuslar": [
+     "Q",
+     "R",
+     "E",
+     "W"
+    ],
+    "aciklama": "Q sırasında R'yi hedefin arkasına kullan, sonra E ve W.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Diken öldürmesi",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "Diken Zırhı'yla E ve W, fiziksel hasar taşıyıcısını kendi saldırılarıyla eritir.",
+    "seviye": "temel",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q'yu W ile bitirme",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Q sürerken W kullanırsan Q hemen biter ve savunma duruşuna geçersin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q + R",
+    "aciklama": "Q sırasında R kullanırsan Q'nun hasarı da R'ye eklenir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Saldırı hızı yenileme",
+    "aciklama": "E'nin saldırı hızı, başka bir yeteneğin sürerken yenilenir; canavarlarda bile önce W sonra E kullan.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Master Yi",
+    "aciklama": "Kışkırtma Master Yi'nin W'sini kesebilir; yüksek zırhın da saldırılarını azaltır.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Erken baskın",
+    "aciklama": "Seviye 2'den itibaren E ile baskına çıkabilirsin; rakipler seni seviye 2 orta ya da seviye 3 karşı taraf baskını için bekler.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Garen",
+     "plan": "Q'su seni susturup Güç Topu'nu durdurabilir."
+    },
+    {
+     "sampiyon": "Büyü hasarı ağırlıklı takımlar",
+     "plan": "Büyü direnci eşyalarına öncelik ver."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "Kışkırtma W'sini keser; zırhın saldırılarını azaltır."
+    },
+    {
+     "sampiyon": "Fiziksel hasar taşıyıcıları",
+     "plan": "Diken Zırhı ve W - E ile cezalandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kilit fiziksel hasar taşıyıcısını kışkırt.",
+   "Q - R ile rakip takıma çarp.",
+   "W'yi savaşın başında aç.",
+   "Taşıyıcılarını koru."
+  ],
+  "makro": [
+   "Baskınları çiftçilikten önce düşün.",
+   "Q ile karşı baskınlara hızla yetiş.",
+   "Kalabalık minyon dalgası olan koridorlara baskın yapma."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q yaklaşımı",
+    "hedef": "Antrenman Modu'nda Q'yu yandan getirmeyi alıştır."
+   },
+   {
+    "adim": "2. Q - E - W",
+    "hedef": "Temel baskını alıştır."
+   },
+   {
+    "adim": "3. Q - R",
+    "hedef": "Q sırasında R'yi hedefin arkasına kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Orman temizliği",
+    "hedef": "W ile güvenli temizliği alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta baskın zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Minyon arkasındaki rakibe Q ile gitmek.",
+   "Kışkırtmayı rakibin Sıçra'sından önce boşa harcamak.",
+   "Q sonrası hareketsiz kalıp kontrol yemek.",
+   "Büyü hasarına karşı yalnızca zırh almak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rammus",
+    "url": "https://wiki.leagueoflegends.com/en-us/Rammus"
+   },
+   {
+    "ad": "MOBAfire: OK Yeah Alright Rammus",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-13-ok-yeah-alright-620412"
+   },
+   {
+    "ad": "MOBAfire: Soccer Rammus Jungle Guide",
+    "url": "https://Mobafire.Com/league-of-legends/build/11-18-soccer-rammus-jungle-guide-season-11-595386"
+   },
+   {
+    "ad": "Inven Global: Jungle Rammus Guide",
+    "url": "https://invenglobal.com/lol/guide/Rammus/94/season-9-jungle-rammus-guide-easy-journey-from-bronze-to-platinum-with-rammus"
+   },
+   {
+    "ad": "MOBAfire: JG Rammus",
+    "url": "https://www.mobafire.com/league-of-legends/build/jg-rammus-425401"
+   },
+   {
+    "ad": "Tacter: Rammus Guide",
+    "url": "https://tacter.com/lol/guides/rammus-f7a4e5aa"
+   },
+   {
+    "ad": "Mobalytics: Rammus counters",
+    "url": "https://mobalytics.gg/lol/champions/rammus/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
