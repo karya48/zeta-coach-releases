@@ -73,5 +73,280 @@
   "Erken oyun: W ile dürtme ve E ile koruma.",
   "Seviye 6: R ile dalış bozma.",
   "Takım savaşlarında taşıyıcı koruma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Janna, oyunun en güçlü koruyucu (peel) desteklerinden biridir: dalış yapan her rakibi havaya kaldırır, iter ve takımını kalkanla korur. Pasifi kendisine doğru gelen müttefiklere hareket hızı verir ve ek hareket hızının bir kısmını saldırılarına hasar olarak ekler. Q bir kasırga hazırlar; bekledikçe menzili ve havaya kaldırma süresi artar, yeniden basınca ya da süre bitince fırlatılır. W hedefe hasar verip yavaşlatır ve pasif olarak hareket hızı verir. E bir müttefike ya da kuleye kalkan ve ek saldırı gücü verir. R çevresindeki rakipleri geri iter ve ardından müttefikleri iyileştirir.",
+   "zorluk": "Orta",
+   "ogrenme": "E kalkanını rakibin takasına zamanlamak, Q'yu dalışlara karşı hemen fırlatmak ve R'yi dalışları kırmak için saklamak ilk adımlardır.",
+   "tavan": "Usta bir Janna Q'yu sisten hazırlayıp beklenmedik açılardan atar, Sıçra ile rakibin arkasına geçip R ile takımına doğru iter, Q ile kanallı yetenekleri ve bastırmaları keser, Q'yu çalılıkları güvenle kontrol etmek için kullanır ve E'yi kulelere de vererek kule dalışlarında altın ve öldürme kazanır.",
+   "guclu": [
+    "Oyunun en güçlü koruma araçları: Q, R ve E",
+    "Hareket hızı ile takımını konumlandırma",
+    "Kanallı yetenekleri ve bastırmaları kesme",
+    "Seviye 6'dan sonra takım çapında iyileşme"
+   ],
+   "zayif": [
+    "Saldırı gücü düşük; kendi başına öldürme baskısı az",
+    "Kırılgan",
+    "Rakip girişini bekleyen tepkisel bir şampiyon",
+    "Güçlü girişli desteklerle erken koridorda zorlanabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "orta",
+    "not": "Seviye 2'ye hızlı ulaş: kalkan ve kasırga ile güvenli koridor. Erken oyunda pasif ve güvenli oyna."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile takım iyileşmesi ve son çare koruma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Hareket hızın ve kalkanınla takımını yönlendir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Taşıyıcıları korumada oyunun en iyilerinden."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "Seviye 2'ye hızlı ulaş; özellikle Blitzcrank ve Leona gibi girişli desteklere karşı.",
+     "Kalkanı nişancının takasına zamanla; poke'a karşı takası kazandırır."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Takas: Q'yu sisten hazırla, yaklaşıp W ve saldırı, Q'yu yeniden bas ve saldır.",
+     "Q'yu çalılıklara hazırlayarak güvenle göz koy ya da kontrol et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi dalışlara karşı sakla.",
+     "Kalkanı kuleye de verebilirsin; kule rakibi öldürürse öldürme sana yazılır."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı nişancına bırak; Janna dalga temizleyen bir destek değildir.",
+   "Sık dolaş ve görüş kur; hareket hızın dolaşmayı kolaylaştırır.",
+   "Kule dalışlarında E'yi kuleye vererek kule hasarını artır.",
+   "Q ile çalılıkları güvenle kontrol et."
+  ],
+  "takas": [
+   {
+    "ad": "Kalkan zamanlaması",
+    "aciklama": "E kalkan ve ek saldırı gücü verir; nişancın takasa girerken ya da rakip poke'ı gelirken kullan."
+   },
+   {
+    "ad": "Q hemen ya da bekleterek",
+    "aciklama": "Dalışlara karşı Q'yu iki kez bas ve hemen fırlat; bekletirsen menzil ve havaya kaldırma süresi artar ama rakip görüp kaçar."
+   },
+   {
+    "ad": "Kesme",
+    "aciklama": "Q kanallı yetenekleri ve bastırmaları keser."
+   },
+   {
+    "ad": "W hız",
+    "aciklama": "W pasif olarak hareket hızı verir; aktif kullanımında bu hızı kaybedersin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q'yu sisten hazırla, yaklaş, W ve saldırı, Q'yu fırlat ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Uzun takas",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Nişancına E ver, saldırı, W, saldırı, iki kez Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "İnsek R",
+    "tuslar": [
+     "F",
+     "R",
+     "W"
+    ],
+    "aciklama": "Sıçra ile rakibin arkasına geç ve hemen R ile takımına doğru it, havadayken W.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Kasırga - R",
+    "tuslar": [
+     "Q",
+     "F",
+     "R",
+     "W"
+    ],
+    "aciklama": "Q'yu hazırla, fırlamak üzereyken Sıçra ve R ile rakibi kasırganın yoluna it, ardından W.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Saldırgan giriş",
+    "tuslar": [
+     "F",
+     "Q",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Sıçra ile yaklaşıp Q'yu hemen fırlat, saldırı, W ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Anında Q",
+    "tuslar": [
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Q'yu iki kez hızla basarak bekletmeden fırlat; dalışlara karşı en hızlı tepki.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kule kalkanı",
+    "aciklama": "E'yi müttefik kuleye verebilirsin; kule ek saldırı gücü kazanır ve kalkanlı kule bir rakibi öldürürse öldürme sana yazılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q ile göz",
+    "aciklama": "Q'yu çalılığa hazırla; havaya kaldırma süresi güvenle göz koymana ya da çalılığı kontrol etmene zaman kazandırır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E affedicilik",
+    "aciklama": "E'nin hedeflemesinde 175 birimlik bir hoşgörü alanı vardır; hızlı hareket eden müttefiklere bile kolayca verirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Morgana'ya karşı",
+    "aciklama": "Morgana'nın siyah kalkanı yalnızca büyü hasarını engeller; E'nin saldırı gücü bonusu yine de işe yarar.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Güçlü poke destekleri",
+     "plan": "Kalkanı poke'a karşı zamanla ve seviye 2'ye hızlı ulaş."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Blitzcrank",
+     "plan": "Kancasından sonra Q ve R ile nişancını kurtarırsın; seviye 2'ye hızlı ulaş."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "Girişini Q ile keser, R ile geri itersin."
+    },
+    {
+     "sampiyon": "Neeko",
+     "plan": "Girişini Q ya da R ile bozabilirsin; kalkanınla nişancına yapılan poke'u azalt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Taşıyıcının yanında kal ve dalışları Q ve R ile kır.",
+   "E kalkanını en çok hasar alan ya da en çok hasar veren müttefike ver.",
+   "R'yi rakipleri dağıtmak ve ardından takımını iyileştirmek için kullan.",
+   "Kanallı rakip yeteneklerini Q ile kes."
+  ],
+  "makro": [
+   "Hareket hızınla dolaş ve görüş kur.",
+   "Takımını konumlandırmaya ve rakibi kovalamaya yardım et.",
+   "Hedeflerde R ile rakibi çukurdan dışarı it."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q bekletme",
+    "hedef": "Antrenman Modu'nda Q'yu farklı sürelerle bekletip menzil farkını gözle."
+   },
+   {
+    "adim": "2. E zamanlaması",
+    "hedef": "Kalkanı takas anına zamanlamayı alıştır."
+   },
+   {
+    "adim": "3. İnsek R",
+    "hedef": "Sıçra ile arkaya geçip R ile istediğin yöne itmeyi alıştır."
+   },
+   {
+    "adim": "4. Q - R",
+    "hedef": "Rakibi R ile kasırganın yoluna itmeyi dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q ve R'yi dalışlara karşı saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu poke için harcayıp dalışa karşı hazır olmamak.",
+   "R'yi rakipleri kendi takımının içine itmek için yanlış yönde kullanmak.",
+   "Kalkanı takas bittikten sonra vermek.",
+   "Erken oyunda gereksiz saldırgan oynamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Janna",
+    "url": "https://wiki.leagueoflegends.com/Janna"
+   },
+   {
+    "ad": "A Guide to Janna for Mains or Auto-Filled Supports (Dignitas)",
+    "url": "https://dignitas.gg/articles/a-guide-to-janna-for-mains-or-auto-filled-supports"
+   },
+   {
+    "ad": "Pre-Season 9 Janna Support Guide by Pickle (Inven Global)",
+    "url": "https://www.invenglobal.com/lol/guide/Janna/92/pre-season-9-janna-support-guide-former-top-65-janna-world"
+   },
+   {
+    "ad": "Mobalytics: Janna kombolar",
+    "url": "https://mobalytics.gg/lol/champions/janna/combos"
+   },
+   {
+    "ad": "Janna Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/janna-428096"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

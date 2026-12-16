@@ -69,5 +69,280 @@
   "Seviye 3: EQ ile erken gank.",
   "Seviye 6: R ile kesin yakalama.",
   "İlk eşya sonrası takım savaşı başlatma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jarvan IV, bayrak ve mızrak kombosuyla (E - Q) rakipleri havaya kaldırıp R ile arenaya hapseden, erken baskınları çok güçlü bir ormancı dövüşçüdür. Pasifi her hedefe ilk saldırısında mevcut canına göre ek hasar verir (aynı hedefe kısa süre tekrar tetiklenmez). Q mızrağını uzatıp hasar verir ve zırhı azaltır; yoluna bayrak denk gelirse Jarvan'ı bayrağa çeker ve yoldaki rakipleri havaya kaldırır. W kalkan verir ve çevredekileri yavaşlatır. E bayrağı atar; bayrak müttefiklere saldırı hızı verir. R bir rakibe atlar ve etrafında geçilemez bir arazi halkası oluşturur.",
+   "zorluk": "Orta",
+   "ogrenme": "E - Q kombosunu hızla yapmak, rakibin Sıçra'sını harcattıktan sonra R kullanmak ve aynı koridora tekrar baskın kurmak ilk adımlardır.",
+   "tavan": "Usta bir Jarvan bayrağı görüş dışından atarak tepki süresini kısaltır, E - Q sırasında bayrağa ulaşmadan hemen önce Sıçra ve R kullanır, Sıçra - R ile açıyı tersine çevirir, R'yi düşük canda rakibi hapsedip kendisi E - Q ile çıkacak şekilde kullanır ve takımı R'nin içinde kalırsa Q ile duvarı kırar.",
+   "guclu": [
+    "Seviye 2'den itibaren güçlü baskınlar",
+    "E - Q ile güvenilir giriş ve kaçış",
+    "R ile taşıyıcıyı ya da birden fazla rakibi hapsetme",
+    "Esnek: tank, dövüşçü ya da suikastçı olarak kurulabilir"
+   ],
+   "zayif": [
+    "Sıçra ve atılımlar E - Q ile R'yi kolayca boşa çıkarır",
+    "Kombosu tahmin edilebilir",
+    "Yanlış konumlanmış R takımını hapsedebilir ya da rakibi kurtarabilir",
+    "Kalıcı sersemletmesi yok"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 2-3",
+    "durum": "çok güçlü",
+    "not": "E - Q ile seviye 2'den itibaren baskın yapabilirsin."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile yakalama ve öldürme baskısı."
+   },
+   {
+    "evre": "İki ana eşya",
+    "durum": "güçlü",
+    "not": "Beceri hızı veren eşyalarla güçlü orta oyun."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Girişin işe yaramazsa takımının arka hattını koru."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Kırmızı güçlendirmeyle başla ve kısa bir orman rotası ile hızla baskına git.",
+     "Seviye 3 baskını yap, görüş kur."
+    ]
+   },
+   {
+    "evre": "Baskın",
+    "yap": [
+     "E - Q ile gir, saldır, R ile hapset, saldırı.",
+     "Rakibin Sıçra'sı varsa önce Sıçra'yı harcat, sonra R kullan.",
+     "Aynı koridoru tekrar baskınla: bir baskında Sıçra'yı al, sonra o oyuncuyu tekrar tekrar ziyaret et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Sıçrası olmayan hareketsiz taşıyıcılar en iyi hedefindir.",
+     "Sıçra'ların bekleme sürelerini takip et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kısa orman rotalarıyla erken baskınlar yap.",
+   "Rakip Sıçra'larını takip et ve Sıçrasız hedeflere baskın yap.",
+   "Hedeflerde E - Q ile rakibi çukurdan uzak tut.",
+   "Görüşü olmayan yerden bayrak at."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q",
+    "aciklama": "Bayrağı at, Q ile bayrağa çekil ve yoldaki rakipleri havaya kaldır. Q birden fazla bayrağa isabet ederse en uzaktakine çekilirsin. Köklüyken ya da yere çakılmışken bile Q seni bayrağa çeker."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Pasifin hasarı hedefin saldırı öncesi mevcut canına göre hesaplanır ve aynı hedefe kısa süre tekrar tetiklenmez; savaşta birden fazla hedefe saldırarak pasifi çoğalt."
+   },
+   {
+    "ad": "Q zırh azaltma",
+    "aciklama": "Q yolundaki rakiplerin zırhını azaltır; takımının fiziksel hasarı artar."
+   },
+   {
+    "ad": "W kalkan",
+    "aciklama": "W çevredeki her rakip şampiyon için büyüyen bir kalkan verir ve yavaşlatır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel baskın",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "E - Q ile havaya kaldır, saldır, R ile hapset ve saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı kombo",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Q, E ve R'yi peş peşe çok hızlı kullan, sonra saldır.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzaktan giriş",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "E - Q ile çekilirken bayrağa ulaşmadan hemen önce Sıçra ve R ile hedefe atla.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sıçra - R",
+    "tuslar": [
+     "F",
+     "R",
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Sıçra ile hedefin üzerine gel, hemen R, saldırı, ardından E - Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Düşük canda hapis",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "R",
+     "F"
+    ],
+    "aciklama": "E - Q ile gir, W ve R ile rakibi hapset, ardından Sıçra ile R'den dışarı çık.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Q hızı",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E'yi kullanır kullanmaz Q bas; bayrak düşmeden Q başlar ve rakibe tepki süresi kalmaz.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Görüşsüz bayrak",
+    "aciklama": "Bayrağı rakibin görüşünün dışından at; tepki süresini kısaltır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R duvarını kırma",
+    "aciklama": "Takım arkadaşların R'nin dışında kaldıysa Q ile R duvarını kırıp onların içeri girmesini sağlayabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Duvarlardan kaçış",
+    "aciklama": "Bayrağı geçilmez bir duvarın öbür tarafına atıp Q ile çekilerek kaçabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile kaçış yolu",
+    "aciklama": "R'den sonra kaçış için E - Q'yu sakla; özellikle derin girişlerde.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R erken kapatma",
+    "aciklama": "R yeniden basılarak erken çökertilebilir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Hareketli ormancılar",
+     "plan": "Sıçra ya da atılımla E - Q ve R'den kaçarlar; önce atılımlarını harcat."
+    },
+    {
+     "sampiyon": "Hecarim",
+     "plan": "Erken düelloda güçlü olabilir; E - Q'yu isabet ettirirsen avantaj sende."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz koridorcular",
+     "plan": "Sıçra'sı olmayan hedeflere tekrar tekrar baskın yap."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip taşıyıcıyı ya da birden fazla rakibi hapset.",
+   "E - Q ile birden fazla rakibi havaya kaldır.",
+   "Girişin işe yaramazsa takımının arka hattını korumaya geç.",
+   "R'yi takımını dışarıda bırakacak şekilde kullanma."
+  ],
+  "makro": [
+   "Aynı koridoru tekrar tekrar baskınla; özellikle Sıçra'sız rakipleri.",
+   "Sıçra bekleme sürelerini takip et.",
+   "Orta oyunda hedef savaşlarını zorla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E - Q kombosunu hızla yapmayı alıştır."
+   },
+   {
+    "adim": "2. E - Q - Sıçra - R",
+    "hedef": "Bayrağa ulaşmadan Sıçra ve R kullanmayı alıştır."
+   },
+   {
+    "adim": "3. R yerleşimi",
+    "hedef": "R halkasının boyutunu öğren ve takımını içeride bırakacak yeri seç."
+   },
+   {
+    "adim": "4. Duvar kaçışı",
+    "hedef": "Bayrağı duvarın ötesine atıp Q ile çekilmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'yi rakibin Sıçra'sı harcandıktan sonra kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Rakibin Sıçra'sı hazırken R kullanmak.",
+   "R ile takımını dışarıda bırakmak.",
+   "E - Q'yu girişte harcayıp kaçış yolu bırakmamak.",
+   "Bayrağı rakibin gördüğü yerden yavaşça atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jarvan IV",
+    "url": "https://wiki.leagueoflegends.com/en-us/Jarvan_IV"
+   },
+   {
+    "ad": "Jarvan IV: The Exemplar of Demacia, Master jungle guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/jarvaniv-das-vorbild-von-demacia-414268"
+   },
+   {
+    "ad": "EUW Challenger Peak Jungler Jarvan Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/euw-challenger-peak-jungler-jarvan-guide-628964"
+   },
+   {
+    "ad": "Skill Capped: Jarvan IV Jungle",
+    "url": "https://www.skill-capped.com/lol/guides/builds/jarvaniv/jungle"
+   },
+   {
+    "ad": "Mobalytics: Jarvan IV kombolar",
+    "url": "https://mobalytics.gg/lol/champions/jarvaniv/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
