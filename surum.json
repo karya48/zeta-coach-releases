@@ -1,6 +1,6 @@
 {
-  "version": "2.0.12",
+  "version": "2.0.13",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "b5f8b5321a309731e0b475ab26b7ea602e980da9fc55373e07efc1430ea93c88",
-  "notes": "Maç sonu tekrardan klip artık varsayılan olarak otomatik ve sistemi yormadan çalışıyor: oyunda/sıradayken asla, sadece bilgisayar boşta (2 dk kullanılmıyor, işlemci boş) iken ve düşük öncelikte. Replay API oyun kapalıyken kendiliğinden (yedek alınarak) açılıyor."
+  "sha256": "50f005ac3a5d14007d862ee9ce9162407bee3f2ecf6e7b9c0c923ca5f8a9edba",
+  "notes": "Saatlerce arka arkaya oynayanlar için: oynanan her maç kalıcı bir sıraya alınıyor (uygulama kapansa da kaybolmaz). Oynamayı bitirince ana sayfadaki 'Hazırla ve bilgisayarı kapat' düğmesi tüm maçların kliplerini hazırlıyor ve bitince bilgisayarı kapatıyor (90 sn içinde iptal edilebilir). Bilgisayar boşta kalırsa sıra kendiliğinden de işleniyor."
 }
