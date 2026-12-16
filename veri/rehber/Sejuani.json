@@ -80,5 +80,284 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Permafrost"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Sejuani, yakın dövüş dostlarıyla birlikte üst üste kontrol zincirleyen bir tank ormancıdır. Pasifi Kuzeyin Öfkesi iki parçadan oluşur: Ayaz Zırhı – bir süre savaşa girmezsen zırh, büyü direnci ve yavaşlatmalara bağışıklık kazanırsın; hasar aldıktan sonra kısa süre daha devam eder. Buzkıran – sersemlemiş bir rakibe hasar verdiğinde onu parçalayıp maksimum canına bağlı büyü hasarı verirsin. Sen ve yakın dövüşçü dostların temel saldırılarla rakiplere Ayaz yükü uygular (en fazla 4). Q (Kutup Hücumu) ileri atılır, yolundaki rakipleri havaya kaldırır ve ilk şampiyona çarptığında durur. W (Kış Gazabı) topuzunu iki kez savurur, hasar verir, yavaşlatır ve Ayaz yükü uygular. E (Kalıcı Don) 4 Ayaz yükü olan bir rakip şampiyonu dondurup sersemletir. R (Buzul Hapsi) bir buz bolası fırlatır; ilk vurduğu şampiyonu sersemletir ve etrafında rakipleri yavaşlatan bir buz fırtınası oluşturur.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce 4 Ayaz yükü biriktirip E ile sersemletmeyi, sonra sersemleyen hedefe vurarak Buzkıran hasarını almayı öğren. Yakın dövüşçü dostlarla birlikte baskın yapmak işini kolaylaştırır.",
+   "tavan": "Usta bir Sejuani Q atılımı sırasında R kullanarak R'nin animasyonunu gizler, R - Sıçra - Q - W ile tepki süresi bırakmaz, Q ve R'yi havadayken Sıçra ile uzatır ve kontrolünü takımının kontrolüyle zincirler.",
+   "guclu": [
+    "Çok fazla zincirleme kontrol",
+    "Dayanıklı ön hat",
+    "R ile uzun mesafeli giriş",
+    "Yakın dövüşçü dostlarla mükemmel sinerji"
+   ],
+   "zayif": [
+    "Doğal can yenilemesi yok",
+    "Erken yüksek bekleme süreleri (Q ve R)",
+    "Karşı ormancılığa açık",
+    "Dövüşçülere karşı birebirde zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 3'ten sonra baskınlar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile uzaktan baskın."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşları ve nesne kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Zincirleme kontrol ve ön hat."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırgan ormancılardan (Olaf, Trundle gibi) karşılaşmayı önle; ters tarafından başla.",
+     "Baskın için gizli bir noktadan Q ile gir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - W - saldırılarla 4 Ayaz biriktir, E ile sersemlet.",
+     "Yakın dövüşçü koridorlara baskına öncelik ver."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile uzaktan baskın.",
+     "Takım savaşını R ile başlat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Yakın dövüşçü dostların Ayaz yükü uyguladığı koridorlara baskın yap.",
+   "Q ve R'yi boşa harcarsan zayıflarsın; isabet ettir.",
+   "Takım odaklı oyna; tek başına taşıma şampiyonu değilsin.",
+   "Karşı ormancılığa karşı dikkatli ol."
+  ],
+  "takas": [
+   {
+    "ad": "Ayaz yükü",
+    "aciklama": "Sen ve yakın dövüşçü dostların saldırıyla Ayaz uygular; 4 yükte E ile sersemlet."
+   },
+   {
+    "ad": "Buzkıran",
+    "aciklama": "Asıl hasar E'den değil, sersemleyen hedefe vurduğun Buzkıran'dan gelir."
+   },
+   {
+    "ad": "Ayaz Zırhı",
+    "aciklama": "Savaş dışında kazandığın zırh yavaşlatmalara bağışıklık verir; girişte avantajlısın."
+   },
+   {
+    "ad": "Nişancı sinerjisi",
+    "aciklama": "Ashe gibi yavaşlatan nişancılarla oynarken onun yanında savaş."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ile gir, W ve saldırılarla 4 Ayaz biriktir, E ile sersemlet ve Buzkıran için saldır.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Gizli R",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q ve atılım sırasında R; Q bağlanıp R bitmek üzereyken W ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R ve hemen Sıçra, Q ve W ile tepki süresi bırakma.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Yakın mesafe",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Zaten yakınsan saldırı - W - saldırı, Q ve E, saldırı, R ve saldırı ile kontrolü zincirle.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - R",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "R'yi Q atılımı sırasında kullanmak R'nin animasyonunu gizler.",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "Q",
+     "R",
+     "F"
+    ],
+    "aciklama": "Q ve havada R, R animasyonu sırasında Sıçra ile menzili uzat.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E'yi son maksla",
+    "aciklama": "Hasarın çoğu Buzkıran'dan geldiği için E'yi en son geliştir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Karşı ormancılar",
+    "aciklama": "Olaf gibi çok saldırgan ormancılara karşı ters taraftan başla ve karşılaşmalardan kaçın.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Kha'Zix",
+    "aciklama": "Kha'Zix erken istilalarla oyununu çok zorlaştırabilir.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Yakın dövüşçü sinerjisi",
+    "aciklama": "Yakın dövüşçü dostlarla daha kolay Ayaz yükü toplarsın; şampiyon seçerken bunu düşün.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Olaf",
+     "plan": "Daha çok hasar, can ve can çalma; zıt taraftan başla, sayıca üstün değilse kaçın."
+    },
+    {
+     "sampiyon": "Kha'Zix",
+     "plan": "Erken istilalara dikkat."
+    },
+    {
+     "sampiyon": "Trundle",
+     "plan": "Birebirde güçlü; takımınla oyna."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kontrolsüz yalnız ormancılar",
+     "plan": "Kontrol zinciriyle takımınla yakala."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile kilit hedefi sersemlet ve fırtınayla yavaşlat.",
+   "Q ile birden fazla rakibi havaya kaldır.",
+   "E ile kontrolü zincirle.",
+   "Taşıyıcılarını koru."
+  ],
+  "makro": [
+   "Yakın dövüşçü koridorlarla oyna.",
+   "Nesnelerde kontrolle bölge kur.",
+   "Takım odaklı oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Ayaz",
+    "hedef": "Antrenman Modu'nda 4 Ayaz biriktirip E ile sersemletmeyi alıştır."
+   },
+   {
+    "adim": "2. Q - R",
+    "hedef": "Q sırasında R'yi alıştır."
+   },
+   {
+    "adim": "3. R - Sıçra",
+    "hedef": "R'den hemen sonra Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. Baskın",
+    "hedef": "Gizli noktalardan Q ile baskın yapmayı öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q ve R'yi isabet ettirmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q ya da R'yi kaçırıp zayıf kalmak.",
+   "Saldırgan ormancılarla erken birebire girmek.",
+   "Menzilli koridorlara baskında Ayaz biriktirememek.",
+   "Tek başına dalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Jungle Sejuani Guide (Sejuani Queen)",
+    "url": "https://www.mobafire.com/league-of-legends/build/sejuani-guide-your-path-to-victory-585399"
+   },
+   {
+    "ad": "Mobalytics: Sejuani kombolar",
+    "url": "https://mobalytics.gg/lol/champions/sejuani/combos"
+   },
+   {
+    "ad": "MOBAfire: Sejuani rehberi (585399)",
+    "url": "https://www.mobafire.com/league-of-legends/build/585399"
+   },
+   {
+    "ad": "MOBAfire: EUW Challenger Sejuani JG Guide",
+    "url": "https://Mobafire.Com/league-of-legends/build/euw-challenger-sejuani-jg-guide-628980"
+   },
+   {
+    "ad": "MOBAfire: Sejuani 1 Shot Tank Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/9-20-updated-sejuani-1-shot-tank-guide-with-videos-60-w-556024"
+   },
+   {
+    "ad": "OP.GG: Sejuani",
+    "url": "https://op.gg/lol/champions/sejuani/jungle-paths/support"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
