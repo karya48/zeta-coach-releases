@@ -82,5 +82,278 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Siphoning Strike"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nasus, Q ile son vuruş yaparak kalıcı hasar yükü biriktiren ve oyun ilerledikçe çok güçlenen bir dövüşçüdür; genellikle üst koridorda oynanır. Pasifi Ruh Yiyici: seviyeye göre artan can çalma verir. Q bir sonraki saldırını güçlendirir ve saldırı zamanlayıcısını sıfırlar; bu saldırı bir birimi öldürürse Q kalıcı olarak yük kazanır. Güncel değerlere göre normal birimlerde 4, şampiyon, büyük minyon ve büyük canavarlarda 10 yük verir. W hedefli bir yetenektir; rakibin hareket ve saldırı hızını zamanla artan şekilde düşürür. E bir alanda ruh ateşi yakar; hasar verir ve içindeki rakiplerin zırhını düşürür. R bir süre büyür; ek can ve dirençler kazanır, çevrene maksimum cana bağlı hasar verir ve R süresince Q'nun bekleme süresi kısalır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q ile mümkün olduğunca çok son vuruş yapıp yük biriktirmek, zor eşleşmelerde kule altında çiftçilik yapmak ve W'yi en tehlikeli rakibe kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Nasus E - W - Q ile animasyonları birbirine bağlar, saldırı - Q ile saldırıyı sıfırlar, E'yi rakibin altına koyup zırh düşüşüyle Q'yu daha güçlü vurur, büyük canavar ve minyonların son vuruşunu Q ile alır ve orta oyundan itibaren yan koridorda bölünmüş itişle haritayı çeker.",
+   "guclu": [
+    "Q yükleriyle sınırsız ölçeklenme",
+    "W ile güçlü hedefli yavaşlatma",
+    "Yan koridorda güçlü itiş",
+    "R ile dayanıklılık"
+   ],
+   "zayif": [
+    "Erken oyunda çok zayıf",
+    "Kaçış yeteneği yok",
+    "Uzaklaştırılmaya açık",
+    "Birçok kötü eşleşme"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Q ile yük biriktir; zor eşleşmelerde kule altında çiftçilik yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile dayanıklı ol; yük sayın arttıkça güçlenirsin."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yükler ve eşyalarla yan koridorda baskı kur."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Yeterli yükle kuleleri ve rakipleri tek vuruşta yıkarsın."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu ilk sıraya al ve olabildiğince çok son vuruş yap.",
+     "Zor eşleşmelerde dalgayı kendi kulene yakın tut ve kule altında yük biriktir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Takas: saldırı, hemen Q, E - W ve saldırı.",
+     "Rakip çok ileri gelirse W ile cezalandır."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakip hata yaparsa W ve R ile peşine düş.",
+     "Ormancı baskınlarına karşı dikkatli ol; kaçışın yok."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile son vuruş disiplini çok önemli; her kaçırılan minyon kalıcı güç kaybıdır.",
+   "Orta oyundan itibaren yan koridorda bölünmüş itiş yap.",
+   "Q ile kuleleri hızla yık.",
+   "Takımın ihtiyaç duyarsa grupla."
+  ],
+  "takas": [
+   {
+    "ad": "Q yükleri",
+    "aciklama": "Q ile öldürdüğün her birim kalıcı yük verir; büyük canavarlar ve büyük minyonlar daha fazla verir."
+   },
+   {
+    "ad": "W hedefi",
+    "aciklama": "W'yi kaçmaya çalışan taşıyıcıya ya da saldırı ağırlıklı rakibe kullan."
+   },
+   {
+    "ad": "E zırh düşürme",
+    "aciklama": "E'yi rakibin altına koy; zırh düşüşü Q'yu çok daha güçlü vurur."
+   },
+   {
+    "ad": "R",
+    "aciklama": "R'yi savaşa ya da dalışa girerken kullan; dalga temizliği için harcama."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Normal takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Saldırı, hemen Q, E - W ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Animasyon zinciri",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ve hemen W, ardından Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E'yi önceden koy, R'yi erken aç, W, saldırı ve Q ile kovala.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sıçra kovalama",
+    "tuslar": [
+     "F",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Wither'den önce Sıçra ile rakibi şaşırt ve atılımını engelle.",
+    "seviye": "orta",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırıyı sıfırlar; saldırıdan hemen sonra kullan.",
+    "kaynak": 5
+   },
+   {
+    "ad": "E - saldırı",
+    "tuslar": [
+     "E",
+     "AA"
+    ],
+    "aciklama": "E animasyonunu hemen bir saldırıyla iptal et, sonra W - Q.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kritik vuruş",
+    "aciklama": "Kritik vuruş değiştiricileri Q'nun sabit ek hasarını etkiler.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Minyonda saldırı - Q",
+    "aciklama": "Minyonun canı düşerken önce saldır, sonra Q ile bitir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Büyük canavar",
+    "aciklama": "Ormanda büyük canavarın son vuruşunu her zaman Q ile al.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Erken 1v1",
+    "aciklama": "6-8. dakikada yaklaşık 90 yükle çoğu üst koridorcuyu birebirde yenersin.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Uzaklaştırırlar; kule altında yük biriktir."
+    },
+    {
+     "sampiyon": "Erken saldırgan dövüşçüler",
+     "plan": "Uzun takaslara girme; Q at ve çekil."
+    },
+    {
+     "sampiyon": "Anivia (orta)",
+     "plan": "Her aşamada zor bir eşleşme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Saldırı ağırlıklı yakın dövüşçüler",
+     "plan": "W ile hasarlarını büyük ölçüde azalt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "W'yi en tehlikeli hasar kaynağına kullan.",
+   "E'yi rakip ön hattın altına koy.",
+   "R ile dayanıklı ol ve alan hasarı ver.",
+   "Q ile rakipleri tek tek erit."
+  ],
+  "makro": [
+   "Q ile son vuruş disiplinine odaklan.",
+   "Yan koridorda bölünmüş itiş yap.",
+   "Takımın grupladığında katıl."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q son vuruş",
+    "hedef": "Antrenman Modu'nda Q ile son vuruşu alıştır."
+   },
+   {
+    "adim": "2. Saldırı - Q",
+    "hedef": "Saldırı - Q kombosunu alıştır."
+   },
+   {
+    "adim": "3. E - W - Q",
+    "hedef": "Animasyon zincirini alıştır."
+   },
+   {
+    "adim": "4. Kule altı",
+    "hedef": "Kule altında Q ile son vuruşu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta 10. dakikada yük sayına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q ile son vuruşları kaçırmak.",
+   "Erken oyunda uzun takaslara girmek.",
+   "R'yi dalga temizliğine harcamak.",
+   "Görüşsüz bölgelerde kovalamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nasus",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nasus"
+   },
+   {
+    "ad": "Psychopathic Top Nasus Guide (Google Docs)",
+    "url": "https://docs.google.com/document/d/1yv18YO9STQb1kgFhqn83Fku0x84ZTpXXItQCZ-CvQlk/mobilebasic"
+   },
+   {
+    "ad": "Nasus Top Lane Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/nasus-top-lane-build-guides-runes-items-and-abilities-20023035"
+   },
+   {
+    "ad": "Nasus Expert Guide (Wild Rift Core)",
+    "url": "https://wildriftcore.com/en/champions/nasus/tips/"
+   },
+   {
+    "ad": "Nasus Jungle Guide In-Depth (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-nasus-jungle-guide-in-depth-651620"
+   },
+   {
+    "ad": "Nasus: Carrying by Stacking (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/nasus-carrying-by-stacking-409744"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
