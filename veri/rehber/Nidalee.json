@@ -82,5 +82,279 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Puma formundaki Q (Takedown). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Takedown"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nidalee, insan ve puma formu arasında geçiş yapan, uzaktan mızrak atıp puma formuyla bitiren bir orman suikastçısıdır. R ile formlar arasında geçersin; puma formu seviye 1'den itibaren açıktır. Pasif Sinsi Yürüyüş: çalıların içinden geçmek hız verir. Av: Q mızrağı ya da W tuzağı bir şampiyona veya canavara isabet ederse hedef 'Avlanan' olarak işaretlenir ve 4 saniye görünür olur; ona doğru daha hızlı koşarsın, ilk puma Q ve W'n güçlenir ve insan formunda işaret koyduğunda R'nin bekleme süresi sıfırlanır. İnsan formunda Q uzun menzilli bir mızrak atar ve uçtukça hasarı artar; W bir tuzak kurar; E müttefiki ya da kendini iyileştirip saldırı hızı verir. Puma formunda Q bir sonraki saldırına eksik cana bağlı ek hasar katar, W bir yöne sıçrar (Avlanan hedefe çok daha uzağa sıçrar), E önüne pençe savurur.",
+   "zorluk": "Zor",
+   "ogrenme": "Uzun menzilli mızrak isabet ettirmek, Avlanan hedefe puma W ile sıçrayıp E - Q ile bitirmek ve kampları uzak mızraklarla hızlı temizlemek ilk adımlardır.",
+   "tavan": "Usta bir Nidalee maksimum menzilden mızrak isabet ettirip R ile pumaya geçer, Avlanan hedefe uzun W ile sıçrar, havadayken E kullanıp inince Q ile infaz eder; puma W ile kaçıp hemen insana dönerek yeni bir mızrak açısı arar ve tuzaklarla görüş sağlar.",
+   "guclu": [
+    "Uzun menzilli mızrak dürtmesi",
+    "Hızlı orman temizliği ve erken baskı",
+    "Puma formuyla yüksek hareketlilik",
+    "E ile iyileşme"
+   ],
+   "zayif": [
+    "Mızrağı ıskalarsa etkisi düşer",
+    "Geç oyunda zayıflar",
+    "Kırılgan",
+    "Mekanik olarak zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Hızlı temizlik ve istila."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Mızrak hasarı ve baskınlar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Seviye 11'de mızrak hasarı kırılganlara karşı çok güçlü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Seviye 16'dan sonra geç oyun taşıyıcılarının gerisinde kalırsın; oyunu bitirmeye çalış."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Kamplara maksimum menzilden mızrak atarak hızlı temizle.",
+     "Puma formunda saldırı - E - Q ile kampları bitir."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Çalı hızını ve puma W'yi kullanarak mesafeyi kapat, sonra insana dönüp mızrak açısı ara.",
+     "Mızrak isabet ederse pumaya geç ve uzun W ile sıçra."
+    ]
+   },
+   {
+    "evre": "Orta oyun",
+    "yap": [
+     "Nesnelerde uzaktan mızrakla dürt.",
+     "Tuzaklarla görüş sağla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kamplara maksimum menzilden mızrak at.",
+   "Mızrakla duvarları aşan kamplara vurarak görüş al.",
+   "Takım savaşlarından önce olabildiğince dürt.",
+   "Erken oyunda istila et."
+  ],
+  "takas": [
+   {
+    "ad": "Mızrak menzili",
+    "aciklama": "Mızrak ne kadar uzağa uçarsa o kadar fazla hasar verir; maksimum menzilden at."
+   },
+   {
+    "ad": "Avlanan",
+    "aciklama": "Mızrak ya da tuzak isabeti hedefi Avlanan yapar; puma Q ve W'n güçlenir, W ile çok daha uzağa sıçrarsın."
+   },
+   {
+    "ad": "R sıfırlama",
+    "aciklama": "İnsan formunda Avlanan işareti koyduğunda R'nin bekleme süresi sıfırlanır."
+   },
+   {
+    "ad": "Puma Q",
+    "aciklama": "Puma Q bir saldırı sıfırlamasıdır ve eksik cana göre hasar verir; önce saldır sonra Q."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Mızrak isabet ettir, pumaya geç, Avlanan hedefe W ile sıçra, havada E ve inince Q ile infaz.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Hızlı puma",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Saldırı, E ve hemen Q; Q animasyonu başlar başlamaz W.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Hızlı dönüş",
+    "tuslar": [
+     "W",
+     "R",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Pumadan W ile çık, hemen R ile insana dön ve inince Q - saldırı.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tuzak",
+    "tuslar": [
+     "W",
+     "Q",
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Rakip tuzağa basarsa mızrak at, pumaya geç ve W - E - Q.",
+    "seviye": "orta",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - puma Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Puma Q bir saldırı sıfırlamasıdır; her zaman önce saldır, sonra Q.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Havada E",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "Zamandan kazanmak için puma W ile sıçrarken E kullan.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Hız sınırı",
+    "aciklama": "Sinsi Yürüyüş ve Av'dan gelen hızlar birikir ama %30'u geçemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tuzak sıçraması",
+    "aciklama": "Rakip tuzağa basarsa Avlanan olur; mızrak atmadan da ona uzun W ile sıçrayabilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Pounce ile mızrak açısı",
+    "aciklama": "Puma W ile sıçrayıp temiz bir açı bul, sonra insana dönüp mızrak at.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "E saldırı hızı",
+    "aciklama": "E'yi kendine kullanırsan saldırı hızı puma formunda da devam eder.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Jax",
+     "plan": "Menzile girerse seni ezer; mesafeni koru."
+    },
+    {
+     "sampiyon": "Olaf",
+     "plan": "Baltasından kaç; yoksa yetişir."
+    },
+    {
+     "sampiyon": "Geç oyun ölçekleyicileri",
+     "plan": "Erken oyunda baskı yap ve oyunu bitir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yavaş temizleyen ormancılar",
+     "plan": "İstila et ve kamplarını çal."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşından önce mızrakla dürt.",
+   "Düşük canlı rakiplere puma formuyla dal.",
+   "E ile takımını iyileştir.",
+   "Aşırı ileri gitme; kırılgansın."
+  ],
+  "makro": [
+   "Erken oyunda istila ve baskın.",
+   "Nesnelerde uzaktan dürt.",
+   "Oyunu geç oyuna kalmadan bitirmeye çalış."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Uzun mızrak",
+    "hedef": "Antrenman Modu'nda maksimum menzilden mızrak isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "2. Form geçişi",
+    "hedef": "Q - R - W - E - Q kombosunu alıştır."
+   },
+   {
+    "adim": "3. Orman temizliği",
+    "hedef": "Kampları uzaktan mızrak ve puma kombolarıyla temizle."
+   },
+   {
+    "adim": "4. Hızlı dönüş",
+    "hedef": "W - R - Q kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta mızrak isabetine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Mızrak isabet etmeden pumaya geçip girmek.",
+   "Geç oyunda erken oyun gibi agresif oynamak.",
+   "Kampları yakından temizleyip zaman kaybetmek.",
+   "Kırılganken öne çıkmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nidalee",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nidalee"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Nidalee",
+    "url": "https://leagueoflegends.fandom.com/wiki/Nidalee/LoL"
+   },
+   {
+    "ad": "Mobalytics: Nidalee kombolar",
+    "url": "https://mobalytics.gg/lol/champions/nidalee/combos"
+   },
+   {
+    "ad": "Midalee: A Guide to APC Nidalee (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/midalee-a-guide-to-apc-nidalee-4-19-402818"
+   },
+   {
+    "ad": "Nidalee Guide (wzstats)",
+    "url": "https://wzstats.gg/lol/en/champions/nidalee/guide"
+   },
+   {
+    "ad": "Nidalee is Love Nidalee is Life (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/nidalee-is-love-nidalee-is-life-jungle-5-17-426949"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
