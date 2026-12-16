@@ -1,6 +1,6 @@
 {
-  "version": "2.0.18",
+  "version": "2.0.19",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "dff42102bb004f4f09740ff75e58f2bfa131dc9d95f58f46a8502be4b4f935c1",
-  "notes": "Beşinci denetim: ayarlar aynı anda iki yerden değişince (ör. sunucu otomatik algılanırken sen kaydederken) biri kaybolmuyor ve diske hep son hâli yazılıyor; meta verisi kapanışta ve periyodik kayıtta aynı anda yazılsa bile bozulmuyor; LP geçmişi yarım yazılmıyor; yapay zeka önbellek klasörü aylar içinde şişmiyor; istemci kapanıp eski bağlantı dosyası kalınca günlük gereksiz yere dolmuyor."
+  "sha256": "1d81f980327ce3f16e3bf74045ab9285e49238625584b4d88bd94aeb21a35c7f",
+  "notes": "Altıncı denetim: bir arkadaşını izlerken ya da elle tekrar açtığında uygulama bunu kendi maçın sanıp ekran kaydı başlatmıyor; Arena, Swarm ve TFT'de her turdaki ölümde Sihirdar Vadisi ipucu açılmıyor, seslendirilmiyor ve bu maçlar klip kuyruğuna girmiyor; bozuk istekler Türkçe hata veriyor."
 }
