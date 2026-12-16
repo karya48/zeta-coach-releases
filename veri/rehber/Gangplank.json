@@ -77,5 +77,283 @@
   "İlk kritik eşyalarla fıçı patlamalarının güçlenmesi.",
   "R yükseltmeleriyle harita kontrolü.",
   "Geç oyun: tek zincirle takım savaşı patlatma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Gangplank, patlayan fıçılarla alan hasarı veren, Q ile altın ve Gümüş Yılan toplayıp R'yi yükselten, oyun ilerledikçe çok güçlenen bir koridor şampiyonudur. Pasifi birkaç saniyede bir bir sonraki yakın saldırısını gerçek hasarlı yanmaya çevirir ve hız verir; bir fıçı patladığında pasif hemen yenilenir. Q menzilli bir ateş eder ve öldürdüğü birimlerden ek altın ve Gümüş Yılan kazandırır, W tüm kontrol etkilerini temizler ve iyileştirir, E patlayıcı bir fıçı koyar; fıçının canı zamanla azalır ve son vuruşla patlatırsın, birbirine bağlı fıçılar zincirleme patlar. R haritanın her yerine top atışı yağdırır.",
+   "zorluk": "Çok zor",
+   "ogrenme": "Fıçının canının azalma ritmini öğrenmek, fıçıları Q ile patlatmak ve son vuruşları Q ile alarak R yükseltmeleri toplamak ilk adımlardır.",
+   "tavan": "Usta bir Gangplank üçlü fıçı kombosunu (son fıçıyı patlama zinciri ilerlerken rakibin üzerine koymak) yapar, fıçı yakın dövüş saldırısıyla pasifini üst üste tetikler, R ile haritanın her yerine yardım eder, W ile kritik kontrolleri temizler ve dalgaları fıçılarla temizleyip kenar koridorda baskı kurar.",
+   "guclu": [
+    "Fıçılarla alan hasarı ve dalga temizliği",
+    "R ile haritanın her yerinden yardım",
+    "W ile tüm kontrol etkilerini temizleme",
+    "Oyun ilerledikçe çok güçlü ölçeklenme"
+   ],
+   "zayif": [
+    "Mekanik olarak çok zor; fıçı zamanlaması pratik ister",
+    "Kaçış yeteneği yok; dalış ve baskınlara açık",
+    "Rakipler fıçıları önce vurursa güvenle bozar",
+    "Erken oyunda bazı eşleşmelerde zorlanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "güçlü",
+    "not": "Seviye 1-3'te güçlüdür; Q ile dürt ve pasif ile kısa takaslar yap."
+   },
+   {
+    "evre": "İlk eşya",
+    "durum": "güçlü",
+    "not": "Fıçı hasarı ve kritik ile dalga temizleme ve takas gücü artar."
+   },
+   {
+    "evre": "İki-üç eşya",
+    "durum": "çok güçlü",
+    "not": "Fıçılar kritik vurur; tek fıçıda büyük alan hasarı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşında fıçılarla çok kişiye büyük hasar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile son vuruş al: altın ve Gümüş Yılan R'yi yükseltir.",
+     "Pasif hazırken kısa takas: yakın saldırı ve geri çekil."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Rakibe yakın bir fıçı koy, fıçının canı azalınca Q ile patlat.",
+     "Fıçıyı yakın dövüş saldırısıyla patlatırsan pasifin yenilenir; ardından hemen rakibe saldır."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile diğer koridorlara yardım et ya da rakibin kaçış yolunu kes.",
+     "Dalgayı fıçılarla temizleyip baskı kur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile son vuruş al ve Gümüş Yılan topla; R'yi dükkânda yükselt.",
+   "Fıçıları dalgaya koyarak minyonları tek seferde temizle.",
+   "Rakip ormancının baskınlarına karşı fıçıları nehir girişlerine koy.",
+   "Kenar koridoru fıçılarla hızla temizleyip baskı kur."
+  ],
+  "takas": [
+   {
+    "ad": "Fıçı canı",
+    "aciklama": "Fıçının canı zamanla azalır; düşük seviyelerde 2 saniyede bir, yüksek seviyelerde daha hızlı. Fıçıyı son vuruşla patlatırsın; rakip son vuruşu yaparsa fıçı sessizce bozulur."
+   },
+   {
+    "ad": "Zincir patlama",
+    "aciklama": "Birbirine bağlı fıçılar arasında 0,33 saniyelik gecikmeyle zincirleme patlar; aynı hedefe birden fazla kez hasar vermez."
+   },
+   {
+    "ad": "Pasif yenileme",
+    "aciklama": "Bir fıçı patladığında pasifin bekleme süresi sıfırlanır ve hız kazanırsın; fıçıyı yakın saldırıyla patlatıp hemen rakibe saldır."
+   },
+   {
+    "ad": "Pasif istifleme",
+    "aciklama": "Pasifi önceki yanma bitmeden yeniden uygularsan tam hasar istiflenir; fıçı sıfırlamalarıyla pasifi üst üste uygula."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Tek fıçı",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Fıçı koy, canını saldırılarla düşür, Q ile patlat ve son saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çift fıçı",
+    "tuslar": [
+     "E",
+     "E",
+     "Q"
+    ],
+    "aciklama": "İlk fıçıyı koy, ikincisini ona bağlı şekilde rakibin yanına koy, sonra ilk fıçıyı Q ile patlat.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Üçlü fıçı",
+    "tuslar": [
+     "E",
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "İki bağlı fıçı koy, ilkini Q ile patlat ve zincir ilerlerken üçüncü fıçıyı rakibin üzerine ikinci fıçıya bağlı koy: rakibe tepki süresi bırakmaz.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra ile üçlü fıçı",
+    "tuslar": [
+     "E",
+     "E",
+     "Q",
+     "F",
+     "E"
+    ],
+    "aciklama": "İki fıçı koy, ilkini Q ile patlat, Sıçra ile menzili uzatıp üçüncü fıçıyı rakibin üzerine koy.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile fıçı",
+    "tuslar": [
+     "R",
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R ile yavaşlat, fıçı koy, saldırılar ve Q ile patlat.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Hayalet çift fıçı",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q'yu ilk fıçıya at ve Q havadayken ikinci fıçıyı rakibin üzerine bağlı koy; ikinci fıçı yerleşir yerleşmez patlar.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q kritik vurur",
+    "aciklama": "Q yetenek olmasına rağmen kritik vurabilir ve saldırı etkilerini uygular; Q ile fıçı patlatmak da kritik hasar uygular.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q ile pasif yok",
+    "aciklama": "Pasif yalnızca güçlendirilmiş yakın saldırı ile uygulanır; Q ve fıçılar pasifi uygulamaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R yükseltmeleri",
+    "aciklama": "Q ile öldürdüğün birimlerden gelen Gümüş Yılan'ları dükkânda R'yi yükseltmek için harca: daha fazla dalga, merkezde büyük top ya da müttefik hızı.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R müttefik hızı",
+    "aciklama": "R alanındaki müttefikler ek hareket hızı kazanır; takımının kaçışına ya da girişine yardım et.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fıçı ile kaçış",
+    "aciklama": "Kovalanırken arkana fıçı koyup patlatarak rakibi yavaşlat; pasifin sıfırlanmasıyla hız da kazanırsın.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrol ve dalış ağırlıklı rakipler",
+     "plan": "Kaçışın olmadığı için W'yi kritik kontroller için sakla."
+    },
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Fıçılarını uzaktan bozabilirler; dikkatli yerleştir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Darius",
+     "plan": "Uzaktan Q ile dürt ve fıçılarla yavaşlat; yakın dövüşe girme. İstatistikler bu eşleşmede genellikle Gangplank lehinedir."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Fıçılarla dürt ve kaç; W ile susturmasını temizlemeyi unutma."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Fıçıları rakip takımın toplanacağı yerlere önceden koy.",
+   "R ile rakibi yavaşlat ve kaçış yollarını kes.",
+   "W'yi kritik kontroller için sakla.",
+   "Kaçışın olmadığı için konumlanmana dikkat et."
+  ],
+  "makro": [
+   "Q ile son vuruş alarak R yükseltmelerini topla.",
+   "R ile haritanın her yerine yardım et.",
+   "Kenar koridorda dalgaları fıçılarla temizle ve baskı kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Fıçı canı",
+    "hedef": "Antrenman Modu'nda fıçının canının azalma ritmini izleyip doğru anda Q ile patlat."
+   },
+   {
+    "adim": "2. Çift fıçı",
+    "hedef": "İki bağlı fıçı koyup ilkini patlatmayı alıştır."
+   },
+   {
+    "adim": "3. Üçlü fıçı",
+    "hedef": "Zincir ilerlerken üçüncü fıçıyı koymayı alıştır."
+   },
+   {
+    "adim": "4. Pasif sıfırlama",
+    "hedef": "Fıçıyı yakın saldırıyla patlatıp hemen rakibe saldır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q ile son vuruş almaya ve R yükseltmelerine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Fıçıları rakibin önce vurabileceği yerlere koymak.",
+   "Q ile son vuruş almayı ihmal edip R yükseltmelerini kaçırmak.",
+   "W'yi gereksiz yere kullanıp kritik kontrolde hazır olmamak.",
+   "Kaçışın olmadığını unutup derine girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Gangplank",
+    "url": "https://wiki.leagueoflegends.com/en-us/Gangplank"
+   },
+   {
+    "ad": "A Guide To Gangplank Barrel Mechanics (Dignitas)",
+    "url": "https://dignitas.gg/articles/a-guide-to-gangplank-barrel-mechanics"
+   },
+   {
+    "ad": "The Gangplank Compendium by Kippari (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-2-the-gangplank-compendium-564821"
+   },
+   {
+    "ad": "One-Shot Pirate: Playing Gangplank (Strafe)",
+    "url": "https://www.strafe.com/news/read/one-shot-pirate-playing-gangplank-in-league-of-legends/"
+   },
+   {
+    "ad": "Mobalytics: Gangplank kombolar",
+    "url": "https://mobalytics.gg/lol/champions/gangplank/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
