@@ -81,5 +81,280 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Stretching Strikes"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Zac, lastik gibi esneyen bedeniyle uzaklardan atlayıp toplu kontrol yapan bir tank ormancıdır. Pasifi Hücre Bölünmesi: bir rakibe yeteneğinle vurduğunda yere bedeninden parçalar düşer, bunları toplayarak can yenilersin. Öldüğünde birkaç küçük parçaya bölünürsün; rakipler hepsini öldürmezse yeniden birleşip dirilirsin. Bu etkinin uzun bir bekleme süresi vardır. Q (Esneyen Darbeler) kolunu uzatıp ilk vurduğun rakibe yapışırsın; ardından başka bir hedefe saldırırsan ikisini birbirine çarpıp havaya kaldırırsın. W (Kararsız Madde) çevrene rakiplerin azami canına bağlı hasar veren bir patlama yaparsın; yerden parça toplamak W'nin bekleme süresini azaltır. E (Esnek Sapan) basılı tutarak şarj edersin, menzil zamanla artar; bıraktığında hedef noktaya atlayıp indiğin yerdeki rakiplere hasar verip havaya kaldırırsın. R (Hadi Zıplayalım!) dört kez zıplarsın; her inişte vurduğun rakipleri havaya kaldırıp geri itersin ve bu sırada hız kazanırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E ile hedefe atlayıp inişte Q ve W yapmayı, sonra Q ile yapıştıktan sonra yakındaki başka bir hedefe saldırarak çarpıştırmayı öğren. Parçaları toplayarak W'yi yenilemeyi alış.",
+   "tavan": "Usta bir Zac görüş dışından duvarların arkasından beklenmedik açılarla E atar, E indiği anda R kullanıp hemen Sıçra ile hedefin arkasına geçerek onu kendi takımına doğru iter, savaş sonrasında parçaları toplayarak W'yi sürekli yeniler ve pasif hazır değilken risk almaz.",
+   "guclu": [
+    "Uzun menzilli giriş (E)",
+    "Güçlü toplu kontrol",
+    "Pasif ile diriltme",
+    "Parçalarla can yenileme"
+   ],
+   "zayif": [
+    "E kaçarsa ya da kesilirse savunmasız",
+    "Erken oyunda E'nin bekleme süresi uzun",
+    "Pasif hazır değilken riskli",
+    "Duvar kenarından uzak duran rakiplere pusu zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "E ile pusular."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile toplu kontrol."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşları ve girişler."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Tanklık ve toplu kontrol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Orman temizle ve parçalarla can yenile.",
+     "E ile görüş dışından pusu."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile hedefe atla, inince Q, W ve saldırı.",
+     "Savaş sonrası parçaları topla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E, R ve Sıçra ile hedefi takımına doğru it.",
+     "R ile takım savaşlarında toplu kontrol."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ormancı olarak beklenmedik açılardan E ile pusu kur.",
+   "E'nin bekleme süresi uzun; ıskalarsan geri çekil.",
+   "Pasif hazır değilken agresif olma.",
+   "Duvar kenarlarındaki rakipleri hedef al."
+  ],
+  "takas": [
+   {
+    "ad": "E menzili",
+    "aciklama": "E'yi uzun şarj ettikçe menzil artar."
+   },
+   {
+    "ad": "Q çarpıştırma",
+    "aciklama": "Q ile yapıştıktan sonra başka bir hedefe saldırırsan ikisini çarpıştırıp havaya kaldırırsın."
+   },
+   {
+    "ad": "W yenileme",
+    "aciklama": "Parça topladıkça W'nin bekleme süresi azalır."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Öldüğünde parçaların hepsi öldürülmezse dirilirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel pusu",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile hedefe atla, inince Q, yakındaki başka bir hedefe saldır, saldırı, W ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Yakın",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Yakındayken Q, yakındaki başka bir hedefe saldır, hemen E ve havadayken W.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA",
+     "AA",
+     "R",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E, inişte W, Q, saldırılar, R ve W.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "İnsec",
+    "tuslar": [
+     "E",
+     "R",
+     "F",
+     "W"
+    ],
+    "aciklama": "E ile in, hemen R ve Sıçra ile hedefin arkasına geç; üstüne gelince W.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - R - Sıçra",
+    "tuslar": [
+     "E",
+     "R",
+     "F"
+    ],
+    "aciklama": "E inişinde hemen R ve Sıçra ile hedefin arkasına geç.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - saldırı çarpıştırma",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q'dan sonra yakındaki başka bir hedefe saldırarak çarpıştır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Görüş dışından E",
+    "aciklama": "Görüş dışından beklenmedik açılarla E atarak rakipleri yakala.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Duvar kenarı",
+    "aciklama": "Rakipler duvar kenarından uzak durursa görüş dışından tam saldırı zorlaşır; normal pusu yollarını kullan.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Parça toplama",
+    "aciklama": "Savaş sonrasında etrafında dolaşıp parçaları toplayarak W'yi yenile.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "E kaçarsa",
+    "aciklama": "E ıskalarsa ya da kesilirse savunmasız kalırsın; giriş açını dikkatlice seç.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "E'yi kesen kontrol etkili rakipler",
+     "plan": "E'yi doğru açıdan kullan."
+    },
+    {
+     "sampiyon": "Ağır Yaralar",
+     "plan": "Parça iyileşmesine güvenme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz taşıyıcılar",
+     "plan": "E ile atlayıp toplu kontrol."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile arka hatta atla.",
+   "R ile toplu kontrol.",
+   "W ile hasar ve parça topla.",
+   "Pasifinle uzun savaşlarda kal."
+  ],
+  "makro": [
+   "Pusularla erken avantaj al.",
+   "Takım savaşlarında E ile giriş yap.",
+   "Nesneleri kontrol et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E",
+    "hedef": "Antrenman Modu'nda E menzilini alıştır."
+   },
+   {
+    "adim": "2. Q çarpıştırma",
+    "hedef": "Q ile yapışıp başka hedefe saldırmayı alıştır."
+   },
+   {
+    "adim": "3. E - R - Sıçra",
+    "hedef": "İnsec alıştır."
+   },
+   {
+    "adim": "4. Parçalar",
+    "hedef": "Parça toplayarak W yenilemeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta görüş dışından E'ye odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi görünür yerden atmak.",
+   "Parçaları toplamamak.",
+   "Pasif hazır değilken risk almak.",
+   "E ıskaladıktan sonra savaşta kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Zac kombolar",
+    "url": "https://mobalytics.gg/lol/champions/zac/combos?tl=160"
+   },
+   {
+    "ad": "Mobalytics: Zac kombolar (insec)",
+    "url": "https://mobalytics.gg/lol/champions/Zac/combos"
+   },
+   {
+    "ad": "OP.GG: Zac ipuçları",
+    "url": "https://op.gg/da/lol/champions/zac/tips"
+   },
+   {
+    "ad": "Tacter: Zac Jungle Build Guide",
+    "url": "https://tacter.com/lol/guides/zac-jungle-build-guides-runes-items-and-abilities-d1692296"
+   },
+   {
+    "ad": "Tacter: Zac Jungle Build Guide (ES)",
+    "url": "https://www.tacter.com/es/lol/guides/zac-jungle-build-guides-runes-items-and-abilities-d1692296"
+   },
+   {
+    "ad": "MOBAfire: Glorious Guide on Jungle Zac",
+    "url": "https://mobafire.com/league-of-legends/build/a-glorious-guide-on-how-to-play-jungle-zac-the-real-way-472127"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
