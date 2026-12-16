@@ -68,5 +68,290 @@
   "Seviye 6: R ile takım savaşı.",
   "İlk büyü gücü eşyaları sonrası güçlenme.",
   "Geç oyun: takım savaşı patlaması."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Vladimir, can harcayıp can çalan ve takım savaşlarında alan hasarıyla öne çıkan bir kan büyücüsüdür; orta ve üst koridorda oynanır. Pasifi Kızıl Ant: ek canın yetenek gücü, yetenek gücün de ek can verir. Q (Kan Nakli) hedefe hasar verip canını çalar; birkaç kez kullandıktan sonra güçlenir: güçlendirilmiş Q daha çok hasar verir, çok daha fazla iyileştirir ve kısa süre hız kazandırır. W (Kan Havuzu) mevcut canının bir kısmını harcayarak kısa süre bir kan havuzuna dönüşürsün; hedeflenemezsin, üzerinden geçtiğin rakipleri yavaşlatıp onlardan can emersin. E (Kan Dalgası) basılı tutarak şarj edersin; bıraktığında çevrene hasar veren kan oklarıyla patlar, tam şarjda rakipleri yavaşlatır. Şarj için can harcarsın. R (Kan Vebası) bir alandaki rakiplere veba bulaştırır; kısa süre boyunca aldıkları tüm hasar artar ve süre sonunda patlayarak hasar verir, seni de iyileştirir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E şarj et > bırak > Q takasını, sonra W'yi önemli yetenekleri savuşturmak için saklamayı öğren. Güçlendirilmiş Q'yu ne zaman kullanacağını planla.",
+   "tavan": "Usta bir Vladimir E'yi şarj ederken Sıçra ile menzile girer, hemen R ile hasarı artırır, E ve Q ile patlatır, W ile R iyileşmesini güvenle bekler; güçlendirilmiş Q göstergesinin azalmasını E şarjı ya da W ile dondurarak rakibi yanıltır ve kule dalışlarında R - E şarjı - W ile havuzdan çıkarken güçlendirilmiş Q kullanır.",
+   "guclu": [
+    "Güçlü geç oyun ve takım savaşı alan hasarı",
+    "W ile hedeflenemezlik",
+    "Yüksek can çalma",
+    "Mana sorunu yok"
+   ],
+   "zayif": [
+    "Erken oyunda zayıf",
+    "W kullanınca kaçış kalmaz",
+    "Ağır Yaralar etkisine karşı zayıf",
+    "Uzun menzilli dürtmeye karşı zorlanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Q ile çiftçilik ve güvenli takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile tam saldırı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Eşyalar ve yetenek hızıyla güçlenir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşlarında toplu hasar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile minyon kes ve rakibi dürt.",
+     "Güçlendirilmiş Q'yu rakibe sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E şarj > bırak > Q ile takas.",
+     "W'yi rakibin önemli yeteneğine sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E şarj > Sıçra > R > E > Q.",
+     "W ile R iyileşmesini güvenle bekle."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile minyon keserek can yenile.",
+   "Güçlendirilmiş Q gelmeden hemen önce E ile can harca; Q ile geri al.",
+   "Takım savaşlarında Sıçra ile R açısı ara.",
+   "Ağır Yaralar etkisine karşı dikkatli ol."
+  ],
+  "takas": [
+   {
+    "ad": "W maliyeti",
+    "aciklama": "W mevcut canının bir kısmını harcar; takasın sonunda ya da önemli bir yeteneği savuşturmak için kullan."
+   },
+   {
+    "ad": "Gösterge dondurma",
+    "aciklama": "Güçlendirilmiş Q göstergesinin azalması E şarjı, W ya da Zhonya sırasında durur; rakibi yanılt."
+   },
+   {
+    "ad": "R hasar artışı",
+    "aciklama": "R ile işaretlenen rakipler takımının tüm hasarından daha fazla etkilenir."
+   },
+   {
+    "ad": "E iptal olmaz",
+    "aciklama": "E şarjı sırasında Sıçra ya da W kullanmak E'yi iptal etmez."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E'yi şarj et ve bırak, sonra Q.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sürpriz",
+    "tuslar": [
+     "E (şarj)",
+     "F",
+     "R",
+     "AA",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E şarj et, Sıçra ile menzile gir, R, saldırı, Q ve W.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Silme",
+    "tuslar": [
+     "E (şarj)",
+     "F",
+     "R",
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E şarj et, Sıçra, hemen R, E'yi bırak, Q ve R iyileşmesini W ile güvenle bekle.",
+    "seviye": "ileri",
+    "kaynak": 6
+   },
+   {
+    "ad": "Yakından tam saldırı",
+    "tuslar": [
+     "Q",
+     "R",
+     "E",
+     "W"
+    ],
+    "aciklama": "Q, R, E ve W art arda.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Q anında bırakma",
+    "tuslar": [
+     "E (şarj)",
+     "Q"
+    ],
+    "aciklama": "E şarj ederken Q kullanırsan E anında bırakılır.",
+    "kaynak": 7
+   },
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırı animasyonunu Q ile iptal edebilirsin.",
+    "kaynak": 8
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Havuzda Sıçra",
+    "aciklama": "W havuzundayken Sıçra ve bazı eşya aktiflerini kullanabilirsin.",
+    "kaynak": 9
+   },
+   {
+    "baslik": "Kule dalışı",
+    "aciklama": "Kule altında dalış yediğinde: iki rakibe R, E şarj et, W'ye gir; havuzdayken E şarjı devam eder ve bırakılır, çıkınca güçlendirilmiş Q.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Savuşturma",
+    "aciklama": "W'yi Darius'un E'si ya da Illaoi'nin E'si gibi kilit yetenekleri savuşturmak için kullan.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Sahte boş gösterge",
+    "aciklama": "Güçlendirilmiş Q göstergesini E şarjıyla dondurarak rakibin Q'nun hazır olmadığını sanmasını sağla.",
+    "kaynak": 10
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Q ile can yenile ve seviye bekle."
+    },
+    {
+     "sampiyon": "Ağır Yaralar etkili rakipler",
+     "plan": "Uzun takaslardan kaçın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler (geç oyunda)",
+     "plan": "Can çalarak uzun savaşı kazan."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Sıçra ile birden fazla rakibe R ve E vur.",
+   "W ile kilit yetenekleri savuştur.",
+   "Q ile can çal.",
+   "Önce kilit yeteneklerin harcanmasını bekle."
+  ],
+  "makro": [
+   "Geç oyuna doğru ölçeklen.",
+   "Takım savaşlarında Sıçra açısı ara.",
+   "Yan koridorda geç oyunda baskı."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E şarj ve Q takasını alıştır."
+   },
+   {
+    "adim": "2. E - Sıçra - R",
+    "hedef": "Şarj sırasında Sıçra ve R'yi alıştır."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "W'yi yetenek savuşturmak için zamanlamayı alıştır."
+   },
+   {
+    "adim": "4. Güçlendirilmiş Q",
+    "hedef": "Göstergeyi dondurmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W'yi saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi yalnızca hasar için harcamak.",
+   "Erken oyunda agresif oynamak.",
+   "Güçlendirilmiş Q'yu minyona harcamak.",
+   "R'yi tek hedefe kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Vladimir kombolar (ADC)",
+    "url": "https://mobalytics.gg/lol/champions/vladimir/combos?iRole=ADC"
+   },
+   {
+    "ad": "Mobalytics: Vladimir kombolar (orta)",
+    "url": "https://mobalytics.gg/lol/champions/vladimir/combos?iRole=MID"
+   },
+   {
+    "ad": "Mobalytics: Vladimir kombolar",
+    "url": "https://mobalytics.gg/lol/champions/vladimir/combos?ysclid=123"
+   },
+   {
+    "ad": "MOBAfire: Blood Lord",
+    "url": "https://www.mobafire.com/league-of-legends/build/blood-lord-653543"
+   },
+   {
+    "ad": "MOBAfire: Vladimir Guide (575915)",
+    "url": "https://www.mobafire.com/league-of-legends/build/vladimir-guide-575915"
+   },
+   {
+    "ad": "lolstats: Vladimir Guide",
+    "url": "https://lolstats.gg/champions/vladimir/guide/top"
+   },
+   {
+    "ad": "MOBAfire: Vladimir Guide Mid Lane",
+    "url": "https://www.mobafire.com/league-of-legends/build/vladimir-guide-mid-lane-patch-8-7-524864"
+   },
+   {
+    "ad": "MOBAfire: Vladimir Guide (575915) Phase Rush",
+    "url": "https://www.mobafire.com/league-of-legends/build/vladimir-guide-575915"
+   },
+   {
+    "ad": "MOBAfire: Vlad Mid Build Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/8-2-vlad-mid-build-guide-read-notes-wip-460202"
+   },
+   {
+    "ad": "MOBAfire: Vladimir Guide & Tips & Tricks",
+    "url": "https://www.mobafire.com/league-of-legends/build/9-10-vladimir-guide-amp-tips-amp-tricks-551649"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
