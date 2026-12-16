@@ -68,5 +68,248 @@
   "Seviye 2-3: Q ile güçlü koridor.",
   "Seviye 6: R ile yutma.",
   "Takım savaşında müttefik koruma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Tahm Kench, dostlarını yutarak koruyan ve rakipleri yutup taşıyan dayanıklı bir destek / üst koridor şampiyonudur. Pasifi Sevilen Tat: saldırıların toplam canına bağlı ek hasar verir; rakip şampiyonlara hasar verdikçe onlara yük koyarsın ve üç yükte Q sersemletir, R ile rakibi yutabilirsin. Q (Dil Kırbacı) dilini fırlatıp ilk vurduğu rakibe hasar verir ve yavaşlatır; bir şampiyona isabet ederse seni iyileştirir, üç yüklü hedefi sersemletir. W (Derinlere Dalış) yerin altına dalıp bir süre sonra hedef alanda ortaya çıkarsın; iniş alanındaki rakipler hasar alır ve havaya kalkar. E (Kalın Deri) pasif olarak aldığın hasarın bir kısmını gri cana çevirir; savaş dışında gri can iyileşmeye dönüşür. Aktif olarak gri canı bir kalkana çevirirsin. R (Yut) bir dostu yutarak onu kalkanla korur ve taşırsın; üç yüklü bir rakibi yutarsan onu taşıyıp hasar verirsin.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce saldırı ve Q ile üç yük biriktirmeyi, sonra R ile tehlikedeki dostunu yutup kurtarmayı öğren. E'yi büyük hasar geldiğinde kalkana çevir.",
+   "tavan": "Usta bir Tahm Kench Sıçra - R ile dostunu yutup W ile güvenli yere dalar, rakibi üç yükle yutup kendi takımına taşır, dostunu midesinde taşırken Sıçra kullanarak dostunun Sıçra'sını korur ve E kalkanını rakibin tam saldırısının ortasında kullanır.",
+   "guclu": [
+    "R ile dostlarını her kontrolden kurtarma",
+    "Çok dayanıklı (gri can)",
+    "Seviye 1'de güçlü",
+    "W ile beklenmedik girişler"
+   ],
+   "zayif": [
+    "Yük biriktirmek yakın mesafe gerektirir",
+    "Uzun menzilli dürtmeye karşı zorlanır",
+    "Takımı olmadan etkisi düşer",
+    "Geç oyunda yüzde can hasarına karşı zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Seviye 1 baskısı ve Q yavaşlatması."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kurtarma ve yutma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Koruma ve dalışlar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Taşıyıcıyı koruma odaklı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Seviye 1'de saldırgan ol; Q'nun güçlü yavaşlatmasını kullan.",
+     "Çalılarla rakibe baskı kur ve W ile yem at."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Üç saldırı - Q - W ile takas.",
+     "W'yi kör kullanma; önce Q isabet ettir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q - W - saldırılar - R - saldırılar - Q.",
+     "R ile tehlikedeki dostunu kurtar."
+    ]
+   }
+  ],
+  "dalga": [
+   "E'nin gri canıyla dürtmeyi karşıla.",
+   "W ile orta koridora ve ormana gezinti yap.",
+   "Takım savaşında taşıyıcının yanında kal.",
+   "Dostunu taşırken Sıçra'yı kullanarak onun Sıçra'sını koru."
+  ],
+  "takas": [
+   {
+    "ad": "Üç yük",
+    "aciklama": "Üç yükte Q sersemletir ve R rakibi yutabilir."
+   },
+   {
+    "ad": "Gri can",
+    "aciklama": "E gri canı kalkana çevirir; büyük hasar anında kullan."
+   },
+   {
+    "ad": "Dost yutma",
+    "aciklama": "R ile dostunu yutmak onu neredeyse her durumdan kurtarır."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi kör kullanma; önce Q isabet ettir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "AA",
+     "AA",
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Üç saldırı, Q, W ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Yutma",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "AA",
+     "AA",
+     "R",
+     "AA",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q, W, üç saldırı, R ile yut, üç saldırı ve Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kurtarma",
+    "tuslar": [
+     "F",
+     "R",
+     "W"
+    ],
+    "aciklama": "Sıçra ile dostuna ulaş, R ile yut ve W ile güvenli yere dal.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Dostla Sıçra",
+    "aciklama": "Rakip yutmuşken Sıçra kullanamazsın ama dost yutmuşken kullanabilirsin; dostunun Sıçra'sını korursun.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Çalı baskısı",
+    "aciklama": "Çalıları kullanarak psikolojik baskı kur ve W ile yem at.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sorakanın Ekinoks'u",
+    "aciklama": "Soraka, W'nin başlangıcında E kullanarak onu kesebilir; destek olarak dikkat et.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Gri can sonrası",
+    "aciklama": "Rakip olarak: Tahm E'sini aktifleştirince savaştan çekil.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücü destekler",
+     "plan": "E'nin gri canıyla dürtmeyi karşıla ve Q ile yakala."
+    },
+    {
+     "sampiyon": "Soraka",
+     "plan": "E'si W'ni kesebilir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Camille, Bard, Nautilus",
+     "plan": "Mobalytics'e göre Tahm Kench bu eşleşmelerde avantajlıdır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile dalışa uğrayan taşıyıcını kurtar.",
+   "Q ile kilit hedefi yavaşlat ya da sersemlet.",
+   "E kalkanıyla hayatta kal.",
+   "W ile beklenmedik açıdan gir."
+  ],
+  "makro": [
+   "Taşıyıcını koru.",
+   "W ile gezintiler yap.",
+   "Erken oyunda avantaj kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Üç yük",
+    "hedef": "Antrenman Modu'nda saldırı ve Q ile üç yük biriktirmeyi alıştır."
+   },
+   {
+    "adim": "2. R kurtarma",
+    "hedef": "Sıçra - R - W kurtarmasını alıştır."
+   },
+   {
+    "adim": "3. E",
+    "hedef": "Gri canı kalkana çevirme zamanlamasını alıştır."
+   },
+   {
+    "adim": "4. W",
+    "hedef": "W iniş noktalarını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R ile dostunu kurtarmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi kör kullanmak.",
+   "R'yi saldırı için harcayıp dostu kurtaramamak.",
+   "E kalkanını erken harcamak.",
+   "Takımından uzaklaşmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "OP.GG: Tahm Kench",
+    "url": "https://www.op.gg/lol/champions/tahmkench"
+   },
+   {
+    "ad": "OP.GG: Tahm Kench Support Items",
+    "url": "https://op.gg/lol/champions/tahmkench/items/support"
+   },
+   {
+    "ad": "Mobalytics: Tahm Kench kombolar",
+    "url": "https://mobalytics.gg/lol/champions/tahmkench/combos"
+   },
+   {
+    "ad": "MOBAfire: Whatchu Tahmbout",
+    "url": "https://www.mobafire.com/league-of-legends/build/meta-whatchu-tahmbout-in-depth-guide-to-the-river-king-513629"
+   },
+   {
+    "ad": "MOBAfire: A Simple Guide to Soraka",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-simple-guide-to-soraka-608892"
+   },
+   {
+    "ad": "Mobalytics: Tahm Kench counters",
+    "url": "https://mobalytics.gg/lol/champions/tahmkench/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

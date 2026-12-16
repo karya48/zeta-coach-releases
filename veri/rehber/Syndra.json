@@ -69,5 +69,266 @@
   "Seviye 6: R ile tek kombo.",
   "Kıymık eşikleriyle güçlenen yetenekler.",
   "İlk büyü gücü eşyası sonrası patlama."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Syndra, haritaya karanlık küreler koyup onları fırlatan yüksek ani hasarlı bir büyücüdür; orta koridorda oynanır. Pasifi Aşkınlık: rakip şampiyonlara hasar vererek ve kendi kürelerini toplayarak Gazap Kıymıkları biriktirirsin; seviye atlamak da kıymık verir. Belirli eşiklerde yeteneklerin güçlenir: Q iki yük depolar, W ek gerçek hasar verir, E'nin konisi genişler ve sersemletme uzar, R canı düşük rakipleri infaz eder. Azami kıymıkta yetenek gücü de artar. Q (Karanlık Küre) bir noktada küre yaratır; kısa gecikmeden sonra hasar verir. Küreler birkaç saniye kalır ve W, E, R ile etkileşir. W (İrade Gücü) önce en yakın küreyi, minyonu ya da destansı olmayan canavarı yakalar; ikinci basışta onu fırlatarak hasar verir ve yavaşlatırsın. E (Zayıfları Dağıt) önündeki koniye vurur, rakipleri ve küreleri iter; itilen bir küreye çarpan rakipler sersemler. R (Serbest Kalan Güç) etrafındaki küreleri tek bir rakip şampiyona fırlatır; küre sayısı ne kadar fazlaysa hasar o kadar yüksektir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q > E sersemletmesini, sonra savaştan önce yerde birden fazla küre biriktirmeyi öğren. R'yi kullanmadan önce kürelerini say.",
+   "tavan": "Usta bir Syndra Q - W - Q - E ile iki küreyle sersemletme olasılığını artırır, kaybolmak üzere olan küreyi W ile yakalayarak R'ye ek küre kazandırır, W - E ile beklenmedik açılardan uzun mesafeli sersemletme yapar, Sıçra - R ile gir ve R'den sonra E ile alan sersemletmesi yaratır.",
+   "guclu": [
+    "Çok yüksek ani hasar",
+    "Uzun mesafeli Q > E sersemletmesi",
+    "Güçlü koridor ve dalga temizliği",
+    "Kıymıklarla ölçeklenme"
+   ],
+   "zayif": [
+    "Hareketsiz",
+    "E tek kaçış ve koruma aracı",
+    "Mana bağımlı",
+    "Kaçırılan sersemletme sonrası savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ile dürtme ve kıymık biriktirme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tam saldırı öldürmesi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "İki eşya ile büyük güç artışı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Azami kıymıkta R infazı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu bekleme süresi bitince kullanarak dürt ve kıymık biriktir.",
+     "Erken oyunda manayı koru; tam kombo garanti değilse yapma."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q > E ile sersemlet, W ile yavaşlat.",
+     "E'yi ormancı baskısına karşı sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Sersemletme tuttuktan sonra R ile bitir.",
+     "Orta koridordan alt koridora Q - R - E ile baskın."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı Q ve W ile temizle, sonra gezintiye çık.",
+   "Kıymıklar için yan koridorda çiftçilik ve seviye kazan.",
+   "Takım savaşlarından önce yerde birden fazla küre bırak.",
+   "Doğru hedefe R kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Q > E",
+    "aciklama": "Temel yakalama kombosudur."
+   },
+   {
+    "ad": "Küre sayısı",
+    "aciklama": "Altı küreyle öldürebilecekken üç küreyle R kullanma."
+   },
+   {
+    "ad": "E'yi sakla",
+    "aciklama": "E tek koruma ve sersemletme aracın; dalışçılara karşı sakla."
+   },
+   {
+    "ad": "W ile vizyon",
+    "aciklama": "W'yi çalıları kontrol etmek için de kullanabilirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Yakalama",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Küreyi koy ve E ile iterek sersemlet.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "İki küre sersemletme",
+    "tuslar": [
+     "Q",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q, W ile küreyi yakala, tekrar Q ve iki küreyle E; sersemletme şansını iki katına çıkarır.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Sıçra sersemletme",
+    "tuslar": [
+     "Q",
+     "E",
+     "F",
+     "W",
+     "W",
+     "R"
+    ],
+    "aciklama": "Q, E ve hemen Sıçra ile sersemlet, sonra W ve R.",
+    "seviye": "ileri",
+    "kaynak": 6
+   },
+   {
+    "ad": "Takım sersemletmesi",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R'yi rakip ön hatta kullan ve hemen E ile kürelerden toplu sersemletme yarat.",
+    "seviye": "ileri",
+    "kaynak": 5
+   },
+   {
+    "ad": "Kovalama",
+    "tuslar": [
+     "Q",
+     "W",
+     "W",
+     "E"
+    ],
+    "aciklama": "Rakibin üstüne küre koy, W ile yakala ve geri fırlatarak yavaşlat, sonra E ile ileri iterek sersemlet.",
+    "seviye": "orta",
+    "kaynak": 7
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Kaybolan küre",
+    "aciklama": "Q'ları biriktirirken kaybolmak üzere olan küreyi W ile yakala; R için ek küre kazanırsın.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Işınlanma hedefini yakala",
+    "aciklama": "W ile Işınlanma hedefi olan birimi yakalayabilirsin.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R ve dokunulmazlık",
+    "aciklama": "Hedef Zhonya's Hourglass gibi bir etkiyle hedeflenemez olursa küreler boşa gider.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "E'yi atılımlarına sakla."
+    },
+    {
+     "sampiyon": "Viktor",
+     "plan": "E'sine karşılık Q, W, E kullan; W alanından çıkıp Q - E ile sersemlet."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Q > E ile yakala ve R ile bitir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaştan önce birden fazla küre biriktir.",
+   "Q > E ile yakala ve R ile bitir.",
+   "Dalışçılara karşı E - Q - R ile kendini koru.",
+   "Doğru hedefe R kullan."
+  ],
+  "makro": [
+   "Gezintilerle yan koridorlara baskı kur.",
+   "Seviye ve kıymık için çiftçilik yap.",
+   "Yalnız hedefleri yakala."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q > E",
+    "hedef": "Antrenman Modu'nda Q > E sersemletmesini alıştır."
+   },
+   {
+    "adim": "2. Q - W - Q - E",
+    "hedef": "İki küreyle sersemletmeyi alıştır."
+   },
+   {
+    "adim": "3. Sıçra",
+    "hedef": "Q - E - Sıçra kombosunu alıştır."
+   },
+   {
+    "adim": "4. Küre sayısı",
+    "hedef": "R'den önce küre saymayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi koruma için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi boşa harcamak.",
+   "Az küreyle R kullanmak.",
+   "Erken oyunda manayı tüketmek.",
+   "Yanlış hedefe R kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Syndra the Dark Sovereign",
+    "url": "https://www.mobafire.com/league-of-legends/build/syndra-the-dark-sovereign-493431"
+   },
+   {
+    "ad": "MOBAfire: Syndra Precision Power Perfection",
+    "url": "https://www.mobafire.com/league-of-legends/build/syndra-precision-power-perfection-493431"
+   },
+   {
+    "ad": "MOBAfire: How to Throw Balls",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-throw-balls-642654"
+   },
+   {
+    "ad": "MOBAfire: Challenger Trisend3 Syndra Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-season-15-trisend3-syndra-guide-623459"
+   },
+   {
+    "ad": "ONE Esports: 5 pro tips by Chawy",
+    "url": "https://www.oneesports.gg/league-of-legends/5-pro-tips-to-stun-enemies-with-syndra-by-chawy/"
+   },
+   {
+    "ad": "Mobalytics: Syndra kombolar",
+    "url": "https://mobalytics.gg/lol/champions/syndra/combos"
+   },
+   {
+    "ad": "PC Gamer: Syndra launch guide",
+    "url": "https://www.pcgamer.com/league-of-legends-launch-day-guide-syndra-the-dark-sovereign/2"
+   },
+   {
+    "ad": "OP.GG: Syndra counters",
+    "url": "https://op.gg/lol/champions/syndra/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
