@@ -81,5 +81,284 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Decisive Strike"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Garen, basit ama son derece etkili bir dövüşçü-tanktır. Pasifi bir süre hasar almadığında hızla can yeniler. Q yavaşlatmaları temizler, hız verir ve bir sonraki saldırısıyla rakibi susturur. W kısa süre büyük hasar azaltma ve kalıcı direnç verir. E dönerek çevresine hasar verir; çok vuruşta zırh azaltır ve kritik vurabilir. R düşük canlı rakibi gerçek hasarla infaz eder. Kenar koridorda baskı kurmakta ve öndeki rakipleri R ile cezalandırmakta çok güçlüdür.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q - saldırı - E ile kısa takas yapıp geri çekilmek ve pasifin yenilenmesini beklemek ilk adımdır. W'yi rakibin patlama hasarına zamanlamak ikinci adımdır.",
+   "tavan": "Usta bir Garen Q'yu rakibin kritik bir yeteneğini (atılım ya da kanallama) susturmak için zamanlar, W'yi patlama hasarına denk getirir, E'yi erken kesip son saldırıyla R'ye geçer, Q - Sıçra ile susturmayı garantiler ve rakiplerle akıl oyunları oynar (ör. Jax'ın E'sini Q ile değil E ile başlayarak boşa harcatmak).",
+   "guclu": [
+    "Basit ve güvenilir; öğrenmesi kolay",
+    "Pasif ile güçlü koridor dayanıklılığı",
+    "Q ile yavaşlatma temizleme ve susturma",
+    "R ile gerçek hasarlı infaz"
+   ],
+   "zayif": [
+    "Menzilli rakipler (Teemo, Vayne, Quinn) koridorda zorlar",
+    "Kaçışı yok; Q dışında hareketlilik yok",
+    "Ağır kontrollere karşı savunmasız",
+    "Darius ve Sett gibi güçlü dövüşçülere karşı zorlanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "güçlü",
+    "not": "Seviye 1'de çalılıktan pusu ve agresif takaslarla koridor önceliği al."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile infaz; Q - E - R tam saldırısı çoğu rakibi öldürür."
+   },
+   {
+    "evre": "İlk eşyalar",
+    "durum": "güçlü",
+    "not": "Kenar koridorda baskı ve düello gücü artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Taşıyıcılara ulaşırsan R ile hızla öldürürsün."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Çalılıktan pusu ve sık takaslarla koridor önceliği al.",
+     "Kısa takas: saldırı - Q - E ve geri çekil; pasifin canını yenilesin."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q'yu rakibin yavaşlatmasını temizlemek için sakla.",
+     "W'yi rakibin en büyük hasar anına ya da kontrolüne karşı kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: Q ile hızlan, saldırı, E, E'yi kesip saldırı ve R.",
+     "Öndeysen dalgayı dondur ve rakibin çiftçiliğini engelle."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve E ile dalgayı hızla temizle.",
+   "Kenar koridorda baskı kur ve rakibi seni durdurmak için iki kişi göndermeye zorla.",
+   "Kontrol gözü ve Oracle Lens ile görüşü kontrol et; Garen'in önceliği rakibe yaklaşmaktır.",
+   "Pasifi beklemek için gerekirse geri çekil; can yenilenmesi seni koridorda tutar."
+  ],
+  "takas": [
+   {
+    "ad": "Q temizleme",
+    "aciklama": "Q yavaşlatmaları temizler ve hız verir; rakibin yavaşlatmasına karşı sakla."
+   },
+   {
+    "ad": "E erken kesme",
+    "aciklama": "E'yi yeniden basarak erken kesebilirsin; böylece son bir saldırı ile R'ye hızla geçersin."
+   },
+   {
+    "ad": "W direnç",
+    "aciklama": "W ilk anda büyük hasar azaltma ve kısa süre direnç verir; rakibin patlama kombosuna karşı zamanla."
+   },
+   {
+    "ad": "Pasif yenilenme",
+    "aciklama": "Bir süre hasar almazsan pasif hızla can yeniler; kalkanla tamamen engellenen hasar pasifi bozmaz."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Saldır, Q ile sıfırla ve sustur, E ile dön ve geri çekil.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q ile hızlan, saldır, E ile dön, E bitince saldır ve R ile infaz et.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q'yu aç, saldırı menziline girince Sıçra kullan, güçlendirilmiş saldırı ile sustur, E ve R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R animasyonu sırasında Sıçra kullanarak konum değiştirebilirsin.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q saldırı sıfırlar",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; saldırıdan hemen sonra Q kullan.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E'yi kes",
+    "tuslar": [
+     "E",
+     "E"
+    ],
+    "aciklama": "E'yi erken kesip hemen saldırı ve R'ye geç.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q susturması",
+    "aciklama": "Q'nun susturmasını yalnızca savaşa girmek için değil, rakibin atılım ya da kanallı yeteneğini kesmek için zamanla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q dar duvarlar",
+    "aciklama": "Q'nun atılımı çok ince duvarlardan geçebilir; diğer duvarlarda yine de hedefe vurur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Akıl oyunları",
+    "aciklama": "Jax gibi rakiplere karşı önce E ile başlayıp onun E'sini harcat, Q'yu sonra kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Akali'ye karşı",
+    "aciklama": "Akali E'yi isabet ettirip ikinci kullanıma başlarsa görünmez olmadan önce W, Q ve E ile karşılık ver.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Darius'a karşı",
+    "aciklama": "Q'yu yavaşlatmaları temizlemek için sakla ve W ile E çekişini karşıla; Darius Q ya da E'yi boşa harcarsa savaş.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Teemo",
+     "plan": "Uzaktan dürter ve kör eder; çalılıklardan yaklaş ve sabırlı ol."
+    },
+    {
+     "sampiyon": "Darius",
+     "plan": "Yavaşlatmalarını Q ile temizle; Q ya da E'sini harcattığında savaş."
+    },
+    {
+     "sampiyon": "Sett",
+     "plan": "W'si büyük hasar verir; W'ni onun W'sine karşı sakla."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "Seni uzaktan döver; dalgayı kulene yakın tut ve ormancından yardım iste."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Cho'Gath",
+     "plan": "Yeteneklerini ıskaladıktan sonra saldırı - E - saldırı - Q ve Ateş ile öldürebilirsin."
+    },
+    {
+     "sampiyon": "Yakın dövüş tanklar",
+     "plan": "Pasifinle koridorda dayanır ve kısa takaslarla üstün gelirsin."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kanattan gir ve taşıyıcıları hedefle; Q ile hızlan ve sustur.",
+   "E ile birden fazla rakibe hasar ver.",
+   "R'yi düşük canlı taşıyıcıya kullan.",
+   "Kontrol yetenekleri harcanmadan derine girme."
+  ],
+  "makro": [
+   "Kenar koridorda baskı kur ve kule yık.",
+   "Rakip takımın görüşünü kontrol ederek çalılıklardan yaklaş.",
+   "İlk seçim olarak Garen seçme; karşı seçim olarak daha güçlüdür."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kısa takas",
+    "hedef": "Antrenman Modu'nda saldırı - Q - E kombosunu alıştır."
+   },
+   {
+    "adim": "2. E kesme",
+    "hedef": "E'yi erken kesip saldırı ve R'ye geçmeyi alıştır."
+   },
+   {
+    "adim": "3. Q - Sıçra",
+    "hedef": "Q açıkken Sıçra ile susturmayı garantile."
+   },
+   {
+    "adim": "4. R eşiği",
+    "hedef": "R'nin hangi canda öldürdüğünü öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta kısa takaslar yapıp pasifle can yenilemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Uzun takaslara girip pasif yenilenmesini kaçırmak.",
+   "Q'yu girişte harcayıp yavaşlatma temizleyememek.",
+   "W'yi rastgele kullanmak.",
+   "Menzilli rakiplere karşı sürekli saldırıya geçip dürtülmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Garen",
+    "url": "https://wiki.leagueoflegends.com/en-us/Garen"
+   },
+   {
+    "ad": "OTP Garen (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/otp-garen-613569"
+   },
+   {
+    "ad": "Aberrant Demon's Garen Top Matchups Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/aberrant-demons-garen-top-matchups-guide-611997"
+   },
+   {
+    "ad": "Garen eşleşme rehberi (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/620122"
+   },
+   {
+    "ad": "Mobalytics: Garen kombolar",
+    "url": "https://mobalytics.gg/lol/champions/garen/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
