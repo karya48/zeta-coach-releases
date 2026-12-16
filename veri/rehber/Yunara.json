@@ -83,5 +83,283 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Cultivation of Spirit"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Yunara, İonia'nın Kinkou tarikatından gelen, saldırı hızına ve kritik vuruşa dayanan geleneksel bir nişancıdır; alt koridorda oynanır. Pasifi İlk Topraklara Yemin: kritik vuruşların ek büyü hasarı verir. Q (Ruh Yetiştirme) pasif olarak saldırıların ek hasar verir ve saldırdıkça en fazla 8 yük toplarsın; yükler birkaç saniye saldırmazsan düşer. Yükler dolunca Q'yu etkinleştirip bir süre güçlenirsin; etkinleştirme saldırı zamanlayıcısını sıfırlar. W (Yargı Yayı) ilerledikçe hasar veren ve yavaşlatan bir tespih boncuğu fırlatırsın; minyonlara karşı infaz etkisi vardır. E (Kanmei'nin Adımları) hayalet olur ve hız kazanırsın; rakip şampiyona doğru giderken hız daha fazladır. R (Benliği Aşmak) bir süre Aşkın Hal'e girersin: Q yük sayısından bağımsız olarak etkinleşir, W bir lazer olan Yıkım Yayı'na, E ise bir yöne atılma olan Dokunulmaz Gölge'ye dönüşür ve bekleme süreleri yenilenir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q yüklerini saldırarak 7-8'de tutup W ile yavaşlatıp Q'yu açmayı, sonra R sırasında E atılmasını kullanmayı öğren.",
+   "tavan": "Usta bir Yunara Q'nun bitmesine izin verip R ile anında yeniden etkinleştirerek döngüyü uzatır, R sırasındaki E atılmasını duvar kenarında kullanıp animasyonu iptal ederek ani hasar yapar, R biterken son bir W kullanıp W'nin bekleme süresini yeniler ve R bitince yenilenen E ile kaçış sağlar.",
+   "guclu": [
+    "Güçlü tam saldırı",
+    "R ile atılma ve yenilenen yetenekler",
+    "W ile dalga temizleme",
+    "Seviye 2 güç artışı"
+   ],
+   "zayif": [
+    "R dışında atılma yok",
+    "Q yükleri saldırmadan düşer",
+    "Ani hasara açık",
+    "Kontrol etkisi ağır takımlara karşı zorlanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 2'de W ve Q ile güçlü takas."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile Aşkın Hal."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Seviye 11'de güçlenen R."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Seviye 13'te Q ve W maksimumda."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırarak Q yüklerini biriktir.",
+     "Seviye 2'de W ile yavaşlat, Q ile saldır."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q yüklerini 7-8'de tut ve fırsatta W - Q.",
+     "E ile yeteneklerden kaç."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "W - E - saldırı - R - E - saldırılar - W.",
+     "R'yi hem saldırı hem savunma için kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Tam saldırı potansiyelin yüksek; dalgayı kendi tarafına yakın tut.",
+   "Tam eşyalarla W neredeyse tüm dalgayı temizler.",
+   "Q yüklerini korumak için saldırmaya devam et.",
+   "Kontrol etkisi ağır takımlara karşı E ile kaç."
+  ],
+  "takas": [
+   {
+    "ad": "Q yükleri",
+    "aciklama": "Q yükleri birkaç saniye saldırmazsan düşer; gerekirse Q'yu erken aç."
+   },
+   {
+    "ad": "R ile Q",
+    "aciklama": "R kullanınca Q yük sayısından bağımsız olarak etkinleşir."
+   },
+   {
+    "ad": "R sonu",
+    "aciklama": "R bitince E'nin bekleme süresi sıfırlanır."
+   },
+   {
+    "ad": "R sırasında W",
+    "aciklama": "R biterken W kullanırsan W yenilenir; R'deki W atılma sırasında kullanılabilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Seviye 2 takas",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "W ile yavaşlat, Q'yu aç ve saldırılarla kovala.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q etkinleştirmesi saldırı zamanlayıcısını sıfırlar.",
+    "seviye": "temel",
+    "kaynak": 6
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "W",
+     "E",
+     "AA",
+     "R",
+     "E",
+     "AA",
+     "AA",
+     "AA",
+     "AA",
+     "W"
+    ],
+    "aciklama": "W, E, saldırı, R, E, saldırılar ve tekrar W.",
+    "seviye": "orta",
+    "kaynak": 7
+   },
+   {
+    "ad": "Konum değiştirme",
+    "tuslar": [
+     "E",
+     "R",
+     "E"
+    ],
+    "aciklama": "E ile hız al, R ve atılma ile mesafeni aç.",
+    "seviye": "orta",
+    "kaynak": 8
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R'de E duvar iptali",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R sırasındaki E saldırı sıfırlamasıdır; duvar kenarında kullanırsan animasyon iptal olur.",
+    "kaynak": 6
+   },
+   {
+    "ad": "R saldırı sıfırlaması",
+    "tuslar": [
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q etkin değilse R de saldırı zamanlayıcısını sıfırlar.",
+    "kaynak": 6
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q döngüsü",
+    "aciklama": "En yüksek hasar için Q'nun bitmesini bekle, sonra R ile anında yeniden aç.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "W yenileme",
+    "aciklama": "W'yi kullanıp ardından R açarak güvenilir yavaşlatmalar için W'yi yenile.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Q erken aç",
+    "aciklama": "Yükleri biriktirmek için bir saniye eksik kalırsa Q'yu erkenden açmaktan çekinme.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Geç oyunda kaçış",
+    "aciklama": "Geç oyunda E ile mesafe aç, R'yi aç ve atılma E ile daha da uzaklaş.",
+    "kaynak": 8
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrol etkisi ağır takımlar",
+     "plan": "E ile kontrol zincirlerinden kaç."
+    },
+    {
+     "sampiyon": "Ani hasar suikastçıları",
+     "plan": "R'yi savunma için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli nişancılar",
+     "plan": "W ile yavaşlat ve Q ile kovala."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile Aşkın Hal'e gir ve tüm yetenekleri yenile.",
+   "W ile yavaşlat.",
+   "E ile yeteneklerden kaç.",
+   "Ön hatta saldır ve güvenli kal."
+  ],
+  "makro": [
+   "Dalgayı kendi tarafında tut.",
+   "W ile dalga temizle.",
+   "Takım savaşlarında R zamanlamasına dikkat et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q yükleri",
+    "hedef": "Antrenman Modu'nda Q yüklerini korumayı alıştır."
+   },
+   {
+    "adim": "2. W - Q",
+    "hedef": "W ile yavaşlatıp Q açmayı alıştır."
+   },
+   {
+    "adim": "3. R - E",
+    "hedef": "R sırasında atılma E'yi alıştır."
+   },
+   {
+    "adim": "4. Duvar iptali",
+    "hedef": "Duvar kenarında E iptalini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q döngüsüne odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q yüklerini düşürmek.",
+   "R'yi yanlış zamanda kullanmak.",
+   "E'yi saldırı için harcayıp kaçışsız kalmak.",
+   "Kontrol etkili takımlara karşı ileri konum almak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LoL Wiki: Yunara",
+    "url": "https://wiki.leagueoflegends.com/Yunara"
+   },
+   {
+    "ad": "Red Bull: Yunara Guide",
+    "url": "https://www.redbull.com/ca-en/yunara-league-of-legends-champions-guide"
+   },
+   {
+    "ad": "U.GG: Yunara Abilities",
+    "url": "https://u.gg/articles/yunara-abilities-league-of-legends"
+   },
+   {
+    "ad": "ONE Esports: Yunara Abilities",
+    "url": "https://www.oneesports.gg/league-of-legends/yunara-abilities-lol/"
+   },
+   {
+    "ad": "Mobalytics: Yunara Beginners Guide",
+    "url": "https://mobalytics.gg/?p=88837"
+   },
+   {
+    "ad": "MOBAfire: The Unbroken Faith - Yunara Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/648698"
+   },
+   {
+    "ad": "Mobalytics: Yunara kombolar",
+    "url": "https://mobalytics.gg/lol/champions/yunara/combos?igRole=MID"
+   },
+   {
+    "ad": "Mobalytics: Yunara Guide",
+    "url": "https://mobalytics.gg/lol/champions/yunara/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
