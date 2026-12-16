@@ -1,6 +1,6 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "29637f882faacc0c3a0338ec999f3c3e56b6019e7b78f02e150076b5de44c331",
-  "notes": "Illaoi derin rehberi eklendi; Illaoi counter listesi istatistiklere göre güncellendi (Mordekaiser, Vayne, Teemo, Kayle, Gwen, Pantheon, Sett)."
+  "sha256": "812fa8d989e675d5bc043274641e7f94e3beb52dd726b842bef511edccb11f1d",
+  "notes": "173 şampiyonun tamamı için derin rehberler tamamlandı. Karşı seçim (counter) listeleri rehberlerdeki zor eşleşmelerle hizalandı: 89 şampiyonun listesi güncellendi, liste uzunluğu 8'e çıktı."
 }
