@@ -68,5 +68,292 @@
   "Seviye 6: R ile uzaktan bitirme.",
   "Mana eşyası sonrası sürekli dürtme.",
   "Kuşatmalarda uzak mesafe baskısı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Xerath, çok uzak mesafeden dürten ve ultisiyle haritanın uzak noktalarına ateş açan bir topçu büyücüdür; orta koridorda ve destek olarak oynanır. Pasifi Mana Dalgalanması: belirli aralıklarla bir sonraki saldırın mana yeniler. Q (Gizem Darbesi) basılı tutarak şarj edersin; şarj süresi uzadıkça menzil artar, bıraktığında düz bir hat boyunca hasar veren bir ışın atarsın. W (Yıkım Gözü) gecikmeyle bir alana patlama düşürür; vurduğu rakipleri yavaşlatır, tam merkezde kalanlara daha çok hasar verir ve çok daha güçlü yavaşlatır. E (Şok Küresi) ilk vurduğu rakibe hasar verip sersemletir; menzil uzadıkça sersemletme süresi artar. R (Gizem Ayini) yerinde durup çok uzun menzilli birkaç atış yaparsın; her atış bir alana gecikmeli hasar verir. R kontrol etkileriyle kesilebilir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce W - Q dürtme kombosunu, sonra E ile sersemletip W ve Q'yu ardından getirmeyi öğren. R'yi kullanmadan önce güvenli konum almayı alış.",
+   "tavan": "Usta bir Xerath kombolarını W ile başlatıp yavaşlatmadan sonra Q'yu bırakır, Q'yu şarj ederken Sıçra ile menzili uzatıp hemen bırakır, E'yi atıp animasyon sırasında Sıçra ile menzilini uzatır, harita konumlarından R ile uzak savaşlara katılır ve öldürme eşiklerini bilerek dürtmeyle rakibi R menziline getirir.",
+   "guclu": [
+    "Rakipsiz uzun menzilli dürtme",
+    "İyi dalga temizleme",
+    "E ile kendini koruma",
+    "R ile uzak koridorlara etki"
+   ],
+   "zayif": [
+    "Hareket yeteneği yok",
+    "İsabetli atışlara bağımlı",
+    "Sert kontrol etkileri ölümcül",
+    "Kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "W - Q dürtmeleri."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile uzak öldürmeler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Nesne kontrolü ve dürtme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarından önce dürtme."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile minyon kes ve rakibi dürt.",
+     "Pasif saldırısıyla mana yenile."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W ile başlat, yavaşlatma gelince Q bırak.",
+     "Ormancı pususuna E ile karşılık ver."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - Q - W - R kombosuyla öldür.",
+     "R ile diğer koridorlara yardım et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve W ile dalgayı temizle.",
+   "Nehrin bir tarafına göz koy ve o tarafta kal.",
+   "Q isabet etmezse mana harcarsın.",
+   "Takım savaşlarından önce dürt."
+  ],
+  "takas": [
+   {
+    "ad": "W merkezi",
+    "aciklama": "W'nin merkezi daha çok hasar verir ve çok güçlü yavaşlatır; merkez kaçsa bile yavaşlatma Q ve E'yi kolaylaştırır."
+   },
+   {
+    "ad": "E menzili",
+    "aciklama": "E'nin sersemletme süresi menzille artar."
+   },
+   {
+    "ad": "R kesilebilir",
+    "aciklama": "R kontrol etkileriyle kesilebilir; güvenli konumdan kullan."
+   },
+   {
+    "ad": "Q şarjı",
+    "aciklama": "Q'yu şarj ederken yavaşlarsın; menzil şarjla artar."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "W ve hemen Q'yu şarj et; yavaşlatma gelince bırak.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Standart sersemletme",
+    "tuslar": [
+     "E",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E sersemletmesi tutacağı anlaşılınca W ve Q.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Güvenilir ulti",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "R",
+     "R",
+     "R"
+    ],
+    "aciklama": "Q bırak, hemen W, yavaşlatmadan sonra E ve R atışları.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı kombo",
+    "tuslar": [
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E menzilinde en hızlı kombo; Q'yu kısa şarj et.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E'yi at ve animasyon sırasında Sıçra ile menzili uzat, hemen W, Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q (basılı)",
+     "F",
+     "Q (bırak)"
+    ],
+    "aciklama": "Q'yu basılı tutarken Sıçra kullan ve hemen bırak; menzil uzar.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E animasyon Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E animasyonu sırasında Sıçra ile E menzilini uzat.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W ile başla",
+    "aciklama": "Kombolara W ile başla; merkezi tutturamasan da yavaşlatma E ve Q'yu kolaylaştırır.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Öldürme eşikleri",
+    "aciklama": "Rakibi R ile öldürebilecek kadar dürtmek için ek Q'lar ekle; atılmalı rakiplere iki R ıskalayabilir.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Pusuya E",
+    "aciklama": "Ormancı pusuya geldiğinde yeteneklerden kaçarken E ile sersemlet.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R konumu",
+    "aciklama": "R'yi kullanmadan önce güvenli konum al; aksi takdirde hemen hedef olursun.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılmalı suikastçılar",
+     "plan": "E'yi atılmaya karşı sakla."
+    },
+    {
+     "sampiyon": "Sert kontrol etkili rakipler",
+     "plan": "Mesafeni koru."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli büyücüler",
+     "plan": "W - Q ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaş başlamadan dürt.",
+   "E ile kendini koru.",
+   "R ile kaçan rakipleri bitir.",
+   "Arka hatta kal."
+  ],
+  "makro": [
+   "Dürtmeyle nesne kontrolü kur.",
+   "R ile diğer koridorlara yardım et.",
+   "Göz yerleştirerek güvenli kal."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W - Q",
+    "hedef": "Antrenman Modu'nda W - Q dürtmeyi alıştır."
+   },
+   {
+    "adim": "2. E - W - Q",
+    "hedef": "Sersemletme kombosunu alıştır."
+   },
+   {
+    "adim": "3. Q - Sıçra",
+    "hedef": "Q şarjında Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. R atışları",
+    "hedef": "R atışlarını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta güvenli konuma odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu ıskalayıp mana harcamak.",
+   "Güvenli olmayan konumda R.",
+   "E'yi rastgele harcamak.",
+   "Sert kontrol etkili rakiplere yaklaşmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Xerath kombolar (orta)",
+    "url": "https://app.mobalytics.gg/lol/champions/xerath/combos?role=mid"
+   },
+   {
+    "ad": "Mobalytics: Xerath kombolar",
+    "url": "https://mobalytics.gg/lol/champions/xerath/combos?%3Bwp=t"
+   },
+   {
+    "ad": "Mobalytics: Xerath kombolar (E Sıçra)",
+    "url": "https://mobalytics.gg/lol/champions/xerath/combos"
+   },
+   {
+    "ad": "Tacter: I Learned How to Play Xerath",
+    "url": "https://tacter.com/lol/guides/i-learned-how-to-play-xerath-in-10-hours-c6ff032e"
+   },
+   {
+    "ad": "MOBAfire: Xerath Midlane Killthresholds",
+    "url": "https://www.mobafire.com/league-of-legends/build/midlane-killtresholds-for-lvl-6-9-and-11-606749"
+   },
+   {
+    "ad": "MOBAfire: Xerath Mid",
+    "url": "https://www.mobafire.com/league-of-legends/build/xerath-mid-bronze-2-patch-4-20-402662"
+   },
+   {
+    "ad": "Mobalytics: Xerath Mid Guide",
+    "url": "https://mobalytics.gg/lol/champions/xerath/guide/mid"
+   },
+   {
+    "ad": "MOBAfire: Free Elo Xerath Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-13-master-new-items-free-elo-xerath-guide-update-547020"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
