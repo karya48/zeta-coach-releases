@@ -67,5 +67,275 @@
   "Erken oyun: W ile güçlü takas.",
   "Seviye 6: R ile savaş açılışı.",
   "Takım savaşında iyileşme ve hız."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nami, iyileştirme, hasar ve kontrol yeteneklerini bir arada sunan bir büyücü destekçidir. Pasifi Kabaran Dalgalar: yeteneklerin müttefik şampiyonlara isabet ettiğinde onlara kısa süre hareket hızı verir; R'ye isabet eden müttefikler iki kat hız alır. Q bir hedef alana su balonu atar; isabet ettiği rakipleri havaya kaldırır ve hasar verir. W müttefik ve rakip şampiyonlar arasında seken bir su dalgası gönderir: müttefikleri iyileştirir, rakiplere hasar verir; her sekmede etkisi biraz azalır. E bir müttefiki güçlendirir; saldırıları ve yetenekleri ek büyü hasarı verir ve hedefi yavaşlatır. R senin konumundan çok uzağa ilerleyen dev bir dalga gönderir; rakipleri havaya kaldırır, yavaşlatır ve hasar verir.",
+   "zorluk": "Orta",
+   "ogrenme": "Saldırı - W - saldırı ile koridorda dürtmek, E'yi nişancına vermek ve yavaşlatılmış rakiplere Q atmak ilk adımlardır.",
+   "tavan": "Usta bir Nami W'yi kendine kullanıp yakındaki rakibe sektirir (Alt+W), R ile rakipleri havaya kaldırıp hemen Q atarak kontrolü uzatır, E'yi saldırı havadayken kendine verip ek hasar katar ve Q'yu rakibin atılımını harcamasını bekleyerek kullanır.",
+   "guclu": [
+    "W ile iyileşme ve hasar",
+    "Güçlü koridor baskısı",
+    "Q ve R ile kontrol",
+    "E ile nişancıyı güçlendirme"
+   ],
+   "zayif": [
+    "Kırılgan",
+    "Q'nun isabeti zor",
+    "Mana bağımlı",
+    "Dalışlara karşı savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Saldırı - W - saldırı ile koridoru domine et."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R - Q ile kontrol zinciri."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Uzun savaşlarda W ve E ile takımını taşı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Uzun savaşlarda güçlü; takımın arkasında kal."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "W ile başla; sonra Q ve E.",
+     "Saldırı - W - saldırı ile çalıya yakın kalarak dürt."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "E'yi nişancına ver; yavaşlatma W'nin sekmesini kolaylaştırır.",
+     "Q'yu rakip atılımlarını harcadıktan sonra kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile havaya kaldır ve hemen Q at.",
+     "Rakip nişancının Arındırma ya da Sıçra'sı yoksa her E yavaşlatmasını Q tehdidine çevir."
+    ]
+   }
+  ],
+  "dalga": [
+   "Saldırı ve W ile dürt; minyon dikkatini dağıt.",
+   "Görüş sağla.",
+   "R ile uzaktan fırsat yakala.",
+   "Takım savaşlarında takımının arkasında kal."
+  ],
+  "takas": [
+   {
+    "ad": "W sekmesi",
+    "aciklama": "W bir müttefike de atılsa sonraki sekmede rakip şampiyona geçer; takasta bunu kullan."
+   },
+   {
+    "ad": "E zamanlaması",
+    "aciklama": "E'yi müttefik girişinden önce ver; yavaşlatma W ve Q'yu kolaylaştırır."
+   },
+   {
+    "ad": "Q zamanlaması",
+    "aciklama": "Q'yu rakip atılım ya da Sıçra'sını harcadıktan sonra kullan."
+   },
+   {
+    "ad": "R - Q",
+    "aciklama": "R ile havaya kaldırılan rakiplere hemen Q atarak kontrolü uzat."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı patlama",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, hedefe W, kendine E ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Güvenilir all-in",
+    "tuslar": [
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "W ve kendine E, saldırı - Q, saldırı - R - saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzaktan giriş",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Sisten R, Q ile kontrolü uzat, saldırı havadayken kendine E ve W - saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Agresif Sıçra",
+    "tuslar": [
+     "F",
+     "Q",
+     "W",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Sıçra ve hemen Q - W - E, saldırı - R - saldırı.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Kendine W",
+    "tuslar": [
+     "Alt",
+     "W"
+    ],
+    "aciklama": "Rakip menzilindeyken W'yi kendine kullan; iyileşip rakibe seker.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R konumu",
+    "aciklama": "R, kullanım süresinin sonunda bulunduğun konumdan atılır ve hemen sana pasif hızını verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q ile koruma",
+    "aciklama": "Q'yu müttefikine dalan bir suikastçının üzerine atarak koruma sağlayabilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "E ve alan yetenekleri",
+    "aciklama": "E ile güçlenen alan yetenekleri şampiyon olmayan birimlere daha az hasar verir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Ardent Censer",
+    "aciklama": "Önce bir müttefike E, sonra başka birine W ile eşya etkisini iki müttefike uygulayabilirsin.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sert girişçi destekçiler",
+     "plan": "Kanca ve kök gibi kilit yeteneklerini harcamalarını bekle."
+    },
+    {
+     "sampiyon": "Rengar ve Nocturne",
+     "plan": "Seni hedef alıyorlarsa Zhonya ya da Kronometre düşün."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "W ile iyileş ve dikkatli konumlan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli destekçiler",
+     "plan": "Saldırı - W - saldırı ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımının arkasında kal.",
+   "R ile toplu havaya kaldır ve Q ile kontrolü uzat.",
+   "W ile iyileştir ve hasar ver.",
+   "E ile taşıyıcını güçlendir."
+  ],
+  "makro": [
+   "Koridorda baskı kur.",
+   "Görüş sağla.",
+   "Uzun savaşlarda takımını taşı."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - W",
+    "hedef": "Antrenman Modu'nda saldırı - W - saldırı kombosunu alıştır."
+   },
+   {
+    "adim": "2. Q",
+    "hedef": "Yavaşlatılmış hedeflere Q isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. R - Q",
+    "hedef": "R'nin hemen ardından Q kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Kendine W",
+    "hedef": "Alt+W ile kendine W kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q'yu atılımlardan sonra atmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu rakip atılımları hazırken atmak.",
+   "Takımın önünde durmak.",
+   "Manayı boşa harcamak.",
+   "E'yi girişten sonra vermek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nami",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nami"
+   },
+   {
+    "ad": "Ride The Tides With Nami (Dignitas)",
+    "url": "https://dignitas.gg/articles/ride-the-tides-with-nami-a-support-guide"
+   },
+   {
+    "ad": "Mobalytics: Nami kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Nami/combos"
+   },
+   {
+    "ad": "League of Legends Wiki: Nami Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nami/Strategy"
+   },
+   {
+    "ad": "PROGRAM: Bubble Pop - Nami Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/program-bubble-pop-nami-support-337794"
+   },
+   {
+    "ad": "MGG: Nami",
+    "url": "https://us.millenium.gg/games/game-18/entity-2739"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

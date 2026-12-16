@@ -71,5 +71,276 @@
   "Seviye 3: Q ile koridor baskısı.",
   "Seviye 6: R ile dolaşma ve öldürme.",
   "İlk ölümcül eşya sonrası tek kombo."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Naafiri, yanındaki köpek sürüsüyle saldıran bir suikastçıdır; orta koridorda oynanır. Güncel kitinde W ve R yer değiştirmiştir: W artık Sürünün Çağrısı, R ise Tazıların Takibi'dir. Pasifi Biz Daha Fazlayız: düzenli olarak sürü köpekleri çağırırsın; köpekler senin saldırdığın ya da yeteneklerinle vurduğun hedeflere saldırır. Q iki kez kullanılabilen hançerler atar: ilk isabet kanama uygular, kanayan hedefe ikinci isabet kanamayı patlatıp eksik cana göre ek hasar verir; şampiyonlara isabet seni iyileştirir ve köpekler hedefe atılır. W kısa süre hedeflenemez olur, ek köpek çağırır ve birkaç saniye saldırı gücü ile hareket hızı kazanırsın. E ileri atılıp geçtiğin rakiplere, sonra çevrene patlayarak hasar verir; köpekleri yanına çağırıp canlarını tamamen yeniler. R kısa bir hazırlıktan sonra sürüyle birlikte hedeflenemez halde bir rakip şampiyona atılır; öldürme ya da asistte yakındaki rakipleri gösterir ve bir kez daha kullanılabilir, ikinci kullanım kalkan verir.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q'yu iki kez kullanarak kanamayı patlatmak, E ile köpekleri iyileştirip yeniden konumlamak ve W - R ile girmek ilk adımlardır.",
+   "tavan": "Usta bir Naafiri W ile hedeflenemez olup ek köpekleri çağırır, R ile hedefe atılıp Q - E - Q ile kanamayı patlatır, öldürmeden sonra ikinci R ile kalkanla başka hedefe ya da güvenli bölgeye geçer ve E'yi köpekleri ölmek üzereyken kullanarak sürüyü korur.",
+   "guclu": [
+    "Sürüyle yüksek patlama hasarı",
+    "R ile hedeflenemez giriş",
+    "Q ile iyileşme ve dürtme",
+    "Öldürmelerden sonra ikinci R ile zincirleme"
+   ],
+   "zayif": [
+    "Kısa saldırı menzili",
+    "Başarısız dalıştan sonra kaçış sınırlı",
+    "Kontrol sürünün takibini keser",
+    "Alan hasarı köpekleri kolayca öldürür"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ile dürt ve iyileş."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile dolaşma ve öldürmeler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Kırılgan hedefleri avla."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler gruplanınca fırsat öldürmelerine odaklan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q - Q ile kanamayı uygula ve patlat; şampiyona isabet seni iyileştirir.",
+     "Köpekler ölmek üzereyken E ile onları iyileştir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q, W, Q, Sıçra ya da E ve saldırı ile takas.",
+     "W'yi rakibin hedefli yeteneklerinden kaçmak için kullanabilirsin."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "W, Q, R, Q, E ve saldırılar ile tam saldırı.",
+     "R ile yan koridorlara dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı temizle ama köpeklerini koru.",
+   "R ile yan koridorlara dolaş.",
+   "Kırılgan hedefleri avla.",
+   "Takım savaşlarında arka hattı hedef al."
+  ],
+  "takas": [
+   {
+    "ad": "Q kanaması",
+    "aciklama": "İlk Q kanama uygular, ikinci Q kanamayı patlatır; W ya da E'den sonra Q'ya dönerek kanamayı yeniden uygula."
+   },
+   {
+    "ad": "E sürü yenileme",
+    "aciklama": "E köpekleri yanına çağırıp canlarını tamamen yeniler; dalıştan önce sürünü tamamla."
+   },
+   {
+    "ad": "W hedeflenemezlik",
+    "aciklama": "W kısa süre hedeflenemez yapar; hem güç kazanmak hem yetenekten kaçmak için kullan."
+   },
+   {
+    "ad": "R ikinci kullanım",
+    "aciklama": "Öldürme ya da asistten sonra R bir kez daha kullanılabilir ve kalkan verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q ve E, saldırı, ikinci Q ile kanamayı patlat ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "Q",
+     "W",
+     "Q",
+     "F",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, W, Q, Sıçra - E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "W",
+     "Q",
+     "R",
+     "Q",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "W ile güçlen, Q, R ile hedefe atıl, Q, E ve saldırılar.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R ile atıl, Q, saldırı, E, Q, saldırı, W ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W ile kaçınma",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "W'nin hedeflenemezliği ile gelen hedefli yetenekleri boşa çıkarabilirsin.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q ve pasif",
+    "aciklama": "Pasifin bekleme süresini yalnızca Q'nun ilk isabeti azaltır; kanama hasarı azaltmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kanama ve görünmezlik",
+    "aciklama": "Kanama hasarı görünmez rakipleri kısa süre açığa çıkarabilir (ör. Akali'nin sisi).",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Sürü sırası",
+    "aciklama": "W ve E köpekleri hedeflenemez yapıp yanına çağırır; köpekleri kaybetmemek için bunları akıllıca kullan.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Q iyileşmesi",
+    "aciklama": "Q'nun ikinci isabeti şampiyon ya da büyük canavara gelirse iyileşirsin.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Alan hasarı olan büyücüler",
+     "plan": "Köpeklerini kolayca öldürürler; E ile koru."
+    },
+    {
+     "sampiyon": "Sert kontrol sahipleri",
+     "plan": "Kontrol sürünün takibini keser; W ile kaçın."
+    },
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Kırılgan hedeflere odaklan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kırılgan büyücüler",
+     "plan": "R ile dal ve sürüyle erit."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kırılgan arka hattı R ile hedef al.",
+   "Öldürmeden sonra ikinci R ile başka hedefe geç.",
+   "W ile güçlen ve hedeflenemez ol.",
+   "E ile sürünü koru."
+  ],
+  "makro": [
+   "R ile dolaş ve yan koridorlarda baskı yap.",
+   "Erken ve orta oyunda kartopu etkisi yarat.",
+   "Gruplanmış rakiplere dikkat et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - Q",
+    "hedef": "Antrenman Modu'nda kanamayı uygulayıp patlatmayı alıştır."
+   },
+   {
+    "adim": "2. E",
+    "hedef": "E ile köpekleri iyileştirmeyi alıştır."
+   },
+   {
+    "adim": "3. W - R",
+    "hedef": "W - Q - R - Q - E kombosunu alıştır."
+   },
+   {
+    "adim": "4. İkinci R",
+    "hedef": "Öldürmeden sonra ikinci R kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta kırılgan hedefleri seçmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Köpekleri koruyamamak.",
+   "Q'nun ikinci kullanımını unutmak.",
+   "Gruplanmış rakiplere girmek.",
+   "R'yi kaçış yolu düşünmeden kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Naafiri",
+    "url": "https://wiki.leagueoflegends.com/en-us/Naafiri/LoL"
+   },
+   {
+    "ad": "Best Naafiri Build & Guide 2026 (dodge.gg)",
+    "url": "https://www.dodge.gg/lol/news/naafiri-build-2026"
+   },
+   {
+    "ad": "Mobalytics: Naafiri kombolar",
+    "url": "https://mobalytics.gg/lol/champions/naafiri/combos"
+   },
+   {
+    "ad": "Naafiri LoL Skills (MetaSRC)",
+    "url": "https://www.metasrc.com/lol/jp/champions/naafiri/info"
+   },
+   {
+    "ad": "Naafiri Matchup Spreadsheet (Peachwolf)",
+    "url": "https://docs.google.com/spreadsheets/d/1da68vhVi-narz6gp0We7jqm9ke-pNtWCs1w-JiOU6Qo"
+   },
+   {
+    "ad": "Naafiri (VPEsports)",
+    "url": "https://vpesports.com/lol/champions/naafiri/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
