@@ -80,5 +80,260 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Spectral Maw"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Viego, öldürdüğü rakiplerin bedenlerini ele geçirip onların yeteneklerini kullanan bir ormancıdır. Pasifi Hükümdarın Egemenliği: senin katıldığın bir öldürmede ölen rakip şampiyonlar Sis Hayaletine dönüşür. Bir hayalete saldırırsan onu bir süreliğine ele geçirirsin: canının bir kısmını yenilersin, o şampiyonun görünümünü, temel yeteneklerini ve R'sini kullanabilirsin ve R'nin bekleme süresi sıfırlanır. Ele geçirme animasyonu sırasında hedeflenemezsin. Q (Yıkılmış Kralın Kılıcı) pasif olarak saldırılarına hedefin mevcut canına bağlı ek hasar ekler; aktif olarak ileri bir hamle yapar ve hasar verirsin. Q'dan sonra aynı hedefe saldırırsan ek hasar ve iyileşme alırsın. W (Hayalet Ağız) şarj edersin; bıraktığında ileri atılır ve ilk vurduğun rakibi sersemletirsin. W saldırı sıfırlamasıdır. E (Lanetli Yol) bir duvara Sis gönderir; Sis içindeyken kamufle olur, saldırı ve hareket hızı kazanırsın. R (Kalp Kırıcı) ele geçirmeyi bırakıp bir noktaya ışınlanırsın; inişte en yaralı rakibe canına göre büyük hasar verir, çevredekileri iter.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce W > Q > saldırı > R temel kombosunu, sonra R'yi yalnızca infaz göstergesi yanan hedefe kullanmayı öğren. Takım savaşına ilk girme; sıfırlamaları beklemek senin işin.",
+   "tavan": "Usta bir Viego E Sisi içinde W şarj ederek göstergeyi gizler, W'yi Sıçra ile birleştirerek sürpriz sersemletme yapar, öldürmeden sonra doğru hayaleti seçip ele geçirdiği şampiyonun yeteneklerini doğru kullanır, ele geçirme animasyonunun hedeflenemezliğiyle Karthus R ya da Zoe'nin uyku baloncuğu gibi yeteneklerden kaçar ve R ile hedeften hedefe atlayarak zincir öldürmeler yapar.",
+   "guclu": [
+    "Sıfırlamalarla zincir öldürmeler",
+    "Ele geçirme ile esnek kit",
+    "E ile kamuflaj ve harita hareketi",
+    "Tek hedefe yüksek hasar"
+   ],
+   "zayif": [
+    "Ani hasar ve ağır kontrollere karşı zayıf",
+    "Erken istilalara açık",
+    "Mekanik ve karar olarak zor",
+    "Ağır Yaralar etkisi iyileşmesini azaltır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ve E ile sağlıklı temizlik."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile infaz ve sıfırlama."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Çatışmalarda zincir öldürmeler."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında sıfırlamalar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ve E ile sağlıklı temizlik.",
+     "İstilalara karşı dikkatli ol."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Duvar kenarından E Sisi ile yaklaş, W ile sersemlet, Q ve saldırı.",
+     "Baskınları seviye 3-4'te başlat."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi yalnızca infaz göstergesi yanan hedefe kullan.",
+     "Ele geçirdiğin şampiyonun yeteneklerini kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "E Sisini duvar yanında kullanarak gizlice hareket et.",
+   "Nesne savaşlarında savaşa geç gir.",
+   "Önce hangi hedefi öldürüp sıfırlayacağını belirle.",
+   "Ele geçirmeyi bitirme ya da R ile bırakmayı planla."
+  ],
+  "takas": [
+   {
+    "ad": "Geç gir",
+    "aciklama": "İlk giren olma; sıfırlamaları beklemek senin işin."
+   },
+   {
+    "ad": "R infaz",
+    "aciklama": "R'yi yalnızca hedef infaz göstergesi gösterdiğinde kullan."
+   },
+   {
+    "ad": "Sis içinde W",
+    "aciklama": "E Sisinin içinde W şarj edersen rakip göstergeyi göremez."
+   },
+   {
+    "ad": "W kesilmesi",
+    "aciklama": "W şarjı kontrolle kesilebilir; kısa bir bekleme süresine girer."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Baskın",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E ile duvardan yaklaş, kısa W, saldırı, Q, saldırı ve infaz için R.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "W - Sıçra",
+    "tuslar": [
+     "W (şarj)",
+     "F",
+     "W"
+    ],
+    "aciklama": "W şarj et, Sıçra ile duvarın üzerinden ya da hedefe geç ve bırak.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "W ile sersemlet, Q ile hasar ver ve iyileş, R ile bitir.",
+    "seviye": "temel",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W saldırı sıfırlaması",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "W saldırı sıfırlamasıdır; saldırıdan sonra kullanarak hasarı hızlandır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ele geçirmede hedeflenemezlik",
+    "aciklama": "Ele geçirme animasyonu sırasında hedeflenemezsin; Karthus R ya da Zoe'nin uyku baloncuğu gibi yeteneklerden kaçmak için kullan.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Ele geçirme sınırları",
+    "aciklama": "Ele geçirdiğin şampiyonun eşya aktiflerini ve tüketilebilirlerini kullanamaz, mağazaya erişemezsin; R kullanmak ya da bir hayalete saldırmak ele geçirmeyi bitirir.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Elise",
+    "aciklama": "Elise E ile Viego'nun R, Q ya da W'sini etkisiz bırakabilir.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Doğru hayalet",
+    "aciklama": "Çok eşyalı ya da öndeki rakiplerin bedenine geçmeye öncelik ver; ama gerekirse takımını korumak için form değiştir.",
+    "kaynak": 8
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ani hasar büyücüleri ve ağır kontrol",
+     "plan": "Kontrolleri harcanmadan girme."
+    },
+    {
+     "sampiyon": "Erken istilacılar",
+     "plan": "Kamplarını koru ve takımınla oyna."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kolay sıfırlama veren hedefler",
+     "plan": "Girişçi dostlarının hedefini takip et ve sıfırla."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Önce girme; sıfırlamaları bekle.",
+   "R'yi infaz için kullan.",
+   "Doğru hayaleti ele geçir.",
+   "E Sisiyle yandan gir."
+  ],
+  "makro": [
+   "Baskınları seviye 3-4'te başlat.",
+   "Nesne savaşlarında geç gir.",
+   "Önce kimi sıfırlayacağını belirle."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Temel kombo",
+    "hedef": "Antrenman Modu'nda W > Q > saldırı > R'yi alıştır."
+   },
+   {
+    "adim": "2. Sis içinde W",
+    "hedef": "E Sisinde W şarjını alıştır."
+   },
+   {
+    "adim": "3. W - Sıçra",
+    "hedef": "Şarj sırasında Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. Ele geçirme",
+    "hedef": "Farklı şampiyonların kitlerini öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta savaşa geç girmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "İlk giren olmak.",
+   "R'yi infaz eşiği gelmeden kullanmak.",
+   "Ele geçirdiğin şampiyonun yeteneklerini kullanmamak.",
+   "W'yi kontrol altında şarj etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: How to Play Viego",
+    "url": "https://mobalytics.gg/blog/lol-how-to-play-viego/"
+   },
+   {
+    "ad": "Hotspawn: How to Play Viego",
+    "url": "https://www.hotspawn.com/league-of-legends/guides/how-to-play-viego"
+   },
+   {
+    "ad": "lolstats: Viego Guide",
+    "url": "https://lolstats.gg/champions/viego/guide/top"
+   },
+   {
+    "ad": "MOBAfire: Viego rehberi (649573)",
+    "url": "https://www.mobafire.com/league-of-legends/build/649573"
+   },
+   {
+    "ad": "League of Legends Wiki: Viego",
+    "url": "https://wiki.leagueoflegends.com/en-us/Viego"
+   },
+   {
+    "ad": "Tacter: Viego Jungle Build Guide",
+    "url": "https://www.tacter.com/lol/guides/viego-jungle-build-guide-730d576d"
+   },
+   {
+    "ad": "Sportskeeda: Viego Guide",
+    "url": "https://www.sportskeeda.com/esports/league-legends-viego-gameplay-guide-counters-season-11"
+   },
+   {
+    "ad": "Mobalytics: Viego (p=29654)",
+    "url": "https://mobalytics.gg/?p=29654"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
