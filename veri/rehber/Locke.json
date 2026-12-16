@@ -70,5 +70,268 @@
   "Seviye 6: R ile infaz gücü.",
   "İlk büyü gücü eşyası sonrası tek kombo.",
   "Toplanan eserlerle artan infaz eşiği."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Locke, 26.13 yamasında (Haziran 2026) gelen, işaretleme ve infaz üzerine kurulu yakın dövüş büyü gücü suikastçısıdır; genellikle orta koridorda oynanır. Pasifi Gümüş Kazık: saldırıların ek büyü hasarı verir ve bu hasar hedefin eksik canı arttıkça yükselir. Q önüne Ruh Çivileri atar, vurduğu rakipleri işaretler ve yük sayısına göre yavaşlatır; işaretli hedefe saldırı ya da E ile hasar verdiğinde tüm çiviler tüketilip yük başına ek hasar verir. W, hareket hızı verir ama süre boyunca mevcut canından bir kısmını kaybettirir; yeniden basarak erken bitirebilirsin ve bitince kaybettiğin canın bir kısmını geri kazanırsın. W kontrol altındayken de yeniden kullanılabilir. E bir konuma ışınlanıp çevresine hasar verir; sonraki saldırın seni hedefe atar. Öldürme ve asistlerde E'nin bekleme süresi sıfırlanır. R bir totem fırlatır; vurduğu rakip şampiyonları işaretler ve belirli bir can eşiğinin altına düşenleri infaz eder. Totemi toplarsan mühürlediğin her şampiyon için R'nin bekleme süresi azalır ve infaz eşiğin kalıcı olarak artar.",
+   "zorluk": "Orta",
+   "ogrenme": "Q ile işaretleyip saldırı ya da E ile tüketmek, W'yi can maliyetini düşünerek kullanmak ve R totemini her seferinde toplamak ilk adımlardır.",
+   "tavan": "Usta bir Locke Q çivilerini biriktirip tek bir saldırıyla patlatır, E sıfırlamalarıyla takım savaşında hedefler arasında zincirleme öldürmeler yapar, W'yi kontrol altındayken yeniden basıp iyileşmeyi zamanlar, R totemini tehlikeye atılmadan toplar ve W'nin ardından Zhonya ile hayatta kalıp yeteneklerinin bekleme süresinin dolmasını bekler.",
+   "guclu": [
+    "Q ve pasifle yüksek patlama hasarı",
+    "E sıfırlamalarıyla takım savaşlarında zincirleme öldürmeler",
+    "R infazıyla ölçeklenen eşik",
+    "Hareketsiz büyücülere karşı çok güçlü"
+   ],
+   "zayif": [
+    "Yakın dövüş; uzun menzilli rakipler tarafından yıpratılır",
+    "W can maliyeti; düşük canla agresif olmak zor",
+    "Tank ve sert kontrol sahibi rakiplere karşı zayıf",
+    "Yeni bir şampiyon; denge değişiklikleri sık olabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürt; uzun menzilli rakiplere karşı dikkatli ol."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile infaz tehdidi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "İlk ana eşya (genellikle Lich Bane) sonrası dolaşma ve öldürmeler."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Kısa oyunlarda daha başarılı; gruplan ve nesneleri al."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile rakibi işaretle ve saldırıyla tüket.",
+     "Uzun menzilli rakiplere karşı güvenli çiftçilik yap."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - E - saldırı ile takas yap.",
+     "W can maliyeti nedeniyle düşük canda dikkatli ol."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile infaz eşiğinin altındaki rakipleri bitir.",
+     "Totemi topla; kalıcı infaz eşiği artışı sağlar."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı it ve dolaş.",
+   "Ejderha ve Rift Herald'a yardım et.",
+   "Hareketsiz büyücüleri hedef al.",
+   "Kısa oyunlarda daha güçlüsün; gruplan ve nesneleri al."
+  ],
+  "takas": [
+   {
+    "ad": "Çivi tüketimi",
+    "aciklama": "Q işaretli hedefe saldırı ya da E ile hasar verdiğinde tüm yükler tüketilir ve yük başına ek hasar verir."
+   },
+   {
+    "ad": "W can maliyeti",
+    "aciklama": "W hız verir ama canından yer; erken bitirdiğinde ya da süresi dolduğunda kaybettiğin canın bir kısmını geri kazanırsın."
+   },
+   {
+    "ad": "E sıfırlaması",
+    "aciklama": "E öldürme ve asistlerde sıfırlanır; takım savaşında hedefler arasında zincirle."
+   },
+   {
+    "ad": "R totemi",
+    "aciklama": "Totemi toplamak R'nin bekleme süresini azaltır ve infaz eşiğini kalıcı olarak artırır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q ile işaretle ve saldırıyla tüket.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ile işaretle, E ile ışınlan ve saldırıyla hedefe atılıp çivileri tüket.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R",
+     "W"
+    ],
+    "aciklama": "Q - E - saldırı ile hasar ver, R ile infaz et ve W ile kaç.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Hayatta kalma",
+    "tuslar": [
+     "W",
+     "W",
+     "Zhonya"
+    ],
+    "aciklama": "W'yi yeniden basıp iyileş, ardından Zhonya ile durağanlaş ve yeteneklerin dolsun.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W kontrol altında",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "W'yi kontrol altındayken de yeniden basarak bitirip iyileşmeyi tetikleyebilirsin.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Totem süresi",
+    "aciklama": "Totem yerde kalır ve sen ölsen bile toplanabilir; topladığında mühürlediğin her şampiyon için R'nin bekleme süresi azalır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Asist infazı",
+    "aciklama": "Bir müttefik rakibi infaz eşiğinin altına düşürürse öldürme Locke'a verilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Büyü kalkanı",
+    "aciklama": "Büyü kalkanı totemin çivisini engeller ama infazı engellemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Totem engelleme",
+    "aciklama": "Totem mermisi, mermi engelleyen etkilerle yok edilebilir; totemden çıkan çiviler ise engellenemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zor koridorlar",
+    "aciklama": "İstatistiklere göre Irelia, Diana ve Mel'e karşı 15. dakikada en çok geride kalır; bu koridorlarda güvenli oyna.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Irelia",
+     "plan": "Erken oyunda geride kalırsın; güvenli çiftçilik yap."
+    },
+    {
+     "sampiyon": "Diana",
+     "plan": "Güvenli oyna ve ölçeklen."
+    },
+    {
+     "sampiyon": "Mel",
+     "plan": "Uzun menzilli büyücü; dikkatli ol."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Kaçış yetenekleri olmadığından Q - E ile kolayca öldür."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kırılgan arka hattı hedef al.",
+   "E sıfırlamalarıyla hedefler arasında zincirle.",
+   "R ile birden fazla rakibi işaretleyip infaz et.",
+   "Totemi topla."
+  ],
+  "makro": [
+   "Kısa oyunlarda daha güçlüsün; gruplan ve nesneleri al.",
+   "Dolaşarak koridorlara baskın yap.",
+   "Totemi güvenli şekilde topla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - saldırı",
+    "hedef": "Antrenman Modu'nda Q ile işaretleyip saldırıyla tüketmeyi alıştır."
+   },
+   {
+    "adim": "2. E",
+    "hedef": "E ile ışınlanıp saldırıyla hedefe atılmayı alıştır."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "W'yi can maliyetini düşünerek zamanlamayı öğren."
+   },
+   {
+    "adim": "4. R totemi",
+    "hedef": "R'den sonra totemi toplamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta hareketsiz hedefleri seçmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Düşük canla W kullanıp ölmek.",
+   "Totemi toplamayı unutmak.",
+   "Tank ve kontrol sahibi rakiplere girmek.",
+   "Uzun menzilli rakiplere karşı aşırı agresif oynamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Locke",
+    "url": "https://wiki.leagueoflegends.com/en-us/Locke"
+   },
+   {
+    "ad": "How to Play as Locke in Season 26 (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-locke"
+   },
+   {
+    "ad": "All Locke Abilities explained (Sheep Esports)",
+    "url": "https://www.sheepesports.com/us/articles/all-locke-abilities-explained/en"
+   },
+   {
+    "ad": "Locke League of Legends Build, Tips, and Counters (Insider Gaming)",
+    "url": "https://insider-gaming.com/locke-league-of-legends-build-tips-and-counters/"
+   },
+   {
+    "ad": "Locke Tips (MetaBot)",
+    "url": "https://metabot.gg/en/league/champion/Locke/tips?role=MIDDLE"
+   },
+   {
+    "ad": "The only Locke guide you'll ever need (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/only-locke-guide-youll-ever-need-lt-3-652592"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
