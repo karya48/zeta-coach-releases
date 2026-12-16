@@ -70,5 +70,274 @@
   "Seviye 2-3: W girişleri.",
   "Seviye 6: R ile toplu büyüleme.",
   "Takım savaşında çoklu kontrol."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rakan, hareketli ve takım savaşı başlatan bir destektir. Pasifi Peri Tüyleri: belirli aralıklarla kendine kalkan kazanırsın; saldırıların ve yeteneklerin rakip şampiyonlara isabet ettikçe bu bekleme süresi kısalır. İkinci pasifi Âşığın Sıçrayışı: Rakan ya da Xayah eve dönerken diğeri yanına gelip kendi eve dönüşünü başlatırsa ikisi birlikte, başlatanın dönüşü bittiğinde üsse varır. Q bir tüy fırlatıp büyü hasarı verir; bir şampiyona ya da destansı canavara isabet ederse kısa süre sonra (ya da bir dosta dokunursan hemen) sen ve çevrendeki dostlar iyileşir. W ile bir noktaya atılır, inişte çevredeki rakipleri havaya kaldırırsın. E ile bir dost şampiyona atılıp ona kalkan verirsin ve kısa süre içinde bir kez daha kullanabilirsin; Xayah'a karşı menzili daha uzundur. R ile hızlanır, dokunduğun ilk rakiplere hasar verip onları büyülersin (charm).",
+   "zorluk": "Orta",
+   "ogrenme": "W - saldırı - Q - E ile girip çıkma kalıbını, sonra R'yi uzun mesafeli giriş için W ve E ile birleştirmeyi öğren.",
+   "tavan": "Usta bir Rakan R ile koşarken E ile rakiplerin arasından dostuna atılıp yolundakileri büyüler, W'yi büyü bitmek üzereyken kullanarak kontrolü uzatır, W animasyonunun yarısında sonraki komutu sıraya koyarak hemen saldırır ve Sıçra ile R ya da W menzilini beklenmedik biçimde uzatır.",
+   "guclu": [
+    "Çoklu rakibe havaya kaldırma ve büyüleme",
+    "Çok hareketli: W ve E ile girip çıkma",
+    "Dostlara kalkan ve iyileştirme",
+    "Xayah ile güçlü sinerji"
+   ],
+   "zayif": [
+    "Dayanıksız",
+    "Hareketli nişancılara karşı W güvenilmez",
+    "E'nin menzili Xayah dışında kısa",
+    "Yakalanırsa çabuk ölür"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 2'de W ile güçlü giriş; birçok eşleşmede erken biraz zayıf."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile uzun mesafeli girişler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşı başlatma ve gezinti."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Çoklu kontrolle savaşları değiştirir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Seviye 2'yi önce alırsan W ile gir; rakip saygı göstermezse neredeyse bedava öldürme.",
+     "Pasif kalkanını açık tutmaya çalış."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W - saldırı - Q - E ile gir ve dostuna geri dön.",
+     "Q ile koridorda iyileşme sağla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R - E - W (gerekirse Sıçra) ile çok uzaktan tam saldırı.",
+     "Xayah ile oynuyorsan onun E'siyle sersemletmeyi zincirle."
+    ]
+   }
+  ],
+  "dalga": [
+   "Xayah dalgayı iterken eve dönüşü başlat ve birlikte üsse git.",
+   "Pasif kalkanını ve takasları dengele.",
+   "Gezintilerde ormancıyla birlikte hareket et.",
+   "E'yi kaçış için sakla."
+  ],
+  "takas": [
+   {
+    "ad": "Gir - çık",
+    "aciklama": "W ile gir, saldır ve Q, sonra E ile dostuna geri dön."
+   },
+   {
+    "ad": "Pasif kısaltma",
+    "aciklama": "Rakip şampiyonlara her isabet pasif kalkanın bekleme süresini kısaltır."
+   },
+   {
+    "ad": "Q iyileştirmesi",
+    "aciklama": "Q isabet edince iyileştirme kısa süre sonra gelir; bir dosta dokunursan hemen gelir."
+   },
+   {
+    "ad": "Xayah menzili",
+    "aciklama": "E, Xayah'a daha uzaktan kullanılabilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "W ile gir, hemen saldır, Q ve E ile dostuna dön.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Dost kurtarma",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Uzaktaki dostu kurtarmak için E, hemen W ile ileri atıl, saldırı, Q ve E ile geri dön.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - E geçişi",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "R ile koş ve E ile rakiplerin arasından dostuna atılarak yolundakileri büyüle; hemen W ile geri dön, Q ve E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Garantili giriş",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "R'yi kullan, kilit süresi biter bitmez Sıçra ve hemen W; ardından Q ve E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Büyü + W",
+    "tuslar": [
+     "R",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "R ile hedefe dokun; büyü bitmek üzereyken W ile havaya kaldırarak kontrolü uzat, sonra Q ve E.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W sırasında komut sıralama",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "W animasyonunun yarısında sonraki komutunu sıraya koyabilirsin; böylece W biter bitmez saldırırsın.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ortak eve dönüş hilesi",
+    "aciklama": "Xayah eve dönmeye başlarken sen rakipleri kontrolle oyala; son anda E ile Xayah'a atılıp hemen eve dönüşünü başlat.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Dalga ortasında eve dönüş",
+    "aciklama": "Pasif kalkanın hasarı karşılayacaksa minyon dalgasının ortasında bile eve dönebilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sıçra ile menzil",
+    "aciklama": "Sıçra ile W ve özellikle R menziline girebilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Xayah sersemletmesi",
+    "aciklama": "Seviye 6 sonrası R + E + W ile çok uzaktan gir; Xayah R + E ile sersemletmeyi bağlarsa savaş biter.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Hareketli nişancılar",
+     "plan": "W güvenilmezdir; R ile kontrolü garantile."
+    },
+    {
+     "sampiyon": "Erken güçlü destekler",
+     "plan": "Erken dönemde biraz zayıfsın; seviye 2 ve 6 güç anlarını bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz nişancılar",
+     "plan": "W ile havaya kaldırıp R ile büyüle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile birden fazla rakibi büyüle.",
+   "W ile birden fazla rakibi havaya kaldır.",
+   "E ile dostlarına kalkan ver ve kaç.",
+   "Q ile takımını iyileştir."
+  ],
+  "makro": [
+   "Ortak eve dönüşle tempo kazan.",
+   "Ormancıyla gezintilere çık.",
+   "Takım savaşlarını sen başlat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W - saldırı",
+    "hedef": "Antrenman Modu'nda W sonrasında hemen saldırmayı alıştır."
+   },
+   {
+    "adim": "2. Gir - çık",
+    "hedef": "W - saldırı - Q - E dizisini alıştır."
+   },
+   {
+    "adim": "3. R - E geçişi",
+    "hedef": "R sırasında E ile rakiplerin arasından geçmeyi alıştır."
+   },
+   {
+    "adim": "4. R - Sıçra - W",
+    "hedef": "Kilit süresi biter bitmez Sıçra ve W'yi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi kaçış için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi saldırı için harcayıp kaçış bırakmamak.",
+   "Hareketli nişancılara karşı W'ye güvenmek.",
+   "Tek başına çok ileride dolaşmak.",
+   "Pasif kalkanını hesaba katmadan takasa girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rakan",
+    "url": "https://wiki.leagueoflegends.com/en-us/Rakan"
+   },
+   {
+    "ad": "MOBAfire: Rakan Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/rakan-support-guide-s14-624173"
+   },
+   {
+    "ad": "Mobalytics: Rakan kombolar",
+    "url": "https://mobalytics.gg/lol/champions/rakan/combos"
+   },
+   {
+    "ad": "MOBAfire: Rakan Essentials / Extensive Rakan Support",
+    "url": "https://www.mobafire.com/league-of-legends/build/rakan-essentials-534699"
+   },
+   {
+    "ad": "MOBAfire: Rakan for Low Elo",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-10-rakan-for-low-elo-updated-every-patch-in-depth-wip-647318"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
