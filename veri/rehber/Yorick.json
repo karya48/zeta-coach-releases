@@ -82,5 +82,279 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Last Rites"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Yorick, ölülerden hayaletler (Sis Gezginleri) çağıran ve Sis Hanımı ile birlikte koridorları ezip geçen bir ayrık itiş uzmanıdır; üst koridorda oynanır. Pasifi Ruhların Çobanı: yakınında ölen rakip birimler mezar bırakır, hayaletlerin bu mezarlardan doğar. Q (Son Ayin) sonraki saldırın ek hasar verir ve seni iyileştirir; bir birimi öldürürse mezar bırakır. Yakında yeterli mezar varsa Q'yu tekrar kullanarak mezarlardan hayalet çıkarırsın. Q saldırı zamanlayıcısını sıfırlar. W (Kara Tören) kısa gecikmeyle bir hedef noktanın etrafına aşılmaz bir duvar halkası çıkarırsın; içindekiler hapsolur. E (Yas Sisi) bir alana kara sis fırlatırsın; rakiplere mevcut canlarının bir kısmı kadar hasar verip onları işaretlersin, hayaletlerin işaretli hedefe sıçrar ve sen ona doğru hızlanırsın. R (Adaların Ağıtı) Sis Hanımı'nı ve etrafında hayaletleri çağırırsın; Sis Hanımı hedefleri işaretler ve senin saldırıların işaretli hedefe azami can yüzdesine bağlı ek hasar verir. Bir süre sonra tekrar basarak Sis Hanımı'nı en yakın koridoru kendi başına itmeye gönderebilirsin.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce saldırı - Q takasını, sonra E ile yavaşlatıp W ile hapsedip hayaletlerle Q'ya bağlamayı öğren. R'yi ayrık itiş ve nesneler için kullan.",
+   "tavan": "Usta bir Yorick E'yi atarken animasyon sırasında Sıçra ile menzili uzatıp hemen W ile hapseder, W duvarını Vayne E ya da Poppy E gibi duvar etkileşimli yeteneklerle birleştirir, Sis Hanımı'nı ayrı bir koridora gönderip iki koridoru aynı anda iter ve Sis Hanımı'nı nesnelerin arkasına çağırarak ek hasar alır.",
+   "guclu": [
+    "Oyunun en iyi ayrık itişçilerinden",
+    "Güçlü nesne kontrolü",
+    "W ile hapsetme",
+    "Düellolarda güçlü"
+   ],
+   "zayif": [
+    "Hareket yeteneği yok",
+    "Geç takım savaşlarında kırılgan",
+    "Dalga temizleyen rakiplere karşı zayıf",
+    "Hayaletleri öldürülürse hasarı düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ve E ile dürtme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Sis Hanımı ile ayrık itiş ve düellolar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Seviye 11'de R ile güçlü ayrık itiş."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Sis Hanımı tanklara karşı ölümcül."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırı - Q takası.",
+     "Q ile can yenile ve mezar biriktir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Hayaletleri çağır, E ile yavaşlat ve W ile hapset.",
+     "E ile pusulardan kaç."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Sis Hanımı ile kuleleri it.",
+     "Sis Hanımı'nı ayrı koridora gönder."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ayrık itişte Q ve E'yi maksimuma çıkar.",
+   "Rakiplerin iki ya da daha fazla kişiyi sana göndermesini sağla.",
+   "Görüş olmadan aşırı ilerleme.",
+   "Rakiplerin hayaletlerini önce öldürdüğünü unutma."
+  ],
+  "takas": [
+   {
+    "ad": "Q sıfırlama",
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; saldırı ve Q."
+   },
+   {
+    "ad": "W duvarı",
+    "aciklama": "W duvar gibi davranır; Vayne E, Poppy E gibi yeteneklerle birleştir."
+   },
+   {
+    "ad": "E yavaşlatma",
+    "aciklama": "E ile işaretlenen hedefe hayaletler sıçrar ve sen hızlanırsın."
+   },
+   {
+    "ad": "Sis Hanımı işareti",
+    "aciklama": "Sis Hanımı'nın işaretlediği hedefe saldırıların azami can yüzdesine bağlı ek hasar verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırı ve Q ile sıfırla.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Hapsetme",
+    "tuslar": [
+     "Q (hayalet)",
+     "E",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Hayaletleri çağır, E ile yavaşlat, W ile hapset ve Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sis Hanımı",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E ile yavaşlat, W ile hapset, Sis Hanımı'nı çağır ve Q ile ek hasar.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sürpriz",
+    "tuslar": [
+     "E",
+     "F",
+     "W"
+    ],
+    "aciklama": "E animasyonu sırasında Sıçra ile menzili uzat ve W ile hapset.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E animasyonu sırasında Sıçra kullanarak animasyonu gizle ve menzili uzat.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W ile atılma durdurma",
+    "aciklama": "W'yi doğru zamanlarsan rakibin atılmalarını engelleyebilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Nesne ve Sis Hanımı",
+    "aciklama": "Sis Hanımı ile ejderhayı ve büyük canavarları kolay alırsın; nesnede Sis Hanımı'nı tank olarak kullan.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "İki koridor",
+    "aciklama": "Sis Hanımı'nı ayrı bir koridora gönder; sen ve Sis Hanımı iki koridoru aynı anda itebilirsiniz.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Takıma katkı",
+    "aciklama": "Sis Hanımı ve hayaletlerle bir koridoru it ve ardından takımına yardıma git.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Dalga temizleyen rakipler",
+     "plan": "Hayaletlerini koru ve E ile dürt."
+    },
+    {
+     "sampiyon": "Ağır Yaralar",
+     "plan": "Q iyileşmesine güvenme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Sis Hanımı ile azami can hasarı."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "W ile dalışçıları hapset.",
+   "Ön hattı Sis Hanımı ile erit.",
+   "Hareketsiz taşıyıcılara E ve W.",
+   "Geç oyunda ayrık itişi tercih et."
+  ],
+  "makro": [
+   "Ayrık itişle iki ya da daha fazla rakibi üstüne çek.",
+   "Sis Hanımı ile kuleleri al.",
+   "Takımın başka yerde nesne alırken baskı kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. AA - Q",
+    "hedef": "Antrenman Modu'nda saldırı - Q'yu alıştır."
+   },
+   {
+    "adim": "2. E - W",
+    "hedef": "E ile yavaşlatıp W ile hapsetmeyi alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra",
+    "hedef": "E sırasında Sıçra kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Sis Hanımı",
+    "hedef": "R'yi tekrar basarak koridora göndermeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta ayrık itişe odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi gecikmesini hesaplamadan kullanmak.",
+   "Görüş olmadan aşırı ilerlemek.",
+   "Sis Hanımı'nı ölüme bırakmak.",
+   "Geç oyunda gereksiz takım savaşlarına girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire Forum: New Yorick tips and tricks",
+    "url": "https://www.mobafire.com/league-of-legends/forum/general/new-yorick-tips-and-tricks-39886"
+   },
+   {
+    "ad": "MOBAfire Forum: Yorick W ipuçları",
+    "url": "https://www.mobafire.com/league-of-legends/forum/general/39886"
+   },
+   {
+    "ad": "Red Bull: Yorick Quick Start Guide",
+    "url": "https://redbull.com/gb-en/yorick-rework-quick-start-guide-for-lol"
+   },
+   {
+    "ad": "lolstats: Yorick Guide",
+    "url": "https://lolstats.gg/champions/yorick/guide"
+   },
+   {
+    "ad": "Mobalytics: Yorick Guide",
+    "url": "https://mobalytics.gg/lol/champions/yorick/guide"
+   },
+   {
+    "ad": "Metabot: Yorick Guide",
+    "url": "https://metabot.gg/en/league/guides/Yorick"
+   },
+   {
+    "ad": "Mobalytics: Yorick Guide (üst)",
+    "url": "https://mobalytics.gg/lol/champions/yorick/guide?igRole=TOP"
+   },
+   {
+    "ad": "MOBAfire: Challenger Yorick Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-11-11-19-challenger-yorick-guide-590659"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
