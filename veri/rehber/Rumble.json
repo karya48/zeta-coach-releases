@@ -68,5 +68,244 @@
   "Seviye 6: R ile takım savaşı.",
   "İlk büyü gücü eşyası sonrası güçlü takas.",
   "Takım savaşında R ile alan kontrolü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rumble, mana yerine Isı kullanan bir savaş robotu pilotudur; üst ve orta koridorda (bazen ormanda) oynanır. Pasifi Hurdalık Titanı: her yetenek Isı kazandırır. Isı yarının üzerindeyken 'Tehlike Bölgesi'ndesin ve tüm temel yeteneklerin ek etki kazanır. Isı dolarsa aşırı ısınırsın: birkaç saniye yetenek kullanamazsın ama saldırı hızı ve saldırılarına ek hasar kazanırsın. Q (Alev Püskürtücü) birkaç saniye boyunca önündeki koniye büyü hasarı verir. W (Hurda Kalkanı) seni kalkanla korur ve kısa bir hız patlaması verir. E (Elektro Zıpkın) bir zıpkın fırlatıp hasar verir, hedefi yavaşlatır ve büyü direncini azaltır; aynı anda 2 zıpkın taşıyabilirsin. Tehlike Bölgesi'nde Q'nun hasarı, W'nin kalkanı ve hızı, E'nin hasarı ve yavaşlatması artar. R (Eşitleyici) seçtiğin bir çizgiye roket yağdırır; alandaki rakipler zamanla hasar alır ve yavaşlar.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Isıyı Tehlike Bölgesi'nde (yarının hemen üstünde) ama aşırı ısınmadan tutmayı öğren; Q'yu sürekli kullanmak bunu kolaylaştırır. R'yi çizgi olarak çekmeyi Antrenman Modu'nda çalış.",
+   "tavan": "Usta bir Rumble koridora Tehlike Bölgesi'nde girer, Q - E ile takasları kazanıp W'yi gelen yeteneğe zamanlar, aşırı ısınmayı bilerek rakibi bitirmek için kullanır ve R'yi rakiplerin şimdiki değil, gidecekleri yere ve kaçış yollarına çeker.",
+   "guclu": [
+    "Güçlü koridor (Q ve E)",
+    "R ile takım savaşlarında büyük alan hasarı",
+    "Kalkanla dayanıklı takaslar",
+    "Mana sorunu yok"
+   ],
+   "zayif": [
+    "Isı yönetimi zor",
+    "Yanlış anda aşırı ısınma çok cezalandırır",
+    "Atılım yok, baskınlara karşı Sıçra'ya bağımlı",
+    "R isabeti pratik ister"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ve E ile güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile koridor ve çatışmaları kazanır."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşları ve nesne savaşlarında R."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R ile takım savaşları."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Koridora giderken Q ile Isı biriktir; minyonlar geldiğinde Tehlike Bölgesi'nde ol.",
+     "Q ile rakibi ve dalgayı birlikte yak."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - E ile takas, W'yi rakibin yeteneğine sakla.",
+     "Rakip son vuruş için öne çıktığında E ya da Q ile cezalandır."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi rakibin kaçış yoluna çek.",
+     "Tam saldırıda aşırı ısınmayı bitirici olarak kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı temizle ve Isıyı koru.",
+   "Atılımın yok; ormancıyı takip et ve Sıçra'yı sakla.",
+   "Nesne savaşlarında R ile alanı kontrol et.",
+   "Aşırı ısınmayı W ile kaçmak zorunda kalacağın bir anda yaşama."
+  ],
+  "takas": [
+   {
+    "ad": "Tehlike Bölgesi",
+    "aciklama": "Isıyı yarının üstünde tut; hem yeteneklerin güçlenir hem aşırı ısınmadan önce birkaç yetenek hakkın olur."
+   },
+   {
+    "ad": "Aşırı ısınma",
+    "aciklama": "Yetenek kullanamazsın ama saldırıların güçlenir; rakip neredeyse ölmüşken bilerek kullan."
+   },
+   {
+    "ad": "W ile aşırı ısınma",
+    "aciklama": "W ile aşırı ısınmaktan kaçın; kalkanı en çok ihtiyaç duyduğunda kullanamazsın."
+   },
+   {
+    "ad": "E ve büyü direnci",
+    "aciklama": "E büyü direncini azaltır; Q ve R'den önce at."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "E"
+    ],
+    "aciklama": "Q ile yak, iki E ile yavaşlat ve büyü direncini azalt.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "R",
+     "AA"
+    ],
+    "aciklama": "E ile yavaşlat, Q ile yak, gelen hasara W, R ile kaçış yolunu kes ve aşırı ısınınca saldırılarla bitir.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Isı kombosu",
+    "tuslar": [
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "Isı Tehlike Bölgesi eşiğinin biraz altındayken üç yeteneği art arda kullan; hepsi güçlenmiş olur ama aşırı ısınmazsın.",
+    "seviye": "orta",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "R'yi akıllı kullanımdan çıkar",
+    "aciklama": "R'nin yönünü kendin çizmek için akıllı kullanımdan çıkar; çizginin başını ve yönünü seçebilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Rakibin gideceği yere",
+    "aciklama": "R'yi rakiplerin şimdiki konumuna değil, gidecekleri yere çek.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Koridora hazırlık",
+    "aciklama": "Koridora inerken Q ile Isı biriktirip minyonlar geldiğinde Tehlike Bölgesi'nde ol.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Bekle ve yeniden kullan",
+    "aciklama": "Isı çok yükseldiyse biraz düşmesini bekle, sonra bir sonraki yeteneği kullan.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli dürtücüler",
+     "plan": "Q menzilin kısa; E ile cezalandır."
+    },
+    {
+     "sampiyon": "Baskına açık koridorlar",
+     "plan": "Atılımın yok; Sıçra'yı sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Nasus",
+     "plan": "Son vuruş için öne çıktığında E ya da Q ile cezalandır; W'yi solduruşuyla yaklaştığında kullan."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi rakip takımın kaçış yoluna ya da toplandığı yere çek.",
+   "Q ile ön hatta ve taşıyıcılara hasar ver.",
+   "W ile gelen hasarı karşıla.",
+   "Isıyı savaştan önce Tehlike Bölgesi'ne çıkar."
+  ],
+  "makro": [
+   "Nesne savaşlarında R ile alan kontrolü sağla.",
+   "Takım oyununa odaklan; tek başına taşıma gücün sınırlı.",
+   "Orta oyunda takımınla dolaş."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Isı",
+    "hedef": "Antrenman Modu'nda Isıyı Tehlike Bölgesi'nde tutmayı alıştır."
+   },
+   {
+    "adim": "2. R çizimi",
+    "hedef": "R'yi farklı yönlere çizmeyi alıştır."
+   },
+   {
+    "adim": "3. Aşırı ısınma",
+    "hedef": "Aşırı ısınmayı bilerek kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Q - E",
+    "hedef": "Takası alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yanlış anda aşırı ısınmamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yanlış anda aşırı ısınıp kalkansız kalmak.",
+   "R'yi rakiplerin şimdiki konumuna atmak.",
+   "Isıyı soğumaya bırakıp Tehlike Bölgesi bonuslarını kaybetmek.",
+   "Sıçra olmadan ileri itmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends: Rumble",
+    "url": "https://www.leagueoflegends.com/en-us/champions/rumble"
+   },
+   {
+    "ad": "Invenglobal: Rumble",
+    "url": "https://invenglobal.com/lol/champion/Rumble"
+   },
+   {
+    "ad": "OP.GG: Rumble",
+    "url": "https://www.op.gg/champions/rumble/build/top"
+   },
+   {
+    "ad": "MOBAfire: Scrapyard Tactics Rumble Guide",
+    "url": "https://www.Mobafire.com/league-of-legends/build/quot-scrapyard-tactics-quot-a-guide-to-rumble-by-staaf-212346"
+   },
+   {
+    "ad": "Gamepur: Rumble Tips and Tricks",
+    "url": "https://gamepur.com/?p=10926"
+   },
+   {
+    "ad": "MOBAfire: Rumble the Mohawked Yordle",
+    "url": "https://www.mobafire.com/league-of-legends/build/rumble-the-mohawked-yordel-78615"
+   },
+   {
+    "ad": "OP.GG: Rumble counters",
+    "url": "https://www.op.gg/lol/champions/rumble/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
