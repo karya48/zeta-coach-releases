@@ -168,7 +168,7 @@
     ],
     "aciklama": "E ile yavaşlat ve Q dış kenarıyla vur.",
     "seviye": "temel",
-    "kaynak": 4
+    "kaynak": 3
    },
    {
     "ad": "Tam saldırı",
@@ -180,7 +180,7 @@
     ],
     "aciklama": "E ile işaretle, R ile uyut, uyuyan rakibe W merkezi ve Q.",
     "seviye": "orta",
-    "kaynak": 4
+    "kaynak": 3
    },
    {
     "ad": "Düello",
@@ -194,7 +194,7 @@
     ],
     "aciklama": "E - Q, R, W; Zhonya ile hasardan kaçın ve Q ile bitir.",
     "seviye": "ileri",
-    "kaynak": 4
+    "kaynak": 3
    },
    {
     "ad": "Toplu giriş",
@@ -209,7 +209,7 @@
     ],
     "aciklama": "Rakipler toplu iken Q, Sıçra ile gir, R, Zhonya, W - E - Q.",
     "seviye": "ileri",
-    "kaynak": 4
+    "kaynak": 3
    }
   ],
   "iptaller": [
@@ -226,7 +226,7 @@
    {
     "baslik": "Duvar üstü E",
     "aciklama": "E duvarların üzerinden atılabilir ve uzaktaki rakipleri işaretleyerek uzun menzilli R sağlar.",
-    "kaynak": 3
+    "kaynak": 1
    },
    {
     "baslik": "Rüya Tozu",
@@ -315,10 +315,6 @@
     "url": "https://www.mobafire.com/league-of-legends/build/the-fundamental-lillia-guide-from-the-best-lillia-in-na-646286"
    },
    {
-    "ad": "Wild Rift News December (Riot)",
-    "url": "https://wildrift.leagueoflegends.com/en-sg/news/game-updates/wild-rift-news-december/"
-   },
-   {
     "ad": "Lillia Guide 14.9 The Deer Jungle (MOBAFire)",
     "url": "https://Mobafire.Com/league-of-legends/build/lillia-guide-14-9-the-deer-jungle-623045"
    },
@@ -329,6 +325,6 @@
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

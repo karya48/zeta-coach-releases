@@ -426,7 +426,7 @@
    },
    {
     "ad": "r/Rivenmains wiki: Combos",
-    "url": "https://axebps-redlib.hf.space/r/Rivenmains/wiki/info/combos"
+    "url": "https://www.reddit.com/r/Rivenmains/wiki/info/combos"
    },
    {
     "ad": "MOBAfire forum: Riven mechanics",
@@ -438,7 +438,7 @@
    },
    {
     "ad": "r/Rivenmains: Beginner Questions Megathread",
-    "url": "https://lr.us.psf.lt/r/Rivenmains/comments/j19wmk/beginner_questions_megathread"
+    "url": "https://www.reddit.com/r/Rivenmains/comments/j19wmk/beginner_questions_megathread"
    },
    {
     "ad": "Riven eşleşme belgesi (Google Sheets)",
@@ -447,6 +447,6 @@
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

@@ -208,7 +208,7 @@
     ],
     "aciklama": "E'yi önceden koy, R'yi erken aç, W, saldırı ve Q ile kovala.",
     "seviye": "orta",
-    "kaynak": 4
+    "kaynak": 1
    },
    {
     "ad": "Sıçra kovalama",
@@ -220,7 +220,7 @@
     ],
     "aciklama": "Wither'den önce Sıçra ile rakibi şaşırt ve atılımını engelle.",
     "seviye": "orta",
-    "kaynak": 4
+    "kaynak": 1
    }
   ],
   "iptaller": [
@@ -231,7 +231,7 @@
      "Q"
     ],
     "aciklama": "Q saldırıyı sıfırlar; saldırıdan hemen sonra kullan.",
-    "kaynak": 5
+    "kaynak": 4
    },
    {
     "ad": "E - saldırı",
@@ -252,12 +252,12 @@
    {
     "baslik": "Minyonda saldırı - Q",
     "aciklama": "Minyonun canı düşerken önce saldır, sonra Q ile bitir.",
-    "kaynak": 6
+    "kaynak": 5
    },
    {
     "baslik": "Büyük canavar",
     "aciklama": "Ormanda büyük canavarın son vuruşunu her zaman Q ile al.",
-    "kaynak": 5
+    "kaynak": 4
    },
    {
     "baslik": "Erken 1v1",
@@ -340,10 +340,6 @@
     "url": "https://tacter.com/lol/guides/nasus-top-lane-build-guides-runes-items-and-abilities-20023035"
    },
    {
-    "ad": "Nasus Expert Guide (Wild Rift Core)",
-    "url": "https://wildriftcore.com/en/champions/nasus/tips/"
-   },
-   {
     "ad": "Nasus Jungle Guide In-Depth (MOBAFire)",
     "url": "https://www.mobafire.com/league-of-legends/build/26-23-nasus-jungle-guide-in-depth-651620"
    },
@@ -354,6 +350,6 @@
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

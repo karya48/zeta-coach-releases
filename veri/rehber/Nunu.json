@@ -341,8 +341,8 @@
     "url": "https://mobalytics.gg/lol/champions/Nunu/combos"
    },
    {
-    "ad": "Nunu & Willump Guide (Wild Rift Core)",
-    "url": "https://wildriftcore.com/en/champions/nunu-willump/tips/"
+    "ad": "League of Legends Wiki: Nunu & Willump",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nunu_%26_Willump"
    },
    {
     "ad": "League of Legends Wiki (Fandom, zh): Nunu",
@@ -351,6 +351,6 @@
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

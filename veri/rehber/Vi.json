@@ -267,12 +267,12 @@
    {
     "baslik": "R durdurulamaz",
     "aciklama": "R'nin koşusu sırasında durdurulamazsın.",
-    "kaynak": 8
+    "kaynak": 4
    },
    {
     "baslik": "R sonrası Q",
     "aciklama": "R ile hedefin arkasına indiğinde Q ile onu takımına doğru it.",
-    "kaynak": 9
+    "kaynak": 8
    }
   ],
   "eslesmeler": {
@@ -346,8 +346,8 @@
     "url": "https://wiki.leagueoflegends.com/en-us/Vi/Strategy?veaction=edit"
    },
    {
-    "ad": "Tips and Tricks for Playing as LoL Vi",
-    "url": "https://eathealthy365.com/tips-and-tricks-for-playing-as-lol-vi/"
+    "ad": "League of Legends Wiki: Vi",
+    "url": "https://wiki.leagueoflegends.com/en-us/Vi"
    },
    {
     "ad": "Tacter: Vi Jungle Guide",
@@ -362,16 +362,12 @@
     "url": "https://www.mobafire.com/league-of-legends/build/9-6-diamond-otp-vi-guide-547183"
    },
    {
-    "ad": "Tips and Tricks for Playing as LoL Vi (R)",
-    "url": "https://eathealthy365.com/tips-and-tricks-for-playing-as-lol-vi/"
-   },
-   {
     "ad": "Millenium: Vi Jungle Guide",
     "url": "https://www.millenium.gg/guide/26094.html"
    }
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

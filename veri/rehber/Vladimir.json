@@ -226,14 +226,14 @@
      "Q"
     ],
     "aciklama": "Saldırı animasyonunu Q ile iptal edebilirsin.",
-    "kaynak": 8
+    "kaynak": 5
    }
   ],
   "otp": [
    {
     "baslik": "Havuzda Sıçra",
     "aciklama": "W havuzundayken Sıçra ve bazı eşya aktiflerini kullanabilirsin.",
-    "kaynak": 9
+    "kaynak": 8
    },
    {
     "baslik": "Kule dalışı",
@@ -248,7 +248,7 @@
    {
     "baslik": "Sahte boş gösterge",
     "aciklama": "Güçlendirilmiş Q göstergesini E şarjıyla dondurarak rakibin Q'nun hazır olmadığını sanmasını sağla.",
-    "kaynak": 10
+    "kaynak": 9
    }
   ],
   "eslesmeler": {
@@ -338,10 +338,6 @@
     "url": "https://www.mobafire.com/league-of-legends/build/vladimir-guide-mid-lane-patch-8-7-524864"
    },
    {
-    "ad": "MOBAfire: Vladimir Guide (575915) Phase Rush",
-    "url": "https://www.mobafire.com/league-of-legends/build/vladimir-guide-575915"
-   },
-   {
     "ad": "MOBAfire: Vlad Mid Build Guide",
     "url": "https://www.mobafire.com/league-of-legends/build/8-2-vlad-mid-build-guide-read-notes-wip-460202"
    },
@@ -352,6 +348,6 @@
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

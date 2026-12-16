@@ -221,17 +221,17 @@
    {
     "baslik": "Yankı ve doğuş",
     "aciklama": "Oyun başında ve yeniden doğduğunda Yankı yüklerin doludur; ilk yeteneğin çift çıkar.",
-    "kaynak": 4
+    "kaynak": 3
    },
    {
     "baslik": "Dost kalkanı",
     "aciklama": "Janna gibi bir dost seni kalkanlarsa tek W bile iyileştirir, çift W iki kez iyileştirir.",
-    "kaynak": 5
+    "kaynak": 4
    },
    {
     "baslik": "E ve kontrol",
     "aciklama": "E zaten yavaşlamış hedefi köke alır, hareketsiz ya da yere çakılmış hedefi sersemletir.",
-    "kaynak": 5
+    "kaynak": 4
    }
   ],
   "eslesmeler": {
@@ -301,10 +301,6 @@
     "url": "https://mobalytics.gg/lol/champions/seraphine/combos"
    },
    {
-    "ad": "Gameplay Tips for Playing as Seraphine",
-    "url": "https://eathealthy365.com/a-beginners-guide-to-playing-seraphine/"
-   },
-   {
     "ad": "League of Legends Wiki: Seraphine",
     "url": "https://wiki.leagueoflegends.com/en-us/Seraphine"
    },
@@ -319,6 +315,6 @@
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

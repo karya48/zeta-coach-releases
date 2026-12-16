@@ -272,7 +272,7 @@
    {
     "baslik": "Q sıfırlaması",
     "aciklama": "Q ile bir minyonu bitirip bekleme süresinin bir kısmını geri al, sonra uzaktaki şampiyona Q ile atıl.",
-    "kaynak": 6
+    "kaynak": 4
    },
    {
     "baslik": "Birebirde R",
@@ -351,20 +351,16 @@
     "url": "https://1v9.gg/blog/league-of-legends-lol-talon-champion-guide"
    },
    {
-    "ad": "Recapio: Talon Season 16 rehberi (özet)",
-    "url": "https://recapio.com/digest/guia-de-talon-season-16-como-jugar-talon-mid-facil-y-rapido-habilidades-consejos-build-runas-by-loga"
+    "ad": "League of Legends Wiki: Talon",
+    "url": "https://wiki.leagueoflegends.com/en-us/Talon"
    },
    {
     "ad": "lolstats: Talon Guide",
     "url": "https://lolstats.gg/champions/talon/guide/support"
-   },
-   {
-    "ad": "League of Legends Wiki: Talon",
-    "url": "https://wiki.leagueoflegends.com/en-us/Talon"
    }
   ],
   "surum": 2,
   "guncelleme": "2026-12-12",
-  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
  }
 }

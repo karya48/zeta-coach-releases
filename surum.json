@@ -1,6 +1,6 @@
 {
-  "version": "2.0.15",
+  "version": "2.0.16",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d2e5176793d7d9d51f8ab154c2767bb9cb6e89917259bc3f86f0b75e5f32057c",
-  "notes": "İkinci detaylı denetim: kayıt programı Zeta Coach kapanınca/çökünce de kapanıyor, ölüm olayı gecikince klip kaçmıyor, tekrar izlenirken istemcinin 'oyunda' görünmesi işi bozmuyor, sıraya girince kayıt anında bırakılıyor, oyun ayar dosyası ve klip listesi yarıda kesilmeye karşı güvenli yazılıyor, Gemini video boyut sınırı aşılmıyor, yerel güvenlik sertleştirildi."
+  "sha256": "21231c5a27e8b74da5d7b233454bd3e9481350600efdc1411f655776c8d5b599",
+  "notes": "Üçüncü denetim: klip hazırlanırken (oturum sonu kapatma dahil) otomatik güncelleme araya girmiyor; rehberlerdeki kaynak işaretleri artık dayandığı kaynağı doğru gösterip tıklanınca açıyor; Wild Rift ve zayıf kaynaklar resmi wiki ile değiştirildi; meta detayı ve ayarlarda hata olunca ekran takılı kalmıyor; ölüm sahnelerinde görsel karışması giderildi."
 }
