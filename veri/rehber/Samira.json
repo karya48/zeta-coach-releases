@@ -72,5 +72,282 @@
   "İlk eşya ile erken oyun baskısı.",
   "Seviye 6: R ile takım savaşı.",
   "Kontrollü desteklerle birlikte oyun kazanan dönem."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Samira, yakın mesafeye dalıp kombo yaparak çok hasar veren agresif bir nişancıdır. Pasifi Gözü Pek Dürtü: tekrar etmeyen saldırı ve yetenekleri art arda isabet ettirdikçe 'Stil' notun E'den S'ye yükselir; her not hareket hızı verir. Yakın mesafedeki saldırıların kılıçla yapılır ve ek büyü hasarı verir. Ayrıca hareketi engellenmiş (ör. sersemlemiş, havada) rakiplere saldırınca onlara doğru atılırsın ve havadaysalar onları biraz daha havada tutarsın. Q (Gösteriş) uzaktaysa ateş eder, yakındaysa kılıçla keser; E sırasında kullanırsan yolundaki rakiplere atılım bitince patlayan patlayıcılar bırakır. W (Kılıç Fırtınası) etrafında döner, iki kez hasar verir ve alana giren düşman mermilerini (kule mermileri hariç) yok eder. E (Vahşi Hücum) bir rakibin içinden geçerek sabit mesafe atılır, yolundakilere hasar verir ve saldırı hızı kazandırır; yakın zamanda hasar verdiğin bir şampiyon ölürse bekleme süresi sıfırlanır. R (Cehennem Tetiği) yalnızca S notundayken kullanılabilir: kısa süre etrafındaki tüm rakiplere art arda ateş edersin.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce S notuna ulaşmanın temel yolunu öğren: saldırı - Q - saldırı - E - saldırı - W gibi tekrar etmeyen bir dizi. Sonra W'yi önemli mermileri engellemek için zamanlamayı öğren.",
+   "tavan": "Usta bir Samira W'nin iki vuruşu arasına E ve Q sıkıştırarak iki yetenekle üç not kazanır, son notu W'ye dokunup hemen R basarak gösterir, E - Q ile patlayıcı bırakarak Q animasyonunu kaybetmez, R sırasında E sıfırlamaları ile hedeften hedefe atlar ve W'yi mermi isabet ettiğini sandığın son ana kadar bekletir.",
+   "guclu": [
+    "R ile takım savaşlarında çoklu öldürme",
+    "E sıfırlamalarıyla zincir öldürmeler",
+    "W ile mermi ve kontrol engelleme",
+    "Sersemletici destekle çok güçlü"
+   ],
+   "zayif": [
+    "Kısa menzilli nişancı; dalmak zorunda",
+    "Rakip kontrolü ve kaçış araçlarına karşı kırılgan",
+    "Geride kalınca etkisi çok düşer",
+    "R sırasında yavaşlar ve savunmasızdır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Destek kontrolüyle güçlü tam saldırılar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile koridor savaşlarını kazanır."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Sıfırlamalarla takım savaşı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Kontrolü bol, toplu rakiplere girmek zorlaşır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırı - Q - saldırı ile kısa takaslar; E'yi yalnızca tam saldırıda kullan.",
+     "Desteğin kontrolünü bekle."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Saldırı - E+Q - saldırı - W - saldırı ile S notuna çık.",
+     "W'yi kanca ve kontrol mermilerine sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakip desteğin kontrolü harcanınca tam saldırıya gir.",
+     "Saldırı - Q - saldırı - W - E - saldırı - Q - R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kazanan bir savaş değilse R basma.",
+   "Destek kontrolü bağladığında gir.",
+   "Önce rakibin koruyucu ve kaçış yeteneklerini harcat.",
+   "R'yi ön hattın önünden değil, tankların arkasından çapraz açıdan kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Stil notu",
+    "aciklama": "Aynı yeteneği art arda kullanmak not kazandırmaz; saldırıları ve farklı yetenekleri sırayla kullan."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi son ana kadar beklet; mükemmel zamanlanmış W birden fazla mermiyi yok eder."
+   },
+   {
+    "ad": "E yönü",
+    "aciklama": "E sabit mesafe gider; yakınsan hedefin içinden geçip uzaklaşırsın."
+   },
+   {
+    "ad": "Tam saldırı şartları",
+    "aciklama": "Rakip destek kontrolünü harcadıysa ya da senin desteğin sert giriş yaptıysa gir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "AA",
+     "E+Q",
+     "AA",
+     "W",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Saldır, E sırasında Q ile patlayıcı bırak, saldır, W, saldır ve S notunda R.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı S",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W",
+     "E",
+     "W2",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Saldırı, Q, W, E, W'nin ikinci vuruşu, saldırı ve R; erken oyunda bile R'yi açar.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "W arası",
+    "tuslar": [
+     "AA",
+     "W",
+     "E+Q",
+     "W2",
+     "AA"
+    ],
+    "aciklama": "W'nin ilk vuruşundan sonra E+Q, ikinci vuruş geldiğinde ek not; çok hızlı S.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Ani korku",
+    "tuslar": [
+     "W",
+     "F",
+     "E",
+     "R"
+    ],
+    "aciklama": "Yeterli Stil biriktiyse W animasyonu sırasında Sıçra - E ile hedefe gir ve hemen R.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E + Q",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Q'yu E sırasında kullanmak Q animasyonunu kaybetmeden patlayıcı bırakmanı sağlar.",
+    "kaynak": 2
+   },
+   {
+    "ad": "W'ye dokun - R",
+    "tuslar": [
+     "W",
+     "R"
+    ],
+    "aciklama": "Son notu W'ye dokunarak alıp hemen R basarsan W animasyonu neredeyse hiç görünmez; R W'yi erken bitirir.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Pasif atılım",
+    "aciklama": "Pasifin hareketi engellenmiş rakiplere atılmanı sağlar; menzili seviye arttıkça artar.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R hızı",
+    "aciklama": "R sırasında yavaşlarsın ve tüm Stil notların harcanır; Galeforce ve E ile R sırasında yer değiştir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Sonraki hedef",
+    "aciklama": "R sırasında sıfırlama gelmek üzereyken E ile atılacağın sonraki hedefi belirle.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Neyi engeller",
+    "aciklama": "W, kanca ve Nautilus R'si gibi mermiler dahil alana giren mermileri yok eder; kule mermilerini engellemez.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Janna, Morgana gibi koruyucular",
+     "plan": "Koruma yeteneklerini harcatmadan girme."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücü nişancılar",
+     "plan": "Desteğin girişini bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kanca ve mermi bağımlı destekler",
+     "plan": "W ile kancayı engelleyip E ile üzerine atıl."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Rakip kontrolü harcanınca gir.",
+   "R'yi birden fazla rakibin yanında kullan.",
+   "E sıfırlamalarıyla hedeften hedefe atla.",
+   "W'yi kritik kontrol mermilerine sakla."
+  ],
+  "makro": [
+   "Desteğinle gezinti ve dalışlara katıl.",
+   "Kartopu için erken öldürmeler ara.",
+   "Geride kalırsan takımınla dolaş, tek başına dalma."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. S notu",
+    "hedef": "Antrenman Modu'nda farklı dizilerle S notuna çıkmayı alıştır."
+   },
+   {
+    "adim": "2. E + Q",
+    "hedef": "E sırasında Q kullanmayı alıştır."
+   },
+   {
+    "adim": "3. W arası",
+    "hedef": "W'nin iki vuruşu arasına E+Q sıkıştırmayı alıştır."
+   },
+   {
+    "adim": "4. W zamanlaması",
+    "hedef": "W'yi son anda kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'yi yalnızca kazanan savaşlarda kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi tam saldırıya girmeden kullanmak.",
+   "W'yi gelişigüzel harcamak.",
+   "R'yi kaybedilen savaşta kullanmak.",
+   "Aynı yeteneği art arda kullanıp not kaybetmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Samira",
+    "url": "https://wiki.leagueoflegends.com/en-us/Samira"
+   },
+   {
+    "ad": "MOBAfire: Master Samira ColdQ Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/master-samira-coldq-euw-in-depth-and-matchup-tips-and-tricks-s14-632883"
+   },
+   {
+    "ad": "MOBAfire: Samira Rank 1 Guide by Eneshan",
+    "url": "https://www.mobafire.com/league-of-legends/build/s16-samira-rank-1-guide-by-eneshan-636912"
+   },
+   {
+    "ad": "MOBAfire: Sheriff's Grandmaster Samira Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-10-sheriffs-euw-grandmaster-in-depth-samira-guide-623721"
+   },
+   {
+    "ad": "The Backdash: Samira Guide",
+    "url": "https://thebackdash.com/?p=866"
+   },
+   {
+    "ad": "Mobalytics: Samira W",
+    "url": "https://mobalytics.gg/?p=24919"
+   },
+   {
+    "ad": "MOBAfire: Ultimate Samira Plat Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-samira-plat-guide-651228"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
