@@ -82,5 +82,284 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Pasifle güçlendirilmiş W. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Shield Vault"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Pantheon, erken oyunda çok güçlü takaslar yapan ve R'siyle haritanın uzak bir noktasına iniş yapan bir dövüşçüdür; üst, orta, orman ve destek rollerinde oynanır. Pasifi Ölümlü İrade: beş saldırı ya da yetenek kullanımından sonra bir sonraki temel yeteneğin (Q, W ya da E) güçlenir; güçlenmiş W'nin üç vuruşu da yük sayılır. Q'ya kısa basarsan bir çizgide mızrağını saplar, basılı tutarsan mızrağı uzağa fırlatırsın; güçlenmiş Q ek hasar verip yavaşlatır. W hedefe atılıp onu sersemletir; güçlenmiş W'de sonraki saldırın üç kez vurur ve saldırıyı sıfırlar. E kalkanını seçtiğin yöne çevirir; o yönden gelen hasara karşı bağışık olursun ve mızrakla art arda vurursun; güçlenmiş E süreyi uzatır ve sonunda hız verir. R kısa bir hazırlıktan sonra havaya sıçrayıp seçtiğin noktaya bir kuyruklu yıldız gibi iner; yolundaki rakiplere hasar verir ve indiğinde pasif hemen dolar.",
+   "zorluk": "Orta",
+   "ogrenme": "Pasif dolduğunda güçlenmiş yeteneği doğru seçmek, W ile sersemletip Q - E ile hasar vermek ve E'yi hasarın geldiği yöne çevirmek ilk adımlardır.",
+   "tavan": "Usta bir Pantheon E ile Garen R'si gibi kritik yetenekleri ve kule atışlarını engeller, rakip W'ye fırsat vermezse bir minyona W ile atılıp kısa Q ile vurur, R ile alt koridora inip W ile hemen sersemletir ve Q'ya basılı tutup tutmamayı rakibin durumuna göre seçer.",
+   "guclu": [
+    "Çok güçlü erken oyun ve takaslar",
+    "W ile kaçılamayan sersemletme",
+    "E ile yönlü hasar bağışıklığı",
+    "R ile haritada dolaşma"
+   ],
+   "zayif": [
+    "Geç oyunda zayıflar",
+    "Zırh ve Zhonya etkisini azaltır",
+    "E yanlış yöne çevrilirse işe yaramaz",
+    "Gerideyken etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Seviye 3'te W - Q - E ile güçlü baskınlar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile dolaşma ve baskın."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dolaşarak koridorlara yardım et."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Giriş temiz değilse taşıyıcını koru ve E ile patlama hasarını engelle."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile başla, seviye 2 W, seviye 3 E.",
+     "Kısa Q'yu mana yettiğince kullan ve pasifi doldur."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Kısa takas: W, Q (kısa basış) ve menzilden çık.",
+     "Rakip girişinde W - E - Q ile karşılık ver."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile alt ya da orta koridora in ve W ile sersemlet.",
+     "Baskından önce hedefin atılım ya da Sıçra'sı olup olmadığına bak."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ile dalgayı temizle ve R ile dolaş.",
+   "Erken kule dalışlarında W ve pasif çok güçlüdür.",
+   "Görüş puanına dikkat et; totem yerleştir ve temizle.",
+   "Geç oyunda taşıyıcını koru."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif seçimi",
+    "aciklama": "Güçlenmiş Q yavaşlatıp ek hasar verir, güçlenmiş W üç vuruşlu saldırı verir, güçlenmiş E daha uzun sürer ve hız verir; duruma göre seç."
+   },
+   {
+    "ad": "Q kısa ve uzun",
+    "aciklama": "Kısa basış yakın mesafede vurur; basılı tutmak uzağa fırlatır ve ilk hedeften sonra daha az hasar verir."
+   },
+   {
+    "ad": "E yönü",
+    "aciklama": "E'yi hasarın kaynağına çevir; çok erken ya da yanlış yöne çevirmek değerini yok eder."
+   },
+   {
+    "ad": "W kaçılamaz",
+    "aciklama": "W'den Sıçra ile kaçılamaz; Jax'in E'si sırasında da sersemletir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W ile atıl, Q ve saldırı, sonra E.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tam takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q, saldırı, W, saldırı, E, saldırı ve Q.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "R ile hedefe in, W - saldırı, Q - saldırı ve E.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sıçra baskını",
+    "tuslar": [
+     "F",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Sıçra - W ile sersemlet, E ve Q ile patlama hasarı.",
+    "seviye": "orta",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Güçlenmiş W sıfırlama",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "Güçlenmiş W saldırıyı sıfırlar; hemen saldırarak üç vuruşu kullan.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E sırasında hareket",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "E'nin kullanım süresinde hareket edebilir ve kule atışlarını engelleyebilirsin.",
+    "kaynak": 7
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Pasif sayacı",
+    "aciklama": "Pasif yük sayacı herkesin görebileceği şekilde can çubuğunun altındadır; dolduğunda yanar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R kesilmesi",
+    "aciklama": "R'nin ilk kanallaması kontrol ile kesilebilir ama ikinci kanallamada kontrol bağışıklığı vardır.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Minyona W",
+    "aciklama": "Rakibe W atamıyorsan bir minyona normal W ile atılıp kısa Q ile vurabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E ile engelleme",
+    "aciklama": "E ile Garen R'si gibi kritik yetenekleri ve takım savaşlarında patlama hasarını engelleyebilirsin.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Zırhlı tanklar",
+     "plan": "Hasarın düşer; dolaş ve koridorlara yardım et."
+    },
+    {
+     "sampiyon": "Geç oyun ölçekleyicileri",
+     "plan": "Erken oyunda baskı yap ve kartopu etkisi yarat."
+    },
+    {
+     "sampiyon": "Jax",
+     "plan": "W'ni E'si sırasında da kullanabilirsin; sersemletmeyi bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Saf yakın dövüşçüler",
+     "plan": "Q ile dürt ve W - E - Q ile cezalandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile yanlardan in.",
+   "W ile öncelikli hedefi sersemlet.",
+   "E ile patlama hasarını engelle.",
+   "Geç oyunda taşıyıcını koru."
+  ],
+  "makro": [
+   "Erken oyunda koridor baskısı kur.",
+   "R ile dolaş.",
+   "Erken kule dalışlarını kullan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q",
+    "hedef": "Antrenman Modu'nda kısa ve uzun Q'yu alıştır."
+   },
+   {
+    "adim": "2. W - Q - E",
+    "hedef": "Kısa takas kombosunu alıştır."
+   },
+   {
+    "adim": "3. E yönü",
+    "hedef": "E'yi hasarın kaynağına çevirmeyi alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "R ile iniş noktası seçmeyi ve W ile sersemletmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta pasif seçimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi yanlış yöne çevirmek.",
+   "W'yi Sıçra'sı hazır hedeflere harcamak.",
+   "Geç oyunda erken oyun gibi oynamak.",
+   "Görüşü ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Pantheon",
+    "url": "https://wiki.leagueoflegends.com/en-us/Pantheon"
+   },
+   {
+    "ad": "Claubertonious' Ultimate Pantheon Top Lane Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-10-claubertonious-ultimate-pantheon-top-lane-guide-652000"
+   },
+   {
+    "ad": "OP.GG User Guide: Classic Top Pantheon",
+    "url": "https://op.gg/lol/user-guides/classic/7225240"
+   },
+   {
+    "ad": "Mobalytics: Pantheon kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Pantheon/combos"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Pantheon",
+    "url": "https://leagueoflegends.fandom.com/wiki/File:Pantheon_RuinedSkin.jpg"
+   },
+   {
+    "ad": "Freelo Pantheon Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/freelo-pantheon-guide-470429"
+   },
+   {
+    "ad": "Pantheon rework (Mobalytics)",
+    "url": "https://mobalytics.gg/blog/pantheons-rework-makes-him-the-perfect-melee-champion-for-noobs/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
