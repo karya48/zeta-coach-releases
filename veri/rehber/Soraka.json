@@ -65,5 +65,240 @@
   "Erken oyun: koridor sürdürme.",
   "Seviye 6: R ile küresel iyileştirme.",
   "Takım savaşında sürekli iyileşme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Soraka, kendi canını harcayarak dostlarını iyileştiren bir destektir. Pasifi Kurtuluş: yakındaki düşük canlı dostlarına doğru daha hızlı koşarsın. Q (Yıldız Çağrısı) bir alana yıldız düşürür; rakiplere hasar verir ve tam ortadakileri yavaşlatır. Bir rakip şampiyona isabet ederse sana zamanla can yenileyen 'Gençleşme' etkisi verir ve W'nin can maliyetini azaltır. W (Yıldız Aşısı) kendi canından bir kısmı ve mana harcayarak bir dostu iyileştirir; Gençleşme etkin iken iyileştirdiğin dost da bu can yenilemesini alır. Canın çok düşükken W kullanamazsın. E (Ekinoks) bir alan oluşturur; içindeki rakipler susturulur, alan sona erdiğinde hâlâ içinde olanlar köke alınır. R (Dilek) haritadaki tüm dost şampiyonları ve seni anında iyileştirir.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce Q'yu rakip şampiyonlara isabet ettirip Gençleşme kazanmayı, sonra W'yi Gençleşme aktifken kullanarak can maliyetini düşürmeyi öğren. Haritayı izleyip R ile diğer koridorlardaki dostlarını kurtar.",
+   "tavan": "Usta bir Soraka canını takımın ortak kaynağı gibi kullanır, E'yi dalışçıların atılım yollarına koyarak onları susturur ya da Janna ve Tahm Kench gibi kanalize yetenekleri keser, R'yi uzak koridorlarda zamanında kullanarak savaşları çevirir ve konumunu koruyarak hiç yakalanmaz.",
+   "guclu": [
+    "Oyundaki en güçlü iyileştirmelerden biri",
+    "R ile global iyileştirme",
+    "E ile dalış önleme ve yetenek kesme",
+    "Uzun kuşatma ve nesne savaşlarında takımı ayakta tutar"
+   ],
+   "zayif": [
+    "Hareketsiz ve kırılgan",
+    "Ağır Yaralar etkisine karşı zayıf",
+    "Kanca ve dalış kitlerine karşı savunmasız",
+    "Kendini iyileştirmesi Q'ya bağlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme ve iyileştirme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile harita etkisi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Uzun savaşlarda iyileştirme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takımı ayakta tutar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırı - Q - E ile dürt.",
+     "Q isabet edince W ile nişancını iyileştir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E'yi rakip girişçiye karşı sakla.",
+     "Kanca ve dalışlara karşı dikkatli oyna."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Haritayı izleyip R ile diğer koridorlara destek ol.",
+     "Takım savaşlarında arkada kal."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q'yu rakip şampiyonlara isabet ettirerek kendi canını yenile.",
+   "R'yi haritadaki savaşlara zamanında kullan.",
+   "Kuşatma ve nesne savaşlarında takımı ayakta tut.",
+   "Rakip Ağır Yaralar alırsa iyileştirmeni zamanla."
+  ],
+  "takas": [
+   {
+    "ad": "Q - W",
+    "aciklama": "Q rakip şampiyona isabet ettikten sonra W kullan; daha az can harcar ve dostun da can yenilemesi alır."
+   },
+   {
+    "ad": "Can bir kaynaktır",
+    "aciklama": "Kendi canını takımının ortak kaynağı gibi kullan."
+   },
+   {
+    "ad": "E kullanımı",
+    "aciklama": "E'yi dalışçıları susturmak ya da kanalize yetenekleri kesmek için kullan."
+   },
+   {
+    "ad": "R",
+    "aciklama": "Açgözlü olma; R'yi kritik anda kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Saldırı, Q ve E ile dürt.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "İyileştirme",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Q'yu rakibe isabet ettir, sonra W ile dostunu iyileştir.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Kurtarma",
+    "tuslar": [
+     "R",
+     "F",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R, Sıçra ile konumlan, E, saldırı, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Ekinoks ile kesme",
+    "aciklama": "E, Janna'nın R'sini ve Tahm Kench'in W'sini kesebilir.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Galio ve Leona",
+    "aciklama": "Galio ya da Leona giriş yaptıktan sonra E ile sustur.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Dilek asisti",
+    "aciklama": "Dilek, canı tam olan bir dostun öldürmesinde asist sayılmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Canın çok düşükse",
+    "aciklama": "Canın çok düşükken W kullanamazsın.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Janna",
+     "plan": "Seni dürtmede geçer; E ile R'sini kes."
+    },
+    {
+     "sampiyon": "Kanca ve dalış destekleri",
+     "plan": "Konumunu koru ve E'yi sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Leona",
+     "plan": "Q'sundan kaç ve R kullanınca E ile sustur."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Arkada kal ve W ile dostlarını iyileştir.",
+   "E ile dalışçıları sustur ve köke al.",
+   "R'yi kritik anda kullan.",
+   "Q ile kendi canını yenile."
+  ],
+  "makro": [
+   "Haritayı izleyip R ile her savaşa katkı ver.",
+   "Kuşatmalarda takımı ayakta tut.",
+   "Takımınla dolaş."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q isabeti",
+    "hedef": "Antrenman Modu'nda Q'yu hareketli hedeflere isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "2. Q - W",
+    "hedef": "Gençleşme aktifken W kullanmayı alıştır."
+   },
+   {
+    "adim": "3. E",
+    "hedef": "E'yi atılım yollarına koymayı alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Haritayı izleyip R zamanlamasını öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta konumuna odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q isabet etmeden W kullanıp çok can harcamak.",
+   "R'yi geç kullanmak.",
+   "Öne çıkıp yakalanmak.",
+   "E'yi dürtme için harcayıp dalışa karşı savunmasız kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: PykEugeo Soraka Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/647325"
+   },
+   {
+    "ad": "Tacter: Soraka Support Guide",
+    "url": "https://tacter.com/lol/guides/soraka-support-build-guides-runes-items-and-abilities-patch-1420-43829ca8"
+   },
+   {
+    "ad": "MOBAfire: Soraka Support Emerald",
+    "url": "https://www.mobafire.com/league-of-legends/build/soraka-support-emerald-628521"
+   },
+   {
+    "ad": "Mobalytics: Soraka Support Build",
+    "url": "https://mobalytics.gg/lol/champions/soraka/build/support"
+   },
+   {
+    "ad": "MOBAfire: A Simple Guide to Soraka",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-simple-guide-to-soraka-608892"
+   },
+   {
+    "ad": "The Spike: Soraka",
+    "url": "https://www.thespike.gg/league-of-legends/champions/soraka"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
