@@ -66,5 +66,274 @@
   "Erken oyun: Q ve E ile dürtme.",
   "Seviye 6: R ile taşıyıcı koruma.",
   "Takım savaşında hiper taşıyıcı ile uyum."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lulu, takım arkadaşlarını güçlendirip rakipleri etkisiz hale getiren bir büyücü destekçidir. Pasifi: peri arkadaşı Pix, takip ettiği şampiyon bir rakibe saldırdığında hedefe takip eden büyü mermileri atar; bu mermiler başka birimlere takılabilir. Q, Lulu ve Pix'in her biri birer mermi atar; rakipleri yavaşlatır ama bir rakip yalnızca bir mermiden hasar alır. W müttefike kullanılırsa hareket ve saldırı hızı verir, rakibe kullanılırsa onu saldıramayan ve yetenek kullanamayan zararsız bir yaratığa dönüştürür (polimorf). E müttefike kullanılırsa kalkan verir ve Pix onunla gider; rakibe kullanılırsa hasar verir, Pix rakibi takip eder ve onu görünür kılar. R bir müttefiki büyütür: ek can verir ve çevresindeki rakipleri havaya kaldırır.",
+   "zorluk": "Orta",
+   "ogrenme": "E ile müttefikine kalkan verip W ile hızlandırmak, W polimorfunu tehlikeli rakiplere saklamak ve R'yi saldırı altındaki müttefiki kurtarmak için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Lulu E'yi bir minyona ya da rakibe atıp Q'yu Pix'in konumundan çok uzak bir menzile kadar atar, R ile E'yi birlikte kullanarak odaklanan müttefiki kurtarır, W polimorfunu dalış yapan suikastçılara karşı zamanlar ve saldırı hızı nişancılarını W ve E ile güçlendirir.",
+   "guclu": [
+    "Güçlü koruma (E kalkanı, R canı, W hızı)",
+    "W polimorfuyla tehlikeli rakipleri etkisiz bırakma",
+    "Q ve Pix ile dürtme",
+    "Saldırı hızı nişancılarıyla güçlü sinerji"
+   ],
+   "zayif": [
+    "Kırılgan",
+    "Kendi başına öldürme gücü sınırlı",
+    "Ağır dürtmeye karşı zorlanabilir",
+    "Yeteneklerini doğru hedefe saklamazsa etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ve Pix ile dürt."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile müttefiklerini kurtarma ve havaya kaldırma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Taşıyıcını güçlendir ve koru."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Hiper taşıyıcıları koruyarak takım savaşlarını kazan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ve saldırılarla rakibi dürt.",
+     "Rakip ileri gelirse E ile kalkan ver ya da W ile polimorf yap."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E'yi bir minyona atıp Q ile uzun menzilden dürt.",
+     "Kendine E kalkanını tehlike için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile saldırı altındaki müttefikini kurtar.",
+     "Suikastçılar için W polimorfunu sakla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Görüş sağla ve rakip görüşünü temizle.",
+   "Taşıyıcının yanında kal ve onu koru.",
+   "Pix'i minyona atarak uzun menzilli dürtme yap.",
+   "Takım savaşlarında arka hatta kal."
+  ],
+  "takas": [
+   {
+    "ad": "Pix konumu",
+    "aciklama": "Q, Pix'in bulunduğu yerden de atılır; E ile Pix'i bir müttefike ya da rakibe göndererek Q menzilini uzatabilirsin."
+   },
+   {
+    "ad": "W seçimi",
+    "aciklama": "W müttefike hız, rakibe polimorf verir; tehlikeli rakipleri etkisiz hale getirmek için sakla."
+   },
+   {
+    "ad": "E kullanımı",
+    "aciklama": "E'yi saldırı için harcamak, önemli bir koruma aracını kaybetmene neden olabilir."
+   },
+   {
+    "ad": "Pix mermileri",
+    "aciklama": "Pix'in mermileri başka birimlere takılabilir; minyonların arkasındaki rakiplere karşı dikkat et."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ve hemen rakibe E, saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Agresif takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Rakibe E ve hemen Q, saldırı, W ile polimorf ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Koruma",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Müttefiki kurtarmak için R ve E birlikte, rakiplere Q ve W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Giriş",
+    "tuslar": [
+     "W",
+     "F",
+     "R",
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Kendine W ile hızlan, Sıçra ile yakına gir ve hemen kendine R; saldırı, E ve Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzun dürtme",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E'yi menzilli bir minyona atıp Q ile uzun menzilden dürt.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q konumu",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q'nun açısı imlecin konumuna göre değişir; imleci Lulu ve Pix'e yakın tutmak etki alanını değiştirir.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q bir kez hasar",
+    "aciklama": "Q'nun iki mermisi aynı rakibe yalnızca bir kez hasar verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W hızı",
+    "aciklama": "W'nin yavaşlatma etkisi yavaşlatma direncinden etkilenmez.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R hedefi",
+    "aciklama": "R'yi tank ya da dövüşçülere girişi güçlendirmek için, E'yi ise menzilli saldırganlara Pix desteği için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Minyonların arkası",
+    "aciklama": "Rakip Lulu'ya karşı minyonların arkasında saklanarak Pix mermilerinden kaçabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ağır dürtme destekçileri",
+     "plan": "Dikkatli konumlan ve kalkanı koru."
+    },
+    {
+     "sampiyon": "Sert girişçiler",
+     "plan": "W ve R ile girişlerini boşa çıkar."
+    },
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "Q menzili sınırlı; Pix ile uzat."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "W polimorfu ve R ile girişlerini etkisiz hale getir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Taşıyıcının yanında kal ve onu koru.",
+   "Dalış yapan suikastçıya W polimorf.",
+   "R ile odaklanan müttefiki kurtar ve rakipleri havaya kaldır.",
+   "E ve W ile taşıyıcını güçlendir."
+  ],
+  "makro": [
+   "Taşıyıcının yanında kal.",
+   "Görüş kontrolü sağla.",
+   "Geç oyunda hiper taşıyıcıları koru."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E ile Pix'i gönderip Q ile uzun menzilden dürtmeyi alıştır."
+   },
+   {
+    "adim": "2. W polimorf",
+    "hedef": "W'yi doğru zamanda kullanmayı alıştır."
+   },
+   {
+    "adim": "3. R kurtarma",
+    "hedef": "R ve E'yi birlikte kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Giriş",
+    "hedef": "W - Sıçra - R kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yeteneklerini doğru hedefe saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi dürtme için harcayıp koruma yapamamak.",
+   "W polimorfunu yanlış hedefe kullanmak.",
+   "R'yi geç kullanmak.",
+   "Taşıyıcıdan uzak kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lulu Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lulu/Strategy"
+   },
+   {
+    "ad": "An In-Depth Support Guide to Mastering Lulu (Dignitas)",
+    "url": "https://dignitas.gg/articles/guide-to-mastering-lulu"
+   },
+   {
+    "ad": "Mobalytics: Lulu kombolar",
+    "url": "https://mobalytics.gg/lol/champions/lulu/combos"
+   },
+   {
+    "ad": "Dust em, Pix! In-Depth Lulu guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/577970"
+   },
+   {
+    "ad": "League of Legends Wiki: Lulu",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lulu"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
