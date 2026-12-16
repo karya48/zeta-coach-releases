@@ -69,5 +69,284 @@
   "Mana eşyalarıyla orta oyun gücü.",
   "Seviye 6: R ile harita oyunu.",
   "Geç oyun: sürekli hasar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ryze, yeteneklerini hızla zincirleyen ve geç oyunda çok güçlenen bir büyücüdür; orta ve üst koridorda oynanır. Pasifi Gizem Ustalığı: yeteneklerin ek manana bağlı ek hasar verir ve yetenek gücün maksimum manayı artırır. Q (Aşırı Yük) bir doğrultuya enerji fırlatır ve ilk vurduğu rakibe hasar verir. W ve E, Q'nun bekleme süresini sıfırlar ve bir rün yükler; 2 rün yüklüyken Q kullanırsan kısa bir hız patlaması kazanırsın. Hedef 'Akı' ile işaretliyse Q ek hasar verir ve çevredeki Akılı rakiplere seker. W (Rün Hapsi) hedefe hasar verir ve onu yavaşlatır; hedef Akılıysa köke alır. E (Büyü Akısı) bir rakibe hasar verip onu ve çevresini Akı ile işaretler; Akılı bir rakibe tekrar E atarsan ya da Akılı rakip senin yeteneğinle ölürse Akı çevreye yayılır. R (Diyar Bükümü) pasif olarak Akılı hedeflere Q hasarını artırır; aktif olarak bulunduğun yerde bir portal açar ve kısa süre sonra içindeki dostları hedef konuma ışınlar.",
+   "zorluk": "Orta",
+   "ogrenme": "E - Q temel kalıbını, sonra Q'yu her W ve E'den sonra yeniden kullanarak yetenek döngüsünü öğren. E'yi minyonlar arasında yayarak dalga temizlemeyi çalış.",
+   "tavan": "Usta bir Ryze Q'yu W ve E'nin kullanım süresi sırasında sıraya koyarak (buffer) döngüyü hızlandırır, Akıyı ölen minyonlarla yayıp dalgayı tek seferde temizler, R ile koridor dışı rotasyonlar ve beklenmedik dalışlar yapar ve yan koridorda baskıyla oyunu taşır.",
+   "guclu": [
+    "Geç oyunda yüksek sürekli hasar",
+    "Hızlı dalga temizliği",
+    "R ile harita rotasyonları ve takım ışınlama",
+    "Q sıfırlamalarıyla akıcı yetenek döngüsü"
+   ],
+   "zayif": [
+    "Kısa menzil, atılım yok",
+    "Erken oyunda zayıf ve mana bağımlı",
+    "Yetenek döngüsü pratik ister",
+    "Ağır kontrollü dalışlara karşı kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 2'de Q - E - Q ile iyi takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R daha çok rotasyon için."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Mana eşyalarıyla yan koridor baskısı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Sürekli hasar ve hızlı yetenek döngüsü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E ile başla; dalgayı itip mana yenileme rününü biriktir.",
+     "Seviye 2'de Q - E - Q ile takas yap."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - W - saldırı - Q ile köke alıp vur.",
+     "Mana yönetimine dikkat et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile güvenli eve dönüş ve rotasyon.",
+     "Dalgayı it ve yan koridora geç."
+    ]
+   }
+  ],
+  "dalga": [
+   "E'yi minyonlara at; Akılı minyon ölünce Akı çevreye yayılır, sonra Q ile hepsini vur.",
+   "Kule vuruşu alan büyücü minyonuna E at; ölünce Akı diğerlerine yayılır.",
+   "Yan koridorda baskı kur, R ile dönüş yap.",
+   "R ile donmuş dalgayı bozabilir ya da hızlı gezinti yapabilirsin."
+  ],
+  "takas": [
+   {
+    "ad": "Q sıfırlama",
+    "aciklama": "W ve E Q'yu sıfırlar; her yetenek arasında Q kullan."
+   },
+   {
+    "ad": "Akı + W",
+    "aciklama": "Akılı hedefe W köke alır; Akısız hedefi yalnızca yavaşlatır."
+   },
+   {
+    "ad": "Rün hızı",
+    "aciklama": "İki rün yüklüyken Q kullanınca hızlanırsın; kaçışta ve kovalamada kullan."
+   },
+   {
+    "ad": "Mana",
+    "aciklama": "Erken oyunda manayı dikkatli kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile işaretle, Q ile ek hasar ver.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Hızlı takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Q, hemen E ve tekrar Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Baskın",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E ve hemen W ile köke al, saldır ve Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tam döngü",
+    "tuslar": [
+     "Q",
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "Q",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q - E - Q - saldırı, sonra hızla W ve Q - E - Q - saldırı.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Dalga temizliği",
+    "tuslar": [
+     "E",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Bir minyona E, bekleme süresi bitince tekrar E ile Akıyı yay, sonra Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q tamponlama",
+    "tuslar": [
+     "E / W",
+     "Q"
+    ],
+    "aciklama": "Q'yu E ya da W'nin kullanım süresi sırasında basarak sıraya koyabilirsin; önceki yetenek biter bitmez Q çıkar.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ölüm yayılması",
+    "aciklama": "Akılı bir rakip senin yeteneğinle ölürse Akı yayılır; düşük canlı rakibe E atarak yay.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Uzun kombo",
+    "aciklama": "Q - E - Q - W - Q - E - Q en uzun döngüdür; tankları ve nesneleri hızla eritmek için kullan.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R kesilmesi",
+    "aciklama": "R sırasında yetenek kullanamaz ya da hareket edemez hâle gelirsen R iptal olur.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Işınlanma ve Ryze",
+    "aciklama": "Işınlanma dalgaları düzeltir, güvenli dönüş sağlar ve R ile birlikte hızlı gezinti açar.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücü büyücüler",
+     "plan": "Dalgayı it ve yan koridora geç."
+    },
+    {
+     "sampiyon": "Ağır kontrollü suikastçılar",
+     "plan": "W'yi savunma için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler (üst koridor)",
+     "plan": "Fatih rünü ve Tanrıça'nın Gözyaşı ile başla; Q - E - Q takaslarıyla kazan."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "W ile dalışçıyı köke al.",
+   "E ile Akıyı rakip takıma yayıp Q ile vur.",
+   "R ile takımını beklenmedik açıdan sok ya da kaçır.",
+   "Arkada kal; menzilin kısa."
+  ],
+  "makro": [
+   "Yan koridorda baskı kur.",
+   "R ile rotasyon ve nesne kontrolü yap.",
+   "Geç oyuna kadar güvenli oynayıp ölçeklen."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E - Q kalıbını alıştır."
+   },
+   {
+    "adim": "2. Döngü",
+    "hedef": "Q - E - Q - W - Q döngüsünü alıştır."
+   },
+   {
+    "adim": "3. Dalga",
+    "hedef": "Akıyı yayarak dalgayı tek seferde temizlemeyi alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "R ile rotasyon noktalarını öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta mana yönetimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Akısız hedefe W atıp kök beklemek.",
+   "Q'yu W ve E arasında kullanmamak.",
+   "Erken oyunda manayı tüketmek.",
+   "R'yi tehlikeli yerlere kanalize edip kesilmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ryze",
+    "url": "https://wiki.leagueoflegends.com/Ryze"
+   },
+   {
+    "ad": "League of Legends: Ryze (Nexus)",
+    "url": "https://nexus.leagueoflegends.com/en-us/champion/ryze"
+   },
+   {
+    "ad": "1v9: Ryze Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-ryze-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "Mobalytics: Ryze kombolar",
+    "url": "https://mobalytics.gg/lol/champions/ryze/combos"
+   },
+   {
+    "ad": "Dignitas: The Rune Mage Ryze Guide",
+    "url": "https://dignitas.gg/articles/the-rune-mage-a-ryze-guide-for-league-of-legends"
+   },
+   {
+    "ad": "MOBAfire: This Ends Badly Ryze Guide",
+    "url": "https://mobafire.com/league-of-legends/build/this-ends-badly-a-ryze-guide-551575"
+   },
+   {
+    "ad": "MOBAfire: Challenger Trisend3 Ryze Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-season-16-trisend3-ryze-guide-623399"
+   },
+   {
+    "ad": "OP.GG: Ryze",
+    "url": "https://www.op.gg/champions/ryze/build/adc?hl=en_US"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
