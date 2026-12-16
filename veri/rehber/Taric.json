@@ -68,5 +68,256 @@
   "Seviye 2-3: E ve saldırılarla takas.",
   "Seviye 6: R ile takım savaşı koruması.",
   "Dalış yapan müttefiklerle orta oyun."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Taric, dostlarını koruyan ve kısa süreli ölümsüzlük veren bir tank destektir. Pasifi Cesaret: her yetenek sonraki iki saldırını güçlendirir; bu saldırılar hızlı art arda vurur, ek büyü hasarı verir ve yeteneklerinin bekleme sürelerini kısaltır. Q (Yıldız Işığı Dokunuşu) biriktirdiğin yük kadar seni ve yakındaki dostları iyileştirir; Cesaret ile güçlenmiş saldırılar yük kazandırır. W (Kale) pasif olarak seni ve bağlı dostunu zırh verir; aktif olarak bir dosta kalkan verir ve onunla bağ kurarsın. Bağlı dost sana yakın kaldıkça Q, E ve R onun üzerinden de kullanılır. E (Göz Kamaştırma) kısa gecikmeden sonra bir çizgide hasar verip rakipleri sersemletir; gecikme sırasında hareket edebilirsin. R (Kozmik Işıma) kısa gecikmeden sonra seni ve yakındaki dostları birkaç saniye hasara karşı dokunulmaz yapar.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce yetenek - saldırı - saldırı döngüsünü (pasif) öğren; sonra W ile bağ kurduğun dostun üzerinden E sersemletmesini ve R'nin gecikmesini hesaba katarak erken kullanmayı çalış.",
+   "tavan": "Usta bir Taric W ile girişçi dostuna bağ kurup onun üzerinden ikinci bir E atar, W - R - E ile girip E gerçekleşmeden önce Sıçra ile açıyı değiştirir, R'yi gecikmesini düşünerek ani hasardan önce kullanır ve yetenekleri pasif ile sürekli döndürerek E'yi neredeyse her zaman hazır tutar.",
+   "guclu": [
+    "R ile takım çapında dokunulmazlık",
+    "W bağıyla çift E sersemletmesi",
+    "Pasif ile kısa bekleme süreleri",
+    "Dayanıklı ve iyileştirici"
+   ],
+   "zayif": [
+    "Hasarı düşük",
+    "E'nin gecikmesi kaçılabilir",
+    "R'nin gecikmesi geç kalınca işe yaramaz",
+    "Menzilli dürtmeye karşı mana sorunu"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "E - saldırı ile takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile dalışları ve tam saldırıları kazanma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında R ve çift E."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Yetenek hızıyla sürekli döngü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E - saldırı - saldırı, sonra W - saldırı - saldırı ile dürt.",
+     "Q yükleri için güçlenmiş saldırıları kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W'yi nişancına bağla; E onun üzerinden de çıkar.",
+     "Manayı dikkatli kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Kule dalışlarında R'yi önceden kullan.",
+     "W - R - E - Sıçra ile giriş."
+    ]
+   }
+  ],
+  "dalga": [
+   "W'yi taşıyıcına ya da girişçi dostuna bağla.",
+   "R'yi gecikmesini hesaba katarak erken kullan.",
+   "Baron ve diğer nesnelerde R ile güvenli savaş.",
+   "Yetenek hızı eşyalarıyla döngüyü hızlandır."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif döngüsü",
+    "aciklama": "Her yetenekten sonra iki saldırı yap; bekleme sürelerin kısalır."
+   },
+   {
+    "ad": "Çift E",
+    "aciklama": "W ile bağlı dostun yakınındaysa E onun üzerinden de çıkar."
+   },
+   {
+    "ad": "R gecikmesi",
+    "aciklama": "R birkaç saniye sonra etkinleşir; ani hasardan önce kullan."
+   },
+   {
+    "ad": "E'yi engelleyenler",
+    "aciklama": "Yasuo'nun Rüzgar Duvarı ve Braum'un kalkanı E'yi engellemez; büyü kalkanı engeller."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Pasif takas",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "W",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E, iki saldırı, Q, iki saldırı, W, iki saldırı ve Q; tekrarla.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Giriş",
+    "tuslar": [
+     "W",
+     "R",
+     "E",
+     "F",
+     "AA",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W, R ve E, E gerçekleşmeden Sıçra ile gir, saldırılar ve Q'lar.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kaçış",
+    "tuslar": [
+     "W",
+     "E",
+     "R"
+    ],
+    "aciklama": "Savunma için W, E ve R.",
+    "seviye": "temel",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "E sırasında hareket",
+    "aciklama": "E'nin gecikmesi sırasında hareket ederek yeteneğin yönünü ayarlayabilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Rüzgar Duvarı",
+    "aciklama": "Yasuo'nun Rüzgar Duvarı ve Braum'un kalkanı E'yi engellemez; büyü kalkanı engeller.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Girişçiye bağ",
+    "aciklama": "W'yi girişçi dostuna bağlarsan onun girişinden ikinci bir E sersemletmesi atarsın.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Yetenek hızı",
+    "aciklama": "Pasifin bekleme süresi azaltması nedeniyle yetenek hızı eşyaları Taric'te çok verimlidir.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Morgana",
+     "plan": "Büyü kalkanı E'yi engeller."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Q yükleriyle iyileş ve E ile gir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüş girişçileri",
+     "plan": "E ile sersemlet ve R ile tam saldırılarını boşa çıkar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi rakip ani hasarından önce kullan.",
+   "W bağıyla çift E sersemletmesi at.",
+   "Q ile takımını iyileştir.",
+   "Pasif ile yetenekleri sürekli döndür."
+  ],
+  "makro": [
+   "Girişçi ormancıyla gezinti yap.",
+   "Nesnelerde R ile güvenli savaş.",
+   "Taşıyıcını koru."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Pasif",
+    "hedef": "Antrenman Modu'nda yetenek - iki saldırı döngüsünü alıştır."
+   },
+   {
+    "adim": "2. Çift E",
+    "hedef": "W bağlı dostun üzerinden E atmayı alıştır."
+   },
+   {
+    "adim": "3. R zamanlaması",
+    "hedef": "R'yi gecikmesini hesaba katarak kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Giriş",
+    "hedef": "W - R - E - Sıçra girişini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi geç kullanmak.",
+   "Yetenekler arasında saldırmayı unutmak.",
+   "W'yi yanlış dosta bağlamak.",
+   "E'yi büyü kalkanına atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "PCGamesN: Taric Guide",
+    "url": "https://pcgamesn.com/taric-guide-league-of-legends"
+   },
+   {
+    "ad": "Mobalytics: Taric kombolar",
+    "url": "https://mobalytics.gg/lol/champions/taric/combos"
+   },
+   {
+    "ad": "Mobalytics: Taric kombolar (S tier)",
+    "url": "https://mobalytics.gg/lol/champions/taric/combos?tier=S"
+   },
+   {
+    "ad": "The Spike: Taric",
+    "url": "https://thespike.gg/league-of-legends/champions/taric"
+   },
+   {
+    "ad": "MOBAfire: 3 Taric Builds (Sandytrain)",
+    "url": "https://www.mobafire.com/league-of-legends/build/3-taric-builds-638357"
+   },
+   {
+    "ad": "Samurai Gamers: Taric",
+    "url": "https://samurai-gamers.com/?p=54411"
+   },
+   {
+    "ad": "OP.GG: Taric",
+    "url": "https://op.gg/lol/champions/Taric/build"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

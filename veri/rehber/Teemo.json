@@ -68,5 +68,233 @@
   "Erken oyun: Q ve zehirle koridor bıktırma.",
   "Seviye 6: mantarlarla harita kontrolü.",
   "Büyü gücü eşyalarıyla mantar hasarı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Teemo, menzilli saldırıları, kör eden okları ve görünmez mantar tuzaklarıyla rakiplerini rahatsız eden bir izci yordledir; çoğunlukla üst koridorda oynanır. Pasifi Gerilla Savaşı: bir süre hareketsiz ve eylemsiz durursan görünmez olursun; çalıdayken hareket ederken de görünmezliği koruyabilirsin. Görünmezlikten çıkınca kısa süre saldırı hızı kazanırsın. Q (Kör Edici Ok) hedefe hasar verir ve onu kör eder; kör rakibin temel saldırıları ıskalar. W (Hızlı Koşu) pasif olarak hasar almadığın sürece hız verir; aktif olarak kısa bir hız patlaması verir. E (Zehirli Atış) saldırılarına isabette ek hasar ve zamanla hasar veren zehir ekler. R (Zehirli Tuzak) görünmez bir mantar tuzağı kurar; üstüne basan rakipler zehirlenir ve yavaşlar.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce menzil avantajınla saldırıp zehirle dürtmeyi ve Q'yu saldırı bağımlı rakiplere zamanlamayı öğren. Sonra mantarları çalılara, orman girişlerine ve nesnelerin çevresine yerleştirmeyi çalış.",
+   "tavan": "Usta bir Teemo mantarları rakibin kaçış ve baskın yollarına yerleştirir, rakibi mantarlı bölgeye doğru yürümeye zorlayacak şekilde dürter, çalılarda görünmez bekleyip yalnız hedefleri yakalar ve Q'yu Jax, Yasuo ya da Master Yi gibi saldırı bağımlı şampiyonların tam saldırısına saklar.",
+   "guclu": [
+    "Yakın dövüşçülere karşı koridor baskısı",
+    "Q ile saldırı bağımlı rakipleri durdurma",
+    "Mantarlarla harita kontrolü",
+    "Hızlı ve kovalanması zor"
+   ],
+   "zayif": [
+    "Çok kırılgan",
+    "Büyücülere ve tanklara karşı zayıf",
+    "Kontrolü yok",
+    "Takım savaşında doğrudan etkisi sınırlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Yakın dövüşçülere karşı dürtme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Mantarlarla alan kontrolü."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yan koridor ve harita kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Mantar yerleşimiyle nesne kontrolü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Menzil avantajınla saldır ve zehirle dürt.",
+     "Q'yu rakibin tam saldırısına sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Saldırı - Q - W ile takas ve geri çekil.",
+     "Çalılarda görünmez bekleyip baskı kur."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Mantarları çalılara ve kaçış yollarına koy.",
+     "Rakibi mantarlı bölgeye itecek şekilde dürt."
+    ]
+   }
+  ],
+  "dalga": [
+   "Yan koridorda dalgayı it ve mantarlarla kendini koru.",
+   "Orman girişlerine ve nesnelerin çevresine mantar koy.",
+   "W ile baskınlardan kaç.",
+   "Mantar olmayan yerlerde varmış gibi davranarak rakibi yanılt."
+  ],
+  "takas": [
+   {
+    "ad": "Q kör etme",
+    "aciklama": "Saldırı bağımlı rakiplere (Jax, Yasuo, Master Yi) karşı tam saldırıyı durdurur."
+   },
+   {
+    "ad": "Yasuo'nun Q'su",
+    "aciklama": "Kör etmek Yasuo'nun Q'sunu engellemez."
+   },
+   {
+    "ad": "Zehir",
+    "aciklama": "Her saldırı zehir ekler; sürekli dürt."
+   },
+   {
+    "ad": "Görünmezlik",
+    "aciklama": "Çalıda hareket ederken bile görünmezliği koruyabilirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Saldır, Q ile kör et, tekrar saldır ve W ile uzaklaş.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Pusu",
+    "tuslar": [
+     "Görünmezlik",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Çalıda görünmez bekle, çıkınca saldırı hızıyla saldır, Q ve saldırmaya devam et.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Yalancı mantar",
+    "aciklama": "Mantarın olmayan yerlerde varmış gibi davranarak rakibi o bölgeden uzak tutabilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Mantarlı bölge",
+    "aciklama": "Rakibi üst çalılardan korkutarak mantarla dolu bölgeye doğru yürümeye zorla.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Q'yu sakla",
+    "aciklama": "Q'yu Jax, Yasuo ve Master Yi gibi saldırı bağımlı rakiplerin hasarını kesmek için sakla.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Uzun oyun",
+    "aciklama": "Teemo 40 dakikayı geçen oyunlarda daha yüksek kazanma oranına sahiptir; mantar kontrolüyle oyunu uzat.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ryze, Cassiopeia",
+     "plan": "Büyücüler Q'dan etkilenmez; mantarlarla bölge kontrolüne odaklan."
+    },
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Yan koridorda baskı kur."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Jax, Yasuo, Master Yi",
+     "plan": "Q ile saldırılarını boşa çıkar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Mantarları nesnelerin çevresine koy.",
+   "Q'yu rakip saldırı taşıyıcısına kullan.",
+   "Arkada kalıp zehirle dürt.",
+   "W ile kaç."
+  ],
+  "makro": [
+   "Mantarlarla harita kontrolü sağla.",
+   "Yan koridorda baskı kur.",
+   "Oyunu uzatıp mantar kontrolünü artır."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Takas",
+    "hedef": "Antrenman Modu'nda saldırı - Q - saldırı - W dizisini alıştır."
+   },
+   {
+    "adim": "2. Mantar yerleri",
+    "hedef": "Çalı, orman girişi ve nesne çevresine mantar yerleşimini öğren."
+   },
+   {
+    "adim": "3. Görünmezlik",
+    "hedef": "Çalıda görünmez bekleyip pusu kurmayı alıştır."
+   },
+   {
+    "adim": "4. Q zamanlaması",
+    "hedef": "Q'yu rakibin tam saldırısına zamanlamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta mantar yerleşimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Mantarları açık alanlara koymak.",
+   "Q'yu gereksiz harcamak.",
+   "Büyücülere karşı agresif oynamak.",
+   "Takım savaşının önünde durmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "OP.GG: Teemo",
+    "url": "https://www.op.gg/lol/champions/teemo/build"
+   },
+   {
+    "ad": "OP.GG: Teemo ipuçları",
+    "url": "https://op.gg/da/lol/champions/teemo/tips/support?tier=all"
+   },
+   {
+    "ad": "MOBAfire: Psycho Teemo (Teemo OTP)",
+    "url": "https://www.mobafire.com/league-of-legends/build/psycho-teemo-648917"
+   },
+   {
+    "ad": "MetaBot: Teemo Guide",
+    "url": "https://metabot.gg/en/league/champion/Teemo/guide?role=TOP"
+   },
+   {
+    "ad": "MOBAfire: Dasticks High Elo AP Teemo",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-5-dasticks-high-elo-ap-teemo-guide-523133/discussion"
+   },
+   {
+    "ad": "OP.GG: Teemo üst koridor",
+    "url": "https://www.op.gg/lol/champions/teemo/tips/top?tier=all"
+   },
+   {
+    "ad": "MOBAfire: The Detailed Teemo Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/9-23-the-guide-to-teemo-e-will-soon-be-fixed-456667"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
