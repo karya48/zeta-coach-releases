@@ -68,5 +68,268 @@
   "Seviye 3: W-Q-E kombosu.",
   "Seviye 6: R ile duvar sersemletmesi.",
   "İlk ölümcül eşya sonrası yakalamalar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Qiyana, haritadaki üç elementi (nehir, duvar ve çalı) kullanan yüksek zorluklu bir suikastçıdır; orta koridor ve ormanda oynanır. Pasifi Kraliyet Ayrıcalığı: her rakibe karşı ilk saldırın ya da yeteneğin ek hasar verir; yeni bir element aldığında bu etki tüm hedefler için sıfırlanır. Q öndeki alanı keser; silahın bir elementle büyülüyse Q mermi olarak ileri fırlar ve elemente göre ek etki uygular: nehir köküne alır ve ardından yavaşlatır, duvar canı yarının altındaki rakiplere ek hasar verir, çalı arkanda seni görünmez yapan ve hız kazandıran bir çimen izi bırakır. W bir elemente doğru atılmanı ve silahını o elementle büyülemeni sağlar; element aldığında Q'nun bekleme süresi sıfırlanır. E bir rakibe atılıp hasar verir. R ileri bir şok dalgası gönderir, rakipleri geri iter ve dalganın değdiği nehir, çalı ya da duvarları patlatarak çevredeki rakipleri sersemletir.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce E - Q (çalı) - saldırı - W - Q (duvar) takas kombosunu ve hangi elementin hangi durumda işe yaradığını öğren; R'yi rakip duvar yakınındayken kullanmayı sonra çalış.",
+   "tavan": "Usta bir Qiyana R'yi kullanıp animasyon sırasında Sıçra ile açıyı değiştirerek rakipleri duvara gönderir, takım savaşlarında R ile birden fazla rakibi duvara ya da nehre itip sersemletir, nehir elementinin kökünü yakalama için, çalı elementinin görünmezliğini kaçış ve gezinti için kullanır.",
+   "guclu": [
+    "Çok yüksek ani hasar",
+    "R ile çoklu sersemletme potansiyeli",
+    "Elementlerle çok yönlü kit",
+    "Güçlü kaçış (çalı + duvar üstü W)"
+   ],
+   "zayif": [
+    "Öğrenmesi zor",
+    "Açık alanda R'nin değeri düşer",
+    "Geride kaldığında etkisi azalır",
+    "Kontrol üzerine geldiğinde çabuk ölür"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 3'te Q, W, E ile güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile duvar sersemletmesi ve öldürme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Gezintiler ve yalnız hedefleri yok etme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler dayanıklılaşınca hasarın azalır; R takım savaşını yine değiştirebilir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Elementli Q ile dürt (nehir ya da çalı).",
+     "Dalgayı kulene yakın tutup seviye 3'te tam saldırı ara."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q (çalı) - saldırı - W - Q (duvar) ile takas yap.",
+     "Nehir elementinin köküyle rakibi yakalayıp duvar elementiyle bitir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile konumlan, R ile rakibi duvara gönder, hemen Q - W - Q ve saldırı.",
+     "Dalgayı itip gezintiye çık."
+    ]
+   }
+  ],
+  "dalga": [
+   "Takas ve yakalama için nehir ya da çalı elementiyle başla, bitirmek için duvar elementine geç.",
+   "Dalgayı itip orta oyunda gezintilere çık.",
+   "Takım savaşlarını nehirde ya da ormanda (duvarlar yakınında) ara.",
+   "Kaçarken çalı elementini al ya da W ile duvar üstünden kaç."
+  ],
+  "takas": [
+   {
+    "ad": "Element seçimi",
+    "aciklama": "Nehir köke alır, çalı görünmezlik ve hız verir, duvar canı yarının altındakilere ek hasar verir."
+   },
+   {
+    "ad": "W sıfırlaması",
+    "aciklama": "W ile yeni element aldığında Q'nun bekleme süresi ve pasif sıfırlanır; bu yüzden Q - W - Q temel dizidir."
+   },
+   {
+    "ad": "R ve duvar",
+    "aciklama": "R'yi rakip duvar, nehir ya da çalı yakınındayken kullan; açık alanda yalnızca geri iter."
+   },
+   {
+    "ad": "Yasuo'nun Rüzgar Duvarı",
+    "aciklama": "Rüzgar Duvarı Q ve R'yi engelleyebilir; önce onu harcat."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E ile atıl, çalı elementli Q, saldırı, W ile duvar elementi al ve Q ile bitir.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Q, W ile element al, E ile atıl ve Q; ezbere bilmen gereken hızlı patlama dizisi.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Duvara R",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile konumlan, R ile rakibi duvara gönder, hemen Q - W - Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R'yi kullan ve animasyon sırasında Sıçra ile açıyı değiştirerek hedefi duvara gönder; sonra Q, W, E, Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R - Sıçra animasyon iptali",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R'den hemen sonra Sıçra kullanmak animasyonu iptal eder ve komboyu hızlandırır; yeteneği önce kullan, ama yetenek rakibe ulaşacak kadar hızlı Sıçra.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E'ye Q nişanı",
+    "aciklama": "E sırasında kullandığın Q otomatik olarak seçili hedefe nişan alır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Çalı izi",
+    "aciklama": "Çalı elementli Q'nun bıraktığı iz seni saldırana ya da izden çıkana kadar görünmez yapar ve hızlandırır; kaçış ve takas için kullan.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R'ye R ile karşılık",
+    "aciklama": "Bazı eşleşmelerde rakibin R'sini bekleyip kendi R'nle karşılık vermek, onun komboyu bozabilir.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Pasif sıfırlaması",
+    "aciklama": "Yeni element aldığında pasifin tüm hedefler için sıfırlanır; uzun savaşta W'yi bu yüzden de kullan.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Rüzgar Duvarı Q ve R'yi engeller; önce harcat."
+    },
+    {
+     "sampiyon": "Dayanıklı orta koridorcular",
+     "plan": "Gezintilere odaklan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "E ile atılıp tam kombo uygula."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile birden fazla rakibi duvara gönder.",
+   "Nehir ya da orman duvarları yakınında savaş.",
+   "Kilit hedefe E - R - Q - W - Q ile odaklan.",
+   "Çalı elementiyle kaç ya da yeniden gir."
+  ],
+  "makro": [
+   "Orta oyunda gezintilerle avantajını büyüt.",
+   "Savaşları duvarlar yakınında ara.",
+   "Geride kalırsan takım arkadaşlarınla dolaş."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Elementler",
+    "hedef": "Antrenman Modu'nda üç elementin Q etkisini dene."
+   },
+   {
+    "adim": "2. Takas",
+    "hedef": "E - Q - saldırı - W - Q dizisini alıştır."
+   },
+   {
+    "adim": "3. R ve duvar",
+    "hedef": "R ile duvara itmeyi alıştır."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R'den hemen sonra Sıçra ile açı değiştirmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta element seçimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Seviye 1'den sonra elementsiz Q kullanmak.",
+   "R'yi açık alanda kullanmak.",
+   "Rüzgar Duvarı gibi engellere Q ve R atmak.",
+   "Kaçış elementini saklamadan tam saldırıya girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Qiyana",
+    "url": "https://wiki.leagueoflegends.com/en-us/Qiyana"
+   },
+   {
+    "ad": "Red Bull: Qiyana Guide",
+    "url": "https://www.redbull.com/pk-en/league-of-legends-qiyana-guide"
+   },
+   {
+    "ad": "Mobalytics: Qiyana kombolar",
+    "url": "https://mobalytics.gg/lol/champions/qiyana/combos"
+   },
+   {
+    "ad": "MOBAfire: S13 Qiyana Handbook",
+    "url": "https://www.mobafire.com/league-of-legends/build/s13-qiyana-handbook-mid-jgl-top-in-depth-all-matchups-guide-621745"
+   },
+   {
+    "ad": "MOBAfire: Qiyana rehberleri (Exah, Qiyana Bible)",
+    "url": "https://www.mobafire.com/league-of-legends/build/exah-season-13-guide-to-qiyana-617810"
+   },
+   {
+    "ad": "Dignitas: Qiyana Guide",
+    "url": "https://dignitas.gg/articles/the-empress-of-the-elements-a-qiyana-guide-for-league-of-legends"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

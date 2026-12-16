@@ -68,5 +68,283 @@
   "Seviye 2: Q-E ile ilk giriş.",
   "Seviye 6: R ile infaz ve altın paylaşımı.",
   "Orta oyun: dolaşma ve yakalama."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Pyke, destek rolünde oynanan bir suikastçıdır. Pasifi Boğulanların Armağanı: rakipler seni görmediğinde, yakın zamanda şampiyonlardan aldığın hasarın bir kısmını hızla geri kazanırsın; ayrıca ek maksimum can kazanamazsın, bunun yerine ek saldırı gücü alırsın. Q'ya kısa basarsan (tap) önündeki rakibe saplayıp onu ciddi biçimde yavaşlatırsın; basılı tutarsan zıpkını fırlatıp ilk vurduğun rakibi kendine çekersin. W kamuflaja girer ve azalan bir hız kazandırır; saldırmak ya da yetenek kullanmak kamuflajı hemen bitirir. E ile atılıp arkanda bir hayalet bırakırsın; hayalet kısa süre sonra sana geri döner ve geçtiği yoldaki rakip şampiyonları sersemletir. R bir alanı X ile işaretler; kısa bir gecikmenin ardından eşiğin altındaki rakipleri infaz eder, diğerlerine hasar verir. Bir şampiyonu infaz edersen R yeniden kullanılabilir olur ve bir takım arkadaşın da ek altın alır.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce Q + E kombosu ile sersemletmeyi garantilemek, sonra R'yi yalnızca infaz eşiğinde kullanmak ve W ile güvenli bölgeye kaçıp pasifle can toplamak ilk adımlardır.",
+   "tavan": "Usta bir Pyke E'yi rakibin arkasına atar ya da hayalet dönerken Sıçra ile rakibin arkasına geçerek sersemletmeyi garantiler, dolu Q sırasında Sıçra kullanıp beklenmedik çekişler yapar, R'yi infaz zinciri için art arda kullanır ve takım arkadaşının öldürmesini R ile çalarak ikinize de altın kazandırır.",
+   "guclu": [
+    "Takım savaşlarında R ile art arda infaz",
+    "Güçlü erken oyun ve yakalama potansiyeli",
+    "W ile görünmez rotasyon ve vizyon yönetimi",
+    "Pasifle koridorda iyileşme"
+   ],
+   "zayif": [
+    "Ek can kazanamaz; kontrol altında çabuk ölür",
+    "Geride kalırsa etkisi hızla düşer",
+    "Q kaçırınca savunmasız",
+    "Yüksek risk"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q + E ile güçlü yakalama."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile infaz ve gezinti tehdidi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Gezintiler ve vizyon kesme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler dayanıklılaştıkça infaz zorlaşır; yine de seçici yakalamalar mümkün."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Çalılarda bekleyip Q ile yakala.",
+     "Kısa Q - saldırı - E ile kısa takaslar yap."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q + E ile sersemletmeyi garantile.",
+     "Takastan sonra W ile görüş dışına çık ve pasifle can topla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q > E > saldırı > R.",
+     "Orta koridora ve ormana gezinti yap."
+    ]
+   }
+  ],
+  "dalga": [
+   "Takastan sonra rakip görüşünden çıkarak pasifle can topla.",
+   "W ile vizyon yerleştir ve rakip vizyonunu temizle.",
+   "Orman ve orta koridorla eşzamanlı gezinti yap.",
+   "Geride kalırsan zırh ya da büyü direnci al; ek can kazanamazsın."
+  ],
+  "takas": [
+   {
+    "ad": "Kısa Q",
+    "aciklama": "Kısa Q, minyonların arasından geçer ve yavaşlatır; kanca riskliyse kullan."
+   },
+   {
+    "ad": "Q + E",
+    "aciklama": "Hareket yeteneği ya da Sıçra'sı olmayan hedeflere karşı sersemletmeyi garantiler."
+   },
+   {
+    "ad": "Pasif döngüsü",
+    "aciklama": "Hasar aldıktan sonra çalıya ya da W ile görüş dışına çık."
+   },
+   {
+    "ad": "R altın paylaşımı",
+    "aciklama": "R ile infaz ettiğinde bir takım arkadaşın da ek altın alır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Kanca atamıyorsan kısa Q ile yavaşlat, hemen saldır, E ve saldırmaya devam et.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q + E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q (kısa ya da dolu) ve hemen E ile rakibin üzerine atıl; hareket yeteneği olmayanlara garantili sersemletme.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "İnfaz",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q ile çek, E ile sersemlet, saldır ve rakip eşiğin altına inince R.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E ile hedefe atıl, hayalet sana ulaşmadan hemen önce Sıçra ile hedefin arkasına geç; sonra kısa Q ve infaz eşiğinde R.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Dolu Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "E"
+    ],
+    "aciklama": "Q'yu doldururken Sıçra ile beklenmedik bir açıdan uzun mesafeli çekiş yap, sonra E.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Kısa Q saldırı iptali",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Kısa Q, saldırılarının animasyonunu iptal etmek için kullanılabilir.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - E iptali",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "OTP oyuncuların en az bilinen mekaniklerinden biri olarak andığı Q - E iptali: Q'dan hemen sonra E basarak sersemletmeyi hızla kurarsın.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Dolu Q'da sihirdarlar",
+    "aciklama": "Q'yu doldururken Sıçra ve Tutuştur gibi sihirdar büyülerini kullanabilirsin, ama diğer yeteneklerini kullanamazsın.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R ışınlanması",
+    "aciklama": "R ile vurduğun rakibe X'in merkezinden ışınlanırsın; bu, E'yi uzatmak için de kullanılabilir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Ek can yok",
+    "aciklama": "Pasif nedeniyle ek can kazanamazsın; can yerine doğrudan saldırı gücü daha verimlidir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Köpekbalığı yüzgeçleri",
+    "aciklama": "W içindeyken rakibe yaklaştığında rakip etrafında köpekbalığı yüzgeçleri görür; tamamen gizli değilsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q duvar üstünden",
+    "aciklama": "Kanca, kötü konumlanmış rakipleri cezalandırır; rakibi duvarın üzerinden bile kendine çekebilirsin.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Dayanıklı tank destekler",
+     "plan": "İnfaz eşiğine indirmek zordur; ADC'ye odaklan."
+    },
+    {
+     "sampiyon": "Ağır kontrollü destekler",
+     "plan": "Ek can olmadan kontrolde çabuk ölürsün; mesafe koru."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz ADC'ler",
+     "plan": "Q + E ile sersemletmeyi garantile."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Yalnız kalan hedefleri seç.",
+   "R ile art arda infaz zinciri kur.",
+   "W ile görünmeden yan taraftan gir.",
+   "Kontrol üzerine geldiğinde geri çekil."
+  ],
+  "makro": [
+   "Gezintilerde orta koridor ve ormanla senkronize ol.",
+   "W ile rakip vizyonunu temizle.",
+   "Takım arkadaşlarının öldürmelerini R ile çalarak altın paylaşımı yap."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kısa / dolu Q",
+    "hedef": "Antrenman Modu'nda kısa ve dolu Q'yu alıştır."
+   },
+   {
+    "adim": "2. Q + E",
+    "hedef": "Q - E iptalini alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra",
+    "hedef": "Hayalet dönerken Sıçra ile hedefin arkasına geçmeyi alıştır."
+   },
+   {
+    "adim": "4. R eşiği",
+    "hedef": "R'yi yalnızca infaz eşiğinde kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta pasif döngüsüne odaklan."
+   }
+  ],
+  "hatalar": [
+   "Can eşyası almak.",
+   "R'yi eşiğin üzerindeki rakibe kullanmak.",
+   "Dolu Q'yu kalabalık minyon dalgasının arkasına atmak.",
+   "Takastan sonra görüşte kalıp pasif iyileşmesini kaçırmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Pyke",
+    "url": "https://wiki.leagueoflegends.com/Pyke"
+   },
+   {
+    "ad": "MOBAfire: Quick And Dirty Pyke Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/quick-and-dirty-pyke-support-guide-610386"
+   },
+   {
+    "ad": "MOBAfire: Matchups Pyke Support to High Elo (Pyke OTP)",
+    "url": "https://mobafire.com/league-of-legends/build/matchups-pyke-support-to-high-elo-599688"
+   },
+   {
+    "ad": "Mobalytics: Pyke kombolar",
+    "url": "https://mobalytics.gg/lol/champions/pyke/combos"
+   },
+   {
+    "ad": "MOBAfire: Beginner Pyke Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/beginner-pyke-support-guide-616155"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
