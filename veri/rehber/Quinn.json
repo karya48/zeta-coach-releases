@@ -82,5 +82,254 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Vault"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Quinn, kartalı Valor ile birlikte savaşan menzilli bir nişancı / suikastçıdır; çoğunlukla üst koridorda yakın dövüşçülere karşı seçilir. Pasifi Avcı Kuş: Valor belirli aralıklarla yakındaki bir rakibi 'Savunmasız' olarak işaretler; Quinn'in işaretli hedefe ilk saldırısı ek fiziksel hasar verir. Q'nun ana hedefi, E ve R'nin bitiriş vuruşu da işaret koyar. Q ile Valor ileri uçar, ilk vurduğu rakibe ve çevresine hasar verir; şampiyonların görüşünü kısar, şampiyon olmayan hedefleri silahsızlandırır. W pasif olarak Savunmasız hedefe saldırdığında saldırı ve hareket hızı verir; aktif olarak Valor geniş bir alanı görünür kılar. E ile rakibe atılır, hasar verir, işaretler ve ondan geri sıçrarsın; rakip hafifçe itilir ve yavaşlar. R'yi 2 saniye kanalize ettikten sonra Valor ile birlikte çok hızlı uçarsın; yeniden basınca ya da saldırınca Gökten Vuruş ile çevreye hasar verip rakipleri işaretlersin.",
+   "zorluk": "Orta",
+   "ogrenme": "İşaretleri hızla tüketmek (işaret tükenince pasif daha çabuk yenilenir), E - saldırı - Q - saldırı takasını ve R ile harita dolaşımını öğrenmek ilk adımlardır.",
+   "tavan": "Usta bir Quinn yakın dövüşçülerin atılımlarını E ile keser, E'nin geri itmesi bağlandığı anda Sıçra ile hedefin üzerinde kalarak animasyonu iptal eder, R ile koridorlar arası gezintilerle erken avantaj kurar ve W aktifiyle orman ve çalıları kontrol eder.",
+   "guclu": [
+    "Yakın dövüşçülere karşı erken baskı",
+    "R ile çok hızlı harita dolaşımı",
+    "E ile atılım kesme",
+    "Güçlü birebir ve küçük çatışmalar"
+   ],
+   "zayif": [
+    "Kırılgan",
+    "Geç oyun takım savaşlarında etkisi azalır",
+    "Bekleme sürelerine bağımlı ani hasar",
+    "R gerçek bir savaş yeteneği değil"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Menzil avantajıyla yakın dövüşçüleri ezer."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile gezintiler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yan koridor ve gezinti baskısı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Takım savaşlarında kırılgan; yalnız hedefleri avla."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Pasif işaretleriyle rakibi dürt; işaretleri hemen tüket.",
+     "Rakip yaklaşırsa E ile geri sıçra."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - saldırı - saldırı - Q ile takas yap.",
+     "Rakibin atılımlarını E ile kes."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Dalgayı itip R ile orta koridora ya da ormana git.",
+     "Yaralı rakipleri R ile kovala."
+    ]
+   }
+  ],
+  "dalga": [
+   "İşaretleri hızla tüket; pasif daha çabuk yenilenir.",
+   "R'yi gezintiler ve kovalamalar için kullan.",
+   "W aktifiyle çalıları ve ormanı kontrol et.",
+   "R sırasında hasar alırsan ek hızını kaybedersin; sert kontrol ise R'yi iptal eder."
+  ],
+  "takas": [
+   {
+    "ad": "İşaret yönetimi",
+    "aciklama": "Q ve E de işaret koyar; işaretli hedefe saldırarak ek hasarı al."
+   },
+   {
+    "ad": "E kesmesi",
+    "aciklama": "E rakip atılımlarını kesebilir; Akali'nin ikinci E'si bile iptal edilebilir."
+   },
+   {
+    "ad": "E menzili",
+    "aciklama": "E sonrası rakipten belli bir mesafeye inersin; Aatrox'un Q'su gibi menzilli yeteneklerin animasyonu sırasında E kullanma."
+   },
+   {
+    "ad": "Q görüş kısma",
+    "aciklama": "Q şampiyonların görüşünü kısar; kaçışta ve takaslarda kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E ile gir, hemen saldırarak işareti tüket, bir saldırı daha ve Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "F",
+     "AA"
+    ],
+    "aciklama": "R ile uç, saldırı, Q, saldırı, E; E'nin geri itmesi bağlandığı anda Sıçra ile hedefin üzerine geç ve saldırmaya devam et.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kaçış",
+    "tuslar": [
+     "F",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Sıçra ile hedefin arkasına geç ve hemen E ile senin istediğin yöne sıçra; inerken saldır ve kaçarken Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Sıçra iptali",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E'nin geri itmesi bağlandığı anda Sıçra kullanmak geri sıçrama animasyonunu iptal eder ve hedefin yakınında kalmanı sağlar.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Akali E iptali",
+    "aciklama": "Akali'nin ikinci E'si Quinn'in E'siyle iptal edilebilir; bu yüzden E'yi agresif kullanmak yerine onun atılımına sakla.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R hızı",
+    "aciklama": "R sırasında şampiyonlardan ya da kulelerden hasar alırsan ek hızını kısa süre kaybedersin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R'de pasif kapalı",
+    "aciklama": "R etkinken pasif devre dışıdır ve tüm işaretler kalkar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Gizlenmişken",
+    "aciklama": "Quinn görünmüyorsa Valor minyonları işaretlemez ama şampiyonları işaretler.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Akali",
+     "plan": "W'si (sis) aktifken savaşma; W bekleme süresindeyken takas yap."
+    },
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Menzil avantajın ortadan kalkar."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Aatrox",
+     "plan": "E - Q kombosunu kaçırırsa hemen tam takasa gir; Q animasyonu sırasında E kullanma."
+    },
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Menzil ve E ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "En yakındaki rakibe odaklanarak hayatta kal.",
+   "Dar alanlarda Q ile birden fazla rakibi etkile.",
+   "Yalnız hedefleri avla.",
+   "E ile kendini koru."
+  ],
+  "makro": [
+   "R ile gezintilerle avantajını diğer koridorlara yay.",
+   "Yan koridorda baskı kur.",
+   "W ile vizyon kontrolü sağla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. İşaretler",
+    "hedef": "Antrenman Modu'nda işaretleri hızla tüketmeyi alıştır."
+   },
+   {
+    "adim": "2. E - saldırı - Q",
+    "hedef": "Temel takası alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra",
+    "hedef": "Geri itme bağlanınca Sıçra iptalini alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "R ile gezinti rotalarını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi rakip atılımlarına saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi saldırı için harcayıp kaçış yeteneği bırakmamak.",
+   "Takım savaşının ortasına dalmak.",
+   "R'yi kule ya da şampiyon menzilinde kullanıp hızını kaybetmek.",
+   "Koridorda gezintiyi ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Quinn",
+    "url": "https://wiki.leagueoflegends.com/en-us/Quinn"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Quinn",
+    "url": "https://leagueoflegends.fandom.com/wiki/Quinn/LoL"
+   },
+   {
+    "ad": "Mobalytics: Quinn kombolar",
+    "url": "https://mobalytics.gg/lol/champions/quinn/combos"
+   },
+   {
+    "ad": "Strafe: Quinn Deep Dive",
+    "url": "https://www.strafe.com/news/read/unlocking-the-full-potential-of-quinn-a-deep-dive-into-her-abilities-and-playstyle/"
+   },
+   {
+    "ad": "Quinn eşleşme tablosu (Google Sheets)",
+    "url": "https://docs.google.com/spreadsheets/d/16toE_aWFB3Mk_lOBQ3xTSrr87VUb8OlgABGmOSjlC3E/edit"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
