@@ -79,5 +79,287 @@
   "Seviye 2-3: erken oyunun en güçlü gank'çilerinden.",
   "Seviye 6: tekme ile oyun değiştirme.",
   "Erken-orta oyun penceresi en güçlü dönemidir."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lee Sin, erken oyunda baskın yapan ve R'si (tekme) ile rakip taşıyıcıyı kendi takımına yollayabilen mekanik olarak zor bir orman oyuncusudur. Enerji kullanır. Pasifi Kasırga: bir yetenek kullandıktan sonraki iki saldırın saldırı hızı kazanır ve enerji geri verir; yetenekler arasında iki saldırı vurmak hem hasarı hem enerjiyi artırır. Q bir ses dalgası atar; isabet ederse yeniden basıp hedefe atılır ve eksik cana göre hasar verirsin. W bir müttefike (minyon, totem veya şampiyon) atılıp kalkan verir, ardından ikinci kullanımı can çalma sağlar. E yere vurup hasar verir ve görünürlük sağlar, ikinci kullanımı yavaşlatır. R hedefi geriye fırlatır; fırlatılan hedef çarptığı diğer rakiplere hasar verir ve onları havaya kaldırır.",
+   "zorluk": "Çok zor",
+   "ogrenme": "Yetenekler arasında iki saldırı vurmak, totem atıp W ile atlamak (totem zıplaması) ve Q - Q ile baskına girmek ilk adımlardır.",
+   "tavan": "Usta bir Lee Sin Q ile işaretleyip ikinci Q ile atılır, totem zıplamasıyla rakibin arkasına geçip R ile onu takımına yollar (Insec), R sırasında Sıçra ile konum değiştirerek tekmenin yönünü çevirir (tekme-Sıçra) ve enerjiyi kritik anlar için saklar.",
+   "guclu": [
+    "Erken oyunda çok güçlü baskınlar",
+    "Totem zıplamasıyla çok yüksek hareketlilik",
+    "R ile oyunu değiştiren tekme",
+    "Enerji ile sürekli yetenek kullanımı"
+   ],
+   "zayif": [
+    "Geç oyunda hasarı düşer",
+    "Çok yüksek mekanik zorluk",
+    "Enerji sınırlı; hızlı kullanım seni bitirir",
+    "Geride kalınca etkisi büyük ölçüde azalır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Erken baskınlar ve istilalar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tekme ve Insec oyunları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Nesneleri ve tempoyu kontrol et."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Tekme oyunlarına odaklan; hasarın düşer."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Pasifini kullanarak yetenekler arasında iki saldırı vur; enerjin geri gelir.",
+     "Erken baskın ve istila fırsatlarını ara."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Q'yu çok erken kullanma; koridorcu ileride ise yürüyerek ya da totem zıplamasıyla gir.",
+     "Q - Q, saldırılar ve E ile yavaşlat."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile rakibi takımına ya da kuleye doğru tekmele.",
+     "Tekme-Sıçra ile tekmenin yönünü değiştir."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken oyunda tempoyu kontrol et.",
+   "Baskın ve istilalara öncelik ver.",
+   "Nesneleri güvenceye al.",
+   "Geç oyunda tekme oyunlarına odaklan."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif",
+    "aciklama": "Her yetenekten sonra iki saldırı vur; saldırı hızı ve enerji kazanırsın. E'nin ikinci kullanımını pasif bitene kadar sakla."
+   },
+   {
+    "ad": "Totem zıplaması",
+    "aciklama": "Bir totem yerleştirip W ile ona atla; temel giriş ve kaçış aracın."
+   },
+   {
+    "ad": "Q zamanlaması",
+    "aciklama": "İlk Q isabet ederse ikinci Q ile hedefe atılırsın; Q'yu çok erken kullanmak en büyük hatadır."
+   },
+   {
+    "ad": "Enerji",
+    "aciklama": "Enerji hızlı dolar ama yetenekleri hızla kullanmak kritik anda seni enerjisiz bırakabilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Totem zıplaması",
+    "tuslar": [
+     "Totem",
+     "W"
+    ],
+    "aciklama": "Bir totem yerleştir ve W ile ona atla.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Baskın",
+    "tuslar": [
+     "Q",
+     "Q",
+     "AA",
+     "AA",
+     "E",
+     "E"
+    ],
+    "aciklama": "Q - Q ile gir, iki saldırı, E ile vur ve ikinci E ile yavaşlat.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tekme-Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R ile tekmele ve animasyon sürerken Sıçra ile yer değiştirerek yönü çevir.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Totem Insec",
+    "tuslar": [
+     "Q",
+     "Q",
+     "Totem",
+     "W",
+     "R"
+    ],
+    "aciklama": "Q - Q ile hedefe atıl, totem zıplamasıyla arkasına geç ve R ile takımına tekmele.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Special K",
+    "tuslar": [
+     "Q",
+     "Totem",
+     "W",
+     "R",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Q ile işaretle, totem zıplamasıyla yaklaş, tekme-Sıçra ve ikinci Q ile takip et.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "İkinci Q sırasında totem",
+    "tuslar": [
+     "Q",
+     "Totem",
+     "W"
+    ],
+    "aciklama": "İkinci Q sırasında totem zıplaması yapabilirsin ama Q hasarını kaybedersin.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Atılım sırasında",
+    "tuslar": [
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "İkinci Q atılımı sırasında W'nin ikinci kullanımını ve E'nin ikinci kullanımını yapabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q takibi",
+    "aciklama": "İkinci Q, hedef yer değiştirse de onu takip eder; ama hedef ışınlanırsa hasar boşa gidebilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W ile kalkan",
+    "aciklama": "W'yi minyona ya da totemine kullanınca yalnız kendine kalkan verirsin; kendine de kullanabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E görüşü",
+    "aciklama": "E'nin görüşü, ikinci E kullanılınca kalkmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Pratik",
+    "aciklama": "Totem zıplaması ve Insec'i Antrenman Modu'nda alıştırmak çok önemlidir.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Geç oyun ölçekleyicileri",
+     "plan": "Erken oyunda baskı yap ve oyunu hızlı bitirmeye çalış."
+    },
+    {
+     "sampiyon": "Erken oyunda güçlü ormancılar",
+     "plan": "Erken çatışmalarda dikkatli ol."
+    },
+    {
+     "sampiyon": "Kontrolü olmayan koridorcular",
+     "plan": "Bu tür koridorculara baskın yapmak en fazla Sıçra harcatır."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Erken oyunda zayıf ormancılar",
+     "plan": "İstila et ve tempoyu kontrol et."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip taşıyıcıyı takımına tekmele.",
+   "W ile müttefiklerini koru.",
+   "E ile yavaşlat ve görünürlük sağla.",
+   "Totem zıplamasıyla konum değiştir."
+  ],
+  "makro": [
+   "Erken oyunda tempoyu kontrol et ve baskın yap.",
+   "Nesneleri güvenceye al.",
+   "Geç oyunda tekme oyunlarına odaklan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Pasif",
+    "hedef": "Antrenman Modu'nda yetenekler arasında iki saldırı vurmayı alıştır."
+   },
+   {
+    "adim": "2. Totem zıplaması",
+    "hedef": "Totem - W kombosunu hızlandır."
+   },
+   {
+    "adim": "3. Insec",
+    "hedef": "Q - Q - totem - W - R kombosunu alıştır."
+   },
+   {
+    "adim": "4. Tekme-Sıçra",
+    "hedef": "R - Sıçra kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken baskınlara ve enerji yönetimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu çok erken kullanmak.",
+   "Enerjiyi boşa harcamak.",
+   "Pasif saldırılarını atlamak.",
+   "Geç oyunda tekmesiz savaşa girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lee Sin",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lee_Sin/LoL"
+   },
+   {
+    "ad": "BeepBoopSon's Kick Butt Jungle Lee Sin Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/8-7-beepboopsons-kick-butt-jungle-lee-sin-guide-521842"
+   },
+   {
+    "ad": "Lee Sin In-depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/lee-sin-in-depth-guide-504828"
+   },
+   {
+    "ad": "Mobalytics: Lee Sin kombolar",
+    "url": "https://mobalytics.gg/lol/champions/leesin/combos"
+   },
+   {
+    "ad": "Lee Sin / The Playmaker (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/lee-sin-the-playmaker-652247"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
