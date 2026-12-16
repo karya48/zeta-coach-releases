@@ -79,5 +79,289 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Titan's Wrath"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nautilus, çapası ve art arda kontrol yetenekleriyle rakipleri kilitleyen bir tanktır; çoğunlukla destek olarak, bazen orman ve üst koridorda oynanır. Pasifi Sendeletici Darbe: bir hedefe yaptığın ilk saldırı ek hasar verir ve onu kısa süre kökler; aynı hedefe birkaç saniye içinde tekrar uygulanmaz, ama farklı hedeflere bekleme süresi yoktur. Q çapasını fırlatır; bir rakibe isabet ederse ikinizi birbirinize çeker, bir duvara isabet ederse seni duvara çeker ve bekleme süresinin ve manasının yarısı geri gelir. W kalkan verir, saldırını sıfırlar ve kalkan sürerken saldırıların hedefin çevresine ek hasar verir. E etrafında üç dalga patlatır; her biri hasar verip yavaşlatır. R hedef bir rakip şampiyona doğru ilerleyen bir dalga gönderir; yolundakileri havaya kaldırır ve hedefe ulaşınca onu havaya kaldırıp sersemletir.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q ile çekip pasifle köklemek, kontrollerini birbirine zincirlemek ve takım savaşında pasifi farklı hedeflere uygulamak ilk adımlardır.",
+   "tavan": "Usta bir Nautilus R'yi hedefe atıp hemen Sıçra ile yön değiştirerek dalgayı diğer rakiplerden geçirir, rakip Blitzcrank ya da Pyke kancası gelmeden duvara Q atıp kendini kurtarır, Q'yu rakibin arkasına geçmek için kullanır ve kontrollerini aynı anda değil sırayla uygular.",
+   "guclu": [
+    "Çok fazla kontrol (pasif, Q, E, R)",
+    "Güçlü koridor ve dolaşma",
+    "Takım savaşı başlatma",
+    "Pasifle koruma"
+   ],
+   "zayif": [
+    "Uzun bekleme süreleri",
+    "Kaçış yeteneği yok (duvar Q'su hariç)",
+    "Q ıskalanırsa savunmasız",
+    "Koridorda kırılgan olabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q - pasif - E ile girişler."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile garantili kontrol."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dolaş ve takım savaşlarını başlat."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Tank olarak ön hatta kontrol zinciri."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Yakın mesafede saldırı ve hemen E; kök bitmek üzereyken Q ve saldırı - W.",
+     "Q ile çekince otomatik saldırı pasifi tetikler."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q, saldırı (pasif kök), W, E ve saldırı.",
+     "Q'yu ıskalarsan geri çekil; bekleme süresi uzun."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi at, havaya kalkınca Q ile yaklaş, saldırı - W ve E.",
+     "Rakip Sıçra'sı yoksa R ile garantili giriş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dolaşarak orta koridora ve ormana yardım et.",
+   "Görüş sağla.",
+   "Takım savaşlarını başlat.",
+   "Taşıyıcılarını pasifle koru."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif hedef değiştirme",
+    "aciklama": "Pasif aynı hedefe birkaç saniye içinde tekrar uygulanmaz; takım savaşında farklı hedeflere vurarak herkesi kökle."
+   },
+   {
+    "ad": "Duvar Q'su",
+    "aciklama": "Q duvara isabet ederse kendini çekersin ve bekleme süresinin yarısı geri gelir; kaçış için kullan."
+   },
+   {
+    "ad": "Kontrol zinciri",
+    "aciklama": "Kontrolleri aynı anda değil sırayla uygula; bir kontrol bitmek üzereyken diğerini kullan."
+   },
+   {
+    "ad": "W sıfırlama",
+    "aciklama": "W saldırıyı sıfırlar; saldırı - W - saldırı ile hasarı artır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basit",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, saldırı ile pasif kök, W, E ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Yakın takas",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Saldırı ve hemen E; kök bitmek üzereyken Q, saldırı ve W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R ve havaya kalkmayı bekle, Q ile atıl, saldırı - W, E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - Sıçra yönlendirme",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "AA",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R'yi ana hedefe at, hemen Sıçra ile dalgayı diğer rakiplerin üzerinden geçir, havada Q ve saldırı - E - W - saldırı.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q ve havada E, varınca saldırı - R, havaya kalkma sırasında saldırı - W.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - W",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "W ile saldırıyı sıfırla.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kanca karşılama",
+    "aciklama": "Blitzcrank, Pyke kancası ya da Gragas R'si gibi yer değiştirmeler gelmeden duvara ya da bir rakibe Q atarsan oraya çekilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Büyü kalkanı",
+    "aciklama": "Büyü kalkanı pasifin kökünü engeller ama ek hasarını engellemez.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Q öldürme",
+    "aciklama": "Q hedefi öldürürse ya da hedef yer değiştirmeyi engellerse Nautilus hedefin konumuna kadar çekilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q ile arkaya geç",
+    "aciklama": "Q ile rakibin arkasına geçerek onu takımına doğru itebilirsin; Alistar gibi geri itenlere karşı özellikle işe yarar.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Morgana",
+     "plan": "E kalkanı kontrollerini boşa çıkarır; kalkan bekleme süresindeyken gir."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Kırılgansın; Q'yu iyi zamanla."
+    },
+    {
+     "sampiyon": "Hareketli nişancılar",
+     "plan": "Atılımlarını harcamalarını bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz nişancılar",
+     "plan": "Q - pasif ile kolayca kilitle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Q ve saldırı ile ilk hedefi kökle, sonra R'yi arkadaki taşıyıcıya at.",
+   "Pasifi farklı hedeflere uygula.",
+   "Kontrollerini sırayla zincirle.",
+   "Taşıyıcılarını pasif ve E ile koru."
+  ],
+  "makro": [
+   "Dolaşarak koridorlara yardım et.",
+   "Görüş sağla.",
+   "Takım savaşlarını başlat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - pasif",
+    "hedef": "Antrenman Modu'nda Q - saldırı kombosunu alıştır."
+   },
+   {
+    "adim": "2. Duvar Q'su",
+    "hedef": "Duvara Q atarak kaçmayı alıştır."
+   },
+   {
+    "adim": "3. R - Sıçra",
+    "hedef": "R'den sonra Sıçra ile yön değiştirmeyi alıştır."
+   },
+   {
+    "adim": "4. Kontrol zinciri",
+    "hedef": "Kontrolleri sırayla uygulamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q isabetine ve pasifi farklı hedeflere uygulamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu ıskalayıp savunmasız kalmak.",
+   "Tüm kontrolleri aynı anda kullanmak.",
+   "Pasifi aynı hedefe tekrar uygulamaya çalışmak.",
+   "R'yi Sıçra'sı hazır hedeflere kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nautilus",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nautilus/LoL"
+   },
+   {
+    "ad": "League of Legends Wiki: Nautilus Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nautilus/Strategy"
+   },
+   {
+    "ad": "Mobalytics: Nautilus kombolar",
+    "url": "https://mobalytics.gg/lol/champions/nautilus/combos"
+   },
+   {
+    "ad": "Juggernaut Jungle Nautilus (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/juggernaut-jungle-623049"
+   },
+   {
+    "ad": "Nautilus Support Guide by PykEugeo (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/639082"
+   },
+   {
+    "ad": "Masters Nautilus Guide to Climb (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/masters-nautilus-guide-to-climb-in-s12-611907"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
