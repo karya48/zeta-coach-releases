@@ -67,5 +67,285 @@
   "Seviye 2-3: Q ve E ile koridor girişleri.",
   "Seviye 6: R ile alan kontrolü.",
   "Toplanan ruhlarla artan dayanıklılık."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Thresh, kancası ve fenerinle oyun kuran bir kontrol destektir. Pasifi Lanetleme: yakınında ölen rakiplerden bazen ruh düşer; ruhları toplamak sana kalıcı zırh ve yetenek gücü verir. Thresh seviye atladıkça zırh kazanmaz; zırhını ruhlardan alır. Q (Ölüm Cezası) zincirini fırlatır, ilk vurduğu rakibi yakalayıp sana doğru çeker; yeniden basarak hedefe atılabilirsin. W (Karanlık Geçit) feneri bir noktaya atar; fener yakındaki dostlara kalkan verir ve bir dost fenere tıklayarak sana doğru çekilir. Fener ruh toplamak için de kullanılabilir. E (Kırbaç) zincirini bir yöne savurur: arkana doğru kullanırsan rakipleri sana çeker, önüne doğru kullanırsan iter; aynı zamanda yavaşlatır ve atılımları keser. Pasif olarak saldırıların arasında ne kadar beklersen sonraki saldırın o kadar güçlenir. R (Kutu) etrafında beş duvar oluşturur; duvara ilk dokunan rakip hasar alır ve çok ağır yavaşlar.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce E'nin yönünü doğru kullanmayı (arkana = çek, önüne = it) ve E > Q ile kancayı garantilemeyi öğren. Feneri dostun panikten önce at; proaktif fener çok daha değerlidir.",
+   "tavan": "Usta bir Thresh kanca havadayken Sıçra ile açıyı değiştirir, kancayı bir minyona atarak hızla menzile girip E ve R ile devam eder, duvar arkasındaki ormancısını fenerle çekerek Q > W > Q > E > R ile baskın kurar, E ile Leona E'si ya da Tristana W'si gibi atılımları keser ve Kutu'yu rakiplerin zorunlu olarak yürüyeceği yere koyar.",
+   "guclu": [
+    "Çok fazla kontrol (Q, E, R)",
+    "Fenerle dostları kurtarma ve baskın kurma",
+    "E ile atılım kesme",
+    "Ruhlarla ölçeklenen dayanıklılık ve hasar"
+   ],
+   "zayif": [
+    "Kanca kaçınca savunmasız",
+    "Erken oyunda kırılgan (zırh ruhlardan gelir)",
+    "Lulu gibi kombosunu bozan rakipler",
+    "Mekanik olarak zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Seviye 2-3'te Q - E ile yakalamalar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile kombo tamamlanır."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Gezintiler ve yakalamalar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Ruhlarla dayanıklılık ve takım kontrolü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Fener ile ruh topla ama yalnızca fenere ihtiyaç yoksa.",
+     "E - Q ile kancayı garantile."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - Q - E ile yakaladığın hedefe kontrolü uzat.",
+     "Rakibin atılımını E ile kes."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q - Q - E - R ile tam kombo.",
+     "Ormancınla fener baskınları kur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ruh toplamayı ihmal etme; zırhın ve hasarın ruhlardan gelir.",
+   "Feneri ormancının baskınları için kullan.",
+   "Sıçra'yı yalnızca değerli bir hedef için harca.",
+   "Kutu'yu rakiplerin yürüyeceği yere koy."
+  ],
+  "takas": [
+   {
+    "ad": "E yönü",
+    "aciklama": "Rakibi çekmek için E'yi arkana, itmek için önüne kullan."
+   },
+   {
+    "ad": "E > Q",
+    "aciklama": "E'nin yavaşlatması Q'yu kaçınılmaz hâle getirir."
+   },
+   {
+    "ad": "Atılım kesme",
+    "aciklama": "E, Tristana W, Alistar W, Leona E ve Pyke E gibi atılımları keser."
+   },
+   {
+    "ad": "Proaktif fener",
+    "aciklama": "Feneri dostun panikten önce at."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Kancayı tut, hedefe atıl, E ile takımına çek ve Kutu'yu kur.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Garantili kanca",
+    "tuslar": [
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E ile yavaşlat, Q ile yakala ve R.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Fener baskını",
+    "tuslar": [
+     "Q",
+     "W",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q ile yakala, feneri duvar arkasındaki ormancına at, Q ile atıl ve E - R ile kontrol et.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sıçra kancası",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'yu kullan ve kanca havadayken Sıçra ile açıyı değiştir.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Minyon kancası",
+    "tuslar": [
+     "Q",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Kancayı bir minyona at, atılarak hızla menzile gir, sonra E ve R.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Kanca - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Kanca havadayken Sıçra ile yerini değiştirerek kancanın yönünü ve fenerin menzilini ayarlarsın.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Feneri taşıma",
+    "aciklama": "Dostun fenere tıkladıktan sonra hareket edip yetenek kullanabilirsin; dostun seninle birlikte gelir.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Kanca yönü",
+    "aciklama": "Thresh, kancayı kullanana kadar kanca yönüne dönmez.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Kutu'ya E",
+    "aciklama": "Rakipler Sıçra kullanırsa kancayla onları duvarın içinden Kutu'ya geri çekebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Lulu",
+    "aciklama": "Lulu'nun dönüştürmesi kombonu bozar ve R'si tam saldırıyı engeller; Thresh'in en büyük karşı seçimlerinden biri.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Lulu",
+     "plan": "Dönüştürmesi ve R'si kombonu bozar; sabırlı oyna."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Kanca açısı için çalıları kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Gragas destek",
+     "plan": "E ile atılımını kes."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kancayla kilit hedefi yakala.",
+   "E ile suikastçıları kes.",
+   "Fenerle dostlarını kurtar.",
+   "Kutu'yu rakiplerin yürüyeceği yere koy."
+  ],
+  "makro": [
+   "Ormancınla fener baskınları kur.",
+   "Ruh toplamayı ihmal etme.",
+   "Görüş kontrolü ve yakalamalar."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E yönü",
+    "hedef": "Antrenman Modu'nda E ile çekme ve itmeyi alıştır."
+   },
+   {
+    "adim": "2. E > Q",
+    "hedef": "Kancayı E ile garantilemeyi alıştır."
+   },
+   {
+    "adim": "3. Kanca - Sıçra",
+    "hedef": "Kanca havadayken Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. Fener",
+    "hedef": "Feneri doğru anda atmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta ruh toplamaya ve proaktif fenere odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi yanlış yöne kullanmak.",
+   "Feneri geç atmak.",
+   "Sıçra'yı değersiz hedeflere harcamak.",
+   "Ruh toplamayı ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire blog: Supporting Tips n Tricks Thresh",
+    "url": "https://www.mobafire.com/profile/northernredstar-378834/blog/supporting-tips-n-tricks-thresh-the-chain-warden"
+   },
+   {
+    "ad": "MOBAfire: Titan's Revenge Thresh Guide",
+    "url": "https://mobafire.com/league-of-legends/build/titans-revenge-season-11-3-in-depth-thresh-guide-589247"
+   },
+   {
+    "ad": "MOBAfire: Arraveri's Advanced Thresh Guide (Thresh OTP)",
+    "url": "https://www.mobafire.com/league-of-legends/build/arraveris-advanced-thresh-guide-638771"
+   },
+   {
+    "ad": "MOBAfire: ThreshBotPlss OTP Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/threshbotplss-otp-diamond-guide-536558"
+   },
+   {
+    "ad": "MOBAfire: Fresh Guide for Thresh",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-20-fresh-guide-for-thresh-572912"
+   },
+   {
+    "ad": "Dignitas: Mechanical Tricks for Thresh",
+    "url": "https://dignitas.gg/articles/blogs/Unknown/8098/harvesting-souls-and-elo-mechanical-tricks-to-improve-your-thresh-game"
+   },
+   {
+    "ad": "MOBAfire: Thresh Guide - Everything I Know",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-21-thresh-guide-everything-i-know-about-him-578398"
+   },
+   {
+    "ad": "MOBAfire: Ostrich's Thresh Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-22-ostrichs-thresh-guide-560431"
+   },
+   {
+    "ad": "MOBAfire: Thresh Support (653088)",
+    "url": "https://www.mobafire.com/league-of-legends/build/thresh-support-653088"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
