@@ -81,5 +81,264 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Ntofo Strikes"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "K'Sante, normalde dayanıklı bir tank, R (Tam Güç) kullanınca ise ağır hasar veren bir dövüşçüye dönüşen bir üst koridor şampiyonudur. Pasifi yeteneklerinin isabet ettiği rakipleri işaretler; işaretli rakibe saldırınca maksimum cana göre ek hasar verirsin. Q öndeki kısa bir hatta hasar verip yavaşlatır; iki isabetten sonra üçüncü Q rakipleri kendine çeken bir şok dalgasına dönüşür. W şarj olurken hasar azaltır ve durdurulamaz olursun, bırakınca ileri atılıp iter ve sersemletir. E kısa atılır ve kalkan verir; bir müttefikin içinden geçerse daha uzağa gidip ona da kalkan verir. R bir rakibi geriye iter, duvara çarparsa duvarın öbür tarafına geçirir ve sen Tam Güç'e geçip direncini hasara çevirirsin.",
+   "zorluk": "Zor",
+   "ogrenme": "Q yüklerini toplayıp üçüncü Q ile çekmek, W'yi patlama hasarına karşı kullanmak ve R'yi rakibi takımından ayırmak için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir K'Sante E ile rakibin üzerine atılıp hemen güçlendirilmiş Q kullanarak rakibi arkasına (duvarların içinden bile) fırlatır, R ile taşıyıcıyı duvarın öbür tarafına iterek takımından ayırır, Tam Güç'teyken E'nin duvarları aşabildiğini kullanır ve R'ye girmeden önce Q yüklerini doldurur (R'ye ikiz yükle girersen Q'nun bekleme süresi sıfırlanır).",
+   "guclu": [
+    "Tank olarak büyük ön hat ve kontrol",
+    "R ile taşıyıcıyı takımından ayırma",
+    "W ile patlama hasarına karşı dayanıklılık ve durdurulamazlık",
+    "Çok katmanlı kontrol: Q çekme, W sersemletme, R itme"
+   ],
+   "zayif": [
+    "Mekanik olarak zor; R ve E'yi boşa harcarsa çok değer kaybeder",
+    "W'yi isabet ettiremezse takas yapamaz",
+    "Tam Güç sırasında canının bir kısmını kaybeder; yanlış zamanda kullanırsa ölür",
+    "Geride kalırsa etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürt ve dalga temizle; W'yi rakibin tam saldırısına sakla."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile Tam Güç'te öldürme baskısı ve rakibi ayırma."
+   },
+   {
+    "evre": "Direnç eşyaları",
+    "durum": "güçlü",
+    "not": "Zırh ve büyü direnci hem dayanıklılığını hem pasif hasarını artırır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşında kontrol ve R ile taşıyıcı ayırma."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dürt ve işaret bırak, ardından saldırıyla işareti tüket.",
+     "Seviye 2'de E, seviye 3'te W al: hareketlilik ve kaçış."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q yüklerini doldur, üçüncü Q ile rakibi çek ve saldır.",
+     "W'yi rakibin patlama hasarına ya da ormancı baskınındaki kontrole karşı kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q yüklerini doldurup R'ye gir: Q'nun bekleme süresi sıfırlanır.",
+     "R ile rakibi kulesinden ya da takımından uzağa it."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı temizle ve dürt; Q ana yeteneğindir.",
+   "Takım arkadaşlarına E ile atılıp kalkan vererek onları koru.",
+   "Kenar koridorda R ve E ile kaçış yolunu bil.",
+   "Tank olduğun için takımının ön hattı olarak hedef savaşlarına hazırlan."
+  ],
+  "takas": [
+   {
+    "ad": "Q yükleri",
+    "aciklama": "Q her isabette bir yük verir; iki yükten sonra üçüncü Q rakipleri kendine çeken şok dalgası olur. Q saldırıyı da sıfırlar."
+   },
+   {
+    "ad": "W savunma",
+    "aciklama": "W şarj olurken hasar azaltır ve durdurulamazsın; patlama hasarına ve kontrole karşı kullan. Bırakınca iter ve sersemletir."
+   },
+   {
+    "ad": "E müttefik",
+    "aciklama": "E bir müttefikin içinden geçerse daha uzağa gider ve ikinize de kalkan verir. E sırasında Q ve R kullanılabilir."
+   },
+   {
+    "ad": "Tam Güç",
+    "aciklama": "Tam Güç'te Q'nun bekleme süresi kısalır ama yavaşlatmaz, W'nin hasar azaltması artar ama itmez ve sersemletmez, E duvarları aşabilir; pasif ek gerçek hasar verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q ile işaretle, saldırıyla tüket, ikinci Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Fırlatma",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile rakibin üzerine atıl ve hemen güçlendirilmiş Q kullan: rakip arkana, duvarların içinden bile fırlar.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Giriş",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E, W ile sersemlet, Q yüklerini tamamla, şok dalgası ve R.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "AA",
+     "R",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q yükleriyle E - Q ve Sıçra ile rakibe gir, saldırı, R, saldırı, W, saldırı, Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E sırasında Q - R",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E atılımı sırasında Q ve R kullanılabilir; atılımın sonunda güçlendirilmiş Q ile rakibi fırlat.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R ve Q yükleri",
+    "aciklama": "Tam Güç'e girdiğinde Q yükleri sıfırlanır; iki yükün varken R kullanırsan Q'nun bekleme süresi sıfırlanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Duvar R",
+    "aciklama": "R ile rakibi bir duvara doğru it; duvara çarparsa öbür tarafa geçer ve takımından ayrılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tam Güç can kaybı",
+    "aciklama": "Tam Güç'e girerken canının bir kısmını kaybedersin; R'yi düşük canda dikkatli kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Direnç ve hasar",
+    "aciklama": "Zırh ve büyü direnci yığmak pasifinin hasarını da artırır ve güçlendirilmiş Q'yu daha sık kullanmanı sağlar.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Yüzdesel can ve gerçek hasar verenler",
+     "plan": "Vayne, Fiora, Gwen gibi rakiplere karşı direnç işe yaramaz; kısa takaslarla yetin."
+    },
+    {
+     "sampiyon": "Kaçışlı menzilliler",
+     "plan": "W ile isabet ettirmek zorlaşır; ormancınla birlikte oyna."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Saldırı ağırlıklı yakın dövüşçüler",
+     "plan": "Direncin ve W ile takaslarını boşa çıkarırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip taşıyıcıyı duvarın öbür tarafına iterek takımından ayır ve öldür.",
+   "Tank rolünde Q, W ve E ile rakip dalıcıları kontrol et.",
+   "E ile müttefiklerine kalkan ver.",
+   "Tam Güç'e girmeden önce kaçış ya da öldürme planın olsun."
+  ],
+  "makro": [
+   "Takımının ön hattı ol ve hedef savaşlarında kontrolü sağla.",
+   "Kenar koridorda R ile rakibi ayırma fırsatlarını kolla.",
+   "Direnç eşyalarıyla hem dayanıklılığını hem hasarını artır."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q yükleri",
+    "hedef": "Antrenman Modu'nda Q yüklerini toplayıp üçüncü Q ile çekmeyi alıştır."
+   },
+   {
+    "adim": "2. E - Q fırlatma",
+    "hedef": "E ile kuklanın üzerine atılıp hemen güçlendirilmiş Q ile arkana fırlat."
+   },
+   {
+    "adim": "3. R duvar",
+    "hedef": "R ile kuklayı duvarın öbür tarafına itmeyi alıştır."
+   },
+   {
+    "adim": "4. W zamanlaması",
+    "hedef": "W'yi şarj edip bırakma süresini öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'ye iki Q yüküyle girmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "E ve R'yi boşa harcayıp kaçışsız kalmak.",
+   "W'yi rastgele kullanıp takası kaybetmek.",
+   "Tam Güç'e düşük canda girip ölmek.",
+   "R ile rakibi kendi takımının içine itmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: K'Sante",
+    "url": "https://wiki.leagueoflegends.com/Ksante"
+   },
+   {
+    "ad": "K'Sante 2026 by Auroline (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ksante-2026-653162"
+   },
+   {
+    "ad": "K'Sante Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/624722"
+   },
+   {
+    "ad": "Mobalytics: How to Play K'Sante",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-ksante"
+   },
+   {
+    "ad": "Mobalytics: K'Sante kombolar",
+    "url": "https://mobalytics.gg/lol/champions/ksante/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
