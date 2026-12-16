@@ -68,5 +68,257 @@
   "İlk kritik eşya ile güç sıçraması.",
   "Seviye 6: R ile ölümsüz dalışlar.",
   "Yan koridorda kule baskısı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Tryndamere, kısa süreliğine ölümsüz olabilen ve kritik vuruşlarla yan koridoru taşıyan bir dövüşçüdür; üst koridorda oynanır. Mana kullanmaz, Öfke kullanır. Pasifi Savaş Öfkesi: saldırıların ve öldürmeler Öfke kazandırır; Öfken arttıkça kritik vuruş şansın artar. Savaş dışında Öfke azalır. Q (Kana Susamışlık) pasif olarak canın azaldıkça saldırı gücü verir; aktif olarak Öfkeni harcayarak iyileşirsin. W (Alaycı Bağırış) çevrendeki rakiplerin saldırı gücünü azaltır; senden uzaklaşan rakipleri yavaşlatır. E (Dönen Kesik) bir yöne dönerek atılır ve yolundaki rakiplere hasar verir; kritik vuruşlar E'nin bekleme süresini kısaltır. R (Ölümsüz Öfke) kısa gecikmeden sonra birkaç saniye canın 1'in altına düşemez ve anında Öfke kazanırsın; kitle kontrol altındayken bile kullanılabilir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Öfkeyi saldırılarla biriktirip Q ile iyileşmeyi ve R'yi doğru anda kullanmayı öğren. R bittikten sonra hemen E ile kaçıp Q ile iyileşmek temel hayatta kalma kalıbıdır.",
+   "tavan": "Usta bir Tryndamere R'yi son ana kadar bekleterek rakibi aşırı yüklenmeye iter, E'yi istediği yöne atıp hemen Sıçra ile menzili uzatır, kritiklerle E bekleme süresini sürekli sıfırlayarak yapışır, rakip kontrol yeteneklerini E ile savuşturur ve yan koridorda kuleleri tek başına yıkıp takımın dikkatini dağıtır.",
+   "guclu": [
+    "R ile ölümsüzlük ve tam saldırı",
+    "Güçlü yan koridor itişi ve birebir",
+    "E ile hareketlilik",
+    "Q ile iyileşme"
+   ],
+   "zayif": [
+    "Tek kontrolü W yavaşlatması",
+    "Kitelenmeye açık",
+    "Eşya bağımlı",
+    "Takım savaşında kontrolle kilitlenebilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Öfke biriktirerek takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tam saldırılar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yan koridor itişi ve birebir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Kritik eşyalarla yüksek hasar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırılarla Öfke biriktir; Q'yu gerektiğinde iyileşmek için kullan.",
+     "Rakip W ya da yavaşlatma kullanırken boşa takas yapma."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile gir, W ile yavaşlat ve saldır.",
+     "Rakibin kontrol yeteneğini E ile savuştur."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi son ana kadar beklet.",
+     "R biter bitmez E ile kaç ve Q ile iyileş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Yan koridorda itiş yap ve kuleleri yık.",
+   "Kuleye saldırmak Öfke vermez ama Öfke azalmasını sıfırlar.",
+   "Rakip takımın dikkatini dağıt.",
+   "Hayalet ve Sıçra ile ilk hedefe yapış."
+  ],
+  "takas": [
+   {
+    "ad": "Öfke ve Q",
+    "aciklama": "Q kullanmak Öfkeni harcar ve kritik şansını düşürür; mümkünse R'den önce Öfken dolu olsun."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R'yi geciktirmek rakibin aşırı yüklenmesine yol açar."
+   },
+   {
+    "ad": "W",
+    "aciklama": "W, yavaşlatsa da yavaşlatmasa da rakibin saldırı gücünü azaltır; takastan önce kullan."
+   },
+   {
+    "ad": "E sıfırlaması",
+    "aciklama": "Kritik vuruşlar E'nin bekleme süresini kısaltır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kovalama",
+    "tuslar": [
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Kaçan rakibe E ile yaklaş ve W ile yavaşlat.",
+    "seviye": "temel",
+    "kaynak": 6
+   },
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "Öfke biriktir, saldır, Q ile iyileş, W ile hasarı azalt ve E ile konumlan.",
+    "seviye": "temel",
+    "kaynak": 7
+   },
+   {
+    "ad": "Hayatta kalma",
+    "tuslar": [
+     "R",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R ile öldürülemez ol, bitince E ile kaç ve Q ile iyileş.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E'yi istediğin yöne kullan ve kullanım süresi biter bitmez Sıçra ile menzili uzat.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kontrol altında R",
+    "aciklama": "R, kitle kontrol altındayken de kullanılabilir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E ile kontrol savuşturma",
+    "aciklama": "Anivia'nın Q'su gibi yavaş mermili kontrollerden E ile geçebilirsin; Ashe'nin R'sini de E ile geçebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Cassiopeia",
+    "aciklama": "Cassiopeia'nın W'si E kullanmanı engeller; Hayalet ile üzerinden yürü.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R'yi geciktir",
+    "aciklama": "R'yi geciktirmek, rakibi seni öldürmek için aşırı yüklenmeye zorlamanın çok etkili bir yoludur.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ashe gibi kiting yapan menzilliler",
+     "plan": "Avantajın (sihirdar, W, yardım) yoksa tam saldırıya girme."
+    },
+    {
+     "sampiyon": "Ağır kontrollü rakipler",
+     "plan": "Kontrolleri harcatmadan R kullanma."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Cassiopeia",
+     "plan": "Q'yu kaçırdığında tam saldırıya gir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Yan koridorda kal ve rakip takımı böl.",
+   "Kilit hedefi Hayalet ve Sıçra ile yakala.",
+   "R'yi son ana kadar beklet.",
+   "R bitince E ile kaç."
+  ],
+  "makro": [
+   "Yan koridor itişi.",
+   "Kuleleri hızla yık.",
+   "Takım savaşlarına geç katılarak rakip kontrollerini harcat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Öfke",
+    "hedef": "Antrenman Modu'nda Öfke biriktirmeyi alıştır."
+   },
+   {
+    "adim": "2. R zamanlaması",
+    "hedef": "R'yi son anda kullanmayı alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra",
+    "hedef": "E'den hemen sonra Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. Hayatta kalma",
+    "hedef": "R - E - Q dizisini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yan koridor baskısına odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi erken kullanmak.",
+   "Q'yu gereksiz kullanıp Öfke ve kritik şansı kaybetmek.",
+   "Kiting yapan menzillilere avantajsız girmek.",
+   "R bittikten sonra kaçış planı olmamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Step1v9 Tryndamere Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/step1v9-tryndamere-guide-635422"
+   },
+   {
+    "ad": "MOBAfire: Raen's Tryndamere Tips",
+    "url": "https://www.mobafire.com/league-of-legends/build/raens-tryndamere-tips-amp-build-569493"
+   },
+   {
+    "ad": "OP.GG: Tryndamere destek ipuçları",
+    "url": "https://op.gg/lol/champions/tryndamere/build/support"
+   },
+   {
+    "ad": "OP.GG: Tryndamere",
+    "url": "https://op.gg/lol/champions/Tryndamere/build"
+   },
+   {
+    "ad": "GameSkinny: Tryndamere",
+    "url": "https://www.gameskinny.com/tips/tryndamere-the-undying-sell-sword/"
+   },
+   {
+    "ad": "MOBAfire: Tryndamere the Way to Win",
+    "url": "https://www.mobafire.com/league-of-legends/build/tryndamere-the-way-to-win-every-game-230177"
+   },
+   {
+    "ad": "MetaBot: Tryndamere",
+    "url": "https://metabot.gg/en/league/guides/Tryndamere"
+   },
+   {
+    "ad": "Dignitas: Basic Tryndamere Guide",
+    "url": "https://dignitas.gg/articles/blogs/league-of-legends/5126/thisll-be-a-slaughter-basic-tryndamere-guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
