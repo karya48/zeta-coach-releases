@@ -81,5 +81,289 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Zırhlı formdan bineğe geri binerken (Mount Up). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Mount Up"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rell, güçlü takım savaşı başlatan bir tank destektir. Pasifi Kalıbı Kır: saldırıların ve yeteneklerin ek büyü hasarı verir ve vurduğun rakiplerden zırh ile büyü direnci çalar. Q bir çizgideki rakiplere büyü hasarı verir, kalkanlarını kırar ve onları sersemletir. W'nin iki hâli vardır: bineğindeyken (Çöküş) havaya zıplar, bineğini zırha dönüştürüp büyük bir kalkan kazanır ve indiğinde çevredeki rakipleri havaya kaldırırsın; bu atılım sırasında R kullanabilirsin. Bineğinden indiğinde daha yavaş ama daha dayanıklısın; bu hâlde W (Bineğe Bin) bineğini yeniden oluşturur, sana hız patlaması verir ve saldırdığın sonraki rakibi havaya kaldırır. E (Tam Hız) pasif olarak savaş dışında hız verir, aktif olarak hızlanmanı sağlar. R (Manyetik Fırtına) 2 saniye boyunca çevredeki rakipleri sürekli kendine çeker ve hasar verir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce W ile gir - saldırı - Q ile sersemlet temel girişini, sonra Sıçra - W - R girişini öğren; W'yi yanlış kullanmanın seni bineksiz ve yavaş bırakacağını unutma.",
+   "tavan": "Usta bir Rell Sıçra ile W ve R'yi neredeyse aynı anda basıp tüm rakip takımı yakalar, Q ile kalkanları kırar, bineksizken W ile rakibi kendi üzerinden atıp takımına doğru gönderir, R'yi gerektiğinde savunma için kullanır ve R'nin hız sınırını bilerek Sıçra mesafesini ayarlar.",
+   "guclu": [
+    "Oyundaki en güçlü girişlerden biri (Sıçra + W + R)",
+    "Çok fazla sert kontrol",
+    "Kalkan kırma (Q)",
+    "Dayanıklı ve gezintiye uygun"
+   ],
+   "zayif": [
+    "W'yi yanlış kullanınca kolay cezalandırılır",
+    "Bineksizken çok yavaş",
+    "Geride kalırsa girişleri işe yaramaz",
+    "Menzilli dürtmeye karşı zorlanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Seviye 2-3'te W - Q ile güçlü girişler."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "W + R ile çoklu yakalama."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Gezintiler ve takım savaşı başlatma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında çoklu kontrol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W ile başla; rakip yanlış konumlanırsa W ile gir.",
+     "Menzilli dürtmeden kaçın."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q ile hemen sersemlet, ardından W ile garantili havaya kaldır.",
+     "Q - Sıçra ile beklenmedik sersemletme."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Sıçra - W - R ile gir, Q ile kalkanları kır.",
+     "Gezintiye çık."
+    ]
+   }
+  ],
+  "dalga": [
+   "W'yi takımına ya da kulene yakınken kaçış için kullan; uzaktaysan bineğinde kal.",
+   "Bineksizken çok yavaşsın; W'nin bekleme süresini takip et.",
+   "Gezintilerde E'nin savaş dışı hızını kullan.",
+   "Geride kalırsan ikinci girişçi ol ve sabırlı oyna."
+  ],
+  "takas": [
+   {
+    "ad": "Kalkan kırma",
+    "aciklama": "Q kalkanları kırar; Sett, Tahm Kench ve kalkan veren eşyalara karşı çok etkilidir."
+   },
+   {
+    "ad": "W hâlleri",
+    "aciklama": "Bineğindeyken W zıplayıp havaya kaldırır; bineksizken W hızlanıp saldırdığın rakibi havaya kaldırır."
+   },
+   {
+    "ad": "R hız sınırı",
+    "aciklama": "R'nin bir hız sınırı vardır; çok hızlı koşarsan ya da maksimum mesafeden Sıçra kullanırsan rakipler çekimden kurtulur."
+   },
+   {
+    "ad": "Q kilidi",
+    "aciklama": "Q'dan sonra kısa süre hareket edemez ve yetenek kullanamazsın; zamanlamaya dikkat."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W ile gir, saldır, E ile hızlan, Q ile sersemlet ve saldır.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "E - Q - W",
+    "tuslar": [
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E ve hemen Q ile sersemlet; ardından bineksiz W ile garantili havaya kaldırma.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Sıçra - W - R",
+    "tuslar": [
+     "F",
+     "W",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Sıçra, hemen W ve aynı anda R; sonra Q ile kalkanları kır ya da bekle. En önemli giriş kombosu.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q'yu kullan ve hemen Sıçra ile açıyı değiştir; rakibi şaşırtır, nişancının Sıçra'sını aldırır.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'dan hemen sonra Sıçra ile yeteneğin çıkış noktasını değiştirerek beklenmedik sersemletme yaparsın.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Bineğe Bin saldırı sıfırlaması",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "Bineksizken W saldırı zamanlayıcını sıfırlar; hemen saldırarak havaya kaldırmayı uygula.",
+    "kaynak": 6
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Rakibi takıma at",
+    "aciklama": "Bineksizken W ile rakibin üzerinden atılıp havaya kaldırarak onu kendi arkana, takımına doğru gönderebilirsin.",
+    "kaynak": 9
+   },
+   {
+    "baslik": "Duvar yakınında W",
+    "aciklama": "Duvar yakınında W kullanırsan kayma mesafesi kısalır.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R atılım iptali",
+    "aciklama": "Doğru zamanlanmış R rakip atılımlarını kesebilir.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Savunma R",
+    "aciklama": "R'yi dostlarını güçlü rakiplerden kurtarmak için savunmada da kullanabilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Sıçra'dan kaçınma",
+    "aciklama": "Rakip Sıçra - W'nden yana adım atarsa Sıçra'yı boşa harcarsın; W'yi mükemmel yerleştir ya da bir sersemletmenin ardından kullan.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli dürtücü destekler",
+     "plan": "Kaçış yeteneklerini harcamalarını bekle ve gir."
+    },
+    {
+     "sampiyon": "Hareketli nişancılar",
+     "plan": "R - Sıçra - W gibi çok yönlü girişleri kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kalkan bağımlı rakipler",
+     "plan": "Q ile kalkanları kır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Sıçra - W - R ile birden fazla rakibi yakala.",
+   "Q ile kalkanları kır.",
+   "Takımının takip edebileceği anda gir.",
+   "Gerekirse R ile dostlarını koru."
+  ],
+  "makro": [
+   "Gezintilerle orta koridora baskı kur.",
+   "Takım savaşlarını sen başlat.",
+   "Geride kalırsan ikinci girişçi ol."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W iki hâli",
+    "hedef": "Antrenman Modu'nda W'nin iki hâlini alıştır."
+   },
+   {
+    "adim": "2. Sıçra - W - R",
+    "hedef": "Üç tuşu hızla basmayı alıştır."
+   },
+   {
+    "adim": "3. Q - Sıçra",
+    "hedef": "Q'dan hemen sonra Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. Rakibi takıma atma",
+    "hedef": "Bineksiz W ile rakibi arkana atmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W'yi kaçış ya da giriş için doğru kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi takımından uzakta kullanıp bineksiz ve yavaş kalmak.",
+   "R sırasında çok uzağa Sıçra kullanmak.",
+   "Takım takip edemezken girmek.",
+   "Geride kalmışken ilk giren olmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rell",
+    "url": "https://wiki.leagueoflegends.com/Rell"
+   },
+   {
+    "ad": "League of Legends: Rell",
+    "url": "https://www.leagueoflegends.com/en-us/champions/rell"
+   },
+   {
+    "ad": "MOBAfire: Ultimate Rell Support Guide (Rell OTP)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-rell-support-guide-update-patch-25-23-from-a-gold-otp-lol-ongoing-631656"
+   },
+   {
+    "ad": "Tacter: Rell Support",
+    "url": "https://tacter.com/lol/guides/rell-build-support-patch-1420how-to-play-rell-support-acfb3f28"
+   },
+   {
+    "ad": "Skill Capped: Rell Support",
+    "url": "https://www.skill-capped.com/lol/guides/builds/rell/support/build-1"
+   },
+   {
+    "ad": "Strafe: Rell",
+    "url": "https://www.strafe.com/news/read/the-iron-maiden-of-noxus-league-of-legends-rell/"
+   },
+   {
+    "ad": "MOBAfire: Challenger Rell Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/s12-updated-challenger-rell-support-guide-586775"
+   },
+   {
+    "ad": "Millenium: Rell Support",
+    "url": "https://us.millenium.gg/guide/22013.html"
+   },
+   {
+    "ad": "MOBAfire: Rell The Iron Maiden In-Depth Guide",
+    "url": "https://Www.Mobafire.com/league-of-legends/build/13-6-rell-the-iron-maiden-in-depth-guide-623337"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
