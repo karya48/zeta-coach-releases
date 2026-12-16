@@ -66,5 +66,268 @@
   "Erken oyun: Q ile dürtme ve E ile koruma.",
   "Seviye 6: R ile takım savaşı.",
   "Hiper taşıyıcı ile birlikte güçlenme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Yuumi, takım arkadaşının üstüne binip onu güçlendiren büyülü bir kedi destekçidir. Pasifi Kedi Dostluğu: belirli aralıklarla bir şampiyona yaptığın saldırı mana yeniler ve seni iyileştirir; savaşta iyileştirme gücün artar. Bağlı olduğun takım arkadaşı minyon ya da şampiyon öldürdükçe dostluk biriktirirsin; en çok dostluk biriktiren müttefikin 'En İyi Dost' olur ve yeteneklerin onun üstündeyken güçlenir. Q (Sinsi Mermi) bir mermi fırlatırsın; ilk vurduğu rakibe hasar verip yavaşlatır. Bağlıyken mermiyi farenle yönlendirebilirsin; uzun süre uçarsa daha çok hasar verir ve daha güçlü yavaşlatır. W (Sen ve Ben!) bir müttefike atılıp ona bağlanırsın; bağlıyken kuleler dışında hedeflenemezsin ve yeteneklerini onun konumundan kullanırsın. Sabitleyici bir kontrol etkisi yersen W bekleme süresine girer. E (Koşturma) kendine ya da bağlı olduğun müttefike kalkan verirsin; kalkan sürdükçe hedef saldırı hızı ve hareket hızı kazanır ve bir miktar mana yeniler. R (Son Bölüm) beş dalga halinde rakiplere hasar verip müttefikleri iyileştiren bir kitap açarsın; bu sırada hareket edebilir, müttefik değiştirebilir ve E kullanabilirsin. En İyi Dost'un üstündeyken dalgalar farenin yönünü takip eder.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce W ile bağlanıp Q'yu yönlendirmeyi, sonra E kalkanını tehlike anında kullanmayı öğren. R'yi takım savaşlarında birden fazla müttefiki iyileştirecek şekilde kullan.",
+   "tavan": "Usta bir Yuumi güvenli anlarda W ile inip pasif saldırısını yaparak mana ve kalkan kazanır, Q mermisini uzun yoldan dolaştırıp güçlü yavaşlatma ve hasar alır, W ile müttefikler arasında geçerek R dalgalarını ve E kalkanını dağıtır ve W ile inerek taşıyıcısına gelen kritik atış yeteneklerini gövdesiyle engeller.",
+   "guclu": [
+    "Kuleler dışında hedeflenemezlik",
+    "Güçlü taşıyıcı güçlendirme",
+    "R ile takım iyileştirmesi",
+    "Orta ve geç oyunda güçlü"
+   ],
+   "zayif": [
+    "Erken oyunda zayıf",
+    "Sabitleyici kontrol etkilerine karşı savunmasız",
+    "Bağlı müttefik ölürse savunmasız kalırsın",
+    "Koridorda çok az baskı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Q ile dürtme ve E ile kalkan."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile iyileştirme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "En İyi Dost bonusları."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Taşıyıcıyı güçlendirme."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Nişancına bağlı kal ve Q ile dürt.",
+     "Seviye 1'de nişancın ölürse sen de ölebilirsin; dikkatli ol."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Güvenli anlarda inip pasif saldırısıyla mana ve kalkan kazan.",
+     "E ile nişancını tehlikeden kurtar."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile takım savaşlarında iyileştir.",
+     "Ormancıya ya da orta koridora bağlanarak gezinti yap."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile nişancının kesemediği minyonları kes.",
+   "Mana yönetimine dikkat et.",
+   "Taşıyıcıya bağlı kal.",
+   "Sabitleyici kontrol etkilerine karşı dikkatli ol."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif",
+    "aciklama": "Pasif hazırken şampiyona yaptığın saldırı mana ve iyileştirme verir."
+   },
+   {
+    "ad": "Q yönlendirme",
+    "aciklama": "Bağlıyken Q'yu farenle yönlendir; uzun uçuş daha çok hasar ve yavaşlatma verir."
+   },
+   {
+    "ad": "W kontrolü",
+    "aciklama": "Sabitleyici kontrol etkisi yersen W bekleme süresine girer."
+   },
+   {
+    "ad": "E kalkan",
+    "aciklama": "E kalkanı saldırı ve hareket hızı da verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Müttefike bağlan, E ile kalkan ver ve Q ile dürt.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "W",
+     "W"
+    ],
+    "aciklama": "E, W ile müttefike geç, R ve W ile müttefikler arasında dolaş.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tam destek",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Bağlan, E, R ve Q ile bitir.",
+    "seviye": "temel",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R sırasında E",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R kullanırken E kalkanını sorunsuz kullanabilirsin.",
+    "kaynak": 3
+   },
+   {
+    "ad": "R sırasında W",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "R sırasında W ile müttefik değiştirebilirsin.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Gövdeyle engelleme",
+    "aciklama": "W ile inip taşıyıcına gelen önemli atış yeteneklerini gövdenle engelle.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Senna W",
+    "aciklama": "Senna'nın W'si sana çarparsa ve bağlanırken kök yersen bağlanamazsın; ikiniz de köklenirsiniz.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Güvenli iniş",
+    "aciklama": "Rakipler önemli yeteneklerini harcadığında inip pasif saldırısı yaparak mana ve kalkan kazan.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Hedeflenemezlik",
+    "aciklama": "Bağlıyken Karthus R gibi hedefli yetenekler seni etkilemez.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sert kontrol etkili destekler",
+     "plan": "Nişancına bağlı kal ve E ile koru."
+    },
+    {
+     "sampiyon": "Erken saldırgan koridorlar",
+     "plan": "Seviye 6'ya kadar güvenli oyna."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Pasif koridorlar",
+     "plan": "Q ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Taşıyıcıya bağlı kal.",
+   "R ile takımı iyileştir.",
+   "E ile kalkan ver.",
+   "W ile müttefikler arasında geç."
+  ],
+  "makro": [
+   "Taşıyıcıyı güçlendirerek oyunu kazan.",
+   "Gezintilerde güçlü müttefike bağlan.",
+   "Göz yerleştirmeyi unutma."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q yönlendirme",
+    "hedef": "Antrenman Modu'nda Q'yu yönlendirmeyi alıştır."
+   },
+   {
+    "adim": "2. E zamanlaması",
+    "hedef": "E kalkanını tehlike anında kullanmayı alıştır."
+   },
+   {
+    "adim": "3. W geçişi",
+    "hedef": "Müttefikler arasında geçişi alıştır."
+   },
+   {
+    "adim": "4. Pasif",
+    "hedef": "Güvenli anlarda inip pasif saldırısını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta taşıyıcıyı korumaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu ıskalayıp mana harcamak.",
+   "Güvensiz anlarda inmek.",
+   "E'yi rastgele harcamak.",
+   "R'yi tek müttefike kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Yuumi kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Yuumi/combos"
+   },
+   {
+    "ad": "Riot: Yuumi'nin yenilenmesi",
+    "url": "https://www.leagueoflegends.com/en-gb/news/dev/dev-launching-yuumi-s-rework/"
+   },
+   {
+    "ad": "MOBAfire: Yuumi Guide (Wicked Cherry)",
+    "url": "https://www.mobafire.com/league-of-legends/build/551183"
+   },
+   {
+    "ad": "Mobalytics: Yuumi Support Guide",
+    "url": "https://mobalytics.gg/lol/champions/Yuumi/guide"
+   },
+   {
+    "ad": "MOBAfire: Yuumi Guide 10.23",
+    "url": "https://Mobafire.Com/league-of-legends/build/10-23-yuumi-guide-575527"
+   },
+   {
+    "ad": "MOBAfire: Yuumi the magical cat",
+    "url": "https://www.mobafire.com/league-of-legends/build/patch-12-9-yuumi-the-magical-cat-guide-604170"
+   },
+   {
+    "ad": "MOBAfire: Beginners' Guide to Yuumi",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-2-beginners-guide-to-playing-and-playing-with-yuumi-589169"
+   },
+   {
+    "ad": "Resmi site: Yuumi",
+    "url": "https://www.leagueoflegends.com/en-us/champions/yuumi"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
