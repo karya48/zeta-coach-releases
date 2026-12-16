@@ -67,5 +67,242 @@
   "Seviye 6: R ile toplu sersemletme.",
   "Yetenek hızı birikimiyle sürekli aura.",
   "Takım savaşında kalkan, hız ve iyileşme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Sona, auralarıyla takımını güçlendiren ve geç oyunda çok etkili olan bir büyücü destektir. Pasifi iki parçadır: Akor – yeteneklerin yük biriktirir; yeterli yükte sonraki saldırın ek büyü hasarı verir ve son kullandığın yeteneğe göre ek etki uygular (Q: ek hasar, W: hedefin verdiği hasarı azaltır, E: yavaşlatır). Accelerando – Q ile rakiplere ya da W ile dostlarına isabet ettirdikçe kalıcı yetenek hızı kazanırsın; sınıra ulaştıktan sonra her başarılı kullanım R'nin bekleme süresini kısaltır. Melodi – her temel yetenek kısa süre seni ve yakındaki dostları güçlendiren bir aura yaratır. Q (Cesaret İlahisi) en yakın iki rakibe hasar verir; aurası dostların sonraki saldırısına ek hasar ekler. W (Azim Aryası) seni ve en yaralı dostu iyileştirir; aurası kalkan verir. E (Çeviklik Şarkısı) sana ve dostlarına hız verir. R (Kreşendo) önündeki rakipleri dans ettirerek sersemletir ve hasar verir.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce Q ile dürtüp W ile iyileştirerek Accelerando yükü biriktirmeyi, sonra Akor'un hangi yetenekle güçleneceğini seçmeyi öğren. R'yi değerli hedeflere sakla.",
+   "tavan": "Usta bir Sona her zaman Sıçra - R açısı arar, Akor'u durumuna göre seçer (W Akor'u rakip taşıyıcıya bitkinlik gibi etki eder, E Akor'u başka bir yavaşlatmayla zincirlenince ölümcüldür), menzile girip çıkarak yetenek döngüsü yapar ve eve döndüğünde çeşmede yeteneklerini kullanarak Akor yüklerini doldurur.",
+   "guclu": [
+    "Geç oyunda çok güçlü auralar",
+    "R ile çoklu sersemletme",
+    "Takım iyileştirmesi ve hız",
+    "Q ile güçlü dürtme"
+   ],
+   "zayif": [
+    "Çok kırılgan",
+    "Kaçış yeteneği yok (Sıçra'ya bağlı)",
+    "Erken mana sorunu",
+    "Kanca şampiyonlarına karşı savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme; mana dikkat."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridor savaşları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yetenek hızı ve auralar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Sürekli aura ve R döngüsü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dürt; Akor hazırken saldırı - Q - saldırı.",
+     "Kanca şampiyonlarına karşı güvenli oyna ve nişancının çiftçiliğine yardım et."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W'yi hasar gelmeden hemen önce kullan.",
+     "Akor'u tam saldırı için doğru yetenekle hazırla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R - Q - güçlendirilmiş saldırı ile tam saldırı.",
+     "E - Sıçra - R ile sürpriz yakalama."
+    ]
+   }
+  ],
+  "dalga": [
+   "Eve döndüğünde çeşmede yeteneklerini kullanarak Akor yüklerini doldur.",
+   "Accelerando yüklerini Q ve W ile biriktir.",
+   "Takım savaşlarında menzile girip çık.",
+   "R'yi değerli hedeflere sakla."
+  ],
+  "takas": [
+   {
+    "ad": "Akor seçimi",
+    "aciklama": "Hasar için Q, rakip taşıyıcının hasarını azaltmak için W, kovalama ya da kaçış için E Akor'u."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi hasar gelmeden hemen önce kullan; kalkan ve iyileşme birlikte gelsin."
+   },
+   {
+    "ad": "Saldırı sıfırlaması",
+    "aciklama": "Akor hazır olduğunda saldırı zamanlayıcın sıfırlanır."
+   },
+   {
+    "ad": "R menzili",
+    "aciklama": "R kısa sürede ulaşır; hedef kullanım anında menzilden çıkarsa etkilenmez."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı hasar",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "İki Akor yükündeyken saldır, hemen Q ve güçlendirilmiş saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kontrol",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R ile sersemlet, hemen Q ve güçlendirilmiş saldırı, sonra W, saldırı, E ve güçlendirilmiş saldırı.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sürpriz yakalama",
+    "tuslar": [
+     "E",
+     "F",
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile menzile yaklaş, hemen Sıçra - R, Q ve güçlendirilmiş saldırı, sonra W ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Çeşmede Akor",
+    "aciklama": "Eve döndüğünde çeşmede yeteneklerini kullanarak Akor yüklerini bedavaya doldur.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "W Akor'u",
+    "aciklama": "W Akor'unu rakip taşıyıcıya vurmak ona bitkinlik vermek gibidir; Rengar ve Zed gibi dalışçılara karşı çok etkilidir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "W ve gizlenme",
+    "aciklama": "W'nin mermisi gizlenmiş dostların yerini ele verir; çalıda bekleyen takım arkadaşlarının yanında W kullanma.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Klonları iyileştirme",
+    "aciklama": "W yanlışlıkla Wukong, Neeko, LeBlanc ve Shaco klonlarını iyileştirebilir.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Blitzcrank ve diğer kancacılar",
+     "plan": "Güvenli oyna ve nişancının çiftçiliğine yardım et."
+    },
+    {
+     "sampiyon": "Girişçi destekler",
+     "plan": "R'yi ve Sıçra'yı savunma için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Pasif destekler",
+     "plan": "Q ile dürt ve yük biriktir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Sıçra - R açılarıyla birden fazla rakibi sersemlet.",
+   "W ile takımını iyileştir ve kalkan ver.",
+   "Akor'u doğru hedefe doğru yetenekle vur.",
+   "Menzile girip çık."
+  ],
+  "makro": [
+   "Geç oyuna kadar güvenli oyna.",
+   "Takımınla dolaş; auraların dostlara yakınken değerli.",
+   "R'yi nesne savaşlarına sakla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Akor",
+    "hedef": "Antrenman Modu'nda doğru Akor'u hazırlamayı alıştır."
+   },
+   {
+    "adim": "2. R",
+    "hedef": "R'yi birden fazla hedefe isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra - R",
+    "hedef": "Sürpriz yakalama kombosunu alıştır."
+   },
+   {
+    "adim": "4. W",
+    "hedef": "W'yi hasardan hemen önce kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta konuma odaklan."
+   }
+  ],
+  "hatalar": [
+   "Her zaman aynı Akor'u kullanmak.",
+   "R'yi değersiz tek hedefe harcamak.",
+   "Erken oyunda manayı tüketmek.",
+   "Kanca menziline girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Sona kombolar",
+    "url": "https://mobalytics.gg/lol/champions/sona/combos"
+   },
+   {
+    "ad": "Mobalytics: Sona kombolar (ADC)",
+    "url": "https://mobalytics.gg/lol/champions/sona/combos?iRole=ADC"
+   },
+   {
+    "ad": "MOBAfire: Kit's OTP Sona Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-23-sona-support-645016"
+   },
+   {
+    "ad": "Tacter: Sona Support Guide",
+    "url": "https://tacter.com/lol/guides/sona-support-build-guides-runes-items-and-abilities-patch-1420-eee2f5a"
+   },
+   {
+    "ad": "MOBAfire: Actioner's Sona Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-actioners-sona-support-guide-550095"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
