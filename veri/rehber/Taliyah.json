@@ -69,5 +69,246 @@
   "Seviye 3: E-W kombosu.",
   "Seviye 6: R ile harita gank'leri.",
   "İlk büyü gücü eşyası sonrası dolaşma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Taliyah, taşları yöneten ve haritada duvarlarla dolaşan bir büyücüdür; orta koridorda ve ormanda oynanır. Pasifi Kaya Sörfü: savaş dışındayken duvarların yakınında hareket hızı kazanırsın. Q (Örgülü Yaylım) hedef yöne birkaç taş fırlatır ve bulunduğun yerde 'İşlenmiş Zemin' oluşturur. İşlenmiş Zemin üzerinde Q kullanırsan zemini tüketerek büyük hasar veren ve yavaşlatan tek bir kaya fırlatırsın. W (Sismik İtme) bir alanı patlatır; rakipleri havaya kaldırıp seçtiğin yöne iter. E (Çözülen Toprak) önüne taşlardan bir mayın tarlası serer; tarladan geçen ya da W ile içine itilen rakipler hasar alır ve sersemler. R (Dokumacının Duvarı) çok uzun bir taş duvar yaratır; yeniden basarak duvarın üzerinde sörf yapabilir, istediğin anda inebilirsin.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce W > E > Q kombosunu (rakibi mayın tarlasına itmek) öğren; sonra İşlenmiş Zemin'i yönet ve R ile gezintiye çık.",
+   "tavan": "Usta bir Taliyah atılımı olan rakiplere karşı önce E, sonra W kullanır, R ile kaçış yollarını keserek E - W - Q kombosunu hazırlar, E - Sıçra - W ile beklenmedik açılardan iter, İşlenmiş Zemin'i kiting sırasında yöneterek Q hasarını artırır ve R'yi seviye 11'den sonra haritanın yarısını kapsayan gezintiler için kullanır.",
+   "guclu": [
+    "W > E > Q ile yüksek ani hasar",
+    "R ile harita çapında gezinti ve kaçış yolu kesme",
+    "Güçlü dalga ve kamp temizliği",
+    "E ile alan kontrolü"
+   ],
+   "zayif": [
+    "İşlenmiş Zemin'i iyi yönetmezsen hasarın düşer",
+    "Hareketsiz büyücü",
+    "R takım arkadaşlarını kapatabilir",
+    "Atılımlı suikastçılara karşı kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Seviye 3'te W + E + Q ile ani hasar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile gezintiler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Harita çapında baskı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "E ve R ile alan kontrolü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dürt.",
+     "Seviye 3'te W + E + Q ile ani hasar ve dalga temizliği."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Atılımlı rakiplere karşı önce E, sonra W.",
+     "Duvarların yakınında yürüyerek hız kazan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'ye iki kez basarak sörf yap ve gezintiye çık.",
+     "Dalgayı itip haritada dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "İşlenmiş Zemin büyük kayası çok hedefli kampları (Krug, Raptor) bitirmek için idealdir.",
+   "Gezinti yaparken duvarların yakınında yürü.",
+   "R ile koridorlar arası hızla dolaş.",
+   "R'den istediğin anda in; her zaman sonuna kadar binme."
+  ],
+  "takas": [
+   {
+    "ad": "W > E > Q",
+    "aciklama": "Rakibi E'nin mayın tarlasına it ve Q ile bitir."
+   },
+   {
+    "ad": "Atılımlılara karşı",
+    "aciklama": "Sylas gibi W'den atılımla kaçabilen rakiplere karşı önce E, sonra W kullan."
+   },
+   {
+    "ad": "Sersemletme bir kez",
+    "aciklama": "E'nin sersemletmesi aynı hedefe bir kez uygulanır; W ile sersemledikten sonra atılırsa tekrar sersemlemez."
+   },
+   {
+    "ad": "İşlenmiş Zemin",
+    "aciklama": "Zemin üzerinde Q tek büyük kaya atar ve zemini tüketir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Ana kombo",
+    "tuslar": [
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "W ile rakibi E'nin mayın tarlasına it ve Q ile hasar ver.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile bölge kontrol et ve Q ile dürt.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Yakalama",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "Q"
+    ],
+    "aciklama": "R ile kaçış yolunu kes, E'yi rakibin yanına koy, W ile içine it ve Q.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Sürpriz",
+    "tuslar": [
+     "E",
+     "F",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E, Sıçra ile açıyı değiştir, W ile it ve Q.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Duvarda sörf",
+    "aciklama": "R'ye iki kez basarak duvarın üzerine bin; gezinti için hızlıca RR kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Erken in",
+    "aciklama": "Duvardan yere tıklayarak ya da tuşa tekrar basarak erken inebilirsin.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Seviye 11",
+    "aciklama": "Seviye 11'de R'nin menzili çok artar ve haritanın neredeyse yarısını kapsar.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Duvar yakınında yürü",
+    "aciklama": "Gezintilerde ve koridora giderken duvarlara yakın yürüyerek hız kazan.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sylas",
+     "plan": "W'den atılımla kaçabilir; önce E, sonra W."
+    },
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "E ile bölge kontrol et ve W ile it."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "W > E > Q ile ani hasar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip takımı böl ya da kaçış yollarını kes.",
+   "E ile alan kontrol et ve W ile rakipleri içine it.",
+   "W ile dalışçıları uzaklaştır.",
+   "R'yi takım arkadaşlarını kapatmayacak şekilde kullan."
+  ],
+  "makro": [
+   "R ile harita çapında gezinti yap.",
+   "Dalgayı itip diğer koridorlara baskı kur.",
+   "Nesne savaşlarında E ile bölge kontrolü."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W > E > Q",
+    "hedef": "Antrenman Modu'nda ana komboyu alıştır."
+   },
+   {
+    "adim": "2. R",
+    "hedef": "R ile sörf yapıp erken inmeyi alıştır."
+   },
+   {
+    "adim": "3. İşlenmiş Zemin",
+    "hedef": "Zemini tüketmeden Q kullanmayı alıştır."
+   },
+   {
+    "adim": "4. E - Sıçra - W",
+    "hedef": "Sürpriz komboyu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R ile gezintiye odaklan."
+   }
+  ],
+  "hatalar": [
+   "İşlenmiş Zemin'i kötü yönetip hasar kaybetmek.",
+   "R ile kendi takımının girişini kapatmak.",
+   "Atılımlı rakiplere önce W kullanmak.",
+   "Gezinti fırsatlarını kaçırmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Inven Global: Throw Another Rock (Taliyah)",
+    "url": "https://www.invenglobal.com/lol/guide/Taliyah/57/throw-another-rock-a-guide-to-taliyah-junglemid"
+   },
+   {
+    "ad": "MOBAfire: Taliyah Mid Guide for S16",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-taliyah-mid-guide-for-s16-653754"
+   },
+   {
+    "ad": "lolstats: Taliyah Jungle Guide",
+    "url": "https://lolstats.gg/champions/taliyah/guide/jungle"
+   },
+   {
+    "ad": "Mobalytics: Taliyah Mid Expert Guide",
+    "url": "https://mobalytics.gg/lol/champions/taliyah/expert-videoguide/mid"
+   },
+   {
+    "ad": "1v9: Taliyah Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-taliyah-champion-guide-best-build-runes-items-combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

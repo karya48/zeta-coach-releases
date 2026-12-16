@@ -215,11 +215,6 @@
     "kaynak": 2
    },
    {
-    "baslik": "Sorakanın Ekinoks'u",
-    "aciklama": "Soraka, W'nin başlangıcında E kullanarak onu kesebilir; destek olarak dikkat et.",
-    "kaynak": 5
-   },
-   {
     "baslik": "Gri can sonrası",
     "aciklama": "Rakip olarak: Tahm E'sini aktifleştirince savaştan çekil.",
     "kaynak": 6
@@ -232,8 +227,8 @@
      "plan": "E'nin gri canıyla dürtmeyi karşıla ve Q ile yakala."
     },
     {
-     "sampiyon": "Soraka",
-     "plan": "E'si W'ni kesebilir."
+     "sampiyon": "Ağır Yaralar ve yüzde can hasarı",
+     "plan": "Gri can ve iyileşme etkin olmaz; R'yi koruma için sakla."
     }
    ],
    "kolay": [
