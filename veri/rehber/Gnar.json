@@ -67,5 +67,271 @@
   "Seviye 6: Mega R ile takım savaşı kontrolü.",
   "İlk eşya ile koridor baskısı.",
   "Takım savaşında doğru zamanlanmış dönüşüm."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Gnar, öfke biriktirdikçe küçük ve hareketli bir menzilli formdan (Mini Gnar) büyük bir yakın dövüş formuna (Mega Gnar) dönüşen bir koridor şampiyonudur. Hasar verip aldıkça öfke dolar; 100 öfkede bir sonraki yeteneğin seni Mega Gnar'a çevirir ya da kısa süre sonra otomatik dönüşürsün. Mini Gnar'da Q geri dönen bir bumerang atar (yakalarsan bekleme süresi azalır), W pasif olarak üçüncü isabette maksimum cana göre hasar verip hız kazandırır, E zıplar ve bir birimin kafasından sekip daha uzağa gider. Mega Gnar'da W alan sersemletmesi, E alan hasarlı iniş ve R rakipleri bir yöne fırlatıp duvara çarpanları sersemletir.",
+   "zorluk": "Zor",
+   "ogrenme": "Mini Gnar'da Q ve saldırılarla W'nin üç yükünü tetikleyip dürtmek ve öfke barını savaştan önce doldurmak ilk adımlardır.",
+   "tavan": "Usta bir Gnar öfkeyi 80-90 civarında tutarak dönüşümü tam istediği ana ayarlar, dalgayı dondurarak öfkeyi korur, çalılıkta dönüşüp R ile rakibi duvara fırlatır, Mini Gnar E'sinden sonra Sıçra ile mesafeyi uzatır ve dönüşümü E ile yaparak çift zıplama ile girer.",
+   "guclu": [
+    "Mini formda kaçma ve dürtme ile hareketsiz yakın dövüşçüleri ezer",
+    "Mega formda R ile alan sersemletmesi ve takım savaşı başlatma",
+    "W ile maksimum cana göre hasar; tanklara karşı etkili",
+    "E ile güçlü kaçış ve baskınlara karşı dayanıklılık"
+   ],
+   "zayif": [
+    "Öfke yönetimi zor; dönüşüm bazen kötü anlara denk gelir",
+    "Mini formda erken menzil kısa ve dalga temizliği zayıf",
+    "Atılımlı rakipler Mini Gnar'ı yakalar",
+    "E harcanırsa baskınlara açık"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Erken menzilin kısa (400); son vuruş ve kaçma zor. Hareketsiz yakın dövüşçüleri Q ve W ile dürt."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Mega Gnar R'si ile duvara fırlatma ve öldürme fırsatları."
+   },
+   {
+    "evre": "İlk eşya",
+    "durum": "güçlü",
+    "not": "Dürtme ve düello gücü artar; rakibi sık sık üsse göndertebilirsin."
+   },
+   {
+    "evre": "Orta ve geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşında Mega Gnar R'si oyunu çevirebilir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ve saldırılarla dürt; rakipte iki W yükü varsa saldırarak üçüncüyü tetikle.",
+     "E'yi rakip ya da ormancı gelene kadar sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Öfke barını izle: dönüşüm yakınken savaşa zorla, değilse savaşı geciktir.",
+     "Baskın riski varken öfkeyi 80-90 civarında tut; böylece rakip girince hemen dönüşebilirsin."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakibi çalılığa çek, Mega Gnar'a dönüş ve R ile duvara fırlat.",
+     "Mega Gnar'da W ve E ile alan hasarı ve sersemletme ver."
+    ]
+   }
+  ],
+  "dalga": [
+   "Mini Gnar'ın dalga temizliği zayıftır; Q'yu birden fazla minyona at ve sırayla saldırarak W yüklerini tetikle.",
+   "Öfkeyi korumak için gerektiğinde dalgayı dondur.",
+   "Mega Gnar'da dalgayı hızla temizle.",
+   "Baskın tehdidi varken E'yi sakla."
+  ],
+  "takas": [
+   {
+    "ad": "W üç yük",
+    "aciklama": "Aynı hedefe üç isabet W'yi tetikler: maksimum cana göre büyü hasarı ve hız. Q'nun ilk isabeti de yük sayılır."
+   },
+   {
+    "ad": "Bumerangı yakala",
+    "aciklama": "Q'yu yakalarsan bekleme süresi büyük ölçüde azalır; dönüş yolunu hesapla."
+   },
+   {
+    "ad": "Öfke yönetimi",
+    "aciklama": "Öfke savaş dışında 13 saniye sonra azalmaya başlar. Dönüşümden sonra Mini Gnar 15 saniye öfke kazanamaz; bunu planına kat."
+   },
+   {
+    "ad": "Dönüşüm yeteneği",
+    "aciklama": "Çoğu oyuncu dönüşümü E ile yapar (Hop'tan sonra Crunch ile iniş); ama gerekirse W ile anında dönüşüp sersemletmek de etkilidir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Mini takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Q ile yavaşlat ve yük ver, iki saldırı ile W'yi tetikle.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Dönüşüm girişi",
+    "tuslar": [
+     "E",
+     "E",
+     "W",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Öfke doluyken Mini E ile zıpla ve Mega E ile in, W ile sersemlet, R ile duvara fırlat, Q ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çalılık R",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Rakibi çalılığa çek, dönüş ve R ile duvara fırlat, W ve Q ile bitir.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "E",
+     "F"
+    ],
+    "aciklama": "Mini Gnar'da ikinci zıplamadan sonra Sıçra ile mesafeyi uzat.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Crunch sırasında yetenek",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "Mega Gnar, Crunch'ın kullanım süresi sırasında bir sonraki yeteneği sıraya alabilir; E'den hemen sonra W'yi bas.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Öfke 80-90",
+    "aciklama": "Koridorda baskın tehdidi varken öfkeyi 80-90 civarında tut; böylece istediğin anda dönüşürsün ama yanlışlıkla erken dönüşmezsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sıçra ile R",
+    "aciklama": "Mega Gnar'da Sıçra ile rakibin arkasına geçip R ile takımına ya da duvara fırlat.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Saldırı etkileri ve öfke",
+    "aciklama": "Saldırılardan gelen ek öfke bir saldırı etkisi sayılır ve Runaan's Hurricane ile Guinsoo's Rageblade tarafından da tetiklenir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Veigar'ın duvarı",
+    "aciklama": "Mega formdayken rakipler Veigar'ın kafesi gibi alanlara düşerse R ile duvara fırlatmana gerek kalmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Poppy'ye dikkat",
+    "aciklama": "Poppy'nin W'si E zıplamanı ve kaçışını durdurur.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı dövüşçüler",
+     "plan": "Seni yakalayabilen rakiplere karşı E'yi kaçış için sakla."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si zıplamanı keser; E'yi onun W'si bekleme süresindeyken kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Mordekaiser",
+     "plan": "Hareketsizdir; Mini Gnar ile uzaktan dürt ve kaç."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Hareketsizdir; Q ve W ile dürt, Q'sunu E ile atlat."
+    },
+    {
+     "sampiyon": "Gragas",
+     "plan": "E'sinden kaçarsan onu kovalayabilir ya da kaçabilirsin."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Dönüşüm yakınken takım savaşına zorla; değilse savaşı geciktir.",
+   "Mega Gnar'da rakip takımı duvara fırlatacak bir açı ara.",
+   "Mini Gnar'da güvenli mesafeden dürt ve W ile tankları erit.",
+   "Ekibine dönüşüm zamanlamanı haber ver."
+  ],
+  "makro": [
+   "Öfke barını takım savaşlarına göre planla.",
+   "Kenar koridorda Mini Gnar ile baskı kur, savaşlarda Mega Gnar ile katıl.",
+   "Hedef savaşlarından önce öfkeyi doldurmaya çalış."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Bumerang yakalama",
+    "hedef": "Antrenman Modu'nda Q'yu atıp dönüşünü yakalamayı alıştır."
+   },
+   {
+    "adim": "2. W yükleri",
+    "hedef": "Q ve saldırılarla W'yi tetiklemeyi alıştır."
+   },
+   {
+    "adim": "3. Dönüşüm",
+    "hedef": "Öfke doluyken E ile dönüşüp W ve R kullan."
+   },
+   {
+    "adim": "4. Duvar R",
+    "hedef": "Kuklayı duvara fırlatma açılarını öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta öfkeyi savaştan önce doldurmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Savaşın ortasında Mini Gnar'a dönüp savunmasız kalmak.",
+   "Öfke doluyken anlamsız bir anda dönüşmek.",
+   "E'yi saldırıda harcayıp baskınlara açık kalmak.",
+   "Bumerangı yakalamayı ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Gnar",
+    "url": "https://wiki.leagueoflegends.com/Gnar"
+   },
+   {
+    "ad": "Diamond Gnar Guide by Thing in the Ice (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-1-diamond-gnar-guide-thing-in-the-ice-gnar-otp-546377"
+   },
+   {
+    "ad": "Detailed Guide for Every Lane (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-3-detailed-guide-for-every-lane-608860"
+   },
+   {
+    "ad": "Gnar Top Lane OTP Guide (Tacter, PhoenixKola)",
+    "url": "https://www.tacter.com/lol/guides/gnar-6a3321b4"
+   },
+   {
+    "ad": "Mobalytics: Gnar Top rehberi",
+    "url": "https://mobalytics.gg/lol/champions/gnar/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
