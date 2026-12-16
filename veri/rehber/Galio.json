@@ -66,5 +66,282 @@
   "Seviye 6: R ile harita çapında yardım.",
   "İlk eşya sonrası takım savaşı kontrolü.",
   "Büyü hasarlı rakiplere karşı orta oyun gücü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Galio, büyü hasarına karşı çok dayanıklı, alan kontrolü güçlü ve haritanın büyük kısmına R ile uçup takım arkadaşlarını kurtaran bir tank-büyücüdür. Pasifi birkaç saniyede bir bir sonraki saldırısını alan hasarına çevirir; yetenekleri her yeni şampiyona isabet ettiğinde pasifin bekleme süresi kısalır. Q iki rüzgar atar ve birleştikleri yerde bir kasırga oluşur, W şarj edildikçe büyüyen bir alay (taunt) yapar ve pasif olarak büyü hasarı kalkanı verir, E geri adım atıp ileri yumruk atar ve ilk şampiyonu havaya kaldırır, R ise bir müttefikin konumuna inip çevredeki rakipleri havaya kaldırır ve müttefiklere büyü kalkanı verir.",
+   "zorluk": "Orta",
+   "ogrenme": "E - W ile garantili alay, Q ile dalga temizleyip dolaşma ve R'yi müttefiklerin savaşlarına zamanlamak ilk adımlardır.",
+   "tavan": "Usta bir Galio E'yi sırtını duvara vererek geriye doğru kullanıp rakibe tepki süresi bırakmaz, W'yi rakip havadan inmeden hemen önce bırakarak kontrolü zincirler, Sıçra - W ile beklenmedik alaylar yapar, R'yi savaş başlamadan değil rakip girdiği anda kullanır ve R inişinde Zhonya ile savaşı uzatır.",
+   "guclu": [
+    "Büyü hasarına karşı çok dayanıklı; büyücülere karşı güçlü",
+    "R ile haritanın büyük kısmından savaşlara katılma",
+    "E, W ve R ile çok fazla alan kontrolü",
+    "Dolaşma gücü yüksek"
+   ],
+   "zayif": [
+    "Saldırı hasarı veren rakiplere karşı dayanıklılığı düşük",
+    "Takım koordinasyonuna bağımlı; R'yi takip eden olmazsa etkisi düşer",
+    "E ilk şampiyonda durur; rakipler önüne birini sokabilir",
+    "Sürekli hasarı düşük"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dalgayı temizle ve dürt; seviye 5-6'da dolaşmaya hazırlan."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile diğer koridorlardaki savaşlara katılma; dolaşma gücü zirve yapar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Çatışmalarda R ve kontrol yetenekleri ile savaşı belirler."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Ön hat büyücü: girişler ve taşıyıcıları koruma."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dalgayı temizle ve rakibi dürt.",
+     "Pasif ile kısa takaslarda alan hasarı ver."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Kısa takas: E ile havaya kaldır, W'yi şarj et ve bırak, Q ve saldırı.",
+     "Ormancın baskın yaparsa W'yi şarj et ve Sıçra sonrası bırak; Galio W'yi şarj ederken Sıçra kullanamaz."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Dalgayı ittir ve R ile diğer koridorlardaki savaşlara katıl.",
+     "R ile inince hemen W, Q ve E ile ana hedefi kontrol altına al."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı hızla ittir, ardından dolaş ya da R ile katıl.",
+   "Uzağa gitmeden R ile yardım edebilirsin; tam saldırı fırsatı kaybolursa koridora hızla dön.",
+   "Orta koridordaki rakibin bedava çiftçilik yapmasına izin verme.",
+   "Hedeflerden önce R'yi hazır tut."
+  ],
+  "takas": [
+   {
+    "ad": "E - W",
+    "aciklama": "E ile havaya kaldırdıktan sonra W'yi şarj et ve rakip yere inmeden hemen önce bırak; alay garantili isabet eder."
+   },
+   {
+    "ad": "W şarj süresi",
+    "aciklama": "W ne kadar uzun şarj edilirse alayın menzili ve süresi o kadar artar; ama fazla şarj edip rakibi kaçırmak, kısa ve isabetli bir alaydan kötüdür."
+   },
+   {
+    "ad": "Pasif yenileme",
+    "aciklama": "Yeteneklerin her yeni şampiyona isabet ettiğinde pasifin bekleme süresi kısalır; büyü kalkanı engellese bile sayılır."
+   },
+   {
+    "ad": "E yönü",
+    "aciklama": "E ilk şampiyonda ve arazide durur; rakibin kaçış yolunu hedefle."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile havaya kaldır, W'yi şarj edip bırak, Q ve güçlendirilmiş saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra - W",
+    "tuslar": [
+     "F",
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Sıçra ile rakibin yanına gir, hemen W'yi bırak, E'yi geriye doğru kullan, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Duvar E",
+    "tuslar": [
+     "F",
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Sıçra ile duvarın yanına geç ve sırtın duvara dönükken E kullan: geri adım kısalır ve rakibin tepki süresi azalır. İnişte W'yi bırak, Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile giriş",
+    "tuslar": [
+     "R",
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R ile müttefikine in, inişte W'yi şarj et ve bırak, ardından Q, E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Q'yu at ve animasyon sırasında Sıçra ile rakibe yaklaşıp güçlendirilmiş saldırı ile bitir.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W şarjında Sıçra yok",
+    "tuslar": [
+     "F",
+     "W"
+    ],
+    "aciklama": "W'yi şarj ederken Sıçra kullanılamaz; önce Sıçra, sonra W kullan.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R kesilmesi",
+    "aciklama": "R'nin kanallaması yalnızca ilk 1,25 saniyede kontrol yetenekleriyle kesilebilir; bu süreden sonra iniş garantidir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ve yakın görüş",
+    "aciklama": "Yakın görüş (nearsight) etkisi altındayken göremediğin müttefiklere R kullanamazsın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Geriye E",
+    "aciklama": "E'yi geriye doğru kullanmak rakibe daha az tepki süresi verir; ama rakibin Sıçra'sı varsa E'yi kaçış yoluna yönlendir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zhonya ile iniş",
+    "aciklama": "R ile inip W ile alay ettikten sonra Zhonya kullanarak rakip takımı oyalayabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Kasırga",
+    "aciklama": "Q'nun iki rüzgarı birleşince maksimum cana göre hasar veren bir kasırga oluşur; kontrol altındaki rakiplerin üzerine at.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Saldırı hasarlı orta koridorcular",
+     "plan": "Zed, Talon, Yasuo gibi rakiplere karşı büyü kalkanı işe yaramaz; dikkatli oyna ve dolaşarak etki yarat."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Q ile dalgayı temizle ve R ile oyuna etki et."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Büyücü suikastçılar",
+     "plan": "Büyü kalkanın ve dayanıklılığın sayesinde patlama hasarına karşı çok dayanıklısın."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "Büyü hasarı kalkanın ve kontrolün onu durdurur."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaştan önce giriş mi yoksa koruma mı yapacağına karar ver.",
+   "Giriş: kanattan E, W ile alay ve R ile kontrolü uzat.",
+   "Koruma: dalıcılar taşıyıcına atladığında R ile ona in ve rakipleri alay ettir.",
+   "R inişinde rakip takımın kontrollerini üzerine çek ve Zhonya ile hayatta kal."
+  ],
+  "makro": [
+   "Dalgayı ittir ve R ile diğer koridorlara yardım et.",
+   "Işınlanma ile R'yi birleştirerek haritanın her yerine ulaş.",
+   "Hedeflerden önce R'yi hazır tut ve takımınla koordine ol."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - W",
+    "hedef": "Antrenman Modu'nda E ile havaya kaldırıp W'yi tam inişte bırakmayı alıştır."
+   },
+   {
+    "adim": "2. Duvar E",
+    "hedef": "Sırtın duvara dönükken E kullanmayı dene."
+   },
+   {
+    "adim": "3. Sıçra - W",
+    "hedef": "Önce Sıçra sonra W'yi bırakmayı alıştır."
+   },
+   {
+    "adim": "4. R menzili",
+    "hedef": "R'nin menzilini ve iniş süresini öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta dalgayı ittirip R ile dolaşmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi fazla şarj edip rakibi kaçırmak.",
+   "R'yi savaş başlamadan erken kullanıp boşa harcamak.",
+   "Dalgayı ittirmeden dolaşıp kule ve deneyim kaybetmek.",
+   "Saldırı hasarlı rakiplere karşı büyü kalkanına güvenmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Galio",
+    "url": "https://wiki.leagueoflegends.com/Galio"
+   },
+   {
+    "ad": "Mobalytics: Galio kombolar",
+    "url": "https://mobalytics.gg/lol/champions/galio/combos"
+   },
+   {
+    "ad": "Tacter: Galio Mid rehberi",
+    "url": "https://tacter.com/lol/guides/galio-mid-lane-build-guides-runes-items-and-abilities-c88de25a"
+   },
+   {
+    "ad": "Galio Support: I Don't Break Easy (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/updated-december-2025-galio-support-quot-i-dont-break-easy-quot-650271"
+   },
+   {
+    "ad": "The Ultimate Galio Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-ultimate-galio-support-guide-573574"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
