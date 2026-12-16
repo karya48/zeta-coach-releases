@@ -68,5 +68,257 @@
   "Seviye 6: R ile dayanıklı savaşçı.",
   "Ruh parçalarıyla artan can.",
   "Takım savaşında can emerek ön hat."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Swain, uzun savaşlarda güçlenen, rakipleri kendine çeken bir savaş büyücüsüdür; orta, destek, alt ve üst koridorda oynanır. Pasifi Aç Kuş Sürüsü: ölen rakip şampiyonların bıraktığı ruh parçacıklarını kuzgunların toplar; her parçacık seni iyileştirir ve kalıcı can verir. W ile şampiyona isabet etmek ve E ile köke alınan rakibi çekmek de parçacık verir. Q (Ölümün Eli) önündeki koniye birden fazla şimşek atar; aynı hedefe ne kadar çok şimşek değerse o kadar çok hasar verir. W (İmparatorluğun Gözü) uzak bir noktada bir şeytan gözü açar; kısa gecikmeden sonra hasar verir, yavaşlatır ve vurduğu şampiyonları açığa çıkarır. E (Kıpırdama) ileri bir şeytani dalga gönderir; dalga geri dönerken vurduğu rakipleri köke alır. Köke alınan şampiyonları yeniden basarak kendine çekebilirsin. R (Şeytani Yükseliş) şeytan formuna girersin: çevrendeki rakiplerden can çekersin; süre içinde yeniden basarak Şeytan Alevi ile çevrene hasar verip yavaşlatırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E ile kök ve ardından W ile isabeti garantilemeyi (E > W) kas hafızasına alacak kadar çalış. Kök sonrası E'yi tekrar basarak hedefi çek ve Q ile daha çok şimşek isabet ettir.",
+   "tavan": "Usta bir Swain W'yi rakibi çekeceği noktaya önceden koyar, E ile çektikten sonra Q'nun beş şimşeğini birden isabet ettirir, R - Sıçra ile rakip takımın ortasına girip can çeker ve Şeytan Alevi'ni rakibi bitirebileceği ana kadar bekletir.",
+   "guclu": [
+    "Uzun savaşlarda çok dayanıklı",
+    "E ile çekme ve kök",
+    "W ile uzak vizyon ve dürtme",
+    "Parçacıklarla ölçeklenen can"
+   ],
+   "zayif": [
+    "Hareketsiz",
+    "Ağır Yaralar etkisine karşı zayıf",
+    "Erken baskınlara açık",
+    "Uzun menzilli dürtücülere karşı zorlanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "E ile dürtme ve çekme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile tam saldırılar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında R ile can çekme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Parçacıklarla biriken can ve ön hat büyücüsü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E'yi minyonların içinden atarak dürt, kökte çekip saldır.",
+     "Vizyon olmadan ileri gitme."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E > W ile isabeti garantile, E ile çek ve Q.",
+     "Parçacık topla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - Q - R ile tam saldırı.",
+     "Şeytan Alevi'ni bitirme anına sakla."
+    ]
+   }
+  ],
+  "dalga": [
+   "W ile uzaktaki savaşlara ve nesnelere katkı ver.",
+   "Takım savaşlarına yakın kal; uzun savaşlar senin lehine.",
+   "Zhonya's Hourglass ile R sırasında hayatta kal.",
+   "Vizyon olmadan ileri gitme."
+  ],
+  "takas": [
+   {
+    "ad": "E > W",
+    "aciklama": "E ile köke al, hemen W ile isabeti garantile; iki parçacık kazanırsın."
+   },
+   {
+    "ad": "Çekme yönü",
+    "aciklama": "Rakibi W alanından dışarı çekme."
+   },
+   {
+    "ad": "Q yakın mesafe",
+    "aciklama": "Q yakından daha çok şimşek isabet ettirir; E ile çekip Q kullan."
+   },
+   {
+    "ad": "R sırasında ölmek",
+    "aciklama": "R sırasında ölürsen Şeytan Alevi patlamaz; erken kullanmayı düşün."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile köke al, Q ve W ile hasar ver, saldır.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Çekme",
+    "tuslar": [
+     "E",
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E, W ve E ile çek, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E ile köke al, Q ve R ile birden fazla rakipten can çek.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "W",
+     "R",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q ve hemen Sıçra, E, W, R, E ile çek, saldırı ve Şeytan Alevi.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Q en fazla 5 şimşek",
+    "aciklama": "E ile rakibi çektiğinde Q'nun en fazla beş şimşeği aynı hedefe isabet edebilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R - Sıçra - R",
+    "aciklama": "Geç oyunda R - Sıçra - Şeytan Alevi kombosu çok etkilidir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Kaçırılan E",
+    "aciklama": "İlk kök kaçarsa dalganın dönüşünü bekle, E'yi yeniden kullan, sonra hızla W ve Q.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Ağır Yaralar",
+    "aciklama": "Rakipler Ağır Yaralar ile R'nin iyileşmesini azaltır; Zhonya's Hourglass ile hayatta kal.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "W ile dürt ve dalgayı kontrol et."
+    },
+    {
+     "sampiyon": "Erken baskın kuran ormancılar",
+     "plan": "Vizyonla oyna."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçü koridorcular",
+     "plan": "E ile köke alıp uzun savaşa sok."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile birden fazla rakipten can çek.",
+   "E ile kilit hedefleri köke al ve çek.",
+   "W ile uzaktaki rakipleri açığa çıkar.",
+   "Şeytan Alevi'ni bitirme anına sakla."
+  ],
+  "makro": [
+   "Takım savaşlarına yakın kal.",
+   "W ile vizyon ve nesne katkısı sağla.",
+   "Parçacıkları toplamayı ihmal etme."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E > W",
+    "hedef": "Antrenman Modu'nda E > W kalıbını alıştır."
+   },
+   {
+    "adim": "2. Çekme",
+    "hedef": "Köke alınan rakibi E ile çekip Q isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. R",
+    "hedef": "R ve Şeytan Alevi zamanlamasını alıştır."
+   },
+   {
+    "adim": "4. Sıçra girişi",
+    "hedef": "Q - Sıçra - E dizisini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta parçacık toplamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Rakibi W alanından dışarı çekmek.",
+   "Vizyonsuz ileri gitmek.",
+   "R sırasında Şeytan Alevi'ni kullanmadan ölmek.",
+   "E'yi kör atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Swain Mid Ultimate Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-24-swain-mid-ultimate-guide-top-bot-amp-support-also-covered-613182"
+   },
+   {
+    "ad": "MOBAfire: A Support Swain Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-21-a-support-swain-guide-by-a-silver-hardstuck-player-603617"
+   },
+   {
+    "ad": "Tacter: Swain ADC Guide",
+    "url": "https://tacter.com/lol/guides/swain-adc-build-guides-runes-items-and-abilities-afd05b91"
+   },
+   {
+    "ad": "1v9: Swain Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-swain-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "Tacter: Swain Mid Lane Guide",
+    "url": "https://www.tacter.com/lol/guides/swain-mid-lane-build-guides-runes-items-and-abilities-2ce46c44"
+   },
+   {
+    "ad": "MOBAfire: Swain the Manaless King",
+    "url": "https://Mobafire.Com/league-of-legends/build/14-5-swain-the-manaless-king-mid-top-632964"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
