@@ -69,5 +69,282 @@
   "Seviye 6: R ile kontrol.",
   "İlk eşya sonrası güçlü dürtme veya yanık hasarı.",
   "Takım savaşında yayılan kök."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Varus, uzun menzilli dürtme ya da isabette hasar (on-hit) olarak oynanabilen bir nişancıdır; alt koridorda, bazen ortada oynanır. Pasifi Yaşayan İntikam: öldürme ya da asistte kısa süre saldırı hızı kazanırsın. Q (Delici Ok) basılı tutarak şarj edersin; şarj ettikçe menzil ve hasar artar, bıraktığında çizgideki rakiplere hasar verir. Şarj sırasında yavaşlarsın; birkaç saniye içinde bırakmazsan iptal olur ve mananın bir kısmı geri gelir. W (Hastalıklı Sadak) pasif olarak saldırıların ek büyü hasarı verir ve hedefe Hastalık yükü koyar (en fazla 3). Diğer yeteneklerin bu yükleri patlatarak maksimum cana bağlı büyü hasarı verir. Aktif olarak sonraki Q'n hedefin eksik canına göre ek hasar verir. E (Ok Yağmuru) bir alana ok yağdırır; hasar verir, yavaşlatır ve alandakilerin iyileşmesini azaltır. R (Yozlaşma Zinciri) ilk vurduğu şampiyonu köke alan bir dokunaç fırlatır; dokunaç yakındaki diğer şampiyonlara yayılarak onları da köke alır ve azami Hastalık yükü uygular.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce üç saldırı + yetenek ritmini (her üç saldırıdan sonra yükleri bir yetenekle patlat) öğren. Q'yu uzun menzilden isabet ettirmeyi ve R'yi E yavaşlatmasıyla garantilemeyi çalış.",
+   "tavan": "Usta bir Varus yapıyı (öldürücülük ya da isabette hasar) rakip takıma göre seçer, R'den hemen sonra Sıçra ile menzili uzatır, E - R - Q ile yavaşlatma, kök ve ani hasar zincirler, W'yi Q şarjı sırasında kullanarak eksik can hasarını ekler ve takım savaşında Q'yu şarj etmek yerine sürekli saldırarak hasar verir.",
+   "guclu": [
+    "Uzun menzilli Q dürtmesi",
+    "R ile çoklu kök",
+    "Esnek yapılar (öldürücülük / isabette hasar)",
+    "E ile iyileşme azaltma"
+   ],
+   "zayif": [
+    "Hareketliliği yok",
+    "Kötü konumda çabuk cezalandırılır",
+    "Q kaçınca koridor baskısı düşer",
+    "Dalış takımlarına karşı zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q dürtmesi ve E ile takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kök ve tam saldırı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Öldürücülük ile dürtme ya da isabette hasar ile sürekli hasar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R ile takım savaşı kontrolü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E ile başla, takasın başında kullanarak iyileşmeyi azalt.",
+     "Üç saldırı sonra Q ile yükleri patlat."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q ile uzaktan dürt.",
+     "Yükleri patlatmak için yetenekleri isabet ettir; bekleme süreleri geri gelir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - R - Q ile kontrol ve ani hasar.",
+     "R - Sıçra ile menzil uzat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile güvenli mesafeden dalgayı temizle ve dürt.",
+   "Dalış takımlarına karşı arkada kal.",
+   "Yapıyı rakip takıma göre seç.",
+   "Takım savaşında Q şarj etmek yerine sürekli saldır."
+  ],
+  "takas": [
+   {
+    "ad": "Üç saldırı + yetenek",
+    "aciklama": "Her üç saldırıdan sonra bir yetenekle Hastalık yüklerini patlat."
+   },
+   {
+    "ad": "Yetenek isabeti",
+    "aciklama": "Yetenekleri isabet ettirerek bekleme sürelerini geri kazan."
+   },
+   {
+    "ad": "R yükleri",
+    "aciklama": "R azami Hastalık yükü uygular; hemen bir yetenekle patlat."
+   },
+   {
+    "ad": "Takım savaşında Q",
+    "aciklama": "Q'yu uzun süre şarj etmek yerine saldırmaya devam et."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırı, E, iki saldırı ve Q ile yükleri patlat.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı ani hasar",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R ile köke al, hemen Q, saldırı, E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kontrol zinciri",
+    "tuslar": [
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "E ile yavaşlat, R ile köke al ve Q ile bitir.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "R",
+     "F",
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "R ve animasyon sırasında Sıçra, saldırı, E, saldırılar ve Q ile yükleri patlat.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R'nin animasyonu sırasında Sıçra ile menzilini uzat.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Q şarjı sırasında W",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Q'yu şarj ederken W'yi kullanarak Q'ya eksik can hasarı ekleyebilirsin.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Patlatma gecikmesi",
+    "aciklama": "E'den çok kısa süre sonra uygulanan Hastalık yükü de E patlamasına dahil olur.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Bekleme süreleri",
+    "aciklama": "Q ve E ile savaşa başlarsan yükleri patlatacak yetenek kalmaz; ritmi koru.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Yapı seçimi",
+    "aciklama": "Öldürücülük Q - E - W, isabette hasar W - Q - E sırasıyla geliştirilir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "E kaçarsa",
+    "aciklama": "E kaçarsa yükleri Q ya da R ile patlatabilirsin.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Dalış takımları",
+     "plan": "Arkada kal ve R'yi savunmada kullan."
+    },
+    {
+     "sampiyon": "Erken saldırgan nişancılar",
+     "plan": "R ile gir ve yükleri E-Q ile patlat."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tanklar (isabette hasar)",
+     "plan": "W yükleriyle yüzde can hasarı ver."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi birden fazla rakibe yayılacak şekilde kullan.",
+   "E ile iyileşmeyi azalt.",
+   "Üç saldırı + yetenek ritmini koru.",
+   "Arkada kal."
+  ],
+  "makro": [
+   "Q ile nesne savaşlarında dürt.",
+   "Yapıyı rakip takıma göre seç.",
+   "Dalgayı güvenle temizle."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Ritim",
+    "hedef": "Antrenman Modu'nda üç saldırı + yetenek ritmini alıştır."
+   },
+   {
+    "adim": "2. Q",
+    "hedef": "Q'yu uzun menzilden isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. E - R - Q",
+    "hedef": "Kontrol zincirini alıştır."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R'den hemen sonra Sıçra'yı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yetenek isabetine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yükleri patlatmadan yetenekleri harcamak.",
+   "Takım savaşında Q şarj etmek.",
+   "Dalışa karşı R'yi erken harcamak.",
+   "Yanlış yapı seçmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Varus kombolar",
+    "url": "https://mobalytics.gg/lol/champions/varus/combos"
+   },
+   {
+    "ad": "Mobalytics: Varus kombolar (ADC)",
+    "url": "https://mobalytics.gg/lol/champions/varus/combos?igRole=ADC"
+   },
+   {
+    "ad": "Mobalytics: Varus kombolar (genel)",
+    "url": "https://mobalytics.gg/lol/champions/Varus/combos"
+   },
+   {
+    "ad": "MOBAfire: Varus Guide by misterfirstblood",
+    "url": "https://www.mobafire.com/league-of-legends/build/8-4-varus-guide-by-misterfirstblood-522843"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Varus",
+    "url": "https://leagueoflegends.fandom.com/wiki/File:Varus_Champion_Spotlight"
+   },
+   {
+    "ad": "MOBAfire: AMA Simple 1v9 Varus Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/s2026-3-ama-simple-1v9-live-full-guide-updated-650313"
+   },
+   {
+    "ad": "MOBAfire: Varus Guide (8.6)",
+    "url": "https://www.mobafire.com/league-of-legends/build/8-6-varus-guide-by-misterfirstblood-522843"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

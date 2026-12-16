@@ -68,5 +68,259 @@
   "Seviye 3: E-W takası.",
   "Seviye 6: R ile infaz.",
   "İlk eşya sonrası yan koridor baskısı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Urgot, bacaklarındaki pompalı tüfeklerle hasar veren ve rakipleri infaz eden bir menzilli dövüşçüdür; üst koridorda oynanır. Pasifi Yankılanan Alevler: altı bacağının her birinde bir pompalı tüfek vardır ve birlikte etrafını tam bir daire gibi kaplar. Saldırıların ve W, rakibin bulunduğu yöndeki bacağı ateşler; her bacağın kendi bekleme süresi vardır ve hedefin maksimum canına göre hasar verir. Bacakların yönü hiç değişmez; gövden üstte döner. Q (Aşındırıcı Yük) bir alana bomba atar; hasar verir ve yavaşlatır. W (Arındırma) kalkan kazanır, hareketini yavaşlatır ve yakındaki rakiplere otomatik olarak sürekli ateş edersin; Q ya da E ile vurduğun şampiyonları önceliklendirir. Daha yüksek seviyelerde W açık kalır. E (Hor Görme) kalkan kazanıp bir yöne atılırsın; yolundaki minyonları ezersin ve yakaladığın ilk şampiyonu durup arkana fırlatarak sersemletirsin. R (Ölümden Öte Korku) uzun menzilli bir matkap fırlatır; vurduğu şampiyonu yavaşlatır. Hedefin canı eşiğin altına düşerse onu çekip infaz edersin ve çevredeki rakipleri korkutursun.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q ile yavaşlatıp E ile rakibi arkana fırlatmayı, sonra W ile bacakları ateşlemek için rakibin etrafında dönmeyi öğren. R'yi düşük canlı hedeflere sakla.",
+   "tavan": "Usta bir Urgot E sırasında Sıçra ile açısını değiştirir, E isabet edince Q ya da R'yi sıraya koyarak garantiler, rakibin etrafında dönerek farklı bacakları ateşler, önüne bakan bacakları nişancıya, yan bacakları desteğe saklar ve R infazıyla çevredekileri korkutup takım savaşını çevirir.",
+   "guclu": [
+    "Bacaklarla yüzde can hasarı",
+    "Q, E ve R ile çok kontrol",
+    "R ile infaz ve korkutma",
+    "Güçlü takım savaşı"
+   ],
+   "zayif": [
+    "Yavaş ve kitelenebilir",
+    "Baskınlara açık (dalgayı otomatik iter)",
+    "Üç yeteneği beceri atışı",
+    "Bazı eşleşmelerde seviye 3-9 arası zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme; bazı eşleşmelerde zor."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile infaz."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Bacaklarla yüzde can hasarı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşlarında güçlü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dürt ve güvenli mesafeden çiftçilik yap.",
+     "Q - E ile tam saldırı ara."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q ile yavaşlat, E ile fırlat, W ve saldırılarla bacakları ateşle.",
+     "Dalga otomatik itildiği için baskına dikkat et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakip infaz eşiğine inince R.",
+     "E - Sıçra ile tam saldırı."
+    ]
+   }
+  ],
+  "dalga": [
+   "Bacaklar dalgayı otomatik iter; dondurmak zordur.",
+   "Vizyonla baskınlara karşı korun.",
+   "Yan koridorda itiş ve düello.",
+   "R'yi dağınık rakiplere savaş sonunda kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Bacak yönleri",
+    "aciklama": "Bacakların yönü değişmez; rakibin etrafında dönerek farklı bacakları ateşle."
+   },
+   {
+    "ad": "E fırlatması",
+    "aciklama": "E rakibi arkana atar; ön ve arka bacakları hemen ateşleyebilirsin."
+   },
+   {
+    "ad": "W önceliği",
+    "aciklama": "Q ve E ile vurduğun şampiyonlar W'nin öncelikli hedefi olur."
+   },
+   {
+    "ad": "R eşiği",
+    "aciklama": "R'yi erken kullanırsan süre bitebilir; düşük canlı hedeflere kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q ile yavaşlat, E ile fırlat, W ile kilitlen ve saldırılarla bacakları ateşle.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Taşıyıcıya E, W ile kilitlen, bacakları ateşle ve R ile infaz.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E'yi başlat ve atılım sırasında Sıçra ile yörüngeni değiştir ya da yaklaş.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E sonrası sıralama",
+    "tuslar": [
+     "E",
+     "Q / R"
+    ],
+    "aciklama": "E isabet edince Q ya da R'yi sıraya koyarak isabetini garantile.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Bacak yönleri sabit",
+    "aciklama": "Bacaklar hiç yön değiştirmez; kuzeydoğuya bakan bacak hep kuzeydoğuya bakar.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "2v2 bacak yönetimi",
+    "aciklama": "Öne bakan bacakları nişancıya, yandakileri desteğe sakla.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Korkutma",
+    "aciklama": "R ile infaz ettiğinde çevredeki rakipler korkar; bu çifte öldürme sağlayabilir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "E kalkanı ve kaçış",
+    "aciklama": "E kalkan verir ve tek hareket aracındır; baskından kaçarken sakla.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kiting yapan menzilliler",
+     "plan": "Q ile yavaşlat ve E'yi garantile."
+    },
+    {
+     "sampiyon": "Uzun takaslarda güçlü dövüşçüler",
+     "plan": "Ölümcül Tempo ve Fatih kullananlar sana dönebilir; kısa takaslar yap."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yavaş tanklar",
+     "plan": "Bacaklarla yüzde can hasarı ver."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile taşıyıcıyı yakala.",
+   "Rakiplerin etrafında dönerek bacakları ateşle.",
+   "R ile infaz et ve çevreyi korkut.",
+   "W ile ön hatta dayan."
+  ],
+  "makro": [
+   "Yan koridorda baskı.",
+   "Takım savaşlarında ön hat.",
+   "Vizyonla baskınlardan korun."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Bacaklar",
+    "hedef": "Antrenman Modu'nda rakibin etrafında dönerek bacakları ateşlemeyi alıştır."
+   },
+   {
+    "adim": "2. Q - E",
+    "hedef": "Q ile yavaşlatıp E isabetini alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra",
+    "hedef": "E sırasında Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "R eşiğini ve zamanlamasını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta bacak yönetimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Aynı bacaktan ateş etmeye çalışmak.",
+   "R'yi erken kullanmak.",
+   "Vizyonsuz itip baskın yemek.",
+   "E'yi girişte harcayıp kaçışsız kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Urgot Guide (barnhak): Mechanics",
+    "url": "https://barnhak.github.io/Urgot-guide/mechanics"
+   },
+   {
+    "ad": "League of Legends Wiki: Urgot",
+    "url": "https://wiki.leagueoflegends.com/en-us/Urgot?oldid=3984558"
+   },
+   {
+    "ad": "MOBAfire: Urgot Guide (577434)",
+    "url": "https://www.mobafire.com/league-of-legends/build/577434"
+   },
+   {
+    "ad": "MetaBot: Urgot Guide",
+    "url": "https://metabot.gg/en/league/champion/Urgot/guide?build=5"
+   },
+   {
+    "ad": "MetaBot: Urgot",
+    "url": "https://metabot.gg/en/league/champion/Urgot/guide"
+   },
+   {
+    "ad": "lolstats: Urgot Guide",
+    "url": "https://lolstats.gg/champions/urgot/guide/bot"
+   },
+   {
+    "ad": "MOBAfire: CrabGod Urgot",
+    "url": "https://www.mobafire.com/league-of-legends/build/crabgod-534395"
+   },
+   {
+    "ad": "MOBAfire: GoliathGames' Ultimate Guide to Urgot",
+    "url": "https://www.mobafire.com/league-of-legends/build/554383"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
