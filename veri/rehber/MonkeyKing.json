@@ -80,5 +80,292 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Crushing Blow"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Wukong, klonuyla rakipleri yanıltan ve R'sini iki kez kullanarak toplu havaya kaldırma yapan bir dövüşçüdür; ormanda ve üst koridorda oynanır. Pasifi Taş Deri: şampiyonlar ve canavarlarla savaşırken yük biriktirir, zırh ve maksimum cana bağlı can yenilenmesi kazanırsın. Q bir sonraki saldırına menzil ve ek hasar ekler, zırhı düşürür ve saldırı zamanlayıcısını sıfırlar; sen ya da klonun her hasar verdiğinde bekleme süresi 0,5 saniye azalır. W görünmez olup bir yöne atılırsın ve arkanda rakiplere saldıran, daha az hasar veren bir klon bırakırsın; klon senin kullandığın Q, E ve R'yi taklit eder. E bir hedefe atılır, yanında klonlar yakındaki rakiplere de vurur ve saldırı hızı kazanırsın. R kısa süre dönerek çevrendeki rakipleri havaya kaldırır; kısa süre içinde ikinci kez kullanılabilir.",
+   "zorluk": "Kolay",
+   "ogrenme": "E - saldırı - W - saldırı - Q ile takas yapmak, R'yi iki kez kullanarak uzun havaya kaldırma yapmak ve W klonuyla rakipleri yanıltmak ilk adımlardır.",
+   "tavan": "Usta bir Wukong Q'yu E ya da W ile animasyon iptali yaparak daha fazla hasar verir, R dönerken W ile klonunu döndürmeye devam ettirip kendi konumunu değiştirir, W ile Morgana Q'su, Blitzcrank kancası gibi mermileri klonuna yedirir ve R'yi rakibin atılımını harcamasını bekleyerek zamanlar.",
+   "guclu": [
+    "R ile iki kez toplu havaya kaldırma",
+    "W klonuyla yanıltma",
+    "Fiziksel hasar ağırlıklı rakiplere karşı dayanıklı",
+    "Q sıfırlamasıyla uzun savaşlarda güçlü"
+   ],
+   "zayif": [
+    "Büyü hasarı ağırlıklı rakiplere karşı daha zayıf",
+    "R kısa menzilli; giriş gerektirir",
+    "Uzaklaştırılmaya karşı savunmasız",
+    "Takım takibi olmadan R'nin etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "E - saldırı ile takas."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "İki R ile baskın ve takım savaşı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşlarında toplu havaya kaldırma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Giriş ve kontrol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E ile saldırı takasları yapabilirsin.",
+     "Seviye 2-3'te E - saldırı - W - saldırı - Q takası ara."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Rakip klonuna vururken birkaç saldırı daha vur.",
+     "Q'yu E ya da W ile animasyon iptali yaparak kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: E - saldırı - W - saldırı - Q - R - saldırı - R - saldırı - Q.",
+     "R'yi rakibin atılımını harcamasını bekleyerek zamanla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Klonunla kuleyi yanılt; kule atışlarını klona yedirebilirsin.",
+   "Ormanda raptorlara saldırıp W ile duvarı aşınca klon onlara vurur ve Q bekleme süresi azalır.",
+   "Takım savaşlarında R ile toplu havaya kaldır.",
+   "Yan koridorda baskı yap."
+  ],
+  "takas": [
+   {
+    "ad": "Klon taklidi",
+    "aciklama": "Klon Q, E'nin saldırı hızı ve R'yi taklit eder; klonun R'si de havaya kaldırır."
+   },
+   {
+    "ad": "Q sıfırlama",
+    "aciklama": "Q saldırıyı sıfırlar ve diğer yetenekleri animasyonu sırasında kullanabilirsin."
+   },
+   {
+    "ad": "R tekrarı",
+    "aciklama": "R kısa sürede ikinci kez kullanılabilir; ama aynı kullanımda zaten vurulan rakipleri tekrar havaya kaldırmaz."
+   },
+   {
+    "ad": "Pasif yükleri",
+    "aciklama": "Pasif yüklerini hızla doldurmak için E ile gir, saldır ve Q ile sıfırla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basit takas",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile hedefe atıl, saldırı, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Klon takası",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E, saldırı, W, saldırı ve Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "R",
+     "AA",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E, saldırı, W, saldırı, Q, R, saldırı, ikinci R, saldırı ve Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "F",
+     "E",
+     "Q",
+     "R",
+     "AA",
+     "W",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Sıçra ile E, Q, R, saldırı, W, Q ve ikinci R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q animasyon iptali",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q'yu E ya da W ile iptal ederek daha fazla hasar ver.",
+    "kaynak": 4
+   },
+   {
+    "ad": "R sırasında W",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "R dönerken W kullanırsan klonun dönmeye devam eder, sen de konumunu değiştirirsin.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Atılımda yetenek",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "W atılımı sırasında tüm yeteneklerini kullanabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Mermi engelleme",
+    "aciklama": "W klonuyla Morgana Q'su, Blitzcrank kancası ve Maokai R'si gibi mermileri klonuna yedirebilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Raptor hilesi",
+    "aciklama": "Raptorlara saldırıp W ile duvarı aşarsan klon onlara saldırır ve baskına giderken Q'nun bekleme süresi azalır.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Görünmezlik",
+    "aciklama": "W'den sonra saldırmak görünmezliği saldırı hazırlığının sonunda bozar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Klon ve müttefik",
+    "aciklama": "Klon, müttefiklerin otomatik hedefli etkilerinden (ör. İyileştirme) etkilenebilir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Büyü hasarı ağırlıklı rakipler",
+     "plan": "Pasifin zırh verir; büyü direnci eşyalarına ihtiyacın olabilir."
+    },
+    {
+     "sampiyon": "Uzaklaştıran rakipler",
+     "plan": "R menzilin kısa; E ile yaklaş."
+    },
+    {
+     "sampiyon": "Ekko",
+     "plan": "W'sinin içine girip çıkarak ve klonunla yeteneklerinden kaç."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Fiziksel hasar ağırlıklı dövüşçüler",
+     "plan": "Pasifinle dayanıklısın; uzun savaşları kazanırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile gir ve iki R ile toplu havaya kaldır.",
+   "Klonunla rakipleri yanılt.",
+   "Taşıyıcıları hedef al.",
+   "Takımının takibini bekle."
+  ],
+  "makro": [
+   "R ile baskın yap.",
+   "Takım savaşlarını başlat.",
+   "Yan koridorda baskı yap."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E - saldırı - Q kombosunu alıştır."
+   },
+   {
+    "adim": "2. İki R",
+    "hedef": "R'yi iki kez kullanmayı alıştır."
+   },
+   {
+    "adim": "3. Klon",
+    "hedef": "W ile klon yanıltmasını alıştır."
+   },
+   {
+    "adim": "4. R - W",
+    "hedef": "R sırasında W kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi rakip atılımları hazırken kullanmak.",
+   "Klonu boşa harcamak.",
+   "Büyü hasarı ağırlıklı takımlara karşı yalnızca zırh almak.",
+   "Takım takibi olmadan girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Wukong",
+    "url": "https://wiki.leagueoflegends.com/Wukong"
+   },
+   {
+    "ad": "New Reworked Wukong Guide (Mobalytics)",
+    "url": "https://mobalytics.gg/blog/lol-how-to-play-wukong-new-rework-guide/"
+   },
+   {
+    "ad": "Mobalytics: Wukong kombolar",
+    "url": "https://mobalytics.gg/lol/champions/monkeyking/combos"
+   },
+   {
+    "ad": "Wukong 101 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/wukong-101-598549"
+   },
+   {
+    "ad": "PerfectPowers' Jungle Wukong Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-3-perfectpowers-jungle-wukong-guide-622036"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
