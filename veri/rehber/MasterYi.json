@@ -82,5 +82,280 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. W'yi çok kısa kanallayıp hemen kesersen de saldırı zamanlayıcın sıfırlanır. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Meditate"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Master Yi, saldırı hızı ve gerçek hasarla rakipleri hızla eriten, öldürme ve asistlerle bekleme süreleri azalan bir ormancı-taşıyıcıdır. Pasifi Çift Vuruş: art arda saldırılarla yük biriktirir; yükler dolunca sonraki saldırın iki kez vurur (ikinci vuruş daha az hasar verir). Q hedeflenemez olup birden fazla rakibe ışınlanarak vurur; her saldırı Q'nun bekleme süresini azaltır. W kanallayarak iyileşir ve aldığın hasarı azaltır; bu sırada E ve R'nin süresi durur ve Çift Vuruş yükü kazanırsın. W ayrıca saldırı zamanlayıcısını sıfırlar. E birkaç saniye boyunca saldırılarına gerçek hasar ekler. R saldırı ve hareket hızı verir, yavaşlatmalara karşı bağışık yapar; öldürme ve asistler diğer yeteneklerinin bekleme süresini büyük ölçüde azaltır ve R'nin süresini uzatır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q'yu tehlikeli yeteneklerden kaçmak için kullanmak, takım savaşına kontrol yetenekleri harcandıktan sonra girmek ve saldırı - W - saldırı ile saldırıyı sıfırlamak ilk adımlardır.",
+   "tavan": "Usta bir Master Yi Q'yu rakibin en tehlikeli yeteneği (Yasuo Q, Jax E gibi) geldiği anda kullanarak hem kaçar hem hasar verir, Q'yu kontrolün süresini azaltmak için olabildiğince geç kullanır, E'yi saldırı animasyonu başladıktan sonra açarak daha fazla gerçek hasar verir ve takım savaşında R sıfırlamalarıyla zincirleme öldürmeler yapar.",
+   "guclu": [
+    "Yüksek sürekli hasar ve gerçek hasar",
+    "R sıfırlamalarıyla takım savaşı temizliği",
+    "Q ile yetenekten kaçma",
+    "Kolay öğrenilir"
+   ],
+   "zayif": [
+    "Sert kontrole karşı çok savunmasız",
+    "Kırılgan",
+    "Erken baskınlarda zayıf",
+    "Takımının giriş yapmasına bağımlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Çiftçilik yap; erken baskınlar zayıftır."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kovalama ve sıfırlamalar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "İki eşyadan sonra çatışmaları domine et."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Kontrol yetenekleri harcandıktan sonra takım savaşlarını temizle; oyunu hızlı bitirmeye çalış."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Kamplara önce saldır, sonra Q; aksi halde canavarlar ilk vuruşlarda canlarını yenileyebilir.",
+     "Ormanda W'yi gereksiz harcama."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Q'yu baskınlarda boşa harcama; tehlikeli yetenekleri kaçırmak için sakla.",
+     "Çiftçiliğe öncelik ver ve ölçeklen."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile yavaşlatma bağışıklığı alıp kovala.",
+     "Kontrol yetenekleri harcandıktan sonra çatışmaya gir."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ormanı hızlıca temizle ve ölçeklen.",
+   "Yan koridorlarda bölünmüş itiş yap.",
+   "Takım savaşlarına takımın giriş yaptıktan sonra katıl.",
+   "Oyunu hızlı bitirmeye çalış; geç oyunda hatalar affedilmez."
+  ],
+  "takas": [
+   {
+    "ad": "Q zamanlaması",
+    "aciklama": "Q'yu rakibin en tehlikeli yeteneğinden kaçmak için kullan; Q sırasında zamanla hasar veren etkiler seni öldürebilir."
+   },
+   {
+    "ad": "W saldırı sıfırlama",
+    "aciklama": "Saldırı - W - saldırı ile saldırıyı sıfırla; W ayrıca Çift Vuruş yükü verir."
+   },
+   {
+    "ad": "E zamanlaması",
+    "aciklama": "E'yi saldırı animasyonu başladıktan sonra aç; daha fazla gerçek hasar verirsin."
+   },
+   {
+    "ad": "R sıfırlaması",
+    "aciklama": "Öldürme ve asistler diğer yeteneklerinin bekleme süresini büyük ölçüde azaltır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Saldırı sıfırlama",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Saldırı, hemen W ile sıfırla ve saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Normal savaş",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "İlk saldırıdan önce E, iki saldırı daha, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tek atış",
+    "tuslar": [
+     "R",
+     "F",
+     "AA",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Pasifi bir kez yükle, R ve Sıçra ile hedefe, saldırı sırasında E, W ile sıfırla ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı patlama",
+    "tuslar": [
+     "R",
+     "F",
+     "AA",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R - Sıçra, saldırı - E, W, saldırı, Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W sıfırlama",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "Saldırıdan hemen sonra W'yi kısa basarak saldırıyı sıfırla.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q içinde R ve E",
+    "tuslar": [
+     "Q",
+     "R",
+     "E"
+    ],
+    "aciklama": "Q sırasında E ve R kullanabilirsin; Q her vurduğunda E ve R'nin süresi yenilenir.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q geç kullanım",
+    "aciklama": "Kontrolün süresini azaltmak için Q'yu olabildiğince geç kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q ve kalkan",
+    "aciklama": "Q'nun saldırı etkisi engellenebilir ya da savuşturulabilir; Q'nun ana hasarı Master Yi yeniden ortaya çıktıktan sonra uygulanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kule hasarı",
+    "aciklama": "Kule atışı gelmeden W'ye basarak kule hasarını azaltabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Kamp sıfırlama",
+    "aciklama": "Kamplara önce saldır, sonra Q; aksi halde canavarlar canını yenileyebilir.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sert kontrol sahibi takımlar",
+     "plan": "Kontroller harcanana kadar bekle."
+    },
+    {
+     "sampiyon": "Erken istilacılar",
+     "plan": "Erken oyunda zayıfsın; dikkatli ol."
+    },
+    {
+     "sampiyon": "Jax",
+     "plan": "E'si saldırılarını savuşturur; Q ile E'sinden kaç."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kontrolsüz takımlar",
+     "plan": "Rakipler seni durduramaz; zincirleme öldür."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımın giriş yaptıktan sonra gir.",
+   "Kırılgan taşıyıcıları hedef al.",
+   "Q ile tehlikeli yeteneklerden kaç.",
+   "R sıfırlamalarıyla zincirleme öldür."
+  ],
+  "makro": [
+   "Ölçeklen ve bölünmüş itiş yap.",
+   "Oyunu hızlı bitirmeye çalış.",
+   "Kontrol yeteneklerinin harcandığını takip et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W sıfırlama",
+    "hedef": "Antrenman Modu'nda saldırı - W - saldırı kombosunu alıştır."
+   },
+   {
+    "adim": "2. E zamanlaması",
+    "hedef": "E'yi saldırı animasyonu başladıktan sonra açmayı alıştır."
+   },
+   {
+    "adim": "3. Q zamanlaması",
+    "hedef": "Q ile yetenek kaçırmayı alıştır."
+   },
+   {
+    "adim": "4. Tek atış",
+    "hedef": "R - Sıçra - saldırı - E - W kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta takım savaşına geç girmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Takım savaşına ilk girmek.",
+   "Q'yu baskınlarda boşa harcamak.",
+   "Kontrol yeteneklerine yakalanmak.",
+   "Oyunu uzatmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Master Yi",
+    "url": "https://wiki.leagueoflegends.com/en-us/Master_Yi"
+   },
+   {
+    "ad": "S15 Master Yi Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s15-7-master-yi-guide-646405"
+   },
+   {
+    "ad": "The Best Master Yi Guide by Suseri (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s15-the-best-master-yi-guide-520380"
+   },
+   {
+    "ad": "Master Yi Jungle Build Guides (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/master-yi-jungle-build-guides-runes-items-and-abilities-bd205fb3"
+   },
+   {
+    "ad": "A five minute guide to Master Yi (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-five-minute-guide-to-master-yi-569664"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

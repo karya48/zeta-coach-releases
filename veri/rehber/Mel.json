@@ -68,5 +68,269 @@
   "Seviye 6: R ile uzaktan infaz.",
   "Büyü gücü eşyalarıyla yük birikimi.",
   "Geç oyun: takım savaşında toplu infaz."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Mel, düşmanları uzaktan yıpratıp bir infaz eşiğinin altına düşürerek öldüren ve W'si ile mermileri geri yansıtan bir büyücüdür; orta koridorda ve destek rolünde oynanır. Pasifi Kavurucu Parlaklık: her yetenek kullanımı sonraki saldırına ek mermiler verir (en fazla 9); saldırı ve yeteneklerin rakibe Ezici yükü koyar. Rakibin canı bu yüklerin oluşturduğu eşiğin altına düşerse Mel'in sonraki vuruşu onu infaz eder; eşik rakibin can çubuğunda ve başının üstünde görünür. Q bir alana art arda patlayan mermiler atar. W kısa süre etrafında bir bariyer oluşturur; hasar almazsın, hız kazanırsın ve çarpan rakip mermilerini sahibine yansıtırsın. E bir küre atar; merkezdeki rakipleri kökler, çevresini yavaşlatır ve zamanla hasar verir. R Ezici yükü taşıyan tüm rakiplere mesafeden bağımsız olarak vurur; yük sayısı arttıkça hasar artar. 26.3 yamasında W ve E zayıflatıldı.",
+   "zorluk": "Orta",
+   "ogrenme": "Q'yu sürekli kullanarak yük biriktirmek, yetenekler arasında saldırı vurmak, W'yi rakibin en güçlü mermisine saklamak ve infaz eşiğini izleyip R'yi doğru zamanda kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Mel rakibin güçlü mermisini (ör. bir nişancının R'si) W ile yansıtıp hemen karşı saldırıya geçer, E kökü sırasında Q'nun tüm mermilerini isabet ettirir, R'yi rakipler eşiğin altına düşecekken kullanarak birden fazla infaz yapar ve takım savaşında birçok rakibe yük biriktirir.",
+   "guclu": [
+    "Uzun menzilli dürtme",
+    "W ile mermileri yansıtma ve hasar almama",
+    "İnfaz mekaniği",
+    "R ile mesafeden bağımsız takım hasarı"
+   ],
+   "zayif": [
+    "Hareketliliği yok",
+    "Doğal iyileşmesi yok",
+    "W yanlış zamanda kullanılırsa çok savunmasız",
+    "26.3 yamasıyla W ve E zayıfladı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ile dürt ve yük biriktir."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile infaz tehdidi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında birçok rakibe yük biriktir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Uzaktan dürtme ve R ile toplu hasar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu bekleme süresi bittikçe kullan; birkaç mermi isabeti yeter.",
+     "Yetenekler arasında saldırıyla ek mermileri vur."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile kökle, Q ile tüm mermileri isabet ettir ve saldır.",
+     "W'yi rakibin en güçlü mermisine sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakipler eşiğin altına düşecekken R kullan.",
+     "Düşük canlı rakipleri uzaktan infaz et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve E ile dalgayı hızla it.",
+   "Uzaktan dürterek rakibi geri çekilmeye zorla.",
+   "Takım savaşlarında birden fazla rakibe yük biriktir.",
+   "Çalıları yeteneklerle kontrol et."
+  ],
+  "takas": [
+   {
+    "ad": "Yük ve infaz",
+    "aciklama": "Her vuruş Ezici yükü koyar; rakibin canı eşiğin altına düşerse sonraki vuruşun infaz eder."
+   },
+   {
+    "ad": "W yansıtma",
+    "aciklama": "W, mermi olarak atılan yetenekleri yansıtır; genel kural: Yasuo'nun Rüzgar Duvarı'nın engelleyebildiği her şeyi Mel de yansıtabilir. Mermi olmayan yetenekler yansıtılmaz."
+   },
+   {
+    "ad": "Saldırı örme",
+    "aciklama": "Her yetenekten sonra saldır; ek mermiler daha fazla yük biriktirir."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R'yi rakipler infaz eşiğine yaklaştığında kullan; birden fazla rakibi aynı anda infaz edebilirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile yavaşlat ya da kökle, Q ile hasar ve yük, saldırıyla yük ekle.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Her yetenek arasında saldır; rakip eşiğin altına düşünce R.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Yansıtma karşı saldırısı",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Rakip yeteneğini yansıt, hemen saldırı - Q - E ile karşılık ver.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Uzun patlama",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Sürekli yük biriktir ve R'yi aceleye getirme.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı örme",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Her yetenekten sonra saldırarak pasif mermilerini kullan.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Eşik göstergesi",
+    "aciklama": "R'nin hasarı rakibi infaz eşiğinin altına düşürecekse işaret koyulaşır ve parlar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q isabet",
+    "aciklama": "Q'nun tüm mermilerini isabet ettirmeye çalışma; bir iki isabet yük için yeterlidir. E ya da takım arkadaşının kontrolüyle birleştir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Rakibe karşı",
+    "aciklama": "Mel'e karşı oynarken güçlü mermilerini W kullanılana kadar sakla; düşük canla koridorda kalma.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "26.3 değişikliği",
+    "aciklama": "26.3 yamasında W süresi kısaldı, mana maliyeti arttı ve E kök süresi düştü; W'yi daha dikkatli zamanla.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "Hareketliliğin yok; W'yi dalışlarına sakla."
+    },
+    {
+     "sampiyon": "Mermisiz yetenekleri olan rakipler",
+     "plan": "W yansıtamaz; dikkatli ol."
+    },
+    {
+     "sampiyon": "Irelia ve yakın dövüş dalışçıları",
+     "plan": "Mermi kullanmadıkları için W yansıtmaz; yalnızca hasar almama ve hız için kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Büyük mermi tabanlı büyücüler",
+     "plan": "W ile güçlü yeteneklerini yansıt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Arka hatta kal ve birçok rakibe yük biriktir.",
+   "W'yi en tehlikeli mermiye sakla.",
+   "R ile eşiğin altındaki rakipleri infaz et.",
+   "E ile dalışçıları kökle."
+  ],
+  "makro": [
+   "Uzaktan dürterek baskı yap.",
+   "Takım savaşlarında yük biriktir.",
+   "Düşük canlı rakipleri infaz et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı örme",
+    "hedef": "Antrenman Modu'nda her yetenekten sonra saldırmayı alıştır."
+   },
+   {
+    "adim": "2. E - Q",
+    "hedef": "E kökü sırasında Q'yu isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. W zamanlaması",
+    "hedef": "W'yi gelen mermiye zamanlamayı alıştır."
+   },
+   {
+    "adim": "4. R eşiği",
+    "hedef": "İnfaz eşiğini izleyip R'yi zamanlamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W'yi doğru yeteneğe saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi önemsiz yeteneklere harcamak.",
+   "Saldırı örmeden yetenek kullanmak.",
+   "R'yi eşik görülmeden kullanmak.",
+   "Suikastçılara karşı ileride durmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Mel",
+    "url": "https://wiki.leagueoflegends.com/Mel"
+   },
+   {
+    "ad": "Mel Mid Lane Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/mel-mid-lane-build-guides-runes-items-and-abilities-2acc16db"
+   },
+   {
+    "ad": "Evandabank's Grandmaster Mel Midlane Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/evandabanks-grandmaster-mel-midlane-guide-648010"
+   },
+   {
+    "ad": "Mel Tips (MetaBot)",
+    "url": "https://metabot.gg/en/league/champion/Mel/tips"
+   },
+   {
+    "ad": "Mel Expert Guide (Wild Rift Core)",
+    "url": "https://wildriftcore.com/en/champions/mel/tips/"
+   },
+   {
+    "ad": "26.3 Mel changes (U.GG)",
+    "url": "https://u.gg/lol/news/lol-26-3-mel-nerfs-buffs"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
