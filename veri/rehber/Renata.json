@@ -67,5 +67,270 @@
   "Seviye 2-3: Q-E takasları.",
   "Seviye 6: R ile takım savaşı.",
   "Takım savaşında W ile taşıyıcı kurtarma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Renata Glasc, takım savaşlarını tersine çevirebilen bir kontrol destektir. Pasifi Kaldıraç: temel saldırıların ek hasar verir ve rakibi işaretler; dostların işaretli rakibe hasar verince işaret patlar ve ek hasar verir. Q bir mermi fırlatır ve ilk vurduğu rakibi köke alır; kök sürerken yeniden basarak hedefi seçtiğin yöne fırlatırsın (duvarların içinden geçmez). Fırlatılan bir şampiyon, çarptığı rakiplere hasar verip onları kısa süre sersemletir. W (Kurtarma) bir dost şampiyona giderek artan saldırı ve rakiplere doğru hareket hızı verir; dost bu sürede ölecek olursa canı doldurulur ama birkaç saniye içinde yanarak ölmeye başlar. Bu sürede bir şampiyon öldürmesine katılırsa kurtulur. E (Sadakat Programı) iki roket gönderir; dostlara kalkan verir, rakiplere hasar verip onları yavaşlatır. R (Düşmanca Devralma) ilerleyen bir kimyasal dalga gönderir; çarptığı rakipler çılgına döner ve en yakındaki hedeflere saldırır: önce kendi takım arkadaşlarına, sonra tarafsız birimlere, sonra senin takımına ve en son sana.",
+   "zorluk": "Orta",
+   "ogrenme": "Q'yu dalışçıları takımından uzağa fırlatmak için, W'yi yalnızca gerçek takım savaşlarında kullanmayı öğren; R'yi rakipler birbirine yakınken atmak sonraki adımdır.",
+   "tavan": "Usta bir Renata R'nin ardından hemen Sıçra ile açıyı değiştirip birden fazla rakibi çılgına çevirir, Q ile bir rakibi diğer rakiplerin üzerine fırlatarak çoklu sersemletme yapar, W'yi dostunun ölmek üzere olduğu ama öldürme alabileceği ana zamanlar ve takımına W sırasında geri çekilmemesi gerektiğini bildirir.",
+   "guclu": [
+    "R ile takım savaşını tersine çevirme",
+    "Q ile güçlü uzaklaştırma ve koruma",
+    "W ile dostuna ikinci şans",
+    "Hem saldırı hem savunma yetenekleri"
+   ],
+   "zayif": [
+    "Dayanıksız ve hareketsiz",
+    "W'nin işe yaraması için takımın öldürme alması gerekir",
+    "Q kaçarsa savunmasız kalır",
+    "R'nin uzun bekleme süresi"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ve pasif ile koridor baskısı."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridor savaşlarını çevirme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşları ve nesne savaşları."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R ve W ile savaşları belirler."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Pasif işaretiyle dürt; nişancın işareti patlatsın.",
+     "Q'yu ormancı ya da dalışçıya karşı sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q - Q - saldırı ile takas yap.",
+     "Q ile rakibi kulene doğru fırlat."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi rakipler birbirine yakınken at.",
+     "R - Q - Q - E ile koridor savaşını kazan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Gezintilerde W ve Q-E ile orta koridor ve orman çatışmalarına destek ol.",
+   "Takım arkadaşlarına W mekanizmasını anlat: W açıkken kaçmasınlar, öldürme alsınlar.",
+   "Q'yu tanklara ve ormancılara karşı savunma için sakla.",
+   "Arkada kal; hareket yeteneğin yok."
+  ],
+  "takas": [
+   {
+    "ad": "Q fırlatma",
+    "aciklama": "Q'yu yalnızca girişte değil, taşıyıcına koşan tankları ve ormancıları uzaklaştırmak için de kullan."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi küçük çatışmalarda harcama; dostun öldürme alabileceği bir savaşa sakla."
+   },
+   {
+    "ad": "R yönü",
+    "aciklama": "R'yi rakipler birbirine yakınken at; birbirlerine saldırırlar."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "İşaretli rakibe dostlarının vurmasını sağla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "Q",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile yavaşlat, Q ile köke al, yeniden basıp fırlat ve saldır.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - R",
+    "tuslar": [
+     "Q",
+     "Q",
+     "R",
+     "E"
+    ],
+    "aciklama": "Q ile köke al ve fırlat, sonra R ve E.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R'yi kullan, hemen Sıçra, iki kez Q, saldırı, E ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Dost güçlendirme",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, W ile dostunu güçlendir, saldırı, E, saldırı, iki kez Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R'nin hemen ardından Sıçra ile açıyı değiştirerek rakiplerin kaçmasını zorlaştırırsın.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Çılgınlık önceliği",
+    "aciklama": "Çılgına dönen rakipler önce kendi takım arkadaşlarına, sonra tarafsız birimlere, sonra senin takımına ve en son sana saldırır.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Q kök şartı",
+    "aciklama": "Kök uygulanmazsa Q'nun bağlantısı da kurulmaz; fırlatma için önce kökü tutturman gerekir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q duvarlar",
+    "aciklama": "Q'nun fırlatması duvarların içinden geçmez.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "W ile savaşma",
+    "aciklama": "W açıkken dostun geri çekilmemeli, savaşmaya devam edip öldürme almalıdır.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücü destekler",
+     "plan": "Hareketsizsin; çalıları kullan ve Q'yu sakla."
+    },
+    {
+     "sampiyon": "Uzaktan girişçiler",
+     "plan": "Q ile girişlerini bozmaya çalış."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüş girişçileri",
+     "plan": "Q ile uzaklaştır ve R ile takımına saldırt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi rakip takım toplanmışken at.",
+   "Q ile taşıyıcına dalanları uzaklaştır.",
+   "W'yi kilit taşıyıcına ver.",
+   "E ile kalkan ver ve rakipleri yavaşlat."
+  ],
+  "makro": [
+   "Gezintilerle çatışmalara destek ol.",
+   "Nesne savaşlarında R ile rakip takımı birbirine saldırt.",
+   "Takımına W mekanizmasını anlat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q fırlatma",
+    "hedef": "Antrenman Modu'nda Q ile köke alıp fırlatma yönünü seçmeyi alıştır."
+   },
+   {
+    "adim": "2. R",
+    "hedef": "R'yi toplu rakiplere atmayı alıştır."
+   },
+   {
+    "adim": "3. R - Sıçra",
+    "hedef": "R'den hemen sonra Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. W",
+    "hedef": "W'yi doğru dosta ve doğru anda vermeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Q'yu savunma için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi küçük çatışmalarda harcamak.",
+   "Q'yu boşa atıp savunmasız kalmak.",
+   "R'yi tek rakibe atmak.",
+   "Öne çıkıp yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Renata Glasc",
+    "url": "https://wiki.leagueoflegends.com/Renata Glasc"
+   },
+   {
+    "ad": "OP.GG: Renata Glasc",
+    "url": "https://www.op.gg/champions/renata"
+   },
+   {
+    "ad": "Mobalytics: Renata Glasc kombolar",
+    "url": "https://mobalytics.gg/lol/champions/renata/combos"
+   },
+   {
+    "ad": "Win.gg: How to play Renata Glasc",
+    "url": "https://win.gg/news/how-to-play-renata-glasc-lols-new-support-champion/"
+   },
+   {
+    "ad": "Hotspawn: Renata Glasc Guide",
+    "url": "https://www.hotspawn.com/?p=59337"
+   },
+   {
+    "ad": "Dexerto: Ultimate Renata Glasc guide",
+    "url": "https://dexerto.com/league-of-legends/lol-renata-glasc-guide-best-builds-runes-tips-tricks-skins-1766316"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
