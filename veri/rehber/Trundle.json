@@ -82,5 +82,269 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Chomp"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Trundle, tankların ve dayanıklı rakiplerin değerlerini çalarak onları yenen bir trol dövüşçüdür; ormanda ve üst koridorda oynanır. Pasifi Kralın Haracı: yakınında bir rakip birim ölünce onun maksimum canının bir kısmı kadar iyileşirsin. Q (Isırık) sonraki saldırını güçlendirir; hasar verir, kısa süre yavaşlatır, sana saldırı gücü verir ve hedefin saldırı gücünü azaltır. Saldırı zamanlayıcını sıfırlar ve kulelere de hasar verir. W (Donmuş Bölge) yeri dondurur; bölgede saldırı hızı, hareket hızı ve aldığın iyileşme artar. E (Buz Sütunu) bir noktaya sütun dikersin; sütun geçilmez bir engel oluşturur, yakındaki rakipleri iter ve yavaşlatır. R (Boyun Eğdirme) bir rakip şampiyonun canını, zırhını ve büyü direncini çalarsın; çaldığın değerler bir süre sende kalır.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce W - saldırı - Q - saldırı temel takasını, sonra E sütununu hedefin arkasına koyarak kaçış yolunu kesmeyi öğren. R'yi tanklara ve dayanıklı hedeflere kullan.",
+   "tavan": "Usta bir Trundle E'yi rakibin hemen arkasına koyup kaçış yolunu kapatır, W - R - Sıçra - Q ile kaçamayan hedefe yapışır, R ile tankın dayanıklılığını çalarak onu birebirde yener, yan koridorda kuleleri Q ile hızla yıkar ve sütunu dar orman geçitlerinde kullanarak tüm takımı böler.",
+   "guclu": [
+    "R ile tankları yenme",
+    "Güçlü birebir ve yan koridor itişi",
+    "Hızlı orman temizliği ve erken baskınlar",
+    "E sütunuyla kaçış yolu kesme"
+   ],
+   "zayif": [
+    "Kitelenebilir; tek uzun menzilli kontrolü sütun",
+    "Ağır Yaralar ve Tutuştur'a karşı zayıf",
+    "Geç oyunda etkisi düşebilir",
+    "Sütunu yanlış koymak rakibi kurtarabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Hızlı temizlik ve güçlü erken düello."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tankları ve dövüşçüleri yener."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yan koridor ve nesne kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Tanklara karşı R değerini korur."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W - saldırı - Q - saldırı ile takas.",
+     "Ormanda hızlı temizle ve erken baskına çık."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E sütununu hedefin arkasına koy, sonra Q ile yavaşlat.",
+     "Rakip ormancının kamplarını çal."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "W - E (arkasına) - R - saldırı - Q - saldırı.",
+     "R'yi tank ya da dövüşçüye kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Yan koridorda itiş yap ve Q ile kuleleri yık.",
+   "Nesnelerde W bölgesinde savaş.",
+   "E sütunuyla dar geçitleri kapat.",
+   "Ağır Yaralar etkisine karşı dikkatli ol."
+  ],
+  "takas": [
+   {
+    "ad": "Sütun yerleşimi",
+    "aciklama": "Sütunu hedefin hemen arkasına koy; kaçış yolunu keser ve onu sana doğru iter."
+   },
+   {
+    "ad": "R hedefi",
+    "aciklama": "R'yi tank ya da dayanıklı rakibe kullanarak değerlerini çal."
+   },
+   {
+    "ad": "Q sıfırlaması",
+    "aciklama": "Q saldırıyı sıfırlar ve kulelere de hasar verir."
+   },
+   {
+    "ad": "W bölgesi",
+    "aciklama": "W bölgesinde savaş; saldırı hızın ve iyileşmen artar."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Tam kombo",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W, E'yi hedefin hemen arkasına koy ve R, sonra saldırı - Q - saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Yapışma",
+    "tuslar": [
+     "W",
+     "R",
+     "F",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "W ve R, Sıçra ile Q, saldırı, E ve saldırılar.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sürpriz",
+    "tuslar": [
+     "W",
+     "E",
+     "F",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W, E ve hemen Sıçra, saldırı ve Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W, saldırı, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q saldırı sıfırlaması",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı zamanlayıcını sıfırlar; saldırıdan hemen sonra Q kullan.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Pasif ve Spirit Visage",
+    "aciklama": "Spirit Visage pasifinin iyileştirmesini artırır.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Kule hasarı",
+    "aciklama": "Q kulelere de hasar verir; yan koridor itişini hızlandırır.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Kaçış yolu",
+    "aciklama": "E sütununu rakiplerin kaçış yollarını kesmek için kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Tanklara R",
+    "aciklama": "R ve E ile rakip tankları etkisiz hale getirip savaş avantajı kazan.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kiting yapan menzilliler",
+     "plan": "Sütunu tutturmadan saldırma."
+    },
+    {
+     "sampiyon": "Ağır Yaralar ve Tutuştur",
+     "plan": "İyileşmen azalır; uzun takaslardan kaçın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tanklar",
+     "plan": "R ile değerlerini çal."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi rakip tanka kullan.",
+   "E sütunuyla rakip takımı böl.",
+   "W bölgesinde savaş.",
+   "Q ile kilit hedefin saldırı gücünü azalt."
+  ],
+  "makro": [
+   "Yan koridorda baskı kur.",
+   "Erken baskınlarla öne geç.",
+   "Nesneleri kontrol et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Sütun",
+    "hedef": "Antrenman Modu'nda sütunu hedefin arkasına koymayı alıştır."
+   },
+   {
+    "adim": "2. Takas",
+    "hedef": "W - saldırı - Q - saldırı dizisini alıştır."
+   },
+   {
+    "adim": "3. Tam kombo",
+    "hedef": "W - E - R dizisini alıştır."
+   },
+   {
+    "adim": "4. Kule",
+    "hedef": "Q ile kule itişini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta sütun yerleşimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Sütunu rakibin önüne koyup onu kaçırmak.",
+   "R'yi kırılgan hedeflere harcamak.",
+   "Ağır Yaralar karşısında uzun takaslara girmek.",
+   "Kiting yapan rakiplere sütunsuz koşmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "OP.GG: Trundle ipuçları",
+    "url": "https://op.gg/lol/champions/trundle/tips"
+   },
+   {
+    "ad": "OP.GG: Trundle",
+    "url": "https://www.op.gg/champions/trundle/build"
+   },
+   {
+    "ad": "Mobalytics: Trundle kombolar",
+    "url": "https://mobalytics.gg/lol/champions/trundle/combos?igRole=TOP"
+   },
+   {
+    "ad": "MOBAfire: Big Stick Will Smash",
+    "url": "https://www.mobafire.com/league-of-legends/build/big-stick-will-smash-537191"
+   },
+   {
+    "ad": "OP.GG: Trundle orman",
+    "url": "https://www.op.gg/champions/trundle/build?hl=en_US"
+   },
+   {
+    "ad": "MOBAfire: The Trundle Bundle",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-worldstar-troll-528149"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
