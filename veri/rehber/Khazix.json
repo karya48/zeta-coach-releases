@@ -72,5 +72,295 @@
   "Seviye 3: yalnız hedef gank'leri.",
   "İlk evrim (genelde Q veya E).",
   "Orta oyun: sıfırlamalı av."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kha'Zix, yalnız kalmış rakipleri avlayan ve yeteneklerini oyun içinde evrimleştiren bir orman suikastçısıdır. Pasifi Görünmez Tehdit: rakipler seni göremediğinde (sis, uzak çalılar ya da R ile görünmezlik) bir sonraki saldırın ek hasar verir ve yavaşlatır. Takım arkadaşı ya da kule yakınında olmayan rakipler 'yalnız' olarak işaretlenir ve Q'n onlara çok daha fazla hasar verir. Q tek hedefe vurur, W patlayan dikenler atıp seni iyileştirir (patlama alanındaysan), E bir alana zıplar, R kısa süre görünmez yapıp hız verir ve ikinci kez kullanılabilir. R'nin her seviyesi (6, 11, 16) bir yeteneğini evrimleştirmeni sağlar: Q menzil ve yalnız hedefte bekleme süresi iadesi, W üç diken ve yavaşlatma, E daha uzun zıplama ve öldürme/asistte sıfırlanma, R ek kullanım ve daha uzun görünmezlik.",
+   "zorluk": "Orta",
+   "ogrenme": "Yalnız rakipleri avlamak, pasifi çalılar ve sis ile yenilemek ve evrimleri oyuna göre seçmek ilk adımlardır.",
+   "tavan": "Usta bir Kha'Zix E ile zıplarken havada Q atıp öldürür ve yere değmeden tekrar zıplar (çift zıplama), R ile görünmezliğe geçip pasifini birden fazla kez yeniler, E ile indikten sonra W ile animasyonu iptal eder ve evrim sırasını rakip takımın yapısına göre ayarlar.",
+   "guclu": [
+    "Yalnız hedeflere karşı çok yüksek hasar",
+    "Evrimlerle esneklik",
+    "E sıfırlamalarıyla takım savaşı temizliği",
+    "R ile görünmezlik ve kaçış"
+   ],
+   "zayif": [
+    "Rakipler gruplanınca hasarı düşer",
+    "Erken oyunda kırılgan",
+    "Sert kontrole karşı savunmasız",
+    "Gerideyken etkisi azalır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Yalnız rakiplere baskın yap ve pasifini kullan."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "İlk evrim (genellikle Q) ile büyük hasar artışı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Yalnız hedefleri avla ve yan koridorları cezalandır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Rakipler gruplanır; fırsat öldürmelerine ve E sıfırlamalarına odaklan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Pasifini çalılar ve sis ile yenile.",
+     "Yalnız rakipleri baskın için takip et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 evrimi",
+    "yap": [
+     "Çoğu oyunda Q evrimi en büyük hasar sıçramasını verir.",
+     "Yüksek seviyede R evrimi daha fazla görünmezlik ve pasif kullanımı verir."
+    ]
+   },
+   {
+    "evre": "Seviye 11-16",
+    "yap": [
+     "W evrimi yavaşlatma ve dürtme, E evrimi sıfırlama ve hareketlilik sağlar.",
+     "Evrim sırasını rakip takıma göre ayarla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Rakip orman oyuncusunu ve yalnız koridorcuları avla.",
+   "Yan koridorda yalnız kalan rakipleri cezalandır.",
+   "Takım savaşlarında başlangıçta girme; temizlik için bekle.",
+   "Pasifini yenilemek için çalıları ve sisi kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Yalnızlık",
+    "aciklama": "Yanında takım arkadaşı ya da kule olmayan rakipler yalnız sayılır; Q'n onlara çok daha fazla hasar verir."
+   },
+   {
+    "ad": "Pasif yenileme",
+    "aciklama": "Görsel temas kesildiğinde (çalı, sis, R) pasifin yenilenir; savaşta çalılara girip çıkarak hasarı artır."
+   },
+   {
+    "ad": "E sıfırlama",
+    "aciklama": "Evrimleşmiş E öldürme ya da asistte sıfırlanır; birini öldürüp hemen yenisine zıpla ya da kaç."
+   },
+   {
+    "ad": "W iyileşme",
+    "aciklama": "W patlama alanındaysan seni iyileştirir; yakın mesafede kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Baskın",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "E ile zıpla, havada Q, inince saldırı ile pasif yavaşlatma ve W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çift zıplama",
+    "tuslar": [
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Evrimleşmiş E ile düşük canlı hedefe zıpla, havada Q ile öldür ve yere değmeden tekrar zıpla.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile tam saldırı",
+    "tuslar": [
+     "R",
+     "AA",
+     "Q",
+     "W",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "R ile görünmez yaklaş, saldırı - Q - W; uzaklaşıyormuş gibi yapıp tekrar R ve dönüp saldırı - Q ile bitir.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam all-in",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "R, görünmezlikten E ve havada Q; inip saldırı - W - saldırı, sonra R ile yeniden konumlan ve saldırı - Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "W - Sıçra",
+    "tuslar": [
+     "W",
+     "F",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W ve hemen Sıçra ile hedefe ulaşıp saldırı - Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E ile indikten sonra W ile animasyonu iptal et.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Havada eşya",
+    "tuslar": [
+     "E",
+     "Tiamat"
+    ],
+    "aciklama": "Zıplarken havada Tiamat, Youmuu ya da QSS gibi eşyaları kullanabilirsin.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Pasif çalı yenilemesi",
+    "aciklama": "Görüşü olmayan bir çalıya girmek pasifini yeniler.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Q sırası",
+    "aciklama": "Hedef menzil dışındayken Q'yu zıplamadan önce basarsan zıplama bitince otomatik kullanılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Gerçek garanti",
+    "aciklama": "Kesin öldürme olmadıkça girişleri E yerine R ile yap; E'yi kaçış için sakla.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Çalı kontrolü",
+    "aciklama": "Biri çalıya bakmaya gelirse W ve hemen Q - saldırı ile cezalandır.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Gruplanmış takımlar",
+     "plan": "Yalnızlık bonusu yoksa hasarın düşer; bekle ve fırsat ara."
+    },
+    {
+     "sampiyon": "Sert kontrol sahibi rakipler",
+     "plan": "Kontrol yeteneklerini harcamalarını bekle."
+    },
+    {
+     "sampiyon": "Erken istilacılar",
+     "plan": "Erken çatışmalarda dikkatli ol."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yalnız oynayan kırılgan rakipler",
+     "plan": "Yalnız kaldıklarında baskın yap."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Başlangıçta girme; rakipler dağılınca yalnız hedefleri avla.",
+   "Evrimleşmiş E ile öldürmeler zincirle.",
+   "R ile görünmez yaklaş ve kaç.",
+   "Arka hattı yanlardan hedef al."
+  ],
+  "makro": [
+   "Yalnız koridorcuları ve rakip orman oyuncusunu avla.",
+   "Görüşü kontrol et; pasifin buna bağlıdır.",
+   "Evrimleri oyunun durumuna göre seç."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Havada Q",
+    "hedef": "Antrenman Modu'nda E ile zıplarken havada Q kullanmayı alıştır."
+   },
+   {
+    "adim": "2. Çift zıplama",
+    "hedef": "Evrimleşmiş E ile E - Q - E kombosunu alıştır."
+   },
+   {
+    "adim": "3. Pasif yenileme",
+    "hedef": "Çalılara girip çıkarak pasifini yenilemeyi alıştır."
+   },
+   {
+    "adim": "4. R kombosu",
+    "hedef": "R - saldırı - Q - W - R kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yalnız hedefleri seçmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Gruplanmış rakiplere girip ölmek.",
+   "E'yi girişte harcayıp kaçış yolu bırakmamak.",
+   "Evrimleri oyunun durumuna göre seçmemek.",
+   "Görüş kontrolünü ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kha'Zix",
+    "url": "https://wiki.leagueoflegends.com/Kha'Zix"
+   },
+   {
+    "ad": "Kha'Zix Season 11 Jungler Build (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kha-season-11-jungler-build-584247"
+   },
+   {
+    "ad": "Mobalytics: Kha'Zix kombolar",
+    "url": "https://app.mobalytics.gg/lol/champions/khazix/combos"
+   },
+   {
+    "ad": "1v9 Kha'Zix Jungle, Kha OTP Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/1v9-kha-zix-jungle-dia-3-kha-otp-guide-528476"
+   },
+   {
+    "ad": "r/KhaZixMains wiki: Mechanics",
+    "url": "https://www.reddit.com/r/KhaZixMains/wiki/index/guide/mechanics"
+   },
+   {
+    "ad": "Kha'Zix Beginner Guide (Tapin)",
+    "url": "https://tapin.gg/blogs/khazix-beginner-guide-league-of-legends"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

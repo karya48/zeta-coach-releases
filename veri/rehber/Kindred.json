@@ -83,5 +83,270 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Dance of Arrows"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kindred, işaret toplayarak ölçeklenen menzilli bir orman nişancısıdır. Pasifi: Kuzu bir rakip şampiyonu, Kurt ise rakip ormanda bir canavarı av olarak işaretler; işaretli hedefi öldürür ya da öldürülmesine yardım edersen kalıcı bir işaret kazanırsın. İşaretler yeteneklerini güçlendirir ve 4 işarette, sonra her 3 işarette bir saldırı menzilin artar. Kurt'un işaretlediği canavarlar işaret sayına göre büyür: başta Yengeç, 8 işaretten sonra Ejderha, Baron gibi büyük hedefler. Q küçük bir atılım yapıp en yakın üç hedefe ok atar ve saldırı hızı verir. W Kurt'u bir alana bırakır; Q'nun bekleme süresi bu alandayken çok azalır. E yavaşlatır ve üçüncü saldırında Kurt hedefe saldırıp eksik cana göre büyük hasar verir. R bir alan oluşturur ve süre boyunca içindeki hiçbir birim ölmez; sonunda iyileştirir.",
+   "zorluk": "Orta",
+   "ogrenme": "İşaretleri güvenle toplamak, Q'yu W alanında kullanarak sık kullanmak ve R'yi doğru zamanda kullanarak takımını kurtarmak ilk adımlardır.",
+   "tavan": "Usta bir Kindred W'yi rakiplerin hareket edeceği yere koyup Q'yu daha sık kullanır, R içinde E ile iki saldırıyı vurup R bitince üçüncü saldırıyla öldürür, R'yi Baron/Ejderha çalma girişimlerinde rakip ormancıyı Çarpma'yı boşa harcatmak için kullanır ve işaret avını rakip ormancının yolunu tahmin ederek planlar.",
+   "guclu": [
+    "İşaretlerle ölçeklenen menzil ve hasar",
+    "R ile takımını ölümden kurtarma",
+    "Q ile hareketlilik ve küçük duvarları aşma",
+    "Nesne kontrolüyle baskı"
+   ],
+   "zayif": [
+    "Gerideyken oynaması çok zor",
+    "Erken oyunda kırılgan",
+    "R iki tarafı da korur; kötü zamanlama rakibi kurtarır",
+    "İşaret için riskli girişlere zorlanabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Seviye 3 baskınları güçlüdür; işaretleri müttefiklerle birlikte güvenle topla."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile savaşları çevirme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "İşaretlerle menzil ve hasar artar; nesneleri kontrol et."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Yeterli işaretle uzun menzilli bir taşıyıcı olursun."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Oyun başı",
+    "yap": [
+     "Başka hedef bulana kadar rakip ormancıyı işaretle.",
+     "Kurt'un işaretlediği canavara göre rakip ormana yol planla."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Seviye 3 baskınları güçlüdür; işaretli rakibe müttefiklerle birlikte baskın yap.",
+     "İşaret için ölme; riskli girişlerden kaçın."
+    ]
+   },
+   {
+    "evre": "Orta oyun",
+    "yap": [
+     "Nesneleri ve işaretli canavarları kontrol et.",
+     "4 işarette menzil artışı alır, güçlenirsin."
+    ]
+   }
+  ],
+  "dalga": [
+   "Rakip ormandaki işaretli canavarları güvenle al.",
+   "8+ işaretten sonra işaretler yalnızca Ejderha, Baron gibi büyük nesnelerde çıkar.",
+   "W kampları yavaşlatır; kampları kolayca uzaklaştır.",
+   "Q ile küçük duvarları atla."
+  ],
+  "takas": [
+   {
+    "ad": "Q - W",
+    "aciklama": "W alanının içinde Q'nun bekleme süresi çok azalır; savaşı bu alanın içinde sürdür."
+   },
+   {
+    "ad": "E üçüncü saldırı",
+    "aciklama": "E ile yavaşlat, iki saldırı daha vur; üçüncü saldırıda Kurt eksik cana göre büyük hasar verir. Düşük canlı rakiplerde kullan."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R içindeki hiçbir birim ölmez; rakiplerin de içinde olabileceğini unutma."
+   },
+   {
+    "ad": "Q saldırı sıfırlar",
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; saldırıdan hemen sonra kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Yakın baskın",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W, saldırı, Q, saldırı, E; iki saldırı ve hemen Q - saldırı ile infaz.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Orta mesafe baskın",
+    "tuslar": [
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "W - Q - E - saldırıyı hızlıca kullan ve Q hazır olana kadar saldırmaya devam et.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R infazı",
+    "tuslar": [
+     "R",
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R'den sonra saldırı ve E, tam iki saldırı; R bitince Q - saldırı ile infaz.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzaktan kurtarma",
+    "tuslar": [
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "Uzaktaki müttefiki kurtarmak için Q, atılım sonunda Sıçra ve hemen R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q saldırı sıfırlama",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q saldırı zamanlayıcısını sıfırlar; saldırıdan hemen sonra kullanarak hasarı artır.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Nesne çalma",
+    "aciklama": "Rakip ormancıyı Çarpma'yı boşa harcamaya zorlamak için R'yi Çarpma eşiğinde kullan; R bitince nesneyi çal.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W yerleşimi",
+    "aciklama": "W'yi rakiplerin hareket edeceği yere koyarak daha fazla Kurt ısırığı ve Q kullanımı elde et.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "İşaret görünür",
+    "aciklama": "Tüm şampiyonlar işaretli hedefleri görür; rakip dikkatli oynayacaktır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E ve kritik",
+    "aciklama": "Üçüncü saldırının hasarı kritik vuruş şansıyla artabilir.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Zed",
+     "plan": "Dalışlarıyla seni öldürebilir; dikkatli konumlan."
+    },
+    {
+     "sampiyon": "Rengar",
+     "plan": "Çalılardan sıçrar; güvenli konumda kal."
+    },
+    {
+     "sampiyon": "Erken istilacılar",
+     "plan": "Erken oyunda kırılgansın; dikkatli ol."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yavaş ölçeklenen ormancılar",
+     "plan": "İşaretlerle erken baskı yap."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hattın arkasında kal ve menzilini kullan.",
+   "R'yi takımını kurtarmak için kullan; rakipleri de koruyabileceğini unutma.",
+   "W'yi savaşın sürüp gideceği yere koy.",
+   "Q ile konumlan ve tehlikeden kaç."
+  ],
+  "makro": [
+   "İşaret avını rakip ormancının yolunu tahmin ederek planla.",
+   "Nesneleri kontrol et.",
+   "İşaret için ölme."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - W",
+    "hedef": "Antrenman Modu'nda W içinde Q kullanmayı alıştır."
+   },
+   {
+    "adim": "2. E infaz",
+    "hedef": "E - saldırı - saldırı - saldırı kombosunu alıştır."
+   },
+   {
+    "adim": "3. R infaz",
+    "hedef": "R içinde iki saldırıyla E'yi hazırlayıp R bitince infaz etmeyi alıştır."
+   },
+   {
+    "adim": "4. Duvar atlama",
+    "hedef": "Q ile atlanabilen duvarları öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta güvenli işaret toplamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "İşaret için riskli girişler yapıp ölmek.",
+   "R ile rakipleri de koruyup savaşı kaybetmek.",
+   "W alanının dışında savaşarak Q'yu yavaşlatmak.",
+   "Gerideyken savaşlara zorlamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mark of the Kindred (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/ability/mark-of-the-kindred-729"
+   },
+   {
+    "ad": "Jungle Challenger Kindred OTP S15 Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-kindred-otp-s15-guide-645951"
+   },
+   {
+    "ad": "Mobalytics: Kindred kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Kindred/combos"
+   },
+   {
+    "ad": "The Eternal Hunters - A Kindred Guide (Dignitas)",
+    "url": "https://dignitas.gg/articles/blogs/Unknown/11907/the-eternal-hunters-a-kindred-guide"
+   },
+   {
+    "ad": "Kindred Guide (Strafe)",
+    "url": "https://www.strafe.com/articles/read/kindred-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
