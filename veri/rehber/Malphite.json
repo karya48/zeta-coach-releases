@@ -78,5 +78,280 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Thunderclap"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Malphite, zırhıyla ölçeklenen ve R'si ile takım savaşlarını tek başına başlatabilen bir tanktır; özellikle fiziksel hasar ağırlıklı takımlara karşı çok güçlüdür. Pasifi Granit Kalkanı: maksimum canının %10'u kadar bir kalkan verir; birkaç saniye hasar almazsan yenilenir. Q hedefe bir kaya parçası gönderip hasar verir ve hareket hızını çalar. W pasif olarak zırh verir (kalkan açıkken üç katı); aktif olarak bir sonraki saldırını güçlendirir, saldırı zamanlayıcısını sıfırlar ve hedefin arkasına koni şeklinde hasar verir. E yere vurup zırhına bağlı hasar verir ve rakiplerin saldırı hızını düşürür. R bir konuma durdurulamaz şekilde hücum edip rakipleri havaya kaldırır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q ile menzilli rakipleri dürtmek, E ile saldırı ağırlıklı rakiplerin hasarını düşürmek ve R'yi birden fazla rakibe isabet ettirmek ilk adımlardır.",
+   "tavan": "Usta bir Malphite Sıçra ile hemen R kullanıp rakiplerin tepki vermesini engeller, rakiplerin atılım ve Sıçra'larını harcamasını bekleyip R'yi zamanlar, kalkanını yenileyerek kısa takaslar yapar ve R'yi rakip taşıyıcıya giriş açacak şekilde kullanır.",
+   "guclu": [
+    "R ile güçlü takım savaşı başlatma",
+    "Fiziksel hasara karşı çok dayanıklı",
+    "E ile saldırı hızı düşürme",
+    "Q ile dürtme ve hız çalma"
+   ],
+   "zayif": [
+    "Büyü hasarı ağırlıklı takımlara karşı zayıf",
+    "R dışında sert kontrolü yok",
+    "R'den Sıçra ya da atılımla kaçılabilir",
+    "Kaçış yeteneği yok"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürt ve kalkanınla kısa takas yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile baskın ve takım savaşı başlatma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarını R ile başlat."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Zırhla çok dayanıklı ve R ile oyunu değiştirebilir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Koridora varınca Q at; menzilli rakiplere karşı ana takas aracın.",
+     "Kalkan açıkken kısa takaslar yap."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Yetenek ağırlıklı rakiplere: Q, yürü, saldırı, hemen W, E ve saldırı.",
+     "Saldırı ağırlıklı rakiplere: saldırı, E - Q, saldırı - W - saldırı."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakip aşırı agresifse Q - Sıçra - W - E ile tam saldırı.",
+     "R ile alt ya da orta koridora baskın yap."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dürtme yap ama manayı izle.",
+   "Takım savaşları için R'yi hazır tut.",
+   "Fiziksel hasar ağırlıklı takımlara karşı zırh eşyaları al.",
+   "Işınlanma ile haritada baskı yap."
+  ],
+  "takas": [
+   {
+    "ad": "Kalkan",
+    "aciklama": "Granit Kalkanı açıkken W'nin zırh bonusu üç katına çıkar; kalkan açıkken takas yap."
+   },
+   {
+    "ad": "Q hız çalma",
+    "aciklama": "Q'nun hız kazancı hedefin hızına bağlıdır; zaten yavaşlamış hedefler daha az hız verir."
+   },
+   {
+    "ad": "W saldırı sıfırlama",
+    "aciklama": "W saldırı zamanlayıcısını sıfırlar; saldırıdan hemen sonra kullan."
+   },
+   {
+    "ad": "E saldırı hızı",
+    "aciklama": "E rakiplerin saldırı hızını düşürür; saldırı ağırlıklı rakiplere karşı çok etkilidir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Yetenek ağırlıklı rakiplere",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, yürüyüp saldırı, hemen W ile sıfırla, E ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Saldırı ağırlıklı rakiplere",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Saldırı, E ve Q hemen, saldırı - W - saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "R ile gir, inince E - Q, saldırı - W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra - R",
+    "tuslar": [
+     "F",
+     "R",
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "Sıçra ve hemen R ile sürpriz giriş; Q - E - W olabildiğince hızlı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 6 öncesi all-in",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "E"
+    ],
+    "aciklama": "Rakip seni hafife alırsa Q - Sıçra - W - E.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W saldırı sıfırlama",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "Saldırı tamamlanır tamamlanmaz W ile saldırıyı sıfırla.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W hazırlığı",
+    "aciklama": "W'nin hazırlığı sırasında Q ve E kullanamazsın.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "R kesilmesi",
+    "aciklama": "R ölmeden kesilirse (ör. diriliş), Malphite durur ve etki o noktada gerçekleşir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kalkan yenileme",
+    "aciklama": "Diğer kalkanlarla engellenen hasar, Granit Kalkanı'nın yenilenme süresini sıfırlamaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q her 15 saniye",
+    "aciklama": "Menzilli rakiplere karşı Q'yu sürekli kullanarak koridoru kazan.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Büyü hasarı ağırlıklı rakipler",
+     "plan": "Zırhın işe yaramaz; büyü direnci al."
+    },
+    {
+     "sampiyon": "Hareketli rakipler",
+     "plan": "R'den kaçabilirler; atılımlarını harcamalarını bekle."
+    },
+    {
+     "sampiyon": "Uzun takaslar",
+     "plan": "Kalkan yokken uzun takaslara girme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tryndamere",
+     "plan": "Saldırı ağırlıklı rakiplere karşı E ve zırhla çok etkilisin."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile birden fazla rakibi havaya kaldır.",
+   "E ile saldırı ağırlıklı rakiplerin hasarını düşür.",
+   "Rakiplerin Sıçra'larını harcamalarını bekle.",
+   "Taşıyıcılarını koru."
+  ],
+  "makro": [
+   "R ile baskın yap.",
+   "Işınlanma ile takım savaşlarına katıl.",
+   "Fiziksel hasar ağırlıklı takımlara karşı zırh al."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q",
+    "hedef": "Antrenman Modu'nda Q - saldırı - W kombosunu alıştır."
+   },
+   {
+    "adim": "2. Sıçra - R",
+    "hedef": "Sıçra ve hemen R kombosunu alıştır."
+   },
+   {
+    "adim": "3. R hedefi",
+    "hedef": "R'yi birden fazla rakibe isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "4. Kalkan",
+    "hedef": "Kalkan açıkken takas yapmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi rakipler Sıçra'larını harcamadan kullanmak.",
+   "Büyü hasarı ağırlıklı takımlara karşı yalnızca zırh almak.",
+   "Kalkan yokken uzun takaslara girmek.",
+   "Manayı Q ile tüketmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Malphite",
+    "url": "https://wiki.leagueoflegends.com/en-us/Malphite"
+   },
+   {
+    "ad": "Malphite Top Lane Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/malphite-top-lane-build-guides-runes-items-and-abilities-3dd02242"
+   },
+   {
+    "ad": "Mobalytics: Malphite kombolar",
+    "url": "https://mobalytics.gg/lol/champions/malphite/combos"
+   },
+   {
+    "ad": "Raen's Malphite Tips & Build (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-4-raens-malphite-tips-amp-build-569913"
+   },
+   {
+    "ad": "Skill Capped: Malphite Top Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/malphite/top"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
