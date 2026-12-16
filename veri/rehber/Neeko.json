@@ -65,5 +65,273 @@
   "Seviye 6: kılıkla gizli R.",
   "İlk büyü gücü eşyası sonrası patlama.",
   "Takım savaşında sürpriz toplu kontrol."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Neeko, kılık değiştirme ve klonlarla rakipleri yanıltan, R'siyle toplu sersemletme yapan bir büyücüdür; orta koridorda ve destek rolünde oynanır. Pasifi Doğuştan Büyü: müttefik bir şampiyon kılığına girebilirsin; güncel kitte minyonlar, destansı olmayan canavarlar, totemler, tuzaklar, evcil hayvanlar ve bitkiler de kılık seçeneklerindendir. Hareketsiz bırakan kontrol, hasar veren yetenek kullanımı ya da kılığın can çubuğu kadar hasar alması kılığı bozar. Q bir tohum atar; bir birimi öldürür ya da bir şampiyona veya büyük canavara isabet ederse en fazla iki kez daha patlar. W pasif olarak her üçüncü saldırına ek hasar ve kısa hız verir; aktif olarak kısa süre görünmez olup bir yöne klon gönderirsin. E içinden geçtiği her şeye hasar veren ve kökleyen bir sarmaşık fırlatır; bir rakibe isabet ettikten sonra büyür, hızlanır ve sonraki hedefleri daha uzun kökler. R kısa bir hazırlıktan sonra havaya sıçrayıp kalkan kazanır ve inişte çevredeki rakiplere büyük hasar verip onları sersemletir; kılık sırasında hazırlık aşaması rakiplere görünmez.",
+   "zorluk": "Orta",
+   "ogrenme": "E'yi minyonların içinden geçirerek uzun kök almak, E - Q ile patlama hasarı vermek ve R'yi kılık değiştirmişken başlatmak ilk adımlardır.",
+   "tavan": "Usta bir Neeko E'yi Sıçra'dan hemen önce basıp sıraya koyarak indiği anda atar, R hazırlığını başlatıp W ile görünmezlik ve klonla gizler, ardından Sıçra ve Hextech Rocketbelt ile rakip grubunun içine iner; klonunu bir çalıda 'geri dönüş' yaptırarak rakipleri yemler.",
+   "guclu": [
+    "Kılık ve klonla yanıltma",
+    "E ile minyonlar üzerinden uzun kök",
+    "R ile toplu sersemletme",
+    "E - Q ile patlama hasarı"
+   ],
+   "zayif": [
+    "Kırılgan",
+    "R'nin hazırlık süresi tahmin edilebilir (kılık yokken)",
+    "Kılığını görenler aldatmacayı boşa çıkarır",
+    "E'yi ıskalarsa dalgayı bozabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "E - Q ile dürt."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "Kılıkla R girişi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Hextech Rocketbelt ile sürpriz girişler."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında toplu sersemletme."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E'yi minyonların içinden geçirerek uzun kök al.",
+     "W pasifinin üçüncü saldırısını kullanarak dürt."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q kombosuyla patlama hasarı ver.",
+     "Rakip seni görüyorsa kılık değiştirme; aldatmaca boşa gider."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Kılık değiştir, R hazırlığını başlat ve rakiplerin arasına in.",
+     "W'nin hızıyla yanlardan dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı temizle.",
+   "E'yi yanlış zamanda kullanıp dalgayı bozma.",
+   "Klonu bir çalıda geri dönüş yaptırarak rakipleri yemle.",
+   "Takım savaşlarında yanlardan gir."
+  ],
+  "takas": [
+   {
+    "ad": "E minyon",
+    "aciklama": "E'yi minyonların içinden geçir; sonraki hedefleri daha uzun kökler ve daha hızlı gider."
+   },
+   {
+    "ad": "Kılık",
+    "aciklama": "Rakip seni görürken kılık değiştirme; kılığı R'den önce kullan."
+   },
+   {
+    "ad": "W klon",
+    "aciklama": "W ile kısa süre görünmez olup klon gönderirsin; yetenekten kaçmak ya da yemlemek için kullan."
+   },
+   {
+    "ad": "R gizleme",
+    "aciklama": "Kılık sırasında R'nin hazırlık aşaması rakiplere görünmez."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile kökle ve Q ile patlama hasarı ver.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sıçra E",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E'yi Sıçra'dan hemen önce bas; indiğin an atılır.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "E ile kökle, R ve Q (gerekirse Tutuşturma).",
+    "seviye": "orta",
+    "kaynak": 6
+   },
+   {
+    "ad": "Takım savaşı girişi",
+    "tuslar": [
+     "W",
+     "R",
+     "E",
+     "F",
+     "Rocketbelt",
+     "Q",
+     "Zhonya"
+    ],
+    "aciklama": "W, R hazırlığını başlat, E, Sıçra, sıçramadan hemen önce Rocketbelt, Q ve Zhonya.",
+    "seviye": "ileri",
+    "kaynak": 7
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E kullanım süresi",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E'yi Sıçra'dan hemen önce basarak kullanım süresini iptal et; indiğin anda atılır.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Klon geri dönüşü",
+    "aciklama": "Klonu bir çalıda geri dönüş yaptır; rakipler ona giderken sen güvenle geri dön.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Minyon kılığı",
+    "aciklama": "Minyon kılığındayken rakip Neeko'yu E ile hedeflemekte zorlanır.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "Kule hasarı",
+    "aciklama": "Kule hasarı kılığı bozar; kılıkla kule dalışı yapma.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kısayollar",
+    "aciklama": "Pasif için kısayolları ayarlardan değiştirebilirsin; varsayılan Shift+F1-F5.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrolle temizlemeyen hareketli rakipler",
+     "plan": "E'den kaçarlar; atılımlarını bekle."
+    },
+    {
+     "sampiyon": "Sert girişçiler",
+     "plan": "W ile kaç ve E ile karşı saldır."
+    },
+    {
+     "sampiyon": "Lulu",
+     "plan": "Polimorfu R'ni boşa çıkarabilir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "E - Q ile kolayca dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kılıkla R'yi gizle ve rakip grubunun içine in.",
+   "E ile birden fazla rakibi kökle.",
+   "W ile kaç ve yemle.",
+   "Zhonya ile R sonrası hayatta kal."
+  ],
+  "makro": [
+   "Kılık ve klonla görüşü yanılt.",
+   "Yanlardan dolaş.",
+   "Takım savaşlarında sürpriz girişler yap."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E minyon",
+    "hedef": "Antrenman Modu'nda E'yi minyonların içinden geçirmeyi alıştır."
+   },
+   {
+    "adim": "2. E - Sıçra",
+    "hedef": "E - Sıçra sıralamasını alıştır."
+   },
+   {
+    "adim": "3. Kılık - R",
+    "hedef": "Kılıkla R hazırlığını başlatmayı alıştır."
+   },
+   {
+    "adim": "4. Rocketbelt girişi",
+    "hedef": "R - Sıçra - Rocketbelt kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta kılığı doğru zamanda kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Rakip görürken kılık değiştirmek.",
+   "R'yi kılık olmadan açıkça başlatmak.",
+   "E'yi doğrudan atıp kısa kök almak.",
+   "Kılıkla kule dalışı yapmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Neeko Patch history",
+    "url": "https://wiki.leagueoflegends.com/en-us/Neeko/Patch_history"
+   },
+   {
+    "ad": "OP.GG: Neeko",
+    "url": "https://www.op.gg/champions/neeko/build"
+   },
+   {
+    "ad": "Everything You Need to Know About Neeko (The Spike)",
+    "url": "https://thespike.gg/league-of-legends/champions/neeko"
+   },
+   {
+    "ad": "Neeko Guide (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/guides/neeko-guide"
+   },
+   {
+    "ad": "Big Numbers Neeko (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/big-numbers-neeko-594273"
+   },
+   {
+    "ad": "Neeko Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/neeko-support-guide-575312"
+   },
+   {
+    "ad": "Btang's Hyper Aggressive Challenger Neeko Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/btangs-hyper-aggressive-challenger-neeko-support-596214"
+   },
+   {
+    "ad": "S9 Master Neeko Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s9-master-neeko-support-guide-561241"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
