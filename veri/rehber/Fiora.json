@@ -83,5 +83,296 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Bladework"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Fiora, rakip şampiyonların üzerinde beliren zayıf noktalara (Vital) vurarak gerçek hasar veren, iyileşen ve hızlanan, oyunun en güçlü düellocularından biridir. Q ileri atılıp saldırır ve en yakın zayıf noktaya öncelik verir, W (Karşı Atak) kısa süre gelen tüm hasarı ve kontrolleri savuşturup ileri bir darbe ile karşılık verir (hareketsiz bırakma savuşturulursa rakip sersemler), E iki hızlı saldırı verir (ikincisi kritik), R ise hedefin üzerinde dört zayıf nokta açar; hepsine vurursan çevredeki müttefikleri iyileştiren bir alan oluşur. Kenar koridorda baskı kurup rakibi bölmekte ustadır.",
+   "zorluk": "Zor",
+   "ogrenme": "Zayıf noktalara Q ile vurmak, kısa takaslarla geri çekilmek ve W'yi rakibin en önemli yeteneğine (kontrol ya da büyük hasar) saklamak ilk adımlardır.",
+   "tavan": "Usta bir Fiora rakibin her yeteneğinin zamanlamasını bilerek W'yi tam anında kullanır, Q atılımı sırasında W ile anlık kontrolleri bile savuşturur, R'deki dört zayıf noktayı Q, E ve Sıçra ile hızla tamamlar, zayıf noktanın beliriş yönünü önceden tahmin eder ve kenar koridorda rakibi iki kişi göndermeye zorlar.",
+   "guclu": [
+    "Oyunun en güçlü düellocularından; zayıf noktalarla gerçek hasar",
+    "W ile hasar ve kontrol savuşturma",
+    "Kenar koridor baskısı ve kule yıkma",
+    "Q seviye 9 sonrası kısa bekleme süreli; yüksek hareketlilik"
+   ],
+   "zayif": [
+    "W bekleme süresindeyken kontrole çok açık",
+    "Takım savaşlarının ön hattında etkisi düşük",
+    "Eşleşmeye çok bağımlı; geride kalırsa etkisiz",
+    "R'den rakipler geri çekilerek kurtulabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta-güçlü",
+    "not": "Seviye 1'de Q ile dürt ama uzun takasa girme; çoğu eşleşmede uzun takası kaybedersin."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile düello gücü artar."
+   },
+   {
+    "evre": "Seviye 9-11",
+    "durum": "çok güçlü",
+    "not": "Q bekleme süresi 2-3 saniyeye iner; R'ye ikinci puan ile bire bir öldürme baskısı belirgin artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Kenar koridorda baskı ve düellolarda neredeyse yenilmez."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile zayıf noktaya vurup geri çekil; zayıf noktaya vurmak hareket hızı verir ve rakibin karşılığından kaçmanı sağlar.",
+     "Uzun takastan kaçın; çoğu eşleşmede seviye 1'de kaybedersin."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Kısa takaslar: Q zayıf nokta, saldırı - E ve geri çekil.",
+     "W'yi rakibin en önemli yeteneğine sakla: Renekton'un W'si, Garen'in Q ve R'si, Malphite'ın Q'su gibi."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: saldırı - E - güçlü saldırı, R, W, zayıf noktalara saldırı, Q ile en zor zayıf nokta, son saldırı.",
+     "Öndeysen dalgayı dondur; rakibi deneyim ve altından mahrum bırak."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kenar koridoru ittir ve baskı kur; Fiora bir kenar koridor şampiyonudur.",
+   "Öndeysen dalgayı dondur.",
+   "E'nin kritik saldırısı kulelere de uygulanır; kule yıkmayı hızlandırır.",
+   "Takımın savaşa girerse Işınlanma ile katılmaya hazır ol."
+  ],
+  "takas": [
+   {
+    "ad": "Zayıf noktalar",
+    "aciklama": "Zayıf noktaya vurmak gerçek hasar verir, iyileştirir ve hareket hızı verir. Zayıf nokta rakip seni göremiyorsa belirmez ve rakipten çok uzaklaşırsan kaybolur."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W kısa sürede gelen tüm hasarı ve kontrolleri (kule atışları hariç) savuşturur. Hareketsiz bırakma savuşturulursa rakip sersemler; aksi halde yavaşlar. Bazı Riven'lar W'ni boşa çıkarmak için yeteneklerini geciktirir; sabırlı ol."
+   },
+   {
+    "ad": "E saldırı sıfırlar",
+    "aciklama": "E saldırı zamanlayıcısını sıfırlar; ikinci saldırı kritik vurur ve ilk saldırı yavaşlatır."
+   },
+   {
+    "ad": "Q zayıf nokta önceliği",
+    "aciklama": "Q zayıf noktaya ve R hedefine öncelik verir; Q'yu zayıf noktaya ulaşmak için kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ile zayıf noktaya vur, saldır, E ile sıfırla ve kritik saldırı; sonra geri çekil.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R tam saldırı",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA",
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı - E - güçlü saldırı, R ve hemen W, ikinci zayıf noktaya saldırı, Q ile ulaşılması en zor zayıf nokta, son saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı R",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "R sonrası Q'yu iki zayıf nokta arasına at, ikinci zayıf noktaya saldır ve diğer tarafa yürüyerek bitir.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sıçra ile R",
+    "tuslar": [
+     "R",
+     "W",
+     "AA",
+     "E",
+     "F",
+     "Q"
+    ],
+    "aciklama": "R ve hemen W, ikinci zayıf noktaya saldırı, E ve animasyon ortasında Sıçra ile üçüncü zayıf nokta, Q ile sonuncusu. Çok hızlı yapılmalı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q sırasında W",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Q atılımı sırasında W kullanılabilir; anlık hareketsiz bırakma etkilerini bile savuşturup rakibi sersemletebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E saldırı sıfırlama",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E saldırı zamanlayıcısını sıfırlar; saldırıdan hemen sonra E kullan.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "İlk zayıf nokta yönü",
+    "aciklama": "İlk beliren zayıf nokta rastgele değildir, genellikle güney ya da batı tarafında çıkar; mavi takımda başlarken biraz avantaj sağlar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zayıf nokta görüş verir",
+    "aciklama": "Zayıf noktanın belirmesi rakibin yakında olduğunu gösterir; pusulara karşı görüş aracı olarak kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Destansı canavarlar",
+    "aciklama": "W destansı canavarların havaya kaldırmasını da savuşturabilir; hedef savaşlarında kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Quinn'e karşı",
+    "aciklama": "Quinn'in E'sini başlangıç animasyonunda savuşturursan sersemler; E isabet ettikten sonra savuşturursan W darbesinden kaçabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ile takım iyileşmesi",
+    "aciklama": "R'deki dört zayıf noktayı tamamlarsan ya da hedef ölürse çevredeki müttefikleri iyileştiren bir alan oluşur.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Quinn",
+     "plan": "Seni koridordan kovar; E'sini başlangıç animasyonunda savuştur ve agresif oyna."
+    },
+    {
+     "sampiyon": "Malphite",
+     "plan": "Q'sundan kaç ve W'ni düşük candayken saldırı hızı artarken kullan."
+    },
+    {
+     "sampiyon": "Kontrol ağırlıklı rakipler",
+     "plan": "W bekleme süresindeyken savaşa girme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Akali",
+     "plan": "Erken oyunda çok zayıftır; seviye 6'dan önce agresif oyna ve Q'sunu savuştur."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Q ve R'sini savuştur; Tiamat ile dalgayı ittir."
+    },
+    {
+     "sampiyon": "Darius",
+     "plan": "E çekişini W ile savuştur; zayıf noktaların seni pasifine karşı iyileştirir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşının ön hattına girme; kanattan gir ve taşıyıcıları hedefle.",
+   "W'yi rakibin giriş yeteneğine karşı sakla; takımını kurtarabilir.",
+   "R'yi taşıyıcıya kullan ve zayıf noktaları tamamlayarak takımını iyileştir.",
+   "Kenar koridorda baskı kurmak çoğu zaman takım savaşından değerlidir."
+  ],
+  "makro": [
+   "Kenar koridoru ittir ve rakibi seni durdurmak için iki kişi göndermeye zorla.",
+   "Takım savaşlarına Işınlanma ile katılmaya hazır ol.",
+   "Geride kalırsan etkin düşer; eşleşmeyi bilerek oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Zayıf nokta",
+    "hedef": "Antrenman Modu'nda Q ile zayıf noktalara vurmayı alıştır."
+   },
+   {
+    "adim": "2. Kısa takas",
+    "hedef": "Q - saldırı - E - saldırı kombosunu akıcı hale getir."
+   },
+   {
+    "adim": "3. R zayıf noktaları",
+    "hedef": "R'deki dört zayıf noktayı hızla tamamlamayı alıştır."
+   },
+   {
+    "adim": "4. Q sırasında W",
+    "hedef": "Q atılımı sırasında W kullanmayı dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W'yi rakibin en önemli yeteneğine saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi rastgele kullanıp kontrol yeteneklerine savunmasız kalmak.",
+   "Seviye 1'de uzun takasa girmek.",
+   "Takım savaşının ön hattına girip ölmek.",
+   "Zayıf noktalara vurmadan düz saldırmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Fiora",
+    "url": "https://wiki.leagueoflegends.com/Fiora"
+   },
+   {
+    "ad": "League of Legends Wiki: Fiora/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Fiora/Strategy?oldid=3841177"
+   },
+   {
+    "ad": "Fiora Guide by Enrique, GM OTP (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/15-7-fiora-guide-647084"
+   },
+   {
+    "ad": "Fiora Guide by Yamikaze ve Forgotten Project (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/445898"
+   },
+   {
+    "ad": "The Duelist's Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/the-duelists-guide-to-league-of-legends-v2-wip-551918"
+   },
+   {
+    "ad": "Mobalytics: Fiora kombolar",
+    "url": "https://mobalytics.gg/lol/champions/fiora/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
