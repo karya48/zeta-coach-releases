@@ -85,5 +85,311 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Ruthless Predator"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Renekton, güçlü erken oyunu olan bir üst koridor dövüşçüsüdür. Pasifi Öfke Saltanatı: saldırıların ve isabet eden yeteneklerin Öfke biriktirir; canın yarının altındayken daha fazla Öfke kazanırsın. En az 50 Öfken varken bir sonraki temel yeteneğin 50 Öfke harcayarak güçlenir (güçlendirilmiş yetenekler Öfke kazandırmaz). Q çevrendeki rakiplere hasar verir ve verdiğin hasarın bir kısmıyla seni iyileştirir; güçlendirilmiş Q daha çok hasar ve iyileşme sağlar. W bir sonraki saldırını iki darbeye çevirip hedefi kısa süre sersemletir; güçlendirilmiş W üç darbe vurur, hedefin kalkanlarını yok eder ve daha uzun sersemletir. E ileri atılıp yolundakilere hasar verir; bir rakibe isabet edersen kısa süre içinde ikinci kez atılabilirsin. Güçlendirilmiş ikinci atılım daha çok hasar verir ve zırh azaltır. R (Dominus) bir süreliğine ek can, boyut ve menzil kazandırır, anında Öfke verir, sürekli Öfke üretir ve çevrene hasar verir.",
+   "zorluk": "Düşük",
+   "ogrenme": "Öfke yönetimi bu şampiyonun en zor kısmıdır: Öfkeyi koridorda çoğunlukla Q (iyileşme) ve W (sersemletme) için harca. E - Q - E kısa takasını ilk öğren.",
+   "tavan": "Usta bir Renekton saldırıdan hemen sonra W ya da Q basarak saldırı animasyonunu iptal eder, güçlendirilmiş W'nin uzun animasyonunu R ile iptal edip hemen Q ve E kullanır, E sırasında Q'yu sıraya koyup saldırıyla Q animasyonunu keser ve Öfkeyi E ile girerken 30-40 arasında tutup güçlendirilmiş W'ye hazır olur.",
+   "guclu": [
+    "Çok güçlü erken koridor",
+    "Çift atılım (E) ile hareketlilik",
+    "Güçlendirilmiş W ile tek hedef kontrolü ve kalkan kırma",
+    "Q ile koridorda iyileşme"
+   ],
+   "zayif": [
+    "Geç oyunda etkisi düşer",
+    "Öfke yönetimi zor",
+    "Kemik Kaplama rününe W harcamak",
+    "E'leri boşa harcayınca kaçışı kalmaz"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Seviye 3'te E - W - Q - E ile ciddi öldürme baskısı."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile koridor dövüşlerini kazanır."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dalışlar ve küçük çatışmalar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "zayıf",
+    "not": "Etkisi düşer; avantajını erkenden oyunu bitirmek için kullan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırı + Q ve saldırı + W ile kısa takaslar.",
+     "Seviye 2'de E - Q - E iyi bir takastır."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - saldırı - W - saldırı - Q - saldırı, sonra ikinci E ile çık.",
+     "Rakibin Kemik Kaplama rününü kırmadan W kullanma."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi girmeden önce kullanarak Öfke ve can kazan.",
+     "Seviye 6 ve 11 güç anlarını kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Güçlendirilmiş Q'yu dalganın ortasında rakiple birlikte vurarak iyileşmeyi artır.",
+   "E ile minyonların arasından girip rakibe ikinci atılımla ulaş.",
+   "Kaçış yolun yoksa seviye 6'dan önce uzun takaslardan kaçın.",
+   "Avantajını erken oyunu bitirmek için kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Öfke harcaması",
+    "aciklama": "Koridorda Öfkeyi çoğunlukla Q'ya harca; güçlendirilmiş E nadiren değerlidir."
+   },
+   {
+    "ad": "Güçlendirilmiş W",
+    "aciklama": "Kalkanları kırar ve daha uzun sersemletir; Kemik Kaplama'yı önce kır."
+   },
+   {
+    "ad": "İki E",
+    "aciklama": "İkinci E'yi kaçış için sakla; rakibin Sıçra'sına ya da atılımına karşılık ver."
+   },
+   {
+    "ad": "Can düşükken",
+    "aciklama": "Canın yarının altında daha hızlı Öfke kazanırsın."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "E ile gir, Q ve E ile geri çık.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı (R'siz)",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "E ile gir, saldırı, W, saldırı, Q, saldırı ve ikinci E.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tam saldırı (R'li)",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "E ile gir, saldırı, W ve animasyonu R ile iptal et, saldırı, Q, saldırı ve E.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sıçra - W",
+    "tuslar": [
+     "F",
+     "W",
+     "AA",
+     "R",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Sıçra ile W menziline gir, güçlendirilmiş saldırı, R, E ve Q art arda.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - yetenek iptali",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "Temel iptal: saldır ve hemen W (ya da Q, E, R) basarak saldırının geri çekilme animasyonunu kes.",
+    "kaynak": 1
+   },
+   {
+    "ad": "W - R iptali",
+    "tuslar": [
+     "W",
+     "R"
+    ],
+    "aciklama": "Güçlendirilmiş W'nin uzun animasyonunu yalnızca R ile iptal edebilirsin; böylece kendini kilitlemeden hemen Q ve E kullanırsın.",
+    "kaynak": 5
+   },
+   {
+    "ad": "E - Q iptali",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E sırasında Q'yu sıraya koy ve hemen saldırı komutu ver; Q'nun dönme animasyonu kesilir. Zamanlaması zordur.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Eşya iptali",
+    "tuslar": [
+     "Hydra",
+     "AA"
+    ],
+    "aciklama": "Doymak Bilmeyen Hydra gibi aktif eşyaların animasyonunu hemen bir saldırı ya da yetenek komutuyla iptal edebilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Öfkeyle girme",
+    "aciklama": "30-40 Öfkeyle E ile girersen, E ve Q sonrasında güçlendirilmiş W'ye yetecek Öfke olur.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R ile Öfke",
+    "aciklama": "R anında Öfke verir ve süresince saniyede Öfke üretir; girmeden önce kullan.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Kemik Kaplama",
+    "aciklama": "Rakibin Kemik Kaplama rününü kırmadan W kullanırsan hasarının çoğu boşa gider.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "Elise ile",
+    "aciklama": "W'nin sersemletmesi Elise'in kozasıyla zincirlenerek neredeyse kaçılmaz baskınlar sağlar.",
+    "kaynak": 9
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "E ile girip çık; uzun takaslardan kaçın."
+    },
+    {
+     "sampiyon": "Geç oyunda güçlenen tanklar",
+     "plan": "Erkenden baskı kurup avantaj al."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Erken zayıf ölçekleyiciler",
+     "plan": "Seviye 3'te tam saldırı ile öldürme ara."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi girmeden önce kullan.",
+   "Kilit hedefi güçlendirilmiş W ile sersemlet.",
+   "E ile arka hatta ulaş, ikinci E'yi kaçışa sakla.",
+   "Güçlendirilmiş Q ile çok rakibe vurarak iyileş."
+  ],
+  "makro": [
+   "Erken avantajla kuleleri ve nesneleri al.",
+   "Orta oyunda yan koridorda baskı kur.",
+   "Oyunu erken bitirmeye çalış."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - W",
+    "hedef": "Antrenman Modu'nda saldırı sonrası hemen W ile iptali alıştır."
+   },
+   {
+    "adim": "2. Öfke",
+    "hedef": "Öfkeyi 50'nin üzerine çıkarıp Q ve W'ye harcamayı alıştır."
+   },
+   {
+    "adim": "3. W - R",
+    "hedef": "Güçlendirilmiş W'yi R ile iptali alıştır."
+   },
+   {
+    "adim": "4. E - Q - E",
+    "hedef": "Kısa takası alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Öfke yönetimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Öfkeyi E'ye harcamak.",
+   "W'yi Kemik Kaplama'ya vurmak.",
+   "İki E'yi de girişte harcamak.",
+   "Geç oyunu beklemek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Renekton Bible: Mechanics and Combos",
+    "url": "https://renekton-bible.pages.dev/combos"
+   },
+   {
+    "ad": "Mobalytics: Renekton kombolar",
+    "url": "https://mobalytics.gg/lol/champions/renekton/combos"
+   },
+   {
+    "ad": "MOBAfire: TopDiffEd's Renekton Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-3-topdiffeds-renekton-guide-carry-as-renekton-627875"
+   },
+   {
+    "ad": "MOBAfire: Top 100 Renekton EUNE Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-13-top-100-renekton-eune-guide-615319"
+   },
+   {
+    "ad": "MOBAfire: Full AD Renekton Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/full-ad-renekton-guide-patch-6-15-482848"
+   },
+   {
+    "ad": "r/RenektonMains tartışması",
+    "url": "https://reddit.sudovanilla.org/r/RenektonMains/comments/1jjfk82/croc_gaming"
+   },
+   {
+    "ad": "Strafe: How to Dominate Top Lane with Renekton",
+    "url": "https://www.strafe.com/news/read/how-to-dominate-top-lane-with-league-of-legends-renekton/"
+   },
+   {
+    "ad": "OP.GG: Renekton",
+    "url": "https://www.op.gg/champions/renekton"
+   },
+   {
+    "ad": "RTO Academy: Renekton Top Guide",
+    "url": "https://issuu.com/rtoacademy/docs/renekton-top-guide-rto-academy"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
