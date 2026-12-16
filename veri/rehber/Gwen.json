@@ -86,5 +86,279 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Skip 'n Slash"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Gwen, maksimum cana göre büyü hasarı veren ve tanklara karşı çok etkili bir dövüşçü-büyücüdür. Pasifi saldırılarına, Q'nun merkezine ve R'ye hedefin maksimum canına göre ek büyü hasarı ekler ve şampiyonlara karşı iyileştirir. Q her saldırıdan sonra yük toplar ve 2 ile 6 kez arasında kesme yapar; merkezdeki rakipler hasarın yarısını gerçek hasar olarak alır. W kendini sisle sarar: dışarıdaki rakipler seni hedefleyemez ve içeride ek direnç kazanırsın. E atılıp saldırılarına menzil, saldırı hızı ve hasar ekler, saldırıyı sıfırlar ve isabet ederse bekleme süresinin bir kısmı iade edilir. R üç kez kullanılabilen, her seferinde daha fazla iğne atan yavaşlatıcı bir yetenektir.",
+   "zorluk": "Orta-zor",
+   "ogrenme": "Dört saldırıyla Q yüklerini doldurup tam Q'yu merkezden isabet ettirmek ve E ile saldırıyı sıfırlamak ilk adımlardır.",
+   "tavan": "Usta bir Gwen savaşa girmeden önce minyonlarla Q yüklerini doldurur, W'yi rakibin kritik yetenekleri ya da kule dışındaki dalış hasarını boşa çıkarmak için kullanır, E'yi diğer yeteneklerin sırasında kullanarak animasyonları birleştirir, R'yi saldırılarla sırayla açarak üç kez kullanır ve W - E - Sıçra ile beklenmedik girişler yapar.",
+   "guclu": [
+    "Maksimum cana göre hasar; tanklara karşı çok güçlü",
+    "W ile dışarıdan gelen saldırılara karşı korunma",
+    "Pasifle yüksek iyileşme",
+    "Oyun ilerledikçe çok güçlü ölçeklenme"
+   ],
+   "zayif": [
+    "Kısa menzilli; menzilli rakipler koridorda zorlar",
+    "W kuleleri engellemez",
+    "Kontrol yeteneklerine karşı savunmasız",
+    "Erken oyunda bazı eşleşmelerde zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q yüklerini minyonlarla doldurup kısa takaslar yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile kovalama ve uzun savaş gücü."
+   },
+   {
+    "evre": "İlk ana eşya",
+    "durum": "çok güçlü",
+    "not": "Düello gücü ve iyileşme belirgin artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Bekleme süreleri kısalır, hasarın çok yükselir; tankları eritirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Minyonlara saldırarak Q yüklerini doldur, sonra rakibe tam Q at.",
+     "Rakibi Q'nun merkezinde tutmaya çalış; merkez gerçek hasar verir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Saldırı - E - saldırı ile saldırıyı sıfırla ve E'nin bekleme süresini iade al.",
+     "W'yi rakibin kritik yeteneği ya da dalışına karşı sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile başla, saldırılarla ikinci ve üçüncü R'yi aç; kaçan rakibi yavaşlat.",
+     "Kenar koridorda baskı kur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı temizle; merkez ilk kesmede %20 canın altındaki minyonları infaz eder.",
+   "Savaşa girmeden önce minyonlara saldırarak Q yüklerini doldur.",
+   "Kenar koridorda baskı kur; geç oyunda bire bir çok güçlüsün.",
+   "W kule atışlarını engellemez; kule altında dikkatli ol."
+  ],
+  "takas": [
+   {
+    "ad": "Q yükleri",
+    "aciklama": "Her saldırı bir Q yükü verir (en fazla 4). Q en az 2, en fazla 6 kesme yapar; savaştan önce yükleri doldur."
+   },
+   {
+    "ad": "Q merkezi",
+    "aciklama": "Q'nun merkezindeki rakipler hasarın yarısını gerçek hasar olarak alır ve pasifin uygulanır; rakibi merkeze alacak mesafeden Q at."
+   },
+   {
+    "ad": "E iadesi",
+    "aciklama": "E saldırıyı sıfırlar ve E sonrası ilk saldırın bekleme süresinin bir kısmını iade eder; saldırı - E - saldırı ritmini koru."
+   },
+   {
+    "ad": "W sis",
+    "aciklama": "Sisin dışındaki rakipler seni hedefleyemez ve yeteneklerle vuramaz; sisi ilk kez terk etmeye çalıştığında seni takip eder, ikincide dağılır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldır, E ile sıfırla, saldırılarla Q yüklerini doldur ve tam Q.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "AA",
+     "AA",
+     "AA",
+     "AA",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Dört saldırı ile yükleri doldur, W ile korun, E ile yapış ve tam Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "R zinciri",
+    "tuslar": [
+     "R",
+     "E",
+     "AA",
+     "R",
+     "AA",
+     "R",
+     "F"
+    ],
+    "aciklama": "R ile başla, E ve saldırı, ikinci R, saldırı, üçüncü R ve gerekirse Sıçra ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sıçra ile bitirme",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "AA",
+     "Q",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Saldırı - E - saldırılar ile yükleri doldur, Q ve Sıçra ile kaçan rakibi yakala.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Yeteneklerle E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "E diğer tüm yetenekleri sırasında kullanılabilir ve saldırıyı sıfırlar; Q ve R'yi E ile birleştir.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Minyon infazı",
+    "aciklama": "Q'nun merkezi ilk kesmede %20 canın altındaki minyonları infaz eder; dalgayı hızlı temizler.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R açma",
+    "aciklama": "R'nin ikinci ve üçüncü kullanımı için bir rakibe saldırmalı ya da Q isabet ettirmelisin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W ile iniş atlatma",
+    "aciklama": "W'yi rakibin uzaktan gelen yeteneklerini atlatmak ve sisle savaşı başlatmak için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Büyü delme",
+    "aciklama": "Pasif, R ve Q'nun büyü hasarlı kısmı büyü delmeden yararlanır; bu yüzden büyü delme eşyaları değerlidir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Jax'a dikkat",
+    "aciklama": "Jax'ın E'si saldırılarını boşa çıkarır; E'si bekleme süresindeyken savaş.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Jax",
+     "plan": "E'si saldırılarını boşa çıkarır; E'si bittikten sonra savaş."
+    },
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Kısa menzilin cezalandırılır; dalgayı kulene yakın tut ve baskın bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Maksimum cana göre hasarın ve Q'nun gerçek hasarıyla tankları eritirsin."
+    },
+    {
+     "sampiyon": "Dr. Mundo",
+     "plan": "Yüksek canı senin pasifinden çok hasar almasına yol açar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "W ile rakip takımın dışarıdan gelen hasarını engelleyerek ön hattı erit.",
+   "Tanklara karşı Q merkezi ve pasifle büyük hasar ver.",
+   "R ile kaçan rakipleri yavaşlat.",
+   "W'nin kuleleri engellemediğini unutma."
+  ],
+  "makro": [
+   "Kenar koridorda baskı kur.",
+   "Geç oyuna kadar ölçeklen; geç oyunda çok güçlüsün.",
+   "Savaşlara girmeden önce Q yüklerini doldur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q yükleri",
+    "hedef": "Antrenman Modu'nda dört saldırıyla yükleri doldurup tam Q at."
+   },
+   {
+    "adim": "2. Q merkezi",
+    "hedef": "Kuklayı Q'nun merkezinde tutacak mesafeyi öğren."
+   },
+   {
+    "adim": "3. Saldırı - E - saldırı",
+    "hedef": "E ile saldırı sıfırlamayı alıştır."
+   },
+   {
+    "adim": "4. R zinciri",
+    "hedef": "R'yi saldırılarla üç kez kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta savaşa girmeden önce Q yüklerini doldurmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu yüksüz kullanmak.",
+   "Rakibi Q'nun kenarında bırakıp gerçek hasarı kaçırmak.",
+   "W'yi kule altında güvenlik sanmak.",
+   "W'yi gereksiz kullanıp kritik anda hazır olmamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Gwen (A Thousand Cuts)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Gwen/A_Thousand_Cuts"
+   },
+   {
+    "ad": "Challenger EUW Full Gwen Guide by Arthapsic (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-19-challenger-euw-full-gwen-guide-2mil-mastery-for-top-mid-637153"
+   },
+   {
+    "ad": "Ninkey Challenger Gwen Top Lane Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/15-24-ninkey-challenger-gwen-top-lane-guide-649985"
+   },
+   {
+    "ad": "Queen Gwenevere 101 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-24-queen-gwenevere-101-605708"
+   },
+   {
+    "ad": "Mobalytics: Gwen kombolar",
+    "url": "https://mobalytics.gg/lol/champions/gwen/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
