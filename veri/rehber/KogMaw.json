@@ -68,5 +68,250 @@
   "İki eşya sonrası W ile çok yüksek hasar.",
   "Geç oyun: korunursa takım savaşını eritir.",
   "Seviye 6 sonrası R ile dürtme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kog'Maw, W'si açıkken saldırı menzili ve maksimum cana bağlı hasarıyla tankları bile eriten bir geç oyun hiper-taşıyıcısıdır. Pasifi: öldüğünde hızlanır ve birkaç saniye sonra patlayıp çevresine gerçek hasar verir. Q pasif olarak saldırı hızı verir; aktif olarak hedefin zırh ve büyü direncini düşüren bir tükürük atar. W birkaç saniye boyunca saldırı menzilini artırır ve saldırılarına hedefin maksimum canına göre büyü hasarı ekler. E bir çizgide hasar verip yerde yavaşlatan bir iz bırakır. R çok uzak bir alana hasar veren bir mermi atar ve hedefleri gösterir; kısa sürede art arda kullandıkça mana maliyeti artar.",
+   "zorluk": "Orta",
+   "ogrenme": "Takımının arkasında kalmak, W açıkken sürekli saldırıp hareket etmek (kiting) ve R ile güvenle dürtmek ilk adımlardır.",
+   "tavan": "Usta bir Kog'Maw W açıkken saldırılar arasında yürüyerek her zaman en uzak menzilden vurur, uzun takasları kısa takaslara tercih eder, R yığınlarını mana durumuna göre yönetir ve suikastçılara karşı konumunu korur; öldüğünde bile pasif patlamasını rakiplerin arasında kullanır.",
+   "guclu": [
+    "W ile yüksek sürekli hasar ve menzil",
+    "Maksimum cana bağlı hasarla tankları eritir",
+    "R ile uzun menzilli dürtme",
+    "Ölümden sonra bile pasif hasar"
+   ],
+   "zayif": [
+    "Hareketliliği yok",
+    "Suikastçılara karşı çok kırılgan",
+    "Erken oyunda zayıf",
+    "Koruyan takım arkadaşlarına bağımlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "W ile uzun takaslar yapabilirsin; kısa takaslardan kaçın."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile güvenli dürtme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Saldırı hızı eşyalarıyla W hasarı artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Tam eşyayla en güçlü sürekli hasar kaynaklarından biri."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Güvenle çiftçilik yap; W açıkken menzil avantajıyla takas yap.",
+     "Kısa takaslar yerine uzun takaslara gir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Rakip W süresince geri çekilir; W bekleme süresindeyken dikkatli ol.",
+     "E ile rakip dalışlarını yavaşlat."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile yalnız ya da düşük canlı rakipleri dürt.",
+     "Mana durumunu izle; R yığınları maliyeti artırır."
+    ]
+   }
+  ],
+  "dalga": [
+   "R ile dalgaları ve rakipleri uzaktan dürt.",
+   "Takımının arkasında kal ve korunarak hasar ver.",
+   "Kuşatmalarda R ile uzaktan baskı yap.",
+   "Hayatta kalmak açgözlülükten önemlidir."
+  ],
+  "takas": [
+   {
+    "ad": "W pencereleri",
+    "aciklama": "W açıkken menzilin artar ve hasarın maksimum cana göre büyür; takası bu pencerede yap."
+   },
+   {
+    "ad": "Q direnç düşürme",
+    "aciklama": "Q hedefin zırh ve büyü direncini düşürür; W saldırılarından önce kullan."
+   },
+   {
+    "ad": "R yığınları",
+    "aciklama": "R'yi art arda kullandıkça mana maliyeti artar; manayı savaşlar için sakla."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Öldüğünde hızlanıp patlarsın; rakiplerin arasına yürüyerek gerçek hasar ver."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "W'yi aç, Q ile dirençleri düşür ve saldırılarla takası sürdür.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Savaş sırası",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "W ile sürekli hasar, Q ile düşük canlıları bitir, E ile alan kontrolü ve R ile bitir ya da dürt.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Kaçış",
+    "tuslar": [
+     "E",
+     "AA"
+    ],
+    "aciklama": "Yaklaşan rakibi E ile yavaşlat ve geri çekilirken saldır.",
+    "seviye": "temel",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldır-yürü",
+    "tuslar": [
+     "AA",
+     "Hareket"
+    ],
+    "aciklama": "Saldırılar arasında sürekli hareket ederek menzilini koru; asla yerinde durma.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q zamanı",
+    "aciklama": "Q'nun kullanım süresi saldırı hazırlık süresine eşittir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R görüş",
+    "aciklama": "R vurduğu hedefleri gösterir; çalı ve sis kontrolü için kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Ölümden sonra",
+    "aciklama": "Pasif patlaması dalışlarda ve kule baskınlarında son bir hasar olarak işe yarar.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Tank eritici",
+    "aciklama": "Q direnç düşürmesi ve W maksimum can hasarıyla tank ağırlıklı takımlara karşı çok etkilisin.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Zed",
+     "plan": "Hareketliliğin yok; suikastçıya karşı korunmaya ihtiyacın var."
+    },
+    {
+     "sampiyon": "LeBlanc",
+     "plan": "Patlama hasarı seni anında öldürebilir."
+    },
+    {
+     "sampiyon": "Rengar",
+     "plan": "Çalılardan sıçrar; güvenli konumda kal."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tank ağırlıklı takımlar",
+     "plan": "Q ve W ile tankları erit."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımının arkasında kal ve en yakın hedefe vur.",
+   "W'yi öncelikli hedeflere kullan.",
+   "E ile yaklaşan rakipleri yavaşlat.",
+   "R ile kaçan rakipleri bitir."
+  ],
+  "makro": [
+   "Hayatta kalmak her şeyden önemlidir; tek bir ölüm Baron'a mal olabilir.",
+   "Kuşatmalarda R ile uzaktan baskı yap.",
+   "Koruyucu takım arkadaşlarıyla oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldır-yürü",
+    "hedef": "Antrenman Modu'nda W açıkken saldırı ve hareket etmeyi alıştır."
+   },
+   {
+    "adim": "2. Q - W",
+    "hedef": "Q ve W'yi birlikte kullanmayı alıştır."
+   },
+   {
+    "adim": "3. R yönetimi",
+    "hedef": "R yığınlarını ve mana maliyetini yönetmeyi öğren."
+   },
+   {
+    "adim": "4. Konumlanma",
+    "hedef": "Takımının arkasında kalmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta suikastçılara karşı konumlanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Düşük canlı hedefleri kovalayıp ölmek.",
+   "R ile manayı tüketmek.",
+   "Kısa takaslarda W'yi harcamak.",
+   "Ön hatta kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kog'Maw",
+    "url": "https://wiki.leagueoflegends.com/Kog'Maw"
+   },
+   {
+    "ad": "1v9 Koggy Guide by natok (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-18-1v9-koggy-guide-645230"
+   },
+   {
+    "ad": "Kog'Maw: Feeding Time (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kogmaw-feeding-time-627522"
+   },
+   {
+    "ad": "Kog'Maw Tips (MetaBot)",
+    "url": "https://metabot.gg/league/champion/KogMaw/tips"
+   },
+   {
+    "ad": "Mobalytics: Kog'Maw Bot Guide",
+    "url": "https://mobalytics.gg/lol/champions/KogMaw/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
