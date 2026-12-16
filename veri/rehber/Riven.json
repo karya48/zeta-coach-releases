@@ -115,5 +115,338 @@
    ],
    "aciklama": "E'den hemen sonra Q ve W'ye neredeyse aynı anda basmak Q animasyonunu keser; topluluk rehberlerinde E ile birlikte yapılması gerektiği vurgulanır."
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Riven, animasyon iptalleriyle ünlü, hareketli bir üst koridor dövüşçüsüdür. Pasifi Runik Kılıç: yeteneklerin kılıcını yükler; temel saldırıların bu yükleri harcayarak ek hasar verir. Bu yüzden her yetenek arasına bir saldırı sıkıştırmak ana fikirdir. Q (Kırık Kanatlar) kısa sürede üç kez kullanılabilen ileri atılımlı vuruşlardır; üçüncü vuruş çevredeki rakipleri hafifçe havaya kaldırıp iter. W (Ki Patlaması) çevrendeki rakiplere hasar verir ve onları kısa süre sersemletir. E (Cesaret) imleç yönüne kısa bir atılım yapar ve sana kalkan verir; atılım sırasında tüm yeteneklerini kullanabilirsin. R1 (Sürgünün Kılıcı) kılıcını 15 saniyeliğine yeniden birleştirir: saldırı gücü, saldırı menzili ve Q ile W'nin menzili artar. R aktifken bir kez R2 (Rüzgar Kesiği) kullanabilirsin: koni şeklinde, hedefin eksik canına göre artan hasar veren bir mermi.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce 'Hızlı Q'yu öğren: saldırı - Q - yere tıkla (hareket) - saldırı - Q ... Bu, hem Q hem saldırı animasyonlarını keser. Sonra E ile diğer yeteneklerin animasyonlarını gizlemeyi öğren.",
+   "tavan": "Usta bir Riven neredeyse her yeteneği bir diğerinin animasyonunu iptal etmek için kullanır: E - R1 ile R'nin animasyonunu gizler, R2'yi Q3 ile aynı anda kullanır, Hydra'yı saldırı ile Q arasına sıkıştırır ve Q - Q - E - R1 - Sıçra - Q3 gibi uzun mesafeli girişlerle takım savaşlarını başlatır.",
+   "guclu": [
+    "Çok hareketli (Q ve E)",
+    "Animasyon iptalleriyle çok hızlı ani hasar",
+    "Kalkan ve sersemletmeyle güçlü takaslar",
+    "Mana yok"
+   ],
+   "zayif": [
+    "Mekanik olarak çok zor",
+    "Sert kontrole karşı kırılgan",
+    "Geride kalınca etkisi düşer",
+    "Kötü takaslar hızla cezalandırılır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Hızlı Q ve E - W ile güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tam saldırı ve öldürme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Yan koridor ve dalışlar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Takım savaşlarında kontrol yemeden kilit hedefe ulaşmak zor."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Hızlı Q ile takas yap; her Q arasına bir saldırı sıkıştır.",
+     "E - W - Q kısa takası kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - saldırı - Q - saldırı - Q - W - saldırı, E ile çık.",
+     "Rakip son vuruş yaparken takas yap."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - R1 - W - saldırı - Q - saldırı - Q - saldırı - Q - saldırı - R2.",
+     "R2'yi bitirici olarak kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalga kontrolüyle takas pencereleri yarat.",
+   "Yan koridorda baskı kur, uzun mesafeli girişleri takım savaşına sakla.",
+   "E'yi kaçış ya da mermi engellemek için sakla.",
+   "Kontrolü bol rakiplere dikkatli gir."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif",
+    "aciklama": "Her yetenek arasında bir saldırı yap; pasif yükleri boşa gitmesin."
+   },
+   {
+    "ad": "Q3 ile giriş",
+    "aciklama": "Q3'ün atılımı ve havaya kaldırmasıyla girmek güçlüdür ama Darius gibi rakipler E'leriyle Q3'ü kesebilir."
+   },
+   {
+    "ad": "R2 güvencesi",
+    "aciklama": "R2'nin isabet etmesini garanti etmek için hemen ardından ya da hemen öncesinde W kullan."
+   },
+   {
+    "ad": "E kalkanı",
+    "aciklama": "E ile mermi ve dürtme yeteneklerini karşıla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı Q",
+    "tuslar": [
+     "AA",
+     "Q",
+     "Hareket",
+     "AA",
+     "Q",
+     "Hareket",
+     "AA",
+     "Q",
+     "Hareket",
+     "AA"
+    ],
+    "aciklama": "Her Q'dan sonra arkana tıklayıp hemen saldırı komutu ver; hem Q hem saldırı animasyonları kesilir.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "E",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E, W ve Q'yu art arda kullanarak hızlı takas yap.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "R1",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "R2"
+    ],
+    "aciklama": "E - R1 ile gir, W, saldırılar arasında üç Q ve R2 ile bitir.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Shy kombosu",
+    "tuslar": [
+     "E",
+     "R1",
+     "F",
+     "W",
+     "AA",
+     "Hydra",
+     "R2",
+     "Q3"
+    ],
+    "aciklama": "E - R1, Sıçra, W, saldırı, Tiamat/Hydra ve R2 ile Q3'ü aynı anda. Topluluğun meşhur ama her duruma uymayan kombosu.",
+    "seviye": "ileri",
+    "kaynak": 6
+   },
+   {
+    "ad": "Uzak giriş",
+    "tuslar": [
+     "Q",
+     "Q",
+     "E",
+     "R1",
+     "F",
+     "Q3"
+    ],
+    "aciklama": "İki Q ile yaklaş, E - R1, Sıçra ve Q3 ile birden fazla rakibi havaya kaldır.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q iptali",
+    "tuslar": [
+     "Q",
+     "Hareket"
+    ],
+    "aciklama": "Q'dan sonra yere tıklamak Q'nun ikinci yarı animasyonunu keser.",
+    "kaynak": 7
+   },
+   {
+    "ad": "E iptali",
+    "tuslar": [
+     "E",
+     "R1 / W / Q / Hydra"
+    ],
+    "aciklama": "E neredeyse her yeteneğin animasyonunu gizler; atılım sırasında R1, W, Q ya da Hydra kullan.",
+    "kaynak": 8
+   },
+   {
+    "ad": "R2 - Q3",
+    "tuslar": [
+     "R2",
+     "Q3"
+    ],
+    "aciklama": "R2'yi Q3 ile neredeyse aynı anda basarak iki animasyonu tek seferde kullanırsın.",
+    "kaynak": 7
+   },
+   {
+    "ad": "R2 iptalleri",
+    "tuslar": [
+     "R2",
+     "F / AA / Q / W / E"
+    ],
+    "aciklama": "R2'nin animasyonu Sıçra, saldırı, Q, W, E ya da aktif eşyalarla iptal edilebilir.",
+    "kaynak": 9
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Darius'a Q3",
+    "aciklama": "Darius'a asla Q3 ile girme; E'sini Q3'ünü kesmek için tutar.",
+    "kaynak": 10
+   },
+   {
+    "baslik": "W - R2 ve kaçma",
+    "aciklama": "Bazı rakipler R2'den R ile kaçabilir; bunu bilerek W - R2 yerine Q3 - R2 tercih et.",
+    "kaynak": 10
+   },
+   {
+    "baslik": "Q3'ün hasarı",
+    "aciklama": "Her Q vuruşunun hasarı artar; rakip Riven'ın Q3'ünden kaçınmak önemlidir.",
+    "kaynak": 10
+   },
+   {
+    "baslik": "E yönü",
+    "aciklama": "E Riven'ın baktığı yöne değil, imleç yönüne atılır.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Darius",
+     "plan": "Q3 ile girme; E'sini bekle."
+    },
+    {
+     "sampiyon": "Sert kontrollü tanklar",
+     "plan": "Kontrolü harcatmadan tam saldırıya girme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz menzilsiz dövüşçüler",
+     "plan": "Hızlı Q ve E ile takasları kazan."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Q - Q - E - R1 - Sıçra - Q3 ile birden fazla rakibi yakala.",
+   "R2'yi düşük canlı rakiplere bitirici olarak kullan.",
+   "W ile çoklu sersemletme yap.",
+   "E'yi kontrol ya da ani hasar geldiğinde kalkan için sakla."
+  ],
+  "makro": [
+   "Yan koridorda baskı kur.",
+   "Avantajlıysan kuleleri hızla al.",
+   "Takım savaşlarında yandan gir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Hızlı Q",
+    "hedef": "Antrenman Modu'nda hızlı Q'yu kesintisiz yapana kadar alıştır."
+   },
+   {
+    "adim": "2. E iptalleri",
+    "hedef": "E - R1, E - W ve E - Hydra iptallerini alıştır."
+   },
+   {
+    "adim": "3. R2 - Q3",
+    "hedef": "İki tuşu aynı anda basmayı alıştır."
+   },
+   {
+    "adim": "4. Uzak giriş",
+    "hedef": "Q - Q - E - R1 - Sıçra - Q3 dizisini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta her yetenek arasında saldırı sıkıştırmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yetenekleri art arda kullanıp pasif yüklerini boşa harcamak.",
+   "E'yi girişte harcayıp kaçışsız kalmak.",
+   "R2'yi tam canlı rakibe atmak.",
+   "Kontrol harcatmadan tam saldırıya girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Become A Riven God",
+    "url": "https://www.mobafire.com/league-of-legends/build/6-7-dekars-riven-guide-404727"
+   },
+   {
+    "ad": "GameSkinny: Riven Spotlight",
+    "url": "https://www.gameskinny.com/culture/league-of-legends-riven-spotlight/"
+   },
+   {
+    "ad": "Mobalytics: Riven kombolar",
+    "url": "https://mobalytics.gg/lol/champions/riven/combos"
+   },
+   {
+    "ad": "MOBAfire: Riven Top Combo Guide (ChaseMorePlz)",
+    "url": "https://www.mobafire.com/league-of-legends/build/riven-top-494210"
+   },
+   {
+    "ad": "MOBAfire: High Elo In-Depth Riven Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/high-elo-an-in-depth-riven-guide-416306"
+   },
+   {
+    "ad": "r/Rivenmains wiki: Combos",
+    "url": "https://axebps-redlib.hf.space/r/Rivenmains/wiki/info/combos"
+   },
+   {
+    "ad": "MOBAfire forum: Riven mechanics",
+    "url": "https://www.mobafire.com/league-of-legends/question/riven-mechanics-1119"
+   },
+   {
+    "ad": "MOBAfire: Riven Guide 5.22",
+    "url": "https://www.mobafire.com/league-of-legends/build/riven-guide-5-22-429348"
+   },
+   {
+    "ad": "r/Rivenmains: Beginner Questions Megathread",
+    "url": "https://lr.us.psf.lt/r/Rivenmains/comments/j19wmk/beginner_questions_megathread"
+   },
+   {
+    "ad": "Riven eşleşme belgesi (Google Sheets)",
+    "url": "https://docs.google.com/spreadsheets/d/1JT2zJyhWEhD1f01CrJGHXUkHAGIy1dwLDZZ5PjLIsPs/export?format=pdf"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
