@@ -65,5 +65,266 @@
   "Seviye 3: E ile duvar sersemletmeleri.",
   "Seviye 6: R ile savaş kontrolü.",
   "Takım savaşında dalış engelleme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Poppy, rakiplerin atılımlarını durduran ve onları duvarlara çarpıp sersemleten bir tank dövüşçüdür; üst koridor, orman ve destek rollerinde oynanır. Pasifi Demir Elçi: belirli aralıklarla bir sonraki saldırın kalkanını fırlatır; kalkan hedeften sekip yere düşer ve onu alırsan geçici bir kalkan kazanırsın. Rakip şampiyonlar kalkanın üzerinden geçerek onu yok edebilir. Q çekicini yere vurup hasar verir ve bir alan oluşturur; alan rakipleri yavaşlatır ve kısa süre sonra patlar. W pasif olarak zırh ve büyü direnci verir (canın azken daha fazla); aktif olarak hız kazanır ve çevrendeki rakip atılımlarını durdurursun; durdurulan rakip yavaşlar ve yere çakılır. E hedefe atılıp onu geri iter; bir duvara çarparsa sersemletir. R'ye kısa basarsan önündeki rakipleri kısa mesafeye fırlatırsın; basılı tutup doldurursan rakipleri çok uzağa, takımlarına doğru fırlatırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "E'yi rakip duvara yakınken kullanmak, W'yi rakip atılımlarına karşı saklamak ve pasif kalkanını her fırsatta almak ilk adımlardır.",
+   "tavan": "Usta bir Poppy R'yi doldurup Sıçra - E ile öncelikli hedefi duvara çarpar, W'yi Irelia, Lee Sin ya da Fiora'nın atılımı sırasında açarak onları yere çakar, pasif kalkanının genellikle duvar yakınına düştüğünü bilip E ile birleştirir ve R'yi nesne savaşlarında rakip ormancıyı uzaklaştırmak için kullanır.",
+   "guclu": [
+    "W ile atılımları durdurma",
+    "E ile duvar sersemletmesi",
+    "R ile rakibi savaştan uzaklaştırma",
+    "Dayanıklı ve erken oyunda güçlü"
+   ],
+   "zayif": [
+    "Mana sorunu",
+    "Açık alanlarda E daha az etkili",
+    "Menzilli rakipler tarafından uzaklaştırılabilir",
+    "Hareketsiz rakiplere karşı W'nin değeri düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q'nun maksimum cana bağlı hasarı ve pasif kalkanıyla güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile rakibi uzaklaştırma ya da havaya kaldırma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Atılım bağımlı taşıyıcılara karşı W ile savunma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Dayanıklılık ve kontrol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Pasif kalkanıyla uzaktan dürt ve kalkanı al.",
+     "Rakip duvara yakınsa E ile çarptır."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Saldırı - E - Q - W ile takas; W'yi rakibin karşı atılımına sakla.",
+     "E'yi minyonlara kullanarak mesafeyi kapat."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q - Sıçra, saldırı - E - saldırı - R - saldırı.",
+     "Birebirde R'ye kısa basarak rakibi uzaklaştır."
+    ]
+   }
+  ],
+  "dalga": [
+   "Manayı dikkatli kullan; yetenekleri art arda kullanmak hızla bitirir.",
+   "Rakipleri duvar yakınındayken cezalandır.",
+   "Nesne savaşlarında R ile rakip ormancıyı uzaklaştır.",
+   "Atılım bağımlı taşıyıcıları W ile koru."
+  ],
+  "takas": [
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi rakibin atılımı sırasında aç; durdurulan rakip yere çakılır ve yavaşlar."
+   },
+   {
+    "ad": "E duvarı",
+    "aciklama": "E duvara çarptığında sersemletir; açık alanda yalnızca geri iter."
+   },
+   {
+    "ad": "Pasif kalkan",
+    "aciklama": "Kalkanı her fırsatta al; kalkan açıkken takasa gir."
+   },
+   {
+    "ad": "R kısa / uzun",
+    "aciklama": "Kısa basış yakındaki rakipleri kısa mesafeye fırlatır; doldurulmuş R rakipleri çok uzağa gönderir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Erken takas",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Pasif saldırıyla dürt ve kalkanı al, rakip duvara yakınsa E ile çarptır, Q ile hasar ver.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Q ve Sıçra ile rakibe atıl, saldırı, E, saldırı, R ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Dolu R",
+    "tuslar": [
+     "R",
+     "F",
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R'yi doldur, Sıçra ve E ile öncelikli hedefe atıl, saldırı, W, Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Atılım karşıtı",
+    "tuslar": [
+     "E",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Rakibi E ile duvara çarptır; sersemletme bitince kaçmak için atılırsa W ile durdur, sonra Q.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R kısa basış",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "Birebirde R'yi doldurmadan kısa basarak rakibi hemen uzaklaştırabilirsin.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W sınırları",
+    "aciklama": "W, kontrol bağışık, yer değiştirmeye bağışık, hedeflenemez ya da büyü kalkanlı rakiplerin atılımlarını durduramaz; atılım değil 'atlama' (lunge) olan hareketlere de tetiklenmez.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E duvarlardan geçer",
+    "aciklama": "Hedef menzildeyse E duvarların içinden geçebilir; şampiyonların yarattığı arazilerle de etkileşir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kalkan ve duvar",
+    "aciklama": "Pasif kalkanı sıklıkla duvar yakınına düşer; bundan yararlanıp E ile birleştir.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R iptali",
+    "aciklama": "R doldurulurken kesilirse ya da yeniden basılmadan biterse iptal olur ve 30 saniyelik bekleme süresine girer.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Janna",
+     "plan": "Kontrolleri seni taşıyıcılardan uzak tutabilir."
+    },
+    {
+     "sampiyon": "Menzilli rakipler",
+     "plan": "E'yi minyonlarla mesafe kapatmak için kullan."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Atılımı W'den geçemez ama seninle karşılıklı saldırıda boy ölçüşebilir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Atılım bağımlı şampiyonlar",
+     "plan": "W ile atılımlarını durdur."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "W ile atılım bağımlı dalışçıları durdur.",
+   "E ile öncelikli hedefi duvara çarptır.",
+   "R ile rakip ön hattı ya da ormancıyı uzaklaştır.",
+   "Taşıyıcılarını koru."
+  ],
+  "makro": [
+   "Nesne savaşlarında R ile rakip ormancıyı uzaklaştır.",
+   "Duvar yakınında savaş.",
+   "Manayı yönet."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E duvar",
+    "hedef": "Antrenman Modu'nda E ile duvara çarpmayı alıştır."
+   },
+   {
+    "adim": "2. W",
+    "hedef": "W'yi atılım sırasında açmayı alıştır."
+   },
+   {
+    "adim": "3. R kısa / uzun",
+    "hedef": "R'nin kısa ve doldurulmuş kullanımlarını alıştır."
+   },
+   {
+    "adim": "4. Kalkan",
+    "hedef": "Pasif kalkanını alıp takas yapmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi atılım yokken boşa harcamak.",
+   "E'yi açık alanda kullanmak.",
+   "R'yi rakipleri kendi takımına doğru fırlatmak.",
+   "Manayı tüketmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Poppy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Poppy"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Poppy Abilities",
+    "url": "https://leagueoflegends.fandom.com/wiki/Poppy/Abilities"
+   },
+   {
+    "ad": "OP.GG: Poppy",
+    "url": "https://www.op.gg/champions/poppy"
+   },
+   {
+    "ad": "Mobalytics: Poppy kombolar",
+    "url": "https://mobalytics.gg/lol/champions/poppy/combos"
+   },
+   {
+    "ad": "Tacter: Poppy destek rehberi",
+    "url": "https://www.tacter.com/lol/guides/poppy-support-build-guides-runes-items-and-abilities-patch-1420-429ab654"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
