@@ -64,5 +64,255 @@
   "Seviye 6: R ile dayanıklılık.",
   "Orta oyun: proxy farm ile rakibi bölme.",
   "Takım savaşında rakipleri peşinden koşturma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Singed, arkasında zehir bırakarak koşan, rakiplerin peşinden koşmasını isteyen bir tank / rahatsız edicidir; çoğunlukla üst koridorda oynanır. Pasifi Zehirli Hava Akımı: yakındaki şampiyonların yanından geçerken kısa bir hız patlaması kazanırsın. Q (Zehir İzi) aç-kapa bir yetenektir: açıkken arkanda zamanla hasar veren zehirli bir iz bırakırsın; manan yetmezse otomatik kapanır. W (Süper Yapıştırıcı) yere bir yapıştırıcı şişesi atar; üstüne basan rakipler yavaşlar ve yere çakılır (atılım kullanamaz). E (Fırlatma) bir rakibe hasar verip onu omzunun üzerinden arkana atar; rakip W'nin içine düşerse köke de alınır. R (Delilik İksiri) bir süre tüm savaş değerlerini artırır ve Q'nun zehrinin iyileştirmeyi azaltmasını (Ağır Yaralar) sağlar.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q'yu açıp rakibin peşinden koşmasını sağlamayı, sonra W'yi arkana atıp E ile rakibi içine fırlatmayı öğren. Erken oyunun zayıf; ölmeden çiftçilik yap.",
+   "tavan": "Usta bir Singed rakip kulenin arkasında minyon keserek (proxy) rakip koridorcuyu ve ormancıyı yorar, Hayalet ile kovalamaları uzatır, W ile Caitlyn'in E'si gibi atılımları keser ve R - Q - W - Sıçra - E ile rakibi kendi takımına fırlatır.",
+   "guclu": [
+    "Proxy çiftçilik ile harita baskısı",
+    "Hızlı ve kovalanması zor",
+    "W ile atılımları engelleme",
+    "Geç oyunda güçlü rahatsız edici"
+   ],
+   "zayif": [
+    "Erken oyunda zayıf",
+    "Menzilli rakiplere karşı zorlanır",
+    "Mana yönetimi",
+    "Takım savaşında doğru hedefe girmek pratik ister"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Zorlu erken oyun; ölmeden çiftçilik yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile kovalama ve dayanıklılık."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Proxy ve yan koridor baskısı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında rahatsız edici ve ön hat."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dalgayı it ve rakibi dürt.",
+     "Menzilli rakiplere karşı dikkatli ol."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - saldırı, sonra W'yi arkana at ve E ile rakibi içine fırlat.",
+     "Proxy çiftçilik için uygun anı kolla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile kovalamaları uzat.",
+     "Rakip kulenin arkasında minyon keserek baskı kur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Proxy çiftçilikle rakip koridorcunun dalgasını ve ormancısını meşgul et.",
+   "Hayalet ile beklenmedik hareketler yap.",
+   "Takımın iyi oynuyorsa onların peşinden ganimet topla.",
+   "Rylai's gibi yavaşlatıcı eşyalarla ölçeklen."
+  ],
+  "takas": [
+   {
+    "ad": "W + E",
+    "aciklama": "W'yi arkana at ve rakibi E ile içine fırlat; kök ve yavaşlatma alır."
+   },
+   {
+    "ad": "Havada saldırı",
+    "aciklama": "E ile fırlatılan rakip havadayken ona saldırabilirsin."
+   },
+   {
+    "ad": "Atılım engelleme",
+    "aciklama": "W, üstündeki rakiplerin atılımlarını engeller; Caitlyn'in E'si gibi kaçışları keser."
+   },
+   {
+    "ad": "Q mana",
+    "aciklama": "Q mana harcar; manan bitince otomatik kapanır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ve saldırı, W'yi arkana at, rakibi E ile içine fırlat ve havadayken saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Gökyüzü",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ve hemen Q, havadaki rakibe saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Menzilliye karşı",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ve W'yi rakibe at, ona koşup E ve hemen saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra fırlatma",
+    "tuslar": [
+     "R",
+     "Q",
+     "W",
+     "F",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R ve Q, W'yi bulunduğun yere at, hemen Sıçra ile rakibin yanına geç ve E ile W'nin içine fırlat.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "W ile iptaller",
+    "aciklama": "W, Caitlyn'in E'si ve Bard'ın W'si gibi bazı etkileri iptal eder.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Camille R'si",
+    "aciklama": "Camille'i E ile R'sinin dışına fırlatıp R'yi bozabilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Proxy",
+    "aciklama": "Erken zayıflığını proxy çiftçilik ve beklenmedik hareketlerle aş.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R ve Ağır Yaralar",
+    "aciklama": "R sırasında Q zehri iyileştirmeyi azaltır.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Camille",
+     "plan": "Koridorda seni geçer ve E'sinden kaçmak zordur; R'sini E ile boz."
+    },
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Proxy ile koridordan uzak kal."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Atılım bağımlı yakın dövüşçüler",
+     "plan": "W ile atılımlarını engelle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Q ile rakip arka hattını zehirle.",
+   "E ile kilit hedefi takımına fırlat ya da taşıyıcını koru.",
+   "W ile birden fazla rakibi yavaşlat.",
+   "R ile dayanıklılığını artır ve kovalamaları uzat."
+  ],
+  "makro": [
+   "Proxy ile rakip takımın dikkatini dağıt.",
+   "Yan koridorda baskı kur.",
+   "Takım savaşlarında rahatsız edici ol."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W + E",
+    "hedef": "Antrenman Modu'nda W'yi arkana atıp E ile fırlatmayı alıştır."
+   },
+   {
+    "adim": "2. Proxy",
+    "hedef": "Proxy çiftçilik rotalarını öğren."
+   },
+   {
+    "adim": "3. Sıçra fırlatma",
+    "hedef": "Sıçra ile rakibin yanına geçip fırlatmayı alıştır."
+   },
+   {
+    "adim": "4. Mana",
+    "hedef": "Q'yu mana yönetimiyle kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken ölmemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda gereksiz takaslara girmek.",
+   "Q'yu sürekli açık bırakıp manayı tüketmek.",
+   "E'yi rakibi kendi takımından uzağa fırlatmak.",
+   "Menzilli rakiplere doğrudan koşmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "OP.GG: Singed",
+    "url": "https://www.op.gg/champions/singed/build"
+   },
+   {
+    "ad": "Mobalytics: Singed kombolar",
+    "url": "https://mobalytics.gg/lol/champions/singed/combos"
+   },
+   {
+    "ad": "OP.GG: Singed ipuçları",
+    "url": "https://www.op.gg/champions/singed/build?hl=en_US"
+   },
+   {
+    "ad": "The Spike: Singed",
+    "url": "https://www.thespike.gg/league-of-legends/champions/singed"
+   },
+   {
+    "ad": "MOBAfire: Mark's Guide to Singed",
+    "url": "https://www.mobafire.com/league-of-legends/build/marks-guide-to-singed-discontinued-554872"
+   },
+   {
+    "ad": "League of Legends Wiki: Singed",
+    "url": "https://wiki.leagueoflegends.com/en-us/Singed"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
