@@ -66,5 +66,284 @@
   "Seviye 6: R ile uzaktan hasar.",
   "İlk büyü gücü eşyası sonrası dürtme.",
   "Orta oyun: kule yıkma baskısı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ziggs, uzaktan zıplayan bombalar atan ve kuleleri patlatmayı seven bir Yordle bomba uzmanıdır; alt ve orta koridorda oynanır. Pasifi Kısa Fitil: belirli aralıklarla sonraki saldırın ek büyü hasarı verir; her yetenek kullanışında bu bekleme süresi azalır. Q (Zıplayan Bomba) iki kez sekip patlayan bir bomba atarsın. W (Paket Bomba) bir noktaya patlayıcı atarsın; tekrar basınca ya da kısa süre sonra patlayıp sen dahil yakındaki herkesi iter, rakiplere hasar verir. Kendini iterek duvarların üzerinden atlayabilirsin. Canı belirli bir eşiğin altındaki rakip kuleleri anında yok eder. E (Hexplozif Mayın Tarlası) bir alana mayınlar saçarsın; üstüne basan rakipler hasar alır ve yavaşlar. R (Mega Cehennem Bombası) çok uzak bir noktaya dev bir bomba fırlatırsın; merkezdekiler tam, kenardakiler daha az hasar alır.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E ile yavaşlatıp Q vurmayı, sonra W ile kendini itip kaçmayı ve kule yıkmayı öğren. R'yi uzaktaki savaşlara yardım için kullan.",
+   "tavan": "Usta bir Ziggs E'yi rakibin altına atıp W ile onu mayınların üzerine iter, W'yi kendi altına atıp tekrar basarak mesafe açar ya da kapatır, rakibin üsse dönmesini kollayıp pasif ve W ile kuleyi hızla yıkar, R ile uzaktaki koridorlara ve nesnelere yardım eder.",
+   "guclu": [
+    "Güçlü kule yıkma",
+    "Uzun menzilli dürtme",
+    "W ile kaçış",
+    "R ile uzak savaşlara yardım"
+   ],
+   "zayif": [
+    "İsabetli atışlara bağımlı",
+    "Kırılgan",
+    "Dalışçılara karşı savunmasız",
+    "W dışında kaçış yok"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme ve dalga temizleme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile uzaktan yardım."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Kule yıkma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşı dürtmesi."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile minyon kes ve dürt.",
+     "Pasifli saldırılarını rakip şampiyonlara kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile yavaşlat ve Q.",
+     "W ile pusulardan kaç."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile diğer koridorlara yardım.",
+     "Kuleleri W ile yık."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve E ile dalgayı hızla temizle.",
+   "Gezintiden çok erken kule almaya odaklan.",
+   "Rakip üsse dönünce kuleyi hızla yık.",
+   "Dalışçılara karşı W'yi sakla."
+  ],
+  "takas": [
+   {
+    "ad": "Kule yıkma",
+    "aciklama": "W, canı belirli bir eşiğin altındaki kuleleri anında yok eder."
+   },
+   {
+    "ad": "W duvar",
+    "aciklama": "W ile kendini iterek duvarların üzerinden atla."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Yetenek kullanmak pasifin bekleme süresini azaltır."
+   },
+   {
+    "ad": "E yavaşlatma",
+    "aciklama": "E yavaşlatması diğer yeteneklerini isabet ettirmeyi kolaylaştırır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E rakibin üstüne, W, Q ve W ile patlat.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 6 öncesi",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Saldırı, E rakibin altına, Q ve W, saldırı ve W ile patlat.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Mesafe açma",
+    "tuslar": [
+     "W",
+     "W",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "W'yi kendinle rakip arasına at ve patlat, ardından E, Q ve R.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W ile mesafe kapatma",
+    "tuslar": [
+     "W",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W'yi kendi altına atıp patlatarak rakibe yaklaş, ardından Q ve saldırı.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Pasif sıfırlama",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Yetenek sonrası pasifli saldırı ile ek hasar ver.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Üsse dönüşü cezalandır",
+    "aciklama": "Rakip yanlış zamanda üsse dönerse pasif ve W ile kuleyi çok hızlı yıkarsın.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Duvar atlama",
+    "aciklama": "Duvar üzerinden atlamak zordur; bombaya ve atlamak istediğin yöne yakın dur.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Uzaktan yardım",
+    "aciklama": "R ile uzaktaki takım arkadaşlarına savaşta yardım et.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "Erken kuleler",
+    "aciklama": "Gezintiden kaçın ve erken kuleleri almak için dalgayı it.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Dalışçılar ve suikastçılar",
+     "plan": "W'yi kaçış için sakla."
+    },
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "E ile alan kontrolü."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli rakipler",
+     "plan": "Q ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaştan önce dürt.",
+   "E ile alan kontrolü.",
+   "W ile dalışçıları it.",
+   "R ile toplu hedeflere vur."
+  ],
+  "makro": [
+   "Kuleleri hızlı yık.",
+   "R ile uzaktaki savaşlara yardım et.",
+   "Nesnelerden önce R ile alan kontrolü."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E ve Q'yu alıştır."
+   },
+   {
+    "adim": "2. W kaçış",
+    "hedef": "W ile kendini itmeyi alıştır."
+   },
+   {
+    "adim": "3. W duvar",
+    "hedef": "Duvar üzerinden atlamayı alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Uzun menzilli R'yi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta kule yıkmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi gereksiz harcamak.",
+   "Dalışçılara yakın durmak.",
+   "Kuleleri yıkma fırsatını kaçırmak.",
+   "Q'yu ıskalayıp mana harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Ziggs kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Ziggs/combos"
+   },
+   {
+    "ad": "Mobalytics: Ziggs kombolar (mesafe)",
+    "url": "https://mobalytics.gg/lol/champions/ziggs/combos?src=blog"
+   },
+   {
+    "ad": "Mobalytics: Ziggs kombolar (orta)",
+    "url": "https://mobalytics.gg/lol/champions/ziggs/combos?igrole=mid"
+   },
+   {
+    "ad": "Mobalytics: Ziggs kombolar (temel)",
+    "url": "https://mobalytics.gg/lol/champions/ziggs/combos?tl=40"
+   },
+   {
+    "ad": "Mobalytics: Ziggs Mid Expert Video Guide",
+    "url": "https://mobalytics.gg/lol/champions/ziggs/expert-videoguide/mid"
+   },
+   {
+    "ad": "Mobalytics: Ziggs Guide",
+    "url": "https://mobalytics.gg/lol/champions/Ziggs/guide"
+   },
+   {
+    "ad": "MOBAfire: How OP can I be",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-op-can-i-be-184530"
+   },
+   {
+    "ad": "OP.GG: Ziggs",
+    "url": "https://op.gg/lol/champions/ziggs/build/adc"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
