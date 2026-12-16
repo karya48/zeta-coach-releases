@@ -69,5 +69,283 @@
   "Seviye 3: E-Q gank'leri.",
   "Seviye 6: R ile savurma.",
   "Büyü gücü veya tank eşyalarıyla orta oyun kontrolü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Gragas, karnıyla rakibe çarpıp sersemleten ve R'deki fıçıyla rakipleri istediği yöne fırlatan bir dövüşçü-büyücüdür. Pasifi yetenek kullandığında belirli aralıklarla maksimum canın bir kısmını iyileştirir. Q yere bir fıçı yuvarlar; fıçı yerde bekledikçe olgunlaşır ve hasarı ile yavaşlatması artar, istediğin an patlatabilirsin. W kısa bir içme sonrası hasar azaltma ve güçlendirilmiş bir alan saldırısı verir. E ileri atılıp ilk çarptığı rakibi sersemletir ve çarparsa bekleme süresi azalır. R ise fıçıyı fırlatıp çarptığı alandaki rakipleri merkezden dışarı iter.",
+   "zorluk": "Orta",
+   "ogrenme": "E ile sersemletip Q ve W ile hasar vermek, R'yi rakibi takımına doğru itecek açıdan atmak ve E - Sıçra kombosunu öğrenmek ilk adımlardır.",
+   "tavan": "Usta bir Gragas E atılımı sırasında Q ve R kullanarak rakibe tepki süresi bırakmaz, R'yi rakibin arkasından atıp takımına doğru iterek tek başına ayırır, Q'yu önceden koyup olgunlaşmasını bekler, rakibin direnci düşükse yeteneklerini E isabet ettikten sonra kullanarak boşa harcamaz ve E ile Lee Sin'in Q'su gibi atılımları keser.",
+   "guclu": [
+    "E ve R ile güçlü giriş ve ayırma",
+    "R ile takım savaşlarında rakipleri dağıtma ya da yakalama",
+    "Pasif ve W ile koridorda dayanıklılık",
+    "Esnek: tank ya da patlama hasarlı büyücü olarak oynanabilir"
+   ],
+   "zayif": [
+    "E kaçırılırsa büyük hasar kaybı",
+    "R yanlış açıyla atılırsa rakibi kurtarır",
+    "Kontrol yetenekleri ve geri tepme yetenekleriyle zorlanır",
+    "Geride kalırsa ormancı olarak etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Erken baskın ve koridor takaslarında güçlü."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "E - R - Sıçra ile rakibi takımına itip öldürme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Çatışmalarda R ile yakalama ve dağıtma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Doğru bir R takım savaşını tek başına kazandırır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dalgayı temizle ve rakibi dürt.",
+     "Rakip fıçının üzerine yürürse W'yi önceden kullan ve takasa hazır ol."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile sersemlet, Q ve W ile hasar ver, ardından geri çekil.",
+     "E'yi kaçırırsan savaşa girme; hasarın büyük kısmını kaybedersin."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - Sıçra - R ile rakibi kule ya da ormancına doğru it.",
+     "Işınlanma ile takım savaşlarına katıl."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalgayı temizle; fıçıyı olgunlaştırırsan daha çok hasar verir.",
+   "Ormancı Gragas olarak erken baskın yap; erken oyun güçlüdür.",
+   "Hedeflerden önce görüşü temizle; görüşü olmayan rakibe girmek çok daha etkilidir.",
+   "Takımın savaşa girerse Işınlanma ile katıl."
+  ],
+  "takas": [
+   {
+    "ad": "Fıçıyı olgunlaştır",
+    "aciklama": "Q yerde bekledikçe olgunlaşır; tam olgunlaştığında daha fazla hasar ve yavaşlatma verir. Fıçıyı önceden koyup sonra rakibi üzerine getir."
+   },
+   {
+    "ad": "E sonrası yetenek",
+    "aciklama": "Rakibin direnci düşükse Q ya da R'yi E isabet ettikten sonra kullan: E ıskalanırsa diğer bekleme sürelerini boşa harcamazsın."
+   },
+   {
+    "ad": "E kesme",
+    "aciklama": "E ile Lee Sin'in Q'su gibi atılımları kesebilirsin."
+   },
+   {
+    "ad": "W önce",
+    "aciklama": "Takastan önce W'yi kullan: hasar azaltma alırsın ve bir sonraki saldırın alan hasarı verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile sersemlet, Q ve W ile hasar ver, güçlendirilmiş saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E'yi başlat ve atılım sırasında Sıçra kullan: E Sıçra konumundan devam eder. Sonra Q, saldırı ve R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Rakibi takıma itme",
+    "tuslar": [
+     "E",
+     "R",
+     "F"
+    ],
+    "aciklama": "E ile sersemlet, R'yi rakibin arkasına at ve gerekirse Sıçra ile açıyı düzelt: rakip takımına doğru itilir.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam bomba",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "F",
+     "Q"
+    ],
+    "aciklama": "W'yi önceden kullan, E ile atıl, havada R ve Sıçra, iniş sonrası Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hazır fıçı",
+    "tuslar": [
+     "Q",
+     "E",
+     "F",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Fıçıyı önceden koy, E - Sıçra ile gir, havada R ile rakibi fıçının üzerine it ve fıçıyı patlat.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E sırasında Q ve R",
+    "tuslar": [
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E atılımı sırasında Q ve R kullanılabilir; rakibe tepki süresi bırakmaz.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E sırasında Sıçra kullanılırsa atılım hemen biter ve Sıçra konumundaki rakipleri etkiler.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q patlama zamanlaması",
+    "aciklama": "Fıçı ilerlerken patlatılamaz; yalnızca varınca patlatabilirsin. Olgunlaşma sayacı fıçı durduktan sonra başlar.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Görüş ve giriş",
+    "aciklama": "Görüşü olmayan rakibe girmek çok daha etkilidir; Oracle Lens ve kontrol gözü kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E kaçırılırsa girme",
+    "aciklama": "E'yi kaçırırsan savaşa girme; hasarının büyük kısmını kaybedersin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rakibe dönük çarpma",
+    "aciklama": "E ile vurulan birimler Gragas'tan yüz çevirir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Gnar",
+     "plan": "E'ni boşa çıkarırsa seni kovalar ya da kaçar; E'yi kesin isabet edeceği anda kullan."
+    },
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Q ile dalgayı temizle ve baskın bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz dövüşçüler",
+     "plan": "E ve R ile istediğin zaman savaşa girip çıkabilirsin."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip taşıyıcıyı takımına doğru it ya da rakip takımı ikiye böl.",
+   "Koruma: dalıcıları R ile taşıyıcılarından uzaklaştır.",
+   "E'yi taşıyıcıyı sersemletmek için kullan.",
+   "W ile hasar azaltma alıp ön hatta dayan."
+  ],
+  "makro": [
+   "Işınlanma ile takım savaşlarına katıl.",
+   "Görüşü kontrol edip yakalama fırsatları yarat.",
+   "Hedeflerde R ile rakibi çukurdan dışarı it."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Sıçra",
+    "hedef": "Antrenman Modu'nda E sırasında Sıçra kullanmayı alıştır."
+   },
+   {
+    "adim": "2. R açısı",
+    "hedef": "R'yi kuklanın arkasına atıp istediğin yöne itmeyi alıştır."
+   },
+   {
+    "adim": "3. E sırasında Q - R",
+    "hedef": "E atılımı sırasında Q ve R kullanmayı alıştır."
+   },
+   {
+    "adim": "4. Fıçı olgunlaşması",
+    "hedef": "Fıçının olgunlaşma süresini öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'yi rakibi takımına doğru itecek açılardan atmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi yanlış açıdan atıp rakibi kurtarmak.",
+   "E'yi kaçırıp yine de savaşa girmek.",
+   "Görüşü olan rakibe girişte sürekli E kullanıp tahmin edilmek.",
+   "Fıçıyı erken patlatıp düşük hasar vermek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Gragas",
+    "url": "https://wiki.leagueoflegends.com/Gragas"
+   },
+   {
+    "ad": "Challenger Gragas Top Guide by Bomba Guy (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-gragas-top-guide-by-bomba-guy-580545"
+   },
+   {
+    "ad": "Beginner to Expert Gragas Guide by looca (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/s15-beginner-gt-expert-level-details-gragas-guide-646583"
+   },
+   {
+    "ad": "Gragas: Bomba in the Jungle (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/gragas-bomba-in-the-jungle-647226"
+   },
+   {
+    "ad": "Mobalytics: Gragas kombolar",
+    "url": "https://mobalytics.gg/lol/champions/gragas/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
