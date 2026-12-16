@@ -82,5 +82,305 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Seastone Trident"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Fizz, E ile hedeflenemez olup yetenekleri boşa çıkaran ve R'deki köpek balığıyla kırılgan hedefleri tek kombo ile öldüren bir suikastçıdır. Pasifi birimlerin arasından geçmesini sağlar ve aldığı hasarı sabit miktarda azaltır. Q hedefin içinden atılıp saldırı etkilerini uygular, W saldırıyı güçlendirip kanama hasarı verir ve sonraki saldırılara ek hasar ekler, E mızrağının üzerine sıçrayıp kısa süre hedeflenemez olmayı ve ikinci kullanımla yeniden sıçramayı sağlar, R ise yapışan bir balık fırlatır; kısa süre sonra köpek balığı çıkıp hedefi havaya kaldırır. Balık ne kadar uzağa giderse köpek balığı o kadar büyük olur.",
+   "zorluk": "Orta",
+   "ogrenme": "Q - saldırı - W ile kısa takas yapıp E'yi kaçış ya da yetenek atlatmak için saklamak ilk adımdır. R'yi uzaktan atıp büyük köpek balığı ile isabet ettirmek ikinci adımdır.",
+   "tavan": "Usta bir Fizz E ile rakibin en önemli yeteneğini (Katarina'nın bıçakları, Jayce'in E - Q'su, Twisted Fate'in sersemletme kartı) atlatır, Q atılımı sırasında R atarak köpek balığını gizler, E'nin düşüşünde Sıçra ile menzili uzatır ve Zhonya ile rakibin patlama hasarını boşa çıkarır.",
+   "guclu": [
+    "E ile yetenekleri atlatma ve hedeflenemezlik",
+    "R ile tek kombo öldürme",
+    "Hareketli: Q ve E ile giriş ve kaçış",
+    "Pasif ile saldırı hasarına karşı dayanıklılık"
+   ],
+   "zayif": [
+    "E bekleme süresindeyken çok savunmasız",
+    "Kontrol yeteneği olan ve dayanıklı rakiplere karşı zorlanır",
+    "R görülürse temizleme ya da atılımla kaçılabilir",
+    "Dalga temizliği zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Güvenle çiftçilik yap, kısa takaslar ve E ile yetenek atlatma."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile kırılgan rakipleri tek kombo öldürebilirsin."
+   },
+   {
+    "evre": "İlk ana eşya",
+    "durum": "çok güçlü",
+    "not": "Patlama hasarı ve dolaşma gücü artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Kırılgan nişancıları tek kombo ile öldürebilirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Rakibin yeteneklerini atlatabilirsen seviye 1'de E al; aksi halde minyonlar için W al.",
+     "Kısa takas: Q - saldırı - W ve E ile çık."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W'yi aktif ettikten sonra tam güçlenmesi için yaklaşık 2 saniye beklemek hasarı ciddi artırır; uzun takaslarda kullan.",
+     "E'yi rakibin en önemli yeteneğini atlatmak için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi uzaktan at, ardından Q ya da E ile gir, saldırı - W ile bitir.",
+     "Rakip öldürme menzilindeyse yan koridorlara dolaş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalga temizliğin zayıf olduğundan dalgayı yönet ve dolaşma fırsatlarını kolla.",
+   "W ile bir minyonu öldürürsen W'nin bekleme süresi kısalır ve mana iade edilir; son vuruşlarda kullan.",
+   "Seviye 6'dan sonra yan koridorlara dolaş.",
+   "Kontrol yeteneği güçlü rakiplere karşı dalgayı kulene yakın tut."
+  ],
+  "takas": [
+   {
+    "ad": "Kısa takas",
+    "aciklama": "Q - saldırı - W ile hızlı hasar ver; E'yi ya içeri girmek ya da çıkmak için kullan. Q - saldırı - W, Electrocute'u tetiklemek için yeterlidir."
+   },
+   {
+    "ad": "E ile atlatma",
+    "aciklama": "E'nin ilk sıçrayışında 0,75 saniye hedeflenemezsin; rakibin ana yeteneğini bu pencerede atlat."
+   },
+   {
+    "ad": "Q kurallari",
+    "aciklama": "Q yalnızca hedef duvarın öbür tarafındaysa duvardan geçer ve hedef hedeflenemezse hasar vermez."
+   },
+   {
+    "ad": "W saldırı sıfırlama",
+    "aciklama": "W saldırı zamanlayıcısını sıfırlar; saldırıdan hemen sonra W kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E"
+    ],
+    "aciklama": "Q ile atıl, saldırı - W ve E ile çık.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R tam saldırı",
+    "tuslar": [
+     "R",
+     "E",
+     "E",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "R ile köpek balığını at, E ile gir, inişte saldırı - W ve Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Gizli köpek balığı",
+    "tuslar": [
+     "Q",
+     "R",
+     "E",
+     "E",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q atılımının ortasında R at: R animasyonu atılıma gömülür. Sonra hızla iki kez E ile menzile gir ve saldırı - W.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E ile rakibe sıçra ve düşmeye başlarken yere değmeden Sıçra ile hedefin üzerine in; ardından saldırı - W ve Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Garanti R",
+    "tuslar": [
+     "Q",
+     "R",
+     "F"
+    ],
+    "aciklama": "Q atılımının ortasında R kullan ve R animasyonu sırasında Sıçra ile hedefin üzerine gel: balık garantili isabet eder.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q sırasında R",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "Q atılımı sırasında W ve R kullanılabilir; R animasyonunu atılıma gömerek rakibe görünmeden at.",
+    "kaynak": 2
+   },
+   {
+    "ad": "W saldırı sıfırlama",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "W saldırı zamanlayıcısını sıfırlar.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E ile R'den kaçma",
+    "aciklama": "Mükemmel zamanlamayla E ya da Zhonya ile birçok büyük yeteneği tamamen atlatabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Köpek balığı boyutu",
+    "aciklama": "Balık ne kadar uzağa giderse köpek balığı o kadar büyük olur ve daha fazla hasar verir; R'yi mümkünse uzaktan at.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W iyileşme azaltma",
+    "aciklama": "W'nin aktif hali yaralanma (iyileşme azaltma) uygular; iyileşen rakiplere karşı değerlidir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zhonya ve E",
+    "aciklama": "Zhonya ile rakibin patlama hasarını boşa çıkar ve ardından E ile yeniden saldır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Uyumsuz Sıçra",
+    "aciklama": "Galio ve Sett gibi hareketsiz şampiyonlara karşı Sıçra'nın getirisi az; bu eşleşmelerde Işınlanma düşünülebilir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Galio",
+     "plan": "Büyü hasarına dayanıklıdır ve sersemletir; tam saldırıya girme."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "R'ni çalabilir ve dayanıklıdır; kısa takaslarla yetin."
+    },
+    {
+     "sampiyon": "Heimerdinger",
+     "plan": "Kuleleri seni cezalandırır; güçlendirilmiş W ve E'sinden E ile kaç ve kule alanında savaşma."
+    },
+    {
+     "sampiyon": "Jayce",
+     "plan": "E - Q kombosunu E ile atlat ve karşılık ver."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Twisted Fate",
+     "plan": "Sersemletme kartı ve Q'sunu E ile atlat; seviye 6'dan sonra çok agresif oyna."
+    },
+    {
+     "sampiyon": "Katarina",
+     "plan": "Bıçaklarını E ile atlat."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kanattan gir ve kırılgan taşıyıcıları hedefle.",
+   "R'yi uzaktan at ve köpek balığı çıkarken gir.",
+   "E'yi rakibin kontrol yeteneğini atlatmak için sakla.",
+   "Zhonya ile hayatta kal ve yeniden saldır."
+  ],
+  "makro": [
+   "Seviye 6'dan sonra yan koridorlara dolaş.",
+   "Kanatları gözetle; Fizz bire bir değil açıdan kazanır.",
+   "Rakip taşıyıcı yalnızken yakalama fırsatları ara."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kısa takas",
+    "hedef": "Antrenman Modu'nda Q - saldırı - W - E sırasını akıcı hale getir."
+   },
+   {
+    "adim": "2. R mesafesi",
+    "hedef": "R'yi farklı mesafelerden atıp köpek balığı boyutunu gözle."
+   },
+   {
+    "adim": "3. Q - R",
+    "hedef": "Q atılımı sırasında R atmayı alıştır."
+   },
+   {
+    "adim": "4. E - Sıçra",
+    "hedef": "E düşüşünde Sıçra yapmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi rakibin ana yeteneğini atlatmak için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi girişte harcayıp kaçışsız kalmak.",
+   "R'yi yakından atıp küçük köpek balığıyla az hasar vermek.",
+   "Dayanıklı ve kontrol yetenekli rakiplere tam saldırı yapmak.",
+   "Dalga temizliği zayıfken dalgayı ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Fizz",
+    "url": "https://wiki.leagueoflegends.com/en-us/Fizz/LoL"
+   },
+   {
+    "ad": "Saiyans' Challenger Fizz Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/589639"
+   },
+   {
+    "ad": "Rank 1 Fizz Guide (MOBAFire)",
+    "url": "https://Mobafire.com/league-of-legends/build/11-14-rank-1-fizz-nas-tp-ignite-secret-to-challenger-599855"
+   },
+   {
+    "ad": "Comprehensive Fizz Mid Lane Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/comprehensive-fizz-mid-lane-guide-410945"
+   },
+   {
+    "ad": "Mobalytics: Fizz kombolar",
+    "url": "https://mobalytics.gg/lol/champions/fizz/combos"
+   },
+   {
+    "ad": "The Slippery Assassin: Fizz Midlane Guide (Dignitas)",
+    "url": "https://dignitas.gg/articles/the-slippery-assassin-fizz-midlane-guide-for-season-8"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
