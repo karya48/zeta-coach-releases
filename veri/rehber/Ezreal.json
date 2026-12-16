@@ -65,5 +65,289 @@
   "İlk eşya sonrası Q dürtmesi.",
   "İki eşya: takas ve kuşatma gücü.",
   "Geç oyun: güvenli uzaktan hasar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ezreal, yetenek isabetleriyle hasar veren, oyunun en güvenli ve hareketli nişancılarından biridir. Q isabet edince tüm bekleme sürelerini 1,5 saniye azaltır ve saldırı etkilerini uygular; W hedefe yapışan bir küre bırakır ve bir sonraki saldırın ya da yeteneğin onu patlatır; E kısa bir ışınlanma yapıp en yakın düşmana (W işaretli hedefe öncelik vererek) ok fırlatır; R haritanın her yerine giden büyük bir ışın atar. Pasifi isabet eden her yetenek için saldırı hızı verir. Q isabet oranın ne kadar yüksekse Ezreal o kadar güçlüdür.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'yu düzenli isabet ettirmek, W - Q ile W'yi patlatmak ve E'yi kaçış için saklamak ilk adımlardır.",
+   "tavan": "Usta bir Ezreal Q ve W'yi Sıçra ile birleştirip yeteneği beklenmedik konumdan çıkarır, saldırıdan hemen sonra yetenek kullanarak Üçlü Güç etkisini uygular, E ile Blitzcrank kancası gibi kontrolleri boşa çıkarır, R animasyonu sırasında Sıçra ile konum değiştirir ve Q isabetleriyle E'nin bekleme süresini sürekli düşürür.",
+   "guclu": [
+    "E ile oyunun en güvenli nişancılarından",
+    "Uzun menzilli Q ile sürekli dürtme",
+    "Erken oyundan itibaren güçlü (seviye 1 dahil)",
+    "R ile haritanın her yerinden bitirme ve dalga temizleme"
+   ],
+   "zayif": [
+    "Dalga temizliği zayıf",
+    "Q ıskalanırsa hasarı çok düşer",
+    "Mana yoğun; erken eşyaya ihtiyaç duyar",
+    "Saldırı ağırlıklı nişancılara göre sürekli hasarı düşük"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "güçlü",
+    "not": "Erken oyun beklenenden güçlüdür; Q ile dürt."
+   },
+   {
+    "evre": "İlk eşya",
+    "durum": "güçlü",
+    "not": "Mana sorunu çözülür, Q ile sürekli baskı."
+   },
+   {
+    "evre": "2-3 eşya",
+    "durum": "çok güçlü",
+    "not": "Q bekleme süresi çok kısalır; dürtme ve düello gücü artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta-güçlü",
+    "not": "Güvenli konumdan dürtme ve R ile alan hasarı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile rakibi dürt; Q'yu minyonlar arasından geçmeyecek açılardan at.",
+     "W - Q ile W'yi patlatarak ek hasar ver."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q isabet ettirince E ile ileri ışınlan ve saldır; saldırı arasında W kullan, bir sonraki saldırın W'yi patlatır.",
+     "E'yi kaçış için sakla, özellikle kanca ve dalıcı desteklere karşı."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi uzaktaki düşük canlı rakibe ya da birden fazla rakibe at.",
+     "R ile dalgayı temizlemek ya da diğer koridorlara yardım etmek mümkün."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalga temizliğin zayıf olduğundan dalgayı düzenli tutmaya çalış.",
+   "R ile büyük minyon dalgalarını temizleyebilirsin; ama bekleme süresini önemli anlar için korumayı düşün.",
+   "W kulelere de yapışır; kule kuşatmasında W ile ek hasar ver.",
+   "Q isabetleri tüm bekleme sürelerini azaltır; minyonlara Q atmak da E'yi hızlandırır."
+  ],
+  "takas": [
+   {
+    "ad": "Q bekleme düşürme",
+    "aciklama": "Q bir düşmana isabet ederse tüm yeteneklerinin bekleme süresi 1,5 saniye azalır; minyonlara isabet de sayılır."
+   },
+   {
+    "ad": "W patlatma",
+    "aciklama": "W hedefe yapışır ve bir sonraki saldırın ya da yeteneğin onu patlatır. W - Q ya da saldırı arasında W - saldırı ile patlat."
+   },
+   {
+    "ad": "E hedef önceliği",
+    "aciklama": "E'nin oku W işaretli düşmana öncelik verir; W'den sonra E kullanarak W'yi garantili patlat."
+   },
+   {
+    "ad": "Pasif saldırı hızı",
+    "aciklama": "Her yetenek isabeti saldırı hızı yükü verir; W'yi takım arkadaşına ya da kendine atıp içine girerek de yükü koruyabilirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q isabet ettirince E ile ileri ışınlan, saldır, saldırı arasında W kullan ve bir sonraki saldırıyla patlat.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı takas",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W at, hemen E ile ileri ışınlan, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzaktan bitirme",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "R"
+    ],
+    "aciklama": "E ile hedefe doğru ışınlan, Q, W ve R'yi peş peşe kullan.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - Sıçra kovalama",
+    "tuslar": [
+     "E",
+     "F",
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile ileri ışınlan, hemen Sıçra ile hedefe ulaş ve saldır, Q - W ve son saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R sırasında Sıçra",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA",
+     "R",
+     "F"
+    ],
+    "aciklama": "R'nin 1 saniyelik kullanımında Sıçra yapabilirsin; R'yi başlatıp animasyon ortasında Sıçra ile mesafe aç.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'yu başlatıp hemen Sıçra yaparsan Q, Sıçra konumundan imleç yönüne çıkar; Sıçra'yı biraz geciktirirsen Q eski konumundan çıkar. W de aynı şekilde çalışır. Sise Sıçra yaparsan kullanım animasyonu tamamen gizlenir.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Saldırı - yetenek",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırı mermisi çıktıktan hemen sonra yetenek kullanırsan Üçlü Güç etkisi havadaki saldırıya rağmen yeteneğe uygulanır.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E ile kontrol iptali",
+    "aciklama": "Mükemmel zamanlamayla E bazı kontrol yeteneklerini boşa çıkarır; özellikle Blitzcrank'ın kancasına karşı kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q buffer",
+    "aciklama": "Q'yu bekleme süresi bitmeden çok kısa süre önce basarsan bekleme biter bitmez otomatik kullanılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Çalılıktan R",
+    "aciklama": "R ile sürpriz bitirmeler için çalılıkta saklan; R 1 saniyelik bir hazırlık ister.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Doran's Blade",
+    "aciklama": "Neredeyse her eşleşmede Doran's Blade ile başla.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Twitch",
+     "plan": "Kontrol altında kalırsan sürekli hasarıyla seni öldürür; yeteneklerinden kaç ve uzaktan dürt."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Erken düelloda güçlüdür; menzilinle dürt ve E'yi kaçış için sakla."
+    },
+    {
+     "sampiyon": "Kancalı destekler",
+     "plan": "Blitzcrank ve Thresh'e karşı E'yi kancalar için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli nişancılar",
+     "plan": "Q ile sürekli dürt ve son vuruşlarını kes."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Güvenli bir konumdan Q ile en yakın hedefe dürt.",
+   "E'yi kaçış için sakla; dalıcılara karşı en önemli aracındır.",
+   "R'yi birden fazla rakibe isabet ettir.",
+   "Yetenek isabetleri ile saldırı hızını yüksek tut."
+  ],
+  "makro": [
+   "R ile diğer koridorlara ve hedeflere uzaktan yardım et.",
+   "Kuşatmalarda W'yi kuleye yapıştırarak hasar ver.",
+   "Q'nun uzun menzili ile hedeflerden önce rakipleri yıprat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q isabeti",
+    "hedef": "Antrenman Modu'nda hareket eden kuklalara Q isabet ettir."
+   },
+   {
+    "adim": "2. W - Q",
+    "hedef": "W'yi Q ile patlatmayı alıştır."
+   },
+   {
+    "adim": "3. Q - Sıçra",
+    "hedef": "Q - Sıçra'yı hem hemen hem gecikmeli Sıçra ile dene."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R animasyonu sırasında Sıçra yapmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi kaçış için saklamaya ve Q isabet oranını artırmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi saldırıda harcayıp kanca ya da dalışa karşı kaçışsız kalmak.",
+   "Q'yu minyonların arkasındaki rakibe atıp ıskalamak.",
+   "W'yi patlatmadan bırakmak.",
+   "Mana yönetimini ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ezreal",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ezreal"
+   },
+   {
+    "ad": "Challenger: How to play Ezreal like a Pro (Tacter, jackspektra)",
+    "url": "https://www.tacter.com/lol/guides/challenger-patch-1412-how-to-play-ezreal-like-a-pro-season-14-guide-7e7046e3"
+   },
+   {
+    "ad": "Tacter: Ezreal ADC rehberi",
+    "url": "https://www.tacter.com/lol/guides/ezreal-adc-build-guides-runes-items-and-abilities-40aee332"
+   },
+   {
+    "ad": "Mobalytics: Ezreal kombolar",
+    "url": "https://mobalytics.gg/lol/champions/ezreal/combos"
+   },
+   {
+    "ad": "Ezreal's Novel: In-depth Ezreal Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/ezreals-novel-in-depth-ezreal-guide-635024"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
