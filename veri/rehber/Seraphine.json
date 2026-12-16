@@ -67,5 +67,258 @@
   "Seviye 6: R ile toplu büyüleme.",
   "Mana eşyası sonrası dürtme.",
   "Takım savaşında kontrol ve iyileşme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Seraphine, alan hasarı, kalkan/iyileştirme ve kontrolü birleştiren bir büyücü destektir; destek, orta ve alt koridorda oynanır. Pasifi Sahne Varlığı iki parçadır: Yankı – her temel yetenek bir Yankı yükü verir; 2 yükteyken sonraki temel yeteneğin bir kez daha bedavaya yakın tekrar çıkar (yani her üçüncü yetenek çift). Oyun başında ve yeniden doğduğunda Yankı yükün doludur. Ahenk – yeteneklerin kendine ve yakındaki dost şampiyonlara Nota verir; Notalar temel saldırılara ek menzil ve büyü hasarı ekler. Q (Yüksek Nota) bir alana büyü hasarı verir; hedefin eksik canı arttıkça hasar artar. W (Çevresel Ses) yakındaki dostlara kalkan ve hız verir; zaten kalkanlıysan dostları da iyileştirir. E (Ritim) bir çizgide hasar verip yavaşlatır; zaten yavaşlamış rakipleri köke alır, kökte ya da hareketsizse sersemletir. R (Bis) ileri bir dalga gönderir, rakipleri büyüler (charm) ve dalga dost ya da düşman şampiyona her değdiğinde uzar.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce hangi yeteneği çift kullanacağını seçmeyi öğren: hasar için Q, koruma için W, kontrol için E. Yankı yükünü takip ederek doğru yeteneği üçüncü sıraya koy.",
+   "tavan": "Usta bir Seraphine R'yi dostlarının ya da rakiplerin üzerinden geçirerek menzilini uzatır, R - Sıçra - E - Q - W ile birden fazla rakibi büyüleyip E ile sersemletir, çift W'yi rakibin tam saldırısını boşa çıkarmak için saklar ve Q'yu düşük canlı rakiplere bitirici olarak kullanır.",
+   "guclu": [
+    "Çift yeteneklerle esnek oyun",
+    "R ile çok uzun menzilli çoklu büyüleme",
+    "Takım çapında kalkan ve iyileştirme",
+    "Güçlü dalga temizliği"
+   ],
+   "zayif": [
+    "Kırılgan ve hareketsiz",
+    "Erken mana sorunu",
+    "Atılımlı suikastçılara karşı savunmasız",
+    "R kaçarsa takım savaşı etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ve E ile dürtme; mana yönetimi önemli."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridor ve takım savaşları."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında R ve çift yetenekler."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Alan hasarı ve takım koruması."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ve E ile takas yap ama manayı dikkatli kullan.",
+     "Q'dan sonra saldırarak ek hasar ver."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "2 Yankı yüküyle Q, ardından çift E ile kök.",
+     "Rakip tam saldırıya girerse çift W."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile dostlarının arkasından uzun menzilli büyüleme.",
+     "R - E - Q - W ile koridor savaşı."
+    ]
+   }
+  ],
+  "dalga": [
+   "Çift Q ile dalgayı hızla temizle.",
+   "R'yi dostlarının üzerinden geçirerek menzilini uzat.",
+   "Takımının yanında kal; Nota ve W için dostlara yakın olmalısın.",
+   "Atılımlı suikastçılara karşı E ve W'yi sakla."
+  ],
+  "takas": [
+   {
+    "ad": "Hangi yetenek çift?",
+    "aciklama": "Hasar gerekiyorsa Q, kalkan ve hız gerekiyorsa W, köke almak gerekiyorsa E'yi üçüncü sıraya koy."
+   },
+   {
+    "ad": "Çift W",
+    "aciklama": "Tek başına bile çift W kullanırsan iyileştirme tetiklenir."
+   },
+   {
+    "ad": "Çift E",
+    "aciklama": "İlk E yavaşlatır, ikincisi aynı hedefi köke alır."
+   },
+   {
+    "ad": "Q bitiricisi",
+    "aciklama": "Q eksik cana göre daha çok vurur; düşük canlı rakiplere sakla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q, E, saldırı, W, iki saldırı, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "2 Yankı yüküyle Q, ardından çift E ile kök; rakibi şaşırtır.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R ile büyüle, E ile sersemlet, Q ve W, saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R ve hemen Sıçra ile açıyı değiştir, E, Q, W ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "R menzili",
+    "aciklama": "R'yi takım arkadaşlarının üzerinden geçir; her değdiği şampiyonla menzili uzar ve rakip arka hattı şaşırtır.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Yankı ve doğuş",
+    "aciklama": "Oyun başında ve yeniden doğduğunda Yankı yüklerin doludur; ilk yeteneğin çift çıkar.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Dost kalkanı",
+    "aciklama": "Janna gibi bir dost seni kalkanlarsa tek W bile iyileştirir, çift W iki kez iyileştirir.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "E ve kontrol",
+    "aciklama": "E zaten yavaşlamış hedefi köke alır, hareketsiz ya da yere çakılmış hedefi sersemletir.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "E ve W'yi saklayıp takımının yanında kal."
+    },
+    {
+     "sampiyon": "Girişçi destekler",
+     "plan": "Çift W ile tam saldırılarını boşa çıkar."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Q ve E ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi dostlarının üzerinden geçirerek rakip takımı büyüle.",
+   "Çift E ile sersemlet.",
+   "Çift W ile takımını koru ve iyileştir.",
+   "Q ile düşük canlı rakipleri bitir."
+  ],
+  "makro": [
+   "Takımınla dolaş; yetenekleri dostlara yakın daha değerli.",
+   "Dalgayı çift Q ile temizle.",
+   "Nesne savaşlarında R ile savaş başlat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Yankı",
+    "hedef": "Antrenman Modu'nda hangi yeteneğin çift çıkacağını takip etmeyi alıştır."
+   },
+   {
+    "adim": "2. Çift E",
+    "hedef": "Çift E ile köke almayı alıştır."
+   },
+   {
+    "adim": "3. R menzili",
+    "hedef": "R'yi şampiyonların üzerinden geçirerek uzatmayı alıştır."
+   },
+   {
+    "adim": "4. R - Sıçra",
+    "hedef": "R'den hemen sonra Sıçra'yı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta doğru yeteneği çift kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yankı yükünü takip etmeden yanlış yeteneği çift kullanmak.",
+   "Erken oyunda manayı tüketmek.",
+   "R'yi tek bir hedefe kullanmak.",
+   "Dostlarından uzakta dolaşmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: How to Play Seraphine",
+    "url": "https://mobalytics.gg/blog/lol-how-to-play-seraphine/"
+   },
+   {
+    "ad": "Mobalytics: Seraphine kombolar",
+    "url": "https://mobalytics.gg/lol/champions/seraphine/combos"
+   },
+   {
+    "ad": "Gameplay Tips for Playing as Seraphine",
+    "url": "https://eathealthy365.com/a-beginners-guide-to-playing-seraphine/"
+   },
+   {
+    "ad": "League of Legends Wiki: Seraphine",
+    "url": "https://wiki.leagueoflegends.com/en-us/Seraphine"
+   },
+   {
+    "ad": "Dot Esports: Seraphine",
+    "url": "https://dotesports.com/?p=315559"
+   },
+   {
+    "ad": "Red Bull: Seraphine tips",
+    "url": "https://redbull.com/us-en/seraphine-tips-lol-main"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
