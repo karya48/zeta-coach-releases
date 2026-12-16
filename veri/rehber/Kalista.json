@@ -85,5 +85,259 @@
    ],
    "aciklama": "Riot'un yetenek açıklamasına göre: saldırı veya Q hazırlanırken hareket komutu verirsen saldırı fırlarken kısa bir sıçrama yaparsın. Her saldırıda bunu yapmak Kalista'nın temel mekaniğidir."
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kalista, her saldırıdan sonra küçük bir sıçrayış yapan, rakiplere mızrak saplayıp E ile hepsini birden çekerek hasar veren ve desteğiyle ruh bağı kuran bir nişancıdır. Pasifi saldırı ya da Q sırasında hareket komutu verirsen saldırı çıkınca o yöne sıçramanı sağlar; saldırıları iptal edilemez. Oyunun başında bir müttefiki Yeminli (Oathsworn) yaparsın. Q uzun menzilli bir mızrak atar; hedefi öldürürse mızrak yükleri bir sonraki hedefe aktarılır. W ile Yeminli'n aynı rakibe vurursanız ek hasar verirsiniz; aktif olarak bir hayalet gözcü gönderir. E saplanan tüm mızrakları çeker; hedef ölürse E sıfırlanır ve mana iade edilir. R Yeminli'ni yanına çeker, hedeflenemez yapar ve istediği yöne fırlatıp rakipleri havaya kaldırmasını sağlar.",
+   "zorluk": "Zor",
+   "ogrenme": "Saldırı - hareket ritmiyle sıçramak, birkaç mızrak saplayıp E ile çekmek ve E'yi minyon öldürüp sıfırlamak için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Kalista bir minyona öldürecek kadar mızrak saplayıp Q ile minyonu öldürerek tüm yükleri rakibe aktarır, saldırı ve Q arasına sıçramalar ekleyerek hiç durmadan kaçar, bir minyonu E ile öldürecek kadar mızrak saplayıp rakibe saldırırken E'yi havada basarak hem yavaşlatır hem sıfırlar, duvarları sıçrayışlarla aşar ve R ile desteğini kurtarır ya da rakibe fırlatır. E ile Ejderha ve Baron'u Çarp'tan daha kolay güvenceye alır.",
+   "guclu": [
+    "Oyunun en iyi kaçma (kiting) hareketlerinden biri",
+    "E ile ani hasar ve yavaşlatma",
+    "R ile desteğiyle giriş ya da kurtarma",
+    "E ile hedef güvenceye alma"
+   ],
+   "zayif": [
+    "Desteğe çok bağımlı; uyumsuz destekle zayıf",
+    "Saldırıları iptal edilemez; sıçrayış yönü hatası cezalandırılır",
+    "Kısa menzilli nişancı",
+    "Hızlı patlama hasarına karşı savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "çok güçlü",
+    "not": "Seviye 1'de rakip nişancıya iki kez sıçrayarak saldır, sonra E ile büyük hasar ver."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "güçlü",
+    "not": "Mızrakları biriktir ve E ile takas; desteğinle tam saldırı fırsatı kolla."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile desteğini rakibe fırlatarak kovalama gücü zirve yapar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Saldırı hızı ve kritikle uzun savaşlarda güçlü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-2",
+    "yap": [
+     "İlk dalgayla birlikte yürü, rakip nişancıya sıçrayarak iki saldırı yap ve desteği tepki vermeden geri çekil.",
+     "Üç mızrak saplıyken E ile rakibin canının büyük kısmını alabilirsin."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Kısa takas: saldırı - Q - saldırı - E.",
+     "W ile nehre gözcü gönder ve baskınlara karşı görüş kur."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Desteğin girişli bir şampiyonsa R ile onu rakibe fırlat.",
+     "Destek yakalanırsa R ile onu kurtar."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ile minyonları öldürerek sıfırla ve mana kazan.",
+   "W gözcüleriyle hedef ve nehir görüşü kur.",
+   "Ejderha ve Baron'u E ile güvenceye al; yeterli mızrak ve saldırı gücüyle E, Çarp'tan fazla hasar verir.",
+   "Desteğin R menzili içinde olmadan öne yürüme."
+  ],
+  "takas": [
+   {
+    "ad": "Sıçrama ritmi",
+    "aciklama": "Saldırı ya da Q hazırlanırken hareket komutu ver; saldırı çıkınca o yöne sıçrarsın. Saldırı hedefini hatırladığı için sıçramaya devam etmek için yalnızca yere tıklaman yeterli."
+   },
+   {
+    "ad": "Mızrak aktarımı",
+    "aciklama": "Bir minyona çok sayıda mızrak sapla, sonra Q ile minyonu öldür: Q minyondan geçer ve yükleri arkadaki rakibe aktarır."
+   },
+   {
+    "ad": "E sıfırlama",
+    "aciklama": "E bir hedefi öldürürse bekleme süresi sıfırlanır ve mana iade edilir; minyonları E ile öldürmeye çalış."
+   },
+   {
+    "ad": "Havada E",
+    "aciklama": "Bir minyonu E ile öldürecek kadar mızrak sapla, rakibe saldırırken ya da Q atarken E'yi havada bas: hem rakibi yavaşlatır hem E'yi sıfırlarsın."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Saldır, Q, saldır ve E ile mızrakları çek.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Mızrak aktarımı",
+    "tuslar": [
+     "AA",
+     "AA",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Bir minyona üç kez saldır, Q ile minyonu öldür ve yükleri rakibe aktar, ardından E.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çekilirken E",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q, saldır ve savaştan çıkarken E ile yavaşlatıp hasar ver.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Duvar atlama",
+    "tuslar": [
+     "AA",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Yakındaki birimlere saldırarak sıçrayışlarla duvarları aş, Q ve E ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Sıçrama sırasında E",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E sıçrayış ya da Q kullanımı sırasında basılabilir; etkisi eylemin ortasında da tetiklenir.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Saldırı iptal edilemez",
+    "aciklama": "Kalista'nın saldırıları iptal edilemez; saldırıya başladığın an saldırı çıkar. Sıçrayış yönünü dikkatli seç.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R kuralları",
+    "aciklama": "R için Yeminli'nin yaklaşık 1100 birim içinde olması gerekir. Yeminli hedeflenemez olsa ya da zombi halinde (Sion, Kog'Maw, Karthus pasifi) olsa bile R kullanılabilir; Kalista'nın ölümü R'yi iptal etmez.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Mızrak engelleri",
+    "aciklama": "Saldırı savuşturulursa (Jax E), engellenirse (Shen W) ya da kör ediciyle ıskalanırsa mızrak saplanmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q ile sıçrama",
+    "aciklama": "Q da pasifi tetikler; yakında rakip yokken bile Q ile sıçrayabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ezreal",
+     "plan": "Q ile kısa takasları kazanır; ya tam saldırıya geç ya da sabırlı ol."
+    },
+    {
+     "sampiyon": "Hızlı patlama hasarlılar",
+     "plan": "Lucian ve Samira gibi rakipler sıçramanı patlama hasarıyla telafi eder."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Zeri",
+     "plan": "Sürekli sıçraman onun Q'sunu isabet ettirmesini zorlaştırır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Sürekli saldırı - sıçrayış ritmiyle kaç ve mızrak biriktir.",
+   "E'yi rakip kaçarken ya da öldürmek için kullan.",
+   "R ile desteğini rakip takımın arasına fırlat ya da kurtar.",
+   "Desteğin R menzili içinde olmadan öne çıkma."
+  ],
+  "makro": [
+   "Desteğinle birlikte koridor ve hedef baskısı kur.",
+   "E ile Ejderha ve Baron'u güvenceye al.",
+   "W gözcüleriyle görüş kontrolü yap."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Sıçrama ritmi",
+    "hedef": "Antrenman Modu'nda saldırı ve hareket komutunu birleştirerek sıçramayı alıştır."
+   },
+   {
+    "adim": "2. E sıfırlama",
+    "hedef": "Minyonları E ile öldürüp sıfırlamayı alıştır."
+   },
+   {
+    "adim": "3. Mızrak aktarımı",
+    "hedef": "Minyona mızrak saplayıp Q ile öldürerek yükleri kuklaya aktar."
+   },
+   {
+    "adim": "4. Duvar atlama",
+    "hedef": "Saldırılarla sıçrayarak duvarları aşmayı dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta desteğinle birlikte hareket etmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Sıçrayış yönünü yanlış seçip rakibe doğru sıçramak.",
+   "Desteğin R menzili dışındayken öne çıkmak.",
+   "E'yi erken çekip mızrakları boşa harcamak.",
+   "Uyumsuz bir destekle Kalista seçmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kalista (Martial Poise)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Kalista/I"
+   },
+   {
+    "ad": "Lionel's Challenger Kalista Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/12-19-lionels-challenger-kalista-guide-615925"
+   },
+   {
+    "ad": "Spear of Vengeance: Diamond Guide with All Matchups (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/10-18-spear-of-vengeance-diamond-guide-with-all-matchups-579760"
+   },
+   {
+    "ad": "Kalista Guide (Agata Smurf)",
+    "url": "https://agatasmurf.com/lol-guides/kalista/"
+   },
+   {
+    "ad": "The Spear of Vengeance: In-depth Kalista Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/653317"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
