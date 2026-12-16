@@ -83,5 +83,282 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Tumble"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Vayne, gerçek hasarla tankları eriten ve yuvarlanarak görünmez olan bir avcı nişancıdır; alt ve üst koridorda oynanır. Pasifi Gece Avcısı: yakındaki rakip şampiyonlara doğru giderken hız kazanırsın. Q (Yuvarlanma) kısa bir mesafe yuvarlanır; sonraki saldırın ek hasar verir ve saldırı zamanlayıcın sıfırlanır. W (Gümüş Oklar) aynı hedefe art arda üçüncü saldırın ya da yeteneğin maksimum cana bağlı ek gerçek hasar verir. E (Kınama) hedefi geri iten bir ok atar; hedef bir duvara ya da yapıya çarparsa sersemler. E de bir Gümüş Ok yükü uygular. R (Son Saat) bir süre ek saldırı gücü kazanır, pasifinin hızı katlanır, Q'nun bekleme süresi kısalır ve her Q seni kısa süre görünmez yapar.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce saldırı - Q - saldırı ile saldırı sıfırlamasını ve üç vuruşluk Gümüş Ok ritmini öğren. E'yi duvara itme ya da tehlikeden kaçma için sakla.",
+   "tavan": "Usta bir Vayne Q'yu duvara doğru kullanarak yuvarlanma animasyonunu kısaltır, saldırı merminin çıktığı anda Q basarak saldırıyı keser, saldırı - Q - saldırı - E ile anında gerçek hasar tetikler, E'den hemen sonra Sıçra ile hedefin arkasına geçip onu duvara iter ve R + Q görünmezliğiyle rakip taşıyıcının arkasına geçer.",
+   "guclu": [
+    "Gümüş Oklar ile tankları eritir",
+    "Q ile hareketlilik ve oyun dışı manevra",
+    "E ile duvar sersemletmesi",
+    "Geç oyunda çok güçlü"
+   ],
+   "zayif": [
+    "Kısa menzil",
+    "Erken oyunda zayıf",
+    "Ağır kontrollü desteklere karşı zorlanır",
+    "E duvar gerektirir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Kısa menzil; desteğin kontrolüne bağlı."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile görünmez manevra."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Eşyalarla düello gücü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Gerçek hasarla takımı eritir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırı - Q - saldırı ile kısa takas.",
+     "Ağır kontrollü desteklere karşı dikkatli ol."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Rakip duvara yakınsa E ile sersemlet ve tam saldır.",
+     "E'yi orman baskınlarına karşı sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R - Q ile görünmez gir ve hedefi duvara it.",
+     "Kovalamaları pasif hızıyla uzat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken oyunda güvenle çiftçilik yap.",
+   "Geç oyuna doğru ölçeklen.",
+   "Takım savaşlarında aynı hedefe odaklan; hedef değiştirmek Gümüş Ok yüklerini sıfırlar.",
+   "Ejderha ve Baron çukuru duvarları, kule kenarları E için ideal noktalardır."
+  ],
+  "takas": [
+   {
+    "ad": "Üç vuruş",
+    "aciklama": "Aynı hedefe üçüncü vuruş gerçek hasar verir; E de bir yük sayılır."
+   },
+   {
+    "ad": "E duvar",
+    "aciklama": "E'yi Anivia duvarı, Trundle sütunu gibi şampiyon yapımı arazilere de kullanabilirsin."
+   },
+   {
+    "ad": "R ve Q",
+    "aciklama": "Q kullandıktan sonra R'yi açma; Q bir rakibe saldırana kadar beklemede kalır."
+   },
+   {
+    "ad": "E'yi sakla",
+    "aciklama": "E'yi dürtme için harcama; baskın ve suikastçılara karşı korumadır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Gerçek hasar",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Saldırı, Q ile sıfırla, saldırı ve E ile üçüncü yükü tetikle.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Duvar sersemletmesi",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldırı, E ile duvara it, Q ile yaklaş ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra Kınaması",
+    "tuslar": [
+     "E",
+     "F",
+     "AA",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E ve animasyon sırasında Sıçra ile hedefin diğer tarafına geç, onu duvara it; saldırı, Q, saldırılar.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R ve hemen Q, saldırı, E ile duvara it ve Q bekleme süresi aralarında saldır.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Duvar yuvarlanması",
+    "tuslar": [
+     "Q (duvara)"
+    ],
+    "aciklama": "Q'yu duvara ya da yapıya doğru kullanmak yuvarlanma animasyonunu kısaltır ve daha hızlı saldırmanı sağlar.",
+    "kaynak": 6
+   },
+   {
+    "ad": "Saldırı - Q iptali",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırının mermisi çıktığı anda Q basarak saldırı animasyonunu kısalt.",
+    "kaynak": 7
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kınamanın gecikmesi",
+    "aciklama": "Kınamada küçük bir gecikme vardır; rakip tam o anda Sıçra kullanırsa kurtulabilir.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Veigar kafesi",
+    "aciklama": "Rakibi Veigar'ın E'sine itebilirsin ama Vayne'in sersemletmesi tetiklenmez.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "Q bekleme süresi",
+    "aciklama": "Q'yu kullanıp R açarsan Q, bir rakibe saldırana kadar beklemede kalır.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Kritik ve Q",
+    "aciklama": "Q sonrası saldırı kritik vurabilir ama Q'nun ek hasarı kritikle çarpılmaz.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Leona, Nautilus, Thresh, Annie",
+     "plan": "Ağır kontrollü desteklere karşı E'yi koruma için sakla."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücü nişancılar",
+     "plan": "Q ile dürtmelerden kaç, seviye 6'da Sıçra ile tam saldır."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Gümüş Oklar ile gerçek hasar ver."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "En yakın tehdide odaklan ve aynı hedefe vur.",
+   "R + Q ile görünmez manevra yap.",
+   "E ile dalışçıları uzaklaştır ya da duvara it.",
+   "Arkada kal."
+  ],
+  "makro": [
+   "Geç oyuna doğru ölçeklen.",
+   "Yan koridorda düello (üst Vayne).",
+   "Tankları erit."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - Q - saldırı",
+    "hedef": "Antrenman Modu'nda saldırı sıfırlamasını alıştır."
+   },
+   {
+    "adim": "2. Duvar E",
+    "hedef": "Haritadaki E noktalarını öğren."
+   },
+   {
+    "adim": "3. Sıçra Kınaması",
+    "hedef": "E - Sıçra dizisini alıştır."
+   },
+   {
+    "adim": "4. Duvar yuvarlanması",
+    "hedef": "Q'yu duvara doğru kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi koruma için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi dürtme için harcamak.",
+   "Takım savaşında hedef değiştirmek.",
+   "Q'dan sonra R açmak.",
+   "Erken oyunda agresif oynamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Esports.net: Vayne Guide",
+    "url": "https://www.esports.net/wiki/guides/complete-vayne-guide-tips-tricks-to-play/"
+   },
+   {
+    "ad": "League of Legends Wiki: Vayne",
+    "url": "https://wiki.leagueoflegends.com/Vayne"
+   },
+   {
+    "ad": "Mobalytics: Vayne kombolar (üst)",
+    "url": "https://mobalytics.gg/lol/champions/vayne/combos?iRole=TOP"
+   },
+   {
+    "ad": "MOBAfire: Vayne Guide by misterfirstblood",
+    "url": "https://mobafire.com/league-of-legends/build/14-22-vayne-guide-by-misterfirstblood-522844"
+   },
+   {
+    "ad": "Mobalytics: Vayne kombolar",
+    "url": "https://mobalytics.gg/lol/champions/vayne/combos"
+   },
+   {
+    "ad": "MOBAfire: Night Falls for Everyone Vayne Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/night-falls-for-everyone-an-in-depth-vayne-guide-652086"
+   },
+   {
+    "ad": "MOBAfire: Above All ADCs",
+    "url": "https://www.mobafire.com/league-of-legends/build/above-all-adcs-407392"
+   },
+   {
+    "ad": "MOBAfire: Best Vayne Top In-Depth Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-7-best-vayne-top-in-depth-guide-detailed-match-up-sheet-included-616719"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
