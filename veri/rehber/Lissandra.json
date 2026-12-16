@@ -70,5 +70,299 @@
   "Seviye 6: R ile kilit ve girişler.",
   "İlk büyü gücü eşyası sonrası patlama.",
   "Takım savaşı başlatıcısı olarak orta oyun."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lissandra, kısa menzilli ama çok güçlü kontrol yetenekleriyle rakipleri kilitleyen bir orta koridor büyücüsüdür. Pasifi: yakınında bir rakip şampiyon öldüğünde cesedinden bir Donmuş Köle doğar; köle rakipleri takip edip yavaşlatır ve bir süre sonra patlayıp hasar verir. Q bir buz mızrağı atar; ilk rakibe çarpınca parçalanır, onu yavaşlatır ve arkasındaki rakiplere de hasar verir. W yakındaki rakipleri kökler. E bir buz pençesi gönderir; yeniden basarak pençenin bulunduğu yere ışınlanırsın. R bir rakibe kullanılırsa onu sersemletir; kendine kullanılırsa seni kısa süre hedeflenemez ve hasar almaz yapıp iyileştirir. Her iki kullanımda da çevrende yavaşlatan bir buz alanı oluşur.",
+   "zorluk": "Orta",
+   "ogrenme": "E ile girip W ile köklemek, R'yi hem saldırı hem savunma için doğru kullanmak ve R'yi kendine anında kullanmak için Alt+R kısayolunu ayarlamak ilk adımlardır.",
+   "tavan": "Usta bir Lissandra E'yi atıp Sıçra ile yanıltır ve pençe rakibin üzerindeyken ışınlanıp W ile kökler, Q'yu minyonlardan geçirerek uzun menzilli dürtme yapar, kendine R kullanmadan önce W atar ve takım savaşında E - Sıçra - W - R ile birden fazla rakibi kilitler.",
+   "guclu": [
+    "Güçlü ve güvenilir kontrol zinciri",
+    "R ile kendini koruma",
+    "Takım savaşı başlatma",
+    "Dolaşma gücü"
+   ],
+   "zayif": [
+    "Kısa menzil",
+    "Dürtme ağırlıklı büyücülere karşı zorlanır",
+    "E'nin bitiş noktası rakiplere görünür",
+    "Geç oyunda hasarı düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürt; ormancınla baskın kur."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile tek hedef öldürme ve kendini koruma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Dolaş ve takım savaşlarını başlat."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Başlatıcı ve korumacı rol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu minyonlardan geçirerek uzun menzilden dürt.",
+     "Yakın dövüşçülere karşı W'yi korunma için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W, ardından E - Q ve saldırı ile hızlı takas yap.",
+     "Ormancının baskınlarında E - W - R zinciriyle rakibi kilitle."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile yaklaş, R menziline gelince ışınlan, R - Q ve sersemletme bitmeden W.",
+     "Dolaşarak yan koridorlara baskın yap."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı temizleyip dolaş.",
+   "Köleler dalga temizliğine yardım eder; ölümden sonra geri dönmeni hızlandırır.",
+   "Takım savaşlarını başlat.",
+   "Taşıyıcılarını dalışlardan koru."
+  ],
+  "takas": [
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W kullanım süresi yoktur ve hareketini kesmez; kombolara W ile başlamak en iyisidir."
+   },
+   {
+    "ad": "E görünürlüğü",
+    "aciklama": "E'nin bitiş noktası yakındaki rakiplere görünür; tahmin edilmesini zorlaştırmak için ters yöne hareket et."
+   },
+   {
+    "ad": "R seçimi",
+    "aciklama": "R'yi rakibe kullanmak sersemletir, kendine kullanmak seni korur; durumuna göre seç."
+   },
+   {
+    "ad": "Köleler",
+    "aciklama": "Köleleri rakipleri patlamaya zorlamak için W ile kökleyip yanlarına yürü."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı takas",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W, hemen E - Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzaktan kombo",
+    "tuslar": [
+     "E",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile hedefe ulaş, üzerine gelince ışınlan, W - saldırı ve Q - saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "E ile R menziline gel, ışınlan, R - Q, saldırı ve sersemletme bitince W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Yanıltma",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "E",
+     "W",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E - Q, yana Sıçra; pençe rakibin üzerindeyken ışınlan, W - saldırı ve R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Takım savaşı girişi",
+    "tuslar": [
+     "E",
+     "E",
+     "F",
+     "W",
+     "R",
+     "Q"
+    ],
+    "aciklama": "E ile maksimum menzile ışınlan, Sıçra ile gir, W ve kendine R; serbest kalınca Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Anında R",
+    "tuslar": [
+     "Alt",
+     "R"
+    ],
+    "aciklama": "Kendine kullanma kısayolu (Alt+R) ile R'yi anında kendine kullan; yanlışlıkla rakibe kullanmayı önlemek için ayarla.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "E"
+    ],
+    "aciklama": "E'yi atıp Sıçra ile kaç ve güvenli bir ışınlanma için yeniden bas.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q minyon menzili",
+    "aciklama": "Q bir minyona çarpınca parçalanıp arkasına devam eder; bu sayede menzili artar.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Q yalnız ilk hedefi yavaşlatır",
+    "aciklama": "Q yalnızca ilk vurduğu birimi yavaşlatır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W ve duvarlar",
+    "aciklama": "W, Yasuo'nun Rüzgar Duvarı ve Braum'un kalkanından etkilenmez; atılımları kesmez.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Kendine R öncesi W",
+    "aciklama": "Kendine R kullanmadan önce her zaman W at.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "E duvarlar",
+    "aciklama": "Pençe duvarın en az yarısını geçtiyse E her duvarın içinden ışınlanmanı sağlar; köklenmişken ya da yere çakılmışken yeniden kullanılamaz.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Dürtme ağırlıklı büyücüler",
+     "plan": "Kısa menzilin yüzünden yıpranırsın; dikkatli çiftçilik yap."
+    },
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "Ormancınla baskın kur."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Sürekli girer; W'ye öncelik ver."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüş suikastçıları",
+     "plan": "W ve R ile girişlerini cezalandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E - Sıçra - W - R ile birden fazla rakibi kilitle.",
+   "Kendine R ile hasardan kaçın.",
+   "Taşıyıcılarını dalışlardan koru.",
+   "Köleleri rakiplere doğru yönlendir."
+  ],
+  "makro": [
+   "Dolaşarak koridorlara baskın yap.",
+   "Takım savaşlarını başlat.",
+   "Görüş kontrolüyle pusu kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E ışınlanma",
+    "hedef": "Antrenman Modu'nda E'yi doğru zamanda yeniden basmayı alıştır."
+   },
+   {
+    "adim": "2. Alt+R",
+    "hedef": "Kendine anında R kullanmayı alıştır."
+   },
+   {
+    "adim": "3. Q minyon",
+    "hedef": "Q'yu minyonlardan geçirerek uzun menzilden dürtmeyi alıştır."
+   },
+   {
+    "adim": "4. Yanıltma",
+    "hedef": "E - Sıçra - E kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta dolaşmaya ve takım savaşı başlatmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi yanlışlıkla rakibe kullanıp ölmek.",
+   "E'yi tahmin edilebilir şekilde kullanmak.",
+   "Dürtme büyücülerine karşı aşırı agresif oynamak.",
+   "Kendine R öncesi W'yi unutmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lissandra",
+    "url": "https://wiki.leagueoflegends.com/Lissandra"
+   },
+   {
+    "ad": "League of Legends Wiki: Lissandra Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lissandra/Strategy"
+   },
+   {
+    "ad": "Mobalytics: Lissandra kombolar",
+    "url": "https://mobalytics.gg/lol/champions/lissandra/combos"
+   },
+   {
+    "ad": "League of Legends Champion Guide: Lissandra (GameSkinny)",
+    "url": "https://www.gameskinny.com/tips/league-of-legends-champion-guide-lissandra/"
+   },
+   {
+    "ad": "A Lissandra Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-lissandra-guide-patch-10-6-old-design-566127"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
