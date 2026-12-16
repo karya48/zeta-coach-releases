@@ -70,5 +70,265 @@
   "Seviye 3: hızlı orman temizliği ve gank.",
   "Seviye 6: R ile toplu uyku.",
   "Büyü gücü eşyalarıyla takım savaşı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lillia, sürekli hareket ederek hasar veren ve R'si ile birden fazla rakibi uyutabilen bir orman büyücüsüdür. Pasifi: yeteneklerin rakibe Rüya Tozu bulaştırır ve birkaç saniye boyunca maksimum canına göre büyü hasarı verir; şampiyonlara ve büyük canavarlara karşı seni iyileştirir. Q pasif olarak yeteneklerin isabet ettikçe hız yükü verir; aktif olarak bir daire içinde hasar verir ve dairenin dış kenarındaki rakiplere aynı miktarda ek gerçek hasar verir. W ileriye doğru güçlü bir darbe yapar; alanın merkezindeki rakipler çok daha fazla hasar alır. E bir tohum fırlatır; isabet ederse yavaşlatır, ıskalarsa bir rakibe ya da duvara çarpana kadar yuvarlanır. R, Rüya Tozu taşıyan tüm rakip şampiyonları önce yavaşlatır sonra uyutur; uyuyan rakip hasarla uyanırsa ek hasar alır.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'nun dış kenarıyla vurmak, hız yüklerini koruyarak sürekli hareket etmek ve E ile işaretleyip R ile uyutmak ilk adımlardır.",
+   "tavan": "Usta bir Lillia hız yüklerini hiç düşürmeden Q'larla rakipleri çevresinde dolaşarak eritir, E'yi duvarların üzerinden atıp uzaktan rakipleri işaretleyerek R ile uyutur, uyuyan rakibe W'nin merkeziyle vurur ve Zhonya ile hasardan kaçınır.",
+   "guclu": [
+    "Q dış kenarında gerçek hasar",
+    "Hız yükleriyle yüksek hareketlilik",
+    "R ile toplu uyutma",
+    "Hızlı orman temizliği"
+   ],
+   "zayif": [
+    "Sert girişlere karşı kırılgan",
+    "Q menzili kısa; konumlanma zor",
+    "W merkezini isabet ettirmek zor",
+    "Sert kontrole karşı savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Hızlı temizlik ve hız yükleriyle baskın."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "E - R ile uzaktan uyutma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında toplu uyutma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Sürekli hasar ve kiting ile takım savaşlarını domine et."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Tam temizlik rotasını takip et; uzman olmadıkça sapma.",
+     "Kampları hız yükleriyle kite ederek temizle."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Bir kampı dört hız yüküyle bitirip hemen koridora koş ve tam hızla var.",
+     "E ile yavaşlat, Q dış kenarıyla vur."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile işaretle, R ile uyut, sonra W - Q ile bitir.",
+     "E'yi duvarların üzerinden atarak uzaktaki rakipleri işaretle."
+    ]
+   }
+  ],
+  "dalga": [
+   "Hız yüklerini koruyarak orman ve koridorlar arasında hareket et.",
+   "Ejderha ve Rift Herald'ı güvence altına al.",
+   "Rakip ormancının hareketlerini takip et.",
+   "Takım savaşlarında arka hattı hedef al."
+  ],
+  "takas": [
+   {
+    "ad": "Q dış kenarı",
+    "aciklama": "Q'nun dış kenarındaki rakipler ek gerçek hasar alır; rakipleri merkezde değil kenarda tutacak şekilde konumlan."
+   },
+   {
+    "ad": "Hız yükleri",
+    "aciklama": "Yeteneklerin isabet ettikçe hız yükü kazanırsın; yükleri koruyarak sürekli hareket et."
+   },
+   {
+    "ad": "W merkezi",
+    "aciklama": "W'nin merkezi çok daha fazla hasar verir; uyuyan ya da yavaşlamış rakiplere kullan."
+   },
+   {
+    "ad": "R uyandırma",
+    "aciklama": "Uyuyan rakip hasarla uyanırsa ek hasar alır; büyük hasarla uyandır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile yavaşlat ve Q dış kenarıyla vur.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E ile işaretle, R ile uyut, uyuyan rakibe W merkezi ve Q.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Düello",
+    "tuslar": [
+     "E",
+     "Q",
+     "R",
+     "W",
+     "Zhonya",
+     "Q"
+    ],
+    "aciklama": "E - Q, R, W; Zhonya ile hasardan kaçın ve Q ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Toplu giriş",
+    "tuslar": [
+     "Q",
+     "F",
+     "R",
+     "Zhonya",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Rakipler toplu iken Q, Sıçra ile gir, R, Zhonya, W - E - Q.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Hareketli Q",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q'nun kullanım süresi sırasında hareket edebilirsin; hız yüklerini korurken dış kenarı rakibe göre ayarla.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Duvar üstü E",
+    "aciklama": "E duvarların üzerinden atılabilir ve uzaktaki rakipleri işaretleyerek uzun menzilli R sağlar.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Rüya Tozu",
+    "aciklama": "Rüya Tozu, hedef hasar almasa bile (kalkanlı ya da hasarsız) uygulanır; büyü kalkanı ise engeller.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hareketli R",
+    "aciklama": "R'nin kullanım süresi sırasında hareket edebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tam temizlik",
+    "aciklama": "Kampları hız yükleriyle kite ederek tam temizliği yaklaşık 3 dakikada bitir.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sert girişçiler",
+     "plan": "Sert kontrole karşı kırılgansın; mesafeni koru."
+    },
+    {
+     "sampiyon": "Erken istilacılar",
+     "plan": "Erken çatışmalarda dikkatli ol."
+    },
+    {
+     "sampiyon": "Yüksek patlama hasarlı suikastçılar",
+     "plan": "Zhonya ile hasardan kaçın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yavaş tanklar",
+     "plan": "Hız yükleriyle kite et ve Q dış kenarıyla erit."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "E ile birden fazla rakibi işaretle ve R ile uyut.",
+   "Q dış kenarıyla sürekli hasar ver.",
+   "Hız yüklerini koruyarak kite et.",
+   "Zhonya ile hasardan kaçın."
+  ],
+  "makro": [
+   "Haritada sürekli hareket et.",
+   "Nesneleri güvence altına al.",
+   "Rakip ormancının hareketlerini takip et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q dış kenarı",
+    "hedef": "Antrenman Modu'nda Q'nun dış kenarıyla vurmayı alıştır."
+   },
+   {
+    "adim": "2. Hız yükleri",
+    "hedef": "Kampları hız yüklerini koruyarak kite et."
+   },
+   {
+    "adim": "3. E - R",
+    "hedef": "E ile işaretleyip R ile uyutmayı alıştır."
+   },
+   {
+    "adim": "4. W merkezi",
+    "hedef": "Uyuyan hedeflere W merkezini isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta tam temizlik ve hız yüklerini korumaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Rakipleri Q'nun merkezinde tutmak.",
+   "Hız yüklerini düşürmek.",
+   "Sert kontrol menziline girmek.",
+   "R'yi az rakibe kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lillia",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lillia"
+   },
+   {
+    "ad": "The Fundamental Lillia Guide from the Best Lillia in NA (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-fundamental-lillia-guide-from-the-best-lillia-in-na-646286"
+   },
+   {
+    "ad": "Wild Rift News December (Riot)",
+    "url": "https://wildrift.leagueoflegends.com/en-sg/news/game-updates/wild-rift-news-december/"
+   },
+   {
+    "ad": "Lillia Guide 14.9 The Deer Jungle (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/lillia-guide-14-9-the-deer-jungle-623045"
+   },
+   {
+    "ad": "Lillia Jungle Domination Guide (ExitLag)",
+    "url": "https://www.exitlag.com/blog/lillia-league-of-legends/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

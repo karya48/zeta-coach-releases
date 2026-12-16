@@ -82,5 +82,282 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Shield of Daybreak"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Leona, art arda kontrol yetenekleriyle rakipleri kilitleyen bir tank destekçidir. Pasifi Güneş Işığı: hasar veren yetenekleri rakibi bir süre işaretler; müttefik şampiyonlar bu rakibe hasar verdiğinde işaret patlayıp ek büyü hasarı verir. Q bir sonraki saldırına ek menzil ve hasar katıp hedefi sersemletir. W kısa süre hasar azaltma, zırh ve büyü direnci verir; süre bittiğinde yakında rakip varsa patlayıp hasar verir ve etkiyi uzatır. E bir kılıç görüntüsü fırlatır; vurduğu son rakip şampiyonu kısa süre kökler ve Leona ona atılır. R gecikmeli bir güneş ışını indirir; merkezdeki rakipler sersemler, kenardakiler yavaşlar.",
+   "zorluk": "Kolay",
+   "ogrenme": "Seviye 2'de E - Q ile girmek, W'yi girişten önce açmak ve takım savaşında R ile toplu kontrol yapmak ilk adımlardır.",
+   "tavan": "Usta bir Leona uzun menzilli E'nin hemen ardından R atarak kontrolleri zincirler, havadayken W açar, Sıçra - Q ile beklenmedik girişler yapar ve kontrol sürelerini ormancısının yetenekleri isabet edecek şekilde zamanlar.",
+   "guclu": [
+    "Çok güçlü seviye 2 gücü",
+    "Art arda zincirlenen kontroller",
+    "W ile çok dayanıklı",
+    "R ile toplu kontrol"
+   ],
+   "zayif": [
+    "Koridorda iyileşmesi yok",
+    "Dürtme ağırlıklı destekçilere karşı zorlanır",
+    "Giriş zamanlaması hata kaldırmaz",
+    "Morgana'nın kalkanı kombosunu boşa çıkarır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Seviye 2'de E - Q ile girme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile uzaktan giriş ve toplu kontrol."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dolaş ve takım savaşlarını başlat."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takımın ana başlatıcısı ve korumacısı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1",
+    "yap": [
+     "Yakın dövüş destekçilerine karşı Q, menzilli destekçilere karşı güçlü bir nişancınla E ile başla.",
+     "İlk dalgada Q kullanarak seviye 2'ye rakipten önce ulaş."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "Standart seviye 2 girişi: E ve indiğin an saldırı - Q.",
+     "Seviye 3'te W'yi aç, E - Q ile gir ve pasifi birkaç kez patlat."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile uzaktan gir ve E ile takip et.",
+     "Dolaş ve orta koridora baskın yap."
+    ]
+   }
+  ],
+  "dalga": [
+   "Görüş sağla ve rakip görüşünü temizle.",
+   "Dolaşarak orta koridora ve ormana yardım et.",
+   "Takım savaşlarını başlat.",
+   "Taşıyıcılarını koru."
+  ],
+  "takas": [
+   {
+    "ad": "Güneş Işığı",
+    "aciklama": "Yeteneklerin rakibi işaretler; müttefiklerin hasar verdiğinde işaret patlar. Nişancınla birlikte saldır."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi girişten önce aç ki dayanıklı ol ve süre bittiğinde rakibe hasar ver."
+   },
+   {
+    "ad": "Q zamanlaması",
+    "aciklama": "Q sersemletmesini ormancının ya da nişancının yetenekleri isabet edecek şekilde zamanla."
+   },
+   {
+    "ad": "Giriş zamanı",
+    "aciklama": "Doğru anı bekle; zorlanmış girişler kötü sonuçlanır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Seviye 2 girişi",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E ile atıl ve indiğin an saldırı - Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzun kontrol zinciri",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Maksimum menzilden E ve hemen R, havada W, indiğinde saldırı - Q - saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Seviye 6 all-in",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "R ve sersemletme isabet edince E, havada W, varınca saldırı - Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "F",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Sıçra - Q ile beklenmedik gir, ardından E - R ile 3 saniyeden uzun kontrol.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "İki hedef",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "R ile ana hedefi sersemlet, Sıçra - Q ile ikinci hedefi sersemlet, W ve E ile ana hedefe dön.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Havada W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E ile atılırken havada W kullanabilirsin.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Totem temizleme",
+    "aciklama": "Yeni yerleştirilmiş bir rakip totemi saldırı - Q - saldırı ile hızlıca kır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Büyü kalkanı",
+    "aciklama": "Wiki'deki yama geçmişine göre E artık büyü kalkanına takılmıyor (V11.23). Yine de kalkanın Q sersemletmesini ve diğer etkileri engelleyebileceğini unutma.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R görünürlüğü",
+    "aciklama": "R'nin görsel efekti, yalnızca alanı görebilen rakiplere görünür.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Seviye 2 yarışı",
+    "aciklama": "İlk dalgada Q kullanarak seviye 2'ye rakipten önce ulaş.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Morgana",
+     "plan": "E kalkanı kombonu tamamen boşa çıkarır; kalkan bekleme süresindeyken gir."
+    },
+    {
+     "sampiyon": "Dürtme destekçileri",
+     "plan": "Zyra, Karma ve Lux seni girmeden yıpratır; çalılarda bekle."
+    },
+    {
+     "sampiyon": "Menzilli destekçiler",
+     "plan": "E ile başla ve çalılarda bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kaçış yeteneği olmayan nişancılar",
+     "plan": "E - Q ile kolayca kilitle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile toplu kontrol yap ve savaşı başlat.",
+   "E - Q ile rakip taşıyıcıyı kilitle.",
+   "W ile dayanıklı ol.",
+   "Q ile taşıyıcılarını koru."
+  ],
+  "makro": [
+   "Dolaşarak koridorlara yardım et.",
+   "Görüş kontrolü sağla.",
+   "Takım savaşlarını başlat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E - saldırı - Q kombosunu alıştır."
+   },
+   {
+    "adim": "2. E - R",
+    "hedef": "E'nin hemen ardından R kullanmayı alıştır."
+   },
+   {
+    "adim": "3. Sıçra - Q",
+    "hedef": "Sıçra - Q kombosunu alıştır."
+   },
+   {
+    "adim": "4. Kontrol zinciri",
+    "hedef": "Kontrollerin sürelerini zincirlemeyi öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta seviye 2 girişine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Zorla giriş yapıp ölmek.",
+   "Morgana kalkanına E atmak.",
+   "W'yi girişten sonra açmak.",
+   "Görüş sağlamayı ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Leona",
+    "url": "https://wiki.leagueoflegends.com/en-us/Leona"
+   },
+   {
+    "ad": "Mobalytics: Leona kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Leona/combos"
+   },
+   {
+    "ad": "Leona Guide by Pro Player IgNar (Dignitas)",
+    "url": "https://dignitas.gg/articles/leona-guide-by-pro-player-ignar-league-of-legends"
+   },
+   {
+    "ad": "In-depth guide to Bulldozer Leona (Inven Global)",
+    "url": "https://invenglobal.com/lol/guide/Leona/78/in-depth-guide-to-bulldozer-leona"
+   },
+   {
+    "ad": "Skill Capped: Leona Support Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/leona/support"
+   },
+   {
+    "ad": "Top 5 Leona Support Counters (Skillgap)",
+    "url": "https://skillgap.pro/blogs/news/top-5-leona-support-counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
