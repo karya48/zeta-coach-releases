@@ -66,5 +66,264 @@
   "Seviye 1-3: Mantra'lı Q ile güçlü dürtme.",
   "Mana eşyası sonrası sürekli dürtme.",
   "Takım savaşında toplu kalkan ve hız."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Karma, R (Mantra) ile bir sonraki yeteneğini güçlendiren, güçlü erken koridoru ve takım çapında kalkanlarıyla esnek bir büyücü-destektir. Pasifi yeteneklerinin rakip şampiyonlara isabet ettikçe Mantra'nın bekleme süresini azaltır. Q yavaşlatan bir enerji topu atar; Mantra ile güçlenirse çarptığı yerde gecikmeli ikinci bir patlama yapar (RQ). W bir rakibe bağ kurar; bağ kopmazsa rakip köklenir; Mantra ile güçlenirse sen de iyileşirsin (RW). E bir müttefike kalkan ve hareket hızı verir; Mantra ile güçlenirse çevredeki tüm müttefiklere kalkan ve hız verir (RE). R yeteneklerden birini güçlendirir ve susturulmuşken bile kullanılabilir.",
+   "zorluk": "Orta",
+   "ogrenme": "Q ile dürtüp Mantra'yı hızlı yenilemek, E kalkanını nişancıya zamanlamak ve doğru Mantra yeteneğini seçmek (dürtmede RQ, kurtarmada RE) ilk adımlardır.",
+   "tavan": "Usta bir Karma Mantra'yı mükemmel anı beklemek yerine sık kullanarak pasif ile tekrar tekrar güçlendirilmiş yetenekler alır, Q ile yavaşlatıp W bağını korur, RE ile tüm takımı hızlandırıp hem giriş hem kaçış yapar, dürtmeyi dalgayı ittirecek açılardan yapar ve hedeflerden önce RE ile takımını konumlandırır.",
+   "guclu": [
+    "Desteklerin en güçlü erken koridorlarından biri",
+    "Mantra ile esnek güçlendirmeler",
+    "RE ile takım çapında kalkan ve hız",
+    "Q ile sürekli dürtme"
+   ],
+   "zayif": [
+    "Ağır girişli ve patlama hasarlı rakiplere karşı zorlanır",
+    "Kalkanları Janna ya da Lulu kadar güçlü değil",
+    "Mana ihtiyacı yüksek",
+    "Kendi başına öldürme baskısı geç oyunda düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-3",
+    "durum": "çok güçlü",
+    "not": "Mantra seviye 1'den itibaren vardır; RQ ile güçlü dürtme."
+   },
+   {
+    "evre": "Seviye 4-6",
+    "durum": "güçlü",
+    "not": "Q seviyesi arttıkça RQ ciddi bir tehdit olur."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "RE ile takım hızlandırma ve hedef savaşları."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta-güçlü",
+    "not": "Kalkan ve hız ile koruma rolüne geç."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "RQ ile rakibi dürt; dalgayı itme durumunu da gözet.",
+     "Mantra'yı mükemmel anı beklemeden sık kullan; pasif onu hızla yeniler."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Takas: E ile kendine kalkan ver ve ileri yürü, saldır, Q ve saldır.",
+     "Rakip öne çıkarsa Q ile yavaşlat ve W ile kökle."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Dolaşma ve hedef savaşlarında RE ile takımını hızlandır.",
+     "Zor durumda RW ile hem kökle hem iyileş."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dürtmeyi dalganın durumunu değiştirecek şekilde yap; minyonlara da isabet edebilir.",
+   "Ejderha ve Baron öncesi o tarafı derinlemesine gözle.",
+   "E ile hızlanıp hedef bölgelerine önce ulaş.",
+   "Mana yönetimine dikkat et."
+  ],
+  "takas": [
+   {
+    "ad": "Mantra kullanımı",
+    "aciklama": "Mantra'yı mükemmel anı beklemek yerine sık kullan; Q isabetleri ve W bekleme süresini azaltır."
+   },
+   {
+    "ad": "Doğru güçlendirme",
+    "aciklama": "Dürtme ve öldürme için RQ, takımı kurtarmak ve hızlandırmak için RE, bire bir hayatta kalmak için RW."
+   },
+   {
+    "ad": "W bağı",
+    "aciklama": "W'nin bağı kopmazsa rakip köklenir; önce Q ile yavaşlat, sonra W ile bağ kur ve E ile hızlanıp menzilde kal."
+   },
+   {
+    "ad": "Susturmaya karşı",
+    "aciklama": "Mantra susturulmuşken bile kullanılabilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile kendine kalkan ver ve ileri yürü, saldır, Q ve saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hayatta kalma",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R ve hemen W ile kökle ve iyileş, sonra E ve Q ile geri çekil.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "R",
+     "Q",
+     "F",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "RQ at, Sıçra ile yaklaş, W, saldırı, E ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Takım hızlandırma",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "F",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "RE ile tüm takımını hızlandır, W bağı kur, Sıçra ile menzilde kal, saldırı ve Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q önce W",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Q ile yavaşlatıp ardından W bağını kurarak köklemeyi garantile.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Pasif değerleri",
+    "aciklama": "Q her isabet eden hasar örneği için Mantra'nın bekleme süresini azaltır; W ilk kullanımda ve bağ bitince olmak üzere iki kez azaltır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "RE ve eşyalar",
+    "aciklama": "RE tüm takımına kalkan verdiği için kalkan ve iyileştirme etkili destek eşyalarının etkisini tüm takımına uygular.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dürtücü nişancılar",
+    "aciklama": "Caitlyn ve Ashe gibi dürtücü nişancılarla birlikte koridoru domine edebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W görüş",
+    "aciklama": "W köklenen hedefe gerçek görüş verir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ağır girişli destekler",
+     "plan": "Nautilus ve Leona gibi rakiplerin girişine karşı RE ya da RW'yi sakla."
+    },
+    {
+     "sampiyon": "Patlama hasarlı suikastçılar",
+     "plan": "Konumlanmana ve görüşe dikkat et."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Sorunsuz büyücü destekler",
+     "plan": "RQ ile dürtüp koridorda üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "RE ile takımını hızlandırarak giriş ya da kaçış yap.",
+   "Q ile dürtüp Mantra'yı hızla yenile.",
+   "W ile dalıcıları kökle.",
+   "Taşıyıcının yanında kal ve E kalkanını ona ver."
+  ],
+  "makro": [
+   "Erken koridor üstünlüğünü dolaşma ve görüş kontrolüne çevir.",
+   "Hedeflerden önce RE ile takımını konumlandır.",
+   "Mana yönetimini ihmal etme."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. RQ",
+    "hedef": "Antrenman Modu'nda RQ'nun gecikmeli patlamasını isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "2. Q - W",
+    "hedef": "Q ile yavaşlatıp W bağını kurmayı alıştır."
+   },
+   {
+    "adim": "3. RE",
+    "hedef": "RE'nin alanını ve hız etkisini öğren."
+   },
+   {
+    "adim": "4. Mantra yenileme",
+    "hedef": "Q isabetleriyle Mantra'nın ne kadar hızlı yenilendiğini gözle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Mantra'yı sık kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Mantra'yı mükemmel anı beklerken hiç kullanmamak.",
+   "Yanlış güçlendirmeyi seçmek.",
+   "W bağını rakip menzilden çıkarken kurup köklemeyi kaçırmak.",
+   "Mana yönetimini ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Karma",
+    "url": "https://wiki.leagueoflegends.com/Karma"
+   },
+   {
+    "ad": "Managing Your Karma: A Guide to Karma Support (Dignitas)",
+    "url": "https://dignitas.gg/articles/blogs/Unknown/13920/managing-your-karma-a-guide-to-karma-support"
+   },
+   {
+    "ad": "Mantra Maniac (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/mantra-maniac-581512"
+   },
+   {
+    "ad": "Karma Guide: Best Build, Runes, Counters, Tips (Strafe)",
+    "url": "https://www.strafe.com/news/read/winning-tips-and-strategies-league-of-legends-karma-guide/"
+   },
+   {
+    "ad": "Mobalytics: Karma kombolar",
+    "url": "https://mobalytics.gg/lol/champions/karma/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
