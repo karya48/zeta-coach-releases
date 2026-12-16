@@ -70,5 +70,281 @@
   "Seviye 6: R ile takım savaşı.",
   "İlk eşya ile dürtme gücü.",
   "Takım savaşında Sıçra-R girişleri."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kennen, yeteneklerle üç kez vurduğu rakipleri sersemleten menzilli bir enerji büyücüsüdür; genellikle üst koridorda yakın dövüşçülere karşı oynanır. Pasifi Fırtına İşareti: yeteneklerin rakibe işaret koyar ve üçüncü işarette rakip sersemler, sen enerji kazanırsın; kısa süre içinde ikinci sersemletme çok daha kısa sürer. Q bir yıldız fırlatır ve ilk hedefe işaret koyar. W pasif olarak birkaç saldırıda bir güçlendirilmiş saldırı ve işaret verir; aktif olarak yakındaki işaretli rakiplere elektrik gönderip bir işaret daha ekler. E yıldırım formuna geçip birimlerin içinden geçerek işaret koyar; girerken hız, çıkarken saldırı hızı ve dirençler kazanırsın, yeniden basarak erken çıkabilirsin. R çevrendeki rakip şampiyonlara sürekli vurarak işaret koyar ve takım savaşlarında toplu sersemletme sağlar.",
+   "zorluk": "Orta",
+   "ogrenme": "Rakibi menzilden saldırı ve Q ile dürtmek, W'nin güçlendirilmiş saldırısını sersemletme için hazır tutmak ve takım savaşında E - R - Sıçra ile toplu sersemletme yapmak ilk adımlardır.",
+   "tavan": "Usta bir Kennen W güçlendirmesini hazır tutup Q ile birlikte uzaktan anında sersemletir, E'yi yeniden basıp erken çıkarak hemen saldırır, takım savaşında yanlardan E - R - Sıçra ile girip birden fazla rakibi sersemletir ve ikinci sersemletmenin kısa olduğunu bilerek kombosunu zamanlar.",
+   "guclu": [
+    "Menzilli olarak yakın dövüşçülere karşı koridor baskısı",
+    "R ile toplu sersemletme",
+    "E ile hareketlilik",
+    "Enerji kullanır; mana sorunu yoktur"
+   ],
+   "zayif": [
+    "E kullanıldığında savunmasız kalır",
+    "Kendi başına sert kontrol başlatması zor (üç işaret gerekir)",
+    "Taban saldırı gücü çok düşük; son vuruş zor",
+    "Bazı tank eşleşmeleri (Malphite gibi) zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Menzilden saldırı ve Q ile yakın dövüşçüleri dürt."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tam saldırı ve toplu sersemletme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında R ile toplu sersemletme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Büyü gücü oranları yüksek; oyun uzadıkça güçlenirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W ile başla ve rakip çiftçilik yaparken saldır.",
+     "Güçlendirilmiş saldırı isabet edince W'yi kullanarak ek hasar ver."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Temel takas: güçlendirilmiş saldırı - Q - W ile uzaktan anında sersemletme ve birkaç saldırı.",
+     "Menzilli rakiplere karşı E'yi yeteneklerinden kaçmak için kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile yaklaş, R ve hemen W; E bitince Q ve saldırı.",
+     "E'yi dalga temizliği için harcarsan savunmasız kalırsın; dikkatli ol."
+    ]
+   }
+  ],
+  "dalga": [
+   "Taban saldırı gücün düşük olduğundan son vuruş zor; W güçlendirmesini akıllıca kullan.",
+   "E ile dalga temizlemek seni savunmasız bırakır.",
+   "Takım savaşlarında yanlardan E - R - Sıçra ile gir.",
+   "Yan koridorda baskı yap ve rakibi dürt."
+  ],
+  "takas": [
+   {
+    "ad": "Üç işaret",
+    "aciklama": "Rakipte iki işaret varken herhangi bir yetenekle üçüncüyü koyup sersemlet. Kısa süre içinde ikinci sersemletme çok daha kısa sürer."
+   },
+   {
+    "ad": "W güçlendirmesi",
+    "aciklama": "W pasifi her birkaç saldırıda bir güçlendirilmiş saldırı ve işaret verir; bunu hazır tutup kombonu onunla başlat."
+   },
+   {
+    "ad": "E çıkışı",
+    "aciklama": "E sırasında saldıramazsın; yeniden basarak erken çıkıp hemen saldırabilirsin. Çıkarken saldırı hızı ve dirençler kazanırsın."
+   },
+   {
+    "ad": "R konumlandırma",
+    "aciklama": "R çevreni vurur; Sıçra ile en çok rakibe ulaşacak şekilde konumlan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Uzaktan sersemletme",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Güçlendirilmiş saldırı, Q ve W: uzaktan hızlı sersemletme ve ardından birkaç saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Bir yük eksikken",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "W'ye bir yük eksikken saldırı - Q, sonra güçlendirilmiş saldırı ve W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Minyon arası takas",
+    "tuslar": [
+     "E",
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W pasifi hazırken E ile gir, temas edince hemen yeniden bas, saldırı ve W, sersemlemişken Q ve saldırılar.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile ilerle, menzildeyken R ve hemen W; E temas edince yeniden bas, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Takım savaşı girişi",
+    "tuslar": [
+     "E",
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E, R ve anında Sıçra ile gir, W; ardından Q, E'yi yeniden basarak saldırmaya devam et.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E erken çıkış",
+    "tuslar": [
+     "E",
+     "E"
+    ],
+    "aciklama": "E'yi yeniden basarak yıldırım formundan erken çıkıp hemen saldırmaya başlayabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q başlangıç noktası",
+    "aciklama": "Q her zaman ilk kullanıldığı konumdan atılır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W körlükte",
+    "aciklama": "Körken güçlendirilmiş saldırı tüketilir ve ek hasar uygulanmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R yük sınırı",
+    "aciklama": "R bir hedefe en fazla üç işaret koyar; üçüncü işaretten sonra hedef kısa bir süre R işaretlerine bağışık olur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Elektrik Sarsıntısı garantisi",
+    "aciklama": "Güçlendirilmiş W saldırısını hazır tut; E ile menzile gir ve saldırı - W - saldırı yap.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Malphite",
+     "plan": "Tankı ve büyü direnciyle seni zorlar; dikkatli çiftçilik yap."
+    },
+    {
+     "sampiyon": "Nasus",
+     "plan": "Geç oyunda güçlenir; erken baskı yap ama ölçeklenmesine dikkat et."
+    },
+    {
+     "sampiyon": "Orta koridorda büyücüler",
+     "plan": "Menzil avantajın yoktur; daha dikkatli oyna ve seviye 5'i bekle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüş üst koridorcular",
+     "plan": "Menzilden saldırı ve Q ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Yanlardan E - R - Sıçra ile girip birden fazla rakibi sersemlet.",
+   "R sırasında W ile ek işaret ekle.",
+   "E ile kaç ve yeniden konumlan.",
+   "Rakip takımı dağıtmak için toplu sersemletmeyi kullan."
+  ],
+  "makro": [
+   "Yan koridorda baskı yap.",
+   "Takım savaşları için R ve Sıçra'yı hazır tut.",
+   "Oyun uzadıkça büyü gücüyle ölçeklenirsin."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Üç işaret",
+    "hedef": "Antrenman Modu'nda üç işaretle sersemletmeyi alıştır."
+   },
+   {
+    "adim": "2. Uzaktan sersemletme",
+    "hedef": "Güçlendirilmiş saldırı - Q - W kombosunu alıştır."
+   },
+   {
+    "adim": "3. E çıkışı",
+    "hedef": "E'yi yeniden basıp hemen saldırmayı alıştır."
+   },
+   {
+    "adim": "4. Takım savaşı girişi",
+    "hedef": "E - R - Sıçra kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W güçlendirmesini hazır tutmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi dalga temizliğine harcayıp savunmasız kalmak.",
+   "Güçlendirilmiş W saldırısını rastgele harcamak.",
+   "R'yi az rakibe isabet edecek şekilde kullanmak.",
+   "Tank eşleşmelerinde aşırı agresif oynamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kennen",
+    "url": "https://wiki.leagueoflegends.com/Kennen"
+   },
+   {
+    "ad": "Kennen Top Lane Build Guides (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/kennen-top-lane-build-guides-runes-items-and-abilities-cec7b00f"
+   },
+   {
+    "ad": "Mobalytics: Kennen kombolar",
+    "url": "https://mobalytics.gg/lol/champions/kennen/combos"
+   },
+   {
+    "ad": "A Swamp Master's Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-swamp-masters-guide-520916"
+   },
+   {
+    "ad": "Skill Capped: Kennen Top Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kennen"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
