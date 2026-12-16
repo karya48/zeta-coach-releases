@@ -1,6 +1,6 @@
 {
-  "version": "2.0.21",
+  "version": "2.0.22",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "803f2f667bce43a3ce1014fbad27fa4371d345b17fbc6ded5deb377b22d54974",
-  "notes": "Sekizinci denetim: kurulum ya da kayıt sırasında bilgisayar kapanırsa kalan yarım dosyalar (video aracı indirmesi gibi yüzlerce MB olabilir) açılışta kendiliğinden temizleniyor; yama değişiklikleri önbelleği yarım yazılmıyor."
+  "sha256": "58c90f5c1ad718f5d1b8855a252382c1d6c8fd17bee9a445e41caaf5fd82bd8e",
+  "notes": "Dokuzuncu denetim: bir arkadaşını izlerken yükleme ekranında önceki maçının şampiyon seçimine göre yanlış brifing çıkmıyor; izlediğin ya da tekrarını açtığın maç bitince maç sonu raporu boşuna tetiklenmiyor ve eski maçın klip kuyruğuna girmiyor; Arena'da Sihirdar Vadisi takım brifingi gösterilmiyor; arayüzde beklenmedik bir hata olursa ekran sessizce takılmak yerine kısa bir uyarı gösteriyor."
 }
