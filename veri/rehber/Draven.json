@@ -67,5 +67,266 @@
   "Seviye 1-3: koridorun en sert takaslarından biri.",
   "İlk eşya ile öldürme gücü.",
   "Biriken Hayranlık ile altın kartopu."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Draven, döndürdüğü baltaları yakalayarak devasa saldırı hasarı veren ve öldürmelerle ek altın toplayan, koridoru erken kazanıp kartopu yapan bir nişancıdır. Q ile güçlendirilmiş saldırı, hedeften sekip havaya fırlayan bir balta bırakır; baltayı yakalarsan bir sonraki saldırın da güçlenir ve W'nin bekleme süresi sıfırlanır. Pasifi minyon, canavar ve kule öldürmeleri ile balta yakalamalarından Hayranlık yükü toplar ve bir şampiyonu öldürünce bunları altına çevirir. E rakibi iter ve yavaşlatır, R haritayı geçen iki dev balta fırlatır ve geri döner.",
+   "zorluk": "Zor",
+   "ogrenme": "Baltaların düştüğü yeri izlemek ve güvenli olanları yakalamak ilk ve en önemli adımdır. Baltayı yakalamadan hemen önce W'yi kullanarak W'yi sürekli açık tutmak ikinci adımdır.",
+   "tavan": "Usta bir Draven iki baltayı aynı anda döndürür, baltanın düşeceği yeri hareket yönüyle kontrol eder, tehlikeli bir yakalamayı bırakmayı bilir, E ile atılım ve kanallı yetenekleri keser ve R'yi geri çağırarak iki kez isabet ettirir.",
+   "guclu": [
+    "Oyundaki en yüksek erken saldırı hasarlarından biri",
+    "Hayranlık yükleriyle öldürmelerden büyük ek altın",
+    "Baltaları yakaladıkça sürekli açık kalan W hızı",
+    "R ile haritanın her yerinden düşük canlı hedefleri bitirme"
+   ],
+   "zayif": [
+    "Baltaları yakalamak konumunu tahmin edilebilir kılar",
+    "Kontrol yeteneklerine karşı savunmasız",
+    "Gerideyse ölümde yüklerinin yarısını kaybeder",
+    "Takım savaşında baltaları yakalamak zorlaşır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-2",
+    "durum": "çok güçlü",
+    "not": "Koridora iki baltayla gir; seviye 2'de W ile saldırgan oyna."
+   },
+   {
+    "evre": "Seviye 3-5",
+    "durum": "çok güçlü",
+    "not": "Koridorda saldırgan ol ve öldürmelerle yüklerini paraya çevir."
+   },
+   {
+    "evre": "Seviye 6 ve ilk eşyalar",
+    "durum": "çok güçlü",
+    "not": "R ile kaçanları bitir; öldürmelerden gelen altınla eşyalara hızla ulaş."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Önde isen çok tehlikeli; geride isen baltaları yakalamak ve savaşta hayatta kalmak zorlaşır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Oyun başı",
+    "yap": [
+     "Ormancına yardım ederken Q'yu süresi bitmeden yeniden kullan; koridora iki baltayla gir.",
+     "Seviye 1'de Q, seviye 2'de W al."
+    ]
+   },
+   {
+    "evre": "Seviye 2-5",
+    "yap": [
+     "Kısa takas: Q - saldırı - W - saldırı ve baltayı yakala.",
+     "Baltayı yakalamadan hemen önce W'yi kullan; yakalama W'nin bekleme süresini sıfırlar ve hız bonusunu yeniden alırsın.",
+     "Arka arkaya 6 minyonu son vuruşla almak ek Hayranlık yükü verir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Tam saldırı: iki Q aç, desteğinle gir, saldırı - W, E ile kaçışı kes, R ile bitir.",
+     "R'yi uzaktaki düşük canlı rakipleri bitirmek için de kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Baltaları yakalayarak son vuruş yap; 6 minyonu art arda almak ek yük verir.",
+   "İlk kuleyi aldıktan sonra orta koridora dön ve orta kuleyi kuşat.",
+   "Tehlikeli bir balta yakalamayı bırak; bir balta kaybetmek ölmekten iyidir.",
+   "Ormancı baskınlarını E ile karşıla; E atılımları ve kanallı yetenekleri keser."
+  ],
+  "takas": [
+   {
+    "ad": "Balta yakalama",
+    "aciklama": "Balta hedefe çarpınca yaklaşık 1,4 saniye sonra hareket yönüne göre bir yere düşer; hareket yönünü kullanarak baltanın düşeceği yeri kontrol et."
+   },
+   {
+    "ad": "W sıfırlama",
+    "aciklama": "Baltayı yakalamak W'nin bekleme süresini sıfırlar; W'yi yakalamadan hemen önce kullanırsan hız bonusunu hemen yeniden alırsın."
+   },
+   {
+    "ad": "Tehlikeli yakalama",
+    "aciklama": "Baltanın düştüğü yer rakip menzilindeyse ya da tuzak varsa yakalamayı bırak."
+   },
+   {
+    "ad": "E ile kesme",
+    "aciklama": "E kanallı yetenekleri ve atılımları keser; rakibin girişini ya da kaçışını E ile durdur."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q ile saldır, W ile hızlan, baltayı yakalarken tekrar saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "İki baltayı aç, desteğinle gir, saldırı - W, E ile kaçışı kes ve R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R geri çağırma",
+    "tuslar": [
+     "R",
+     "R"
+    ],
+    "aciklama": "R havadayken yeniden basarsan baltalar geri döner; geri dönüşte de hasar verir. W ve E ile rakibi geri dönüş yoluna sokarak iki kez isabet ettir.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Yakalamadan önce W",
+    "tuslar": [
+     "W",
+     "yakala"
+    ],
+    "aciklama": "Baltayı yakalamadan hemen önce W kullan; yakalama W'yi sıfırlar ve hız bonusu kesintisiz sürer.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "İki baltayla koridora gir",
+    "aciklama": "Ormancına yardım ederken Q'yu yaklaşık 1:35'te başlat ve süresi bitmeden yeniden kullan; koridora iki baltayla girersin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Ölümde yük kaybı",
+    "aciklama": "Ölünce Hayranlık yüklerinin yarısını kaybedersin; çok yükle tehlikeli savaşlara girmeden önce düşün.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Altın patlaması",
+    "aciklama": "Bir şampiyon öldürdüğünde tüm yükleri tüketir ve yüklere göre ek altın alırsın; asist bu etkiyi tetiklemez.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R görüş verir",
+    "aciklama": "R'nin baltaları ilerlerken görüş sağlar ve mini haritada takımına görünür.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E kalkanı",
+    "aciklama": "E ile Tristana'nın atılımı gibi giriş yeteneklerini havada kesebilirsin; rakibin yeteneğini kullanacağı anı kolla.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Brand",
+     "plan": "Alan hasarı ve dürtmesi baltaları yakalarken seni cezalandırır; yakalama yerlerini güvenli tut."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Rüzgar Duvarı baltalarını ve R'yi engeller; duvar bekleme süresindeyken savaş."
+    },
+    {
+     "sampiyon": "Karthus",
+     "plan": "Uzaktan alan hasarı yakalama yerlerini tehlikeli kılar."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Zeri",
+     "plan": "Erken oyunda zayıftır; agresif oynayıp yüklerini paraya çevir."
+    },
+    {
+     "sampiyon": "Kai'Sa",
+     "plan": "Erken saldırganlığına dayanamaz; koridorda sürekli baskı kur."
+    },
+    {
+     "sampiyon": "Kalista",
+     "plan": "Erken takaslarda üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hattın arkasında kal ve en yakın hedefe saldır; baltaları güvenli yerlere düşür.",
+   "Tehlikeli yakalamaları bırak; savaşta hayatta kalmak öncelikli.",
+   "E ile dalıcıları ve kanallı yetenekleri durdur.",
+   "R'yi birden fazla rakibe isabet ettirmeye çalış ve geri çağırarak ikinci kez vur."
+  ],
+  "makro": [
+   "Koridoru erken kazan ve kule plakalarını al.",
+   "İlk kuleyi aldıktan sonra orta koridora dön.",
+   "Öndeysen yükleri paraya çevirerek eşya avantajını büyüt; geride isen güvenli oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Balta yakalama",
+    "hedef": "Antrenman Modu'nda kuklaya saldırırken baltaları hareket yönüyle kontrol ederek yakala."
+   },
+   {
+    "adim": "2. İki balta",
+    "hedef": "İki baltayı aynı anda döndürüp yakalamayı alıştır."
+   },
+   {
+    "adim": "3. W sıfırlama",
+    "hedef": "Baltayı yakalamadan hemen önce W kullanmayı alıştır."
+   },
+   {
+    "adim": "4. R geri çağırma",
+    "hedef": "R'yi havada yeniden basıp geri dönüşte isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta tehlikeli yakalamaları bırakmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Tehlikeli bir baltayı yakalamaya çalışıp ölmek.",
+   "Baltaları rakip menziline düşürmek.",
+   "Çok yükle gereksiz yere ölüp yarısını kaybetmek.",
+   "E'yi rastgele harcayıp dalışa karşı savunmasız kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Draven",
+    "url": "https://wiki.leagueoflegends.com/en-us/Draven"
+   },
+   {
+    "ad": "Challenger: How to play Draven like a Pro (Tacter, jackspektra)",
+    "url": "https://tacter.com/lol/guides/how-to-play-draven-like-a-pro-season-14-guide-6a1cb088"
+   },
+   {
+    "ad": "In-depth Draven guide by bossamgoji (Inven Global)",
+    "url": "https://www.invenglobal.com/articles/1385/in-depth-draven-guide-by-bossamgoji"
+   },
+   {
+    "ad": "Draven: The Executioner's Guide (Juked)",
+    "url": "https://juked.gg/league-of-legends/game-guide/draven-in-league-of-legends"
+   },
+   {
+    "ad": "Mobalytics: Draven Bot rehberi",
+    "url": "https://mobalytics.gg/lol/champions/draven/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
