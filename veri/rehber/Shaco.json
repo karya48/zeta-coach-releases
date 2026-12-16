@@ -68,5 +68,261 @@
   "Seviye 2-3: erken gank ve kamp çalma.",
   "Seviye 6: R ile aldatma.",
   "Erken oyun baskısı en güçlü dönemidir."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Shaco, görünmezlik, tuzaklar ve klonuyla rakiplerini aldatan bir ormancı suikastçıdır; AD (suikastçı) ya da AP (kutu tuzağı ağırlıklı) oynanabilir. Pasifi Sırttan Bıçak: arkadan vurduğun temel saldırılar ve E ek hasar verir. Q (Aldatma) seni kısa mesafe ışınlar ve kısa süre görünmez yapar; görünmezken yaptığın ilk saldırı güçlenir. W (Kutudaki Palyaço) bir kutu kurar; kutu bir süre sonra görünmez olur ve yaklaşan rakipleri korkutup onlara saldırır. E (İkiz Bıçak Zehri) pasif olarak saldırılarına yavaşlatıcı zehir ekler, aktif olarak hançer fırlatır; canı düşük hedeflere daha çok hasar verir. R (Halüsinasyon) kısa süre görünmez olup senin bir klonunu yaratır; klonu yönetebilirsin, klon bir süre sonra ya da öldüğünde patlar ve küçük kutular bırakır.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce kutularla orman temizliğini ve Q ile arkaya geçip güçlendirilmiş saldırıyla vurmayı öğren. Sonra kutuları dar geçitlere ve nesnelerin etrafına yerleştirmeyi çalış.",
+   "tavan": "Usta bir Shaco R ile klonu farklı yönlere gönderip rakibi şaşırtır, klonun bağını koparıp onu yanına ışınlayarak kimin gerçek olduğunu gizler, Q ile beceri mermilerinden kaçar, nesne savaşlarından önce kutu tuzakları kurar ve kule dalışlarında klonu önce gönderip kuleyi ona çektirir.",
+   "guclu": [
+    "Erken baskı ve sürpriz baskınlar",
+    "Kutularla güçlü alan kontrolü",
+    "Klonla aldatma ve kaçış",
+    "Hem AD hem AP oynanabilir"
+   ],
+   "zayif": [
+    "Öğrenmesi zor",
+    "İstila edilirse orman rotası bozulur",
+    "Erken avantaj gerektirir (AD)",
+    "Kontrol gözü ve Kehanet Merceği'ne karşı zayıflar"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Kutularla hızlı temizlik ve erken baskınlar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile aldatma ve dalış."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yalnız hedefleri avla, yan koridor baskısı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Toplu takımlara karşı zorlanır; AP kutularla alan kontrolü sağlar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "İlk kutunu buff kampına 0:50 civarında koy, iki kutu daha ekleyerek kolay temizlik yap.",
+     "İstila edilirsen rota bozulur; dikkatli ol."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q ile arkaya geç, güçlendirilmiş saldırı, kutu, saldırılar ve E ile bitir.",
+     "Q ile beceri mermilerinden kaç."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile klonu kullan, Q ile gir.",
+     "Kule dalışlarında klonu önce gönder."
+    ]
+   }
+  ],
+  "dalga": [
+   "Nesnelerden önce etrafına kutular kur.",
+   "Dar geçitlere ve orman girişlerine kutular koy.",
+   "Kontrol gözü ve Kehanet Merceği ile görüşü yönet.",
+   "Yan koridor baskısı ve gizli nesne alımları yap."
+  ],
+  "takas": [
+   {
+    "ad": "Arkadan vurma",
+    "aciklama": "Q ile hedefin arkasına geçip vur; pasif ek hasar verir."
+   },
+   {
+    "ad": "Kutu yerleşimi",
+    "aciklama": "Kutuları dar geçitlere ve kaçış yollarına koy."
+   },
+   {
+    "ad": "Klon",
+    "aciklama": "Klon hasarı üzerine çekebilir; takım savaşlarında rakip yeteneklerini emmesi için kullan."
+   },
+   {
+    "ad": "E bitirici",
+    "aciklama": "E canı düşük hedeflere daha çok hasar verir; bitirmek için sakla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Baskın",
+    "tuslar": [
+     "Q",
+     "AA",
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ile hedefin arkasına geç, güçlendirilmiş saldırı, R, saldırılar ve E ile bitir.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Kutu baskını",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ile gir, kutuyu hedefin yanına koy, güçlendirilmiş saldırı, saldırılar ve E.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Klon aldatması",
+    "tuslar": [
+     "R",
+     "R2",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R ve klonu uzağa gönder, Q ile hedefe gir, kutuyu koy, görünmezken klonun bağını kopararak onu yanına ışınla ve görünmezlik bitmeden saldır.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Patlama zamanlaması",
+    "tuslar": [
+     "R",
+     "R2",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Klonu gönder, süresi bitmek üzereyken Q ile hedefe gir, klonu tam patlamadan önce yanına ışınla ve saldırı, kutu, E ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Klonla kaçış",
+    "aciklama": "Kaçarken klonu ters yöne gönder; rakip yanlış kişiyi kovalar.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Kule dalışı",
+    "aciklama": "Dalışlarda klonu önce sokarak kulenin ilk vuruşlarını ona aldır.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Q ve kaçış",
+    "aciklama": "R'yi kullandıktan sonra kaçmak gerekirse Q ile kaç ve klonu ters yöne gönder.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Erken buff çalma",
+    "aciklama": "Shaco oyunun başında rakibin kırmızı buff'ını çalabilir; rakip olarak buna dikkat et.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "İstilacı ormancılar",
+     "plan": "İstila edilirsen rotan bozulur; kutularla kamp girişlerini koru."
+    },
+    {
+     "sampiyon": "Görüş kontrollü takımlar",
+     "plan": "Kutularını Kehanet Merceği ile temizlerler; sürprizini korumak için rotanı değiştir."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yavaş temizleyen ormancılar",
+     "plan": "Erken baskınlarla öne geç."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Klonu rakip yeteneklerini emmesi için kullan.",
+   "Yalnız kalan taşıyıcılara Q ile arkadan gir.",
+   "Kutularla taşıyıcılarını koru (özellikle AP).",
+   "Kaçarken klonla aldat."
+  ],
+  "makro": [
+   "Nesneler öncesi kutu tuzakları kur.",
+   "Yan koridorlarda yalnız hedefleri yakala.",
+   "Erken avantajı kartopuna çevir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kutu temizliği",
+    "hedef": "Antrenman Modu'nda kutularla kamp temizliğini alıştır."
+   },
+   {
+    "adim": "2. Q arka",
+    "hedef": "Q ile hedefin arkasına geçip vurmayı alıştır."
+   },
+   {
+    "adim": "3. Klon kontrolü",
+    "hedef": "R2 ile klonu yönetmeyi alıştır."
+   },
+   {
+    "adim": "4. Bağ koparma",
+    "hedef": "Klonun bağını koparıp yanına ışınlamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta kutu yerleşimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu girişte harcayıp kaçışsız kalmak.",
+   "Kutuları anlamsız yerlere kurmak.",
+   "Klonu kullanmadan R'yi harcamak.",
+   "Erken istilalara karşı hazırlıksız olmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: The Shaco Bible",
+    "url": "https://www.mobafire.com/league-of-legends/build/s11-19-the-shaco-bible-latest-and-only-build-you-need-584471"
+   },
+   {
+    "ad": "Strafe: Shaco Guide",
+    "url": "https://www.strafe.com/news/read/outsmarting-the-enemy-league-of-legends-shaco-guide/"
+   },
+   {
+    "ad": "MOBAfire: Shaco the Trickster",
+    "url": "https://www.mobafire.com/league-of-legends/build/shaco-the-trickster-643657"
+   },
+   {
+    "ad": "Mobalytics: Shaco kombolar",
+    "url": "https://mobalytics.gg/lol/champions/shaco/combos"
+   },
+   {
+    "ad": "Engadget: The Summoner's Guidebook",
+    "url": "https://www.engadget.com/2012/03/29/the-summoners-guidebook-i-hate-jack-in-the-boxes/"
+   },
+   {
+    "ad": "MOBAfire: Shaco the Demonic Clown",
+    "url": "https://www.mobafire.com/league-of-legends/build/shaco-the-demonic-clown-425112"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
