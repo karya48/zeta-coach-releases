@@ -68,5 +68,269 @@
   "Seviye 6: R ile infaz.",
   "Biriken yüklerle orta oyun patlaması.",
   "Geç oyun: tek kombo ile öldürme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Veigar, sınırsız yetenek gücü biriktiren bir büyücüdür; orta koridorda, bazen alt koridor ve destekte oynanır. Pasifi Olağanüstü Kötülük Gücü: rakip şampiyonlara yeteneklerinle isabet ettirdikçe ve Q ile birim öldürdükçe kalıcı yetenek gücü yükü kazanırsın; şampiyon öldürmeleri ve asistler çok daha fazla yük verir. Q (Kötücül Vuruş) çizgide ilk iki rakibe hasar verir; birim öldürürse yük kazandırır. W (Karanlık Madde) bir noktaya kısa gecikmeden sonra düşen bir karanlık madde çağırır ve büyük alan hasarı verir; yükler W'nin bekleme süresini kısaltır. E (Olay Ufku) kısa bir gecikmeden sonra bir kafes oluşturur; kafesin kenarlarına dokunan rakipler sersemler. R (İlkel Patlama) hedef şampiyona büyük hasar verir; hedefin eksik canı arttıkça hasar artar.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce Q ile minyonları son vuruşla alarak yük biriktirmeyi, sonra E > W > Q kombosunu öğren. R'yi düşük canlı hedeflere bitirici olarak sakla.",
+   "tavan": "Usta bir Veigar kafesin kenarını rakibin hemen arkasına koyarak kaçış yönünü keser, kafesi kendi etrafına atıp dalışçıları kenarda sersemletir, Q - Sıçra ile menzil uzatır, Sıçra - E - W - Q - R ile tam saldırı yapar ve rakibin R ya da atılım noktasına kafes kenarı koyarak onları yakalar.",
+   "guclu": [
+    "Sınırsız ölçeklenme",
+    "E ile alan kontrolü ve çoklu sersemletme",
+    "R ile bitirme",
+    "Tanklara karşı bile geç oyun gücü"
+   ],
+   "zayif": [
+    "Erken oyunda zayıf ve mana bağımlı",
+    "Hareketliliği yok",
+    "Üç yeteneği beceri atışı",
+    "Zed gibi atılımlı suikastçılara karşı zorlanır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Q ile yük biriktir ve güvenli oyna."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile bitirme tehdidi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yük ve eşyalarla ani hasar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Sınırsız yetenek gücü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile minyonları son vuruşla alarak yük biriktir.",
+     "W'yi kafes olmadan erken kullanma; tutturması zordur."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E > W > Q ile tam saldırı.",
+     "Baskınlara karşı E'yi sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E > W > Q > R ile öldür.",
+     "Q - Sıçra ile menzil uzat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile minyon keserek yük biriktir.",
+   "Dalgayı temizle ve harita baskısı kur.",
+   "Dar alanlarda ve nesnelerde savaş.",
+   "Geç oyuna doğru ölçeklen."
+  ],
+  "takas": [
+   {
+    "ad": "Kafes kenarı",
+    "aciklama": "Sersemletme kafesin kenarına dokunanlara uygulanır; kenarı rakibin hemen arkasına koy."
+   },
+   {
+    "ad": "Kendi çevrene kafes",
+    "aciklama": "Dalışçılara karşı kafesi kendi etrafına at ve kenara yakın dur."
+   },
+   {
+    "ad": "R bitirici",
+    "aciklama": "R eksik cana göre güçlenir; savaşın sonunda düşük canlı hedefe kullan."
+   },
+   {
+    "ad": "Yük önceliği",
+    "aciklama": "Q ile son vuruş yaparak yükü sürekli biriktir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Klasik",
+    "tuslar": [
+     "E",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Kafes, W ve Q.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Tam",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Kafes, W, Q ve gerekirse R.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "İmleci hedefe getir, Q bas ve hemen Sıçra ile menzili uzat.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "F",
+     "E",
+     "W",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Sıçra ve hemen kafes, W, Q ve R.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q'dan hemen sonra Sıçra kullanarak Q'nun çıkış noktasını değiştirirsin.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kafes gecikmesi",
+    "aciklama": "Kafes yarım saniyelik bir gecikmeden sonra aktifleşir; bu sürede rakipler içinden geçebilir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R portalına kafes",
+    "aciklama": "Rakibin R ya da atılım noktasına kafes kenarı koyarak onu yakala.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Zed",
+    "aciklama": "Zed'e karşı W-E-Q kombosundan kaç ya da R'si sırasında sersemlet.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Akali",
+    "aciklama": "Akali yaklaşınca ya da görünmez olunca kafesi kendi etrafına at ve kenara yakın dur.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Zed",
+     "plan": "İyi bir Zed'e karşı çok zor; kafesi R'sine sakla."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Sıçra'yı R'si ve E'si için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Annie",
+     "plan": "Uzaktan dürt ve kafesle yakala."
+    },
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Sınırsız yükle erit."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kafesle birden fazla rakibi sersemlet.",
+   "W ile alan hasarı ver.",
+   "R ile düşük canlı hedefi bitir.",
+   "Arkada kal."
+  ],
+  "makro": [
+   "Yük biriktirmeyi ihmal etme.",
+   "Dar alanlarda ve nesnelerde savaş.",
+   "Geç oyuna doğru ölçeklen."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q son vuruş",
+    "hedef": "Antrenman Modu'nda Q ile minyon keserek yük biriktirmeyi alıştır."
+   },
+   {
+    "adim": "2. Kafes",
+    "hedef": "Kafes kenarını rakibin arkasına koymayı alıştır."
+   },
+   {
+    "adim": "3. E > W > Q",
+    "hedef": "Klasik komboyu alıştır."
+   },
+   {
+    "adim": "4. Q - Sıçra",
+    "hedef": "Q - Sıçra'yı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta yük biriktirmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda W'yi kafes olmadan harcamak.",
+   "Kafesi tam rakibin üzerine atmak.",
+   "R'yi dolu canlı hedefe kullanmak.",
+   "Q ile minyon kesmeyi ihmal etmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: The Veigar Guide (Tüm eşleşmeler)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-13-the-veigar-guide-all-matchups-ncluded-only-guide-you-will-ever-need-648469"
+   },
+   {
+    "ad": "MOBAfire: Ultimate Veigar Support",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-veigar-support-s10-577107"
+   },
+   {
+    "ad": "MOBAfire: The Essential Veigar Guide",
+    "url": "https://Mobafire.Com/league-of-legends/build/the-essential-veigar-guide-629678"
+   },
+   {
+    "ad": "MetaBot: Veigar Guide",
+    "url": "https://metabot.gg/en/league/champion/Veigar/guide"
+   },
+   {
+    "ad": "MOBAfire: Dia Free Elo Veigar Mid Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-16-dia-free-elo-veigar-mid-guide-updated-548933"
+   },
+   {
+    "ad": "MOBAfire: Veigar One Shot Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/veigar-one-shot-guide-8-15-534845"
+   },
+   {
+    "ad": "MOBAfire: Veigar Carry Alone",
+    "url": "https://www.mobafire.com/league-of-legends/build/veigar-carry-alone-558822"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

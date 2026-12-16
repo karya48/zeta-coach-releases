@@ -68,5 +68,265 @@
   "Seviye 6: R ile uzaktan gerçek hasar.",
   "İlk büyü gücü eşyası sonrası dürtme.",
   "Takım savaşında uzun menzilli patlama."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Vel'Koz, uzun menzilli beceri atışlarıyla dürten ve gerçek hasar veren bir büyücüdür; orta koridorda ve destekte oynanır. Pasifi Organik Ayrıştırma: yeteneklerin rakiplere yük koyar; üç yükte hedef patlar ve gerçek hasar alır. Q (Plazma Bölünmesi) düz bir ışın atar; azami menzilde ya da bir rakibe çarptığında (ya da tekrar basarsan) dik açıyla iki parçaya ayrılır. İsabet eden rakipler hasar alır ve yavaşlar; Q ile birim öldürürsen mana yenilersin. W (Boşluk Yarığı) bir çizgide yarık açar; önce, sonra kısa gecikmeyle ikinci kez hasar verir ve iki yük uygulayabilir. E (Tektonik Bozulma) kısa gecikmeden sonra bir alanı patlatır; rakipleri havaya kaldırır, sana yakınsa onları geri iter. R (Yaşam Formu Parçalama Işını) yönlendirebildiğin uzun bir ışın kanalize eder; sürekli hasar verir ve yük uygular. Pasifle 'Araştırılmış' rakipler R'den gerçek hasar alır.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce Q'yu düz değil açılı atarak bölünen parçalarla vurmayı, sonra E > W > Q ile pasifi tetiklemeyi öğren. R'yi kullanırken hareketsiz kaldığını unutma.",
+   "tavan": "Usta bir Vel'Koz Q'yu açılı atarak azami menzilin ötesine ulaşır, Q'yu rakip menzil dışına çıktığını düşündüğü anda bölerek vurur, E > W > Q > R ile tam saldırıda pasifi birkaç kez tetikler, R'yi bitirici ve tank eritici olarak kullanır ve E'yi kendi yakınına atarak dalışçıları uzaklaştırır.",
+   "guclu": [
+    "Çok uzun menzilli dürtme",
+    "Pasifle gerçek hasar (tanklara karşı iyi)",
+    "R ile yüksek alan hasarı",
+    "E ile havaya kaldırma"
+   ],
+   "zayif": [
+    "Hareketsiz",
+    "Tüm yetenekleri beceri atışı",
+    "R sırasında savunmasız",
+    "Dalışa karşı kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ve W ile dürtme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridor öldürmeleri."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Gezinti ve dürtme."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Gerçek hasarla tankları eritir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu açılı atarak dürt.",
+     "Rakip son vuruşa giderken E + W ile takas."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q yavaşlatmasıyla E'yi isabet ettir, sonra W.",
+     "E'yi dalışçılara karşı saklamayı düşün."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E > W > Q > R ile tam saldırı.",
+     "Alt koridora gezinti."
+    ]
+   }
+  ],
+  "dalga": [
+   "W ile dalgayı temizle; iki yük uygular.",
+   "Q ile minyon öldürerek mana yenile.",
+   "Arkada kal ve uzun menzilden dürt.",
+   "R'yi güvenli bir konumdan kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Açılı Q",
+    "aciklama": "Q'yu düz atma; bölünen parçalar azami menzilin ötesine ulaşır ve kaçmak zorlaşır."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Üç yükte gerçek hasar; W iki yük uygulayabilir."
+   },
+   {
+    "ad": "E yakında",
+    "aciklama": "Kendine yakın atılan E rakipleri geri iter."
+   },
+   {
+    "ad": "R sırasında",
+    "aciklama": "R sırasında hareketsizsin; konumunu iyi seç."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E ve hemen W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Çift pasif",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "W"
+    ],
+    "aciklama": "Q ve W'yi hızla kullan, sonra E ve tekrar W ile pasifi iki kez tetikle.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "R",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile havaya kaldır, hemen W, Q ve R; R bitince W ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Bitirme",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "Düşük canlı hedefi Q ve R ile bitir.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q erken bölme",
+    "tuslar": [
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Q'yu tekrar basarak rakibin menzil dışında olduğunu sandığı anda böl.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q menzil ötesi",
+    "aciklama": "Açılı atılan Q'nun parçaları azami menzilin ötesine ulaşabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ve pasif",
+    "aciklama": "R tek başına pasifin üç yükünü uygulayabilir; R sonunda gerçek hasar patlar.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Saldırılar yük yeniler",
+    "aciklama": "Temel saldırıların hedefteki pasif yüklerin süresini yeniler.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Tank gezintisi",
+    "aciklama": "Gerçek hasarın nedeniyle üst koridora gezinti yaparak tankları ve dövüşçüleri kolayca öldürebilirsin.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "E'yi kendi yakınına atarak uzaklaştır."
+    },
+    {
+     "sampiyon": "Ağır girişli takımlar",
+     "plan": "Arkada kal ve R'yi güvenli kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tanklar",
+     "plan": "Pasif gerçek hasarıyla erit."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Uzaktan Q ve W ile dürt.",
+   "E ile birden fazla rakibi havaya kaldır.",
+   "R'yi toplu rakiplere güvenli konumdan kullan.",
+   "Dalışçılara karşı E'yi sakla."
+  ],
+  "makro": [
+   "Gezintilerle diğer koridorlara baskı kur.",
+   "Nesnelerde dürterek savaşı kolaylaştır.",
+   "Arkada kal."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Açılı Q",
+    "hedef": "Antrenman Modu'nda Q'yu açılı atmayı alıştır."
+   },
+   {
+    "adim": "2. E > W",
+    "hedef": "Kısa takası alıştır."
+   },
+   {
+    "adim": "3. Tam saldırı",
+    "hedef": "E > W > Q > R dizisini alıştır."
+   },
+   {
+    "adim": "4. R yönlendirme",
+    "hedef": "R'yi hareketli hedeflere yönlendirmeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta konuma odaklan."
+   }
+  ],
+  "hatalar": [
+   "Q'yu düz atmak.",
+   "R'yi tehlikeli konumdan kullanmak.",
+   "E'yi dürtme için harcayıp dalışa karşı savunmasız kalmak.",
+   "Manayı boşa harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Blitz.gg: Vel'Koz",
+    "url": "https://blitz.gg/lol/champions/Velkoz/abilities/Milio"
+   },
+   {
+    "ad": "Mobalytics: Vel'Koz kombolar",
+    "url": "https://app.mobalytics.gg/lol/champions/velkoz/combos"
+   },
+   {
+    "ad": "Mobalytics: Vel'Koz kombolar (öne çıkan)",
+    "url": "https://mobalytics.gg/lol/champions/VelKoz/combos"
+   },
+   {
+    "ad": "Millenium: Vel'Koz Mid Guide",
+    "url": "https://www.millenium.gg/guide/12348.html"
+   },
+   {
+    "ad": "MOBAfire: Sauron's Eye Vel'Koz Support Guide",
+    "url": "https://Mobafire.Com/league-of-legends/build/saurons-eye-of-disintegration-velkoz-support-guide-543722"
+   },
+   {
+    "ad": "MOBAfire: Vel'Koz rehberi (426704)",
+    "url": "https://www.mobafire.com/league-of-legends/build/426704"
+   },
+   {
+    "ad": "MOBAfire: Some Problems Need Geometrical Solutions",
+    "url": "https://www.mobafire.com/league-of-legends/build/some-problems-need-geometrical-solutions-557389"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
