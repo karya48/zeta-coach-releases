@@ -1,6 +1,6 @@
 {
-  "version": "2.0.22",
+  "version": "2.0.23",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "58c90f5c1ad718f5d1b8855a252382c1d6c8fd17bee9a445e41caaf5fd82bd8e",
-  "notes": "Dokuzuncu denetim: bir arkadaşını izlerken yükleme ekranında önceki maçının şampiyon seçimine göre yanlış brifing çıkmıyor; izlediğin ya da tekrarını açtığın maç bitince maç sonu raporu boşuna tetiklenmiyor ve eski maçın klip kuyruğuna girmiyor; Arena'da Sihirdar Vadisi takım brifingi gösterilmiyor; arayüzde beklenmedik bir hata olursa ekran sessizce takılmak yerine kısa bir uyarı gösteriyor."
+  "sha256": "6ef9c2b86ccda2fa4e0fb25cb9fa8981e5c0d6714b12016d437820181930bef1",
+  "notes": "Onuncu denetim: şampiyon adlarından ve sayılardan sonra gelen Türkçe ekler artık ünlü uyumuna göre doğru (ör. 'Garen'nin' yerine 'Garen'in', 'Darius'nin' yerine 'Darius'un', 'Ahri'a' yerine 'Ahri'ye', '%42'ı' yerine '%42'si', '6.5'den' yerine '6.5'ten'); counter açıklamaları, hedefler, maç analizi, takım planı, şampiyon havuzu ve bilgi testi metinleri düzeltildi."
 }
