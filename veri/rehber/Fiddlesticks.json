@@ -68,5 +68,248 @@
   "Seviye 3: korkulu gank'ler.",
   "Seviye 6: R ile takım savaşı inişleri.",
   "Büyü gücü eşyalarıyla alan hasarı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Fiddlesticks, görünmeden yaklaşıp R (Karga Fırtınası) ile takım savaşlarını tek başına çeviren bir büyücü ormancıdır. Pasifi tılsım yuvasını Korkuluk Kuklalarıyla değiştirir; kuklalar göz işlevi görür ve sen hareketsiz durunca rakipler seni kukla sanabilir. Görünmezken ya da kukla taklidi yaparken kullandığın yetenekler rakipleri korkutur. Q korkutur, W çevredeki rakiplerden can emer ve sonunda infaz hasarı verir, E yavaşlatır ve ortasındakini susturur, R ise kısa bir hazırlıktan sonra uzak bir noktaya ışınlanıp çevreye sürekli hasar veren bir karga fırtınası başlatır.",
+   "zorluk": "Zor",
+   "ogrenme": "W'yi kamp temizliği için kullanmak, R'yi görüşsüz bir yerden başlatmak ve R sonrası Sıçra - W ile çok kişiye ulaşmak ilk adımlardır.",
+   "tavan": "Usta bir Fiddlesticks görüşü olmayan çalılık ve duvar arkalarından R başlatır, R'nin inişinde Sıçra ile alanı genişletir, kuklaları kendi taklidini yapacak yerlere koyarak rakibi yanıltır, diğer yetenekleri W'den önce kullanır (W'yi kesmemek için) ve rakip takımın görüş alanını takip ederek sürpriz girişler yapar.",
+   "guclu": [
+    "R ile oyunun en güçlü takım savaşı başlatmalarından biri",
+    "Görünmezken yeteneklerle korkutma",
+    "W ile güçlü can emme ve kamp temizliği",
+    "Kuklalarla ücretsiz görüş ve yanıltma"
+   ],
+   "zayif": [
+    "Erken orman düellolarında çok zayıf",
+    "İyi göz koyan takımlara karşı etkisi düşer",
+    "İyileşme azaltma W'yi zayıflatır",
+    "Kırılgan; kontrol altında kalırsa hemen ölür"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Erken düellolardan kaçın; rakip ormancıdan uzak dur ve esnek baskın yolları kullan."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile görüşsüz yerden baskın ve takım savaşı."
+   },
+   {
+    "evre": "İlk eşyalar",
+    "durum": "çok güçlü",
+    "not": "R ve W ile birden fazla rakibi tek girişte eritebilirsin."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Takım savaşında doğru bir R oyunu kazandırır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-5",
+    "yap": [
+     "W ile kampları temizle; W kamplara karşı güçlüdür.",
+     "Rakip ormancıdan uzak dur ve görünmez yollardan baskın kur."
+    ]
+   },
+   {
+    "evre": "Baskın",
+    "yap": [
+     "Çalılık ya da duvar arkasından, görüşün olmadığı bir yerden yaklaş; görünmezken kullandığın ilk yetenek korkutur.",
+     "Q ile korkut, E ile yavaşlat ve sustur, son olarak W ile emerek bitir."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi ormanın içinden başlat ve rakiplerin üzerine in.",
+     "R sonrası Sıçra ve W ile korkutmanın ve emmenin menzilini genişlet."
+    ]
+   }
+  ],
+  "dalga": [
+   "Ormanda W ile kampları temizle; W'yi diğer yeteneklerden sonra kullan.",
+   "Kuklaları göz olarak kullan; rakip ormanını ve hedefleri gözetle.",
+   "Rakip takımın göz yerlerini takip edip görüşsüz yollardan dolaş.",
+   "İlk seçim olarak Fiddlesticks seçme; rakip kompozisyonunu bildikten sonra seç."
+  ],
+  "takas": [
+   {
+    "ad": "W'yi son kullan",
+    "aciklama": "Diğer yeteneklerini W'den önce kullan; W sırasında yetenek kullanırsan W'nin kanallaması kesilir."
+   },
+   {
+    "ad": "Görünmezlik ile korkutma",
+    "aciklama": "Savaş dışında ve görünmezken ya da kukla taklidi yaparken kullandığın yetenekler korkutur. Rakip seni görüyorsa R korkutmaz, kukla taklidi yapsan bile."
+   },
+   {
+    "ad": "Kukla taklidi",
+    "aciklama": "Hareketsiz durduğunda rakipler seni kukla sanabilir; bu sırada kullandığın ilk yetenek korkutur."
+   },
+   {
+    "ad": "Kamplarda korkutma",
+    "aciklama": "W, kukla taklidi yapmıyorsan ya da canavarlar seni görüyorsa onları korkutmaz."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel baskın",
+    "tuslar": [
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "Görünmezken Q ile korkut, E ile yavaşlat ve sustur, W ile emerek bitir.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R giriş",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Görüşsüz yerden R'yi başlat, inişte Sıçra ile alanın merkezine gir, W ile em, Q ve E ile kilitle.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Zhonya ile R",
+    "tuslar": [
+     "R",
+     "W",
+     "Zhonya"
+    ],
+    "aciklama": "R ile gir, W ile em ve rakipler sana odaklandığında Zhonya kullan; R sürerken hasar vermeye devam eder.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W kanalı",
+    "tuslar": [
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "W'yi diğer yeteneklerden sonra kullan; W sırasında başka yetenek kullanmak W'yi keser.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R görüşsüz başlat",
+    "aciklama": "R'yi rakiplerin seni göremediği yerden başlat: rakip seni görürken R'yi başlatırsan korkutma etkisi olmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kukla ve Süpürücü",
+    "aciklama": "Seviye 6'dan sonra kukla koymak, o noktada 6 saniyelik bir Süpürücü Drone da çağırır; rakip gözlerini kukla ile temizle.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yarı görüş",
+    "aciklama": "Yakın görüş (nearsight) etkileri rakibin görüş alanını daraltır ve korkutmayı kullanmana yardım eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "İyileşme azaltma",
+    "aciklama": "Rakip erken iyileşme azaltma alırsa W'nin etkisi düşer; savaşlarda dikkatli ol.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Esnek baskın yolları",
+    "aciklama": "Erken düellolarda zayıf olduğun için rakip ormancıdan kaçınarak beklenmedik baskın yolları seç.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Erken güçlü ormancılar",
+     "plan": "Lee Sin ve Xin Zhao gibi rakiplerin istilasına karşı takım desteği al; düelloya girme."
+    },
+    {
+     "sampiyon": "İyi göz koyan takımlar",
+     "plan": "Görüşsüz alanlar bulmak zorlaşır; kuklalarla gözleri temizle."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Toplu savaşan takımlar",
+     "plan": "R ile toplu rakiplere girip savaşı kazandır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşında görüşsüz bir açıdan R ile gir.",
+   "R'nin inişinde Sıçra ile çok kişiye ulaş ve W ile em.",
+   "Kontrol yetenekleri harcanmadan girme; seni durdurmaya çalışırlar.",
+   "Zhonya ile R süresince hayatta kal."
+  ],
+  "makro": [
+   "Seviye 6'dan önce çiftçiliğe ve güvenli baskınlara odaklan.",
+   "Hedeflerden önce görüşü temizle ve R için uygun konum hazırla.",
+   "Takımın savaşı başlatmadan önce R ile girmeye hazırlan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W temizlik",
+    "hedef": "Antrenman Modu'nda kampları önce Q - E, sonra W ile temizle."
+   },
+   {
+    "adim": "2. R menzili",
+    "hedef": "R'nin ışınlanma menzilini ve hazırlık süresini öğren."
+   },
+   {
+    "adim": "3. R - Sıçra",
+    "hedef": "R inişinde Sıçra ile alanı kaydır."
+   },
+   {
+    "adim": "4. Kukla yerleşimi",
+    "hedef": "Kuklaları göz ve yanıltma için koymayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R'yi görüşsüz yerden başlatmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi rakip seni görürken başlatmak.",
+   "W sırasında başka yetenek kullanıp W'yi kesmek.",
+   "Erken oyunda rakip ormancıyla düelloya girmek.",
+   "Görüş alanını takip etmeden dolaşıp yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Fiddlesticks",
+    "url": "https://wiki.leagueoflegends.com/Fiddlesticks"
+   },
+   {
+    "ad": "Mobalytics: Fiddlesticks Jungle build ve ipuçları",
+    "url": "https://mobalytics.gg/lol/champions/fiddlesticks/build"
+   },
+   {
+    "ad": "OP.GG: Fiddlesticks Jungle",
+    "url": "https://www.op.gg/lol/champions/fiddlesticks/build/jungle"
+   },
+   {
+    "ad": "Mobalytics: Fiddlesticks rehberi",
+    "url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
