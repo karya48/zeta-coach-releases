@@ -83,5 +83,304 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Empower"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jax, geç oyunda bire bir ve kenar koridorda neredeyse yenilmez hale gelen, saldırı hızına dayalı bir dövüşçüdür. Pasifi her saldırıda saldırı hızı yükü verir. Q bir birime (müttefik, rakip, minyon ya da göz) atlar ve rakipse vurur. W bir sonraki saldırıyı ya da Q'yu ek büyü hasarıyla güçlendirir, saldırıyı sıfırlar ve saldırıya 50 ek menzil verir. E kısa süre tüm temel saldırıları savuşturur ve alan hasarını azaltır; yeniden basınca ya da süre bitince çevresindekileri sersemletir, savuşturduğu saldırı sayısıyla hasarı artar. R pasif olarak her üçüncü saldırıya ek hasar verir; aktif olarak çevreye hasar verip ek direnç kazandırır.",
+   "zorluk": "Orta",
+   "ogrenme": "E'yi rakibin saldırı ağırlıklı takasına karşı kullanmak, Q'yu E aktifken kullanıp inişte sersemletmek ve W ile saldırıyı sıfırlamak ilk adımlardır.",
+   "tavan": "Usta bir Jax E'yi saldırgan ve tepkisel kullanmayı dengeler, göze Q atlayarak kaçar ya da girer, Q havadayken E'yi yeniden basıp inişte sersemletir, savaşa girmeden önce pasif yüklerini toplar, W'yi Q sırasında kullanarak atlayışın hasarını artırır ve geç oyunda kenar koridorda tek başına rakip takımı oyalar.",
+   "guclu": [
+    "Geç oyunda en güçlü bire bir dövüşçülerden biri",
+    "E ile temel saldırıları savuşturma ve sersemletme",
+    "Q ile her birime (göz dahil) atlama",
+    "Kenar koridor baskısı ve kule yıkma"
+   ],
+   "zayif": [
+    "Erken oyunda zayıf; uzaktan dürten rakiplere karşı zorlanır",
+    "E büyü ve yetenek hasarını savuşturmaz (yalnızca azaltır)",
+    "Geride kalırsa etkisi düşer",
+    "Pahalı eşyalara bağımlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf-orta",
+    "not": "Güvenli çiftçilik yap; kısa takaslar seviye 3'ten sonra."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile düello gücü artar."
+   },
+   {
+    "evre": "İlk eşyalar",
+    "durum": "güçlü",
+    "not": "Saldırı hızı ve hasarla düelloları kazanırsın."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Birden fazla eşya ile bire beşte bile savaşabilirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Güvenli çiftçilik yap; erken oyunda zayıfsın.",
+     "Savaşa girmeden önce minyonlara saldırarak pasif yüklerini topla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Kısa takas: Q, E, saldırı, W, saldırı ve geri çekil.",
+     "Rakip E'n bitince seni takip ederse tam saldırıya geç."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Uzun takaslarda saldırı - W - saldırı ve her üçüncü saldırıda R pasifiyle büyük hasar ver.",
+     "Kenar koridorda baskı kur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken oyunda güvenli çiftçilik yap ve ölçeklen.",
+   "Kenar koridorda baskı kur; geç oyunda rakibi seni durdurmak için birden fazla kişi göndermeye zorla.",
+   "Q ile göze atlayarak kaçış yolu oluştur.",
+   "Geride kalırsan dikkatli ol; Jax geride kalınca etkisi düşer."
+  ],
+  "takas": [
+   {
+    "ad": "E kullanımı",
+    "aciklama": "E tüm temel saldırıları ve saldırı etkili bazı yetenekleri (Gangplank Q, Ezreal Q, Renekton W, Twisted Fate W) savuşturur, alan hasarını azaltır. Savuşturduğun her saldırı sersemletmenin hasarını artırır."
+   },
+   {
+    "ad": "E - Q",
+    "aciklama": "E'yi aç, Q ile hedefe atla ve havadayken E'yi yeniden basarak inişte sersemlet."
+   },
+   {
+    "ad": "W sıfırlama",
+    "aciklama": "W saldırıyı sıfırlar ve 50 ek menzil verir; Q sırasında da kullanılarak atlayışın hasarını artırır."
+   },
+   {
+    "ad": "Pasif yükleri",
+    "aciklama": "Savaşa girmeden önce minyonlara saldırarak saldırı hızı yükü topla."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q ile atla, E ile savuştur, saldırı, W ile sıfırla, saldırı ve geri çekil.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Menzilliye karşı",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "İlk hedefe saldır, Q ile ana hedefe atla, inişte saldırı ve W.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Çoklu sersemletme",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E aç, ilk hedefe iki saldırı, Q ile ana hedefe atla ve havadayken ikisi de menzildeyken E'yi yeniden bas; inişte saldırı - W - saldırı.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Göz atlama",
+    "tuslar": [
+     "E",
+     "Göz",
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E aç, göz koy ve Q ile göze atla, inişte E ile sersemlet, saldırı - W - saldırı.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Garanti sersemletme",
+    "tuslar": [
+     "E",
+     "F",
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E aç, kilit süresinden sonra Sıçra ile yaklaş ve hemen E'yi yeniden bas; ardından saldırı, W, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q sırasında W",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "W'yi Q sırasında kullanarak atlayışın hasarını artır.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Yeteneklerle E",
+    "tuslar": [
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E aktifken tüm yeteneklerini kullanabilirsin; E'yi kapatmadan Q ve W kullan.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q her birime",
+    "aciklama": "Q müttefik, rakip, minyon ve gözlere atlayabilir; kaçış ve giriş için göz koyup Q kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Geri çekilirken hasar",
+    "aciklama": "Geri çekilirken E, saldırı, saldırı - W, Q ile uzaklaş ve atlayışta E'yi yeniden basarak çevreye hasar ver.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Uzun takas",
+    "aciklama": "Jax uzun takaslarda güçlüdür; kısa takaslardan kaçın, rakibi uzun savaşa zorla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E büyüyü savuşturmaz",
+    "aciklama": "E büyü ve çoğu yetenek hasarını savuşturmaz; büyücülere karşı E'nin değeri daha düşüktür.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si Q'nu keser; W bekleme süresindeyken gir."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Uzaktan dürter ve büyü hasarı E'n ile engellenmez; güvenli çiftçilik yap."
+    },
+    {
+     "sampiyon": "Illaoi",
+     "plan": "Dokunaçları uzun takaslarda seni ezer; E'yi kendisine saldırırken kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yone",
+     "plan": "Saldırı ağırlıklıdır; E ile takaslarını boşa çıkarırsın."
+    },
+    {
+     "sampiyon": "Volibear",
+     "plan": "Saldırılarını E ile savuştur."
+    },
+    {
+     "sampiyon": "Kayle",
+     "plan": "Erken oyunda ona baskı kur; geç oyunda tehlikeli olur."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hattın arkasından geçip taşıyıcılara Q ile atla.",
+   "E ile birden fazla rakibi sersemlet.",
+   "R ile ek direnç kazanıp savaşın ortasında hayatta kal.",
+   "Kenar koridorda baskı kurmak çoğu zaman takım savaşından değerlidir."
+  ],
+  "makro": [
+   "Erken oyunda ölçeklen, orta oyundan itibaren kenar koridorda baskı kur.",
+   "Rakibi seni durdurmak için birden fazla kişi göndermeye zorla.",
+   "Görüş kur ve Q ile göze atlayarak kaçış yolları oluştur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E açıp Q ile atla ve havadayken E'yi yeniden bas."
+   },
+   {
+    "adim": "2. Göz atlama",
+    "hedef": "Göz koyup Q ile göze atlamayı alıştır."
+   },
+   {
+    "adim": "3. W sıfırlama",
+    "hedef": "Saldırı - W - saldırı ritmini alıştır."
+   },
+   {
+    "adim": "4. Pasif yükleri",
+    "hedef": "Savaştan önce minyonlarla yük toplamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken oyunda güvenli çiftçilik yapıp ölçeklenmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Erken oyunda güçlü rakiplere karşı agresif oynamak.",
+   "E'yi büyü ağırlıklı rakiplere karşı boşa harcamak.",
+   "Q'yu girişte harcayıp kaçış yolu bırakmamak.",
+   "Kısa takaslarla rakibin dürtmesine izin vermek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jax",
+    "url": "https://wiki.leagueoflegends.com/Jax"
+   },
+   {
+    "ad": "Ultimate Challenger Jax OTP Matchup Guide",
+    "url": "https://docs.google.com/spreadsheets/d/1HgQ06cRW5SA3Fj10qNYHbPV5b9q_s2d5sAUcS8f8XXA/edit"
+   },
+   {
+    "ad": "Raen's Jax Guide with Tips and Tricks (Tacter)",
+    "url": "https://tacter.com/lol/guides/raens-jax-guide-with-tipsandtricks-b92bfb08"
+   },
+   {
+    "ad": "Mobalytics: Jax kombolar",
+    "url": "https://mobalytics.gg/lol/champions/jax/combos"
+   },
+   {
+    "ad": "Mobalytics: Jax counters",
+    "url": "https://mobalytics.gg/lol/champions/Jax/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
