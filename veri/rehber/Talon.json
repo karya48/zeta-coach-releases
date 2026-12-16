@@ -81,5 +81,290 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Noxian Diplomacy"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Talon, duvarların üzerinden atlayarak haritada dolaşan bir suikastçıdır; orta koridorda ve ormanda oynanır. Pasifi Bıçağın Ucu: yeteneklerin rakip şampiyonlara ve büyük canavarlara Yara yükü koyar (en fazla 3); üç yüklü bir şampiyona saldırırsan ağır bir kanama hasarı verirsin. Q (Noxus Diplomasisi) uzaktan kullanıldığında hedefe atılırsın, yakından kullanıldığında kritik vuruş yaparsın; Q ile bir hedef öldürürsen can kazanır ve bekleme süresinin bir kısmını geri alırsın. W (Tırmık) önündeki koniye bıçaklar fırlatır; bıçaklar geri dönerken yine hasar verir ve yavaşlatır. E (Suikastçının Yolu) en yakın duvarın ya da yapının üzerinden atlarsın; aynı duvarın bir süre bekleme süresi vardır. R (Gölge Saldırısı) etrafına bıçak halkası fırlatır, görünmez olup hız kazanırsın; bir süre sonra ya da görünmezliği bozunca bıçaklar sana geri dönerek tekrar hasar verir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce W > Q > saldırı kombosunu ve üç Yara yükünü tamamlamayı öğren. Sonra E ile duvarlardan atlayarak gezinti rotalarını çalış.",
+   "tavan": "Usta bir Talon E ile atlarken W ve R'yi havada kullanarak animasyonu gizler, E'nin inişinden hemen önce Q'yu sıraya koyarak atlamayı kısaltır, Q'yu bir minyonu bitirmek için kullanıp bekleme süresinin bir kısmını geri alarak uzak hedeflere ulaşır ve kaçarken duvardan atlamadan hemen önce W ile peşindekileri yavaşlatır.",
+   "guclu": [
+    "E ile eşsiz harita hareketliliği",
+    "Yüksek ani hasar",
+    "R ile görünmezlik",
+    "Hızlı gezintiler"
+   ],
+   "zayif": [
+    "Atlarken kontrole açık",
+    "Tanklar ve dövüşçülere karşı zayıf",
+    "Tam kombo öldürmezse riskli",
+    "Aynı duvardan tekrar atlayamaz"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Seviye 3'te Q > saldırı > W ile güçlü tam saldırı."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile öldürme ve gezinti."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Gezintiler ve yalnız hedefleri avlama."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Takımlar toplanınca hedefe ulaşmak zorlaşır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W ile dürt.",
+     "Seviye 3'te Q > saldırı > W > Tutuştur ile tam saldırı; rakibe çaprazdan yaklaş."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W > Q > saldırı ile takas yap ve kanama başlayınca uzaklaş.",
+     "Dalgayı itip E ile gezintiye çık."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "W > R > Q > saldırı ile öldür.",
+     "Birebirde R'yi hemen kullanma; önce yetenekleri savuştur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı itip E ile alt ve üst koridorlara gezinti yap.",
+   "Baskın yaparken yaygın totem noktalarından kaçınmak için duvarlardan atla.",
+   "Kuleler üzerinden de atlayabilirsin.",
+   "Tam kombo öldürmeyecekse saldırmaya girme."
+  ],
+  "takas": [
+   {
+    "ad": "Üç yük",
+    "aciklama": "İki yetenek + saldırı kanamayı tetikler: W > Q > saldırı."
+   },
+   {
+    "ad": "Q menzili",
+    "aciklama": "Uzaktan Q atılır, yakından Q kritik vurur."
+   },
+   {
+    "ad": "E bekleme",
+    "aciklama": "Aynı duvardan bir süre tekrar atlayamazsın; duvarın üzerinden kavgaya girersen aynı yoldan kaçamazsın."
+   },
+   {
+    "ad": "Atlarken kontrol",
+    "aciklama": "E ile havadayken kontrol yiyebilirsin; dikkatli ol."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W ile yavaşlat, Q ile atıl ve saldırarak kanamayı başlat.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 3",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "Tutuştur"
+    ],
+    "aciklama": "Q, saldırı, W ve Tutuştur; rakibe çaprazdan yaklaş.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Uzun kombo",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "AA",
+     "R",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W, Q, iki saldırı, R, saldırı, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra",
+    "tuslar": [
+     "W",
+     "F",
+     "Q",
+     "R",
+     "AA"
+    ],
+    "aciklama": "W ve hemen Sıçra, Q, R ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Duvar baskını",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Duvardan atlarken W ve R kullan; görünmez inip Q ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E > Q sıraya koyma",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E'nin inişinden hemen önce menzildeki hedefe uzak Q basarak atlama animasyonunu kısaltırsın.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Havada W ve R",
+    "tuslar": [
+     "E",
+     "W",
+     "R"
+    ],
+    "aciklama": "E sırasında W ve R kullanarak animasyonlarını gizle.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q ile duvar aşma",
+    "aciklama": "Rakip duvara yakınsa E harcamadan uzak Q ile duvarın üzerinden atlayabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kaçarken W",
+    "aciklama": "Kaçarken duvardan atlamadan hemen önce W at; bıçaklar dönerken peşindekileri yavaşlatır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q sıfırlaması",
+    "aciklama": "Q ile bir minyonu bitirip bekleme süresinin bir kısmını geri al, sonra uzaktaki şampiyona Q ile atıl.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Birebirde R",
+    "aciklama": "Birebirde R'yi hemen kullanma; önce sağa sola hareket edip rakip yeteneklerini savuştur.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Tanklar ve dövüşçüler",
+     "plan": "Onlarla savaşma; nişancı ve büyücüleri hedef al."
+    },
+    {
+     "sampiyon": "Ağır kontrollü takımlar",
+     "plan": "Atlarken kontrole dikkat et."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "W > Q > saldırı ile ani hasar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Yalnız kalan nişancı ve büyücüleri hedef al.",
+   "R ile görünmez gir.",
+   "Tam kombo öldürmüyorsa girme.",
+   "E ile kaç."
+  ],
+  "makro": [
+   "E ile haritada gezinti yap.",
+   "Yalnız rakipleri avla.",
+   "Kartopu için erken öldürmeler ara."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W > Q > saldırı",
+    "hedef": "Antrenman Modu'nda temel komboyu alıştır."
+   },
+   {
+    "adim": "2. Duvar rotaları",
+    "hedef": "E ile atlama rotalarını öğren."
+   },
+   {
+    "adim": "3. E > Q",
+    "hedef": "İnişten önce Q sıraya koymayı alıştır."
+   },
+   {
+    "adim": "4. Havada W ve R",
+    "hedef": "E sırasında W ve R kullanmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta gezinti zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Tam kombo öldürmezken saldırmak.",
+   "Duvar üzerinden girip aynı yoldan kaçmaya çalışmak.",
+   "Tanklara odaklanmak.",
+   "Gezinti fırsatlarını kaçırmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: In-Depth Guide to the Blade's Shadow Talon",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-14-in-depth-guide-to-the-blades-shadow-talon-597975"
+   },
+   {
+    "ad": "Tacter: Talon Jungle Guide",
+    "url": "https://tacter.com/lol/guides/talon-jungle-build-guides-runes-items-and-abilities-a0cac7f9"
+   },
+   {
+    "ad": "1v9: Talon Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-talon-champion-guide"
+   },
+   {
+    "ad": "Recapio: Talon Season 16 rehberi (özet)",
+    "url": "https://recapio.com/digest/guia-de-talon-season-16-como-jugar-talon-mid-facil-y-rapido-habilidades-consejos-build-runas-by-loga"
+   },
+   {
+    "ad": "lolstats: Talon Guide",
+    "url": "https://lolstats.gg/champions/talon/guide/support"
+   },
+   {
+    "ad": "League of Legends Wiki: Talon",
+    "url": "https://wiki.leagueoflegends.com/en-us/Talon"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
