@@ -84,5 +84,279 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Yer üstündeki Q. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Queen's Wrath"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rek'Sai, yer altında tünel kazarak hareket eden ve düşman hareketlerini 'Titreşim Algısı' ile hisseden bir ormancıdır. Pasifi Xer'Sai'nin Öfkesi: saldırıların ve isabet eden temel yeteneklerin Öfke biriktirir; yer altındayken bu Öfkeyi harcayarak can yenilersin. Yer üstünde Q sonraki üç saldırına çevreye ek fiziksel hasar ekler; yer altında Q uzun menzilli bir mermi atar, isabet ettiği rakipleri açığa çıkarır. W yer üstündeyken seni yer altına sokar: hız kazanır, birimlerin içinden geçer (hayalet) ve Titreşim Algısı kazanırsın, ama görüşün kısalır ve saldıramazsın. Yer altındayken W ile çıkarsan çevredeki rakipleri havaya kaldırırsın; bir rakibe saldırı komutu vermek de bunu tetikler. Yer üstünde E hedefi ısırır; Öfke tamken daha fazla ve gerçek hasar verir. Yer altında E, duvarların içinden geçebilen, tekrar kullanılabilir bir tünel açar; rakipler girişin üzerinde durarak tüneli yok edebilir. R (Hiçlik Hücumu): saldırıların ve yeteneklerin rakip şampiyonları 'Av' olarak işaretler; R ile işaretli hedefe hedeflenemez hâlde atılıp eksik canına bağlı hasar verirsin.",
+   "zorluk": "Orta",
+   "ogrenme": "Yer altı - yer üstü geçişini (W), W - saldırı - Q takasını ve tünelleri baskın açıları için kullanmayı öğren; Titreşim Algısı'nı okumak sonraki adımdır.",
+   "tavan": "Usta bir Rek'Sai haritaya tünel ağı kurar, Titreşim Algısı ile rakip ormancıyı takip edip kamplarını çalar, tünele girdikten hemen sonra W basarak hem kaçıp hem rakibi havaya kaldırır, R'yi uzaktaki hedeflere atılım ve bitirici olarak kullanır.",
+   "guclu": [
+    "Titreşim Algısı ile bilgi ve karşı orman",
+    "Tünellerle beklenmedik baskın açıları",
+    "Güçlü erken düello",
+    "R ile bitirme ve uzun menzilli atılım"
+   ],
+   "zayif": [
+    "Tek kontrolü havaya kaldırma",
+    "Hedeflere yapışması zor",
+    "Geç oyunda etkisi azalır",
+    "Ağır kontrollü takımlara karşı kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Erken düello ve karşı orman."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile bitirme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Tünel ağıyla baskınlar ve nesne kontrolü."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Kilit hedefe odaklan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Kampta: yer altında Q, W ile çık, saldır, Q ile üç saldırı, sonra W ile yer altına girip Öfkeyle can yenile.",
+     "Titreşim Algısı ile rakip ormancının yerini tahmin et."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Tünel ile beklenmedik açıdan gir, W ile havaya kaldır, saldırı - Q - saldırı - E.",
+     "Rakip ormancının kamplarını çal."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Uzaktaki hedefe yer altında Q at ve R ile atıl.",
+     "R'yi bitirici olarak sakla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Orman boyunca tünel ağı kur.",
+   "Çiftçilik yapmıyorken yer altında kal; Titreşim Algısı nehirden gelen baskınları haber verir.",
+   "Takımın da Titreşim Algısı'nı görür; pusuları birlikte kur.",
+   "Tüneller duvarların içinden uzun mesafelere uzanabilir; nehir çalısından kule menziline tünel açılabilir."
+  ],
+  "takas": [
+   {
+    "ad": "W - saldırı - Q",
+    "aciklama": "Havaya kaldır, saldır ve Q ile hemen ani hasar ver."
+   },
+   {
+    "ad": "Öfke",
+    "aciklama": "Öfke tamken E gerçek hasar verir; yer altına girince Öfke can yenilemeye harcanır."
+   },
+   {
+    "ad": "Havaya kaldırma bağışıklığı",
+    "aciklama": "Aynı ana hedef kısa süre W'den tekrar havaya kalkmaz."
+   },
+   {
+    "ad": "Titreşim Algısı",
+    "aciklama": "Yalnızca hareket eden, görünmeyen rakipleri algılar; duran bir rakip algılanmaz."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Yer altından W ile çıkıp havaya kaldır, saldır ve Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tünel girişi",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Var olan tüneli kullan, sonra Q, W, saldırı, Q, saldırı, E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzaktan R",
+    "tuslar": [
+     "Q",
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Uzaktaki rakibe yer altında Q at, R ile atıl, saldırı, Q, saldırı, E ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Uzun kombo",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E ile tünel aç, Q ve W, saldırılar arasında Q ve E, son olarak R ile bitir.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Tünel - W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "Yer altındayken bir tünele girdikten hemen sonra W basarsan hem kaçar hem çevredekileri havaya kaldırırsın; zamanlaması zordur.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Saldırı komutuyla çıkış",
+    "aciklama": "Yer altındayken bir rakibe saldırı komutu vermek de W çıkışını tetikler ve hedefe tam havaya kaldırma uygular.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Tünel yok etme",
+    "aciklama": "Rakipler tünel girişinin üzerinde kısa süre durarak tüneli yok edebilir; ama sen tünelde yoldayken yok edilirse yine de ulaşırsın.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Durağan rakip",
+    "aciklama": "Algı halkası bir yerde durduysa rakip orada duruyordur; bunu kullan.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Minyon vizyonu",
+    "aciklama": "Yer altında görüşün kısalır; minyonlarını vizyon için kullan.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ağır kontrollü ormancılar",
+     "plan": "Tek kontrolün havaya kaldırma; bilgi avantajını kullanıp savaşlardan kaçın."
+    },
+    {
+     "sampiyon": "Uzun menzilli kaçış yetenekli hedefler",
+     "plan": "R'yi kovalama için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Erken zayıf ormancılar",
+     "plan": "Titreşim Algısı ile bul ve düelloda yen."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Tünelle yan taraftan gir.",
+   "Kilit hedefe W - saldırı - Q - E.",
+   "R ile kaçan hedefi bitir.",
+   "Kontrol çok ağırsa yer altına girip geri çekil."
+  ],
+  "makro": [
+   "Titreşim Algısı ile karşı orman yap.",
+   "Tünel ağıyla nesnelere hızlı ulaş.",
+   "Rakip ormancının yerini takımına bildir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kamp temizliği",
+    "hedef": "Antrenman Modu'nda yer altı Q - W - saldırı - Q - W dizisini alıştır."
+   },
+   {
+    "adim": "2. Tünel ağı",
+    "hedef": "Duvarların içinden uzun tüneller açmayı öğren."
+   },
+   {
+    "adim": "3. Tünel - W",
+    "hedef": "Tünele girer girmez W'yi alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Uzaktan Q ve R ile atılmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Titreşim Algısı'nı okumaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yer altında Öfkeyi yenilenme için kullanmayı unutmak.",
+   "Tünelleri rakiplerin yok edebileceği yerlerde bırakmak.",
+   "Tek havaya kaldırmayla uzun kovalamalara girmek.",
+   "Durağan rakipleri hesaba katmamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rek'Sai",
+    "url": "https://wiki.leagueoflegends.com/Rek'Sai"
+   },
+   {
+    "ad": "League of Legends Wiki: Rek'Sai Patch history",
+    "url": "https://wiki.leagueoflegends.com/en-us/Rek%27Sai/Patch_history"
+   },
+   {
+    "ad": "Mobalytics: Rek'Sai kombolar",
+    "url": "https://mobalytics.gg/lol/champions/reksai/combos"
+   },
+   {
+    "ad": "1v9: Rek'Sai Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-reksai-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "MOBAfire: Rek'Sai's simple guide + tips&tricks",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-8-reksais-simple-guide-tips-amp-tricks-570811"
+   },
+   {
+    "ad": "Millenium: Rek'Sai",
+    "url": "https://us.millenium.gg/games/game-18/entity-2901"
+   },
+   {
+    "ad": "MOBAfire: New Meta Get Rekt",
+    "url": "https://www.mobafire.com/league-of-legends/build/new-meta-get-rekt-season-5-442071"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
