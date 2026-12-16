@@ -67,5 +67,261 @@
   "Erken oyun: Q ile güçlü gank'ler.",
   "Seviye 6: Daisy ile savaş kontrolü.",
   "Takım savaşlarında taşıyıcıyı koruma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ivern, orman canavarlarını öldürmek yerine onları koruluklara alıp serbest bırakarak altın ve deneyim toplayan, destek ağırlıklı benzersiz bir ormancıdır. Pasifi kamplara 2,5 saniyelik bir kanalla koruluk kurar; koruluk büyüyünce kampı serbest bırakırsın. Seviye 5'ten sonra kırmızı ve mavi güçlendirmeleri takım arkadaşlarınla paylaşabilirsin. Q bir sarmaşık atar ve ilk isabet eden rakibi kökler; sen ve müttefiklerin köklü hedefe atılabilirsiniz. W bir çalılık yaratır ve çalılıktaki saldırılara ek hasar verir. E bir müttefike kalkan verir; kalkan sonunda patlayıp rakipleri yavaşlatır. R ise kontrol edebildiğin dev Daisy'yi çağırır.",
+   "zorluk": "Orta",
+   "ogrenme": "Kampları sırayla koruluğa almayı, Q ile köklenen hedefe takım arkadaşlarının atılmasını ve E kalkanını taşıyıcıya vermeyi öğrenmek ilk adımlardır.",
+   "tavan": "Usta bir Ivern kampları dokunup sonra toplayarak çok hızlı temizler, Çarp ile rakip ormancının güçlendirmesini çalar, ilk temizlik sırasında Q ile kamplara atılarak süreyi kısaltır, R'yi Q isabetinden sonra kullanarak Daisy'nin doğrudan hedefe koşmasını sağlar ve Daisy ile Ejderha'yı tek başına alıp Çarp ile güvenceye alır.",
+   "guclu": [
+    "Rakip ormanını Çarp ile çalma gücü çok yüksek",
+    "Q ile takımına atılma imkânı ve güvenilir kontrol",
+    "E kalkanı ve R Daisy ile takımı koruma",
+    "Görüş kontrolü ve sürpriz çalılıklar"
+   ],
+   "zayif": [
+    "Kendi başına hasarı düşük; takımına bağımlı",
+    "Yakalanırsa kaçışı kısıtlı",
+    "Erken savaşlarda zayıf",
+    "Takımı koordine değilse etkisi düşer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Hızlı temizlik ve rakip ormanından güçlendirme çalma."
+   },
+   {
+    "evre": "Seviye 5-6",
+    "durum": "güçlü",
+    "not": "Güçlendirmeleri takım arkadaşlarına ver; R ile Daisy baskınları güçlendirir."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Hedef kontrolü ve takım savaşlarında koruma."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Taşıyıcıları koruma ve Daisy ile savaşı bozma."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Önce kamplara dokunarak koruluk kur, sonra büyüyenleri sırayla topla.",
+     "Kamplar arasında Q ile kamplara atılarak süreyi kısalt.",
+     "Krug'u dokunup Çarp ile seviye 4'e ulaş, sonra baskın ya da yengeç."
+    ]
+   },
+   {
+    "evre": "Baskın",
+    "yap": [
+     "Kırmızı güçlendirmenin yavaşlatmasıyla saldır ya da E ile yavaşlat, sonra Q at.",
+     "Q'yu rakibin kaçış yönüne, biraz arkasına at.",
+     "Koridor içinden çalılıkta bekleyip baskın kur."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q isabet ettikten sonra R kullan; Daisy doğrudan köklü hedefe koşar ve önceliklendirir.",
+     "Daisy ile kule dalışlarında kule hasarını üstlen."
+    ]
+   }
+  ],
+  "dalga": [
+   "Çarp hazırken rakip ormancının güçlendirmesini koruluk kurup Çarp ile çal.",
+   "Seviye 5'ten sonra kırmızı ya da mavi güçlendirmeyi orta koridorcuna ya da nişancına ver.",
+   "Daisy ile Ejderha ya da Alamet'i alıp Çarp ile güvenceye al.",
+   "W çalılıkları haritada görünmez; baskın yolları için kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Koruluk kanalı",
+    "aciklama": "Koruluk kanalını yalnızca kesilerek ya da kanal sırasında kamp öldürülerek engellenebilirsin; rakip yakınken dikkatli ol."
+   },
+   {
+    "ad": "Q atılımı",
+    "aciklama": "Q ile köklenen hedefe sen ve müttefiklerin atılabilir; atılım hedefin saldırı menzilinde biter. Q kampa isabet ederse de atılabilirsin."
+   },
+   {
+    "ad": "E kalkanı",
+    "aciklama": "E 2 saniye kalkan verir, sonra patlayıp rakipleri yavaşlatır; kalkanı savaşa giren müttefikine ya da Daisy'ye ver."
+   },
+   {
+    "ad": "Çalılık bonusu",
+    "aciklama": "Çalılıktayken sen ve yakın müttefiklerin saldırıları ek büyü hasarı verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel giriş",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Kendine E kalkanı ver, Q at ve isabet edince saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Daisy ile giriş",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R ile Daisy'yi çağır, ona E ver ve hemen Q ile rakibi kökle.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Güvenli kombo",
+    "tuslar": [
+     "Q",
+     "W",
+     "R",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q ve W, Q isabet edince R; Daisy çıkınca ona E ver ve saldırmaya devam et.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Atılmadan saldırı",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W ile çalılık oluştur, Q at ve atılmadan rakibin yanına saldırarak-hareket ile ilerle: atılımı tetiklemeden saldırırsın.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - R",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "R'yi Q isabetinden sonra kullan; Daisy köklü hedefe koşar ve onu önceliklendirir.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Güçlendirme çalma",
+    "aciklama": "Koruluk kurmak 2 saniye sürer; Çarp hazırsa rakip ormancının güçlendirmesini çok kolay çalarsın.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Güçlendirme paylaşımı",
+    "aciklama": "Seviye 5'ten sonra kırmızı ya da mavi güçlendirme kampını temizlediğinde müttefiklerinin alabileceği bir kopya bırakır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Daisy hızı",
+    "aciklama": "Daisy çağrıldığında 5 saniye ek hız kazanır; kaçan rakipleri yakalamak için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Daisy ile hedef",
+    "aciklama": "Daisy ile Ejderha ya da Alamet'i tek başına alıp Çarp ile güvenceye alabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Can maliyeti",
+    "aciklama": "Koruluk can ve mana harcar; yeterli değilse yeteneği yeterli kaynağa ulaşana kadar bekletir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Erken saldırgan ormancılar",
+     "plan": "Kamplarını koru, takımından destek iste ve savaşa girme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Çiftçi ormancılar",
+     "plan": "Güçlendirmelerini çal ve orman kontrolünü ele geçir."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımının yanında kal; Ivern bir destek ormancısıdır.",
+   "E kalkanını taşıyıcına ya da giren dövüşçüne ver.",
+   "Daisy ile rakip dalıcıları taşıyıcılarından uzak tut.",
+   "Q ile bir rakibi yakala ve takımını ona atlat."
+  ],
+  "makro": [
+   "Rakip ormanından güçlendirme çal ve takımına ver.",
+   "W ile hedefler çevresinde görüş ve çalılık oluştur.",
+   "Hedeflerde Daisy ile hasar ver ve Çarp ile güvenceye al."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Temizlik sırası",
+    "hedef": "Antrenman Modu'nda kampları dokunup sonra toplama sırasını alıştır."
+   },
+   {
+    "adim": "2. Q atılımı",
+    "hedef": "Q ile kamplara ve kuklalara atılmayı alıştır."
+   },
+   {
+    "adim": "3. Daisy kontrolü",
+    "hedef": "R'yi yeniden basarak Daisy'yi yönlendirmeyi alıştır."
+   },
+   {
+    "adim": "4. Güçlendirme verme",
+    "hedef": "Seviye 5'ten sonra güçlendirme kopyasını bir müttefike bırakmayı dene."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta takımının yanında kalmaya ve E kalkanını doğru müttefike vermeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Takımdan ayrılıp tek başına savaşmak.",
+   "Q'yu rastgele atıp tek kontrolünü boşa harcamak.",
+   "Güçlendirmeleri takım arkadaşlarına vermeyi unutmak.",
+   "Rakip yakınken koruluk kanalına başlamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ivern",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ivern"
+   },
+   {
+    "ad": "League of Legends Wiki: Ivern/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ivern/Strategy?oldid=3841189"
+   },
+   {
+    "ad": "Challenger Ivern Guide, 5 Million Mastery (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/season-14-challenger-ivern-guide-5-million-mastery-621914"
+   },
+   {
+    "ad": "Doubtfull's Challenger Ivern Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s12-doubtfulls-challenger-ivern-guide-best-build-path-more-593937"
+   },
+   {
+    "ad": "Mobalytics: Ivern kombolar",
+    "url": "https://mobalytics.gg/lol/champions/ivern/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
