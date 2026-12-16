@@ -70,5 +70,287 @@
   "Seviye 6: R çalma ile güç sıçraması.",
   "İlk büyü gücü eşyası sonrası takas.",
   "Takım savaşında çalınan R ile sürpriz."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Sylas, rakiplerin R'lerini çalıp kullanan bir savaş büyücüsüdür; orta koridorda, ormanda ve bazen üstte oynanır. Pasifi Petrisit Patlaması: her yetenek kullandığında bir yük kazanırsın; sonraki saldırın zincirlerini savurarak çevredeki rakiplere ek büyü hasarı verir. Yük taşırken saldırı hızı da kazanırsın. Q (Zincir Kırbacı) iki zincirini çapraz şekilde vurur; kesişim noktası kısa süre sonra patlayarak ek hasar verir ve yavaşlatır. W (Kral Katili) bir rakibe atılıp hasar verir ve seni iyileştirir; canın azaldıkça iyileşme artar. E (Kaçış / Kaçırma) ilk kullanımda bir yöne atılırsın; ikinci kullanımda zincirini fırlatır, isabet edersen kendini hedefe çekip onu havaya kaldırırsın. R (Ele Geçirme) bir rakip şampiyonun R'sini çalarsın ve onu kendi yeteneğin gibi kullanabilirsin.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce her yetenek arasına bir saldırı sıkıştırarak pasifi kullanmayı öğren; sonra E zincirini isabet ettirmeyi ve R ile en etkili rakip R'sini seçmeyi çalış.",
+   "tavan": "Usta bir Sylas E zinciri hedefe giderken Q ya da çalınan R'yi kullanarak animasyonu gizler, Sıçra ile E'yi hızlandırır, R'yi kullanıp hemen Q ya da E ile animasyonunu iptal eder ve geç oyun takım savaşları için en etkili R'yi seçer.",
+   "guclu": [
+    "R ile rakibin en güçlü yeteneğini kullanma",
+    "W ile yüksek iyileşme",
+    "E ile giriş ve kaçış",
+    "Pasifle yüksek sürekli hasar"
+   ],
+   "zayif": [
+    "Mana tüketimi yüksek",
+    "E kaçarsa tam saldırı riskli",
+    "Kontrolü bol rakiplere karşı zorlanır",
+    "Mekanik olarak zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ve pasifle takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile rakibin R'sini kullanma."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Gezinti ve çatışmalar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Çalınan R ile takım savaşlarını çevirir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ve pasifli saldırıyla dürt.",
+     "Minyonların ortasında yetenek kullanıp pasifle dalgayı temizle."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - W - saldırı ve animasyon başlarken E ile uzaklaş.",
+     "E zinciri kaçarsa tam saldırıya girme."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi rakip koridorcudan çal ve hemen kullan ya da sakla.",
+     "Gezintilere çık."
+    ]
+   }
+  ],
+  "dalga": [
+   "Pasifli saldırıyı minyonların ortasında kullanarak dalgayı temizle.",
+   "Mana yönetimine dikkat et.",
+   "Orta oyunda gezintilerle avantaj kur.",
+   "Geç oyunda takım savaşı için en etkili R'yi seç."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı arası",
+    "aciklama": "Her yetenek arasına en az bir saldırı sıkıştır; pasif ciddi ek hasar verir."
+   },
+   {
+    "ad": "W iyileşmesi",
+    "aciklama": "Canın azaldıkça W daha çok iyileştirir; W'yi savaşın sonuna sakla."
+   },
+   {
+    "ad": "E kaçarsa",
+    "aciklama": "Takas gücün E zincirine bağlı; kaçırırsan tam saldırıya girme."
+   },
+   {
+    "ad": "R seçimi",
+    "aciklama": "Geç oyun takım savaşlarında en çok etki yaratacak R'yi çal."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Hızlı takas",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ve hemen W, saldırı, animasyon başlarken E ile uzaklaş.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Giriş",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E ile atıl, saldırı, W, saldırı, Q, saldırı, E zinciri ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzun W",
+    "tuslar": [
+     "E",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile W menziline atıl, hemen E zinciri ve W ile daha hızlı ulaş.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Saldırgan giriş",
+    "tuslar": [
+     "E",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "E, W, E zinciri ve Q; aralara saldırı sıkıştır.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R iptali",
+    "tuslar": [
+     "R",
+     "Q / E"
+    ],
+    "aciklama": "R'den hemen sonra Q ya da E kullanarak animasyonu iptal et; ya da E zincirinde havadayken R kullan.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Zincir sırasında",
+    "tuslar": [
+     "E",
+     "E",
+     "Q / R"
+    ],
+    "aciklama": "E zinciri seni hedefe çekerken Q, çalınan R ya da eşya aktifi kullanabilirsin.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra ile E",
+    "tuslar": [
+     "E",
+     "E",
+     "F"
+    ],
+    "aciklama": "Zincir isabet ettikten sonra Sıçra ile hedefe ulaşıp anında havaya kaldırabilirsin.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q'nun ikinci hasarı",
+    "aciklama": "Q'nun patlamasını garantilemek için E ile uzaklaş, sonra Q - E ile geri dön, saldır ve W.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Yakalanınca",
+    "aciklama": "Yakalanırsan E ile hedefe atıl, menzile girince W, saldırı, E, sonra saldırı - Q ile yavaşlat.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Karşı seçim",
+    "aciklama": "Vex ya da Galio gibi zor eşleşmelerden kaçınmak için Sylas'ı karşı seçim olarak seç.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Pasif ve dalga",
+    "aciklama": "Pasifin alanı karakterinin etrafındadır; yetenekleri dalganın ortasında kullan.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Vex",
+     "plan": "Atılımlarını cezalandırır; karşı seçim olarak oynamayı düşün."
+    },
+    {
+     "sampiyon": "Galio",
+     "plan": "Büyü direnci ve kontrolle seni zorlar."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Güçlü R'li hareketsiz büyücüler",
+     "plan": "R'lerini çalıp onlara karşı kullan."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "En etkili rakip R'sini çal ve kullan.",
+   "E ile kilit hedefe gir.",
+   "W'yi canın azalınca kullan.",
+   "Her yetenek arasında saldır."
+  ],
+  "makro": [
+   "Orta oyunda gezintiler.",
+   "R ile nesne savaşlarını çevir.",
+   "Mana yönetimini planla."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Pasif",
+    "hedef": "Antrenman Modu'nda yetenek - saldırı dizisini alıştır."
+   },
+   {
+    "adim": "2. E zinciri",
+    "hedef": "E zincirini isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. R iptali",
+    "hedef": "R - Q ve R - E iptallerini alıştır."
+   },
+   {
+    "adim": "4. Uzun W",
+    "hedef": "E - E - W dizisini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R seçimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yetenekleri art arda kullanıp pasifi boşa harcamak.",
+   "E kaçtıktan sonra tam saldırıya girmek.",
+   "W'yi savaşın başında harcamak.",
+   "Etkisiz R'leri çalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Sylas kombolar (orta)",
+    "url": "https://app.mobalytics.gg/lol/champions/sylas/combos?role=mid"
+   },
+   {
+    "ad": "Mobalytics: Sylas kombolar",
+    "url": "https://mobalytics.gg/lol/champions/sylas/combos"
+   },
+   {
+    "ad": "Inven Global: 5 Tips to Becoming a Better Sylas",
+    "url": "https://www.invenglobal.com/articles/7797/5-tips-to-becoming-a-better-sylas"
+   },
+   {
+    "ad": "OP.GG: Sylas",
+    "url": "https://op.gg/lol/champions/Sylas/build/support"
+   },
+   {
+    "ad": "MOBAfire: Challenger Sylas Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-sylas-guide-mid-jungle-support-top-544319"
+   },
+   {
+    "ad": "Mobachampion: Sylas Guide",
+    "url": "https://www.mobachampion.com/blog/sylas-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
