@@ -73,5 +73,288 @@
   "Seviye 2-3: minyon dansıyla güçlü koridor.",
   "Seviye 6: R ile güvenli girişler.",
   "İlk eşya sonrası yan koridor baskısı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Irelia, minyonları basamak olarak kullanarak sürekli atılan ve dört pasif yüküyle büyük saldırı hızı ve ek hasar kazanan bir dövüşçüdür. Pasifi yeteneklerin isabet ettikçe yük verir; dört yükte saldırı hızı ve saldırılarına ek büyü hasarı kazanırsın. Q hedefe atılıp vurur ve iyileştirir; hedef işaretliyse ya da Q ile ölürse Q neredeyse anında yenilenir. W kanallanırken aldığın hasarı azaltır ve bırakınca hasar verir. E iki bıçak koyar; aralarında kalan rakipler sersemler ve işaretlenir. R bıçak duvarı fırlatır, rakipleri işaretler ve geçenleri yavaşlatır.",
+   "zorluk": "Zor",
+   "ogrenme": "Q'yu düşük canlı minyonlara atıp sıfırlamak, savaşa dört pasif yüküyle girmek ve E ile sersemlettikten sonra Q ile işareti tüketmek ilk adımlardır.",
+   "tavan": "Usta bir Irelia minyonlar üzerinden atılarak yetenekleri atlatır ve rakibe yaklaşır, üç düşük canlı minyon üzerinden Q atıp dördüncüye saldırarak dört yükle rakibe girer, E'nin ilk bıçağını koyup R ile işaretler ve ikinci bıçağı Q atılımı sırasında yerleştirir, W'yi patlama hasarına karşı kullanır ve takım savaşında R ve E ile birden fazla rakibi işaretleyip zincirleme Q yapar.",
+   "guclu": [
+    "Minyonlarla çok yüksek hareketlilik",
+    "Dört yükle güçlü düello ve kenar koridor baskısı",
+    "E ve R ile işaretleyerek zincirleme Q sıfırlamaları",
+    "Q ile iyileşme ve W ile hasar azaltma"
+   ],
+   "zayif": [
+    "Minyon yokken hareketliliği ve gücü düşer",
+    "Q atılımını kesen rakipler (Poppy W) çok zorlar",
+    "Yükler dolmadan savaşırsa zayıftır",
+    "Patlama hasarı yüksek rakipler yükleri dolmadan onu öldürebilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Dört yükle seviye 1-2'de bile güçlüsün; Q sıfırlamalarıyla takas yap."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile işaretleyip zincirleme Q; tam saldırılar çok güçlenir."
+   },
+   {
+    "evre": "İlk ana eşya",
+    "durum": "çok güçlü",
+    "not": "Saldırı hızı ve saldırı etkileriyle düelloları kazanırsın."
+   },
+   {
+    "evre": "Orta ve geç oyun",
+    "durum": "güçlü",
+    "not": "Kenar koridor baskısı ve takım savaşlarında işaret zincirleri."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu düşük canlı minyonlara atarak sıfırla ve rakibe yaklaş.",
+     "Savaşmadan önce dört yük topla: üç düşük canlı minyon üzerinden Q at, dördüncüye saldır, sonra rakibe Q ile gir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Kısa takas: E ile sersemlet ve bir saldırı.",
+     "Uzun takas: E ile sersemlet, W, saldırı ve son olarak saldırı - Q ile çık."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "İlk E bıçağını koy, saldır, R ile işaretle, Q, saldırı, ikinci E bıçağı, saldırı, Q'lar.",
+     "Yüklerin dolu değilse savaşa girme."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q'yu düşük canlı minyonlara kullanarak hem son vuruş al hem sıfırla.",
+   "Minyonları basamak olarak kullanıp rakibin yeteneklerini atlat.",
+   "Kenar koridorda baskı kur; Irelia güçlü bir kenar koridor şampiyonudur.",
+   "Minyon olmayan açık alanlarda savaşmaktan kaçın."
+  ],
+  "takas": [
+   {
+    "ad": "Dört yük kuralı",
+    "aciklama": "Dört pasif yükle ya savaş ya hiç savaşma; dört yükte saldırı hızın ve ek büyü hasarın tüm hasar kimliğindir."
+   },
+   {
+    "ad": "Q sıfırlama",
+    "aciklama": "Q hedef işaretliyse (E ya da R ile) 0,2 saniyeye iner, hedef Q ile ölürse tamamen sıfırlanır."
+   },
+   {
+    "ad": "E yerleşimi",
+    "aciklama": "İlk bıçağı koy, ikinci bıçağı rakibin karşı tarafına koy; aradaki rakipler sersemler. E'yi Q atılımı sırasında da kullanabilirsin."
+   },
+   {
+    "ad": "W savunma",
+    "aciklama": "W kanallanırken hasar azaltır ve kontrol yetenekleri kanalı kesemez; patlama hasarlı suikastçıların baskınlarına karşı kullan."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "E",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E ile sersemlet, saldır ve işareti Q ile tüket.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Minyon atlama",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Düşük canlı minyona Q at, rakibi sersemlet ve sıfırlanan Q ile ya hasar ver ya çık.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "AA",
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "İlk E bıçağı, saldırı, R ile işaretle, Q, saldırı, ikinci E bıçağı, saldırı, Q, saldırı ve son Q.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Yük toplama",
+    "tuslar": [
+     "Q",
+     "Q",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Üç düşük canlı minyon üzerinden Q, dördüncüye saldırı ve dört yükle rakibe Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q sırasında E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q atılımı sırasında E kullanılabilir; E'nin ikinci bıçağını atılımın sonunda yerleştirerek rakibe tepki süresi bırakma.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Takası saldırı sonrası Q ile bitirerek saldırı animasyonunu iptal et.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "İşaret görüş verir",
+    "aciklama": "E ya da R ile işaretlenen şampiyonlar ve büyük canavarlar kısa süre sis içinden görünür olur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W ve E bıçağı",
+    "aciklama": "W'yi ilk E bıçağının üzerinde kullanarak kanal sırasında ikinci bıçağı yerleştirebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R'yi beklemek",
+    "aciklama": "Rakip olarak Irelia'nın R'sine yakalanırsan bıçaklar kaybolana kadar beklemek en iyisidir; bu yüzden R'yi kaçış yollarını kesmek için kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Akali'ye karşı",
+    "aciklama": "Akali sise girince E'yi isabet ettirmek zordur; onun E'sini bekle ve sana atıldığında E ile sersemlet ya da W kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Poppy'ye dikkat",
+    "aciklama": "Poppy'nin W'si Q atılımını keser; W'si bekleme süresindeyken savaş.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Poppy",
+     "plan": "W'si atılımını keser; W bekleme süresindeyken savaş."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Dayanıklılığı ve susturması Q sıfırlamalarını keser; R'si ile infaz edebilir."
+    },
+    {
+     "sampiyon": "Patlama hasarlı rakipler",
+     "plan": "Yüklerin dolmadan savaşırsan kaybedersin; W'yi patlama hasarına sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kırılgan menzilli orta koridorcular",
+     "plan": "Minyonlar üzerinden atılıp yeteneklerini atlatarak öldürürsün."
+    },
+    {
+     "sampiyon": "Patlama hasarı düşük tanklar",
+     "plan": "Dört yükle uzun düellolarda üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ve E ile birden fazla rakibi işaretleyip zincirleme Q ile taşıyıcılara ulaş.",
+   "E ile birden fazla rakibi sersemletmeye çalış.",
+   "Savaşa girince seni hedef alacaklar; W'yi patlama hasarı için sakla.",
+   "Kenar koridorda baskı çoğu zaman takım savaşından değerlidir."
+  ],
+  "makro": [
+   "Kenar koridorda baskı kur ve rakibi seni durdurmak için iki kişi göndermeye zorla.",
+   "Minyonların yanında savaş; minyonlar senin hareketliliğindir.",
+   "Kırılgan menzilli orta koridorculara karşı seçildiğinde en güçlüsün."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q sıfırlama",
+    "hedef": "Antrenman Modu'nda düşük canlı minyonlara Q atıp sıfırlamayı alıştır."
+   },
+   {
+    "adim": "2. Dört yük",
+    "hedef": "Minyonlar üzerinden dört yük toplayıp rakibe girmeyi alıştır."
+   },
+   {
+    "adim": "3. E yerleşimi",
+    "hedef": "İki bıçağı kuklanın iki yanına koyarak sersemlet."
+   },
+   {
+    "adim": "4. Tam saldırı",
+    "hedef": "E - R - Q - E - Q zincirini akıcı hale getir."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta dört yük olmadan savaşa girmemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Yükler dolmadan savaşa girmek.",
+   "Q'yu canı yüksek minyona atıp sıfırlamayı kaçırmak.",
+   "Minyon yokken açık alanda savaşmak.",
+   "W'yi rastgele kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Irelia",
+    "url": "https://wiki.leagueoflegends.com/Irelia"
+   },
+   {
+    "ad": "League of Legends Wiki: Irelia/Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Irelia/Strategy"
+   },
+   {
+    "ad": "Acee1's Irelia Guide, All Matchups (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-16-acee1s-irelia-guide-650579"
+   },
+   {
+    "ad": "Blade Dancer Guide for Beginners (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/blade-dancer-guide-top-mid-for-beginners-643262"
+   },
+   {
+    "ad": "Irelia Top Lane Challenger Guide (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/irelia-53d055c7"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
