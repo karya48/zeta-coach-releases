@@ -69,5 +69,293 @@
   "Seviye 6: R ile tek kombo.",
   "İlk ölümcül eşya sonrası patlama.",
   "Orta oyun: yan koridor suikastları."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Zed, gölgeleriyle birlikte saldıran ve hedefini tek kombo ile silen bir enerji kullanan suikastçıdır; orta koridorda oynanır. Pasifi Zayıflara Hor Bakış: canı yarının altındaki rakiplere yaptığın saldırı azami canlarına bağlı ek büyü hasarı verir; aynı hedefe karşı bekleme süresi vardır. Q (Keskin Shuriken) sen ve gölgelerin ileri doğru bir shuriken fırlatırsınız; ilk vurulan hedef tam, sonrakiler daha az hasar alır. W (Canlı Gölge) gölgeni ileri gönderirsin; gölge birkaç saniye yerinde durur ve Q ile E'ni taklit eder. Tekrar basarak gölgeyle yer değiştirirsin. E (Gölge Kesiği) sen ve gölgelerin etrafınızda döner; vurduğun rakiplere hasar verir, gölge vuruşları yavaşlatır. E ile şampiyon vurmak W'nin bekleme süresini azaltır. R (Ölüm İşareti) hedeflenemez olup bir rakip şampiyona atılır ve onu işaretlersin; arkanda bir gölge kalır. Birkaç saniye sonra işaret patlar ve bu sürede verdiğin hasarın bir kısmını tekrar vurur. Tekrar basarak R gölgesiyle yer değiştirirsin.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce W - E - Q dürtmesini, sonra R - saldırı - E - Q - saldırı tam saldırısını öğren. W'yi kaçış için saklamayı unutma.",
+   "tavan": "Usta bir Zed W ve R gölgelerini hedefin yanına dizip üçlü shuriken vurur, R'yi hedefli yetenekleri savuşturmak için kullanır, Q animasyonu sırasında Sıçra ile menzil uzatır, R ile girip hemen W ile kaçıp Q-E sonrası R ile geri dönerek pasif saldırısını yapar ve kuleye dalarken W-E-R ile inip Q, saldırı ve R ile çıkar.",
+   "guclu": [
+    "Tek hedefe çok yüksek patlama",
+    "W ve R ile hareketlilik",
+    "R ile hedefli yetenekleri savuşturma",
+    "Enerji ile mana sorunu yok"
+   ],
+   "zayif": [
+    "Tanklar ve zırh biriktirene karşı zayıf",
+    "Sert kontrol etkili takımlara karşı zorlanır",
+    "Zhonya gibi dokunulmazlık etkilerine karşı zayıf",
+    "R yokken hedefli yeteneklere açık"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "W - E - Q dürtmeleri."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tam saldırı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Gezintiler ve suikastlar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Tanklara ve korumalı takımlara karşı zorlanır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile minyon kes.",
+     "Q'yu minyonların arkasından değil doğrudan vur; aksi halde hasar düşer."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "W - E - Q ile dürt.",
+     "W'yi rakibin içine değil yanına at."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R - saldırı - E - Q - saldırı - Tutuşturma.",
+     "Rakip ormancının yerini takip et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalga temizle.",
+   "W'yi gereksiz yere harcama; tek kaçışın.",
+   "Takım savaşına doğrudan girme.",
+   "Gezintilerle diğer koridorlara baskı kur."
+  ],
+  "takas": [
+   {
+    "ad": "W konumu",
+    "aciklama": "W'yi rakibin içine değil yanına at; rakipler gölgeden uzaklaşırken Q'yu yakalamak kolaylaşır."
+   },
+   {
+    "ad": "Üçlü shuriken",
+    "aciklama": "W ve R gölgelerini hedefe dizip üç shurikeni aynı anda vur."
+   },
+   {
+    "ad": "E ve W",
+    "aciklama": "E ile şampiyon vurmak W'nin bekleme süresini azaltır."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Canı yarının altındaki rakiplere saldırı ek hasar verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel dürtme",
+    "tuslar": [
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "W ve hemen E ve Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hızlı dürtme",
+    "tuslar": [
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "W - E - Q'dan hızlı; geri çekilmen gerekiyorsa kullan.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "R",
+     "AA",
+     "E",
+     "Q",
+     "AA",
+     "Tutuşturma"
+    ],
+    "aciklama": "R, saldırı, E, Q, saldırı ve Tutuşturma.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kule dalışı",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "W, E, R, inince Q, saldırı ve hemen R ile çık.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Faker'ın kaçışı",
+    "tuslar": [
+     "R",
+     "W",
+     "W",
+     "E",
+     "Q",
+     "R",
+     "AA",
+     "F"
+    ],
+    "aciklama": "Yakındayken R, hemen W ile kaç ve yer değiştir, E-Q, R ile geri dön, pasif saldırısı ve Sıçra ile kaç.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q animasyonu sırasında Sıçra kullan, ardından hızla E ve saldırı.",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - saldırı",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Yakındayken E ve saldırıyı aynı anda yap, hemen Q.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R savuşturma",
+    "aciklama": "R'yi kullanırken hedeflenemezsin; önemli hedefli yetenekleri savuşturmak için kullan.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Takım savaşı",
+    "aciklama": "Takım savaşında R ile ön hattı hedefle, W ile arka hatta git, Q-W, E ve R ile güvene dön.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Zhonya",
+    "aciklama": "R işaretini Zhonya gibi dokunulmazlık etkileri boşa çıkarabilir; R'yi buna göre zamanla.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Dürtme ile öldürme",
+    "aciklama": "Dürtmeyle yeterince can aldıysan gölgeyle yer değiştirip saldırı ve Tutuşturma ile öldür.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Tanklar ve zırh biriktirenler",
+     "plan": "Dürt ve suikastı taşıyıcılara sakla."
+    },
+    {
+     "sampiyon": "Sert kontrol etkili takımlar",
+     "plan": "W'yi kaçış için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz kırılgan şampiyonlar",
+     "plan": "R ile tam saldırı."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Doğrudan savaşa girme.",
+   "R ile taşıyıcıları hedef al.",
+   "W ve R gölgeleriyle kaç.",
+   "Yan koridordan baskı kur."
+  ],
+  "makro": [
+   "Gezintilerle kartopu kur.",
+   "Rakip ormancıyı takip et.",
+   "Yan koridorda ayrık itiş."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W - E - Q",
+    "hedef": "Antrenman Modu'nda dürtmeyi alıştır."
+   },
+   {
+    "adim": "2. Üçlü shuriken",
+    "hedef": "W ve R gölgeleriyle üçlü shuriken alıştır."
+   },
+   {
+    "adim": "3. R savuşturma",
+    "hedef": "R ile yetenek savuşturmayı alıştır."
+   },
+   {
+    "adim": "4. Q - Sıçra",
+    "hedef": "Q animasyonunda Sıçra'yı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W'yi kaçış için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi boşa harcamak.",
+   "Q'yu minyonların arkasından vurmak.",
+   "Takım savaşına doğrudan girmek.",
+   "Rakip ormancıyı takip etmemek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Master Your Shadows",
+    "url": "https://www.mobafire.com/league-of-legends/build/master-your-shadows-aikozed-grandmaster-652800"
+   },
+   {
+    "ad": "Mobalytics: Zed kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Zed/combos"
+   },
+   {
+    "ad": "MOBAfire: ACEE1's Zed Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/all-matchups-26-18-acee1s-zed-guide-650580"
+   },
+   {
+    "ad": "Mobalytics: Zed kombolar (ileri)",
+    "url": "https://mobalytics.gg/lol/champions/zed/combos?tl=40"
+   },
+   {
+    "ad": "LoL Wiki: Zed Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Zed/Strategy?oldid=3841286"
+   },
+   {
+    "ad": "MOBAfire: Comprehensive Zed Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/comprehensive-zed-guide-508086"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
