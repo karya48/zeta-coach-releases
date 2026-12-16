@@ -68,5 +68,285 @@
   "Erken oyun: taretlerle koridor baskısı.",
   "Seviye 6: yükseltilmiş yeteneklerle patlama.",
   "Kuşatma ve savunmada bölge kontrolü."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Heimerdinger, yere kurduğu kulelerle bölge kontrol eden ve kuşatma yapan bir büyücüdür. Pasifi müttefik kulelerin ve kendi kulelerinin yakınında hareket hızı verir. Q en fazla üç kule kurar; kuleler yakındaki rakiplere ateş eder ve dolunca güçlü bir ışın atar, sen uzaklaşırsan kapanırlar. W imleçte birleşen roketler atar; şampiyona isabet eden her roket yakındaki kulelerin ışınını doldurur. E bir el bombası atar: tam isabet edeni sersemletir, çevresini yavaşlatır ve kulelerin ışınını tamamen doldurur. R bir sonraki temel yeteneğini çok güçlendirir: dev bir kule, roket fırtınası ya da zincirleme sersemleten bombalar.",
+   "zorluk": "Orta-zor",
+   "ogrenme": "Kuleleri birbirini destekleyecek şekilde dalga yanına kurmak, E ile sersemletip kulelerin ışınını doldurmak ve W ile dürtmek ilk adımlardır.",
+   "tavan": "Usta bir Heimerdinger kuleleri rakibin alan hasarına göre ayrı ya da toplu kurar, E havadayken kule kurarak kuleye anında ışın kazandırır, R'yi rakip ve takım durumuna göre doğru yeteneğe harcar, gerekirse R'yi 3 saniye sonra iptal edip bekleme süresini korur ve her zaman en az bir kule yükünü savaş için saklar.",
+   "guclu": [
+    "Kulelerle güçlü bölge kontrolü ve kuşatma",
+    "Yakın dövüşçülere karşı çok güçlü koridor",
+    "E ile alan sersemletmesi",
+    "R ile çok yönlü güçlendirmeler"
+   ],
+   "zayif": [
+    "Çok kırılgan; suikastçılara ve atılımlara karşı savunmasız",
+    "Baskınlara çok açık",
+    "Kuleler alan hasarıyla hızla yıkılabilir",
+    "Açık alanda kuleler kurulmadan zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Kulelerle koridoru kontrol et ve yakın dövüşçüleri cezalandır."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile güçlendirilmiş yetenekler; R - E zinciri ya da R - W patlaması."
+   },
+   {
+    "evre": "Seviye 11",
+    "durum": "çok güçlü",
+    "not": "R'ye ikinci puan gücünü büyük ölçüde artırır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Kuşatma ve hedef savunmasında güçlü, açık alan savaşlarında zayıf."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Kuleleri dalganın yanına kur; kuleler senin hedeflerine ve sana saldıranlara öncelik verir.",
+     "Kuleleri rakibin alan hasarına göre ayrı ya da birbirini destekleyecek şekilde kur."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile sersemlet: kulelerin ışını dolar, ardından W ile dürt.",
+     "Rakip ormancı baskına gelirse kulelerinin yanında kal ve E'yi sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakip tam saldırıya gelirse R ile dev kule kur, E ile sersemlet, Q, W.",
+     "Ormancın baskına gelirse R ile güçlendirilmiş E kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kulelerle dalgayı ittir ve kule plakalarını topla.",
+   "Rakip dolaşırsa peşinden gitme; dalgayı ittirip kule plakası al.",
+   "Her zaman savaş için en az bir kule yükü sakla.",
+   "Hedeflerden önce kuleleri çukur çevresine kur."
+  ],
+  "takas": [
+   {
+    "ad": "Kule ışını",
+    "aciklama": "W roketleri her şampiyon isabetinde kulelerin ışınını %20 doldurur; E isabeti tamamen doldurur. Işın dolunca kule güçlü bir delici atış yapar."
+   },
+   {
+    "ad": "Kule menzili",
+    "aciklama": "Kulelerden yaklaşık 1000 birimden fazla uzaklaşırsan kapanırlar; savaşları kulelerinin yanında yap."
+   },
+   {
+    "ad": "E merkezi",
+    "aciklama": "E tam isabet eden rakibi sersemletir, çevresindekileri yavaşlatır. E'yi rakibin biraz önüne at ki merkezde kalsın."
+   },
+   {
+    "ad": "R iptali",
+    "aciklama": "R'yi 3 saniye sonra yeniden basarak iptal edersen bekleme süresi iade edilir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E ile sersemlet, kule kur, W ile dürt ve saldır.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hava kulesi",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E havadayken hızla kule kur: E isabet ederse yeni kule anında ışın kazanır.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Savunma",
+    "tuslar": [
+     "Q",
+     "Q",
+     "Q",
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Üç kule kur, E ile sersemlet, R ile dev kule kur, saldır ve W.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E'yi at ve Sıçra ile hedefe yaklaş, hemen Q, W ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - E takım savaşı",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "Takım savaşında R ile güçlendirilmiş E birden fazla rakibi sersemletir ve tüm kulelerin ışınını doldurur.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E havadayken kule",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E havadayken kule kurmak, isabet anında yeni kulenin de ışınını doldurur.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kule yükü",
+    "aciklama": "Kuleler zamanla yük kazanır (en fazla 3); savaş için en az bir yük sakla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kule hedefi",
+    "aciklama": "Kuleler senin vurduğun hedefe ve sana saldıranlara öncelik verir; rakibe saldırarak kuleleri yönlendir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kule hasarı",
+    "aciklama": "Kuleler binalara yarı hasar verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Irelia'ya karşı",
+    "aciklama": "Irelia tam saldırıya geldiğinde R ile dev kule ve Q, ona atladığında yakından E, sonra Q ve W kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fizz'e karşı",
+    "aciklama": "Fizz'in E'si hazırken E atma; E'si ve Q'su bombayı atlatabilir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Neeko",
+     "plan": "E'si minyonlar ve kulelerin içinden geçip seni sersemletir; kaçmak için hazır ol."
+    },
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "Kulelerini uzaktan yıkabilirler; kuleleri dağıt."
+    },
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "E'yi onlar atıldığında kullan ve kulelerinin yanında kal."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Kuleler ve E ile koridoru kilitlersin."
+    },
+    {
+     "sampiyon": "Taliyah",
+     "plan": "E'sini kullanmak için yaklaştığında önce E ile sersemlet, sonra Q ve W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Savaş başlamadan önce kuleleri kur.",
+   "R ile güçlendirilmiş E ile birden fazla rakibi sersemlet.",
+   "Kulelerinin yanında kal; uzaklaşırsan kapanırlar.",
+   "Dar alanlarda ve hedef çukurlarında savaşmayı tercih et."
+  ],
+  "makro": [
+   "Kule plakalarını kulelerinle hızla al.",
+   "Hedeflerden önce kuleleri çukur çevresine kur.",
+   "Görüşsüz alanlardan geçme; çok kırılgansın."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kule yerleşimi",
+    "hedef": "Antrenman Modu'nda kuleleri dalgayı ve birbirini destekleyecek şekilde kur."
+   },
+   {
+    "adim": "2. E merkezi",
+    "hedef": "Hareket eden kuklaya E'yi merkezden isabet ettir."
+   },
+   {
+    "adim": "3. E - Q",
+    "hedef": "E havadayken kule kurmayı alıştır."
+   },
+   {
+    "adim": "4. R seçimi",
+    "hedef": "R'nin üç güçlendirmesini dene ve farklarını öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta savaş için kule yükü saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Tüm kule yüklerini harcayıp savaşta kulesiz kalmak.",
+   "Kulelerden uzaklaşıp onları kapatmak.",
+   "Kuleleri alan hasarı olan rakibe karşı tek noktaya kurmak.",
+   "Görüşsüz alanlara girip yakalanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Heimerdinger",
+    "url": "https://wiki.leagueoflegends.com/Heimerdinger"
+   },
+   {
+    "ad": "In-Depth Heimerdinger Guide, Mid/Top/Bot/Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-11-in-depth-heimerdinger-guide-mid-top-bot-support-616072"
+   },
+   {
+    "ad": "Diamond Midlane Heimerdinger In-Depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/9-8-s8-s9-diamond-midlane-heimerdinger-in-depth-guide-547594"
+   },
+   {
+    "ad": "Mid-Lane Heimer Guide by thefeedski (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/mid-lane-heimer-guide-carry-to-diamond-538032"
+   },
+   {
+    "ad": "Mobalytics: Heimerdinger kombolar",
+    "url": "https://mobalytics.gg/lol/champions/heimerdinger/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
