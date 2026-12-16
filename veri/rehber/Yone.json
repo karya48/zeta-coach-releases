@@ -72,5 +72,296 @@
   "İki kritik eşya sonrası güç sıçraması.",
   "Seviye 6: R ile takım savaşı.",
   "Ruh formu ile güvenli dalışlar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Yone, ruhunu bedeninden ayırarak savaşan ve iki kılıç kullanan bir kritik vuruş dövüşçüsüdür; orta ve üst koridorda oynanır. Pasifi Avcının Yolu: her ikinci saldırın büyü hasarı verir ve kritik vuruş şansın artar. Q (Ölümlü Çelik) ileri saplama yaparsın; rakibe vurursan bir yük kazanırsın, iki yükten sonraki Q (Q3) ileri atılıp vurduğu rakipleri havaya kaldırır. W (Ruh Yarığı) önünde bir koni alanına rakiplerin azami canına bağlı hasar verirsin ve vurduğun şampiyon sayısına göre kalkan kazanırsın. E (Serbest Ruh) ruh formuna girersin; bedenin yerinde kalır ve zamanla hızın artar. Süre bitince ya da tekrar basınca bedenine dönersin ve ruh formundayken verdiğin hasarın bir kısmı rakiplere tekrar vurulur. R (Mühürlü Kader) bir hat boyunca tüm rakiplere vurur, vurduğun son şampiyonun arkasına ışınlanır ve rakipleri kendine doğru çekip havaya kaldırırsın.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce Q - saldırı - Q - saldırı - Q3 - W takasını, sonra E ile dalıp kombo yapıp güvenle bedene dönmeyi öğren. R'yi birden fazla rakibi hizalayacak açıdan kullanmayı alıştır.",
+   "tavan": "Usta bir Yone Q3'ü rakibin görmediği yerde hazırlar, E hızıyla R için iyi açı bulur, Q3 animasyonu sırasında Sıçra ile yönünü değiştirerek rakibi şaşırtır, E dönüş hasarının öldürme işaretini (kırık kalp simgesi) görüp tam o anda bedenine döner ve Yasuo'nun aksine savaşın sonunda E dönüşünü kaçış olarak saklar.",
+   "guclu": [
+    "Yüksek patlama ve toplu kontrol",
+    "E ile güvenli takaslar",
+    "Q3 - R ile çoklu hedef",
+    "Geç oyunda güçlü"
+   ],
+   "zayif": [
+    "Kontrol etkilerine karşı E sırasında savunmasız",
+    "Kalkanlar ve rüzgar duvarlarına karşı zorlanır",
+    "Mekanik olarak zor",
+    "Erken oyunda bazı eşleşmelerde zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürtme ve kısa takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile tam saldırı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Kritik eşyalarla güçlenir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Seviye 16 ve tamamlanmış eşyalarla nişancıları tek seferde siler."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Kurbağa ya da golemlerden Q yükü alıp koridora Q3 ile başla.",
+     "Q ile dürt."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile dal, Q ve W ile kontrol ve hasar, ardından güvenle dön.",
+     "Q - saldırı - Q - saldırı - Q3 - W takası."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - Q - Q3 - R ile tam saldırı.",
+     "E ile gizlice gezinti yap."
+    ]
+   }
+  ],
+  "dalga": [
+   "Nesnelerden önce Q3 hazırla.",
+   "E ile görüş dışında gezinti yap.",
+   "Kontrol etkilerine karşı E'yi tepki olarak sakla.",
+   "Kalkanlı ve rüzgar duvarlı rakiplerde önce yetenekleri harcat."
+  ],
+  "takas": [
+   {
+    "ad": "E dönüşü",
+    "aciklama": "E sonunda bedene dönerken ruh formunda verdiğin hasarın bir kısmı tekrar vurulur."
+   },
+   {
+    "ad": "Kırık kalp",
+    "aciklama": "Hasar işareti kırık kalbe dönerse E dönüşü hedefi öldürür."
+   },
+   {
+    "ad": "Q3 hazır",
+    "aciklama": "Q3'ü hazırlayıp tutmak R ile garantili kontrol sağlar."
+   },
+   {
+    "ad": "E hızı",
+    "aciklama": "Ruh formunda zamanla daha çok hız kazanırsın."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q3",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q yükleri, Q3 ile havaya kaldır, W ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 7
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q3",
+     "R",
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "E ile dal, Q'lar, Q3, R, W, saldırı ve E ile dön.",
+    "seviye": "orta",
+    "kaynak": 7
+   },
+   {
+    "ad": "Hazır Q3",
+    "tuslar": [
+     "Q3 (hazır)",
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Q3'ü hazırla, E ile yaklaş, hemen R, düşerken W ve Q; E dönüşü bitirir.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "E",
+     "F",
+     "R",
+     "Q",
+     "W",
+     "AA",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "E, Sıçra ve birden çok hedefe R, Q, W, saldırılar, Q ve E ile dön.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q3 - Sıçra",
+    "tuslar": [
+     "Q3",
+     "F"
+    ],
+    "aciklama": "Q3 atılması sırasında Sıçra ile yönünü değiştir; isabet ederse R garantili takip olur.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q3 - Sıçra - R",
+    "tuslar": [
+     "Q3",
+     "F",
+     "R"
+    ],
+    "aciklama": "Q3 sırasında Sıçra ve ardından R.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E açısı",
+    "aciklama": "E hızıyla R için birden fazla rakibi hizalayacak açı bul; R isabet ederse rakipler Q3'üne çekilir.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Ön Q3",
+    "aciklama": "Kurbağa ya da golemlerden Q yükü alıp koridora Q3 ile başla; çoğu rakip bunu gözden kaçırır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Nesne arkası",
+    "aciklama": "Nesnelerden Q yükü al ve ejderha ya da Baron çukurunun arkasındaki rakiplere E, Q3, R yap.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R ile kaçış",
+    "aciklama": "R'yi kaçış için kullanabilirsin ama engellenmeyeceğinden emin ol; gerekirse Sıçra ya da Q3 ile birleştir.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Sert kontrol etkili rakipler",
+     "plan": "E'yi tepki olarak sakla."
+    },
+    {
+     "sampiyon": "Kalkan ve rüzgar duvarı",
+     "plan": "R'den önce yetenekleri harcat."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kaçışsız rakipler",
+     "plan": "Q3 ve R ile kontrol."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Q3'ü hazırla ve R ile birden fazla rakibe vur.",
+   "E ile dalıp güvenle dön.",
+   "W ile kalkan kazan.",
+   "Önce kilit yetenekleri harcat."
+  ],
+  "makro": [
+   "Nesnelerden önce Q3 hazırla.",
+   "E ile gezinti yap.",
+   "Geç oyunda nişancıları hedef al."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q takası",
+    "hedef": "Antrenman Modu'nda Q - saldırı - Q3 - W takasını alıştır."
+   },
+   {
+    "adim": "2. E dalış",
+    "hedef": "E ile dalıp güvenle dönmeyi alıştır."
+   },
+   {
+    "adim": "3. Q3 - Sıçra",
+    "hedef": "Q3 sırasında Sıçra ile yön değiştirmeyi alıştır."
+   },
+   {
+    "adim": "4. R açısı",
+    "hedef": "Birden çok hedefi R ile hizalamayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "E ile dalıp kontrol etkilerine yakalanmak.",
+   "R'yi rüzgar duvarı ya da kalkana harcamak.",
+   "Q3 hazırlamadan savaşa girmek.",
+   "Kaçış için E dönüşünü erken harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "WhatIfGaming: Yone Combos",
+    "url": "https://whatifgaming.com/?p=93239"
+   },
+   {
+    "ad": "MOBAfire: Guide to Carry Yone Top",
+    "url": "https://mobafire.com/league-of-legends/build/season-12-guide-to-carry-yone-top-606870"
+   },
+   {
+    "ad": "Mobalytics: Yone kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Yone/combos"
+   },
+   {
+    "ad": "lolstats: Yone Guide",
+    "url": "https://lolstats.gg/champions/yone/guide"
+   },
+   {
+    "ad": "PC Gamer: Yone",
+    "url": "https://www.pcgamer.com/lol-yone-build-abilities-runes-release-date"
+   },
+   {
+    "ad": "MOBAfire: Final Form Edgelord",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-become-a-final-form-edgelord-622781"
+   },
+   {
+    "ad": "1v9: Yone Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-yone-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "Dot Esports: Yone",
+    "url": "https://dotesports.com/?p=286184"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
