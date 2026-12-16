@@ -82,5 +82,273 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Nether Blade"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kassadin, erken oyunda zayıf ama seviye 16'da neredeyse durdurulamaz hale gelen, kısa bekleme süreli R ile sürekli ışınlanan bir büyücü-suikastçıdır. Pasifi büyü hasarını azaltır ve birimlerin içinden geçmesini sağlar. Q hedefe hasar verir, kanallamaları keser ve sana büyü hasarına karşı kalkan verir. W pasif olarak saldırılara büyü hasarı ekler; aktif olarak bir sonraki saldırıya büyük hasar verir ve eksik manayı yeniler. E yakındaki yetenek kullanımlarıyla bekleme süresi kısalan, öndeki koniye hasar verip yavaşlatan bir dalgadır. R kısa mesafeye ışınlanıp hasar verir; art arda kullanıldıkça mana maliyeti ve hasarı artar.",
+   "zorluk": "Zor",
+   "ogrenme": "Erken oyunda hayatta kalıp çiftçilik yapmak, W ile minyonlara saldırarak mana yenilemek ve R'yi seviye 6'dan sonra takas ve kaçış için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Kassadin büyücülere karşı Q kalkanıyla takasları kazanır, R'yi animasyon sırasında Sıçra ile birleştirerek daha uzağa ışınlanır, R yüklerini mana yönetimiyle dengeler, seviye 16'ya kadar oyunu güvenle götürür ve geç oyunda R ile art arda ışınlanarak taşıyıcıları avlar.",
+   "guclu": [
+    "Geç oyunun en güçlü ölçeklenen şampiyonlarından",
+    "R ile sürekli ışınlanma ve hareketlilik",
+    "Q kalkanı ve pasifle büyücülere karşı dayanıklı",
+    "Q ile kanallı yetenekleri kesme"
+   ],
+   "zayif": [
+    "Seviye 6'dan önce çok zayıf",
+    "Saldırı hasarlı rakiplere karşı zorlanır",
+    "Erken dalga temizliği zayıf",
+    "Çok geride kalırsa geri dönmesi zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Hayatta kal ve çiftçilik yap; Doran's Shield ve İkinci Rüzgar gibi seçimlerle zor eşleşmeleri atlat."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "R ile takas ve kaçış; daha agresif oynayabilirsin."
+   },
+   {
+    "evre": "Seviye 11",
+    "durum": "güçlü",
+    "not": "R'nin ikinci seviyesi ile bekleme süresi kısalır, dolaşma gücü artar."
+   },
+   {
+    "evre": "Seviye 16",
+    "durum": "çok güçlü",
+    "not": "R'nin üçüncü seviyesiyle neredeyse durdurulamazsın."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-5",
+    "yap": [
+     "Hayatta kalmaya odaklan; erken baskı kuramazsın.",
+     "W ile minyonlara saldırarak mana yenile ve kule altında son vuruş al.",
+     "Büyücülere karşı Q ile dürt ve kalkanınla takası kazan."
+    ]
+   },
+   {
+    "evre": "Seviye 6-10",
+    "yap": [
+     "R ile takas: R ile yaklaş, E ile yavaşlat ve Q, sonra geri çekil.",
+     "Kule altında Q ve E kullanıp hemen R ile çık."
+    ]
+   },
+   {
+    "evre": "Seviye 11 sonrası",
+    "yap": [
+     "R ile dolaş ve yan koridorlara yardım et.",
+     "Seviye 16'ya ulaşana kadar riskli savaşlardan kaçın."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken dalga temizliğin zayıf; W ile son vuruş al ve kule altında güvende kal.",
+   "E maksimuma geldikçe dalga temizliğin artar.",
+   "Seviye 11'den sonra R ile dolaş.",
+   "Seviye 16'dan sonra kenar koridor ve takım savaşlarında baskı kur."
+  ],
+  "takas": [
+   {
+    "ad": "Q kalkanı",
+    "aciklama": "Q hedefe hasar verir ve sana büyü hasarına karşı kalkan verir; büyücülerin dürtmesine karşı kullan."
+   },
+   {
+    "ad": "E şarjı",
+    "aciklama": "E'nin bekleme süresi sen ya da yakındaki şampiyonlar yetenek kullandıkça kısalır; savaşlarda sık kullanılır."
+   },
+   {
+    "ad": "R yükleri",
+    "aciklama": "R art arda kullanıldıkça hasarı ve mana maliyeti artar; savaşlarda birden fazla R ile büyük patlama, ama manayı yönet."
+   },
+   {
+    "ad": "W mana",
+    "aciklama": "W'nin aktifi eksik manayı yeniler; şampiyonlara karşı daha fazla yeniler."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "E ile yavaşlat ve hemen Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R ile takas",
+    "tuslar": [
+     "R",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R ile E menziline ışınlan, hemen E ve Q, sonra geri çekil.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "R",
+     "AA",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R ile yakına ışınlan, saldırı - W, E ve Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Suikast",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Q ve E'yi hemen kullan, R'den hemen önce W'yi aç ve inişte güçlendirilmiş saldırı.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R animasyonu sırasında Sıçra ile daha uzağa ışınlan, W ve saldırı, E ve Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R sırasında Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R'nin kullanım süresi sırasında Sıçra kullanarak daha uzağa ışınlanabilirsin.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E şarjı ve görünmezlik",
+    "aciklama": "Hedeflenemez şampiyonların yetenek kullanımları E'nin bekleme süresini kısaltmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R yük süresi",
+    "aciklama": "R'ye ping atarak yüklerinin kalan süresini takımına gösterebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Seviye 1'de yetenek alma",
+    "aciklama": "Bazı ustalar seviye 1'de hiçbir yetenek almadan bekleyip ilk takasa göre karar verir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kule altı",
+    "aciklama": "Kule altında Q ve E ile hasar verip hemen R ile çık.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Saldırı hasarlı orta koridorcular",
+     "plan": "Talon, Zed ve Pantheon gibi rakiplere karşı pasif işe yaramaz; zırh al ve hayatta kal."
+    },
+    {
+     "sampiyon": "Erken baskıcı rakipler",
+     "plan": "Seviye 6'ya kadar kule altında güvenle çiftçilik yap."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Büyücüler",
+     "plan": "Pasifin ve Q kalkanınla takaslarını kazanırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Seviye 16'dan önce dikkatli ol; sonra R ile taşıyıcılara atla.",
+   "R ile art arda ışınlanarak hem hasar ver hem kaç.",
+   "Q ile kanallı yetenekleri kes.",
+   "Kontrol yeteneklerine karşı R ile pozisyon değiştir."
+  ],
+  "makro": [
+   "Erken oyunda hayatta kal ve çiftçilik yap.",
+   "Seviye 11'den itibaren dolaş.",
+   "Seviye 16'dan sonra kenar koridorda ve takım savaşlarında baskı kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Antrenman Modu'nda E ve Q kombosunu alıştır."
+   },
+   {
+    "adim": "2. R yükleri",
+    "hedef": "R'yi art arda kullanıp hasar ve mana artışını gözle."
+   },
+   {
+    "adim": "3. R - Sıçra",
+    "hedef": "R animasyonu sırasında Sıçra kullanmayı alıştır."
+   },
+   {
+    "adim": "4. W mana",
+    "hedef": "W ile minyonlara saldırarak mana yenilemeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta erken oyunda hayatta kalmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Seviye 6'dan önce agresif oynamak.",
+   "R'yi art arda kullanıp manasız kalmak.",
+   "Saldırı hasarlı rakiplere karşı zırh almamak.",
+   "Seviye 16'dan önce riskli savaşlara girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kassadin",
+    "url": "https://wiki.leagueoflegends.com/Kassadin"
+   },
+   {
+    "ad": "Rank 1 Kassadin Complete Guide by xblademojo (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/602685"
+   },
+   {
+    "ad": "Kassadin by Awcys, Challenger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kassadin-by-awcys-560263"
+   },
+   {
+    "ad": "Skill Capped: Kassadin Mid Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kassadin/mid/build-1"
+   },
+   {
+    "ad": "Tacter: Kassadin Mid rehberi",
+    "url": "https://www.tacter.com/lol/guides/kassadin-mid-lane-build-guides-runes-items-and-abilities-616a2bc2"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
