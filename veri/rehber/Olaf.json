@@ -82,5 +82,275 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Tough It Out"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Olaf, canı azaldıkça güçlenen ve R'si açıkken kontrol yeteneklerine bağışık olan saldırgan bir dövüşçüdür; ormanda ve üst koridorda oynanır. Pasifi Çılgın Öfke: eksik canına göre saldırı hızı ve can çalma kazanırsın. Q bir baltayı hedef konuma fırlatır; yolundaki rakiplere hasar verir, zırhlarını düşürür ve onları yavaşlatır. Balta yerde kalır; onu alırsan Q'nun bekleme süresi neredeyse sıfırlanır. Q'yu kullandığında yakındaki canavarlar seni engelleyemez. W saldırı hızı ve eksik canına göre artan bir kalkan verir; saldırını sıfırlar. E hedefe gerçek hasar verir ama senin de canından gider; hedefi öldürürse can maliyeti geri gelir. Saldırıların E'nin bekleme süresini kısaltır. R pasif olarak zırh ve büyü direnci verir; aktif olarak birkaç saniye boyunca kontrol etkilerini temizler, sana bağışıklık ve saldırı gücü verir; rakip şampiyonlara doğru hızlanırsın.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q'yu rakibin arkasına atıp baltayı alırken saldırmak, saldırı - W - saldırı ile saldırıyı sıfırlamak ve R'yi rakip kontrol yetenekleri geldiğinde kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Olaf iki baltayı yerde tutup art arda Q atar, baltayı rakibin arkasına atıp saldırırken ona doğru yürür, R'yi rakibin kilit kontrolüne karşı tam zamanında açar ve E ile minyonları öldürerek can kaybetmeden bekleme süresini kısaltır.",
+   "guclu": [
+    "R ile kontrol bağışıklığı",
+    "Q ile sürekli yavaşlatma",
+    "E ile gerçek hasar",
+    "Çok hızlı orman temizliği"
+   ],
+   "zayif": [
+    "R yokken kontrollere açık ve hareketsiz",
+    "Geç oyunda zayıflar",
+    "Uzaklaştırılmaya karşı savunmasız",
+    "E kendi canından yer"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "çok güçlü",
+    "not": "Erken düellolar ve istilalar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile kontrol bağışıklığıyla baskınlar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Taşıyıcılara dalış."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Gerideyken ya da geç oyunda zorlanırsın; R ile destekçi ya da taşıyıcı al."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Baltaları atıp alarak kampları çok hızlı temizle.",
+     "Q'yu kampların arkasına atıp alırken saldır."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Q'yu rakibin arkasına at, saldır ve E; baltayı alıp tekrar Q.",
+     "Seviye 6 öncesi rakibin kontrol yeteneklerine dikkat et."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q isabet ederse R ile gir, W - E - saldırı, baltayı al ve Q.",
+     "R'yi rakip kontrolü geldiği anda aç."
+    ]
+   }
+  ],
+  "dalga": [
+   "Baltayı dalganın içinden atıp alarak dalgayı hızla temizle.",
+   "Erken oyunda düelloları ara.",
+   "R ile taşıyıcılara dal.",
+   "Oyunu geç oyuna kalmadan bitirmeye çalış."
+  ],
+  "takas": [
+   {
+    "ad": "Balta alma",
+    "aciklama": "Baltayı almak Q'nun bekleme süresini neredeyse sıfırlar; baltayı rakibin arkasına atıp ona doğru yürü."
+   },
+   {
+    "ad": "W sıfırlama",
+    "aciklama": "W saldırıyı sıfırlar; düşük canda daha büyük kalkan verir."
+   },
+   {
+    "ad": "E son vuruş",
+    "aciklama": "E ile minyon ya da hedef öldürürsen can kaybetmezsin."
+   },
+   {
+    "ad": "R zamanlaması",
+    "aciklama": "R'yi rakip kontrolüne karşı zamanla; kontrolleri temizler ve bağışıklık verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Normal savaş",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ve hemen saldırı, saldırı bitince Q, baltaya doğru yürürken saldır ve al.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Yakın baskın",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q - E hemen, baltaya doğru yürürken saldır, al ve tekrar Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "R all-in",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q isabet ederse R, menzile girince W - E - saldırı, baltayı al ve Q.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "İki balta",
+    "tuslar": [
+     "Q",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q at, bekleme süresi bitince tekrar Q ve ilk baltayı al; yerde iki balta tutarak art arda Q.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - W",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "W ile saldırıyı sıfırla.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sıçra ile balta",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R açıkken Sıçra ile baltayı alarak hasarı sürdür.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Balta mesafesi",
+    "aciklama": "Balta, hedeflenen menzilden yaklaşık 50 birim daha ileriye düşer; rakibin arkasına atmak için bunu kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "İki balta",
+    "aciklama": "Baltanın yerde kalma süresi düştükten sonra başlar; ilk baltayı almadan ikinciyi atabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yanıltma",
+    "aciklama": "Q at, baltayı alacakmış gibi yürü ve sonra yana çekilerek rakip yeteneklerinden kaç.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "E hızı",
+    "aciklama": "E'nin animasyonu saldırı hızınla hızlanır; canın azken (pasif saldırı hızı yüksekken) E daha hızlı çıkar.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzaklaştıran rakipler",
+     "plan": "R yokken hareketsizsin; R ile yaklaş."
+    },
+    {
+     "sampiyon": "Geç oyun ölçekleyicileri",
+     "plan": "Erken baskı ve kartopu etkisi yarat."
+    },
+    {
+     "sampiyon": "Fiora",
+     "plan": "Q - E ile kısa takas yap."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kontrol ağırlıklı takımlar",
+     "plan": "R ile kontrollerini boşa çıkar."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile ön hattı geç ve rakip taşıyıcıya dal.",
+   "Q ile sürekli yavaşlat.",
+   "E ile gerçek hasar ver.",
+   "Gerideysen en azından destekçiyi al."
+  ],
+  "makro": [
+   "Erken oyunda istila ve düello.",
+   "R ile taşıyıcılara dal.",
+   "Oyunu hızlı bitir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Balta",
+    "hedef": "Antrenman Modu'nda baltayı rakibin arkasına atıp almayı alıştır."
+   },
+   {
+    "adim": "2. W sıfırlama",
+    "hedef": "Saldırı - W - saldırı kombosunu alıştır."
+   },
+   {
+    "adim": "3. İki balta",
+    "hedef": "Yerde iki balta tutarak art arda Q atmayı alıştır."
+   },
+   {
+    "adim": "4. R zamanlaması",
+    "hedef": "R'yi kontrol geldiği anda açmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta balta alma ve R zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Baltayı rakibin önüne atıp mesafe yaratmak.",
+   "R'yi kontrol gelmeden boşa harcamak.",
+   "E ile canını gereksiz yere tüketmek.",
+   "Geç oyunda erken oyun gibi oynamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Olaf",
+    "url": "https://wiki.leagueoflegends.com/Olaf"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Olaf Strategy",
+    "url": "https://leagueoflegends.fandom.com/wiki/Olaf/Strategy"
+   },
+   {
+    "ad": "1Kings Olaf Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/1kings-olaf-guide-653397"
+   },
+   {
+    "ad": "Mobalytics: Olaf kombolar",
+    "url": "https://mobalytics.gg/lol/champions/olaf/combos"
+   },
+   {
+    "ad": "Olaf Top Guide S12 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/olaf-top-guide-s12-611928"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
