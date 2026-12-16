@@ -82,5 +82,287 @@
    "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Shunpo"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Katarina, öldürme ve asistlerle tüm temel yeteneklerinin bekleme süresi sıfırlanan, hançerlerle zincirleme ışınlanan bir suikastçıdır. Pasifi, yakın zamanda hasar verdiği bir rakip şampiyon öldüğünde Q, W ve E'yi sıfırlar ve R'nin bekleme süresini azaltır; yere düşen bir hançeri aldığında çevresine alan hasarı verir. Q bir hedefe hançer atar, yakındaki rakiplere seker ve ilk hedefin 350 birim arkasına düşer. W hız verir ve tepesine bir hançer atar. E bir birime ya da hançere ışınlanır ve en yakın rakibe vurur; bir hançeri alınca E'nin bekleme süresi büyük ölçüde azalır. R olduğu yerde kanallanıp çevresindeki en yakın üç rakip şampiyona çok sayıda hançer atar ve iyileşme azaltma uygular.",
+   "zorluk": "Çok zor",
+   "ogrenme": "Q hançerinin nereye düşeceğini (ilk hedefin arkasına) bilmek, E ile hançerin üzerine ışınlanıp onu almak ve takım savaşında sona kalıp öldürmelerle sıfırlanmak ilk adımlardır.",
+   "tavan": "Usta bir Katarina W'yi bastıktan yaklaşık 1,25 saniye sonra bir hedefe E atarak tam düşerken hançeri alır, hançer zamanlamalarını ezberleyip tam düştüğü anda üzerine ışınlanır, R'yi kontrol yetenekleri harcandıktan sonra kullanır, R'yi gerektiğinde iptal edip E ile hançere geçer ve takım savaşının sonunda sıfırlamalarla zincirleme öldürmeler yapar.",
+   "guclu": [
+    "Oyunun en güçlü sıfırlama mekaniği",
+    "E ile yüksek hareketlilik",
+    "R ile birden fazla rakibe yüksek hasar ve iyileşme azaltma",
+    "Takım savaşlarını temizleme gücü"
+   ],
+   "zayif": [
+    "R her türlü sert kontrolle kesilir",
+    "Hedefli kontrol yetenekleri onu zorlar",
+    "Mekanik olarak çok zor",
+    "Erken oyunda bazı eşleşmelerde zayıf"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürt, hançer yerleşimleriyle avantajlı takaslar ara."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile tam saldırı; tek bir öldürme sıfırlama zincirini başlatabilir."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Dolaşarak öldürmeler ve sıfırlamalar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşının sonunda temizleme gücü."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dürt; hançer ilk hedefin arkasına düşer.",
+     "Hançer yerleşimlerine göre takas yap: rakip hançere yakınsa E ile hançere ışınlan ve al."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q - E ile gir, iner inmez W, saldırılar ve hançere yaklaştığında E ile al.",
+     "Rakibin hedefli kontrolü hazırken girme."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q - E, iner inmez W ve R; R sonrası E ile Q hançerine geç ve bitir.",
+     "Yan koridorlara dolaş; tek bir öldürme seni sıfırlar."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalga temizliği orta düzeyde; Q ve W ile minyonları temizle.",
+   "Seviye 6'dan sonra dolaşarak yan koridorlarda öldürme ve sıfırlama ara.",
+   "Takım savaşlarında başlangıçta girme; rakip kontrolleri harcandıktan sonra gir.",
+   "Kule altında R'den kaçın; kule ve kontrol seni keser."
+  ],
+  "takas": [
+   {
+    "ad": "Hançer yeri",
+    "aciklama": "Q'nun hançeri seker ve her zaman ilk hedefin arkasına 350 birim uzağa düşer. Hançer düşmeden önce alan göstergesi görünür ve E ile hedeflenebilir."
+   },
+   {
+    "ad": "Hançer alma",
+    "aciklama": "Hançeri almak çevreye alan hasarı verir ve E'nin bekleme süresini büyük ölçüde azaltır. Önce rakibe E atıp sonra hançeri almak daha çok hasar verir."
+   },
+   {
+    "ad": "Sıfırlama",
+    "aciklama": "Yakın zamanda hasar verdiğin bir rakip ölürse Q, W ve E tamamen sıfırlanır ve R'nin bekleme süresi azalır; Katarina ölse bile sıfırlama gerçekleşir."
+   },
+   {
+    "ad": "R iptali",
+    "aciklama": "R her türlü sert kontrolle (sersemletme, havaya kaldırma, susturma, bastırma) kesilir; rakip kontrolleri harcanmadan R kullanma."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Seviye 6 öncesi",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ve hemen E, iner inmez W, saldırılar ve rakip hançere yaklaşınca E ile hançere geç.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R",
+     "E"
+    ],
+    "aciklama": "Q - E ile gir, iner inmez W ve R; R bittikten sonra E ile Q hançerine geç.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kat Life kombosu",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q - E, iner inmez W, ilk hançeri al, ikinci hançeri alırken E ile rakibe ışınlan ve R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Yanıltma",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "F",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q - E, W ve Sıçra ile uzaklaş; W hançeri hazır olunca E ile hançere geri dön ve R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "W - E sıfırlama",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "W'ye bas, yaklaşık 1,25 saniye bekle ve bir hedefe E at: hançer düştüğü anda üzerinde olup hemen alırsın.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R iptali",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R'yi gerektiğinde E ile iptal edip hançere geçebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Rocketbelt iptali",
+    "tuslar": [
+     "E",
+     "Rocketbelt"
+    ],
+    "aciklama": "Hextech Rocketbelt'i E ya da W ile neredeyse aynı anda kullanırsan atılımını iptal edebilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Saldırı etkileri",
+    "aciklama": "Hançer alındığında tek kullanımlık saldırı etkileri (ör. Spellblade) Katarina'ya en yakın hedefe uygulanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hedef ölse de Q",
+    "aciklama": "Q'nun hedefi ölse bile hançer havada yok olmaz.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R ve büyü kalkanı",
+    "aciklama": "Büyü kalkanı R'nin yalnızca bir hançerini engeller.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kontrol tehditleri",
+    "aciklama": "Malzahar ve Lissandra gibi hedefli kontrol yetenekleri sıfırlama zincirini keser; bu eşleşmelerde dikkatli ol.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Malzahar",
+     "plan": "R'si seni bastırır ve R'ni keser; R'si harcandıktan sonra gir."
+    },
+    {
+     "sampiyon": "Lissandra",
+     "plan": "Hedefli kontrolü sıfırlama zincirini keser."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "R'si senin R'ni kesebilir; W'si bekleme süresindeyken kısa takaslar yap."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Hançerlerle dürtüp seviye 6'da tam saldırı yap."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takım savaşının başında girme; kontrol yetenekleri harcanınca gir.",
+   "Düşük canlı rakiplere odaklan ve öldürmelerle sıfırlan.",
+   "R'yi en az iki rakibe isabet edecek şekilde kullan.",
+   "Hançerleri kaçış ve yeniden giriş için kullan."
+  ],
+  "makro": [
+   "Seviye 6'dan sonra dolaşarak yan koridorlarda öldürme ara.",
+   "Tek bir öldürmeyi zincirleme öldürmelere çevir.",
+   "Hedeflerde takım savaşının sonunda gir."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Hançer yeri",
+    "hedef": "Antrenman Modu'nda Q hançerinin nereye düştüğünü öğren."
+   },
+   {
+    "adim": "2. E - hançer",
+    "hedef": "Hançer düştüğü an üzerine E ile ışınlanmayı alıştır."
+   },
+   {
+    "adim": "3. W - E",
+    "hedef": "W'den yaklaşık 1,25 saniye sonra E atıp hançeri almayı alıştır."
+   },
+   {
+    "adim": "4. Kat Life",
+    "hedef": "Q - E - W - E - R kombosunu yavaş yavaş hızlandır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta takım savaşına kontroller harcandıktan sonra girmeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "Rakip kontrolleri hazırken R kullanmak.",
+   "Takım savaşının başında girip ölmek.",
+   "Hançerleri almayı ihmal etmek.",
+   "Hedefli kontrolü olan rakibe karşı aşırı agresif oynamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Katarina",
+    "url": "https://wiki.leagueoflegends.com/en-us/Katarina"
+   },
+   {
+    "ad": "Acee1's Katarina Guide, All Matchups (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-12-acee1s-katarina-guide-649538"
+   },
+   {
+    "ad": "Katarina Guide (Agata Smurf)",
+    "url": "https://agatasmurf.com/lol-guides/katarina/"
+   },
+   {
+    "ad": "In-depth Katarina guide by Yeokaejanginim (Inven Global)",
+    "url": "https://www.invenglobal.com/articles/1352/chapter-2-counter-picks-tips-in-depth-katarina-guide-by-%EC%97%AC%EC%BA%90%EC%9E%A5%EC%9D%B8%EC%9E%84yeokaejanginim"
+   },
+   {
+    "ad": "Mobalytics: Katarina kombolar",
+    "url": "https://mobalytics.gg/lol/champions/katarina/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
