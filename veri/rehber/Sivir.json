@@ -80,5 +80,252 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Ricochet"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Sivir, güçlü dalga temizliği ve takım hızı veren R'si ile bilinen, takım odaklı bir nişancıdır. Pasifi Hızlı Ayaklar: bir rakip şampiyona saldırınca kısa bir hız patlaması kazanırsın. Q (Bumerang Kılıç) kılıcını bumerang gibi fırlatır; hem gidişte hem dönüşte hasar verir. Sivir ölse bile kılıç geri döner. W (Sekme) sonraki birkaç saldırına ek saldırı hızı verir ve saldırılarını yakındaki hedeflere sektirir; saldırı zamanlayıcını sıfırlar ve düşük canlı minyonları bitirir. E (Büyü Kalkanı) kısa süre sana gelen tek bir rakip yeteneğini engeller; başarılı bir engellemede can ve kısa bir hız kazanırsın. R (Avda) seni ve yakındaki dostları bir süre hızlandırır; bu sırada şampiyonlara saldırıların temel yeteneklerinin bekleme sürelerini kısaltır ve yakın zamanda hasar verdiğin rakipler ölünce süre yenilenir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce saldırı - W - saldırı ve saldırı - Q - saldırı takaslarını, sonra E'yi önemli kontrol yeteneklerine (kanca, bağlama) zamanlamayı öğren.",
+   "tavan": "Usta bir Sivir E'yi yalnızca kanca ve bağlama gibi kritik kontrollere saklar, Q'yu azami menzilden gidiş ve dönüşle iki kez isabet ettirir, R ile takımını girişe ya da kaçışa taşır ve W ile dalgaları tek seferde temizleyip yan koridor baskısı kurar.",
+   "guclu": [
+    "Çok hızlı dalga temizliği",
+    "E ile kontrol engelleme",
+    "R ile takım çapında hız",
+    "Takım savaşlarında W ile alan hasarı"
+   ],
+   "zayif": [
+    "Kısa menzil",
+    "Erken oyunda biraz zayıf",
+    "Kaçış yeteneği yok",
+    "Yetenek bekleme sürelerine bağımlı"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Güvenli koridor ve dalga kontrolü."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile takım hareketleri."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dalga temizliği ve takım savaşları."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "W ile yüksek alan hasarı."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırı - Q - saldırı ile dürt.",
+     "E'yi kanca ve bağlama gibi kontrollere sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Saldırı - W - saldırı ile takas yap.",
+     "Erken oyunda W'yi minyonlar düşük canlıyken kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile takımınla giriş ya da kaçış yap.",
+     "Dalgayı hızlıca temizleyip nesnelere dön."
+    ]
+   }
+  ],
+  "dalga": [
+   "Orta oyunda Q'yu dalganın içinden geçir, W'li birkaç saldırıyla dalgayı neredeyse anında temizle.",
+   "Kötü bir koridor aşamasından sonra dalga ve kamplarla hızla yetiş.",
+   "Kuşatmaları W ile dalga temizleyerek engelle.",
+   "R'yi takımınla birlikte giriş ya da kaçış için kullan."
+  ],
+  "takas": [
+   {
+    "ad": "W sıfırlaması",
+    "aciklama": "W saldırıyı sıfırlar; takasta saldırı - W - saldırı kullan. W zaten aktifken tekrar basmak sıfırlamaz."
+   },
+   {
+    "ad": "E hedefi",
+    "aciklama": "E'yi hasardan çok kontrol yeteneklerine kullan: Blitzcrank kancası, Morgana bağı gibi."
+   },
+   {
+    "ad": "Q iki vuruş",
+    "aciklama": "Q'yu azami menzilden at; gidiş ve dönüşte iki kez vurur."
+   },
+   {
+    "ad": "Minyonla W",
+    "aciklama": "W'yi minyon keserken kullanarak rakip koridorcuya da sekme hasarı ver."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kısa takas",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırı, hemen W ile sıfırla, saldırı ve Q.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q takası",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldır, animasyon biter bitmez Q, tekrar saldır.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "Q",
+     "F",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R, Q'yu azami menzilden at, Q dönmeden hemen önce Sıçra ile gir, saldırı - W ve saldırmaya devam et.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - W",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "W saldırı animasyonunu sıfırlar; saldırıdan hemen sonra W bas.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W sıfırlama hatası",
+    "aciklama": "W'nin güçlendirmesi zaten aktifken tekrar kullanmak saldırıyı sıfırlamaz.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Ölse bile Q",
+    "aciklama": "Q, Sivir ölse bile geri döner ve hasar verir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Tek hasar engeli",
+    "aciklama": "Büyü kalkanı yalnızca bir hasar örneğini engeller.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Kontrol destekleri",
+    "aciklama": "Sivir, Morgana ya da Thresh gibi yakalama kontrolü olan desteklere karşı iyidir.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücü nişancılar",
+     "plan": "Dalgayı temizleyip güvenli oyna."
+    },
+    {
+     "sampiyon": "Erken saldırgan koridorlar",
+     "plan": "E'yi kontrol için sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Thresh, Morgana, Blitzcrank",
+     "plan": "E ile kanca ve bağlamalarını engelle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile takımını savaşa ya da kaçışa taşı.",
+   "W ile toplu rakiplere sekme hasarı ver.",
+   "E'yi kritik kontrollere sakla.",
+   "Arkada kal ve sürekli saldır."
+  ],
+  "makro": [
+   "Dalga temizliğiyle yan koridor baskısı kur.",
+   "R ile nesnelere hızlı ulaş.",
+   "Takım odaklı oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - W",
+    "hedef": "Antrenman Modu'nda W sıfırlamasını alıştır."
+   },
+   {
+    "adim": "2. Q iki vuruş",
+    "hedef": "Q'yu azami menzilden iki kez isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. E zamanlaması",
+    "hedef": "E'yi gelen kontrol yeteneklerine zamanlamayı alıştır."
+   },
+   {
+    "adim": "4. Dalga temizliği",
+    "hedef": "Q + W ile dalgayı hızla temizlemeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta E'yi kontrol için saklamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi hasar yeteneklerine harcamak.",
+   "W zaten aktifken sıfırlama beklemek.",
+   "Erken oyunda W'yi minyonlar dolu canlıyken harcamak.",
+   "R'yi tek başına kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: Sivir rehberi (612545)",
+    "url": "https://www.mobafire.com/league-of-legends/build/612545"
+   },
+   {
+    "ad": "League of Legends Wiki: Sivir",
+    "url": "https://wiki.leagueoflegends.com/en-us/Sivir"
+   },
+   {
+    "ad": "Mobalytics: Sivir kombolar",
+    "url": "https://mobalytics.gg/lol/champions/sivir/combos"
+   },
+   {
+    "ad": "Dot Esports: Climbing the Ladder Sivir",
+    "url": "https://dotesports.com/?p=25282"
+   },
+   {
+    "ad": "MOBAfire: Ultimate Hyper Carry Sivir Guide",
+    "url": "https://Mobafire.Com/league-of-legends/build/10-18-ultimate-hyper-carry-diamond-guide-with-all-matchups-578680"
+   },
+   {
+    "ad": "MetaBot: Sivir tips",
+    "url": "https://metabot.gg/league/champion/Sivir/tips"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }

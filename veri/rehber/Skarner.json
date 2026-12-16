@@ -79,5 +79,255 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Shattered Earth"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Skarner (2024'te yenilendi), rakipleri duvarlara çarpan ve kuyruğuyla sürükleyen bir tank ormancıdır. Pasifi Sarsıntı: saldırıların, Q ve R rakiplere Sarsıntı yükü uygular; azami yükte rakip, süre boyunca maksimum canına bağlı büyü hasarı alır. Q (Parçalanmış Toprak / Yükseliş) yerden bir kaya koparır; kaya sonraki üç saldırını güçlendirir. Yeniden basarak kayayı bir yöne fırlatabilir, hedefe hasar verip yavaşlatabilirsin. W (Sismik Kale) kendine kalkan verir ve çevrene hasar verip yavaşlatan bir sarsıntı yaratır. E (Ixtal'ın Darbesi) hayaletleşip araziyi yok sayarak bir yöne koşarsın; çarptığın şampiyon ya da canavarı önüne alıp taşırsın ve bir duvara çarparsan onlara ek hasar verip sersemletirsin. Yeniden basarak erken bitirebilirsin; susturma, sabitleme ve yere çakılma koşuyu keser. R (Saplama) önündeki üçgen alanda kısa süre şarj olur ve sonunda en fazla üç rakip şampiyonu saplayarak bastırır; kısa süre hız kazanır ve onları duvarların üzerinden bile seninle birlikte sürüklersin.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E ile rakibi duvara çarpmayı ve ardından R ile onu takımına sürüklemeyi öğren; ormanda W'yi kamp ortasına kullanıp güçlendirilmiş saldırılara öncelik ver.",
+   "tavan": "Usta bir Skarner E'yi duvar arkasından başlatıp rakibi beklenmedik açıdan duvara çarpar, Sıçra - R ile üç rakibe kadar bastırır, R ile hedefi duvarın üzerinden kendi takımına taşır ve Lissandra gibi kontrol zincirleyen dostlarla bastırmayı uzatır.",
+   "guclu": [
+    "R ile en fazla üç şampiyonu bastırma",
+    "E ile arazi içinden geçip duvara çarpma",
+    "Güçlü nesne kontrolü ve baskınlar",
+    "Dayanıklı"
+   ],
+   "zayif": [
+    "Erken temizliği yavaş olabilir",
+    "E susturma ve sabitlemelerle kesilir",
+    "Kaçan hedefleri yakalamak R'ye bağlı",
+    "Arazi yoksa E sersemletmez"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "E ile duvar baskınları."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile bastırarak takıma sürükleme."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Nesne savaşları ve baskınlar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Kilit hedefi takıma taşıma."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W'yi kamp ortasında kullanarak tüm canavarlara vur.",
+     "Kamplarda Q'yu yeniden atmak yerine güçlendirilmiş saldırılara öncelik ver."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q, E ile gir, saldırı, Q tekrarı ve saldırı.",
+     "Duvar yakınındaki koridorlara baskın yap."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Sıçra - R ile hedefi kulene ya da takımına sürükle.",
+     "E - R ile duvar sersemletmesini bastırmaya bağla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Duvarların yakınında savaşmayı tercih et.",
+   "R ile kilit hedefi takımına taşı.",
+   "Nesne savaşlarında E ve R ile bölge kontrolü yap.",
+   "Kontrol zincirleyen dostlarla oyna."
+  ],
+  "takas": [
+   {
+    "ad": "E ve duvar",
+    "aciklama": "E'nin sersemletmesi için rakibi bir duvara çarpman gerekir."
+   },
+   {
+    "ad": "E kesilmesi",
+    "aciklama": "Susturma, sabitleme ve yere çakılma E'yi keser."
+   },
+   {
+    "ad": "R taşıma",
+    "aciklama": "R ile saplanan rakipleri duvarların üzerinden bile taşıyabilirsin."
+   },
+   {
+    "ad": "Sarsıntı",
+    "aciklama": "Azami Sarsıntı yükü yüzde can hasarı verir; saldırılarla ve Q ile yükle."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Sıçra - R",
+    "tuslar": [
+     "F",
+     "R",
+     "W"
+    ],
+    "aciklama": "Sıçra ile gir, R ile bastır ve W.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Standart",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "W",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Q, E ile gir, saldırı, Q tekrarı, saldırı, R, W ve saldırılar.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra - E",
+    "tuslar": [
+     "F",
+     "E",
+     "R"
+    ],
+    "aciklama": "Sıçra ve E ile rakibi duvara çarp, sonra R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Basit giriş",
+    "tuslar": [
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E ile duvara çarp, saldır ve R ile takımına sürükle.",
+    "seviye": "temel",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Duvar üzerinden R",
+    "aciklama": "R ile saplanan rakipleri duvarların üzerinden kendi tarafına taşıyabilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Lissandra sinerjisi",
+    "aciklama": "Saplanan rakibi Lissandra'ya yakın getir; W ve R'siyle kontrolü zincirler.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Orman temizliği",
+    "aciklama": "W'yi kampın ortasına kullan; Q'yu yeniden atmak yerine güçlendirilmiş saldırılar daha etkilidir.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "E erken bitirme",
+    "aciklama": "E'yi yeniden basarak koşuyu erken bitirebilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Susturma ve sabitleme kitleri",
+     "plan": "E'n kesilebilir; önce kontrollerini harcat."
+    },
+    {
+     "sampiyon": "Hızlı temizleyen istilacılar",
+     "plan": "Erken karşılaşmalardan kaçın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz taşıyıcılar",
+     "plan": "E ve R ile takımına taşı."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile en fazla üç rakibi bastır ve takımına sürükle.",
+   "E ile kilit hedefi duvara çarp.",
+   "W ile takımını koru ve rakipleri yavaşlat.",
+   "Kontrol zincirleyen dostlarla birlikte gir."
+  ],
+  "makro": [
+   "Nesne savaşlarında bölge kontrolü sağla.",
+   "Duvar yakınındaki koridorlara baskın yap.",
+   "Kilit hedefleri takımına taşıyarak savaş başlat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E ve duvar",
+    "hedef": "Antrenman Modu'nda E ile duvara çarpmayı alıştır."
+   },
+   {
+    "adim": "2. R",
+    "hedef": "R ile üç hedefi yakalayıp taşımayı alıştır."
+   },
+   {
+    "adim": "3. Sıçra - R",
+    "hedef": "Sıçra'dan hemen sonra R'yi alıştır."
+   },
+   {
+    "adim": "4. Orman",
+    "hedef": "W ve güçlendirilmiş saldırılarla temizliği alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta duvar yakınında savaşmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi duvarsız alanda kullanmak.",
+   "R'yi rakibi kendi takımından uzağa taşımak için harcamak.",
+   "Susturma ve sabitlemeye karşı E'yi erken atmak.",
+   "Kamplarda Q tekrarlarını boşa harcamak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: How to Play Skarner",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-skarner"
+   },
+   {
+    "ad": "Mobalytics: Skarner kombolar",
+    "url": "https://mobalytics.gg/lol/champions/skarner/combos"
+   },
+   {
+    "ad": "1v9: Skarner Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-skarner-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "MOBAfire: Skarner rehberi (615052)",
+    "url": "https://mobafire.com/league-of-legends/build/615052"
+   },
+   {
+    "ad": "ONE Esports: Skarner rework abilities",
+    "url": "https://www.oneesports.gg/league-of-legends/skarner-rework-abilities/"
+   },
+   {
+    "ad": "1v9: How to Play Reworked Skarner",
+    "url": "https://1v9.gg/blog/how-to-play-reworked-skarner-lol"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
