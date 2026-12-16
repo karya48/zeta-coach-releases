@@ -66,5 +66,272 @@
   "Seviye 3: Q-E kombosu.",
   "Seviye 6: R ile takım savaşı başlatma.",
   "Usta işi eşyalarla takım güçlendirme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ornn, kendi duvarlarını yaratıp rakipleri onlara çarparak havaya kaldıran ve eşyalarını her yerde üretebilen bir tanktır; üst koridorda oynanır. Pasifi Yaşayan Demirhane: dükkândan uzaktayken bile eşya üretebilirsin (birkaç saniyelik kanallama ile) ve tüm kaynaklardan ek zırh ve büyü direnci kazanırsın; ayrıca müttefikleri için usta işi eşyalar yapabilirsin. Kırılgan etkisi: W'nin son nefesi ve R rakipleri Kırılgan yapar; Kırılgan rakiplere yapılan kontrol daha uzun sürer ve Ornn'un saldırısı Kırılganı patlatarak maksimum cana bağlı ek hasar verip geri iter. Q bir yarık açar; hasar verip yavaşlatır ve sonunda kısa süreli bir magma sütunu oluşturur. W ileri yürüyerek ateş püskürür; sonunda rakipleri Kırılgan yapar. E ileri atılır; bir duvara (Q sütunu ya da şampiyonların yarattığı arazi dahil) çarparsa çevresindeki rakipleri havaya kaldırır. R uzaktan sana doğru gelen dev bir elemental çağırır; yeniden basıp ona toslayarak yönlendirirsin, vurduğu rakipleri havaya kaldırır ve Kırılgan yapar.",
+   "zorluk": "Orta",
+   "ogrenme": "Q sütununu rakibin arkasına koyup E ile çarptırmak, W ile Kırılgan yapıp saldırıyla patlatmak ve R'yi iki kez kullanarak birden fazla rakibi havaya kaldırmak ilk adımlardır.",
+   "tavan": "Usta bir Ornn R'yi rastgele bir açıdan çağırıp rakipleri şaşırtır, Q - Sıçra - E ile görünmeyen taşıyıcıyı yakalar, W sırasında gelen kontrolleri yok sayar, rakip arazilerini (Anivia duvarı, Jarvan IV arenası) E ile yıkar ve takım arkadaşlarına usta işi eşyalar üretir.",
+   "guclu": [
+    "Q - E ile kendi duvarına çarptırarak havaya kaldırma",
+    "Kırılgan ile güçlü saldırılar",
+    "R ile uzun menzilli toplu kontrol",
+    "Eşyaları her yerden üretme"
+   ],
+   "zayif": [
+    "Erken oyunda kendi başına öldürme gücü sınırlı",
+    "Hareketliliği düşük",
+    "Bazı eşleşmeler zor (Illaoi gibi)",
+    "R'yi takım takip edemezse boşa gider"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q - W - saldırı ile kısa takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile baskın ve all-in."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Usta işi eşyalarla takımına güç ver."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Dayanıklı ön hat ve toplu kontrol."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile uzaktan son vuruş yap ve dürt.",
+     "Standart takas: Q, W ve saldırı ile Kırılganı patlat."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q sütununu rakibin arkasına koy, E ile çarptır, W ve saldırı.",
+     "Saldırı ağırlıklı rakiplere karşı W veya E'yi kaçış için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Q ve R, W - saldırı, ikinci R ile elementale tosla, saldırı ve E.",
+     "R'yi takımın kontrolü takip edebileceği anlarda kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ve W ile dalgayı kontrol et.",
+   "Eşyalarını dükkâna dönmeden üret.",
+   "Takım arkadaşlarına usta işi eşyalar yap.",
+   "Takım savaşlarını R ile başlat."
+  ],
+  "takas": [
+   {
+    "ad": "Q sütunu",
+    "aciklama": "Q'yu yalnızca dürtme için değil, E açısı yaratmak ya da yolu kapatmak için de kullan."
+   },
+   {
+    "ad": "Kırılgan",
+    "aciklama": "Kırılgan rakibe saldırın ek hasar verip onu geri iter; kontroller daha uzun sürer."
+   },
+   {
+    "ad": "E araziler",
+    "aciklama": "E'nin çarpışması Q sütununu ve rakip şampiyonların yarattığı arazileri yıkar."
+   },
+   {
+    "ad": "R yönlendirme",
+    "aciklama": "R'yi yeniden basıp elementale toslayarak istediğin yöne gönder; en az iki hedefi hizalamaya çalış."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Standart takas",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q, W ve saldırı ile Kırılganı patlat.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sütun çarpması",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q at, sütun çıkınca E ve saldırı, ardından W ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q ve R, W - saldırı, ikinci R ile elementali rakiplere gönder, saldırı ve E.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra yakalama",
+    "tuslar": [
+     "Q",
+     "F",
+     "E"
+    ],
+    "aciklama": "Q at, Sıçra ve sütuna E ile görünmeyen taşıyıcıyı yakala.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W sırasında kontrol",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "W sırasında kontrol etkilerini yok sayarsın; rakibin kilit yeteneğine karşı kullan.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Arazi sinerjisi",
+    "aciklama": "Trundle ve Azir gibi arazi yaratan müttefiklerin yapılarına da E ile çarparak havaya kaldırabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sütun ve rakipler",
+    "aciklama": "Fiora sütunu W'sinde sersemletmek, Camille de E'sinde tutunmak için kullanabilir; dikkat et.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R açısı",
+    "aciklama": "R'yi önden değil rastgele bir açıdan çağırarak rakipleri yakalayabilirsin.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Hasar ayrımı",
+    "aciklama": "E'nin atılımı ve havaya kaldırması hasar verir ama bir rakip yalnızca birinden etkilenir.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Illaoi",
+     "plan": "Zor bir eşleşme; tentaküllerinden ve E'sinden kaç."
+    },
+    {
+     "sampiyon": "Darius",
+     "plan": "Uzun takaslardan kaçın; W veya E'yi kaçış için sakla."
+    },
+    {
+     "sampiyon": "Fiora",
+     "plan": "W ile saldırıyormuş gibi yap, savuşturmasını boşa çıkar, sonra kombola."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz tanklar",
+     "plan": "Q - E ile kolayca havaya kaldır."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile en az iki rakibi hizala.",
+   "Q - E ile taşıyıcıyı havaya kaldır.",
+   "Kırılganı saldırıyla patlat.",
+   "Takımının takip edebileceğinden emin ol."
+  ],
+  "makro": [
+   "Eşyaları her yerden üret.",
+   "Usta işi eşyalarla takımını güçlendir.",
+   "Takım savaşlarını başlat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "Antrenman Modu'nda Q sütununa E ile çarpmayı alıştır."
+   },
+   {
+    "adim": "2. Kırılgan",
+    "hedef": "W - saldırı ile Kırılganı patlatmayı alıştır."
+   },
+   {
+    "adim": "3. R yönlendirme",
+    "hedef": "R'yi yeniden basıp elementali yönlendirmeyi alıştır."
+   },
+   {
+    "adim": "4. Q - Sıçra - E",
+    "hedef": "Q - Sıçra - E kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi rakip görür görmez takım hazır değilken kullanmak.",
+   "Q'yu yalnızca dürtme için kullanmak.",
+   "Kırılganı patlatmayı unutmak.",
+   "Usta işi eşyaları unutmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ornn",
+    "url": "https://wiki.leagueoflegends.com/Ornn"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Ornn",
+    "url": "https://leagueoflegends.fandom.com/wiki/File:Ornn_model_02.jpg"
+   },
+   {
+    "ad": "Mobalytics: Ornn kombolar",
+    "url": "https://mobalytics.gg/lol/champions/ornn/combos"
+   },
+   {
+    "ad": "Ornn Top Master Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ornn-top-guide-season-12-master-guide-600173"
+   },
+   {
+    "ad": "Makkro's Challenger Ornn OTP Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/900-lp-grandmasters-indepth-ornn-guide-everything-explained-602855"
+   },
+   {
+    "ad": "Ornn Guide (Wild Rift Core)",
+    "url": "https://wildriftcore.com/en/champions/ornn/tips/"
+   },
+   {
+    "ad": "Ornn Guide (MOBAFire, legacy)",
+    "url": "https://www.mobafire.com/league-of-legends/build/-513348"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
