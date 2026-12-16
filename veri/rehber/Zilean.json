@@ -235,12 +235,12 @@
     "kaynak": 6
    },
    {
-    "baslik": "Uzaktan atılma",
+    "baslik": "Atılmalı rakipler",
     "aciklama": "Atılmalı rakipler çift bombadan kaçabilir; önce E ile yavaşlat.",
     "kaynak": 7
    },
    {
-    "baslik": "Uçmaktan kaçan",
+    "baslik": "Atılma harcandıysa",
     "aciklama": "Atılma yapan rakip atılmasını harcarsa E - Q - W - Q ile cezalandır.",
     "kaynak": 8
    },
