@@ -65,5 +65,252 @@
   "İki eşya sonrası takım savaşı gücü.",
   "Pasif ile takım savaşında zincirleme öldürmeler.",
   "Geç oyun: en yüksek sürekli hasar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jinx, iki silahı arasında geçiş yapan ve takım savaşlarında öldürmelerle zincirleme hızlanan bir geç oyun nişancısıdır. Pasifi bir rakip şampiyon, kule ya da destansı canavarın ölümüne katıldığında büyük, giderek azalan bir hareket hızı ve saldırı hızı verir; bu sırada saldırı hızı sınırını aşabilir. Q minigün (saldırı hızı yükleri) ile roketatar (ek menzil, alan hasarı, mana harcar) arasında geçiş yapar. W uzun menzilli bir elektrik atışıyla ilk isabet ettiği rakibi yavaşlatır. E üç tuzak atar; üzerine basan şampiyonları kökler. R haritanın her yerine giden bir roket atar; ilk saniye boyunca hasarı artar ve eksik cana göre ek hasar verir.",
+   "zorluk": "Orta",
+   "ogrenme": "Yakın hedeflere minigün, uzak hedeflere ve minyon kümelerine roket kullanmak, E tuzaklarını kaçan ya da gelen rakiplerin yoluna atmak ve takım savaşında hayatta kalmayı ilk sıraya koymak ilk adımlardır.",
+   "tavan": "Usta bir Jinx minigün yüklerini korurken rokete geçip menzili uzatır, minyonlara yakın rakiplere roketle son vuruş yaparak ücretsiz hasar verir, pasif sıfırlamalarıyla takım savaşında zincirleme öldürmeler yapar, E tuzaklarını dalıcıların atılım yollarına önceden koyar ve R'yi rakibin kalkanı (Braum E, Sivir E) bittikten sonra kullanır.",
+   "guclu": [
+    "Geç oyunun en güçlü sürekli hasar nişancılarından",
+    "Pasif sıfırlamalarıyla takım savaşlarında zincirleme öldürme",
+    "Roketle uzun menzil ve alan hasarı",
+    "R ile haritanın her yerinden bitirme"
+   ],
+   "zayif": [
+    "Kaçış yeteneği yok; dalıcılara karşı çok savunmasız",
+    "Erken oyunda orta düzeyde",
+    "Roket mana tüketir",
+    "Konumlanma hatalarını çok ağır cezalandırır"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Güvenli çiftçilik yap; roketle minyonlara yakın rakibe ücretsiz hasar ver."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta-güçlü",
+    "not": "R ile uzaktan bitirme."
+   },
+   {
+    "evre": "İki-üç eşya",
+    "durum": "güçlü",
+    "not": "Saldırı hızı ve kritik ile hasar belirgin artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Pasif sıfırlamalarıyla takım savaşlarını tek başına kazanabilirsin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Minigün ile son vuruş yap; rakip son vuruş yaptığı minyona yakınsa roketle vur, alan hasarı ona da isabet eder.",
+     "W ile dürt ve son vuruşlarını kes."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Rakip yaklaşırsa minigüne geç; tam yüklü minigün çok güçlüdür.",
+     "E tuzaklarını rakip girişlerine ya da çalılık önlerine koy."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi uzaktaki düşük canlı rakiplere kullan; kalkanları bittikten sonra.",
+     "Pasif tetiklenince saldırgan oyna ve bir sonraki hedefe geç."
+    ]
+   }
+  ],
+  "dalga": [
+   "Roket ile minyon kümelerini temizle; mana yönetimine dikkat et.",
+   "Kule yıkıldığında da pasif tetiklenir; kule kuşatmalarında hızını kullan.",
+   "Rift Herald'ı rakip koyarsa pasifin ondan da tetiklenebilir.",
+   "Geç oyunda takımının yanında kal; kaçışın yok."
+  ],
+  "takas": [
+   {
+    "ad": "Silah seçimi",
+    "aciklama": "Minigün yakın ve tek hedefte, roket uzak ve toplu hedeflerde güçlüdür. Minigün yükleri rokete geçince korunur."
+   },
+   {
+    "ad": "Pasif sıfırlama",
+    "aciklama": "Pasif tetiklenince büyük hareket hızı ve saldırı hızı kazanırsın; bir sonraki hedefe hızla geç."
+   },
+   {
+    "ad": "E zamanlaması",
+    "aciklama": "E tuzaklarının kurulması biraz zaman alır; kaçan rakibin önüne ya da dalıcının geleceği yere at."
+   },
+   {
+    "ad": "W isabet",
+    "aciklama": "W'yi rakip tuzağa yakalanınca ya da kontrol altındayken at."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Kontrol zinciri",
+    "tuslar": [
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E tuzağıyla kökle, W ile yavaşlat ve saldırılarla bitir.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kaçan rakip",
+    "tuslar": [
+     "E",
+     "W",
+     "R"
+    ],
+    "aciklama": "Tuzağı kaçan rakibin önüne at, W ile yavaşlat ve R ile bitir.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Uzaktan roketle dürt, rakip yaklaşınca minigüne geç ve en yakın hedefe saldır.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Yük koruma",
+    "tuslar": [
+     "AA",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Minigünle üç yük topla, sonra rokete geç: yükler korunur ve roketle hızlı saldırırsın.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R hasarı",
+    "aciklama": "R ilk saniye boyunca yol aldıkça hasarı artar; uzaktan atıldığında tam hasar verir. Eksik can bonusu her hedefin kendi eksik canına göre hesaplanır.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Büyü kalkanı",
+    "aciklama": "Büyü kalkanı R'nin patlamasını engellemez.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kalkanları bekle",
+    "aciklama": "R'yi Braum'un kalkanı ya da Sivir'in büyü kalkanı bittikten sonra kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Önce hayatta kal",
+    "aciklama": "Takım savaşında en önemli önceliğin hayatta kalmak; pasif sıfırlamaları ancak yaşarsan gelir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ezreal'e karşı",
+    "aciklama": "Ezreal, doğru oynandığında Jinx için en kolay nişancı eşleşmelerinden biridir.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Dalıcı destekler ve nişancılar",
+     "plan": "Kaçışın yok; tuzaklarını giriş yollarına önceden koy."
+    },
+    {
+     "sampiyon": "Erken saldırgan nişancılar",
+     "plan": "Draven ve Lucian gibi rakiplere karşı güvenli çiftçilik yap ve ölçeklen."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Ezreal",
+     "plan": "Doğru oynandığında koridorda üstün kalırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hattın arkasında kal ve en yakın hedefe saldır.",
+   "Uzaktan roketle dürt, rakip yaklaşınca minigüne geç.",
+   "Pasif tetiklenince bir sonraki hedefe hızla geç.",
+   "E tuzaklarını dalıcıların yollarına koyarak kendini koru."
+  ],
+  "makro": [
+   "Erken oyunda güvenli çiftçilik yap ve ölçeklen.",
+   "Kule kuşatmalarında pasif hızını kullan.",
+   "Geç oyunda takımınla birlikte hareket et."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Silah geçişi",
+    "hedef": "Antrenman Modu'nda minigün yüklerini toplayıp rokete geçmeyi alıştır."
+   },
+   {
+    "adim": "2. Roket son vuruş",
+    "hedef": "Minyonlara yakın kuklaya roketle alan hasarı ver."
+   },
+   {
+    "adim": "3. E tuzağı",
+    "hedef": "Hareket eden kuklanın yoluna tuzak atmayı alıştır."
+   },
+   {
+    "adim": "4. R mesafesi",
+    "hedef": "R'nin hasarının mesafeyle nasıl arttığını gözle."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta takım savaşında konumlanmaya ve hayatta kalmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Kaçışın yokken ön hatta yürümek.",
+   "Roketi sürekli kullanıp manasız kalmak.",
+   "E tuzaklarını rastgele atmak.",
+   "R'yi kalkan hazırken kullanmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jinx",
+    "url": "https://wiki.leagueoflegends.com/en-us/Jinx?veaction=edit"
+   },
+   {
+    "ad": "The Comprehensive Guide To Jinx by Vapora Dark (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-comprehensive-guide-to-jinx-492531"
+   },
+   {
+    "ad": "Rank 1 Jinx NA: Ultimate Jinx Guide by TianDaMan (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-jinx-guide-14-20-644103"
+   },
+   {
+    "ad": "Challenger: How to play Jinx like a Pro (Tacter)",
+    "url": "https://tacter.com/lol/guides/challenger-or-patch-149-or-how-to-play-jinx-like-a-pro-complete-season-14-guide-1e20c516"
+   },
+   {
+    "ad": "Jinx Guide by misterfirstblood (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/-470410"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
