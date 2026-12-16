@@ -73,5 +73,266 @@
   "Seviye 6: R ile düello.",
   "İlk eşya sonrası yan koridor gücü.",
   "Takım savaşında taşıyıcıyı diyara çekme."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Mordekaiser, R'si ile tek bir rakibi Ölüm Diyarı'na götürüp yalnız düelloya zorlayan bir büyü gücü dövüşçüsüdür; genellikle üst koridorda oynanır. Pasifi Karanlık Yükseliyor: saldırıların büyü gücüne bağlı ek büyü hasarı verir; şampiyonlara ya da büyük canavarlara üç saldırı veya yetenek isabet ettirdikten sonra çevrendekilere sürekli hasar veren bir alan ve hareket hızı kazanırsın. Q önüne topuzunu indirip hasar verir; tek bir rakibe vurursa daha fazla hasar verir. W, verdiğin ve aldığın hasarın bir kısmını potansiyel kalkan olarak biriktirir; kullanınca kalkan olur, yeniden basınca kalkanın bir kısmını cana çevirir. E pasif olarak büyü delme verir; aktif olarak bir alandaki rakipleri kendine çeker. R bir rakip şampiyonla birlikte Ölüm Diyarı'na geçersin; orada yalnızca ikiniz kalırsınız ve rakibin istatistiklerinin bir kısmını çalarsın. Rakibi orada öldürürsen istatistikleri o yeniden doğana kadar sende kalır.",
+   "zorluk": "Kolay",
+   "ogrenme": "Q'yu yalnız rakibe isabet ettirmek, takastan önce W kalkanını biriktirmek ve R'yi rakibin en tehlikeli taşıyıcısına kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Mordekaiser E ile çekip hemen R kullanarak hareketli rakipleri yakalar, Q'yu minyonlara değmeyecek açıyla atarak yalnız hedef hasarını alır, W'yi rakibin tam saldırısına ya da R'sine saklar, R'yi rakip R'sini kullandıktan sonra kullanarak daha fazla istatistik çalar ve R ile rakip ormancıyı nesneden uzaklaştırıp Çarpma'sını alır.",
+   "guclu": [
+    "R ile tek hedefi takımdan ayırma",
+    "Uzun düellolarda çok güçlü",
+    "W ile kalkan ve iyileşme",
+    "E ile çekme"
+   ],
+   "zayif": [
+    "Menzilli rakiplerce kolayca uzaklaştırılır",
+    "E dışında kontrolü yok",
+    "Kalkan kırma ve iyileşme azaltmaya karşı savunmasız",
+    "Hareketliliği yok"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile dürt ve E ile takas."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "E - R - Q ile düellolar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Seviye 11 güç sıçraması; R ile taşıyıcıları ayır."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R ile rakip taşıyıcıyı takım savaşından çıkar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q'yu minyonlara değmeyecek açıyla atarak yalnız hedef hasarı al.",
+     "Takastan önce W kalkanını biriktir."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - Q - saldırı ile takas yap.",
+     "Menzilli rakiplerin atılımlarını harcamalarını bekle, sonra E."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E ile çek, hemen R ve havadayken Q.",
+     "R'yi engelleyebilecek ya da iptal edebilecek rakiplere dikkat et."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalgayı kendi tarafında tut.",
+   "Seviye 5'te ormancını kuleye dalış için çağır.",
+   "R ile rakip taşıyıcıyı takım savaşından çıkar.",
+   "R ile rakip ormancıyı nesneden uzaklaştırarak nesneyi güvenceye al."
+  ],
+  "takas": [
+   {
+    "ad": "Yalnız Q",
+    "aciklama": "Q tek bir rakibe vurduğunda daha fazla hasar verir; açıyı minyonlara değmeyecek şekilde ayarla."
+   },
+   {
+    "ad": "W biriktirme",
+    "aciklama": "Takastan önce W kalkanını biriktir; kalkan, savaşı kazanıp kaybetmenin farkı olabilir."
+   },
+   {
+    "ad": "R istatistik",
+    "aciklama": "R'yi rakip kendi R'sini kullandıktan sonra kullanırsan daha fazla istatistik çalarsın."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Üç saldırı ya da yetenekten sonra alan hasarı ve hız kazanırsın; saldırıları yeteneklerle birleştir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile çek, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Seviye 6 all-in",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E ve hemen R, havadayken Q ve saldırılar.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - Sıçra",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q animasyonunun sonuna doğru Sıçra ile Q'nun isabet etmesini garantile.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Taşıyıcı ayırma",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E - R, Q, saldırı, W ile iyileş ve Q.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q konumu",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q, kullanım süresinin sonunda bulunduğun konumdan uygulanır; animasyon sırasında hareket edip açıyı ayarla.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R temizleme",
+    "aciklama": "R, bastırma olarak sayılır; süresi kısaltılamaz ama QSS gibi eşyalarla temizlenebilir.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Kalkan kırma",
+    "aciklama": "Geç oyunda rakip takımda kalkan kırma ya da kalkan azaltma varsa W seni kurtarmaz; Zhonya düşün.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R ve Çarpma",
+    "aciklama": "R'yi rakip ormancıya kullanmak, onu nesneden uzaklaştırıp Çarpma kullanamamasını sağlar.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "E çekme yarışı",
+    "aciklama": "Bazı eşleşmelerde (ör. çekme yeteneği olanlar) E'yi saldırı için değil kaçış için kullanmak daha güvenlidir.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Atılımlarını harcamalarını bekle; Q ile dürt."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Minyon yükleriyle seni ezer; seviye 6'ya kadar dikkatli ol."
+    },
+    {
+     "sampiyon": "Kalkan kırma sahipleri",
+     "plan": "W'n işe yaramaz; iyileşme azaltma ve Zhonya düşün."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz yakın dövüşçüler",
+     "plan": "R ile düelloda yenersin."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip taşıyıcıyı takım savaşından çıkar.",
+   "E ile birden fazla rakibi çek.",
+   "W ile dayanıklı ol ve iyileş.",
+   "Pasif alanıyla sürekli hasar ver."
+  ],
+  "makro": [
+   "Dalgayı kendi tarafında tut.",
+   "R ile nesneleri güvenceye al.",
+   "Yan koridorda baskı yap."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Yalnız Q",
+    "hedef": "Antrenman Modu'nda Q'yu minyonlara değmeyecek açıyla atmayı alıştır."
+   },
+   {
+    "adim": "2. E - R",
+    "hedef": "E - R - Q kombosunu alıştır."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "W kalkanını biriktirip iyileşmeyi zamanlamayı alıştır."
+   },
+   {
+    "adim": "4. Q - Sıçra",
+    "hedef": "Q - Sıçra kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R hedef seçimine odaklan."
+   }
+  ],
+  "hatalar": [
+   "R'yi iptal edebilecek rakiplere kullanmak.",
+   "E'yi rakip atılımları hazırken kullanmak.",
+   "W'yi boşa harcamak.",
+   "Menzilli rakiplere karşı aşırı agresif olmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Mordekaiser",
+    "url": "https://wiki.leagueoflegends.com/en-us/Mordekaiser"
+   },
+   {
+    "ad": "Mordekaiser Matchups (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/mordekaiser-matchups-638340"
+   },
+   {
+    "ad": "Mobalytics: Mordekaiser kombolar",
+    "url": "https://app.mobalytics.gg/lol/champions/mordekaiser/combos?role=top"
+   },
+   {
+    "ad": "Velstadt Mordekaiser Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/velstadt-mordekaiser-guide-13-10-625714"
+   },
+   {
+    "ad": "Mordekaiser Expert Guide (Wild Rift Core)",
+    "url": "https://wildriftcore.com/en/champions/mordekaiser/tips/"
+   },
+   {
+    "ad": "Challenger Mordekaiser Top Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-15-challenger-mordekaiser-top-guide-632378"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
