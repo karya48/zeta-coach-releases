@@ -75,5 +75,256 @@
   "İlk kritik eşya ile dördüncü mermi patlaması.",
   "Seviye 6: R ile uzaktan bitirme.",
   "Orta oyun: W ile yakalamalar."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jhin, dört mermili tabancasıyla sabit hızda ateş eden ve her dördüncü mermisi garantili kritik vuran bir nişancıdır. Pasifi saldırı hızını ve kritik şansını saldırı gücüne çevirir; kritik vuruşlar kısa süre hareket hızı verir. Dördüncü mermiden sonra yeniden doldurman gerekir. Q bir bomba atar ve dört hedefe kadar seker; öldürdüğü her hedef sonraki sekmelerin hasarını artırır. W çok uzun menzilli bir atış yapar ve yakın zamanda takımından hasar almış ilk şampiyonu kökler. E görünmez tuzaklar koyar. R büyük bir koni içinde dört uzun menzilli atış yapar; dördüncüsü kritik vurur ve eksik cana göre ek hasar verir.",
+   "zorluk": "Orta",
+   "ogrenme": "Dördüncü mermiyi takasa saklamak, Q'yu düşük canlı minyonlar üzerinden rakibe sektirmek ve W'yi takım arkadaşının kontrolünden sonra kökleme için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Jhin orta ve geç oyunda her zaman dördüncü mermisi hazır dolaşır, Q'yu üç minyonu öldürecek şekilde atıp dördüncü sekmeyi rakibe isabet ettirir, E tuzaklarını geri çekilirken ve hedef yollarına koyar, W'yi takımının kontrolünden sonra uzaktan atıp kökler ve R'yi koni içinde güvenli bir konumdan kullanıp son mermiyi düşük canlı hedefe saklar.",
+   "guclu": [
+    "Dördüncü mermi ile güçlü dürtme ve infaz",
+    "W ile çok uzun menzilli kökleme",
+    "R ile uzaktan bitirme",
+    "Kritik vuruşlarla hareket hızı"
+   ],
+   "zayif": [
+    "Yeniden doldururken savunmasız",
+    "Sabit saldırı hızı; uzun düellolarda zayıf",
+    "Kaçış yeteneği yok",
+    "Tanklara karşı esnek eşya gerekir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Dördüncü mermi ve Q ile koridorda güçlü dürtme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile uzaktan bitirme ve kaçanları yakalama."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "orta",
+    "not": "Önde değilsen orta oyunun en iyi nişancısı değilsin; çiftçilik yap ve takımınla oyna."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "Uzaktan dördüncü mermi, W ve R ile takım savaşlarında etkilisin."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Dördüncü mermiyi rakibe sakla; kritik vurur ve eksik cana göre infaz hasarı verir.",
+     "Q'yu son vuruş için ya da düşük canlı minyonlar üzerinden rakibe sektirmek için kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Desteğin bir rakibi işaretlerse (hasar verirse) W ile kökle.",
+     "E tuzaklarını çalılıklara ve rakibin geliş yollarına koy."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi düşük canlı rakiplere uzaktan kullan.",
+     "Tam saldırı: saldırı, E, Q, W ve saldırı; komutları hızlı vererek animasyonları kes."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dört mermi olduğundan dalgayı yönetmek zor; Q'yu tek minyonlara atıp W ile kaçacak son vuruşları al.",
+   "Dalgayı ittirmek için casterlara E ve Q, yakın dövüşçülere saldırı, gerekirse W.",
+   "Orta oyunda kenar koridora yalnız gitme; takımınla oyna.",
+   "Baron ve Ejderha öncesi R'yi hazır tut."
+  ],
+  "takas": [
+   {
+    "ad": "Dördüncü mermi",
+    "aciklama": "Dördüncü mermi garantili kritik vurur ve hedefin eksik canına göre ek hasar verir; takası dördüncü mermiyle başlat ya da bitir."
+   },
+   {
+    "ad": "Yeniden doldurma iptali",
+    "aciklama": "Orta ve geç oyunda dördüncü mermi hazır dolaş; gereksiz yere ateş edip yeniden doldurma sırasında savunmasız kalma."
+   },
+   {
+    "ad": "Q sekmesi",
+    "aciklama": "Q bir hedefi öldürürse sonraki sekmeler daha çok hasar verir; üç düşük canlı minyonu öldürecek şekilde atıp dördüncü sekmeyi rakibe isabet ettir."
+   },
+   {
+    "ad": "W işaret",
+    "aciklama": "Takımından ya da senden yakın zamanda hasar alan, ya da tuzağa basan şampiyonlar işaretlenir; işaretli ilk şampiyona W isabet ederse köklenir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Saldır ve hızla E, Q ve W kullan, sonra saldır; komutları hızlı vererek animasyonları iptal et.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Düello",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W",
+     "F",
+     "R"
+    ],
+    "aciklama": "Saldır, hızla E, Q, W; W animasyonu sırasında geri Sıçra yapıp R kullan.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Dördüncü mermi bitirme",
+    "tuslar": [
+     "F",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Dördüncü mermin hazırken Sıçra ile yaklaş, Q ve dördüncü mermiyle bitir.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Hızlı komut",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Saldırıdan sonra E, Q ve W'yi hızla vermek animasyonları iptal eder.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Tuzak öldürmeleri",
+    "aciklama": "Bir rakip şampiyonu öldürdüğünde cesedinde açan bir tuzak oluşur (asist sayılmaz).",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W hız",
+    "aciklama": "W isabet ettiğinde de kritik vuruş gibi hareket hızı kazanırsın.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R son mermi",
+    "aciklama": "R'nin son mermisi diğerlerinden en az iki kat hasar verir; en düşük canlı hedefe sakla.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R bekleme iadesi",
+    "aciklama": "R'de kullanılmayan her mermi için bekleme süresinin bir kısmı iade edilir; tehlikeliyse R'yi erken iptal et.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tuzaklarla geri çekilme",
+    "aciklama": "Geri çekilirken tuzak koy; ormancınla birlikte kovalayanları yavaşlatıp cezalandırabilirsin.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Saldırgan dalıcılar",
+     "plan": "Yeniden doldururken sana girerler; dördüncü mermiyi ve W'yi savunma için sakla."
+    },
+    {
+     "sampiyon": "Braum",
+     "plan": "Tuzaklarını görüp bozabilir ve kalkanı W ile R'yi engeller."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kırılgan nişancılar",
+     "plan": "Dördüncü mermi ve Q ile koridorda dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Takımının arkasından uzaktan dördüncü mermi ve W kullan.",
+   "Takımının kontrolünden sonra W ile kökle.",
+   "R'yi güvenli bir konumdan kullan ve son mermiyi düşük canlı hedefe sakla.",
+   "Tank rakipler W ve R atışlarını engelleyebilir; açıları kolla."
+  ],
+  "makro": [
+   "Orta oyunda takımınla oyna; kenar koridora yalnız gitme.",
+   "Baron ve Ejderha için R'yi hazır tut.",
+   "Tuzaklarla görüş ve bölge kontrolü kur."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Dört mermi ritmi",
+    "hedef": "Antrenman Modu'nda dördüncü mermiyi rakibe saklamayı alıştır."
+   },
+   {
+    "adim": "2. Q sekmesi",
+    "hedef": "Q'yu üç düşük canlı minyon üzerinden kuklaya sektir."
+   },
+   {
+    "adim": "3. W kökleme",
+    "hedef": "İşaretli kuklaya uzaktan W isabet ettir."
+   },
+   {
+    "adim": "4. R nişanı",
+    "hedef": "R'nin konisini ve son mermi hasarını öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta dördüncü mermi hazır dolaşmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Dördüncü mermiyi minyonlara harcayıp takasta hazır olmamak.",
+   "Yeniden doldururken rakibin menziline girmek.",
+   "W'yi işaretsiz hedefe atıp kökleme yapamamak.",
+   "R'yi tehlikeli konumdan kullanıp ölmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jhin/Strateji",
+    "url": "https://leagueoflegends.fandom.com/wiki/Jhin/Strategy"
+   },
+   {
+    "ad": "Jhin Guide by Antiwis, Master OTP (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-17-master-jhin-otp-mastery-107-efficient-guide-633981"
+   },
+   {
+    "ad": "Challenger: How to play Jhin like a Pro (Tacter)",
+    "url": "https://tacter.com/lol/guides/challenger-or-patch-1410-or-how-to-play-jhin-like-a-pro-season-14-guide-1d24c822"
+   },
+   {
+    "ad": "Jhin Guide for Low Elo Players (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/13-20-jhin-guide-for-low-elo-players-625923"
+   },
+   {
+    "ad": "Mobalytics: Jhin kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Jhin/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
