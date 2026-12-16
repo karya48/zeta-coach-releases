@@ -69,5 +69,289 @@
   "Seviye 2-3: koridorda sert takaslar.",
   "Seviye 6: R ile takım taşıma.",
   "İlk eşya sonrası yan koridor baskısı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kled, binek kertenkelesi Skaarl'ın üzerinde savaşan, iki can çubuğu varmış gibi oynayan saldırgan bir dövüşçüdür. Pasifi: binekliyken aldığın tüm hasarı Skaarl üstlenir; Skaarl'ın canı biterse kaçar ve sen yaya kalırsın. Yayayken canın ve hızın düşer, menzilin artar, Q yerine Cep Tabancası gelir, E ve R kullanılamaz. Rakiplere vurarak, minyon öldürerek ve kuleye vurarak cesaret toplarsın; cesaret dolunca Skaarl canının bir kısmıyla geri döner. Q (binekli) bir ayı kapanı fırlatıp ilk şampiyona takılır; yakınında kalırsan rakibi çekip yavaşlatır. Cep Tabancası koni şeklinde saçma atıp seni geri iter ve cesaret verir. W dört saldırı için büyük saldırı hızı verir; dördüncü saldırı maksimum cana göre ek hasar verir. E bir atılım yapar; bir şampiyona çarparsa hız kazanır ve kısa süre içinde onun içinden geri atılabilirsin. R uzun bir hücum başlatıp arkasında müttefiklerine hız veren bir iz bırakır.",
+   "zorluk": "Orta",
+   "ogrenme": "W hazır olmadan takasa girmemek, Q ile E'yi aynı hedefe birlikte kullanmak ve cesaret çubuğunu izleyip yeniden binmeye yakınken rakibi yemlemek ilk adımlardır.",
+   "tavan": "Usta bir Kled yaya kaldığında hemen saldırı ve Cep Tabancası ile en çok cesareti toplayıp savaşın ortasında yeniden biner, ikinci E'yi rakibin atılımını beklemek için saklar, E ile saldırıyı iptal eder ve R'yi takımını savaşa taşımak için kullanır.",
+   "guclu": [
+    "İki can çubuğuyla çok uzun savaşlar",
+    "W ile güçlü takaslar ve yüksek hasar",
+    "Q - E ile yapışma",
+    "R ile takımına hız veren uzun hücum"
+   ],
+   "zayif": [
+    "Yaya kaldığında çok savunmasız",
+    "Uzaklaştırma ve kontrole karşı zayıf",
+    "İnfaz R'leri (Garen, Urgot) Skaarl'a karşı güçlü",
+    "Yanlış R takımı kaybettirebilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "W ile çok güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridorlara baskın ve hücum."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "Çatışmalara R ile gir ve yeniden binerek savaşları çevir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Uzaklaştırılmaya açıksın; yan koridor ve fırsat savaşları."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "W hazır değilken takasa girme.",
+     "Q ile başla; isabet ederse rakibi çekip saldır."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile Q'yu aynı hedefe birlikte kullanmak Q'nun menzilini uzatır.",
+     "Hareketli rakiplerde ikinci E'yi hemen kullanma; atılımlarını bekle."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile orta koridor ya da alt koridora baskın yap.",
+     "Yaya kalırsan hemen saldırı ve Cep Tabancası ile cesaret topla."
+    ]
+   }
+  ],
+  "dalga": [
+   "Cesaret toplamak için minyon öldür ve kuleye vur.",
+   "Yaya kaldığında Cep Tabancası'nı akıllıca kullan; hem kaçış hem cesaret kaynağıdır.",
+   "R ile takımını savaşa taşı.",
+   "Ağır tank inşa etmiyorsan ön hatta kalma."
+  ],
+  "takas": [
+   {
+    "ad": "W olmadan takas",
+    "aciklama": "W ana hasar kaynağındır; W hazır değilken takas yaparsan büyük ihtimalle kaybedersin."
+   },
+   {
+    "ad": "Yeniden binme",
+    "aciklama": "Cesaret dolunca Skaarl canının bir kısmıyla geri döner; yaya kaldığında üzerindeki kontrol etkileri temizlenir."
+   },
+   {
+    "ad": "E ikinci kullanım",
+    "aciklama": "İlk E duvar aşamaz; ikinci E ise işaretli rakibin içinden geçerek duvarları aşabilir."
+   },
+   {
+    "ad": "Q çekme",
+    "aciklama": "Q takıldıktan sonra rakibin yakınında kalırsan onu çekip yavaşlatırsın."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E, Q ve W'yi tetiklemek için dört saldırı.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Tam saldırı",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Q, saldırı, E ile animasyon iptali, saldırı, ikinci E ve saldırılar.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "R kombosu",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "R ile gir, E ve Q, saldırı, ikinci E ve üç saldırı.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sıçra kombosu",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "AA",
+     "AA",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E ve Q, Sıçra ile yaklaş, üç saldırı, ikinci E ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - E",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "Saldırıdan hemen sonra E ile animasyonu iptal ederek takası hızlandır.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Yaya Cep Tabancası",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Yaya kalınca hemen saldırı ve Cep Tabancası ile en çok cesareti topla; tabanca duvardan uzağa nişan alınırsa duvardan geçebilir.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Yaya kalınca Q",
+    "aciklama": "Q'yu isabet ettirip yaya kalırsan halat rakipte kalır; artan hızınla ikinci kısmı tamamlayabilirsin.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "E görüş",
+    "aciklama": "E ile bir şampiyona vurmak onu kısa süre görünür kılar; görünmez rakiplere karşı işe yarar.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Yeniden binme süresi",
+    "aciklama": "Yeniden binmek yaklaşık bir saniye sürer; bu sırada hala öldürülebilirsin.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E ile Q menzili",
+    "aciklama": "E ve Q'yu aynı hedefe birlikte kullanmak Q'nun menzilini neredeyse iki katına çıkarır.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Garen",
+     "plan": "R'si Skaarl'a karşı çok etkili; canını takip et."
+    },
+    {
+     "sampiyon": "Urgot",
+     "plan": "R infazı tehlikeli; düşük canla savaşma."
+    },
+    {
+     "sampiyon": "Uzaklaştıran rakipler",
+     "plan": "Yayayken savunmasızsın; dikkatli ol."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz rakipler",
+     "plan": "Q - E ile yapışıp W ile büyük hasar ver."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile takımını savaşa taşı.",
+   "Q - E ile arka hatta yapış.",
+   "Yaya kaldığında cesaret toplayıp yeniden bin.",
+   "Ağır tank değilsen ön hatta kalma."
+  ],
+  "makro": [
+   "R ile koridorlara baskın yap.",
+   "Erken ve orta oyunda savaşları zorla.",
+   "Yanlış R ile takımını kaybettiren savaşa sokma."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W takası",
+    "hedef": "Antrenman Modu'nda W'nin dört saldırısını alıştır."
+   },
+   {
+    "adim": "2. Q - E",
+    "hedef": "E ve Q'yu birlikte kullanmayı alıştır."
+   },
+   {
+    "adim": "3. Yaya",
+    "hedef": "Yaya kaldığında saldırı - Cep Tabancası ile hızlı cesaret toplamayı alıştır."
+   },
+   {
+    "adim": "4. R hücumu",
+    "hedef": "R'nin hedeflerini ve yolunu öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta W olmadan takasa girmemeye odaklan."
+   }
+  ],
+  "hatalar": [
+   "W olmadan takasa girmek.",
+   "Yayayken Cep Tabancası'nı boşa harcamak.",
+   "Yanlış R ile takımı kötü savaşa sokmak.",
+   "İnfaz R'si olan rakiplere düşük canla girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kled",
+    "url": "https://wiki.leagueoflegends.com/Kled"
+   },
+   {
+    "ad": "TGP's Guide to Mastering Kled (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/tgps-guide-to-mastering-kled-s7-493944"
+   },
+   {
+    "ad": "Mobalytics: Kled kombolar",
+    "url": "https://app.mobalytics.gg/lol/champions/Kled/combos"
+   },
+   {
+    "ad": "Kled Jungle 11.11 In-depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kled-jungle-11-11-in-depth-guide-597759"
+   },
+   {
+    "ad": "The Unkillable Kled & his buddy Skaarl (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-7-top-the-unkillable-kled-amp-his-buddy-skaarl-496417"
+   },
+   {
+    "ad": "Extended Kled & Skaarl guide (Inven Global)",
+    "url": "https://www.invenglobal.com/lol/guide/Kled/93/extended-kled-skaarl-guide-damage-and-tankiness-reunited"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
