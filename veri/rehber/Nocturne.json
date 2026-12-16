@@ -69,5 +69,271 @@
   "Seviye 6: R ile harita çapında dalış.",
   "İlk eşya sonrası yan koridor yakalamaları.",
   "Orta oyun: R ile görüş kesip takım savaşı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nocturne, R'siyle rakip takımın görüşünü karartıp uzun menzilden bir hedefe atılan bir orman dövüşçüsü-suikastçısıdır. Pasifi Gölge Bıçakları: birkaç saniyede bir sonraki saldırın çevredeki rakiplere ek hasar verir ve vurduğun her hedef için iyileşirsin; saldırıların bu bekleme süresini kısaltır. Q bir gölge bıçağı atar; vurduğu şampiyonlar arkalarında bir Alacakaranlık İzi bırakır. İzin üzerinde birimlerin içinden geçebilir, hareket hızı ve saldırı gücü kazanırsın. W pasif olarak saldırı hızı verir; aktif olarak kısa süreli bir büyü kalkanı oluşturur ve bir rakip yeteneği engellersen saldırı hızın bir süre iki katına çıkar. W'nin kullanım süresi yoktur. E bir rakibe bağ kurar ve zamanla hasar verir; rakip bağın süresi boyunca menzilinden kaçamazsa korkar. R bir süre tüm rakip şampiyonların görüşünü azaltır ve müttefik görüşlerini keser; yeniden basarak yakındaki bir rakip şampiyona atılırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "R ile yan koridorlara uzun menzilli baskın yapmak, E bağını korumak için hedefin peşinden gitmek ve W'yi rakibin kilit yeteneğine zamanlamak ilk adımlardır.",
+   "tavan": "Usta bir Nocturne R ile atılırken W'yi açık tutarak inişte gelen yeteneği engeller, E korkusunu Sıçra ile hedefin arkasına geçip rakibi kendi takımına doğru korkutur, W'yi takım arkadaşının önüne geçip tehlikeli bir yeteneği engellemek için kullanır ve Q iziyle Sıçra atan rakipleri takip eder.",
+   "guclu": [
+    "R ile uzun menzilli baskın ve görüş karartma",
+    "W ile büyü kalkanı",
+    "E ile korkutma",
+    "Pasif ile sürdürülebilir orman temizliği"
+   ],
+   "zayif": [
+    "Gerideyken etkisi azalır",
+    "Uzaklaştırılmaya açık",
+    "Takımının takibine ihtiyaç duyar",
+    "W'si ıskalanırsa savunmasız"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Hızlı temizlik ve W ile düellolar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile haritanın her yerine baskın."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "çok güçlü",
+    "not": "R ile fırsat yakalama."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R ile taşıyıcıyı hedef al ve takımını takip ettir."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Seviye 1 Q, seviye 2 W (saldırı hızı temizliği hızlandırır), seviye 3 E.",
+     "Pasif sayesinde neredeyse tam canla temizliği bitirirsin."
+    ]
+   },
+   {
+    "evre": "Erken baskınlar",
+    "yap": [
+     "Q, E ve saldırılar; korku tetiklenirken Sıçra ile rakibin arkasına geçip onu takımına doğru korkut.",
+     "W'yi rakibin kilit kontrolüne sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile yan koridorlara uzun menzilli baskın yap.",
+     "R'yi çift basıp hemen E ile bağ kur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Pasif saldırısıyla minyon dalgasından iyileş.",
+   "R ile yan koridorları cezalandır.",
+   "Nesneleri R ile çal ya da savun.",
+   "Takım savaşlarında taşıyıcıya R ile atıl."
+  ],
+  "takas": [
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "W'yi rakibin kilit yeteneğine zamanla; kalkan kısa sürer ama kullanım süresi yoktur ve hareketini kesmez."
+   },
+   {
+    "ad": "E bağı",
+    "aciklama": "E bağını korumak için hedefin peşinden git; bağ kopmadan korku tetiklenir."
+   },
+   {
+    "ad": "Q izi",
+    "aciklama": "Q'nun vurduğu rakipler iz bırakır; Sıçra atsalar bile izi takip edebilirsin."
+   },
+   {
+    "ad": "R ve W",
+    "aciklama": "R atılımı sırasında W açıksa kalkan hedefe ulaşana kadar sürer."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "R girişi",
+    "tuslar": [
+     "R",
+     "R",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R'yi iki kez basıp hemen E, bağı korurken saldır ve korku tetiklenince Q - saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sıçra korkusu",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Q - E, korku tetiklenmek üzereyken rakibin arkasına Sıçra ile geç ve geriye korkut.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "R zamanlaması",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q - E, saldırı, R ve saldırı; korku tetiklenecekken ikinci R ile atıl.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Patlama",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R, W açık, E ve Q.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W kullanım süresi yok",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "W'nin kullanım süresi yoktur; hareket, saldırı ya da diğer yetenekleri kesmeden kullanılabilir.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Müttefiki koruma",
+    "aciklama": "W ile tehlikeli mermilerin önüne geçerek takım arkadaşını koruyabilirsin.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Başlangıç vuruşu engelleme",
+    "aciklama": "Hemoplague ve Death Mark gibi bazı yetenekler ancak ilk isabeti engellenirse etkisiz kalır.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Bağın kopması",
+    "aciklama": "Hedef menzilden çıktıktan sonra bağın kopması yaklaşık 0,25 saniye sürer.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Elise kozası",
+    "aciklama": "Elise'nin kozasını W ile engellersen E bağı, Rappel ile havalansa bile üzerinde kalır ve indiğinde korkar.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Amumu",
+     "plan": "Takım savaşlarında çok güçlü; Q'sunu W ile engelle."
+    },
+    {
+     "sampiyon": "Bel'Veth",
+     "plan": "Kaçar ya da iyileşir; W'sini engelle ve hızlı patlat."
+    },
+    {
+     "sampiyon": "Fiddlesticks",
+     "plan": "Benzersiz giriş açıları var; dikkatli ol."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Elise",
+     "plan": "Kozasını W ile engellersen biter."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip taşıyıcıya atıl.",
+   "W ile kilit yeteneği engelle.",
+   "E ile hedefi korkut.",
+   "Takımının takip edeceğinden emin ol."
+  ],
+  "makro": [
+   "R ile yan koridorlara baskın.",
+   "R ile nesnelerde baskı kur.",
+   "Gerideyken savaşları zorlamaktan kaçın."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W zamanlaması",
+    "hedef": "Antrenman Modu'nda W'yi gelen yeteneğe zamanlamayı alıştır."
+   },
+   {
+    "adim": "2. E bağı",
+    "hedef": "E bağını koruyarak korku tetiklemeyi alıştır."
+   },
+   {
+    "adim": "3. R girişi",
+    "hedef": "R - R - E kombosunu alıştır."
+   },
+   {
+    "adim": "4. Sıçra korkusu",
+    "hedef": "Sıçra ile rakibin arkasına geçip korkutmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R baskın zamanlamalarına odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi önemsiz yeteneklere harcamak.",
+   "R ile takımı takip edemeyecekken girmek.",
+   "E bağını koparmak.",
+   "Gerideyken düellolara girmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nocturne",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nocturne/LoL"
+   },
+   {
+    "ad": "The Nocturnomicon (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-nocturnomicon-109358"
+   },
+   {
+    "ad": "Nocturne Guide 13.7 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/nocturne-guide-13-7-624619"
+   },
+   {
+    "ad": "Mobalytics: Nocturne kombolar",
+    "url": "https://mobalytics.gg/lol/champions/Nocturne/combos"
+   },
+   {
+    "ad": "Check Under the Bed Mommy (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/check-under-the-bed-mommy-370005"
+   },
+   {
+    "ad": "Nocturne Jungle Guide (Tapin)",
+    "url": "https://tapin.gg/blogs/nocturne-jungle-guide-builds-runes-tips"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
