@@ -80,5 +80,290 @@
    "aciklama": "Temel saldırın isabet eder etmez Q'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Knuckle Down"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Sett, aldığı hasarı karşılık olarak geri vuran güçlü bir dövüşçüdür; üst koridorda, bazen destek ve orta koridorda oynanır. Pasifi Arena Cesareti: temel saldırıların sol ve sağ yumruk arasında değişir; sağ yumruk daha güçlü ve hızlıdır. Ayrıca canın azaldıkça daha hızlı can yenilersin. Q (Diz Çöktür) sonraki iki saldırına rakibin maksimum canına bağlı ek hasar ekler ve rakip şampiyonlara doğru giderken hız kazandırır. W (Savurma) pasif olarak aldığın hasarı Cesaret olarak biriktirir. W'yi kullandığında tüm Cesaret'i harcayıp bir kalkan kazanır ve önüne bir yumruk savurursun: ortadaki rakipler gerçek hasar, yanlardakiler fiziksel hasar alır. Kalkan yumruktan önce gelir. E (Surat Kırıcı) iki yanındaki tüm rakipleri kendine çarparak çeker, hasar verir ve yavaşlatır; iki yandan da en az bir rakibe isabet ederse hepsini sersemletir. R (Şov Durdurucu) bir rakip şampiyonu yakalayıp sürükler ve yere çarparak inişte çevreye hasar verir ve yavaşlatır.",
+   "zorluk": "Düşük",
+   "ogrenme": "Önce Cesaret'i biriktirip W'yi doğru anda kullanmayı öğren; sonra E'yi iki yanda da rakip olacak şekilde konumlanarak sersemletmeyi çalış.",
+   "tavan": "Usta bir Sett W'yi büyük hasar gelmeden hemen önce basarak kalkanla yutar ve gerçek hasarla karşılık verir, W animasyonu sırasında Sıçra ile gerçek hasar çizgisini hedefe kaydırır, Q - E - Sıçra - R ile rakibi kendi takımının içine atar (insec) ve R'yi rakip atılım animasyonlarını iptal etmek için kullanır.",
+   "guclu": [
+    "W ile yüksek gerçek hasar ve kalkan",
+    "E ile çoklu sersemletme",
+    "R ile kilit hedefi takıma atma",
+    "Güçlü erken ve orta oyun"
+   ],
+   "zayif": [
+    "Geç oyunda hiper taşıyıcılara karşı zorlanır",
+    "Sıçra olmadan R girişi öngörülebilir",
+    "Cesaret'i yanlış kullanınca savunmasız",
+    "Menzilli rakiplerden uzak tutulabilir"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Pasif ve W ile güçlü takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile koridor öldürmeleri."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Takım savaşlarında R ve E."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Geri çekilme odaklı takımlara karşı zorlanır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırılarla takas yap, aldığın hasarı Cesaret olarak biriktir.",
+     "W'yi rakip tam saldırısında karşılık için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - saldırı - saldırı - Q - W ile tam saldırı.",
+     "E'yi minyon ya da başka bir rakip karşı tarafta olacak şekilde kullan."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - saldırı - saldırı - Q - saldırı - saldırı - R - saldırı - saldırı - W.",
+     "R'yi rakibin atılım animasyonunu iptal etmek için kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Nesnelerde pasif can yenilemen ve Cesaret ile sağlıklı kal.",
+   "Avantajını erken ve orta oyunda kullan.",
+   "Takım savaşlarında R ile taşıyıcıları ön hatta atarak savaş başlat.",
+   "Geri çekilme odaklı takımlara karşı Sıçra'yı sakla."
+  ],
+  "takas": [
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "Kalkan yumruktan önce gelir; büyük hasarı yutmak için W'yi erken bas, sonra gerçek hasarla vur."
+   },
+   {
+    "ad": "E sersemletmesi",
+    "aciklama": "İki yandan da en az bir rakibe (minyon, canavar ya da şampiyon) isabet etmelisin; yoksa sadece çeker ve yavaşlatır."
+   },
+   {
+    "ad": "Gerçek hasar çizgisi",
+    "aciklama": "W'nin ortası gerçek hasar verir; hedefi çizginin ortasına al."
+   },
+   {
+    "ad": "Pasif",
+    "aciklama": "Sağ yumruk güçlüdür; saldırı animasyonunu iptal ederek iki sağ yumrukla üç saldırı yapabilirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "W"
+    ],
+    "aciklama": "E ile çek, iki saldırı, Q, iki saldırı ve W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R'li",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "R",
+     "AA",
+     "AA",
+     "W"
+    ],
+    "aciklama": "E, saldırılar, Q, saldırılar, R, saldırılar ve W ile bitir.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Insec",
+    "tuslar": [
+     "Q",
+     "E",
+     "F",
+     "R"
+    ],
+    "aciklama": "Q ile menzile gir, E, hemen Sıçra ile hedefin arkasına geç ve R ile onu takımına at.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takım savaşı girişi",
+    "tuslar": [
+     "R",
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "W"
+    ],
+    "aciklama": "R ile gir, indiğinde E, saldırılar, Q, saldırılar ve W.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W - Sıçra",
+    "tuslar": [
+     "W",
+     "F"
+    ],
+    "aciklama": "W animasyonunun ortasında Sıçra kullanarak gerçek hasar çizgisini hedefe kaydır.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Saldırı iptali",
+    "tuslar": [
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Saldırı animasyonunu iptal ederek iki sağ yumrukla üç saldırı yapabilirsin.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R ile atılım iptali",
+    "aciklama": "Doğru zamanla R, rakibin atılım animasyonunu (ör. bir E) keser ve onu kaçışsız bırakır.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Rakibin canavarları",
+    "aciklama": "Lissandra'nın minyonları gibi çağrılmış birimler bile E'nin diğer yanı olarak sayılır.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "W'yi engelleyenler",
+    "aciklama": "Bazı rakipler W'yi R ya da atılımlarla boşa çıkarabilir; uzun savaşlarda W'yi onların önemli yeteneklerini karşılamak için kullan.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Cesaret azalması",
+    "aciklama": "Cesaret bir süre sonra hızla azalır; biriktirdikten sonra beklemeden kullan.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Q hızıyla yaklaş ve E ile çek."
+    },
+    {
+     "sampiyon": "Uzun takaslarda güçlü dövüşçüler",
+     "plan": "Kısa takaslar yap ve W'yi onların büyük hasarına sakla."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Illaoi",
+     "plan": "Sett, Illaoi'nin ana karşı seçimlerindendir: W ile Illaoi'nin dokunaçlı hasarını Cesaret'e çevirip gerçek hasarla geri vur."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile rakip taşıyıcıyı ya da tankı rakip takımın üzerine at.",
+   "E ile birden fazla rakibi sersemlet.",
+   "Biriken Cesaret'le W ile büyük gerçek hasar ver.",
+   "Kalkanla hayatta kal."
+  ],
+  "makro": [
+   "Erken ve orta oyunda avantajını kullan.",
+   "Yan koridorda baskı kur.",
+   "Takım savaşlarında R ile giriş yap."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W zamanlaması",
+    "hedef": "Antrenman Modu'nda W kalkanının zamanlamasını öğren."
+   },
+   {
+    "adim": "2. E sersemletme",
+    "hedef": "İki yanda hedef olacak şekilde E'yi alıştır."
+   },
+   {
+    "adim": "3. Insec",
+    "hedef": "Q - E - Sıçra - R dizisini alıştır."
+   },
+   {
+    "adim": "4. W - Sıçra",
+    "hedef": "W animasyonu sırasında Sıçra'yı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Cesaret'i dolu kullanmaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "W'yi Cesaret boşken kullanmak.",
+   "E'yi tek yanda hedefle kullanmak.",
+   "Sıçra olmadan öngörülebilir R girişleri.",
+   "Geç oyunda tek başına dalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Tacter: Sett Top Lane Guide",
+    "url": "https://www.tacter.com/lol/guides/sett-top-lane-build-guides-runes-items-and-abilities-3c95df9f"
+   },
+   {
+    "ad": "Mobalytics: Sett kombolar",
+    "url": "https://mobalytics.gg/lol/champions/sett/combos"
+   },
+   {
+    "ad": "MOBAfire: NA Challenger Sett Top Lane Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-1-na-challenger-sett-top-lane-guide-594328"
+   },
+   {
+    "ad": "MOBAfire: Sett Builds & Matchups",
+    "url": "https://www.mobafire.com/league-of-legends/build/sett-builds-matchups-627826"
+   },
+   {
+    "ad": "Mobachampion: Sett Guide",
+    "url": "https://www.mobachampion.com/blog/sett-guide/"
+   },
+   {
+    "ad": "PC Gamer: Sett abilities",
+    "url": "https://www.pcgamer.com/league-of-legends-sett-abilities-release-date"
+   },
+   {
+    "ad": "Juked: How to Play Sett",
+    "url": "https://juked.gg/league-of-legends/game-guide/how-to-play-sett-in-league-of-legends"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
