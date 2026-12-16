@@ -1,6 +1,6 @@
 {
-  "version": "2.0.14",
+  "version": "2.0.15",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "f72cf59b565a39778758155c90f950f346468163e20af5c5f8b014f02913b4a1",
-  "notes": "Kapsamlı denetim düzeltmeleri: klip izlerken videonun sıfırlanması, draft yapay zeka yazısının yarıda kaybolması, tekrardan klip çıkarırken tekrarın canlı oyun sanılması ve pencerenin hata durumunda açık kalması, kayıt başlarken kısa donma, hatalı meta verisinde olası çökme giderildi."
+  "sha256": "d2e5176793d7d9d51f8ab154c2767bb9cb6e89917259bc3f86f0b75e5f32057c",
+  "notes": "İkinci detaylı denetim: kayıt programı Zeta Coach kapanınca/çökünce de kapanıyor, ölüm olayı gecikince klip kaçmıyor, tekrar izlenirken istemcinin 'oyunda' görünmesi işi bozmuyor, sıraya girince kayıt anında bırakılıyor, oyun ayar dosyası ve klip listesi yarıda kesilmeye karşı güvenli yazılıyor, Gemini video boyut sınırı aşılmıyor, yerel güvenlik sertleştirildi."
 }
