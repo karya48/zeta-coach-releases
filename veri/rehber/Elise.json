@@ -85,5 +85,259 @@
    "aciklama": "Temel saldırın isabet eder etmez W'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Örümcek formundaki W (Skittering Frenzy). Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
    "dogrula": "Skittering Frenzy"
   }
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Elise, insan ve örümcek formları arasında geçiş yapan, erken oyunda baskın ve kule dalışlarıyla oyunu kartopuna çeviren bir ormancıdır. İnsan formunda Q mevcut cana göre hasar verir, W patlayan bir örümcek yollar ve E (Koza) ilk isabet ettiği rakibi sersemletip görünür kılar; isabet eden her insan yeteneği bir örümcek yavrusu hazırlar. Örümcek formunda Q eksik cana göre hasar verip atılır, W saldırı hızı ve iyileşme verir, E (İp) ile havaya çıkıp hedeflenemez olur ve bir hedefin üzerine iner. Erken oyunda yaratacağı baskıyla kazanır.",
+   "zorluk": "Zor",
+   "ogrenme": "Koza'yı isabet ettirip ardından forma geçerek örümcek yavrularıyla saldırmak ve İp'i hem giriş hem kaçış için kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Elise insan formunda W'yi kendi yanına bırakıp örümcek Q'su ile hedefe atıldığında W örümceğinin de hedefe sıçramasını sağlar, İp ile yetenekleri ve kule hasarını atlatır, seviye 3'te kule dalışı yapar ve erken oyunda rakip ormancıyı sürekli rahatsız eder.",
+   "guclu": [
+    "Erken oyunun en güçlü baskın ve kule dalışı ormancılarından",
+    "Koza ile uzun menzilli sersemletme",
+    "İp ile hedeflenemezlik: yetenek ve kule hasarı atlatma",
+    "İnsan Q ile tanklara bile etkili hasar"
+   ],
+   "zayif": [
+    "Geç oyunda etkisi düşer",
+    "İp'in bekleme süresi uzun; kullandıktan sonra savunmasız",
+    "Koza ıskalanırsa baskın gücü çok düşer",
+    "Mekanik olarak zor; iki form arasında sürekli geçiş ister"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 3",
+    "durum": "çok güçlü",
+    "not": "Üç yetenekle güçlü baskın ve kule dalışı."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "Daha fazla örümcek yavrusu ve daha yüksek patlama hasarı."
+   },
+   {
+    "evre": "İlk büyü delme eşyaları",
+    "durum": "güçlü",
+    "not": "Kırılgan hedefleri tek komboyla eritirsin."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "zayıf-orta",
+    "not": "Etkisi düşer; Koza ile yakalama ve tankları eritme rolüne geç."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Hızlı temizlik yapıp seviye 3'te baskın ya da kule dalışı ara.",
+     "Örümcek yavrularını orman güçlendirmelerine karşı ön sırada kullanarak canını koru."
+    ]
+   },
+   {
+    "evre": "Baskın",
+    "yap": [
+     "İnsan formunda E ile sersemlet, hemen W ve Q kullan; sonra R ile örümcek formuna geç, örümcek Q ile atıl ve saldırı - W ile bitir.",
+     "Örümcek formundan İp ile rakibe ya da yakınındaki minyona in, R ile insan formuna geç ve hemen Koza at."
+    ]
+   },
+   {
+    "evre": "Kule dalışı",
+    "yap": [
+     "Kule hedefini İp ile düşür: İp ile havaya çıkınca kule seni hedefleyemez; koridorcun kulenin hedefini alsın.",
+     "Rakip Sıçra kullanırsa İp ile peşinden git."
+    ]
+   }
+  ],
+  "dalga": [
+   "Erken oyunda koridorlara sürekli baskın kur ve rakip ormancının kamplarını çal.",
+   "Çiftçilik yapan bir ormancı değilsin; 20. dakikadan önce oyunu açmaya çalış.",
+   "Rakibin Sıçra'sını harcattıysan 5 dakika içinde aynı koridora tekrar gel.",
+   "Hedeflerde Koza ile yakalama ve İp ile güvenli kaçış kullan."
+  ],
+  "takas": [
+   {
+    "ad": "İnsan Q önce",
+    "aciklama": "İnsan Q mevcut cana göre hasar verir; savaşın başında kullan. Örümcek Q eksik cana göre hasar verir; komboyu bitirmek için kullan."
+   },
+   {
+    "ad": "Örümcek yavruları",
+    "aciklama": "İnsan formundaki yetenekler bir rakibe ya da kampa isabet edince örümcek yavrusu hazırlanır ve örümcek formuna geçince ortaya çıkar; R seviyesi kadar yavru çağırabilirsin."
+   },
+   {
+    "ad": "İp ile hedeflenemezlik",
+    "aciklama": "İp sırasında hedeflenemezsin; tehlikeli yetenekleri ve kule hasarını atlat. İp'in ikinci kullanımı kontrol altındayken bile yapılabilir."
+   },
+   {
+    "ad": "Koza görüş",
+    "aciklama": "Koza isabet ettiği rakibi sersemletir ve görünmez değilse ortaya çıkarır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel baskın",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "İnsan formunda Koza, W ve Q; R ile örümcek formuna geç, örümcek Q ile atıl, saldırı ve W ile bitir.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "İp ile giriş",
+    "tuslar": [
+     "R",
+     "E",
+     "R",
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Örümcek formunda İp ile rakibe ya da minyona in, R ile insan formuna geç ve hemen Koza, sonra W, Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçrayan örümcek",
+    "tuslar": [
+     "W",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "İnsan formunda W'yi kendi yanına ya da arkana bırak, R ile örümcek formuna geç ve örümcek Q ile hedefe atıl: W örümceği de doğrudan hedefe sıçrar.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Form geçişi",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "Koza'dan hemen sonra R ile örümcek formuna geç; form değişiminin kullanım süresi yoktur, kombo kesintisiz devam eder.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Kule hedefini düşür",
+    "aciklama": "Kule dalışında İp ile havaya çıkarak kulenin hedefinden kurtul; koridorcun ya da minyonlar kule hedefini alsın.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Yavrularla canını koru",
+    "aciklama": "Orman güçlendirmelerinde örümcek yavrularını öne sür; canın yüksek kalır ve baskına hazır olursun.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "İp ile duvar aşma",
+    "aciklama": "İp'i duvarların arkasındaki minyon ya da canavarlara kullanarak beklenmedik açılardan baskın yap.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Koza savaşı başlatır",
+    "aciklama": "Koza hasar vermese bile savaş durumunu başlatır; bunu bilerek kullan.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tekrar ziyaret",
+    "aciklama": "Rakip Sıçra'yı harcadıysa birkaç dakika içinde aynı koridora geri dön.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Güçlü erken düellocular",
+     "plan": "Lee Sin ya da Xin Zhao gibi rakiplere karşı düelloya girme; baskınlarla kazan."
+    },
+    {
+     "sampiyon": "Tanklı takımlar",
+     "plan": "İnsan Q ile tankları erit; geç oyuna kalmadan oyunu bitirmeye çalış."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Çiftçi ormancılar",
+     "plan": "Kamplarını çal ve erken baskınla geride bırak."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Koza ile kilit bir taşıyıcıyı yakala ve takımınla birlikte bitir.",
+   "Dalıcılara ve tanklara karşı insan Q ile hasar ver.",
+   "İp'i kaçış ya da tehlikeli yeteneği atlatmak için sakla.",
+   "Geç oyunda ön hatta girme; Koza ile yakalama rolünü üstlen."
+  ],
+  "makro": [
+   "Seviye 3'te baskın ya da kule dalışıyla oyunu aç.",
+   "20. dakikadan önce oyunu bitirmeye yönelik oyna.",
+   "Hedeflerde görüş kontrolü ve Koza ile yakalama fırsatları yarat."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Form geçişi",
+    "hedef": "Antrenman Modu'nda insan komboyu bitirip R ile örümcek formuna geçmeyi akıcı hale getir."
+   },
+   {
+    "adim": "2. Koza",
+    "hedef": "Hareket eden kuklaya Koza isabet ettirmeyi alıştır."
+   },
+   {
+    "adim": "3. Sıçrayan örümcek",
+    "hedef": "W'yi yanına bırakıp örümcek Q ile atıldığında W örümceğinin hedefe sıçradığını gözle."
+   },
+   {
+    "adim": "4. İp",
+    "hedef": "İp ile minyon ve canavarlara inmeyi ve kaçmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta seviye 3 baskınlarına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Koza'yı ıskalayıp yine de baskına devam etmek.",
+   "İp'i girişte harcayıp kaçışsız kalmak.",
+   "Çiftçilik yaparak erken oyun gücünü boşa harcamak.",
+   "Geç oyunda ön hatta girip ölmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Elise",
+    "url": "https://wiki.leagueoflegends.com/en-us/Elise"
+   },
+   {
+    "ad": "Rank 1 Elise Ultimate Comprehensive Guide by IMissedMyQ (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-14-challengers-ultimate-guide-to-elise-589620"
+   },
+   {
+    "ad": "Every Web A Masterpiece by Demonsedge90 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/every-web-a-masterpiece-618524"
+   },
+   {
+    "ad": "Mobalytics: Elise kombolar",
+    "url": "https://mobalytics.gg/lol/champions/elise/combos"
+   },
+   {
+    "ad": "WZStats: Elise rehberi",
+    "url": "https://wzstats.gg/lol/en/champions/elise/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
