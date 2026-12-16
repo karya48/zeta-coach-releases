@@ -69,5 +69,285 @@
   "Seviye 3: E-Q-W ile koridor baskısı.",
   "Seviye 6: R ile takım savaşı.",
   "Büyü gücü eşyalarıyla bitki hasarı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Zyra, çevresine tohumlar ekip onları savaşan bitkilere dönüştüren bir dikenler büyücüsüdür; destek ve orta koridorda oynanır. Pasifi Diken Bahçesi: zamanla çevrende tohumlar belirir ve kısa süre görüş verir; seviye arttıkça sıklaşır. Rakip şampiyon bir tohuma basarsa tohum yok olur. Q ya da E'yi bir tohumun yakınında kullanırsan tohum bitkiye dönüşür. Q (Ölümcül Dikenler) bir alanda dikenler patlatırsın; tohumdan uzaktan saldıran bir Diken Tükürücü bitkisi çıkar. W (Gür Büyüme) bir noktaya tohum ekersin; birden fazla yükü vardır. E (Kavrayan Kökler) düz bir hat boyunca kökler gönderip vurduğun rakiplere hasar verir ve onları köklersin; tohumdan yakın dövüşen ve yavaşlatan bir Sarmaşık Kırbaçlayıcı bitkisi çıkar. R (Boğan Dikenler) bir alana dev bir diken çalılığı çağırırsın; genişlerken hasar verir, sonunda rakipleri havaya kaldırır. İçindeki bitkiler öfkelenip güçlenir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E - W (E isabet etmeden) - W - Q kombosunu, sonra R'yi bitkiler sahadayken kullanmayı öğren. Tohumları yeteneklerden sonra ekmeyi alış.",
+   "tavan": "Usta bir Zyra E'yi atar, E isabet etmeden hemen önce tohumu rakibin yanına eker, ardından Q ile uzaktan saldıran bitki çıkarır, iki yakın dövüş bitkisi yerine bir uzak bir yakın bitki dengesini korur, R'yi bitkiler sahadayken ve birden çok rakibe kullanır, R ile Sıçra'yı birleştirerek sürpriz giriş yapar ve bitkileri orman canavarlarına tank olarak kullanır.",
+   "guclu": [
+    "Güçlü alan kontrolü ve dürtme",
+    "E ile uzun menzilli kökleme",
+    "R ile toplu kontrol",
+    "Bitkilerle sürekli hasar"
+   ],
+   "zayif": [
+    "Suikastçılara karşı çok savunmasız",
+    "Hareket yeteneği yok",
+    "Bitkiler bazı alan yetenekleriyle anında yok olur",
+    "Mana yönetimi"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Bitkilerle dürtme ve alan kontrolü."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile toplu kontrol."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Seviye 9'da Q ya da E maksimum."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Suikastçılara karşı dikkatli konum."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile dürt ve dalga temizle.",
+     "Tohumları rakibin yakınına ek."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E - W - W - Q kombosu.",
+     "Bitkilerle alan kontrolü."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "E - W - R - Q - W tam saldırı.",
+     "R'yi birden çok rakibe kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile dalga temizle ve dürt.",
+   "Bitkilerini zarardan uzak tut.",
+   "Morgana W, Wukong R ya da Anivia R bitkilerini anında öldürebilir.",
+   "Suikastçılara karşı dikkatli konum al."
+  ],
+  "takas": [
+   {
+    "ad": "Tohum zamanlaması",
+    "aciklama": "Tohumları yeteneklerden sonra, isabet etmeden hemen önce ek."
+   },
+   {
+    "ad": "Bitki dengesi",
+    "aciklama": "İki yakın dövüş bitkisi yerine bir uzak bir yakın bitki çıkar; uzak bitkiler daha iyi dürter."
+   },
+   {
+    "ad": "R ve bitkiler",
+    "aciklama": "R'yi bitkiler sahadayken kullan; içindeki bitkiler güçlenir."
+   },
+   {
+    "ad": "Tohum görüşü",
+    "aciklama": "Tohumlar kısa süre görüş verir."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Ana kombo",
+    "tuslar": [
+     "E",
+     "W",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E, E isabet etmeden W, W ve Q.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tam kombo",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "W",
+     "R"
+    ],
+    "aciklama": "E, W, Q, W ve R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takım savaşı",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "W",
+     "R"
+    ],
+    "aciklama": "Takım savaşlarında E, Q, W, W ve R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra girişi",
+    "tuslar": [
+     "R",
+     "F",
+     "E",
+     "W",
+     "Q",
+     "W"
+    ],
+    "aciklama": "R ve Sıçra ile gir, ardından E, W, Q, W.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E isabet etmeden hemen önce W ile tohum ek; kök çıktığında bitki büyür.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sıçra - E",
+    "tuslar": [
+     "F",
+     "E",
+     "W",
+     "W",
+     "Q",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Sıçra ile gir, E, iki W, Q, R ve saldırı.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Bitkiler tank",
+    "aciklama": "Orman canavarlarında tohumları sen ve canavar arasına ek; bitkiler canavarların hedefi olur.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tuzakları tetikle",
+    "aciklama": "Bitkilerini Teemo gibi şampiyonların tuzaklarını tetiklemek için kullan.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R kaçış",
+    "aciklama": "R'yi koruma ya da kaçış için de kullanabilirsin.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Bitkileri koru",
+    "aciklama": "Bitkilerini idareli kullan; bazı alan yetenekleri onları anında öldürür.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "Konumuna dikkat et ve E'yi savunma için sakla."
+    },
+    {
+     "sampiyon": "Alan yetenekli rakipler (Morgana, Anivia)",
+     "plan": "Bitkilerini koru."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli destekler",
+     "plan": "Bitkilerle dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile birden çok rakibi havaya kaldır.",
+   "E ile köklemeye çalış.",
+   "Bitkilerle sürekli hasar.",
+   "Arka hatta kal."
+  ],
+  "makro": [
+   "Alan kontrolüyle nesneleri koru.",
+   "Tohumlarla görüş sağla.",
+   "Suikastçılara karşı güvenli oyna."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - W",
+    "hedef": "Antrenman Modu'nda E isabet etmeden tohum ekmeyi alıştır."
+   },
+   {
+    "adim": "2. Ana kombo",
+    "hedef": "E - W - W - Q'yu alıştır."
+   },
+   {
+    "adim": "3. R",
+    "hedef": "R'yi bitkilerle birleştirmeyi alıştır."
+   },
+   {
+    "adim": "4. Sıçra girişi",
+    "hedef": "R - Sıçra girişini alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta konuma odaklan."
+   }
+  ],
+  "hatalar": [
+   "Tohumları yeteneklerden önce boşa ekmek.",
+   "İki yakın dövüş bitkisi çıkarmak.",
+   "Bitkiler yokken R kullanmak.",
+   "Suikastçılara yakın konum almak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LoL Wiki: Zyra Strateji",
+    "url": "https://wiki.leagueoflegends.com/en-us/Zyra/Strategy?veaction=edit"
+   },
+   {
+    "ad": "MOBAfire: Zyra Support General Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/zyra-support-general-guide-502144"
+   },
+   {
+    "ad": "Mobalytics: Zyra kombolar",
+    "url": "https://mobalytics.gg/lol/champions/zyra/combos?iRole=MID"
+   },
+   {
+    "ad": "MOBAfire: Zyra Carry as Support",
+    "url": "https://mobafire.com/league-of-legends/build/9-16-zyra-carry-as-support-555880"
+   },
+   {
+    "ad": "MOBAfire: A Forest of Thorns",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-forest-of-thorns-zyra-mid-461019"
+   },
+   {
+    "ad": "MOBAfire: Zyra Mid Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-12-zyra-mid-guide-609631"
+   },
+   {
+    "ad": "Mobalytics: Zyra Mid Guide",
+    "url": "https://app.mobalytics.gg/lol/champions/zyra/guide/mid"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
