@@ -69,5 +69,288 @@
   "Seviye 6: R ile kesin yakalama.",
   "İlk eşya sonrası hızlı dalga temizliği ve dolaşma.",
   "Takım savaşında taşıyıcı bastırma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Malzahar, zamanla hasar veren yetenekleri, Hiçlik yaratıkları ve R'sinin tek hedef bastırmasıyla öne çıkan bir orta koridor büyücüsüdür. Pasifi Hiçlik Kayması: bir süre rakip şampiyonlardan doğrudan hasar almazsan aktifleşir; bu sırada aldığın hasar büyük ölçüde azalır ve kontrol etkilerine karşı bağışık olursun. Minyon hasarı pasifi bozmaz. Q iki portal açar; kısa bir gecikmeden sonra hasar verip rakip şampiyonları susturur. W pasif olarak her yetenek kullanımında yük biriktirir (en fazla 2); aktif olarak yük sayısına göre birden fazla Hiçlik yaratığı çağırır. E hedefe zamanla hasar verir; hedef ölürse etki yakındaki bir rakibe geçer ve mana kazanırsın. Q ve R hedefteki E'nin süresini yeniler. R bir rakip şampiyonu birkaç saniye bastırır, sürekli hasar verir ve çevresinde bir hasar alanı oluşturur.",
+   "zorluk": "Kolay",
+   "ogrenme": "E ile minyon dalgasını temizlemek, kombodan önce W yüklerini doldurmak ve R'yi rakip Sıçra'sını harcadığında ya da ormancınla birlikte kullanmak ilk adımlardır.",
+   "tavan": "Usta bir Malzahar R'den önce Q ile susturarak rakibin Sıçra kullanmasını engeller, iki W yüküyle maksimum yaratık sayısını çağırır, pasif kalkanını korumak için minyonların arkasında kalır ve takım savaşında R'yi rakibin en tehlikeli dalışçısına ya da taşıyıcısına zamanlar.",
+   "guclu": [
+    "R ile güvenilir tek hedef bastırma",
+    "Pasifle kontrol bağışıklığı",
+    "Güçlü dalga temizliği",
+    "Yaratıklarla kule baskısı"
+   ],
+   "zayif": [
+    "Hareketliliği yok",
+    "R kanallama sırasında savunmasız",
+    "Yaratıklar alan hasarıyla kolayca ölür",
+    "Pasif yokken kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Dalga temizle, pasifini koru."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile ormancınla baskın ve tek kombo öldürmeler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Dalga temizliği ve R ile fırsat öldürmeleri."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "R'yi tehlikeli rakibi etkisiz kılmak için kullan."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Pasifini korumak için minyonların arkasında kal.",
+     "Pasifin erken oyunda uzun bekleme süresine sahip; kırıldığında daha dikkatli oyna."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E'yi menzilli minyonlara at; ölünce yakın minyonlara geçer.",
+     "Takas: E, hemen Q - W ve saldırı."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Ormancınla koordine ol; Sıçra'sı olmayan rakipler tam kombodan zor kurtulur.",
+     "R'den önce her zaman W kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ve Q ile dalgayı hızla temizle.",
+   "Yaratıklarınla kuleye baskı yap.",
+   "Dalgayı itip dolaş.",
+   "Takım savaşında R'yi en tehlikeli rakibe sakla."
+  ],
+  "takas": [
+   {
+    "ad": "Pasif",
+    "aciklama": "Pasif açıkken rakip girişleri ve kontrolleri boşa çıkar; minyon hasarı pasifi bozmaz."
+   },
+   {
+    "ad": "W yükleri",
+    "aciklama": "Her yetenek kullanımı W'ye yük verir; iki yükle daha fazla yaratık çağırırsın."
+   },
+   {
+    "ad": "E yenileme",
+    "aciklama": "Q ve R hedefteki E'nin süresini yeniler; yaratıklar E'li hedeflere öncelik verir."
+   },
+   {
+    "ad": "R kanallama",
+    "aciklama": "R sırasında başka yetenek kullanmak kanallamayı keser."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Takas",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E, hemen Q - W ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Tam R kombosu",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q, W ve hemen E - R.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Uzun savaş",
+    "tuslar": [
+     "AA",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Saldırı, E - W, saldırı, Q - saldırı ve R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra kilidi",
+    "tuslar": [
+     "Q",
+     "W",
+     "F",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q - W, hemen Sıçra ve E - R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Sıçra - R",
+    "tuslar": [
+     "F",
+     "E",
+     "R",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Sıçra ile hemen E - R; R bitince Q - W ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q ile susturma",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R"
+    ],
+    "aciklama": "Kombonu Q ile başlatırsan rakip susturulur ve Sıçra kullanamaz.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Minyon infazı",
+    "aciklama": "E, canı belirli bir eşiğin altına düşen minyonları infaz eder.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Yaratıklar ve kule",
+    "aciklama": "Kule yaratıklarına öncelik verse de yaratıkların yüksek hasarıyla kuleleri yıkabilirsin.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Tutuşturma",
+    "aciklama": "Birebir savaşta Q - E - W - Tutuşturma - R kombosu çoğu rakibi öldürür.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Mana",
+    "aciklama": "Malzahar'ın kombosu çok mana harcar; erken oyunda mana yönetimine dikkat et.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Pasifini kırıp yıpratırlar; minyonların arkasında kal."
+    },
+    {
+     "sampiyon": "Alan hasarı olan büyücüler",
+     "plan": "Yaratıklarını kolayca öldürürler."
+    },
+    {
+     "sampiyon": "Sert girişçi takımlar",
+     "plan": "R kanallaman sırasında saldırıya açıksın."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "Pasif ve R ile girişlerini cezalandırırsın."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R'yi en tehlikeli dalışçıya ya da rakip taşıyıcıya kullan.",
+   "Pasifini korumak için arka hatta kal.",
+   "E ve yaratıklarla sürekli hasar ver.",
+   "Q ile birden fazla rakibi sustur."
+  ],
+  "makro": [
+   "Dalgayı itip ormancınla koordine ol.",
+   "Yaratıklarla kule baskısı yap.",
+   "R ile fırsat öldürmeleri yakala."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Dalga temizliği",
+    "hedef": "Antrenman Modu'nda E ve Q ile dalga temizlemeyi alıştır."
+   },
+   {
+    "adim": "2. W yükleri",
+    "hedef": "İki yükle W kullanmayı alıştır."
+   },
+   {
+    "adim": "3. Tam kombo",
+    "hedef": "Q - W - E - R kombosunu alıştır."
+   },
+   {
+    "adim": "4. Sıçra - R",
+    "hedef": "Sıçra - E - R kombosunu alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta pasifini korumaya ve R zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Pasifi gereksiz yere kaybetmek.",
+   "R'den önce W kullanmayı unutmak.",
+   "R'yi rakip Sıçra'sı hazırken susturma olmadan kullanmak.",
+   "Manayı tüketmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Malzahar",
+    "url": "https://wiki.leagueoflegends.com/Malzahar"
+   },
+   {
+    "ad": "Mobalytics: Malzahar kombolar",
+    "url": "https://mobalytics.gg/lol/champions/malzahar/combos"
+   },
+   {
+    "ad": "Malzahar Strategy Guide (MobaChampion)",
+    "url": "https://www.mobachampion.com/blog/malzahar-strategy-guide/"
+   },
+   {
+    "ad": "How to Melt Everything with Malzahar (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-melt-everything-with-malzahar-131139"
+   },
+   {
+    "ad": "It is in motion - Beginner in-depth Malzahar guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/it-is-in-motion-beginner-in-depth-malzahar-guide-11-1-587751"
+   },
+   {
+    "ad": "Malzahar DoTs 4 Days, Beginner tips (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/malzahar-dots-4-days-beginner-tips-playstyle-guide-590967"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
