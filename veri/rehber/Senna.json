@@ -66,5 +66,280 @@
   "Toplanan sis ile sürekli güçlenme.",
   "Seviye 6: R ile harita çapında destek.",
   "Geç oyun: çok uzun menzilli taşıyıcı."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Senna, ruh toplayarak sonsuz ölçeklenen menzilli bir destek / nişancıdır. Pasifi Bağışlanma: yakınında ölen birimlerin ruhları Kara Sis tarafından tutulur; bu ruhlara saldırarak onları serbest bırakır ve Sis toplarsın. Topladığın Sis sana kalıcı saldırı gücü ve belirli aralıklarla ek saldırı menzili kazandırır. Q (Delici Karanlık) bir hedefin (dost ya da düşman, ayrıca totem ve minyon) içinden ışın gönderir: rakiplere hasar verip yavaşlatır, seni ve vurduğu dost şampiyonları iyileştirir. W (Son Kucaklama) Kara Sis gönderir ve ilk vurduğu rakibe yapışır; kısa gecikmeden sonra ya da hedef ölürse onu ve yakınındaki rakipleri köke alır. E (Kara Sisin Laneti) kısa gecikmeden sonra etrafında bir sis bulutu oluşturur, kamufle olur ve hayalete dönüşürsün; bulut içine giren dostlar da kamufle olur ve hız kazanır. R (Şafak Gölgesi) haritanın her yerine ulaşan bir ışın gönderir: rakip şampiyonlara hasar verir, daha geniş alandaki dost şampiyonlara kalkan verir.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce saldırı - Q - saldırı takasını ve ruh toplamayı öğren; sonra Q'yu minyon ve totemlerden geçirerek uzak hedeflere ulaşmayı çalış.",
+   "tavan": "Usta bir Senna Q'yu totem koyup hemen kullanarak menzili uzatır, W'nin animasyonunu bir saldırı ya da Q ile ya da E sisinin içinde gizler, ölmek üzere olan minyona W atarak anında kök yayar, R'yi haritanın öbür ucundaki savaşlarda dostunu kurtarmak ya da öldürme çalmak için kullanır ve R animasyonu sırasında Sıçra ile mesafe yaratır.",
+   "guclu": [
+    "Ruhlarla sınırsız ölçeklenme",
+    "Q ile hem hasar hem iyileştirme",
+    "Global R ile her savaşa katkı",
+    "E ile takım çapında kamuflaj"
+   ],
+   "zayif": [
+    "Çok kırılgan",
+    "Güçlü koruma yeteneği yok",
+    "Hareketliliği az",
+    "Erken oyunda dalışlara açık"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Saldırı - Q - saldırı ile güçlü dürtme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Global R ile harita etkisi."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Ruh birikimiyle hasar artar."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Uzun menzil ve yüksek hasar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Saldırı - Q - saldırı ile dürt ve ruh topla.",
+     "Q'yu minyon ya da totemden geçirerek rakibe ulaş."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q'nun yavaşlatmasıyla W'yi isabet ettir.",
+     "W'yi rakip dalışçıya karşı savunma için de sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R'yi haritadaki savaşlara katılmak için kullan.",
+     "E ile gezinti ve pusu."
+    ]
+   }
+  ],
+  "dalga": [
+   "Riske girmeden ruhları topla.",
+   "E ile takımını kamufle ederek nesnelere ve pusulara götür.",
+   "R ile diğer koridorlardaki dostlarını koru ya da öldürme çal.",
+   "Arkada kal; çok kırılgansın."
+  ],
+  "takas": [
+   {
+    "ad": "Saldırı - Q - saldırı",
+    "aciklama": "Q - saldırı - saldırı yerine saldırı - Q - saldırı kullan; animasyon iptaliyle zaman kazanırsın."
+   },
+   {
+    "ad": "Q menzili",
+    "aciklama": "Q'yu totem ya da minyondan geçirerek ulaşamayacağın hedeflere vur."
+   },
+   {
+    "ad": "W'nin gecikmesi",
+    "aciklama": "W'nin kökü hemen gelmez; üzerine atılan rakibe W atarsan kök yerinde yakalanır."
+   },
+   {
+    "ad": "Minyonla W",
+    "aciklama": "Ölmek üzere olan minyona W atarsan kök anında yayılır."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Saldır, Q ile animasyonu kes ve tekrar saldır.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kök",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Saldırı, Q ile yavaşlat, W ile köke al ve saldır.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Uzun Q",
+    "tuslar": [
+     "Totem",
+     "Q"
+    ],
+    "aciklama": "Totemi koy ve hemen Q ile menzili uzat.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Sıçra - W",
+    "tuslar": [
+     "W",
+     "F",
+     "AA",
+     "Q",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Menzil dışındaysan W ve hemen Sıçra, saldırı, Q ve R, saldırı.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırının ardından hemen Q kullanmak saldırı animasyonunu keser.",
+    "kaynak": 3
+   },
+   {
+    "ad": "W gizleme",
+    "tuslar": [
+     "AA / Q",
+     "W"
+    ],
+    "aciklama": "W'nin animasyonunu bir saldırı ya da Q'dan hemen sonra kullanarak ya da E sisi içinde gizle.",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Sıçra",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "R animasyonu sırasında Sıçra ile mesafe yarat ya da kovala.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W ve Sıçra",
+    "aciklama": "W ile aynı anda Sıçra kullanarak W'nin menzilini uzatabilirsin.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R tamponlama",
+    "aciklama": "Zamanlamasını tutturursan R'yi kontrol altındayken de çıkacak şekilde önceden basabilirsin.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Kule dalışlarında W",
+    "aciklama": "W'nin kökü gecikmeli olduğu için üzerine atılan rakip yerinde kalır; kule dalışlarında çok işe yarar.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R ile kurtarma",
+    "aciklama": "Avantajlı nişancın baskın yediğinde R ile kalkan vermek ödül altınını reddeder ve savaşı çevirebilir.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ağır girişli destekler",
+     "plan": "W'yi giriş anına sakla ve arkada dur."
+    },
+    {
+     "sampiyon": "Suikastçılar",
+     "plan": "Güçlü koruma yeteneğin yok; takımının yakınında kal."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz destekler",
+     "plan": "Saldırı - Q - saldırı ile dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Arkada kalıp uzun menzilden saldır.",
+   "Q ile dostlarını iyileştir.",
+   "W ile dalışçıları köke al.",
+   "R ile takımına kalkan ver ve rakiplere hasar ver."
+  ],
+  "makro": [
+   "E ile takımını görünmeden nesnelere ya da pusuya götür.",
+   "R ile haritadaki her savaşa katkı yap.",
+   "Ruh toplamayı ihmal etme ama riske girme."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Saldırı - Q - saldırı",
+    "hedef": "Antrenman Modu'nda iptali alıştır."
+   },
+   {
+    "adim": "2. Uzun Q",
+    "hedef": "Totem ve minyondan Q geçirmeyi alıştır."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "W'yi Q yavaşlatmasıyla birleştirmeyi alıştır."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Global R ile uzak savaşlara katılmayı öğren."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta ruh toplama ve konuma odaklan."
+   }
+  ],
+  "hatalar": [
+   "Ruh için tehlikeli yerlere girmek.",
+   "W'yi gelişigüzel atıp dalışçıya karşı savunmasız kalmak.",
+   "R'yi sadece hasar için kullanıp dostu kurtarma fırsatını kaçırmak.",
+   "Öne çıkmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Senna kombolar",
+    "url": "https://mobalytics.gg/lol/champions/senna/combos"
+   },
+   {
+    "ad": "MOBAfire: The True Senna Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-17-the-true-senna-support-guide-641015"
+   },
+   {
+    "ad": "MOBAfire: New Split Senna Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-14-new-split-2-senna-guide-615508"
+   },
+   {
+    "ad": "MOBAfire: On-Hit Support Senna Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-21-loading-screen-on-hit-support-senna-guide-619428"
+   },
+   {
+    "ad": "MOBAfire: Senna Support",
+    "url": "https://www.mobafire.com/league-of-legends/build/senna-support-642746"
+   },
+   {
+    "ad": "MOBAfire: 300k Mastery Points Senna Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-24-300k-mastery-points-senna-guide-611015"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
