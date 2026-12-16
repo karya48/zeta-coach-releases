@@ -77,5 +77,250 @@
   "Seviye 6: R ile harita çapında yardım.",
   "İlk eşya sonrası yan koridor baskısı.",
   "Takım savaşında W ve E ile taşıyıcı koruma."
- ]
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Shen, ruh kılıcıyla takımını koruyan ve haritanın her yerine ışınlanabilen bir tank ninjadır; üst koridorda ve destekte oynanır. Enerji kullanır. Pasifi Ki Bariyeri: bir yetenek kullandıktan sonra kalkan kazanırsın; yeteneklerin başka şampiyonları etkiledikçe bu kalkanın bekleme süresi kısalır. Q (Alacakaranlık Saldırısı) ruh kılıcını kendine çağırır; kılıç geldiğinde sonraki üç saldırın güçlenir, menzili artar ve hedefin maksimum canına göre hasar verir. Kılıç yolda bir rakip şampiyona çarparsa saldırılar çok daha güçlenir, rakip senden uzaklaşırken yavaşlar ve saldırı hızı kazanırsın. W (Ruhun Sığınağı) kılıcın etrafında bir alan oluşturur; alandaki sana ve dostlarına gelen temel saldırıları engeller. E (Gölge Atılımı) bir yöne atılır, yolundaki rakip şampiyon ve canavarları kışkırtır; Q ve E ile hasar verince enerji kazanırsın. R (Birlik Ol) bir dost şampiyona kalkan verir, 3 saniye kanalize eder ve sonra kılıcınla birlikte yanına ışınlanırsın.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce kılıç konumunu takip edip Q ile rakip şampiyonların içinden çekmeyi öğren; sonra E - Q kışkırtma kombosunu ve R'yi doğru dosta zamanlamayı çalış.",
+   "tavan": "Usta bir Shen E animasyonu sırasında Sıçra ile kışkırtma menzilini uzatır, W'yi nişancı ve dövüşçülerin tam saldırı anına zamanlar, R ile yan koridor itişi ve takım savaşı katılımı arasında harita kararları verir ve kılıcı Q ile her zaman rakip şampiyonların içinden çekecek şekilde konumlandırır.",
+   "guclu": [
+    "R ile global etki",
+    "E ile güvenilir kışkırtma ve atılım",
+    "W ile temel saldırıları engelleme",
+    "Kısa takaslarda güçlü"
+   ],
+   "zayif": [
+    "Dalga temizliği zayıf",
+    "Geç oyunda hasarı düşer",
+    "R'nin uzun bekleme süresi",
+    "Garen, Mordekaiser ve Sett gibi karşı seçimlere karşı zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "Q ve pasifle kısa takaslar."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "çok güçlü",
+    "not": "R ile diğer koridorlara katkı."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Yan koridor ve R ile takım savaşları."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "orta",
+    "not": "Koruma ve ön hat; hasar azalır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q - saldırı ile kısa takaslar yap; kılıcı rakibin içinden çek.",
+     "Seviye 3'ten önce kalkan ve Q ile takasları kazan."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "E ile rakibin içinden geçip kışkırt, havadayken Q ve saldırılar.",
+     "Enerjini yönet."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile diğer koridorlara katıl.",
+     "R yokken yan koridorda dikkatli ol."
+    ]
+   }
+  ],
+  "dalga": [
+   "Dalga temizliğin zayıf; R kullanmadan önce dalgayı kontrol et.",
+   "R ile koridorlar arası katkı ve takım savaşlarına giriş.",
+   "Yan koridorda baskı kur, R ile takımına katıl.",
+   "Kılıcı takımının yakınında konumlandır."
+  ],
+  "takas": [
+   {
+    "ad": "Kılıç konumu",
+    "aciklama": "Kılıcın nerede olduğunu her zaman bil; Q ile rakip şampiyonun içinden çekmek ana hasar kaynağın."
+   },
+   {
+    "ad": "Pasif kalkan",
+    "aciklama": "Kalkanını yem olarak kullan: rakibin hasarını emsin, sen güçlenmiş saldırılarla karşılık ver."
+   },
+   {
+    "ad": "W",
+    "aciklama": "W temel saldırıları ve saldırı sayılan yetenekleri engeller; nişancıların saldırı penceresine zamanla."
+   },
+   {
+    "ad": "Enerji",
+    "aciklama": "Q ve E ile hasar verdikçe enerji kazanırsın."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q ve hemen saldır.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Kışkırtma",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E ile hedefin içinden geç, havadayken Q ve saldırılar.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Kışkırtma menzili dışındaki hedef için E ve animasyon sırasında Sıçra; hedefin arkasına geçince Q ve saldırı.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E animasyonu sırasında Sıçra kullanmak kışkırtmanın konumunu ve menzilini değiştirir; şimşek hızında girişler sağlar.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E duvarlar",
+    "aciklama": "E duvarların üzerinden geçebilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W'nin engelledikleri",
+    "aciklama": "W, Ezreal'ın Q'su gibi saldırı sayılan yetenekleri de engeller.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q yavaşlatması",
+    "aciklama": "Kılıcı rakibin içinden çekince rakip yavaşlar; Yaklaşma Hızı rününü tetikler.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Karşı seçim",
+    "aciklama": "Garen, Mordekaiser ve Sett gibi açık karşı seçimler var; Shen'i kör seçmek yerine karşı seçim olarak düşün.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Garen",
+     "plan": "Uzun takaslardan kaçın; R ile harita etkisine odaklan."
+    },
+    {
+     "sampiyon": "Mordekaiser",
+     "plan": "Kısa takaslar yap, R'sine dikkat."
+    },
+    {
+     "sampiyon": "Sett",
+     "plan": "W'sini kalkanınla karşıla, uzun savaşa girme."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Temel saldırı bağımlı dövüşçüler",
+     "plan": "W ile saldırılarını engelle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile kilit dosta kalkan ver ve savaşa katıl.",
+   "E ile birden fazla rakibi kışkırt.",
+   "W ile taşıyıcılarını koru.",
+   "Kılıcı taşıyıcının yanına konumla."
+  ],
+  "makro": [
+   "R ile harita çapında katkı.",
+   "Yan koridor baskısı ve R ile takım savaşına dönüş.",
+   "R'yi uzun bekleme süresi nedeniyle bilinçli kullan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kılıç",
+    "hedef": "Antrenman Modu'nda kılıcı rakibin içinden çekmeyi alıştır."
+   },
+   {
+    "adim": "2. E - Q",
+    "hedef": "Kışkırtma kombosunu alıştır."
+   },
+   {
+    "adim": "3. E - Sıçra",
+    "hedef": "E animasyonu sırasında Sıçra'yı alıştır."
+   },
+   {
+    "adim": "4. W",
+    "hedef": "W zamanlamasını alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta R zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Kılıcın konumunu unutmak.",
+   "R'yi değersiz savaşlara harcamak.",
+   "E'yi boşa atmak.",
+   "Enerjiyi tüketmek."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MOBAfire: xPetu's Challenger Shen Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-22-xpetus-challenger-shen-guide-582399"
+   },
+   {
+    "ad": "Tacter: Shen Top Lane Guide",
+    "url": "https://tacter.com/lol/guides/shen-top-lane-build-guides-runes-items-and-abilities-e641864c"
+   },
+   {
+    "ad": "Mobalytics: Shen kombolar",
+    "url": "https://mobalytics.gg/lol/champions/shen/combos"
+   },
+   {
+    "ad": "MOBAfire: xPetu's Shen Guide (12.1)",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-1-xpetus-challenger-shen-guide-582399"
+   },
+   {
+    "ad": "OP.GG: Shen",
+    "url": "https://op.gg/da/lol/champions/shen/tips/adc"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Teknikler en az iki bağımsız kaynakta doğrulananlar önce gelecek şekilde sıralanmıştır; 'kaynak: 1' olanlar League of Legends Wiki'nin yetenek etkileşim notlarından gelir. Eşleşme zorlukları birden çok istatistik sitesinin ortak sonucudur. Sayısal değerler yamayla değişebilir."
+ }
 }
