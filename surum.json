@@ -1,6 +1,6 @@
 {
-  "version": "2.0.45",
+  "version": "2.0.46",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "53ad2413b87dbe8f29f14093fbbedd1a5cd5bd8bdf9fadba44134e9cb23ff587",
-  "notes": "Denetim turu 22: tarifinde aynı parçadan iki tane olan itemlerde (ör. iki Uzun Kılıç) elinde biri varken 'şimdi alınabilir parça' önerisi ikincisini de doğru gösteriyor."
+  "sha256": "cd1aa4103e1a9dec7d3cdc283794a7c21571de61b2c541a2b74794cdaeca94f8",
+  "notes": "Denetim turu 23: yeni yama algılanınca o yamanın merkezi metası bir saat beklemeden hemen indiriliyor; 2.0.29'da eklenen gereksiz ikinci yama kontrolü kaldırıldı (güncelleme denetleyicisi bunu zaten 30 dakikada bir yapıyordu). Kurallar dosyası yarım yazılmıyor."
 }
