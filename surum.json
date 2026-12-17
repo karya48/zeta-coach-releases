@@ -1,6 +1,6 @@
 {
-  "version": "2.0.55",
+  "version": "2.0.56",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9f79ddb7ac66ccbea0bbdd6fd46ce42a91244c9392be87274efafb53db17b1b5",
-  "notes": "Yapay zeka önbelleği güvenli yazılıyor (yarım kalan yazma kalıcı yarım cevap bırakmaz)"
+  "sha256": "537542a25ad709ee2ff142f7daad1898bb8239fb753b84448ff3781fca2a9c00",
+  "notes": "Ölüm kartındaki strateji sayfası eşit sayıda sebepte artık her seferinde aynı sebebi seçiyor; kod biçim düzeltmesi"
 }
