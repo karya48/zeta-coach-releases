@@ -1,6 +1,6 @@
 {
-  "version": "2.0.54",
+  "version": "2.0.55",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "37182084f024f63028109a0d0fe35142490a00d2e1c596479bf4c2b1bb32adf2",
-  "notes": "İstemci maç kimlikleri artık senin sunucunla oluşuyor (TR dışı oyuncular için); maç önbelleği güvenli yazılıyor"
+  "sha256": "9f79ddb7ac66ccbea0bbdd6fd46ce42a91244c9392be87274efafb53db17b1b5",
+  "notes": "Yapay zeka önbelleği güvenli yazılıyor (yarım kalan yazma kalıcı yarım cevap bırakmaz)"
 }
