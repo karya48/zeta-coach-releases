@@ -1,6 +1,6 @@
 {
-  "version": "2.0.73",
+  "version": "2.0.74",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3326250ea560a0771c73db58b7af8776811d81a1b5a0822734c2e6496807a8ee",
-  "notes": "Koridor rakibine göre rün/büyü uyarlaması ve kişisel rün seçimi, birden fazla uygun seçenek olduğunda her seferinde aynı sonucu veriyor (aktarılan rün sayfası değişip durmuyor)"
+  "sha256": "2103135a26075c773a22ad7521da2b15cb116c8ff529ee2ff180f6d576f6457c",
+  "notes": "Elle yazılan aralık dışı ayarlar (minimap boyutu/boşluğu, kart süresi, pencere konumu) artık oyun içi pencereyi ekran dışına atmıyor; arayüzde birkaç ek boş liste koruması"
 }
