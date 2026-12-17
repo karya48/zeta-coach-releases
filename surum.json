@@ -1,6 +1,6 @@
 {
-  "version": "2.0.38",
+  "version": "2.0.39",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "78ab2360eed21457784dbe00999bb0b7483d1ef2902221dc2410caa877ec8899",
-  "notes": "Denetim turu 15: kişisel koçluk önbelleği artık hesaba bağlı; başka bir oyuncunun raporu açılırsa senin ban önerilerine ve rün aktarımına karışmıyor, istemcide hesap değiştirince eski hesabın raporu gösterilmiyor. Rol eşitliğinde Koçum sayfası yenilemeler arasında rol değiştirmiyor."
+  "sha256": "5d332c951a3995a5c0f7ea44088feaa42b04194acfb6bb4a42d407a1ce18d239",
+  "notes": "Denetim turu 16: profil analizinde rol listesi her seferinde farklı sırayla yazıldığı için yapay zeka önbelleği hiç tutmuyordu; aynı analiz artık tekrar istenince kota harcamadan anında geliyor. 'Ölümü X'in altına indir' hedefi artık gerçekten X'in altına inince tamamlanmış sayılıyor. Rol eşitliğinde Gelişim sayfası ve hedefler yenilemeler arasında değişmiyor."
 }
