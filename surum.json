@@ -1,6 +1,6 @@
 {
-  "version": "2.0.62",
+  "version": "2.0.63",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ac97ab414c68e937dd2558a1327ec8f69b9467140e6414f4e366e72e03b4b5ab",
-  "notes": "LP geçmişi, hedefler, maç notları ve rün yedekleri dosyası bozulursa üstüne yazılıp kaybolmuyor; kopyası .bozuk olarak saklanıyor"
+  "sha256": "86031c583b625798bef98bbe80c405f04f86f7cb3495c30f778d572b60b1719d",
+  "notes": "Canlı item önerisinde 'sıradaki parça' fiyatı, elindeki item iki kez sayıldığı için yanlış çıkabiliyordu; düzeldi. Havuz önerisi, counter ve kişisel ban listeleri eşitlikte sabit sırada. Oyun verisi önbelleği güvenli yazılıyor"
 }
