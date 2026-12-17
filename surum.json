@@ -1,6 +1,6 @@
 {
-  "version": "2.0.74",
+  "version": "2.0.75",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "2103135a26075c773a22ad7521da2b15cb116c8ff529ee2ff180f6d576f6457c",
-  "notes": "Elle yazılan aralık dışı ayarlar (minimap boyutu/boşluğu, kart süresi, pencere konumu) artık oyun içi pencereyi ekran dışına atmıyor; arayüzde birkaç ek boş liste koruması"
+  "sha256": "137620e7251938997228b9053876378706272c4200a397fe14a5a710c44f67ac",
+  "notes": "Yapay zeka yanıtı uzunluk sınırında kesilirse artık önbelleğe yazılmıyor (sonraki denemede tam yanıt gelebilir); klipler yanlış maçın raporuyla eşleşmiyor; meta yeniden yüklenince merkezi veri tekrar karşılaştırılıyor"
 }
