@@ -1,6 +1,6 @@
 {
-  "version": "2.0.65",
+  "version": "2.0.66",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "bd1fed9ba6e38b86934f3df75b93e3f17f41483378848d56121860d24775885a",
-  "notes": "Profil analizinde şampiyon sırası sabit (yapay zeka önbelleği artık tutuyor, aynı analiz için kota harcanmıyor); kişisel sayfada şampiyon, rün, item ve not listeleri eşitlikte sabit"
+  "sha256": "02fa238663736c2ca42f278bf9405bc211e6436f3ff917cb0ecdd18a85b7a1f3",
+  "notes": "İnternet yokken maç brifingi ve yama radarı her açılışta 8-10 sn beklemiyor; yama radarı listesi sabit sırada; kullanılmayan kod temizlendi"
 }
