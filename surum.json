@@ -1,6 +1,6 @@
 {
-  "version": "2.0.39",
+  "version": "2.0.40",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5d332c951a3995a5c0f7ea44088feaa42b04194acfb6bb4a42d407a1ce18d239",
-  "notes": "Denetim turu 16: profil analizinde rol listesi her seferinde farklı sırayla yazıldığı için yapay zeka önbelleği hiç tutmuyordu; aynı analiz artık tekrar istenince kota harcamadan anında geliyor. 'Ölümü X'in altına indir' hedefi artık gerçekten X'in altına inince tamamlanmış sayılıyor. Rol eşitliğinde Gelişim sayfası ve hedefler yenilemeler arasında değişmiyor."
+  "sha256": "53e429568eca29bfb95f46dee6683fea200127c7ba7bfe70ca7d70b91386bc52",
+  "notes": "Denetim turu 17: LP geçmişi artık hesaba bağlı; birden çok hesapla oynayınca grafikte LP'ler birbirine karışmıyor ve aynı gün diğer hesabın kaydı silinmiyor (eski kayıtlar korunur)."
 }
