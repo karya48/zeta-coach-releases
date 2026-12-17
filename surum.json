@@ -1,6 +1,6 @@
 {
-  "version": "2.0.60",
+  "version": "2.0.61",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "86c632050c9e13f721a1b352e0e538eae8f83b5c47691dc51e034ab8789388f4",
-  "notes": "Replay API açılırken oyunun ayar dosyasındaki çok uzun satırlar artık kesilmiyor; ayar dosyası bozulursa kopyası saklanıyor; oyun kimliği olmayan maçta yanlış 'hiç ölmedin' mesajı yok"
+  "sha256": "10b2f952fadbf69ca2a1de5c65c9106239261727f7a73775f2fae8c53d996d60",
+  "notes": "Maç sonu sıralaması eşit puanda sabit; Arena ve ARAM'da anlamsız 'Farm makinesi' ödülü verilmiyor; yerel sunucuda yarım bağlantı zaman aşımı"
 }
