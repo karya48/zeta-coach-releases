@@ -1,6 +1,6 @@
 {
-  "version": "2.0.36",
+  "version": "2.0.37",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e426f63f562cfd6de853c20dcdfb852189a68e19c41ba67f54e1a5a71b96ec08",
-  "notes": "Denetim turu 13: canlı item önerileri artık oyunun aynı anda almana izin vermediği ikinci itemi önermiyor (ör. elinde bir 'can çizgisi' itemi varken ikincisi, Trinity Force varken Lich Bane); ARAM'da yalnızca ARAM'da satılan itemler öneriliyor."
+  "sha256": "b5d3c121b0af7e538753db9e3489e31f7f3c2c4e5625b228af2044a59066a8c6",
+  "notes": "Denetim turu 14: ARAM ve Şamata modunda oyun içi panelde ve uygulamada anlamsız 'Master+ CS hedefi' karşılaştırması gösterilmiyor."
 }
