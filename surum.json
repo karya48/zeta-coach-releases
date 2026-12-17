@@ -1,6 +1,6 @@
 {
-  "version": "2.0.71",
+  "version": "2.0.72",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "756a01b25b1acc3fc09864477d61151c4a8796ad811818d9110f9c9263ada2b7",
-  "notes": "Isınma kartındaki ilk cümle, nokta çok gerideyse kartı taşırmıyor (160 karakterde kesiliyor)"
+  "sha256": "325ed028f5d45d88a897b602b09eae68f7b4b6078f01f72270fded3cca05aee6",
+  "notes": "İnternet yokken depo kontrolü her çağrıda 16 sn beklemiyor (rehber, brifing ve güncelleme bu yüzden takılmıyor); geliştirici kilidinde deneme sınırı aynı anda gelen isteklerle aşılamıyor"
 }
