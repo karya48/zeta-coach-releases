@@ -1,6 +1,6 @@
 {
-  "version": "2.0.75",
+  "version": "2.0.76",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "137620e7251938997228b9053876378706272c4200a397fe14a5a710c44f67ac",
-  "notes": "Yapay zeka yanıtı uzunluk sınırında kesilirse artık önbelleğe yazılmıyor (sonraki denemede tam yanıt gelebilir); klipler yanlış maçın raporuyla eşleşmiyor; meta yeniden yüklenince merkezi veri tekrar karşılaştırılıyor"
+  "sha256": "d5b692c38fc865df246f90188ac4cfb766025ca7ec06098c98964edd8916f430",
+  "notes": "Claude'un akışsız yanıtı da uzunluk sınırında kesilince önbelleğe yazılmıyor; kullanılmayan eski Gemini kodu silindi; maç analizinde rün adı güvenli okunuyor"
 }
