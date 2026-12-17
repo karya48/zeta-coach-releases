@@ -1,6 +1,6 @@
 {
-  "version": "2.0.42",
+  "version": "2.0.43",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5416ac827254a6178efbf8e753b56fc48fa558aa462c8dad156188a75d8bc563",
-  "notes": "Denetim turu 19: genel profil analizinde 'maç başına kaçan CS' artık senin gerçek ortalama maç süreninle hesaplanıyor (önceden her maçı 28 dakika sayıyordu)."
+  "sha256": "a59eef7963b7302b1a3ae9f4c618c03576439485bd52fe946f4bee79b9791d2c",
+  "notes": "Denetim turu 20: maç sonu raporundaki tarih artık maçın bittiği anı gösteriyor (önceden raporun oluşturulduğu anı gösteriyordu; eski bir maç yenilenince bugünün saati görünüyordu)."
 }
