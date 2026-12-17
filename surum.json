@@ -1,6 +1,6 @@
 {
-  "version": "2.0.24",
+  "version": "2.0.25",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "71837f92dd484f10c1fa337b2448baa083f55ac55fa0885cff073d1523f8d122",
-  "notes": "Denetim turu 1: ARAM maçlarında ölüm bölgeleri artık ARAM haritasına göre anlatılıyor (önceden Sihirdar Vadisi'ne göre 'nehir', 'rakip ormanı' gibi yanlış yerler yazıyordu) ve yanlış haritaya sahne çizilmiyor; kuleye ya da minyonlara ölünce kule de 'rakip' sayılıp '2 rakip geldi' ya da 'gank' denmiyor; maç sonu listesinde kule ölümlerinde '0 kişi' yerine açıklama gösteriliyor."
+  "sha256": "38014140525ef886bdf485593909a77118a8a8d18ca8b70518bd05bc950981ac",
+  "notes": "Denetim turu 2: bir arkadaşını izlerken maç bitince uygulama kendiliğinden 'Maç sonu' sayfasına geçip senin eski raporunu açmıyor; maç notu kaydı bozulsa bile not seçimi açılıyor."
 }
