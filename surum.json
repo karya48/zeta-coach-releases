@@ -1,6 +1,6 @@
 {
-  "version": "2.0.69",
+  "version": "2.0.70",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5c50bcbb0580df28e9250c4514f2c472fd9cab2dfd80a2a38a6a2390d64f6258",
-  "notes": "Tekrar izleme ve tekrarda atlama geçersiz istekleri reddediyor; bozuk istek klip kaydını sessizce kapatmıyor"
+  "sha256": "c58c5323e426915e254656256ad32cf5e0405cc44faf8604e2507e6676f281eb",
+  "notes": "Klip listesi dosyası bozulursa eski klip videoları artık 'listede yok' diye silinmiyor; liste yedekleniyor"
 }
