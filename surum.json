@@ -1,6 +1,6 @@
 {
-  "version": "2.0.52",
+  "version": "2.0.53",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9010358c74d14f12d8c4f2f6ddb03b2bbb0160e9ef08e7f301cdca26993f37fd",
-  "notes": "Kapanırken klip tekrar penceresi kapanır; güncelleme deposu kilitli; hesap değişince ustalık havuzu yenilenir; eski maç bildirimleri temizlenir"
+  "sha256": "7fb18383e13ddeef77aa985b96321072f2d70410dd14c4b4cd1e7c0060fff579",
+  "notes": "Ana rol artık rolü boş maçlar yüzünden boş kalmıyor; hesap değişince önceki hesabın kişisel ban ve rün önerileri kullanılmıyor"
 }
