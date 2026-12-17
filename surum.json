@@ -1,6 +1,6 @@
 {
-  "version": "2.0.77",
+  "version": "2.0.78",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "63f1cd9bd1470b67d7f830e5e60fe53ed8ec9e79f3097e8bfb73c537822bad36",
-  "notes": "Maç brifingi verisinde yanlış etiketler düzeltildi: Aatrox R ve Kha'Zix artık 'sert kontrol' sayılmıyor, Shaco korkutması W'de, Kennen/Yuumi/Kalista/Azir ultilerinin kontrolü eklendi"
+  "sha256": "fc5915b7334b86e69e32f591ce0f78ad005b803401d0ad4f5beedb0d31ee01e8",
+  "notes": "Uzaktan gelen kurallar dosyası denetleniyor: aralık dışı objektif süreleri varsayılana dönüyor, aracı sunucu yalnızca https ile kabul ediliyor"
 }
