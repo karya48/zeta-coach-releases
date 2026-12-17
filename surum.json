@@ -1,6 +1,6 @@
 {
-  "version": "2.0.67",
+  "version": "2.0.68",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a3f8e7f23bc6b3875566af92556f9c43f92927f5426cb49692bc943a33c20a15",
-  "notes": "Destek oynarken koridor rakibi (ADC/destek) her yenilemede yer değiştirip item önerilerini titretiyordu; artık sabit"
+  "sha256": "ef8fcfe2b5027949d688fb76bc0239ad351bc10b90e613680f2045aacc87dbe8",
+  "notes": "Oyun içi pencerede kare olmayan bir ikon gelirse ölçekleme çökmüyor"
 }
