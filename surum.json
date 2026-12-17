@@ -1,6 +1,6 @@
 {
-  "version": "2.0.66",
+  "version": "2.0.67",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "02fa238663736c2ca42f278bf9405bc211e6436f3ff917cb0ecdd18a85b7a1f3",
-  "notes": "İnternet yokken maç brifingi ve yama radarı her açılışta 8-10 sn beklemiyor; yama radarı listesi sabit sırada; kullanılmayan kod temizlendi"
+  "sha256": "a3f8e7f23bc6b3875566af92556f9c43f92927f5426cb49692bc943a33c20a15",
+  "notes": "Destek oynarken koridor rakibi (ADC/destek) her yenilemede yer değiştirip item önerilerini titretiyordu; artık sabit"
 }
