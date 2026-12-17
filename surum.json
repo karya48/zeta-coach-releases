@@ -1,6 +1,6 @@
 {
-  "version": "2.0.70",
+  "version": "2.0.71",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c58c5323e426915e254656256ad32cf5e0405cc44faf8604e2507e6676f281eb",
-  "notes": "Klip listesi dosyası bozulursa eski klip videoları artık 'listede yok' diye silinmiyor; liste yedekleniyor"
+  "sha256": "756a01b25b1acc3fc09864477d61151c4a8796ad811818d9110f9c9263ada2b7",
+  "notes": "Isınma kartındaki ilk cümle, nokta çok gerideyse kartı taşırmıyor (160 karakterde kesiliyor)"
 }
