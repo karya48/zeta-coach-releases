@@ -1,6 +1,6 @@
 {
-  "version": "2.0.43",
+  "version": "2.0.44",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a59eef7963b7302b1a3ae9f4c618c03576439485bd52fe946f4bee79b9791d2c",
-  "notes": "Denetim turu 20: maç sonu raporundaki tarih artık maçın bittiği anı gösteriyor (önceden raporun oluşturulduğu anı gösteriyordu; eski bir maç yenilenince bugünün saati görünüyordu)."
+  "sha256": "e98e7d4173de70ff475c1b9be023f920c969659e70bda7bc5ac02bcbd86dc7c0",
+  "notes": "Denetim turu 21: şampiyon rehberi önbelleği indirme sırasında bilgisayar kapanırsa yarım kalmıyor."
 }
