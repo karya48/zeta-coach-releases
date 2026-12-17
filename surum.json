@@ -1,6 +1,6 @@
 {
-  "version": "2.0.59",
+  "version": "2.0.60",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5b1db8decea5fe8f6c483316237e072b312fa788b6662b9718b36ceb4ea364e2",
-  "notes": "Rehberi olmayan şampiyonda ölünce 8 sn ağ beklemesi olmuyor; güncelleme kurulup yeniden açılamazsa yanlış 'kurulamadı' mesajı yerine doğru bilgi gösteriliyor"
+  "sha256": "86c632050c9e13f721a1b352e0e538eae8f83b5c47691dc51e034ab8789388f4",
+  "notes": "Replay API açılırken oyunun ayar dosyasındaki çok uzun satırlar artık kesilmiyor; ayar dosyası bozulursa kopyası saklanıyor; oyun kimliği olmayan maçta yanlış 'hiç ölmedin' mesajı yok"
 }
