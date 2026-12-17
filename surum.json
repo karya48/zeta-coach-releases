@@ -1,6 +1,6 @@
 {
-  "version": "2.0.33",
+  "version": "2.0.34",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "8c1d8f332dd499052d6539911d4e549100da07a2e40e65fe394a4362850bae0a",
-  "notes": "Denetim turu 10: yeni şampiyonlar Yunara ve Zaahen için bilinen counter listesi eklendi (birden çok istatistik sitesinin ortak sonuçlarından); artık bu şampiyonlarla karşılaşınca şampiyon seçiminde counter önerisi ve ban gerekçesi çıkıyor. 173 şampiyonun tamamında rehber, takım etiketi ve counter verisi eksiksiz."
+  "sha256": "38e175ec1a39c2c6b230354ddc13f564220603274a861d03e4b12fa2ba1a6f20",
+  "notes": "Denetim turu 11: Arena ve diğer özel modların şampiyon seçiminde artık Sihirdar Vadisi'ne göre ban önerisi, koridor rakibi ve counter listesi gösterilmiyor; ekranda modun adı ve neden öneri olmadığı yazıyor."
 }
