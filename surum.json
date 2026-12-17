@@ -1,6 +1,6 @@
 {
-  "version": "2.0.32",
+  "version": "2.0.33",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "317e2b51dffb99147142e8dc9f633e225a2d8b21a4c48a08131ae91c99a65105",
-  "notes": "Denetim turu 9: biri 'Maç bulundu' penceresini reddedip yeni maç hemen bulunduğunda, otomatik kabul yeni pencerede de ayarladığın saniyede yapılıyor (önceden 12 sn bekleme yüzünden gecikebiliyordu)."
+  "sha256": "8c1d8f332dd499052d6539911d4e549100da07a2e40e65fe394a4362850bae0a",
+  "notes": "Denetim turu 10: yeni şampiyonlar Yunara ve Zaahen için bilinen counter listesi eklendi (birden çok istatistik sitesinin ortak sonuçlarından); artık bu şampiyonlarla karşılaşınca şampiyon seçiminde counter önerisi ve ban gerekçesi çıkıyor. 173 şampiyonun tamamında rehber, takım etiketi ve counter verisi eksiksiz."
 }
