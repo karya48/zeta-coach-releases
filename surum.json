@@ -1,6 +1,6 @@
 {
-  "version": "2.0.53",
+  "version": "2.0.54",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "7fb18383e13ddeef77aa985b96321072f2d70410dd14c4b4cd1e7c0060fff579",
-  "notes": "Ana rol artık rolü boş maçlar yüzünden boş kalmıyor; hesap değişince önceki hesabın kişisel ban ve rün önerileri kullanılmıyor"
+  "sha256": "37182084f024f63028109a0d0fe35142490a00d2e1c596479bf4c2b1bb32adf2",
+  "notes": "İstemci maç kimlikleri artık senin sunucunla oluşuyor (TR dışı oyuncular için); maç önbelleği güvenli yazılıyor"
 }
