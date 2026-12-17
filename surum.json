@@ -1,6 +1,6 @@
 {
-  "version": "2.0.27",
+  "version": "2.0.28",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "f44111973788258e8472e50c313de07ecf0676998b43c8638d4f4f45eef594df",
-  "notes": "Denetim turu 4: meta tablosunda ya da şampiyon listesinde art arda tıklayınca detayda yanlış şampiyonun açılması giderildi (her zaman en son seçtiğin gösterilir); şampiyon sayfasından geri dönüp başka şampiyon açınca eski sayfa üstüne basılmıyor."
+  "sha256": "17a40f9f9d24c66d1fc6e274ea46db97aa4915ddc3bf18bb7faedc2493b1da40",
+  "notes": "Denetim turu 5: uygulama tekrardan klip kaydederken 'Bu ana git'e basılınca tekrar başka ana atlayıp kaydı bozmuyor; Replay API kapalıyken çıkan mesaj artık var olmayan bir belgeye değil, Replay API'yi kendisi açan 'Kayıt kontrolü yap' düğmesine yönlendiriyor."
 }
