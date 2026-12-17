@@ -1,6 +1,6 @@
 {
-  "version": "2.0.30",
+  "version": "2.0.31",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "67b76af16715f58d48a5c3ef9e959fa2e7e0c683480df7923f420ad36d38295a",
-  "notes": "Denetim turu 7 (önemli): 'Hazırla ve bilgisayarı kapat' seçildikten sonra geri dönüp sıraya girersen bilgisayar artık kapanmıyor (önceden şampiyon seçimindeyken bile 90 sn sonra kapanabiliyordu); kapanma geri sayımında fareye/klavyeye dokunur ya da sıraya girersen kapatma kendiliğinden iptal oluyor; tekrar yüklenirken sıraya girersen iş hemen duruyor. Kuleye ölünce klipte de kule rakip sayılmıyor; yarıda kalan klip videoları diskte birikmiyor."
+  "sha256": "712ebe28546c8c5827377dc024b4c8f18b995df6de74f9ad3b53936f6fc2c8cb",
+  "notes": "Denetim turu 8: yapay zeka yanıtı yarıda kesilirse (bağlantı koptu vb.) yarım metin artık kaydedilmiyor; önceden aynı analiz tekrar istendiğinde hep yarım metin geliyordu. Bir yapay zeka isteği sürerken yenisi başlatılınca eskisi gerçekten iptal ediliyor, ücretsiz anahtarın kotası boşa harcanmıyor. Kota dolması, geçersiz anahtar ve sunucu yoğunluğu hataları anlaşılır Türkçe mesajla gösteriliyor."
 }
