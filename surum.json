@@ -1,6 +1,6 @@
 {
-  "version": "2.0.40",
+  "version": "2.0.41",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "53e429568eca29bfb95f46dee6683fea200127c7ba7bfe70ca7d70b91386bc52",
-  "notes": "Denetim turu 17: LP geçmişi artık hesaba bağlı; birden çok hesapla oynayınca grafikte LP'ler birbirine karışmıyor ve aynı gün diğer hesabın kaydı silinmiyor (eski kayıtlar korunur)."
+  "sha256": "6837e8bf210155d98c92cd5e8ef59cb9ddd9e0673b21fb2cc9d7639620859dbe",
+  "notes": "Denetim turu 18: ARAM maçlarının yapay zeka analizinde buildin artık Sihirdar Vadisi metasıyla değil ARAM metasıyla karşılaştırılıyor (önceden yanlış tavsiyeye yol açıyordu); Arena maçlarında anlamsız meta karşılaştırması yapılmıyor; bilinmeyen kuyruklarda mod adı boş kalmıyor."
 }
