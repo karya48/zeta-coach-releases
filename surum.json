@@ -1,6 +1,6 @@
 {
-  "version": "2.0.47",
+  "version": "2.0.48",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "0c9789a1c5e49d9e0382caf09a2781b48d06c365de4d455aa62fd50d8aa83c8c",
-  "notes": "Denetim turu 26 (performans): League istemcisi kapalıyken Zeta Coach artık her 45 saniyede bir arka planda PowerShell başlatmıyor; önce Windows'un hafif süreç listesine bakıyor, PowerShell'i yalnızca istemci açıkken kullanıyor. Türkçe ses kurulumundan sonra ayarlar açıkken sürekli ses taraması yapılmıyor."
+  "sha256": "2190eb677e95ce3876822dabf92fc00958e4e01912b203878139eb656496753b",
+  "notes": "Denetim turu 27: İngilizce arayüzde, son sürümlerde eklenen metinler (Arena modu açıklaması, ARAM karşılaştırma notu, kule ölümü yorumu, oturum sonu mesajları) artık Türkçe kalmıyor."
 }
