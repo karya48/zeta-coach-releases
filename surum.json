@@ -1,6 +1,6 @@
 {
-  "version": "2.0.58",
+  "version": "2.0.59",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a443ae9086db8883db6ea38891c7026e502febc2ba8b9b9ae193ddace07ee089",
-  "notes": "Arayüz yenilemeleri üst üste binmiyor (yavaş anlarda eski veri yenisinin üstüne yazılmaz); sıra testi başka hesabın şampiyonlarını sormuyor; Gemini model hatası artık anlaşılır mesajla gösteriliyor"
+  "sha256": "5b1db8decea5fe8f6c483316237e072b312fa788b6662b9718b36ceb4ea364e2",
+  "notes": "Rehberi olmayan şampiyonda ölünce 8 sn ağ beklemesi olmuyor; güncelleme kurulup yeniden açılamazsa yanlış 'kurulamadı' mesajı yerine doğru bilgi gösteriliyor"
 }
