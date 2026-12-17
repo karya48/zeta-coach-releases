@@ -1,6 +1,6 @@
 {
-  "version": "2.0.72",
+  "version": "2.0.73",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "325ed028f5d45d88a897b602b09eae68f7b4b6078f01f72270fded3cca05aee6",
-  "notes": "İnternet yokken depo kontrolü her çağrıda 16 sn beklemiyor (rehber, brifing ve güncelleme bu yüzden takılmıyor); geliştirici kilidinde deneme sınırı aynı anda gelen isteklerle aşılamıyor"
+  "sha256": "3326250ea560a0771c73db58b7af8776811d81a1b5a0822734c2e6496807a8ee",
+  "notes": "Koridor rakibine göre rün/büyü uyarlaması ve kişisel rün seçimi, birden fazla uygun seçenek olduğunda her seferinde aynı sonucu veriyor (aktarılan rün sayfası değişip durmuyor)"
 }
