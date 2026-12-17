@@ -1,6 +1,6 @@
 {
-  "version": "2.0.23",
+  "version": "2.0.24",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6ef9c2b86ccda2fa4e0fb25cb9fa8981e5c0d6714b12016d437820181930bef1",
-  "notes": "Onuncu denetim: şampiyon adlarından ve sayılardan sonra gelen Türkçe ekler artık ünlü uyumuna göre doğru (ör. 'Garen'nin' yerine 'Garen'in', 'Darius'nin' yerine 'Darius'un', 'Ahri'a' yerine 'Ahri'ye', '%42'ı' yerine '%42'si', '6.5'den' yerine '6.5'ten'); counter açıklamaları, hedefler, maç analizi, takım planı, şampiyon havuzu ve bilgi testi metinleri düzeltildi."
+  "sha256": "71837f92dd484f10c1fa337b2448baa083f55ac55fa0885cff073d1523f8d122",
+  "notes": "Denetim turu 1: ARAM maçlarında ölüm bölgeleri artık ARAM haritasına göre anlatılıyor (önceden Sihirdar Vadisi'ne göre 'nehir', 'rakip ormanı' gibi yanlış yerler yazıyordu) ve yanlış haritaya sahne çizilmiyor; kuleye ya da minyonlara ölünce kule de 'rakip' sayılıp '2 rakip geldi' ya da 'gank' denmiyor; maç sonu listesinde kule ölümlerinde '0 kişi' yerine açıklama gösteriliyor."
 }
