@@ -1,6 +1,6 @@
 {
-  "version": "2.0.34",
+  "version": "2.0.35",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "38e175ec1a39c2c6b230354ddc13f564220603274a861d03e4b12fa2ba1a6f20",
-  "notes": "Denetim turu 11: Arena ve diğer özel modların şampiyon seçiminde artık Sihirdar Vadisi'ne göre ban önerisi, koridor rakibi ve counter listesi gösterilmiyor; ekranda modun adı ve neden öneri olmadığı yazıyor."
+  "sha256": "1fdcfc97fcde5ca96edc94724cdf5b21f406f1709b73d5feddaa58e912908a8f",
+  "notes": "Denetim turu 12: rün aktarımı artık adını 'Zeta' ile başlattığın kendi rün sayfalarını silmiyor (yalnızca Zeta Coach'un kendi sayfaları değişir). Rün sayfaların doluysa seçili sayfanın yerine yazılmadan önce eski hali yedekleniyor (veri klasöründe run_yedekleri.json) ve seçim ekranında hangi sayfanın değiştiği açıkça yazıyor."
 }
