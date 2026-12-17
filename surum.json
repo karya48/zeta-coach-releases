@@ -1,6 +1,6 @@
 {
-  "version": "2.0.51",
+  "version": "2.0.52",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ad6fe18c7e0c61a55163e6628f08162c8c1448c26fc7e72c5e9af2ffa58fccf8",
-  "notes": "A-Z denetim turu 1: canlı kayıt, otomatik klip, ses seçimi ve overlay konumu sıfırlama düğmelerinde ayar diske yazılamazsa (disk dolu, izin sorunu) artık 'kaydedildi' gibi görünmüyor, hata gösteriliyor. Kullanılmayan eski pencere kodu kaldırıldı. Yeni otomatik testler: Türkçe ek, anahtar gizleme, metin yardımcıları ve harita bölgeleri için ~500 bin rastgele girdiyle fuzz testi."
+  "sha256": "9010358c74d14f12d8c4f2f6ddb03b2bbb0160e9ef08e7f301cdca26993f37fd",
+  "notes": "Kapanırken klip tekrar penceresi kapanır; güncelleme deposu kilitli; hesap değişince ustalık havuzu yenilenir; eski maç bildirimleri temizlenir"
 }
