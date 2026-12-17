@@ -1,6 +1,6 @@
 {
-  "version": "2.0.63",
+  "version": "2.0.64",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "86031c583b625798bef98bbe80c405f04f86f7cb3495c30f778d572b60b1719d",
-  "notes": "Canlı item önerisinde 'sıradaki parça' fiyatı, elindeki item iki kez sayıldığı için yanlış çıkabiliyordu; düzeldi. Havuz önerisi, counter ve kişisel ban listeleri eşitlikte sabit sırada. Oyun verisi önbelleği güvenli yazılıyor"
+  "sha256": "693e9c0512417973e706d2d6bc303064d689e987b41e04d37df08983ed1b8519",
+  "notes": "Duo istatistiklerinde yeniden yapılan (remake) maçlar sayılmıyor; meta veride aynı maç iki kez sayılamıyor; inhibitör sayacı beklenmeyen adda çökmüyor"
 }
