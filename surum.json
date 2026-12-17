@@ -1,6 +1,6 @@
 {
-  "version": "2.0.41",
+  "version": "2.0.42",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6837e8bf210155d98c92cd5e8ef59cb9ddd9e0673b21fb2cc9d7639620859dbe",
-  "notes": "Denetim turu 18: ARAM maçlarının yapay zeka analizinde buildin artık Sihirdar Vadisi metasıyla değil ARAM metasıyla karşılaştırılıyor (önceden yanlış tavsiyeye yol açıyordu); Arena maçlarında anlamsız meta karşılaştırması yapılmıyor; bilinmeyen kuyruklarda mod adı boş kalmıyor."
+  "sha256": "5416ac827254a6178efbf8e753b56fc48fa558aa462c8dad156188a75d8bc563",
+  "notes": "Denetim turu 19: genel profil analizinde 'maç başına kaçan CS' artık senin gerçek ortalama maç süreninle hesaplanıyor (önceden her maçı 28 dakika sayıyordu)."
 }
