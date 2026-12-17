@@ -1,6 +1,6 @@
 {
-  "version": "2.0.56",
+  "version": "2.0.57",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "537542a25ad709ee2ff142f7daad1898bb8239fb753b84448ff3781fca2a9c00",
-  "notes": "Ölüm kartındaki strateji sayfası eşit sayıda sebepte artık her seferinde aynı sebebi seçiyor; kod biçim düzeltmesi"
+  "sha256": "3eca1c009167bed3c2523e9ef7ca1c3d6222e9f505da3fbde759a41094dfe19a",
+  "notes": "Eşit puanlı listeler (tier listesi, itemler, counterlar, en çok banlananlar, canlı öneriler, duo) artık her yenilemede aynı sırada; titreme yok"
 }
