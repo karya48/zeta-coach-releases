@@ -1,6 +1,6 @@
 {
-  "version": "2.0.50",
+  "version": "2.0.51",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "2ad88f3b57eda949bc463d1303da80d749b3dba0b1f5339d12078bd624864111",
-  "notes": "Denetim turu 29 (güvenlik): Riot anahtarı artık yalnızca Riot'un sunucularına gönderiliyor; ayarlara geçersiz bir sunucu adı yazılsa bile kaydedilmiyor ve anahtar başka bir adrese gidemiyor."
+  "sha256": "ad6fe18c7e0c61a55163e6628f08162c8c1448c26fc7e72c5e9af2ffa58fccf8",
+  "notes": "A-Z denetim turu 1: canlı kayıt, otomatik klip, ses seçimi ve overlay konumu sıfırlama düğmelerinde ayar diske yazılamazsa (disk dolu, izin sorunu) artık 'kaydedildi' gibi görünmüyor, hata gösteriliyor. Kullanılmayan eski pencere kodu kaldırıldı. Yeni otomatik testler: Türkçe ek, anahtar gizleme, metin yardımcıları ve harita bölgeleri için ~500 bin rastgele girdiyle fuzz testi."
 }
