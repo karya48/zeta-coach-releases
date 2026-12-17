@@ -1,6 +1,6 @@
 {
-  "version": "2.0.29",
+  "version": "2.0.30",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "fdd95666d6b381de84d983e04fe2e127894134fcdeb158dd11cfc8bd112c7ec3",
-  "notes": "Denetim turu 6: merkezi meta dosyası (10 MB'dan büyük) artık değişmediyse yeniden indirilmiyor; açık kalan uygulama günde yüzlerce MB gereksiz indirme yapmıyor. Uygulama günlerce açık kalsa bile yeni yama çıkınca (oyunda değilken) yeni şampiyon, item ve rün verisi ile yeni yamanın metası kendiliğinden yükleniyor; önceden yeniden başlatana kadar eski yamada kalıyordu."
+  "sha256": "67b76af16715f58d48a5c3ef9e959fa2e7e0c683480df7923f420ad36d38295a",
+  "notes": "Denetim turu 7 (önemli): 'Hazırla ve bilgisayarı kapat' seçildikten sonra geri dönüp sıraya girersen bilgisayar artık kapanmıyor (önceden şampiyon seçimindeyken bile 90 sn sonra kapanabiliyordu); kapanma geri sayımında fareye/klavyeye dokunur ya da sıraya girersen kapatma kendiliğinden iptal oluyor; tekrar yüklenirken sıraya girersen iş hemen duruyor. Kuleye ölünce klipte de kule rakip sayılmıyor; yarıda kalan klip videoları diskte birikmiyor."
 }
