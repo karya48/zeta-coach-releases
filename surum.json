@@ -1,6 +1,6 @@
 {
-  "version": "2.0.49",
+  "version": "2.0.50",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "794841e59dce45ccf53d2fc06398aa27dfedfd08295684fb5de786222adc88fc",
-  "notes": "Denetim turu 28: 'Mola kilidi açık' uyarısı artık uyarı rengiyle göze çarpıyor (önceden sıradan bir kart gibi görünüyordu); rehberlerdeki zayıf yanlar ve sık hatalar listesi güçlü yanlardan ayırt edilebiliyor."
+  "sha256": "2ad88f3b57eda949bc463d1303da80d749b3dba0b1f5339d12078bd624864111",
+  "notes": "Denetim turu 29 (güvenlik): Riot anahtarı artık yalnızca Riot'un sunucularına gönderiliyor; ayarlara geçersiz bir sunucu adı yazılsa bile kaydedilmiyor ve anahtar başka bir adrese gidemiyor."
 }
