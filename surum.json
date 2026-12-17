@@ -1,6 +1,6 @@
 {
-  "version": "2.0.64",
+  "version": "2.0.65",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "693e9c0512417973e706d2d6bc303064d689e987b41e04d37df08983ed1b8519",
-  "notes": "Duo istatistiklerinde yeniden yapılan (remake) maçlar sayılmıyor; meta veride aynı maç iki kez sayılamıyor; inhibitör sayacı beklenmeyen adda çökmüyor"
+  "sha256": "bd1fed9ba6e38b86934f3df75b93e3f17f41483378848d56121860d24775885a",
+  "notes": "Profil analizinde şampiyon sırası sabit (yapay zeka önbelleği artık tutuyor, aynı analiz için kota harcanmıyor); kişisel sayfada şampiyon, rün, item ve not listeleri eşitlikte sabit"
 }
