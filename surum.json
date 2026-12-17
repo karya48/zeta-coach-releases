@@ -1,6 +1,6 @@
 {
-  "version": "2.0.25",
+  "version": "2.0.26",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "38014140525ef886bdf485593909a77118a8a8d18ca8b70518bd05bc950981ac",
-  "notes": "Denetim turu 2: bir arkadaşını izlerken maç bitince uygulama kendiliğinden 'Maç sonu' sayfasına geçip senin eski raporunu açmıyor; maç notu kaydı bozulsa bile not seçimi açılıyor."
+  "sha256": "64bbb2a0192eca81a2606fea5f97dac050851026bff15aef90350d01acec43fb",
+  "notes": "Denetim turu 3: bir analiz ya da yapay zeka yorumu akarken başka birine basılınca iki metin aynı kutuda karışmıyor (ör. Beni göm ardından Beni öv); iki klipte aynı anda koç yorumu istenince biri yarıda kalmıyor; yüzdeler Türkçe biçimde (%55,0) gösteriliyor; adı gelmeyen bir oyuncu varken oyuncu kartları boş kalmıyor."
 }
