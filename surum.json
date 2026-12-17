@@ -1,6 +1,6 @@
 {
-  "version": "2.0.37",
+  "version": "2.0.38",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "b5d3c121b0af7e538753db9e3489e31f7f3c2c4e5625b228af2044a59066a8c6",
-  "notes": "Denetim turu 14: ARAM ve Şamata modunda oyun içi panelde ve uygulamada anlamsız 'Master+ CS hedefi' karşılaştırması gösterilmiyor."
+  "sha256": "78ab2360eed21457784dbe00999bb0b7483d1ef2902221dc2410caa877ec8899",
+  "notes": "Denetim turu 15: kişisel koçluk önbelleği artık hesaba bağlı; başka bir oyuncunun raporu açılırsa senin ban önerilerine ve rün aktarımına karışmıyor, istemcide hesap değiştirince eski hesabın raporu gösterilmiyor. Rol eşitliğinde Koçum sayfası yenilemeler arasında rol değiştirmiyor."
 }
