@@ -1,6 +1,6 @@
 {
-  "version": "2.0.57",
+  "version": "2.0.58",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3eca1c009167bed3c2523e9ef7ca1c3d6222e9f505da3fbde759a41094dfe19a",
-  "notes": "Eşit puanlı listeler (tier listesi, itemler, counterlar, en çok banlananlar, canlı öneriler, duo) artık her yenilemede aynı sırada; titreme yok"
+  "sha256": "a443ae9086db8883db6ea38891c7026e502febc2ba8b9b9ae193ddace07ee089",
+  "notes": "Arayüz yenilemeleri üst üste binmiyor (yavaş anlarda eski veri yenisinin üstüne yazılmaz); sıra testi başka hesabın şampiyonlarını sormuyor; Gemini model hatası artık anlaşılır mesajla gösteriliyor"
 }
