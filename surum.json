@@ -1,6 +1,6 @@
 {
-  "version": "2.0.48",
+  "version": "2.0.49",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "2190eb677e95ce3876822dabf92fc00958e4e01912b203878139eb656496753b",
-  "notes": "Denetim turu 27: İngilizce arayüzde, son sürümlerde eklenen metinler (Arena modu açıklaması, ARAM karşılaştırma notu, kule ölümü yorumu, oturum sonu mesajları) artık Türkçe kalmıyor."
+  "sha256": "794841e59dce45ccf53d2fc06398aa27dfedfd08295684fb5de786222adc88fc",
+  "notes": "Denetim turu 28: 'Mola kilidi açık' uyarısı artık uyarı rengiyle göze çarpıyor (önceden sıradan bir kart gibi görünüyordu); rehberlerdeki zayıf yanlar ve sık hatalar listesi güçlü yanlardan ayırt edilebiliyor."
 }
