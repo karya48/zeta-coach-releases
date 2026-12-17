@@ -1,6 +1,6 @@
 {
-  "version": "2.0.31",
+  "version": "2.0.32",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "712ebe28546c8c5827377dc024b4c8f18b995df6de74f9ad3b53936f6fc2c8cb",
-  "notes": "Denetim turu 8: yapay zeka yanıtı yarıda kesilirse (bağlantı koptu vb.) yarım metin artık kaydedilmiyor; önceden aynı analiz tekrar istendiğinde hep yarım metin geliyordu. Bir yapay zeka isteği sürerken yenisi başlatılınca eskisi gerçekten iptal ediliyor, ücretsiz anahtarın kotası boşa harcanmıyor. Kota dolması, geçersiz anahtar ve sunucu yoğunluğu hataları anlaşılır Türkçe mesajla gösteriliyor."
+  "sha256": "317e2b51dffb99147142e8dc9f633e225a2d8b21a4c48a08131ae91c99a65105",
+  "notes": "Denetim turu 9: biri 'Maç bulundu' penceresini reddedip yeni maç hemen bulunduğunda, otomatik kabul yeni pencerede de ayarladığın saniyede yapılıyor (önceden 12 sn bekleme yüzünden gecikebiliyordu)."
 }
