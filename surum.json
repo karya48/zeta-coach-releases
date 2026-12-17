@@ -1,6 +1,6 @@
 {
-  "version": "2.0.35",
+  "version": "2.0.36",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "1fdcfc97fcde5ca96edc94724cdf5b21f406f1709b73d5feddaa58e912908a8f",
-  "notes": "Denetim turu 12: rün aktarımı artık adını 'Zeta' ile başlattığın kendi rün sayfalarını silmiyor (yalnızca Zeta Coach'un kendi sayfaları değişir). Rün sayfaların doluysa seçili sayfanın yerine yazılmadan önce eski hali yedekleniyor (veri klasöründe run_yedekleri.json) ve seçim ekranında hangi sayfanın değiştiği açıkça yazıyor."
+  "sha256": "e426f63f562cfd6de853c20dcdfb852189a68e19c41ba67f54e1a5a71b96ec08",
+  "notes": "Denetim turu 13: canlı item önerileri artık oyunun aynı anda almana izin vermediği ikinci itemi önermiyor (ör. elinde bir 'can çizgisi' itemi varken ikincisi, Trinity Force varken Lich Bane); ARAM'da yalnızca ARAM'da satılan itemler öneriliyor."
 }
