@@ -1,6 +1,6 @@
 {
-  "version": "2.0.61",
+  "version": "2.0.62",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "10b2f952fadbf69ca2a1de5c65c9106239261727f7a73775f2fae8c53d996d60",
-  "notes": "Maç sonu sıralaması eşit puanda sabit; Arena ve ARAM'da anlamsız 'Farm makinesi' ödülü verilmiyor; yerel sunucuda yarım bağlantı zaman aşımı"
+  "sha256": "ac97ab414c68e937dd2558a1327ec8f69b9467140e6414f4e366e72e03b4b5ab",
+  "notes": "LP geçmişi, hedefler, maç notları ve rün yedekleri dosyası bozulursa üstüne yazılıp kaybolmuyor; kopyası .bozuk olarak saklanıyor"
 }
