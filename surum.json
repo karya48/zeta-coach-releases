@@ -1,6 +1,6 @@
 {
-  "version": "2.0.68",
+  "version": "2.0.69",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ef8fcfe2b5027949d688fb76bc0239ad351bc10b90e613680f2045aacc87dbe8",
-  "notes": "Oyun içi pencerede kare olmayan bir ikon gelirse ölçekleme çökmüyor"
+  "sha256": "5c50bcbb0580df28e9250c4514f2c472fd9cab2dfd80a2a38a6a2390d64f6258",
+  "notes": "Tekrar izleme ve tekrarda atlama geçersiz istekleri reddediyor; bozuk istek klip kaydını sessizce kapatmıyor"
 }
