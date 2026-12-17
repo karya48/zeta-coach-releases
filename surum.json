@@ -1,6 +1,6 @@
 {
-  "version": "2.0.44",
+  "version": "2.0.45",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e98e7d4173de70ff475c1b9be023f920c969659e70bda7bc5ac02bcbd86dc7c0",
-  "notes": "Denetim turu 21: şampiyon rehberi önbelleği indirme sırasında bilgisayar kapanırsa yarım kalmıyor."
+  "sha256": "53ad2413b87dbe8f29f14093fbbedd1a5cd5bd8bdf9fadba44134e9cb23ff587",
+  "notes": "Denetim turu 22: tarifinde aynı parçadan iki tane olan itemlerde (ör. iki Uzun Kılıç) elinde biri varken 'şimdi alınabilir parça' önerisi ikincisini de doğru gösteriyor."
 }
