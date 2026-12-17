@@ -1,6 +1,6 @@
 {
-  "version": "2.0.76",
+  "version": "2.0.77",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d5b692c38fc865df246f90188ac4cfb766025ca7ec06098c98964edd8916f430",
-  "notes": "Claude'un akışsız yanıtı da uzunluk sınırında kesilince önbelleğe yazılmıyor; kullanılmayan eski Gemini kodu silindi; maç analizinde rün adı güvenli okunuyor"
+  "sha256": "63f1cd9bd1470b67d7f830e5e60fe53ed8ec9e79f3097e8bfb73c537822bad36",
+  "notes": "Maç brifingi verisinde yanlış etiketler düzeltildi: Aatrox R ve Kha'Zix artık 'sert kontrol' sayılmıyor, Shaco korkutması W'de, Kennen/Yuumi/Kalista/Azir ultilerinin kontrolü eklendi"
 }
