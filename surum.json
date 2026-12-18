@@ -1,6 +1,6 @@
 {
-  "version": "2.0.82",
+  "version": "2.0.83",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "8c2f3681eceb82c330a54f1869da81711b49cc863309ba1264283440e3ce24ee",
-  "notes": "Uzun süren düğmelere (Tekrarı izle, maç yenile, hedef, rapor, Riot/AI testi, güncelleme kontrolü, sihirbaz) art arda basınca iş iki kez başlamıyor; tekrar izleme sunucu tarafında da tek seferlik"
+  "sha256": "998339d46fc73cb453353682c3473cf3e26fe294be4ff0becc99905fdb207737",
+  "notes": "Maç listesindeki 'x dk önce' artık maçın bittiği andan sayılıyor (30 dk'lık maç az önce bittiyse '32 dk önce' yazmıyor)"
 }
