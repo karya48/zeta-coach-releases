@@ -1,6 +1,6 @@
 {
-  "version": "2.0.78",
+  "version": "2.0.79",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "fc5915b7334b86e69e32f591ce0f78ad005b803401d0ad4f5beedb0d31ee01e8",
-  "notes": "Uzaktan gelen kurallar dosyası denetleniyor: aralık dışı objektif süreleri varsayılana dönüyor, aracı sunucu yalnızca https ile kabul ediliyor"
+  "sha256": "7857b35d8093d082f748a06f23a0421b764f2e71e8d5345785eb6d4f45c0bed8",
+  "notes": "Brifing verisinde ek düzeltmeler: Briar W (kendini kışkırtır), Sivir E, Ziggs W, Katarina W, Rumble W ve Ahri Q yanlış kontrol/iyileşme sayılıyordu"
 }
