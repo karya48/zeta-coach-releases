@@ -1,6 +1,6 @@
 {
-  "version": "2.0.80",
+  "version": "2.0.81",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e2d1720c75542051aab385dd581501246cb06cf8ebed296d310cb365bae2e964",
-  "notes": "Maç sonu sıralaması oyuncu sayısını doğru gösteriyor (Arena'da 16); kesik yapay zeka yanıtı notu düzgün görünüyor; görünmezlik/hedeflenemezlik verisinde düzeltmeler"
+  "sha256": "0ed0c6b5c07e25e8ba8da468e8183b50fb7aa75036f48ebe710f9f032e590f3f",
+  "notes": "Şampiyon aramasında 'illaoi', 'irelia', 'ivern' yazınca artık bulunuyor (Türkçe noktasız ı sorunu); 'kaisa', 'drmundo' gibi kesmesiz yazımlar da çalışıyor"
 }
