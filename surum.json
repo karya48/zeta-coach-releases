@@ -1,6 +1,6 @@
 {
-  "version": "2.0.84",
+  "version": "2.0.85",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9a246e33dac0c90294563d82a4f69963b37955e4a77c3ee3ad43ba356983d646",
-  "notes": "Ayarlar > Sorun bildir bölümünden artık sorun ya da istek doğrudan geliştiriciye gönderilebiliyor (isteğe bağlı günlük eki, anahtarlar otomatik gizlenir)"
+  "sha256": "c3c7a11ab34b874e0ca3cbfc64e9ed7e8b5fd2e28f6a4f7c2ed263c6816f9812",
+  "notes": "Koç yorumları daha gerçek bir koç gibi konuşuyor"
 }
