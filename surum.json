@@ -1,6 +1,6 @@
 {
-  "version": "2.0.83",
+  "version": "2.0.84",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "998339d46fc73cb453353682c3473cf3e26fe294be4ff0becc99905fdb207737",
-  "notes": "Maç listesindeki 'x dk önce' artık maçın bittiği andan sayılıyor (30 dk'lık maç az önce bittiyse '32 dk önce' yazmıyor)"
+  "sha256": "9a246e33dac0c90294563d82a4f69963b37955e4a77c3ee3ad43ba356983d646",
+  "notes": "Ayarlar > Sorun bildir bölümünden artık sorun ya da istek doğrudan geliştiriciye gönderilebiliyor (isteğe bağlı günlük eki, anahtarlar otomatik gizlenir)"
 }
