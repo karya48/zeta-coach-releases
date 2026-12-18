@@ -1,6 +1,6 @@
 {
-  "version": "2.0.79",
+  "version": "2.0.80",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "7857b35d8093d082f748a06f23a0421b764f2e71e8d5345785eb6d4f45c0bed8",
-  "notes": "Brifing verisinde ek düzeltmeler: Briar W (kendini kışkırtır), Sivir E, Ziggs W, Katarina W, Rumble W ve Ahri Q yanlış kontrol/iyileşme sayılıyordu"
+  "sha256": "e2d1720c75542051aab385dd581501246cb06cf8ebed296d310cb365bae2e964",
+  "notes": "Maç sonu sıralaması oyuncu sayısını doğru gösteriyor (Arena'da 16); kesik yapay zeka yanıtı notu düzgün görünüyor; görünmezlik/hedeflenemezlik verisinde düzeltmeler"
 }
