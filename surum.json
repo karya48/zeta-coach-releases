@@ -1,6 +1,6 @@
 {
-  "version": "2.0.81",
+  "version": "2.0.82",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "0ed0c6b5c07e25e8ba8da468e8183b50fb7aa75036f48ebe710f9f032e590f3f",
-  "notes": "Şampiyon aramasında 'illaoi', 'irelia', 'ivern' yazınca artık bulunuyor (Türkçe noktasız ı sorunu); 'kaisa', 'drmundo' gibi kesmesiz yazımlar da çalışıyor"
+  "sha256": "8c2f3681eceb82c330a54f1869da81711b49cc863309ba1264283440e3ce24ee",
+  "notes": "Uzun süren düğmelere (Tekrarı izle, maç yenile, hedef, rapor, Riot/AI testi, güncelleme kontrolü, sihirbaz) art arda basınca iş iki kez başlamıyor; tekrar izleme sunucu tarafında da tek seferlik"
 }
