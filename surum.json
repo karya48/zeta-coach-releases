@@ -1,6 +1,6 @@
 {
-  "version": "2.0.92",
+  "version": "2.0.93",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6a9f6a64b8165feb1d294031aa14c0a9765b92fe7e67cbd9b1e38b919ad0e89c",
-  "notes": "Şampiyon listesinde 'Sadece mevcut meta' filtresi eklendi; meta dışı şampiyonlar soluk görünür. Mantık senaryo testleri denetime eklendi."
+  "sha256": "b7776ffee7dae29cee24caf3a68e2447b7b1a4dd422e54bb755cebc7c87d1fec",
+  "notes": "Sesli öneriler kaldırıldı; bildirimler kalıyor. Geçmiş özeti önceki ve bu sezonun normal ve dereceli maçlarını kapsıyor (sezon 7-8 Ocak 2026'da başladı, önceki sezon 8 Ocak 2025'te)."
 }
