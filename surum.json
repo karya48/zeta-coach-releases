@@ -1,6 +1,6 @@
 {
-  "version": "2.0.86",
+  "version": "2.0.87",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d61fdb688b31bc4f23d6d593eab5a6fef6fc5db673f591ab4e4e5bba90b12adc",
-  "notes": "Yama radarı son 10 yamayı kapsıyor, geliştirici paneli ve sorun kutusu düzeltildi, pencere teması"
+  "sha256": "444ad3f1c28b631c84a8d18fbfd2e36fe48e9fe519dfa697dbd3b9de24d7ca93",
+  "notes": "Koç yorumları: rakip etiketi ve rakip doğrulaması güçlendirildi, item önerilerine neden eklendi, yapay zeka yanıt süresi sınırlandı, övgü açılışları çeşitlendi."
 }
