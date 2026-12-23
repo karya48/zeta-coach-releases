@@ -1,6 +1,6 @@
 {
-  "version": "2.0.94",
+  "version": "2.0.95",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a56549e34f67d9264d3d79f21cbb329fb155fa4620c0df767a17629b782c9c82",
-  "notes": "Otomatik ban rol bazlı oldu: her rol için en fazla 3 öncelikli ban. Program listedeki ilk uygun şampiyonu işaretler, takım ya da rakip o şampiyonu banlarsa bir sonrakine geçer, son 3 saniyede işareti dondurur; ban istemci tarafından kilitlenir."
+  "sha256": "791b0055aca2e61e64325689a351d0608911d0f82eb9227c07468b3ebe387f3f",
+  "notes": "Meta sayfasına kademe filtresi (S, A, B, C, D) eklendi. Kompakt modda 'Tam pencere' düğmesi görünür kaldı."
 }
