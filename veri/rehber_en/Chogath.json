@@ -1,0 +1,342 @@
+{
+ "id": "Chogath",
+ "yama": "26.24",
+ "kit": "6359706914284124",
+ "kimlik": "A Void beast tank that grows as it kills and executes with true damage bites using R.",
+ "plan": [
+  "Passive: Killing a unit restores health and mana; values scale with your level.",
+  "Q ruptures the ground after a short delay, knocking up and slowing enemies in the area.",
+  "W silences enemies; E empowers your next 3 attacks to shoot spikes that deal damage based on the target's maximum health.",
+  "R is a bite that deals true damage to champions; killing a unit with it increases your size and grants permanent health (stacks from minions and small monsters are capped)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic CC",
+   "tuslar": [
+    "Q",
+    "W",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Knock up with Q, silence with W as they land, and deal damage with E-empowered attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Finishing Bite",
+   "tuslar": [
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "After applying CC, once the enemy enters R range and reaches the kill threshold, feast on them with R.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Objective Steal",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "R deals massive true damage to monsters as well; use it to secure or finish off Dragon or Baron.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q delay",
+   "aciklama": "Q emerges after a brief delay; aim where the enemy is going to move, not where they are currently standing."
+  },
+  {
+   "baslik": "Stacking",
+   "aciklama": "In the early game, use R on champions and epic monsters rather than minions; stacks from minions/small monsters are capped."
+  },
+  {
+   "baslik": "Passive sustain",
+   "aciklama": "Because your passive restores health and mana upon killing minions, you can sustain in lane for a very long time."
+  },
+  {
+   "baslik": "Silence timing",
+   "aciklama": "Save W for the moment the enemy intends to use an escape or CC ability."
+  }
+ ],
+ "hatalar": [
+  "Aiming Q at the enemy's current position and missing it.",
+  "Using R prematurely before the target reaches lethal threshold.",
+  "Trying to stack Feast exclusively on minions."
+ ],
+ "guc": [
+  "Level 6: Execute threat with R.",
+  "Massive health pool from accumulated R stacks.",
+  "Teamfight CC with Q-W."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Cast E the moment your basic attack hits: this ability resets your auto-attack timer, launching the next attack without delay. Do not wait for the attack's backswing animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Vorpal Spikes"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Cho'Gath is a tank-mage who grows and gains permanent health with every target he consumes. He knocks enemies airborne from long range with Q, silences them with W, turns his attacks into spikes that pierce through minions with E, and executes targets with true damage using R (Feast). His passive grants health and mana on every kill, giving him immense lane sustain. As the game drags on, he scales with Feast stacks and turns into a colossal late-game frontline.",
+   "zorluk": "Easy-Medium",
+   "ogrenme": "Predicting enemy movement to land Q, securing last hits yourself to proc your passive, and casting R when the execute indicator appears are the first essential steps.",
+   "tavan": "A master Cho'Gath casts Q right as the enemy goes for a last hit, interrupts dashes or escapes with W, silences nearby carries with W - Flash, saves R to steal Dragon/Baron or execute targets, and safely collects Feast stacks from monsters.",
+   "guclu": [
+    "Exceptional lane sustain via passive",
+    "True damage execute and objective stealing with R",
+    "Long-range CC and poke with Q",
+    "Massive late-game frontline scaling with Feast stacks"
+   ],
+   "zayif": [
+    "No mobility/escape abilities; slow against mobile champions with dashes",
+    "Vulnerable in lane against strong early-game champions",
+    "Q delay makes it hard to land against agile opponents",
+    "Wasting R on a minion leaves you without true damage for a long duration"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf-orta",
+    "not": "Play safely; keep the wave close to your side and maintain your health by last hitting with your passive."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta",
+    "not": "Execute threat begins with R."
+   },
+   {
+    "evre": "Level 11",
+    "durum": "güçlü",
+    "not": "Second point in R: executes from a higher health threshold, significantly amplifying kill pressure."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "Massive health and range thanks to Feast stacks; an imposing frontline in teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Secure last hits yourself; passive restores health and mana on every kill.",
+     "Cast Q the moment the enemy steps up to last hit a minion.",
+     "If the enemy plays aggressively, silence them with W and disengage."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Poke by lining up E spikes to pierce through minions and hit the enemy.",
+     "Avoid using Q and W simultaneously: the enemy can trade while both are on cooldown; hold one for defense."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Finish off the enemy with R once their health falls below the R threshold (indicated by an execute marker visible only to you).",
+     "Do not waste R on a minion; only collect safe minion stacks when there is zero enemy threat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Keep the wave close to your side early on to avoid being exposed to jungle ganks.",
+   "You can clear waves rapidly using E; the spikes pierce through the minion line.",
+   "Minions and small monsters grant a maximum of 6 Feast stacks; gain the remaining stacks from champions and epic monsters.",
+   "If your team is not grouping, push the side lane and farm."
+  ],
+  "takas": [
+   {
+    "ad": "Q on last hit",
+    "aciklama": "Cast Q when the enemy steps forward to last hit; lead the 0.627-second delay by predicting where they will walk."
+   },
+   {
+    "ad": "E spikes",
+    "aciklama": "The next 3 attacks after E gain 50 bonus attack range and launch slowing spikes that pierce through minions; this is your primary tool for poking and trading. E resets your auto-attack timer."
+   },
+   {
+    "ad": "Defensive W",
+    "aciklama": "W shuts down enemy engages or escapes; hold it for defense when the opponent plays aggressively."
+   },
+   {
+    "ad": "Staggering Q and W",
+    "aciklama": "If you blow both Q and W at the same time, the enemy will punish your cooldowns; always hold onto at least one of them."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Full Engage",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Knock up with Q, walk into E range, auto-attack, silence with W, auto-attack again, and execute with R.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "W - Flash",
+    "tuslar": [
+     "W",
+     "F",
+     "Q",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Buffer W and immediately Flash; quickly follow up with Q, an E-empowered attack, and finish with R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - W - Flash - R",
+    "tuslar": [
+     "Q",
+     "W",
+     "F",
+     "R"
+    ],
+    "aciklama": "Once Q is guaranteed to hit, combo W and Flash in rapid succession, then execute the low-health target with R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E attack reset",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E resets your auto-attack timer; pressing E immediately after an auto-attack grants an extra attack during trades.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q lands even after death",
+    "aciklama": "Even if you die during Q's delay, the rupture will still land; cast Q for your team if you are about to die.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q slow persists",
+    "aciklama": "Even if an enemy cleanses the airborne effect, the slow from Q will still apply.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Cancelled R has no cost",
+    "aciklama": "If the target becomes untargetable, dies, or loses vision while R is being cast, R cancels without consuming mana or going on cooldown.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Objective stealing",
+    "aciklama": "R deals 1200 true damage to non-champion targets; it is exceptional for stealing or securing Dragon and Baron.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Execute indicator",
+    "aciklama": "When an enemy champion's health drops below your R damage threshold, a visual indicator appears that only you can see; cast R at that moment.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W silence",
+    "aciklama": "W silences champions for 1.6 to 2 seconds; spell shields block W. Use W early against opponents waiting to cast a key ability.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Güçlü erken oyunlular",
+     "plan": "Play safe against lane bullies like Darius and Renekton and focus on scaling."
+    },
+    {
+     "sampiyon": "Hareketli dövüşçüler",
+     "plan": "Champions with dashes can easily dodge Q; use W to cancel their mobility."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Malphite",
+     "plan": "If he tries to poke with Q, punish him with W; sustain back up with your passive. Matchup statistics heavily favor Cho'Gath here."
+    },
+    {
+     "sampiyon": "Yavaş tanklar",
+     "plan": "You dominate extended lane phases using E spikes and your passive sustain."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Initiate the fight or pick off an enemy with Q.",
+   "Silence enemy carries or divers with W.",
+   "Save R for an execute; avoid wasting it on frontline tanks.",
+   "Never wander off alone in the late game; lacking escape tools, getting caught forces your team into a 4v5."
+  ],
+  "makro": [
+   "Call for Baron and Dragon when R is available and an opponent is down; secure the objective with R.",
+   "If the team is not grouping, split push the side lane and farm stacks.",
+   "You outscale as the match progresses; even if you fall behind early, lean on your late-game advantage."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q prediction",
+    "hedef": "Practice hitting a moving practice dummy in Practice Tool by leading your Q to account for the delay."
+   },
+   {
+    "adim": "2. E spikes",
+    "hedef": "Practice positioning so your spikes hit target dummies positioned behind the minion wave."
+   },
+   {
+    "adim": "3. W - Flash",
+    "hedef": "Practice buffering W and immediately Flashing forward to silence targets from range."
+   },
+   {
+    "adim": "4. R execute",
+    "hedef": "Track the execute threshold indicator and cast R at the optimal window."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on securing last hits yourself and avoiding spending R on minions during your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Wasting R on a minion and losing your true damage threat during an enemy engage.",
+   "Expending both Q and W simultaneously and leaving yourself defenseless.",
+   "Taking aggressive fights against lane bullies in the early game.",
+   "Wandering off alone and getting caught out during late game."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Cho'Gath (ability details)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Cho%27Gath"
+   },
+   {
+    "ad": "Mobalytics: Cho'Gath Top guide",
+    "url": "https://mobalytics.gg/lol/champions/chogath/guide/top"
+   },
+   {
+    "ad": "Mobalytics: Cho'Gath combos",
+    "url": "https://mobalytics.gg/lol/champions/chogath/combos"
+   },
+   {
+    "ad": "OP.GG: Cho'Gath Top Master+ build",
+    "url": "https://op.gg/lol/champions/chogath/masters-build/top"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-tier player guides, and the wiki; written in Zeta Coach's own words. The 📎 icon next to combos and tips opens the underlying source. Numerical values are subject to change across patches."
+ },
+ "kaynak": "80f84124f7e839d9"
+}

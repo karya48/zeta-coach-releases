@@ -1,0 +1,369 @@
+{
+ "id": "Belveth",
+ "yama": "26.24",
+ "kit": "bf0039338fbdb4b0",
+ "kimlik": "A Void jungler who dances with directional dashes on separate cooldowns, stacking permanent attack speed with takedowns.",
+ "plan": [
+  "Passive: Large minion, monster, and champion kills grant permanent attack speed stacks; you also gain temporary attack speed after using any ability.",
+  "Q (dash) has an independent cooldown in each of the four directions and is reduced by attack speed: you can dash in four distinct directions in rapid succession.",
+  "W knocks up and slows enemies; hitting a champion resets the cooldown of Q in that direction.",
+  "During E, you gain damage reduction and lifesteal; slashes target the lowest-health enemy. Casting another ability ends E early.",
+  "R passively adds stacking true damage to your basic attacks. Champion and epic monster takedowns leave behind Void Coral; consume it with R to assume True Form."
+ ],
+ "kombolar": [
+  {
+   "ad": "Directional Dashes",
+   "tuslar": [
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Weave a basic attack after each Q and cast the next Q in a different direction; the same direction will be on cooldown.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "W Reset",
+   "tuslar": [
+    "Q",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Dash in a direction with Q, knock up the enemy with W; since W hits a champion, Q resets in that direction, allowing you to dash there again.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight Cleanup",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Consume Coral to assume True Form, shred lowest-health enemies with E, and reposition with Q dashes.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Mind Your Directions",
+   "aciklama": "Q tracks four directions independently; always keep one direction off cooldown for an escape route."
+  },
+  {
+   "baslik": "Canceling E",
+   "aciklama": "Using another ability during E cancels it; in danger, cancel E with Q to dash away."
+  },
+  {
+   "baslik": "Don't Miss Coral",
+   "aciklama": "Claiming the Void Coral left by epic monsters or champion takedowns with R is how you enter True Form; Coral expires after a limited duration."
+  },
+  {
+   "baslik": "Void Remora",
+   "aciklama": "Coral from Void epic monsters converts nearby dying minions into Void Remora; use this to siege."
+  }
+ ],
+ "hatalar": [
+  "Trying to cast Q in the same direction and getting caught by its cooldown.",
+  "Forgetting to cancel E when in danger.",
+  "Leaving the area without consuming the Void Coral."
+ ],
+ "guc": [
+  "Q cooldowns reducing significantly as you buy attack speed items.",
+  "Assuming True Form after securing your first epic monster.",
+  "Late game: reaching massive attack speed through stacked passive charges."
+ ],
+ "iptaller": [
+  {
+   "ad": "Auto Attack Reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Cast Q the moment your basic attack lands: this resets your basic attack timer, making your next attack strike without delay. Do not wait for the attack's wind-down animation. Since each direction has its own Q, you can weave directional Qs between attacks. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Void Surge"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Bel'Veth is a skirmisher jungler with uncapped attack speed who scales through takedowns and objectives. She dashes in four independent directions with Q, knocks up enemies along a line with W, and channels E in place to gain damage reduction and lifesteal. Consuming the Coral dropped by Dragon, Rift Herald, Baron, or champion takedowns with R triggers her True Form: granting bonus health, range, and attack speed. With proper objective control she can single-handedly carry games, but she is highly vulnerable to hard crowd control.",
+   "zorluk": "Hard",
+   "ogrenme": "Clearing the jungle and fighting by utilizing Q's independent directional cooldowns, toggling E at the right moments, and reliably claiming Corals with R are the primary fundamentals to learn.",
+   "tavan": "A master Bel'Veth clears camps extremely fast using the attack - Q - attack rhythm, resets Q cooldowns on hit with W, safely consumes objective Corals, extends True Form with subsequent Corals, and swarms side lanes with Void Remora spawned from enhanced Baron Coral.",
+   "guclu": [
+    "Uncapped attack speed; colossal sustained damage in the late game",
+    "High mobility with four independent Q directions",
+    "Dominance in post-objective fights via True Form",
+    "Side lane pressure with enhanced Void Remora"
+   ],
+   "zayif": [
+    "Hard crowd control (stuns, suppressions) completely shuts her down",
+    "Weaker than many junglers in the early game",
+    "Q cannot cross terrain (except in True Form)",
+    "Cannot enter True Form in teamfights without securing a takedown"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf",
+    "not": "Weak early game; focus on efficient pathing and full clearing quickly."
+   },
+   {
+    "evre": "First core item",
+    "durum": "orta",
+    "not": "You can fight once you complete your first item, but it is generally safer to avoid forced fights until two items."
+   },
+   {
+    "evre": "Level 6 & Objectives",
+    "durum": "güçlü",
+    "not": "True Form from Dragon or Rift Herald Coral; you are exceptionally strong in post-objective fights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "You can close out the game with uncapped attack speed and Baron Coral, provided you do not get caught by hard CC."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Start at a buff and clear quickly by weaving Q immediately after every basic attack: attack - Q - attack - attack - Q.",
+     "Dashing into walls with Q cancels the dash animation and speeds up clear speed.",
+     "Group camps with Q to damage and clear them simultaneously."
+    ]
+   },
+   {
+    "evre": "Ganks",
+    "yap": [
+     "Prioritize farming and objective control in the early game over forcing risky ganks.",
+     "Gank lanes that have reliable crowd control; your only CC is W."
+    ]
+   },
+   {
+    "evre": "Post-6",
+    "yap": [
+     "Fight around neutral objectives (Dragon, Rift Herald, Voidgrubs) to secure their Void Coral.",
+     "Upon consuming Coral, immediately seek a fight or tower push while empowered by True Form."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q has an independent cooldown in each direction; rotate through directions sequentially while clearing.",
+   "E grants damage reduction and lifesteal while channeling in place; cast E early in a camp to preserve health.",
+   "Rift Herald and Baron drop enhanced Coral: True Form lasts longer and nearby dying minions transform into Void Remora; use this to split push and backdoor.",
+   "Consuming a new Coral while already in True Form refreshes its duration; use this to maintain your enhanced form."
+  ],
+  "takas": [
+   {
+    "ad": "Attack - Q - Attack",
+    "aciklama": "Q resets the basic attack timer; weave every Q immediately after an attack lands."
+   },
+   {
+    "ad": "Directional Management",
+    "aciklama": "The four directions have independent cooldowns; picture an invisible X-Y axis: you can dash almost in the same path twice by chaining two adjacent diagonals."
+   },
+   {
+    "ad": "Q Reset with W",
+    "aciklama": "Hitting a champion with W resets the cooldown of Q in the direction of the struck enemies; follow up with W - Q to chase."
+   },
+   {
+    "ad": "Timing E",
+    "aciklama": "You cannot move during E, but you gain damage reduction and lifesteal; activate E when enemies commit to burst you down. Using an ability cancels E early."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic Chase",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Attack, close in with Q, attack, knock up with W, and cast Q again in the reset direction.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Interrupting Channels with W",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "The knockup from W interrupts channeled abilities like Katarina R or Nunu R.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Survivability",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "When focused in teamfights, soak burst and lifesteal with E; cancel E with Q to reposition once the threat subsides.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Coral Consume",
+    "tuslar": [
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Dash onto Coral with R after a takedown or objective: nearby enemies are slowed and take true damage from the explosion; continue fighting in True Form.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q resets the basic attack timer; weaving Q immediately after an attack is the most efficient DPS rhythm.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Wall Q",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Dashing into terrain with Q cuts the dash animation short and speeds up your jungle clear.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q Directions Scale with Attack Speed",
+    "aciklama": "The cooldown of each dash direction decreases with bonus attack speed; in the late game, Qs are almost constantly available.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Lavender Stacks",
+    "aciklama": "Champion or large monster kills (and large minions dying within 3s of taking damage from you) grant permanent Lavender stacks: 1 for large units, 2 for champions and epic monsters.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q Crosses Terrain in True Form",
+    "aciklama": "While in True Form, Q allows you to dash across walls, granting a massive edge in escapes and chases.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Permanent Form at 80 Stacks",
+    "aciklama": "Upon reaching 80 Lavender stacks, True Form lasts indefinitely until death.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "CC Does Not Break E Damage Reduction",
+    "aciklama": "Even if hard crowd control interrupts E's slashes, the damage reduction component remains active.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Flash Cancels E",
+    "aciklama": "Using Flash during E cancels the channel; keep this in mind if you need to escape.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Beware of Hard CC",
+    "aciklama": "Most of your damage relies on Q, passive stacks, and basic attacks; getting hit by hard CC completely halts your output. Never dive deep before enemy crowd control spells are baited out.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Rammus",
+     "plan": "His taunt and Thornmail severely punish attack speed; do not duel him, secure objectives on the opposite side of the map."
+    },
+    {
+     "sampiyon": "Jarvan IV",
+     "plan": "His E-Q knockup and R wall trap you; avoid burning your Q dashes while trapped inside Cataclysm."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "Her W stops your dashes and her wall stun incapacitates you; avoid fighting near terrain."
+    },
+    {
+     "sampiyon": "Warwick",
+     "plan": "His R suppresses and his innate healing wins early duels; avoid early skirmishes with him."
+    },
+    {
+     "sampiyon": "Volibear",
+     "plan": "Early game powerhouse with a reliable stun; do not fight him until you complete core items."
+    }
+   ],
+   "kolay": []
+  },
+  "takim_savasi": [
+   "Do not engage until enemy hard CC spells have been used; flank or enter behind your frontline.",
+   "Scoring a takedown and consuming Coral initiates True Form; focus down the first kill target in teamfights.",
+   "Activate E the moment you are targeted with burst, then cancel it with Q to disengage.",
+   "Siege alongside your team after securing Baron Coral; Void Remora will exert heavy side lane pressure."
+  ],
+  "makro": [
+   "Focus on efficient pathing and fast clearing early game; avoid forcing fights before two items.",
+   "Every neutral objective (Dragon, Rift Herald, Baron) yields Void Coral; arrive prepared for objective fights.",
+   "Securing Baron can decide the game with prolonged enhanced True Form, but do not flip risky 50/50 Barons."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Attack - Q Rhythm",
+    "hedef": "Practice the attack - Q - attack - attack - Q rhythm on jungle camps in Practice Tool."
+   },
+   {
+    "adim": "2. Direction Management",
+    "hedef": "Practice cycling through all four dash directions and chaining two diagonal dashes in the same general direction."
+   },
+   {
+    "adim": "3. W - Q",
+    "hedef": "Hit a target dummy with W and instantly cast Q in the reset direction."
+   },
+   {
+    "adim": "4. E Timing",
+    "hedef": "Activate E and cancel it with an ability; practice how fast you can turn it on and off."
+   },
+   {
+    "adim": "5. Real Game",
+    "hedef": "In your first 10 games, focus on never missing objective Corals and never diving deep before enemy CC is blown."
+   }
+  ],
+  "hatalar": [
+   "Forcing early game skirmishes.",
+   "Diving deep while enemy hard crowd control is still available.",
+   "Failing to consume objective Void Corals.",
+   "Losing damage by not weaving Q between basic attacks.",
+   "Unnecessarily Flashing during E and losing the damage reduction channel."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Bel'Veth (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Bel%27Veth"
+   },
+   {
+    "ad": "Bel'Veth: Greetings from the Void (MOBAFire, 25.13)",
+    "url": "https://www.mobafire.com/league-of-legends/build/belveth-greetings-from-the-void-25-13-647487"
+   },
+   {
+    "ad": "Bel'Veth Ultimate Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-1-belveth-ultimate-guide-jungle-mid-top-614464"
+   },
+   {
+    "ad": "Skill Capped: Bel'Veth jungle",
+    "url": "https://www.skill-capped.com/lol/guides/builds/belveth"
+   },
+   {
+    "ad": "Mobalytics: Bel'Veth guide",
+    "url": "https://mobalytics.gg/lol/champions/belveth/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-elo guides, and the wiki; written in original phrasing by Zeta Coach. The 📎 icon next to combos and tips links to the source. Numerical values may change with patches."
+ },
+ "kaynak": "4956ab4339397a9b"
+}
