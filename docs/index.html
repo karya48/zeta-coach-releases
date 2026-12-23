@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="tr" data-l="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeta Coach</title>
+<meta name="claude:search" content="Zeta Coach'un tanıtım sitesi: League of Legends için ücretsiz Windows koç uygulamasının özellikleri, indirme düğmesi, sık sorulan sorular, kullanım şartları ve gizlilik politikası. Koyu lacivert zemin, altın vurgular ve menülerine tıklanınca her sayfanın görünümünü örnek verilerle gösteren bir uygulama önizlemesi. Türkçe ve İngilizce; landing page, ürün sitesi.">
+<meta name="description" content="Zeta Coach: League of Legends için ücretsiz Windows koç uygulaması. Şampiyon seçimi yardımcısı, nedenleriyle item önerileri, maç sonu analizi ve klip kaydı.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07090d;--bg2:#0d111a;--panel:#121826;--line:#232c3d;--ink:#e8eaef;--mut:#9aa3b5;--gold:#c9a24b;--gold2:#f1d38c;--blue:#5aa7ff;--red:#ff7a7a;--green:#46d08a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rajdhani,"Segoe UI",sans-serif;line-height:1.05;margin:0 0 .4em;color:var(--ink)}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+a{color:var(--gold2)}p{margin:0 0 1em}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(48px,7vw,96px)}
+:root[data-l=tr] [lang=en],:root[data-l=en] [lang=tr]{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid var(--gold);cursor:pointer}
+.btn.g{background:var(--gold);color:#1a1405}.btn.o{background:transparent;color:var(--gold2)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.mut{color:var(--mut)}.sm{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(7,9,13,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 22px Rajdhani,sans-serif;margin-inline-end:auto}
+.brand img{width:34px;height:34px}
+nav .lk{display:flex;gap:18px;flex-wrap:wrap}
+nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{color:var(--ink)}
+#dil{display:flex;gap:2px;padding:3px;border-radius:12px;border:1px solid var(--line);background:var(--panel)}
+#dil button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:7px;min-height:38px;padding:0 10px;border-radius:9px;color:var(--mut);font:600 13.5px Inter,sans-serif;cursor:pointer}
+#dil button svg{width:22px;height:15px;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+#dil button[aria-pressed=true]{background:rgba(201,162,75,.16);color:var(--gold2)}
+#dil button:focus-visible{outline:2px solid var(--gold2)}
+@media(max-width:760px){nav .lk{display:none}}
+</style>
+<nav>
+  <div class="w">
+    <a class="brand" href="#"><img src="logo.png" alt="">Zeta Coach</a>
+    <div class="lk">
+      <a href="#ozellikler"><span lang="tr">Özellikler</span><span lang="en">Features</span></a>
+      <a href="#guvenli"><span lang="tr">Adil oyun</span><span lang="en">Fair play</span></a>
+      <a href="#sss"><span lang="tr">SSS</span><span lang="en">FAQ</span></a>
+      <a href="#indir"><span lang="tr">İndir</span><span lang="en">Download</span></a>
+    </div>
+    <div id="dil" role="group" aria-label="Dil / Language"><button type="button" data-v="tr" aria-pressed="true" title="Türkçe"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#e30a17"/><circle cx="11.25" cy="10" r="5" fill="#fff"/><circle cx="12.5" cy="10" r="4" fill="#e30a17"/><polygon fill="#fff" points="16.9,10 19.38,10.8 19.38,13.4 20.92,11.3 23.4,12.1 21.86,10 23.4,7.9 20.92,8.7 19.38,6.6 19.38,9.2" transform="rotate(-18 19.8 10)"/></svg>TR</button><button type="button" data-v="en" aria-pressed="false" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="gbc"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="gbt"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#gbc)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#gbt)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg>EN</button></div>
+  </div>
+</nav>
+
+<style>
+.hero{background:radial-gradient(120% 70% at 70% 0%,#16203a 0%,var(--bg) 60%);border-bottom:1px solid var(--line)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(28px,4vw,44px)}
+.hero h1{font-size:clamp(40px,5.4vw,64px);margin:0}
+.hero h1 b{color:var(--gold2);font-weight:700}
+.hero .lead{font-size:18px;color:var(--mut);max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 10px}
+@media(max-width:860px){.hero .top{grid-template-columns:minmax(0,1fr);align-items:start}}
+/* uygulama önizlemesi: uygulamanın kendi görünümü */
+.app{--p:#0f131b;--p2:#141924;--l:#1d2431;--l2:#283143;--t:#e8eaef;--m:#8a93a5;--d:#5d6678;border-radius:16px;background:#07090d;border:1px solid #2a3447;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden;font-size:14px;line-height:1.5}
+.abar{display:flex;align-items:center;gap:8px;padding:9px 14px;background:#0b0e14;border-bottom:1px solid var(--l);font-size:13px;color:var(--m)}
+.abar i{width:10px;height:10px;border-radius:50%;background:#2b3446}.abar span{margin-inline-start:8px}
+.abar em{margin-inline-start:auto;font-style:normal;font-size:12.5px;color:var(--d)}
+.ascr{display:grid;grid-template-columns:190px minmax(0,1fr);height:clamp(560px,62vw,660px)}
+.anav{background:#0b0e14;border-inline-end:1px solid var(--l);padding:12px 10px;display:flex;flex-direction:column;gap:2px;overflow-y:auto}
+.anav .lg{display:flex;align-items:center;gap:8px;font:700 17px Rajdhani,sans-serif;padding:4px 8px 12px}.anav .lg img{width:24px;height:24px}
+.anav .sec{font-size:11.5px;color:var(--d);padding:10px 10px 3px}
+.anav button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;min-height:36px;padding:0 10px;border-radius:8px;color:var(--m);cursor:pointer;font-size:14px}
+.anav button svg{width:17px;height:17px;fill:currentColor;flex:none}
+.anav button:hover{background:#121722;color:var(--t)}
+.anav button.on{background:rgba(201,162,75,.13);color:var(--gold2)}
+.anav button:focus-visible{outline:2px solid var(--gold2)}
+.anav .foot{margin-top:auto;padding:10px;font-size:12px;color:var(--m);display:flex;align-items:center;gap:6px}
+.anav .foot i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.av{padding:20px 22px;overflow-y:auto;background:linear-gradient(180deg,#0b0e14,#07090d)}
+.av h1{font:700 26px Rajdhani,sans-serif;margin:0 0 4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.av .ph{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.av .ph p{margin:0;color:var(--m);font-size:13.5px;max-width:52em}
+.tg{display:inline-block;font:600 11.5px Inter,sans-serif;padding:2px 8px;border-radius:999px;background:rgba(201,162,75,.14);color:var(--gold2);vertical-align:middle}
+.tg.b{background:rgba(90,167,255,.14);color:#8cc2ff}.tg.r{background:rgba(255,107,107,.14);color:#ff9a9a}.tg.p{background:rgba(170,120,255,.16);color:#c9a8ff}.tg.y{background:rgba(255,181,71,.15);color:#ffc977}.tg.g{background:rgba(70,208,138,.14);color:#7fe0ae}
+.cd{background:var(--p);border:1px solid var(--l);border-radius:12px;padding:14px;margin-bottom:12px}
+.cd h2{font:600 14.5px Inter,sans-serif;margin:0 0 10px;color:var(--t)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.st{background:var(--p);border:1px solid var(--l);border-radius:12px;padding:12px}
+.st small{display:block;color:var(--m);font-size:12.5px}.st b{font:700 20px Rajdhani,sans-serif}
+.ok{color:var(--green)}.bad{color:#ff8a8a}.gd{color:var(--gold2)}.m{color:var(--m)}
+.ch2{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;font:700 14px Rajdhani,sans-serif;color:#fff;flex:none}
+.li{display:flex;align-items:center;gap:10px;padding:7px 0}.li+.li{border-top:1px solid var(--l)}
+.li .x{margin-inline-start:auto;text-align:end;font-size:13px}
+.li p{margin:0;font-size:13px;line-height:1.35}
+.btn2{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:8px;border:1px solid var(--gold);background:var(--gold);color:#1a1405;font:600 13px Inter,sans-serif}
+.btn2.gh{background:transparent;color:var(--gold2);border-color:var(--l2)}
+.tabs2{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tabs2 span{padding:5px 11px;border-radius:8px;border:1px solid var(--l2);color:var(--m);font-size:13px}.tabs2 span.on{border-color:var(--gold);color:var(--gold2);background:rgba(201,162,75,.1)}
+.bar2{height:8px;border-radius:99px;background:#1a2130;overflow:hidden;display:flex}.bar2 i{display:block;height:100%}
+.tb{width:100%;border-collapse:collapse;font-size:13px}.tb th{text-align:start;color:var(--d);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--l)}.tb td{padding:7px 8px;border-bottom:1px solid #161c28}
+.tb tr.me td{background:rgba(201,162,75,.07)}
+.tgl{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--l);font-size:13.5px}.tgl:first-of-type{border-top:0}
+.sw{width:36px;height:20px;border-radius:99px;background:#2a3346;position:relative;flex:none}.sw::after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#8a93a5}
+.sw.on{background:var(--gold)}.sw.on::after{left:19px;background:#1a1405}
+.thumb{aspect-ratio:16/9;border-radius:8px;background:linear-gradient(135deg,#1c2a3f,#0d1420);position:relative;overflow:hidden;margin-bottom:8px}
+.thumb::before{content:"";position:absolute;inset:auto -10% -30% -10%;height:70%;background:radial-gradient(60% 80% at 40% 100%,#2f5a3a,transparent 70%)}
+.thumb b{position:absolute;inset:0;margin:auto;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25)}
+.thumb b::after{content:"";position:absolute;left:13px;top:10px;border-left:11px solid #fff;border-block:7px solid transparent}
+.thumb em{position:absolute;right:6px;bottom:6px;font-style:normal;font-size:11.5px;background:rgba(0,0,0,.6);padding:1px 6px;border-radius:5px}
+.q{display:grid;gap:8px}.q span{padding:10px 12px;border-radius:10px;border:1px solid var(--l2);font-size:13.5px}.q span.ok2{border-color:#2f7a52;background:rgba(70,208,138,.08)}
+.note{font-size:12px;color:var(--d);margin-top:8px}
+@media(max-width:820px){.ascr{grid-template-columns:minmax(0,1fr);height:auto}.anav{flex-direction:row;overflow-x:auto;border-inline-end:0;border-bottom:1px solid var(--l);padding:8px}.anav .lg,.anav .sec,.anav .foot{display:none}.anav button{flex:none}.av{height:560px}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g2,.g3{grid-template-columns:minmax(0,1fr)}.av{padding:16px 14px}.abar em{display:none}}
+</style>
+<header class="hero band">
+  <div class="w">
+    <div class="top">
+      <div>
+        <h1 lang="tr">League of Legends'ı <b>öğreten</b> ücretsiz koç</h1>
+        <h1 lang="en">The free coach that <b>teaches</b> League of Legends</h1>
+      </div>
+      <div>
+        <p class="lead" lang="tr" style="margin:0">Şampiyon seçiminden maç sonuna kadar yanında. Item önerilerini nedenleriyle gösterir, ölümlerini kendi maçlarından analiz eder, önemli anları kendiliğinden klip yapar. Reklam yok, ücretli özellik yok.</p>
+        <p class="lead" lang="en" style="margin:0">With you from champion select to the end screen. It explains every item suggestion, analyses your deaths from your own matches and clips your key moments automatically. No ads, no paid features.</p>
+        <div class="cta">
+          <a class="btn g" href="https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe"><span lang="tr">Windows için indir</span><span lang="en">Download for Windows</span></a>
+          <a class="btn o" href="#ozellikler"><span lang="tr">Neler yapar?</span><span lang="en">What it does</span></a>
+        </div>
+        <p class="mut sm" style="margin:0"><span lang="tr">Sürüm</span><span lang="en">Version</span> <span id="ver">2.2.7</span> · Windows 10/11 · <span lang="tr">Türkçe ve İngilizce</span><span lang="en">Turkish and English</span></p>
+      </div>
+    </div>
+
+    <div class="app" id="app">
+      <div class="abar"><i></i><i></i><i></i><span>Zeta Coach</span><em lang="tr">Örnek verilerle önizleme · menülere tıkla</em><em lang="en">Preview with sample data · click the menus</em></div>
+      <div class="ascr">
+        <div class="anav" id="anav" role="tablist" aria-label="Zeta Coach menüsü"></div>
+        <div class="av" id="av" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+#ozellikler .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.f{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.f .n{font:700 15px Rajdhani,sans-serif;color:var(--gold);margin-bottom:6px}
+.f ul{margin:10px 0 0;padding-inline-start:18px;color:var(--mut);font-size:15px}
+.f li{margin:4px 0}
+@media(max-width:980px){#ozellikler .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){#ozellikler .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="ozellikler" class="band">
+  <div class="w">
+    <h2 lang="tr">Maçın her anında, tek uygulamada</h2>
+    <h2 lang="en">Every phase of the game, one app</h2>
+    <p class="mut" lang="tr" style="max-width:46em">Ayrı ayrı programlar yerine tek bir hafif uygulama. Özelliklerin hepsi ücretsiz ve her biri ayrı açılıp kapatılabilir.</p>
+    <p class="mut" lang="en" style="max-width:46em">One lightweight app instead of several. Every feature is free and can be turned on or off on its own.</p>
+    <div class="grid" id="fgrid"></div>
+  </div>
+</section>
+
+<style>
+#guvenli{background:var(--bg2);border-block:1px solid var(--line)}
+#guvenli .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;padding:14px 16px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}
+.row svg{width:24px;height:24px;margin-top:2px}
+.row p{margin:0;font-size:15px}.row p b{display:block;color:var(--ink);margin-bottom:2px}
+@media(max-width:860px){#guvenli .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="guvenli" class="band">
+  <div class="w">
+    <div>
+      <h2 lang="tr">Oyunun kurallarına uygun</h2>
+      <h2 lang="en">Built within the game's rules</h2>
+      <p class="mut" lang="tr">Zeta Coach yalnızca Riot'un uygulamalar için açtığı resmi yolları kullanır: League istemcisinin arayüzü, oyunun canlı veri servisi ve Riot API. Oyunun dosyalarına ve belleğine dokunmaz.</p>
+      <p class="mut" lang="en">Zeta Coach only uses the official paths Riot provides for apps: the League Client API, the game's Live Client Data and the Riot API. It never touches game files or memory.</p>
+      <p class="mut" lang="tr">Oyun içinde gösterdiği her şey, senin de görebildiğin bilgilerden hesaplanır. Karar her zaman senin: öneri verir, senin yerine oynamaz.</p>
+      <p class="mut" lang="en">Everything shown in game is computed from information you can already see. You always decide: it suggests, it never plays for you.</p>
+    </div>
+    <div class="rows" id="grows"></div>
+  </div>
+</section>
+
+<style>
+#sss .w{max-width:900px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style:none;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:24px;font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin:0 0 14px}
+</style>
+<section id="sss" class="band">
+  <div class="w">
+    <h2 lang="tr">Sık sorulan sorular</h2>
+    <h2 lang="en">Frequently asked questions</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<style>
+#indir{background:linear-gradient(135deg,#1b1608,#0d0b06 55%,var(--bg));border-top:1px solid #3a2f14}
+#indir .w{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+#indir h2{margin-bottom:.2em}
+.req{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.req span{font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(201,162,75,.12);color:var(--gold2)}
+</style>
+<section id="indir" class="band">
+  <div class="w">
+    <div>
+      <h2 lang="tr">İndir, aç, oyna</h2>
+      <h2 lang="en">Download, open, play</h2>
+      <p class="mut" lang="tr" style="margin:0">Kurulum yok: tek bir dosya, her zaman güncel.</p>
+      <p class="mut" lang="en" style="margin:0">No installer: a single file, always up to date.</p>
+      <div class="req"><span>Windows 10 / 11</span><span lang="tr">64 bit</span><span lang="en">64-bit</span><span>~10 MB</span></div>
+    </div>
+    <a class="btn g" href="https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe"><span lang="tr">ZetaCoach.exe'yi indir</span><span lang="en">Download ZetaCoach.exe</span></a>
+  </div>
+</section>
+
+<style>
+.legal{display:none;border-top:1px solid var(--line)}
+.legal:target{display:block}
+.legal .w{max-width:860px}
+.legal h2{margin-bottom:.2em}
+.legal h3{margin-top:1.6em;font-size:21px;color:var(--gold2)}
+.legal p,.legal li{color:#c8cdd8;font-size:16px}
+.legal ul{padding-inline-start:20px}
+.legal .back{display:inline-block;margin-top:24px}
+</style>
+<section id="sartlar" class="legal band">
+  <div class="w">
+    <div lang="tr">
+      <h2>Kullanım Şartları</h2>
+      <p class="mut sm">Son güncelleme: 23 Aralık 2026</p>
+      <p>Zeta Coach'u ("uygulama") indirerek ya da kullanarak bu şartları kabul etmiş olursun.</p>
+      <h3>Ücretsiz kullanım</h3>
+      <p>Uygulama şu anda ücretsizdir; reklam ya da ücretli özellik içermez. İleride bağış kabul edilebilir; bağış hiçbir özelliğin kilidini açmaz.</p>
+      <h3>Riot Games ile ilişki</h3>
+      <p>Zeta Coach, Riot Games tarafından onaylanmamıştır ve Riot Games'in ya da Riot Games mülklerinin üretimine veya yönetimine resmi olarak katılan kimsenin görüşlerini yansıtmaz. Riot Games ve ilgili tüm mülkler, Riot Games, Inc.'in ticari markaları veya tescilli ticari markalarıdır.</p>
+      <p>Uygulamayı kullanırken Riot Games'in kendi hizmet şartlarına uyman gerekir. Zeta Coach, Riot'un geliştiriciler için koyduğu kurallar içinde kalacak şekilde tasarlanmıştır; Riot bir özelliğin kapatılmasını isterse o özellik uzaktan kapatılabilir.</p>
+      <h3>Kabul edilebilir kullanım</h3>
+      <ul>
+        <li>Uygulamayı değiştirerek ya da başka bir yazılımla birleştirerek oyunun belleğini okumak, oyunu otomatik oynatmak veya hile amacıyla kullanmak yasaktır.</li>
+        <li>Uygulamayı, içindeki verileri ya da Riot verilerini satmak veya ücretli olarak dağıtmak yasaktır.</li>
+        <li>Kendi API anahtarlarını (Gemini, Claude, Riot) girersen, bu anahtarların güvenliğinden ve ilgili hizmetin şartlarına uymaktan sen sorumlusun.</li>
+      </ul>
+      <h3>Öneriler ve sorumluluk</h3>
+      <p>Uygulamanın önerileri, istatistikleri ve yapay zekâ yorumları bilgilendirme amaçlıdır; doğru olmaları için çaba gösterilir ama garanti verilmez. Uygulama "olduğu gibi" sunulur. Yasaların izin verdiği ölçüde, uygulamanın kullanımından doğan doğrudan ya da dolaylı zararlardan geliştirici sorumlu tutulamaz.</p>
+      <h3>Kayıtlar ve klipler</h3>
+      <p>Klip kaydı isteğe bağlıdır ve yalnızca kendi ekranını kaydeder. Kliplerin senin bilgisayarında kalır. İleride eklenecek paylaşım özelliğinde, paylaştığın içerikten sen sorumlu olursun; başkalarının haklarını ihlal eden ya da Riot'un içerik kurallarına aykırı içerikler kaldırılabilir.</p>
+      <h3>Değişiklikler</h3>
+      <p>Bu şartlar güncellenebilir. Önemli değişiklikler uygulamada ve bu sayfada duyurulur; değişiklikten sonra kullanmaya devam etmen yeni şartları kabul ettiğin anlamına gelir.</p>
+      <h3>İletişim</h3>
+      <p>Uygulamadaki "Sorun / istek" kutusundan ya da <a href="https://github.com/karya48/zeta-coach-releases">GitHub sayfasından</a> ulaşabilirsin.</p>
+    </div>
+    <div lang="en">
+      <h2>Terms of Service</h2>
+      <p class="mut sm">Last updated: 23 December 2026</p>
+      <p>By downloading or using Zeta Coach ("the app") you agree to these terms.</p>
+      <h3>Free to use</h3>
+      <p>The app is free and has no ads or paid features. Optional donations may be accepted in the future; donations never unlock features.</p>
+      <h3>Relationship with Riot Games</h3>
+      <p>Zeta Coach isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+      <p>You must follow Riot Games' own terms of service while using the app. Zeta Coach is designed to stay within Riot's developer policies; if Riot asks for a feature to be turned off, it can be disabled remotely.</p>
+      <h3>Acceptable use</h3>
+      <ul>
+        <li>Do not modify the app or combine it with other software to read game memory, automate gameplay or cheat.</li>
+        <li>Do not sell or charge for the app, its data or Riot data.</li>
+        <li>If you enter your own API keys (Gemini, Claude, Riot), you are responsible for keeping them safe and for following those services' terms.</li>
+      </ul>
+      <h3>Suggestions and liability</h3>
+      <p>Suggestions, statistics and AI comments are for information only; we try to keep them accurate but give no guarantee. The app is provided "as is". To the extent permitted by law, the developer is not liable for direct or indirect damages arising from its use.</p>
+      <h3>Recordings and clips</h3>
+      <p>Clip recording is optional and only records your own screen. Your clips stay on your computer. If a sharing feature is added later, you will be responsible for what you share; content that infringes others' rights or Riot's content rules may be removed.</p>
+      <h3>Changes</h3>
+      <p>These terms may be updated. Important changes are announced in the app and on this page; continuing to use the app after a change means you accept the new terms.</p>
+      <h3>Contact</h3>
+      <p>Use the in-app "Report / request" box or the <a href="https://github.com/karya48/zeta-coach-releases">GitHub page</a>.</p>
+    </div>
+    <a class="btn o back" href="#"><span lang="tr">Ana sayfaya dön</span><span lang="en">Back to home</span></a>
+  </div>
+</section>
+
+<section id="gizlilik" class="legal band">
+  <div class="w">
+    <div lang="tr">
+      <h2>Gizlilik Politikası</h2>
+      <p class="mut sm">Son güncelleme: 23 Aralık 2026</p>
+      <p><b>Kısaca:</b> Zeta Coach'ta hesap yok, reklam yok, izleme yok. Verilerinin neredeyse tamamı kendi bilgisayarında kalır. Bir şey sunucuya gidiyorsa aşağıda neyin, nereye ve neden gittiği yazıyor.</p>
+      <h3>Bilgisayarında kalanlar</h3>
+      <ul>
+        <li>Ayarların, maç notların, hedeflerin, bilgi testi ilerlemen ve uygulamanın günlük (log) dosyası.</li>
+        <li>Maç geçmişinden hesaplanan kişisel istatistiklerin ve önbelleğe alınan maç verileri.</li>
+        <li>Klip kaydını açtıysan klip videoların.</li>
+        <li>Girdiğin API anahtarları. Bunlar yalnızca senin bilgisayarındaki ayar dosyasında durur; bize gönderilmez.</li>
+      </ul>
+      <h3>Okunan oyun verileri</h3>
+      <p>Uygulama, League istemcisinin resmi arayüzünden (oyuncu adın, şampiyon seçimi, maç durumu) ve oyunun canlı veri servisinden (maç içi olaylar, itemler) bilgi okur. Bu bağlantılar senin bilgisayarının içinde kalır; bu bilgiler bize gönderilmez.</p>
+      <h3>İnternete giden bağlantılar</h3>
+      <ul>
+        <li><b>GitHub:</b> güncelleme kontrolü, toplu meta istatistikleri ve uygulama kuralları buradan indirilir. GitHub, her internet sitesi gibi IP adresini görür.</li>
+        <li><b>Riot Games (Data Dragon, Community Dragon):</b> şampiyon, item ve rün bilgileri indirilir.</li>
+        <li><b>Riot API:</b> yalnızca kendi Riot anahtarını girdiysen, kendi maç geçmişin doğrudan Riot'tan istenir.</li>
+        <li><b>Google Gemini / Anthropic Claude:</b> yalnızca kendi anahtarını girip bir yapay zekâ yorumu istediğinde, o yorum için gereken maç istatistiklerin ve klip yorumunda klip videosu ya da kareleri doğrudan bu hizmete gönderilir. Bu hizmetlerin kendi gizlilik politikaları geçerlidir.</li>
+        <li><b>Sorun / istek kutusu:</b> yalnızca sen gönderdiğinde mesajın, istersen bıraktığın iletişim bilgisi ve sürüm numarası geliştiriciye iletilir (Google Apps Script üzerinden). "Günlüğü ekle"yi işaretlersen uygulama günlüğü de eklenir; anahtarlar ve parolalar gönderilmeden önce otomatik olarak silinir.</li>
+      </ul>
+      <h3>Meta istatistikleri nasıl üretiliyor?</h3>
+      <p>Toplu istatistikler, bizim çalıştırdığımız ayrı bir toplayıcıda, Riot API'den alınan dereceli maçlardan hesaplanır. Yayınlanan dosyalarda yalnızca şampiyon bazında toplu sayılar (kazanma, seçilme, ban oranları, build'ler) bulunur; oyuncu adı, Riot ID ya da maç listesi yayınlanmaz.</p>
+      <h3>Toplamadıklarımız</h3>
+      <p>Uygulama oyunun belleğini ya da dosyalarını okumaz, ekranını yalnızca sen klip kaydını açtığında kaydeder, konumunu, kişilerini ya da tarayıcı geçmişini toplamaz. Reklam ya da analiz (tracking) aracı kullanılmaz.</p>
+      <h3>Verilerini silmek</h3>
+      <p>Tüm verilerin uygulamanın veri klasöründedir (Ayarlar'da yolu yazar). Bu klasörü silmek her şeyi siler. Sorun kutusundan gönderdiğin bir mesajın silinmesini istersen aynı kutudan yazman yeterli.</p>
+      <h3>Gelecekteki paylaşım özellikleri</h3>
+      <p>Klip paylaşımı ve takım arkadaşı arama özellikleri eklenirse, yalnızca bu özellikleri açanlar için hangi verilerin saklandığı bu sayfada önceden açıklanacak.</p>
+      <h3>İletişim</h3>
+      <p>Uygulamadaki "Sorun / istek" kutusundan ya da <a href="https://github.com/karya48/zeta-coach-releases">GitHub sayfasından</a> ulaşabilirsin.</p>
+    </div>
+    <div lang="en">
+      <h2>Privacy Policy</h2>
+      <p class="mut sm">Last updated: 23 December 2026</p>
+      <p><b>In short:</b> Zeta Coach has no accounts, no ads and no tracking. Almost all of your data stays on your own computer. Where something does go to a server, this page says what, where and why.</p>
+      <h3>What stays on your computer</h3>
+      <ul>
+        <li>Your settings, match notes, goals, quiz progress and the app's log file.</li>
+        <li>Personal statistics computed from your match history, and cached match data.</li>
+        <li>Your clip videos, if you turned clip recording on.</li>
+        <li>Any API keys you enter. They are stored only in the settings file on your computer and are never sent to us.</li>
+      </ul>
+      <h3>Game data the app reads</h3>
+      <p>The app reads information from the official League Client API (your player name, champion select, game state) and the game's Live Client Data (in-game events, items). These connections stay inside your computer; this information is not sent to us.</p>
+      <h3>Connections to the internet</h3>
+      <ul>
+        <li><b>GitHub:</b> update checks, aggregated meta statistics and app rules are downloaded from here. Like any website, GitHub sees your IP address.</li>
+        <li><b>Riot Games (Data Dragon, Community Dragon):</b> champion, item and rune data are downloaded.</li>
+        <li><b>Riot API:</b> only if you entered your own Riot key, your own match history is requested directly from Riot.</li>
+        <li><b>Google Gemini / Anthropic Claude:</b> only if you entered your own key and ask for an AI comment, the match statistics needed for it, and for clip comments the clip video or frames, are sent directly to that service. Their own privacy policies apply.</li>
+        <li><b>Report / request box:</b> only when you send it, your message, any contact detail you choose to leave and the version number are delivered to the developer (via Google Apps Script). If you tick "attach log", the app log is included; keys and passwords are removed automatically before sending.</li>
+      </ul>
+      <h3>How meta statistics are made</h3>
+      <p>Aggregated statistics are computed on a separate collector that we run, from ranked matches fetched from the Riot API. The published files contain only per-champion aggregated numbers (win, pick and ban rates, builds); no player names, Riot IDs or match lists are published.</p>
+      <h3>What we don't collect</h3>
+      <p>The app does not read game memory or files, records your screen only when you turn clip recording on, and does not collect your location, contacts or browsing history. No advertising or analytics (tracking) tools are used.</p>
+      <h3>Deleting your data</h3>
+      <p>All your data is in the app's data folder (its path is shown in Settings). Deleting that folder deletes everything. To have a message you sent through the report box deleted, just ask through the same box.</p>
+      <h3>Future sharing features</h3>
+      <p>If clip sharing or a teammate finder is added, this page will explain in advance what is stored, and only for people who turn those features on.</p>
+      <h3>Contact</h3>
+      <p>Use the in-app "Report / request" box or the <a href="https://github.com/karya48/zeta-coach-releases">GitHub page</a>.</p>
+    </div>
+    <a class="btn o back" href="#"><span lang="tr">Ana sayfaya dön</span><span lang="en">Back to home</span></a>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);background:#05070a;padding-block:36px}
+footer .w{display:grid;gap:14px}
+footer .lk{display:flex;gap:20px;flex-wrap:wrap}
+footer a{color:var(--mut);text-decoration:none}footer a:hover{color:var(--ink)}
+footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
+</style>
+<footer>
+  <div class="w">
+    <div class="lk">
+      <a href="#sartlar"><span lang="tr">Kullanım Şartları</span><span lang="en">Terms of Service</span></a>
+      <a href="#gizlilik"><span lang="tr">Gizlilik Politikası</span><span lang="en">Privacy Policy</span></a>
+      <a href="https://github.com/karya48/zeta-coach-releases">GitHub</a>
+    </div>
+    <p lang="tr">Zeta Coach, Riot Games tarafından onaylanmamıştır ve Riot Games'in ya da Riot Games mülklerinin üretimine veya yönetimine resmi olarak katılan kimsenin görüşlerini yansıtmaz. Riot Games ve ilgili tüm mülkler, Riot Games, Inc.'in ticari markaları veya tescilli ticari markalarıdır.</p>
+    <p lang="en">Zeta Coach isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const F = [
+    { tr: ["Şampiyon seçiminde", "Rünlerini, sihirdar büyülerini ve item setini tek tıkla aktarır.", ["Koridor rakibine göre counter ve ban önerileri", "Takımların fiziksel/büyü hasarı dengesi", "İsteğe bağlı otomatik sıra kabulü", "İsteğe bağlı otomatik ban/seçim: yalnızca kendi listen (varsayılan kapalı)"]],
+      en: ["Champion select", "Imports your runes, summoner spells and item set in one click.", ["Counter and ban suggestions for your lane opponent", "Physical/magic damage balance of both teams", "Optional auto-accept", "Optional auto-ban/pick: only your own list (off by default)"]] },
+    { tr: ["Oyunda", "Tab'a basılıyken görünen hafif bir katman. Her öneri nedeniyle gelir.", ["Rakiplerin itemlerine ve takım yapısına göre item seçenekleri", "Ejder, Baron ve inhibitör sayaçları (herkese açık olaylardan)", "Ölünce, ölüm sebebine göre kısa strateji", "CS hedefi ve şampiyon ipuçları"]],
+      en: ["In game", "A light overlay shown while you hold Tab. Every suggestion comes with its reason.", ["Item options based on enemy items and team composition", "Dragon, Baron and inhibitor timers (from public events)", "A short strategy tip when you die, based on the cause", "CS target and champion tips"]] },
+    { tr: ["Maçtan sonra", "Kendi maçlarından, gerçek verilerle koçluk.", ["10 oyuncuyu puanlayan maç sonu raporu", "Her ölümün yaklaşık altın bedeli ve yeri", "Gelişim: yetenek radarı, ölüm haritası, hedefler", "Tilt uyarısı ve haftalık karşılaştırma"]],
+      en: ["After the game", "Coaching from your own matches, with real data.", ["End-of-game report rating all 10 players", "Approximate gold cost and location of each death", "Progress: skill radar, death map, goals", "Tilt warning and weekly comparison"]] },
+    { tr: ["Klipler", "Oyun içi kayıt motoru: ölüm, kill, çoklu kill ve objektif anlarını kendiliğinden keser.", ["Ekran kartı kodlayıcısıyla, oyunu yormadan", "Oyun sesiyle birlikte", "Ctrl+Shift+K ile son 30 saniye", "Bilgisayarına göre kalite: önce sistemi ölçer"]],
+      en: ["Clips", "An in-game recording engine that cuts deaths, kills, multikills and objectives automatically.", ["Uses your graphics card's encoder, light on the game", "With game audio", "Ctrl+Shift+K saves the last 30 seconds", "Quality matched to your PC: it measures your system first"]] },
+    { tr: ["Meta", "Lig gruplarına göre ayrılmış toplu istatistikler.", ["Tier listesi, build'ler ve rünler", "Eşleşmeler ve counter'lar", "Demir–Gümüş, Altın–Elmas ve Master+ ayrı ayrı", "ARAM ve ARAM: Şamata güçlendirmeleri"]],
+      en: ["Meta", "Aggregated statistics split by league bracket.", ["Tier list, builds and runes", "Matchups and counters", "Iron–Silver, Gold–Diamond and Master+ separately", "ARAM and ARAM: Mayhem augments"]] },
+    { tr: ["Öğren", "Yeni başlayanlar için baştan sona.", ["Yeni, normal ve profesyonel seviye rehberler", "60'tan fazla terimlik sözlük", "Yanlış cevapları tekrar soran bilgi testi", "Türkçe ve İngilizce arayüz"]],
+      en: ["Learn", "From the very beginning, for new players.", ["Guides for new, regular and advanced players", "A glossary of 60+ terms", "A quiz that repeats what you got wrong", "Turkish and English interface"]] },
+  ];
+  const G = [
+    { tr: ["Oyun belleğine ve dosyalarına dokunmaz", "Yalnızca Riot'un resmi arayüzlerini kullanır."], en: ["Never touches game memory or files", "Uses only Riot's official interfaces."] },
+    { tr: ["Senin yerine oynamaz", "Öneri verir; oyun içinde hiçbir tuşa basmaz."], en: ["Never plays for you", "It suggests; it never presses keys in game."] },
+    { tr: ["Programın içinde API anahtarı yok", "Anahtar gereken işler yalnızca bizim sunucumuzda çalışır."], en: ["No API key inside the app", "Work that needs a key runs only on our server."] },
+    { tr: ["Kişisel veri yayınlanmaz", "Meta dosyalarında yalnızca toplu sayılar var."], en: ["No personal data is published", "Meta files contain only aggregated numbers."] },
+  ];
+  const Q = [
+    { tr: ["Ücretsiz mi?", "Evet, şu anda tüm özellikler ücretsiz; reklam ve ücretli özellik yok. Zeta Coach'u bağışlarla ayakta tutmayı planlıyoruz. Bağış kabul etmeye başladığımızda burada duyuracağız; destek olmak isteyenlere kapımız her zaman açık. Bağış hiçbir özelliğin kilidini açmaz."], en: ["Is it free?", "Yes, every feature is free right now, with no ads and no paid features. We plan to keep Zeta Coach going with donations. We will announce it here when we start accepting them; anyone who wants to help is always welcome. Donations never unlock features."] },
+    { tr: ["Hesabıma ban gelir mi?", "Zeta Coach yalnızca Riot'un yardımcı uygulamalar için açtığı resmi yolları kullanır: League istemcisinin arayüzü ve oyunun canlı veri servisi. Oyun belleğini okumaz, dosyaları değiştirmez ve senin yerine oynamaz."], en: ["Can my account get banned?", "Zeta Coach only uses the official paths Riot provides for companion apps: the League Client API and the game's Live Client Data. It doesn't read game memory, doesn't modify files and doesn't play for you."] },
+    { tr: ["Windows \"bilgisayarınız korundu\" uyarısı veriyor", "Uygulama henüz dijital olarak imzalanmadığı için Windows ilk açılışta bu uyarıyı gösterebilir. \"Ek bilgi\" ve \"Yine de çalıştır\" ile açabilirsin. Her güncelleme SHA-256 özetiyle doğrulanır."], en: ["Windows shows a \"Windows protected your PC\" warning", "The app isn't digitally signed yet, so Windows may show this on first launch. Choose \"More info\" and \"Run anyway\". Every update is verified with a SHA-256 checksum."] },
+    { tr: ["Zayıf bilgisayarda çalışır mı?", "Evet. Uygulama hafiftir; klip kaydını açarsan önce bilgisayarını ölçer ve kaliteyi ona göre seçer. Yetersiz sistemlerde kaydın kapalı kalması önerilir."], en: ["Does it run on a low-end PC?", "Yes. The app is lightweight; if you turn on clip recording it measures your PC first and picks the quality to match. On weak systems it recommends leaving recording off."] },
+    { tr: ["Yapay zekâ yorumu için ne gerekiyor?", "İsteğe bağlı. Google AI Studio'dan alacağın ücretsiz bir Gemini anahtarını Ayarlar'a girersen maç ve klip yorumları yapay zekâyla yazılır. Anahtar yalnızca senin bilgisayarında saklanır."], en: ["What do I need for AI comments?", "It's optional. Enter a free Gemini key from Google AI Studio in Settings and match and clip comments are written by AI. The key is stored only on your computer."] },
+    { tr: ["Hangi bölgelerde çalışır?", "Meta istatistikleri şu anda Türkiye, Avrupa (Batı ve Kuzeydoğu), Kuzey Amerika ve Kore sunucularının dereceli maçlarından hesaplanıyor. Diğer sunucular için destek ilerleyen sürümlerde gelecek."], en: ["Which regions does it support?", "Meta statistics are currently computed from ranked matches on the Turkey, EU West, EU Nordic & East, North America and Korea servers. Support for other servers is coming in future versions."] },
+  ];
+  const l = () => document.documentElement.dataset.l;
+  const ico = '<svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>';
+  const both = (o, f) => ["tr", "en"].map(k => f(o[k], k)).join("");
+  document.getElementById("fgrid").innerHTML = F.map(o => `<div class="f">${both(o, ([t, d, li], k) => `<div lang="${k}"><h3>${t}</h3><p class="mut" style="margin:0">${d}</p><ul>${li.map(x => `<li>${x}</li>`).join("")}</ul></div>`)}</div>`).join("");
+  document.getElementById("grows").innerHTML = G.map(o => `<div class="row">${ico}${both(o, ([t, d], k) => `<p lang="${k}"><b>${t}</b>${d}</p>`)}</div>`).join("");
+  document.getElementById("faq").innerHTML = Q.map(o => both(o, ([q, a], k) => `<details lang="${k}"><summary>${q}</summary><p>${a}</p></details>`)).join("");
+
+
+  // ---- Uygulama önizlemesi: gerçek menüler, örnek verilerle sayfa görünümleri ----
+  const IC = {"home": "<path d=\"M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z\"/>", "select": "<path d=\"m14.5 3 6.5 6.5-2 2-1.5-1.5-6 6 1.5 1.5-2 2L4.5 13l2-2L8 12.5l6-6L12.5 5z\"/>", "live": "<circle cx=\"12\" cy=\"12\" r=\"3.2\"/><path d=\"M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18m0 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14\"/>", "clips": "<path d=\"M4 5h11a2 2 0 0 1 2 2v2.5l4-2.5v10l-4-2.5V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v10h11V7z\"/>", "post": "<path d=\"M5 3h14v2h-2v3a5 5 0 0 1-4 4.9V15h3v2H8v-2h3v-2.1A5 5 0 0 1 7 8V5H5zm4 2v3a3 3 0 0 0 6 0V5zM6 19h12v2H6z\"/>", "coach": "<path d=\"M12 2a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 12c5.5 0 9 2.5 9 5v3H3v-3c0-2.5 3.5-5 9-5m6.5-12.5 1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z\"/>", "growth": "<path d=\"M3 20h18v2H3zM5 17l4-5 3 3 5-7 3 3v2l-3-3-5 7-3-3-4 5z\"/>", "analysis": "<path d=\"M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z\"/>", "champs": "<path d=\"M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5zm0 2.2 6 2.3V11c0 3.9-2.5 7.4-6 8.8-3.5-1.4-6-4.9-6-8.8V6.5z\"/>", "meta": "<path d=\"M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z\"/>", "rehber": "<path d=\"M5 3h11a3 3 0 0 1 3 3v15H7a2 2 0 0 1-2-2zm2 2v14h10V6a1 1 0 0 0-1-1zm2 3h6v2H9zm0 4h6v2H9z\"/>", "settings": "<path d=\"M12 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7M10.3 2h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9L2 13.7v-3.4l2.6-.5.8-1.9-1.5-2.2 2.4-2.4 2.2 1.5 1.9-.8z\"/>"};
+  const MENU = [
+    ["home", "Ana Sayfa", "Home"], ["#", "Maç sırasında", "During the game"],
+    ["select", "Şampiyon Seçimi", "Champion Select"], ["live", "Oyun içi", "In game"], ["clips", "Hata Klipleri", "Clips"], ["post", "Maç Sonu", "Post-game"],
+    ["#", "Gelişimin", "Your progress"], ["coach", "Koçum", "My Coach"], ["growth", "Gelişim", "Progress"], ["analysis", "Geçmiş Maçlar", "Match History"],
+    ["#", "Kütüphane", "Library"], ["champs", "Şampiyonlar", "Champions"], ["meta", "Meta", "Meta"], ["rehber", "Rehber", "Guides"],
+    ["#", "", ""], ["settings", "Ayarlar", "Settings"],
+  ];
+  let cur = "home";
+  const x = (tr, en) => l() === "tr" ? tr : en;
+  const H = ["#3b5bd9", "#c04545", "#2f9e6b", "#b7832a", "#7a4ad1", "#2a8fb7", "#b0407e", "#5f6f8a"];
+  const C = (n, i = 0) => `<div class="ch2" style="background:linear-gradient(135deg,${H[i % H.length]},#11151f)">${n[0]}</div>`;
+  const ph = (h, p, extra = "") => `<div class="ph"><div><h1>${h}</h1>${p ? `<p>${p}</p>` : ""}</div>${extra}</div>`;
+  const pct = v => (l() === "tr" ? "%" + v : v + "%");
+  const V = {
+    home: () => ph(x("Hoş geldin, Zeta", "Welcome, Zeta"), x("Tüm veriler Riot'un resmi kaynaklarından: Riot API, Data Dragon, istemci API'si ve oyunun Live Client API'si.", "All data comes from Riot's official sources: Riot API, Data Dragon, the client API and the game's Live Client API.")) +
+      `<div class="g4" style="margin-bottom:12px">${[[x("İstemci", "Client"), x("Bağlı", "Connected"), "ok"], [x("Oyun verisi", "Game data"), x("Yama", "Patch") + " 16.24", ""], [x("Meta", "Meta"), x("Güncel", "Up to date"), "ok"], [x("Yapay zeka", "AI"), "Gemini", "gd"]].map(([a, b, c]) => `<div class="st"><small>${a}</small><b class="${c}">${b}</b></div>`).join("")}</div>` +
+      `<div class="g2">${[[x("Şampiyon seçimi", "Champion select"), x("Kilitleyince rün, büyü ve build otomatik aktarılır. Koridor rakibine göre counter önerileri.", "Runes, spells and build are imported when you lock in. Counter suggestions for your lane opponent.")], [x("Oyun içi", "In game"), x("Tab basılıyken item seçenekleri ve nedenleri; isteğe bağlı ejder / baron / inhibitör sayaçları.", "Item options and their reasons while you hold Tab; optional dragon / baron / inhibitor timers.")], [x("Türkçe maç analizi", "Match analysis"), x("Maçlarını inceler: hatalar, iyi yaptıkların, ölçülebilir hedefler.", "Reviews your games: mistakes, what you did well, measurable goals.")], [x("Meta", "Meta"), x("Lig gruplarına göre tier listesi, build, rün, eşleşmeler.", "Tier list, builds, runes and matchups by league bracket.")]].map(([a, b]) => `<div class="cd" style="margin:0"><h2>${a}</h2><p class="m" style="margin:0;font-size:13px">${b}</p></div>`).join("")}</div>`,
+    select: () => ph(x("Şampiyon Seçimi", "Champion Select"), "") +
+      `<div class="g2"><div class="cd"><h2>${x("Takımın", "Your team")}</h2>${[["Ornn", x("Üst", "Top")], ["Vi", x("Orman", "Jungle")], ["Ahri", x("Orta · sen", "Mid · you")], ["Jinx", "ADC"], ["Thresh", x("Destek", "Support")]].map(([n, r], i) => `<div class="li">${C(n, i)}<p><b>${n}</b><br><span class="m">${r}</span></p>${i === 2 ? `<span class="x tg">${x("Kilitlendi", "Locked")}</span>` : ""}</div>`).join("")}</div>
+      <div class="cd"><h2>${x("Rakip takım", "Enemy team")}</h2>${[["Darius", x("Üst", "Top")], ["Lee Sin", x("Orman", "Jungle")], ["Zed", x("Orta", "Mid")], ["Kai'Sa", "ADC"], ["Nautilus", x("Destek", "Support")]].map(([n, r], i) => `<div class="li">${C(n, i + 3)}<p><b>${n}</b><br><span class="m">${r}</span></p></div>`).join("")}</div></div>
+      <div class="cd"><h2>${x("Aktarılanlar", "Imported")}</h2><p style="margin:0;font-size:13px"><span class="ok">✓</span> ${x("Rün sayfası: ZetaCoach-Ahri", "Rune page: ZetaCoach-Ahri")} &nbsp; <span class="ok">✓</span> ${x("Sihirdar büyüleri", "Summoner spells")} &nbsp; <span class="ok">✓</span> ${x("Item seti", "Item set")}</p></div>
+      <div class="cd"><h2>${x("Hasar dengesi", "Damage balance")}</h2><div class="bar2"><i style="width:62%;background:#e0705a"></i><i style="width:38%;background:#5aa7ff"></i></div><p class="m" style="margin:6px 0 0;font-size:12.5px">${x("Rakip: ", "Enemy: ") + pct(62) + x(" fiziksel, ", " physical, ") + pct(38) + x(" büyü", " magic")}</p></div>`,
+    live: () => ph(x("Oyun içi", "In game"), "") + `<div class="tabs2"><span class="on">${x("Önerilerim", "My suggestions")}</span><span>${x("Maç Analizi · 10 oyuncu", "Match Analysis · 10 players")}</span></div>
+      <div class="cd"><h2>${x("Sıradaki item: neden bu?", "Next item: why this one?")}</h2>${[[x("Büyü kalkanı veren item", "Spell-shield item"), x("Rakipte iki sabitleyici var; Zed'in ultisine karşı da güvende olursun.", "The enemy has two hard CC users, and it keeps you safe from Zed's ultimate.")], [x("Can yenilenmesini azaltan item", "Anti-heal item"), x("Rakip ormancı kendini çok iyileştiriyor.", "The enemy jungler heals a lot.")], [x("Büyü delme itemi", "Magic penetration item"), x("Rakiplerin ikisi büyü direnci aldı.", "Two enemies bought magic resist.")]].map(([a, b], i) => `<div class="li"><div class="ch2" style="background:linear-gradient(135deg,${["#7a4ad1", "#d9a23b", "#2a8fb7"][i]},#11151f)"></div><p><b>${a}</b><br><span class="m">${b}</span></p></div>`).join("")}</div>
+      <div class="g3">${[[x("Ejder", "Dragon"), "1:05"], ["Baron", "6:40"], [x("CS hedefi", "CS target"), x("7,4/dk", "7.4/min")]].map(([a, b]) => `<div class="st"><small>${a}</small><b class="gd">${b}</b></div>`).join("")}</div>`,
+    clips: () => ph(x("Hata Klipleri", "Clips"), x("Öldüğün anlar otomatik video klibe dönüşür; üstünde ne olduğu ve bir dahakine ne yapman gerektiği yazar.", "Your deaths become video clips automatically, with what happened and what to do next time."), `<span class="btn2 gh">${x("Kayıt kontrolü yap", "Check recording")}</span>`) +
+      `<div class="tabs2"><span class="on">${x("Hepsi", "All")}</span><span>${x("Ölümler", "Deaths")}</span><span>${x("Öne çıkanlar", "Highlights")}</span><span>${x("Favoriler", "Favourites")}</span></div>
+      <div class="g3">${[[x("Ölüm", "Death"), "r", "12:40", x("Orman pususu: görüş yokken nehre girdin", "Jungle gank: you walked into the river without vision")], [x("Çift kill", "Double kill"), "g", "14:20", x("Zed ve Kai'Sa", "Zed and Kai'Sa")], [x("Ejder", "Dragon"), "y", "15:02", x("Takımla ejder", "Dragon with the team")], [x("Ölüm", "Death"), "r", "21:15", x("Sayıca azken savaşa girdin", "You fought while outnumbered")], [x("Kill", "Kill"), "g", "23:48", "Zed"], [x("Elle kaydedilen an", "Saved manually"), "b", "26:10", "Ctrl+Shift+K"]].map(([k, c, t, d]) => `<div><div class="thumb"><b></b><em>${t}</em></div><span class="tg ${c}">${k}</span><p style="margin:4px 0 0;font-size:12.5px">${d}</p></div>`).join("")}</div>
+      <div class="cd" style="margin-top:12px"><h2>${x("Disk kullanımı", "Disk usage")}</h2><div class="bar2"><i style="width:21%;background:var(--gold)"></i></div><p class="m" style="margin:6px 0 0;font-size:12.5px">2,1 / 10 GB · ${x("favoriler otomatik temizlikte silinmez", "favourites are kept by automatic clean-up")}</p></div>`,
+    post: () => ph(x("Maç Sonu", "Post-game"), x("Maç bitince otomatik hazırlanır. 10 oyuncu 0-10 arası puanlanır.", "Prepared automatically when the game ends. All 10 players are rated 0–10.")) +
+      `<div class="cd"><table class="tb"><tr><th>#</th><th>${x("Şampiyon", "Champion")}</th><th>KDA</th><th>${x("Puan", "Score")}</th></tr>${[["Ahri", "11/3/8", "10", 1, x("Maçın oyuncusu", "MVP")], ["Jinx", "9/4/10", "9,1"], ["Zed", "8/6/4", "7,6"], ["Vi", "4/5/14", "7,3"], ["Kai'Sa", "6/7/5", "6,2"]].map(([n, k, s, me, a], i) => `<tr class="${me ? "me" : ""}"><td>${i + 1}</td><td>${n}${a ? ` <span class="tg">${a}</span>` : ""}</td><td>${k}</td><td class="gd">${s}</td></tr>`).join("")}</table></div>
+      <div class="cd"><h2>${x("Ölümlerinin bedeli", "What your deaths cost")}</h2>${[["12:40", x("Nehir, görüş yok", "River, no vision"), "~520"], ["21:15", x("Sayıca az savaş", "Outnumbered fight"), "~610"], ["28:02", x("Tek başına kenar koridor", "Side lane alone"), "~700"]].map(([t, w, g]) => `<div class="li"><span class="tg r">${t}</span><p>${w}</p><span class="x bad">${g} ${x("altın", "gold")}</span></div>`).join("")}</div>`,
+    coach: () => ph(x("Koçum", "My Coach") + ` <span class="tg">${x("kişisel", "personal")}</span>`, x("Sadece senin son 40 Sihirdar Vadisi maçından + Master+ metasından. Yapay zeka gerekmez.", "Only from your last 40 Summoner's Rift games + the Master+ meta. No AI needed.")) +
+      `<div class="g3" style="margin-bottom:12px">${[[x("Ölüm / maç", "Deaths / game"), "5,8", "bad"], [x("CS / dk", "CS / min"), "6,1", ""], [x("Görüş puanı / dk", "Vision / min"), "0,9", "ok"]].map(([a, b, c]) => `<div class="st"><small>${a}</small><b class="${c}">${b}</b></div>`).join("")}</div>
+      <div class="cd"><h2>${x("Önce bunu düzelt", "Fix this first")}</h2><p style="margin:0;font-size:13.5px">${x("Ölümlerinin %40'ı 10–20. dakikalar arasında nehirde, görüş yokken. Ejderden önce nehre totem koy, rakip ormancı haritada görünmüyorsa koridorda geri dur.", "40% of your deaths happen in the river between minutes 10–20, without vision. Ward the river before dragon and stay back in lane when the enemy jungler is missing.")}</p></div>
+      <div class="cd"><h2>${x("Sana göre build", "Build for you")}</h2>${[x("Önce: büyü gücü veren bileşen. Koridorda baskın oynuyorsun.", "First: an ability power component. You play aggressively in lane."), x("Sonra: mana ve yetenek hızlandırma. Yeteneklerini sık kullanıyorsun.", "Then: mana and ability haste. You use your abilities often."), x("Üçüncü: büyü kalkanı. En çok sabitlenerek ölüyorsun.", "Third: a spell shield. You die most often to crowd control.")].map((t, i) => `<div class="li"><span class="tg">${i + 1}</span><p>${t}</p></div>`).join("")}</div>`,
+    growth: () => ph(x("Gelişim", "Progress"), x("Son 20 Sihirdar Vadisi maçından hesaplanır (yapay zeka gerekmez).", "Calculated from your last 20 Summoner's Rift games (no AI needed).")) +
+      `<div class="g2"><div class="cd"><h2>${x("Yetenek radarı", "Skill radar")}</h2><svg viewBox="-30 0 260 185" style="width:100%;max-width:300px;display:block;margin:auto">${[1, .66, .33].map(r => `<polygon points="${[0, 1, 2, 3, 4].map(k => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return (100 + 70 * r * Math.cos(a)).toFixed(1) + "," + (95 + 70 * r * Math.sin(a)).toFixed(1); }).join(" ")}" fill="none" stroke="#283143"/>`).join("")}<polygon points="${[.8, .55, .7, .4, .65].map((v, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return (100 + 70 * v * Math.cos(a)).toFixed(1) + "," + (95 + 70 * v * Math.sin(a)).toFixed(1); }).join(" ")}" fill="rgba(201,162,75,.25)" stroke="#c9a24b" stroke-width="2"/>${[x("Savaş", "Fighting"), "Farm", x("Görüş", "Vision"), x("Hayatta kalma", "Survival"), x("Objektif", "Objectives")].map((t, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return `<text x="${(100 + 88 * Math.cos(a)).toFixed(1)}" y="${(98 + 84 * Math.sin(a)).toFixed(1)}" fill="#8a93a5" font-size="10" text-anchor="middle">${t}</text>`; }).join("")}</svg></div>
+      <div class="cd"><h2>${x("Hedefler", "Goals")}</h2>${[[x("Maç başına 5'ten az ölüm", "Fewer than 5 deaths per game"), 60], [x("10. dakikada 70 CS", "70 CS at 10 minutes"), 45], [x("Her maçta 2 kontrol totemi", "2 control wards every game"), 80]].map(([t, v]) => `<div style="margin-bottom:10px"><p style="margin:0 0 4px;font-size:13px">${t}</p><div class="bar2"><i style="width:${v}%;background:var(--gold)"></i></div></div>`).join("")}</div></div>
+      <div class="cd"><h2>${x("Haftalık rapor", "Weekly report")}</h2><p style="margin:0;font-size:13.5px">${x("Bu hafta ölümlerin geçen haftaya göre %18 azaldı, CS'in dakikada 0,4 arttı. En iyi oynadığın saat aralığı 19:00–22:00.", "Your deaths fell 18% compared with last week and your CS rose by 0.4 per minute. You play best between 19:00 and 22:00.")}</p></div>`,
+    analysis: () => ph(x("Geçmiş Maçlar", "Match History") + ` <span class="tg">${x("Yapay zeka · Türkçe", "AI · Turkish")}</span>`, "", `<span class="btn2">${x("Genel profil analizi", "Profile analysis")}</span>`) +
+      `<div class="g2"><div class="cd">${[["Ahri", x("Galibiyet", "Win"), "11/3/8", 0], ["Ahri", x("Yenilgi", "Loss"), "4/7/6", 1], ["Syndra", x("Galibiyet", "Win"), "9/2/11", 0], ["Ahri", x("Galibiyet", "Win"), "7/4/9", 0]].map(([n, r, k, lo], i) => `<div class="li">${C(n, i)}<p><b>${n}</b><br><span class="${lo ? "bad" : "ok"}">${r}</span> · ${k}</p></div>`).join("")}</div>
+      <div class="cd"><h2>${x("Analiz", "Analysis")}</h2><p style="font-size:13px;margin:0 0 8px"><b class="ok">${x("İyi yaptıkların", "What you did well")}</b><br>${x("Koridorda rakibinden 15. dakikada 1.200 altın öndeydin; ejder savaşlarının hepsine katıldın.", "You were 1,200 gold ahead of your opponent at 15 minutes and joined every dragon fight.")}</p><p style="font-size:13px;margin:0 0 8px"><b class="bad">${x("Hatalar", "Mistakes")}</b><br>${x("Ölümlerinin üçü tek başına kenar koridordayken.", "Three of your deaths came while alone in a side lane.")}</p><p style="font-size:13px;margin:0"><b class="gd">${x("Hedef", "Goal")}</b><br>${x("Önde olduğunda Baron'dan önce orta koridorda kal.", "When ahead, stay mid before Baron.")}</p></div></div>`,
+    champs: () => ph(x("Şampiyonlar", "Champions"), x("Master+ istatistikleri, build, counterlar, yetenekler, Riot'un ipuçları ve kombolar.", "Master+ stats, builds, counters, abilities, Riot's tips and combos.")) +
+      `<div class="tabs2"><span class="on">${x("Hepsi", "All")}</span><span>${x("Suikastçı", "Assassin")}</span><span>${x("Büyücü", "Mage")}</span><span>${x("Tank", "Tank")}</span><span>${x("Nişancı", "Marksman")}</span></div>
+      <div class="g4">${["Ahri", "Darius", "Ezreal", "Garen", "Jinx", "Lux", "Ornn", "Thresh", "Vi", "Yasuo", "Zed", "Lee Sin"].map((n, i) => `<div class="st" style="display:flex;align-items:center;gap:8px">${C(n, i)}<span style="font-size:13px">${n}</span></div>`).join("")}</div>`,
+    meta: () => ph("Meta <span class=\"tg\">16.24</span>", x("Riot'un dereceli maçlarından, lig gruplarına göre.", "From Riot's ranked matches, by league bracket.")) +
+      `<div class="tabs2"><span class="on">${x("Üst lig (Master+)", "High elo (Master+)")}</span><span>${x("Normal lig (Altın–Elmas)", "Mid elo (Gold–Diamond)")}</span><span>${x("Alt lig (Demir–Gümüş)", "Low elo (Iron–Silver)")}</span></div>
+      <div class="cd"><table class="tb"><tr><th>Tier</th><th>${x("Şampiyon", "Champion")}</th><th>${x("Kazanma", "Win")}</th><th>${x("Seçilme", "Pick")}</th></tr>${[["S", "Ahri", "52,8", "9,1"], ["S", "Syndra", "52,1", "6,4"], ["A", "Orianna", "51,4", "5,2"], ["A", "Zed", "50,9", "11,3"], ["B", "Yasuo", "49,6", "10,8"]].map(([t, n, w, p], i) => `<tr><td><span class="tg ${t === "S" ? "" : t === "A" ? "b" : "p"}">${t}</span></td><td>${n}</td><td class="ok">${pct(w)}</td><td>${pct(p)}</td></tr>`).join("")}</table></div>`,
+    rehber: () => ph(x("Rehber", "Guides"), x("Seviyene göre bilmen gerekenler.", "What to know at your level.")) +
+      `<div class="tabs2"><span>${x("Yeni", "New")}</span><span>${x("Önerilen ayarlar", "Recommended settings")}</span><span>${x("Normal", "Regular")}</span><span>${x("Profesyonel", "Advanced")}</span><span>${x("Sözlük", "Glossary")}</span><span class="on">${x("Bilgi testi", "Quiz")}</span></div>
+      <div class="cd"><h2>${x("Ahri'nin R yeteneği ne yapar?", "What does Ahri's R do?")}</h2><div class="q"><span>${x("Hedefi büyüler ve sana doğru yürütür", "Charms the target and makes it walk to you")}</span><span class="ok2">${x("Kısa mesafe atılır ve yakındaki rakiplere hasar verir; üç kez kullanılabilir", "Dashes a short distance and damages nearby enemies; can be cast three times")}</span><span>${x("Bir küre fırlatır ve geri çağırır", "Throws an orb and pulls it back")}</span></div><p class="note">${x("Yanlış cevapladığın sorular daha sonra tekrar sorulur.", "Questions you get wrong are asked again later.")}</p></div>`,
+    settings: () => ph(x("Ayarlar", "Settings"), "") +
+      `<div class="g2"><div class="cd"><h2>${x("Şampiyon seçimi", "Champion select")}</h2>${[[x("Rünleri aktar", "Import runes"), 1], [x("Item setini aktar", "Import item set"), 1], [x("Otomatik sıra kabulü", "Auto-accept"), 0], [x("Otomatik ban", "Auto-ban"), 0]].map(([t, o]) => `<div class="tgl"><span>${t}</span><i class="sw ${o ? "on" : ""}"></i></div>`).join("")}</div>
+      <div class="cd"><h2>${x("Oyun içi", "In game")}</h2>${[[x("Overlay", "Overlay"), 1], [x("Objektif sayaçları", "Objective timers"), 1], [x("Ölüm ipuçları", "Death tips"), 1], [x("Oyun içi kayıt", "In-game recording"), 1]].map(([t, o]) => `<div class="tgl"><span>${t}</span><i class="sw ${o ? "on" : ""}"></i></div>`).join("")}</div></div>
+      <div class="cd"><h2>${x("Yapay zeka", "AI")}</h2><p class="m" style="margin:0;font-size:13px">${x("İsteğe bağlı: Google AI Studio'dan ücretsiz Gemini anahtarı. Anahtar yalnızca bu bilgisayarda saklanır.", "Optional: a free Gemini key from Google AI Studio. The key is stored only on this computer.")}</p></div>`,
+  };
+  const drawApp = () => {
+    const nv = document.getElementById("anav"), sl = nv.scrollLeft;
+    nv.innerHTML = `<div class="lg"><img src="logo.png" alt="">Zeta Coach</div>` + MENU.map(([k, tr, en]) => k === "#" ? `<div class="sec">${x(tr, en)}</div>` : `<button type="button" role="tab" data-p="${k}" aria-selected="${k === cur}" class="${k === cur ? "on" : ""}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${x(tr, en)}</button>`).join("") + `<div class="foot"><i></i>${x("İstemci bağlı", "Client connected")}</div>`;
+    nv.scrollLeft = sl;
+    const av = document.getElementById("av"); av.innerHTML = V[cur](); av.scrollTop = 0;
+  };
+  document.getElementById("anav").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (b) { cur = b.dataset.p; drawApp(); } });
+  document.getElementById("anav").addEventListener("keydown", e => {
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp" && e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const ks = MENU.filter(m => m[0] !== "#").map(m => m[0]); let i = ks.indexOf(cur) + (e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : -1);
+    cur = ks[(i + ks.length) % ks.length]; drawApp(); document.querySelector(`#anav button[data-p="${cur}"]`).focus(); e.preventDefault();
+  });
+
+  const set = v => {
+    document.documentElement.dataset.l = v; document.documentElement.lang = v;
+    document.querySelectorAll("#dil button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === v)));
+    try { localStorage.setItem("zcDil", v); } catch (e) { }
+    drawApp();
+  };
+  let first = "tr";
+  try { first = localStorage.getItem("zcDil") || ((navigator.language || "").toLowerCase().startsWith("tr") ? "tr" : "en"); } catch (e) { }
+  set(first);
+  document.getElementById("dil").addEventListener("click", e => { const b = e.target.closest("button[data-v]"); if (b) set(b.dataset.v); });
+
+  // Gerçek sitede en güncel sürüm numarası; önizlemede ağ kapalıysa yazılı sürüm kalır
+  fetch("https://raw.githubusercontent.com/karya48/zeta-coach-releases/main/surum.json").then(r => r.json()).then(j => { if (j && j.version) document.getElementById("ver").textContent = String(j.version); }).catch(() => { });
+
+  // Şartlar/Gizlilik açılınca en üste kaydır
+  const go = () => { const h = location.hash.slice(1); if (h === "sartlar" || h === "gizlilik") document.getElementById(h).scrollIntoView(); };
+  addEventListener("hashchange", go); go();
+}
+</script>
+</body>
+</html>
