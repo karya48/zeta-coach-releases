@@ -1,6 +1,6 @@
 {
-  "version": "2.1.12",
+  "version": "2.1.13",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "4dd0443f854954b0aba92205d8d4e019e42792f7a64fecbbb2c022f2473af3b8",
-  "notes": "Koçum'a 'Sana göre build' eklendi: şampiyon, oynanış tarzı (tank/AP/AD/koruyucu), ilk item ve bot tercihine göre rakip takıma özel sıralı item yol haritası; her item için önce alınacak ucuz alt item ve nedeni. Şampiyon seçimindeyken rakipler otomatik alınır."
+  "sha256": "6f7655de330d49276defa2c090de857385188338a03d194c732109174ef4cd3d",
+  "notes": "Doğal counter ve ban önerilerinde sorun çıkarabilecek yetenekler gösterilir (Riot'un yetenek açıklamalarından: geri itme, havaya kaldırma, bastırma, kalkan…). Hata düzeltmesi: item sistemindeki 'rakipte sabitleyici yetenek' sayımı Türkçe metinde İngilizce kelime aradığı için çalışmıyordu; artık İngilizce açıklamalardan doğru sayılıyor."
 }
