@@ -2,7 +2,7 @@
 
 League of Legends için ücretsiz, hafif bir Windows koç uygulaması. Arayüz Türkçe ve İngilizce.
 
-**[⬇ En güncel sürümü indir (ZetaCoach.exe)](https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe)**
+**[⬇ En güncel sürümü indir (ZetaCoach.exe)](https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe)** · Web sitesi: **[zetacoach.app](https://zetacoach.app)**
 
 > Zeta Coach, Riot Games'in onayladığı ya da desteklediği bir ürün değildir. Ayrıntı için en alttaki nota bak.
 
@@ -35,9 +35,14 @@ League of Legends için ücretsiz, hafif bir Windows koç uygulaması. Arayüz T
 - **Gelişim** sayfasında yetenek radarı, ölüm haritası, haftalık karşılaştırma, ölçülebilir hedefler ve tilt uyarısı var.
 - **Geçmiş Maçlar** sayfası maçlarını Türkçe analiz eder: hatalarını, iyi yaptıklarını ve hedeflerini yazar.
 
+**Klipler** (isteğe bağlı)
+- Oyun içi kayıt motoru ölüm, kill, çoklu kill ve objektif anlarını oyun sesiyle birlikte kendiliğinden klip yapar. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd> son 30 saniyeyi kaydeder.
+- Kayıt öncesi bilgisayarını ölçer ve kaliteyi ona göre seçer; zayıf sistemlerde kaydın kapalı kalması önerilir.
+
 **Ayrıca**
 - **Şampiyonlar** sayfasında her şampiyonun yetenekleri, kombolar ve ipuçları var.
-- **Meta** sayfasında tier listesi, build'ler ve eşleşmeler var.
+- **Meta** sayfasında lig gruplarına göre (Demir–Gümüş, Altın–Elmas, Master+) tier listesi, build'ler ve eşleşmeler var.
+- **Rehber** sayfasında yeni, normal ve profesyonel oyuncu bölümleri, önerilen ayarlar, terim sözlüğü ve bilgi testi var.
 - Uygulama kendini otomatik günceller. Yeni yama, şampiyon ve meta verisi de kendiliğinden gelir.
 
 ## Kurulum
@@ -96,7 +101,7 @@ Bir güvenlik açığı bulduysan lütfen herkese açık bir konu (issue) açma;
 
 **İstemciyi bulamıyor.** Ayarlar'da League klasörünü elle gir (ör. `C:\Riot Games\League of Legends`).
 
-**Hangi sunucularda çalışır?** Riot'un tüm sunucularında çalışır; sunucun istemciden otomatik algılanır.
+**Hangi sunucularda çalışır?** Sunucun istemciden otomatik algılanır. Meta istatistikleri şu anda Türkiye, Avrupa (Batı ve Kuzeydoğu), Kuzey Amerika ve Kore sunucularının dereceli maçlarından hesaplanıyor; diğer sunucular için destek ilerleyen sürümlerde gelecek.
 
 ---
 
