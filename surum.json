@@ -1,6 +1,6 @@
 {
-  "version": "2.1.8",
+  "version": "2.1.9",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "47ba38e0ba2f5c2efc46c637e680eee1bb3de52a0e86db8d91ae7f2728c7f330",
-  "notes": "Koçum: şampiyon havuzu önerilerinde rol dışı şampiyonlar (ör. destek için Skarner, Zoe) çıkmaz. Beni Öv / Beni Göm: her durum için çok sayıda farklı cümle, her seferinde farklı seçilir. Yapay zekaya rol uydurmaması söylenir (ormanda oynanan maç destek diye yorumlanmaz). Gemini anlık yoğunken bir kez otomatik yeniden dener."
+  "sha256": "9855b9ffa38f1b7384fd1a6fed2ce8d679282caef88325096d32c750c7e49ffc",
+  "notes": "Meta: lig filtresi (Üst lig / Normal lig / Alt lig). Şamata: en çok kazandıran augment'ler simgeleriyle; şampiyon detayında o şampiyonun augment'leri; üzerine gelince augment'in ne işe yaradığı uygulamanın dilinde (Türkçe/İngilizce) görünür. Koçum ban önerileri kaynağına göre rozetli (senin maçların / doğal counter / üst lig) ve doğru gerekçeli."
 }
