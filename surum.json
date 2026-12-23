@@ -1,6 +1,6 @@
 {
-  "version": "2.2.8",
+  "version": "2.2.9",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "b0dffaa4fc636a423c3e1ae72d579f529fbeaacd9177e95c5eb22fa89abeaa65",
-  "notes": "İngilizce arayüz tamamlandı: Rehber ve Sözlük artık İngilizce de var; Ayarlar, Koçum, Klipler, Meta ve güncelleme mesajlarındaki Türkçe kalan yazılar çevrildi. Koçum sayfası istemci kapalıyken hata yerine ne yapılacağını söylüyor. Ayarlar'a web sitesi bağlantısı (zetacoach.app) eklendi. Otomatik ban açıklaması güncellendi."
+  "sha256": "d4fe9ece277949b136b4fcc62a88885c6c84b139683621b76aa1c84cbc3169f9",
+  "notes": "İki dilli içerik 1. aşama: program artık arayüzün dilinde konuşuyor. İngilizce seçiliyken oyun içi item önerilerinin nedenleri, ölüm ipuçları, objektif sayaçları, klip başlıkları, şampiyon seçimi adımları, counter açıklamaları, yükleme ekranı brifingi ve ısınma programı İngilizce; şampiyon, item, rün ve büyü adları da İngilizce yükleniyor."
 }
