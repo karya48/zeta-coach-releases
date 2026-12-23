@@ -1,6 +1,6 @@
 {
-  "version": "2.0.88",
+  "version": "2.0.89",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3f84a50cda1c5d8c278e7437aff3f1fc62f7b33931c18a3e1d68424b8e060196",
-  "notes": "Item önerileri artık rakip takımın gerçek durumuna göre gerekçeli: zırh/büyü direnci sayılarla, iyileştirici, tank, suikastçi, nişancı ve kendi şampiyonun ölçeklenmesi. Koç yanıtlarında 30 sn sınırı kaldırıldı, hızlı model korunuyor."
+  "sha256": "95b541658365bd609e3b1909f09c34a53e5d02b4b91ce052bd0e8ff6f57e25dc",
+  "notes": "Item sistemi genişletildi: rakip sabitleme ve tenacity, kritik tehdit, yetenek hızı ihtiyacı, oyun süresine göre erken ve geç maç değerlendirmesi eklendi."
 }
