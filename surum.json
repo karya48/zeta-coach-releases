@@ -1,6 +1,6 @@
 {
-  "version": "2.0.99",
+  "version": "2.1.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "922def909591c3b5ebf4d414ba620fc1156d660fe5cef26cde4c8af3fcc514e0",
-  "notes": "Şamata augment listesi yama 26.24'e güncellendi: 239 augment (üç kaynakla doğrulandı). Kaldırılan 5 augment çıkarıldı, 3 yeni augment eklendi, 4 kademe düzeltildi."
+  "sha256": "ec3e75b0579e2a77c2d04d501eb02e892191831dc598ff6dd260460e12cbcac1",
+  "notes": "Alt lig (Gold–Diamond) toplayıcısı yalnız Sihirdar Vadisi eşleşmelerini toplar; ARAM sorguları kaldırıldı, Riot anahtarının limiti korunur."
 }
