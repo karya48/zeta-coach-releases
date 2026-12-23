@@ -1,6 +1,6 @@
 {
-  "version": "2.0.95",
+  "version": "2.0.96",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "791b0055aca2e61e64325689a351d0608911d0f82eb9227c07468b3ebe387f3f",
-  "notes": "Meta sayfasına kademe filtresi (S, A, B, C, D) eklendi. Kompakt modda 'Tam pencere' düğmesi görünür kaldı."
+  "sha256": "66ee96e356425114654286f8d959363219d28717d2632af017989735ad7dc3ff",
+  "notes": "Ana sayfadaki bağlantı ve meta veri kartları geliştirici paneline taşındı. Şampiyon counter'larına Doğal ve Master+ rozetleri eklendi."
 }
