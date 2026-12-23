@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e1f7fbca9e7efa9483707b71a6594a142b84dadfb8312119d03f09d724fdd85f",
-  "notes": "Counter verisi üç lig grubuna ayrıldı: alt lig (Demir, Bronz, Gümüş), normal lig (Altın, Platin, Zümrüt, Elmas), üst lig (Master, Grandmaster, Challenger). Her grup ayrı rozetle gösterilir; doğal counter rozeti kalır."
+  "sha256": "e95669e93a9f25cf2c61dccba16edb7cf8bb143939fbd2d44700837f55300e58",
+  "notes": "Meta: şampiyon bir rolde kendi maçlarının %20'sinden azını oynuyorsa o rolün metasında gösterilmez; her yamada veriden kendiliğinden hesaplanır. Overlay kartları oyunda doğrudan sürükle bırakla taşınır, konum kalıcı. Yeni Rehber sayfası: yeni, normal ve profesyonel oyuncu bölümleri. Quiz: kombo soruları kaldırıldı, yerine resmi veriden yetenek soruları geldi; az maçlı veriden soru üretilmez."
 }
