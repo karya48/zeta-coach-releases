@@ -1,6 +1,6 @@
 {
-  "version": "2.2.10",
+  "version": "2.2.11",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d21f1f252ea7484e6224c9d01510a1e1268c5d3bc03052b65faf4e06eeb9732d",
-  "notes": "İngilizce seçiliyken programın ürettiği tüm metinler İngilizce: maç sonu ödülleri ve ölüm yorumları, Koçum sayfası (ipuçları, rozetler, yama radarı), kendi build yol haritası, haftalık rapor, bilgi testi soruları, kayıt kontrolü, güncelleme ve hata iletileri, mola kilidi. Şampiyon rehberlerinin İngilizcesi hazırlanıyor (hazır olanlar İngilizce görünür, olmayanlar not ile). Çin sunucuları (Tencent) desteklenmediği notu eklendi."
+  "sha256": "d6f02608ab8914957bc237caf97f2f69d8a53db5a71049fca6e97fa34d51ddef",
+  "notes": "Yeni Topluluk sayfası: kliplerini paylaş, akışta başkalarının kliplerini izle, beğen ve takip et, takım ilanı açıp premate bul (sunucu açılınca kendiliğinden çalışır). Kliplerde Paylaş düğmesi. Sol menüde web sitesi bağlantısı. Sekmelerde seçili sekme artık vurgulu."
 }

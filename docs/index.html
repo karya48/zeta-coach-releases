@@ -396,6 +396,7 @@ details p{color:var(--mut);margin:0 0 14px}
         <li>Uygulamayı değiştirerek ya da başka bir yazılımla birleştirerek oyunun belleğini okumak, oyunu otomatik oynatmak veya hile amacıyla kullanmak yasaktır.</li>
         <li>Uygulamayı, içindeki verileri ya da Riot verilerini satmak veya ücretli olarak dağıtmak yasaktır.</li>
         <li>Kendi API anahtarlarını (Gemini, Claude, Riot) girersen, bu anahtarların güvenliğinden ve ilgili hizmetin şartlarına uymaktan sen sorumlusun.</li>
+              <li>Toplulukta yalnızca kendi oyunlarından kendi kaydettiğin klipleri paylaşabilirsin. Hakaret, taciz, nefret söylemi, başkalarının kişisel bilgileri, cinsel içerik, hesap satışı, boost ve hile tanıtımı yasaktır; bu tür paylaşımlar kaldırılır ve hesap topluluktan çıkarılabilir. Birden fazla kişinin şikâyet ettiği paylaşımlar incelenene kadar gizlenir.</li>
       </ul>
       <h3>Öneriler ve sorumluluk</h3>
       <p>Uygulamanın önerileri, istatistikleri ve yapay zekâ yorumları bilgilendirme amaçlıdır; doğru olmaları için çaba gösterilir ama garanti verilmez. Uygulama "olduğu gibi" sunulur. Yasaların izin verdiği ölçüde, uygulamanın kullanımından doğan doğrudan ya da dolaylı zararlardan geliştirici sorumlu tutulamaz.</p>
@@ -420,6 +421,7 @@ details p{color:var(--mut);margin:0 0 14px}
         <li>Do not modify the app or combine it with other software to read game memory, automate gameplay or cheat.</li>
         <li>Do not sell or charge for the app, its data or Riot data.</li>
         <li>If you enter your own API keys (Gemini, Claude, Riot), you are responsible for keeping them safe and for following those services' terms.</li>
+        <li>In the Community you may only share clips you recorded from your own games. Insults, harassment, hate speech, other people's personal information, sexual content, account selling, boosting and cheat promotion are not allowed; such posts are removed and the account may be removed from the community. Posts reported by several people are hidden until reviewed.</li>
       </ul>
       <h3>Suggestions and liability</h3>
       <p>Suggestions, statistics and AI comments are for information only; we try to keep them accurate but give no guarantee. The app is provided "as is". To the extent permitted by law, the developer is not liable for direct or indirect damages arising from its use.</p>
@@ -463,8 +465,16 @@ details p{color:var(--mut);margin:0 0 14px}
       <p>Uygulama oyunun belleğini ya da dosyalarını okumaz, ekranını yalnızca sen klip kaydını açtığında kaydeder, konumunu, kişilerini ya da tarayıcı geçmişini toplamaz. Reklam ya da analiz (tracking) aracı kullanılmaz.</p>
       <h3>Verilerini silmek</h3>
       <p>Tüm verilerin uygulamanın veri klasöründedir (Ayarlar'da yolu yazar). Bu klasörü silmek her şeyi siler. Sorun kutusundan gönderdiğin bir mesajın silinmesini istersen aynı kutudan yazman yeterli.</p>
-      <h3>Gelecekteki paylaşım özellikleri</h3>
-      <p>Klip paylaşımı ve takım arkadaşı arama özellikleri eklenirse, yalnızca bu özellikleri açanlar için hangi verilerin saklandığı bu sayfada önceden açıklanacak.</p>
+      <h3>Topluluk (klip paylaşma ve takım arkadaşı bulma)</h3>
+      <p>Topluluk sayfası isteğe bağlıdır; kullanmazsan bu bölümdeki hiçbir veri oluşmaz. Kullanırsan:</p>
+      <ul>
+        <li><b>Oturum:</b> e-posta ya da parola istenmez. Bilgisayarında anonim bir oturum açılır (Supabase, Frankfurt, AB).</li>
+        <li><b>Riot hesabı doğrulama:</b> paylaşmak, beğenmek ve ilan açmak için hesabının senin olduğunu profil simgesi yöntemiyle doğrularsın. Bunun için Riot ID'n, sunucun ve Riot'un verisinden alınan dereceli ligin saklanır ve diğer kullanıcılara gösterilir. Parolan ya da giriş bilgilerin hiçbir zaman istenmez.</li>
+        <li><b>Paylaştığın klipler:</b> yalnızca "Paylaş"a bastığın klip, başlığı ve etiketleriyle sunucumuza (Cloudflare R2) yüklenir ve herkese açık olur. Bilgisayarındaki diğer kliplerin yüklenmez. Paylaşımını istediğin an silebilirsin; silince dosya da sunucudan kaldırılır.</li>
+        <li><b>Beğeniler, takipler, şikâyetler:</b> akışı sana göre sıralamak ve kötüye kullanımı önlemek için saklanır. Seçtiğin roller ve en çok oynadığın şampiyonlar da akışı kişiselleştirmek için profilinde durur.</li>
+        <li><b>Takım ilanları:</b> ilan, içine yazdığın not ve iletişim bilgisi (ör. Discord adın) diğer kullanıcılara gösterilir ve 30 dakika sonra kendiliğinden kalkar. İletişim bilgisini yazıp yazmamak senin kararın.</li>
+        <li><b>Silme:</b> tüm topluluk verilerinin silinmesini istersen sorun kutusundan Riot ID'nle yazman yeterli; profilin, kliplerin, beğenilerin ve ilanların silinir.</li>
+      </ul>
       <h3>İletişim</h3>
       <p>Uygulamadaki "Sorun / istek" kutusundan ya da <a href="https://github.com/karya48/zeta-coach-releases">GitHub sayfasından</a> ulaşabilirsin.</p>
     </div>
@@ -495,8 +505,16 @@ details p{color:var(--mut);margin:0 0 14px}
       <p>The app does not read game memory or files, records your screen only when you turn clip recording on, and does not collect your location, contacts or browsing history. No advertising or analytics (tracking) tools are used.</p>
       <h3>Deleting your data</h3>
       <p>All your data is in the app's data folder (its path is shown in Settings). Deleting that folder deletes everything. To have a message you sent through the report box deleted, just ask through the same box.</p>
-      <h3>Future sharing features</h3>
-      <p>If clip sharing or a teammate finder is added, this page will explain in advance what is stored, and only for people who turn those features on.</p>
+      <h3>Community (clip sharing and teammate finder)</h3>
+      <p>The Community page is optional; if you don't use it, none of the data in this section exists. If you do:</p>
+      <ul>
+        <li><b>Session:</b> no email or password is asked. An anonymous session is created on your computer (Supabase, Frankfurt, EU).</li>
+        <li><b>Riot account verification:</b> to share, like and post, you verify that the account is yours with the profile icon method. Your Riot ID, server and your ranked tier (taken from Riot's data) are stored and shown to other users. Your password or login details are never asked.</li>
+        <li><b>Clips you share:</b> only the clip you press "Share" on is uploaded to our server (Cloudflare R2) with its title and tags, and it becomes public. Your other clips are never uploaded. You can delete a post any time; deleting removes the file from the server too.</li>
+        <li><b>Likes, follows, reports:</b> stored to personalize your feed and prevent abuse. The roles you pick and your most played champions are also kept on your profile to personalize the feed.</li>
+        <li><b>Team posts:</b> the post, your note and the contact info you type (e.g. your Discord name) are shown to other users and expire after 30 minutes. Whether to add contact info is your choice.</li>
+        <li><b>Deletion:</b> to have all your community data deleted, write to us through the problem box with your Riot ID; your profile, clips, likes and posts are deleted.</li>
+      </ul>
       <h3>Contact</h3>
       <p>Use the in-app "Report / request" box or the <a href="https://github.com/karya48/zeta-coach-releases">GitHub page</a>.</p>
     </div>
