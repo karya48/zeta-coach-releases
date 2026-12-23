@@ -1,6 +1,6 @@
 {
-  "version": "2.1.4",
+  "version": "2.1.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c0e196faa848e27f8d73380b769c75be0648afeea8be41004d7ae5e612f335de",
-  "notes": "Alt lig (Demir–Gümüş) ve normal lig (Altın–Elmas) counter verisi artık Zeta'nın merkezi toplayıcısından herkese gelir; anahtar gerekmez."
+  "sha256": "f98b17165b04e517fffc4943d2faa06b23c23255e28c75b673a6d8172347bbe2",
+  "notes": "Terim sözlüğü: Rehber'de 60'tan fazla terim; uygulamadaki metinlerde terimlerin üzerine gelince açıklama (kapatılabilir). Bilgi testi Rehber'de: konu seçimi (yetenek, item, counter, rün), yeni item soruları ve yanlış cevaplanan soruların aralıklı tekrarı. Maç sonu raporunda 'Bu maçta öğrendiğin' kartı: tek somut ders ve Rehber'deki bölümüne bağlantı."
 }
