@@ -1,6 +1,6 @@
 {
-  "version": "2.1.11",
+  "version": "2.1.12",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "52d14c3d6899d9e9bde1caa3d385fb8b7a539123f9967654afa18e77509320f3",
-  "notes": "Rehber'e 'Önerilen ayarlar' sekmesi: hızlı kullanım, saldırı-hareket ve vur-kaç, kamera, arayüz, görüntü ve fare ayarları adım adım, menü adları Türkçe ve İngilizce."
+  "sha256": "4dd0443f854954b0aba92205d8d4e019e42792f7a64fecbbb2c022f2473af3b8",
+  "notes": "Koçum'a 'Sana göre build' eklendi: şampiyon, oynanış tarzı (tank/AP/AD/koruyucu), ilk item ve bot tercihine göre rakip takıma özel sıralı item yol haritası; her item için önce alınacak ucuz alt item ve nedeni. Şampiyon seçimindeyken rakipler otomatik alınır."
 }
