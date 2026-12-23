@@ -1,6 +1,6 @@
 {
-  "version": "2.0.85",
+  "version": "2.0.86",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c3c7a11ab34b874e0ca3cbfc64e9ed7e8b5fd2e28f6a4f7c2ed263c6816f9812",
-  "notes": "Koç yorumları daha gerçek bir koç gibi konuşuyor"
+  "sha256": "d61fdb688b31bc4f23d6d593eab5a6fef6fc5db673f591ab4e4e5bba90b12adc",
+  "notes": "Yama radarı son 10 yamayı kapsıyor, geliştirici paneli ve sorun kutusu düzeltildi, pencere teması"
 }
