@@ -1,6 +1,6 @@
 {
-  "version": "2.0.89",
+  "version": "2.0.90",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "95b541658365bd609e3b1909f09c34a53e5d02b4b91ce052bd0e8ff6f57e25dc",
-  "notes": "Item sistemi genişletildi: rakip sabitleme ve tenacity, kritik tehdit, yetenek hızı ihtiyacı, oyun süresine göre erken ve geç maç değerlendirmesi eklendi."
+  "sha256": "3a7ac719f8ed0f1e59e04252b9d8ba3e084e70a05f2d055ab4f3b48ad9bc34f2",
+  "notes": "Item önerileri artık rakibin tamamladığı itemlere göre de karşı önerir: koruma itemi (delme ve patlama), kritik itemi (zırh ve can), Ağır Yaralar (can çalma düşer)."
 }
