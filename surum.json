@@ -1,6 +1,6 @@
 {
-  "version": "2.0.98",
+  "version": "2.0.99",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "76a645dc8ad3724bc4f3f8eff191011fca148e72228d4073c4195776cff0a7d9",
-  "notes": "Şamata (ARAM: Mayhem) augment listesi eklendi: 242 augment ve kademeleri, Riot topluluk wiki'sinden. Geliştirici panelinde özet görünür."
+  "sha256": "922def909591c3b5ebf4d414ba620fc1156d660fe5cef26cde4c8af3fcc514e0",
+  "notes": "Şamata augment listesi yama 26.24'e güncellendi: 239 augment (üç kaynakla doğrulandı). Kaldırılan 5 augment çıkarıldı, 3 yeni augment eklendi, 4 kademe düzeltildi."
 }
