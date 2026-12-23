@@ -1,6 +1,6 @@
 {
-  "version": "2.2.3",
+  "version": "2.2.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6a2f732ace963fa75e7e33d54150088491ee0ce1ff036ad750cbced2040dc2d8",
-  "notes": "Kayıt motoru gözden geçirildi: oyun sesi artık gerçekten kaydediliyor (filtre sırası hatası düzeltildi), sistem testi zayıf bilgisayarı doğru ölçüyor, çoklu kill klipleri atlanmıyor, oyun kayıt başlarken biterse kayıt kapanıyor, kulaklık çıkarılınca/ses çıkışı değişince ses yeniden bağlanıyor, ses-görüntü başlangıç eşlemesi. Meta: Şamata maçları toplanıyor, Arena/URF gibi modlar istatistiğe karışmıyor."
+  "sha256": "3d7835068644e02e212ac0c9f97e671cc8026bacaafcc95109d61e81d1263ea8",
+  "notes": "Kayıt motoru 2. inceleme: parçalar artık zaman damgası sıfırlanmadan kaydediliyor (birleştirmede zaman geri sıçramıyor), klip başlangıcı anahtar kareye hizalandı (ölüm anı klipte tam doğru yerde), canlı veri kısa süre yanıt vermezse kayıt yarıda kesilmiyor, her maç ayrı geçici klasör, 5.1/7.1 kulaklıkta stereo ses, 24 bit ses çıkışı desteği, ses aygıtı değişince sessizlikle bekleyip yeniden bağlanma, oyun sırasında sistem ölçümü engellendi, hata kaydı ilerleme satırlarıyla dolmuyor."
 }
