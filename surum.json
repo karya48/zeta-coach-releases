@@ -1,6 +1,6 @@
 {
-  "version": "2.2.9",
+  "version": "2.2.10",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d4fe9ece277949b136b4fcc62a88885c6c84b139683621b76aa1c84cbc3169f9",
-  "notes": "İki dilli içerik 1. aşama: program artık arayüzün dilinde konuşuyor. İngilizce seçiliyken oyun içi item önerilerinin nedenleri, ölüm ipuçları, objektif sayaçları, klip başlıkları, şampiyon seçimi adımları, counter açıklamaları, yükleme ekranı brifingi ve ısınma programı İngilizce; şampiyon, item, rün ve büyü adları da İngilizce yükleniyor."
+  "sha256": "d21f1f252ea7484e6224c9d01510a1e1268c5d3bc03052b65faf4e06eeb9732d",
+  "notes": "İngilizce seçiliyken programın ürettiği tüm metinler İngilizce: maç sonu ödülleri ve ölüm yorumları, Koçum sayfası (ipuçları, rozetler, yama radarı), kendi build yol haritası, haftalık rapor, bilgi testi soruları, kayıt kontrolü, güncelleme ve hata iletileri, mola kilidi. Şampiyon rehberlerinin İngilizcesi hazırlanıyor (hazır olanlar İngilizce görünür, olmayanlar not ile). Çin sunucuları (Tencent) desteklenmediği notu eklendi."
 }

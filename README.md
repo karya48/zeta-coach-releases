@@ -101,7 +101,7 @@ Bir güvenlik açığı bulduysan lütfen herkese açık bir konu (issue) açma;
 
 **İstemciyi bulamıyor.** Ayarlar'da League klasörünü elle gir (ör. `C:\Riot Games\League of Legends`).
 
-**Hangi sunucularda çalışır?** Sunucun istemciden otomatik algılanır. Meta istatistikleri şu anda Türkiye, Avrupa (Batı ve Kuzeydoğu), Kuzey Amerika ve Kore sunucularının dereceli maçlarından hesaplanıyor; diğer sunucular için destek ilerleyen sürümlerde gelecek.
+**Hangi sunucularda çalışır?** Sunucun istemciden otomatik algılanır. Meta istatistikleri şu anda Türkiye, Avrupa (Batı ve Kuzeydoğu), Kuzey Amerika ve Kore sunucularının dereceli maçlarından hesaplanıyor; diğer sunucular için destek ilerleyen sürümlerde gelecek. Çin sunucuları desteklenmiyor: oradaki istemci ve veriler Riot Games değil Tencent tarafından işletildiği için bazı işlevler çalışmaz.
 
 ---
 
