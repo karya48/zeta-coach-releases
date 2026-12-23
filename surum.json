@@ -1,6 +1,6 @@
 {
-  "version": "2.2.11",
+  "version": "2.2.12",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d6f02608ab8914957bc237caf97f2f69d8a53db5a71049fca6e97fa34d51ddef",
-  "notes": "Yeni Topluluk sayfası: kliplerini paylaş, akışta başkalarının kliplerini izle, beğen ve takip et, takım ilanı açıp premate bul (sunucu açılınca kendiliğinden çalışır). Kliplerde Paylaş düğmesi. Sol menüde web sitesi bağlantısı. Sekmelerde seçili sekme artık vurgulu."
+  "sha256": "9cd85ca59e77a08cf6247a7ab9664d020c7cc68811f05c79ed1643037a5e1bd1",
+  "notes": "Ayarlardaki ve build sayfasındaki onay kutuları düzgün görünüyor. Büyü önerisinde ikinci en yaygın ikili de oranıyla gösteriliyor (ör. destekte Flash + Şifa ya da Flash + Tutuştur)."
 }
