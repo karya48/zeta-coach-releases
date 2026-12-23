@@ -4,9 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zeta Coach</title>
-<meta name="claude:search" content="Zeta Coach'un tanıtım sitesi: League of Legends için ücretsiz Windows koç uygulamasının özellikleri, indirme düğmesi, sık sorulan sorular, kullanım şartları ve gizlilik politikası. Koyu lacivert zemin, altın vurgular ve menülerine tıklanınca her sayfanın görünümünü örnek verilerle gösteren bir uygulama önizlemesi. Türkçe ve İngilizce; landing page, ürün sitesi.">
+<meta name="claude:search" content="Zeta Coach'un tanıtım sitesi: League of Legends için ücretsiz Windows koç uygulamasının özellikleri, bir maç boyunca neler yaptığı, kurulum adımları, yol haritası, indirme düğmesi, sık sorulan sorular, kullanım şartları ve gizlilik politikası. Koyu lacivert zemin, altın vurgular ve menülerine tıklanınca her sayfanın görünümünü örnek verilerle gösteren bir uygulama önizlemesi. Türkçe ve İngilizce; landing page, ürün sitesi.">
 <meta name="description" content="Zeta Coach: League of Legends için ücretsiz Windows koç uygulaması. Şampiyon seçimi yardımcısı, nedenleriyle item önerileri, maç sonu analizi ve klip kaydı.">
 <link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://zetacoach.app/">
+<meta name="theme-color" content="#07090d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zeta Coach">
+<meta property="og:url" content="https://zetacoach.app/">
+<meta property="og:title" content="Zeta Coach: League of Legends'ı öğreten ücretsiz koç">
+<meta property="og:description" content="Şampiyon seçimi yardımcısı, nedenleriyle item önerileri, maç sonu analizi ve otomatik klipler. Ücretsiz, hesap gerekmez, Türkçe ve İngilizce.">
+<meta property="og:image" content="https://zetacoach.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zeta Coach: item önerilerini nedenleriyle gösteren uygulama penceresi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zeta Coach: League of Legends'ı öğreten ücretsiz koç">
+<meta name="twitter:description" content="Şampiyon seçimi yardımcısı, nedenleriyle item önerileri, maç sonu analizi ve otomatik klipler. Ücretsiz.">
+<meta name="twitter:image" content="https://zetacoach.app/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -48,7 +66,8 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
     <a class="brand" href="#"><img src="logo.png" alt="">Zeta Coach</a>
     <div class="lk">
       <a href="#ozellikler"><span lang="tr">Özellikler</span><span lang="en">Features</span></a>
-      <a href="#guvenli"><span lang="tr">Adil oyun</span><span lang="en">Fair play</span></a>
+      <a href="#mac"><span lang="tr">Nasıl çalışır</span><span lang="en">How it works</span></a>
+      <a href="#kurulum"><span lang="tr">Kurulum</span><span lang="en">Setup</span></a>
       <a href="#sss"><span lang="tr">SSS</span><span lang="en">FAQ</span></a>
       <a href="#indir"><span lang="tr">İndir</span><span lang="en">Download</span></a>
     </div>
@@ -145,6 +164,33 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
 </header>
 
 <style>
+.trust{border-bottom:1px solid var(--line);background:var(--bg2)}
+.trust .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;padding-block:18px}
+.trust span{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:15px}
+.trust svg{width:18px;height:18px;flex:none}
+#mac .tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px;counter-reset:s}
+.st5{position:relative;padding:20px 18px 18px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.st5::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(201,162,75,.15);color:var(--gold2);font:700 17px Rajdhani,sans-serif;margin-bottom:12px}
+.st5 h3{font-size:20px}
+.st5 p{margin:0;color:var(--mut);font-size:14.5px}
+.st5 .t{display:block;font-size:13px;color:var(--gold);margin-bottom:4px}
+@media(max-width:1100px){#mac .tl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#mac .tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="trust">
+  <div class="w" id="trust"></div>
+</div>
+<section id="mac" class="band">
+  <div class="w">
+    <h2 lang="tr">Bir maç boyunca Zeta Coach</h2>
+    <h2 lang="en">Zeta Coach through one game</h2>
+    <p class="mut" lang="tr" style="max-width:48em">Sıra kabulünden maç sonu raporuna kadar her aşamada o an işine yarayan bilgiyi gösterir, sonra kenara çekilir.</p>
+    <p class="mut" lang="en" style="max-width:48em">From queue pop to the end-of-game report, it shows what is useful at each moment, then gets out of the way.</p>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<style>
 #ozellikler .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .f{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
 .f .n{font:700 15px Rajdhani,sans-serif;color:var(--gold);margin-bottom:6px}
@@ -160,6 +206,24 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
     <p class="mut" lang="tr" style="max-width:46em">Ayrı ayrı programlar yerine tek bir hafif uygulama. Özelliklerin hepsi ücretsiz ve her biri ayrı açılıp kapatılabilir.</p>
     <p class="mut" lang="en" style="max-width:46em">One lightweight app instead of several. Every feature is free and can be turned on or off on its own.</p>
     <div class="grid" id="fgrid"></div>
+  </div>
+</section>
+
+<style>
+#kimin{background:var(--bg2);border-block:1px solid var(--line)}
+#kimin .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.who{padding:24px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(180deg,#141b2a,#0f1420)}
+.who h3{font-size:23px}
+.who p{color:var(--mut);font-size:15px;margin:0 0 12px}
+.who ul{margin:0;padding-inline-start:18px;font-size:15px}
+.who li{margin:5px 0}
+@media(max-width:900px){#kimin .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="kimin" class="band">
+  <div class="w">
+    <h2 lang="tr">Her seviyeden oyuncu için</h2>
+    <h2 lang="en">For players at every level</h2>
+    <div class="g" id="whog"></div>
   </div>
 </section>
 
@@ -187,6 +251,60 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
 </section>
 
 <style>
+#yok .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.box{border-radius:16px;padding:24px;border:1px solid var(--line);background:var(--panel)}
+.box h3{font-size:23px}
+.box ul{margin:8px 0 0;padding-inline-start:0;list-style:none}
+.box li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.box li:first-child{border-top:0}
+.box li svg{width:18px;height:18px;margin-top:3px}
+@media(max-width:860px){#yok .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="yok" class="band">
+  <div class="w">
+    <div class="box">
+      <h3 lang="tr">Bilerek eklemediklerimiz</h3><h3 lang="en">What we deliberately left out</h3>
+      <p class="mut" lang="tr" style="margin:0">Riot'un yardımcı uygulamalara izin vermediği özellikler Zeta Coach'ta yok. Kural değişirse ilgili özellik uzaktan kapatılabilir.</p>
+      <p class="mut" lang="en" style="margin:0">Features Riot doesn't allow in companion apps are not in Zeta Coach. If a rule changes, the related feature can be switched off remotely.</p>
+      <ul id="yokl"></ul>
+    </div>
+    <div class="box">
+      <h3 lang="tr">Verilerin bilgisayarında kalır</h3><h3 lang="en">Your data stays on your PC</h3>
+      <p class="mut" lang="tr" style="margin:0">Hesap açman gerekmez. Ayarların, maç geçmişin ve istatistiklerin yalnızca senin bilgisayarında durur.</p>
+      <p class="mut" lang="en" style="margin:0">No account needed. Your settings, match history and statistics stay only on your computer.</p>
+      <ul id="verl"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#kurulum{background:var(--bg2);border-block:1px solid var(--line)}
+#kurulum .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px;counter-reset:k}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:16px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.steps li::before{counter-increment:k;content:counter(k);display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--gold);color:#1a1405;font:700 19px Rajdhani,sans-serif}
+.steps b{display:block;margin-bottom:2px}.steps span{color:var(--mut);font-size:15px}
+.spec{border-radius:16px;border:1px solid var(--line);background:var(--panel);padding:22px}
+.spec h3{font-size:22px}
+.spec dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font-size:15px}
+.spec dt{color:var(--mut)}.spec dd{margin:0}
+kbd{font:600 13px Inter,sans-serif;padding:1px 7px;border-radius:6px;border:1px solid #3a4560;background:#0b111c;color:var(--ink)}
+@media(max-width:860px){#kurulum .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="kurulum" class="band">
+  <div class="w">
+    <div>
+      <h2 lang="tr">Dört adımda hazır</h2><h2 lang="en">Ready in four steps</h2>
+      <ol class="steps" id="kurl"></ol>
+    </div>
+    <div class="spec">
+      <h3 lang="tr">Sistem gereksinimi</h3><h3 lang="en">Requirements</h3>
+      <dl id="specl"></dl>
+    </div>
+  </div>
+</section>
+
+<style>
 #sss .w{max-width:900px}
 details{border-bottom:1px solid var(--line);padding:6px 0}
 summary{cursor:pointer;list-style:none;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;font-size:17px}
@@ -200,6 +318,35 @@ details p{color:var(--mut);margin:0 0 14px}
     <h2 lang="tr">Sık sorulan sorular</h2>
     <h2 lang="en">Frequently asked questions</h2>
     <div id="faq"></div>
+  </div>
+</section>
+
+<style>
+#yakinda .g{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-top:24px}
+.road{display:grid;gap:12px}
+.rd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.rd .tg{font-size:12.5px;padding:3px 10px;border-radius:999px;background:rgba(90,167,255,.13);color:#8cc2ff;white-space:nowrap;margin-top:2px}
+.rd b{display:block}.rd span{color:var(--mut);font-size:15px}
+.don{border-radius:16px;padding:24px;background:linear-gradient(150deg,#2a210b,#14100a 60%);border:1px solid #5a4719}
+.don h3{font-size:24px;color:var(--gold2)}
+.don p{color:#d7cfbd;font-size:15.5px}
+@media(max-width:860px){#yakinda .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="yakinda" class="band">
+  <div class="w">
+    <h2 lang="tr">Sırada ne var?</h2><h2 lang="en">What's next?</h2>
+    <p class="mut" lang="tr" style="max-width:48em">Zeta Coach sık sık güncelleniyor. Yeni özellikler yayına girmeden önce Riot'un incelemesine sunuluyor.</p>
+    <p class="mut" lang="en" style="max-width:48em">Zeta Coach is updated often. New features are submitted to Riot for review before they ship.</p>
+    <div class="g">
+      <div class="road" id="roadl"></div>
+      <div class="don">
+        <h3 lang="tr">Destek ol</h3><h3 lang="en">Support us</h3>
+        <p lang="tr">Zeta Coach ücretsiz ve öyle kalacak. Sunucu ve geliştirme masraflarını bağışlarla karşılamayı planlıyoruz; bağış kabul etmeye başladığımızda burada duyuracağız.</p>
+        <p lang="en">Zeta Coach is free and will stay free. We plan to cover server and development costs with donations; we will announce it here when we start accepting them.</p>
+        <p lang="tr" style="margin:0">Şimdilik en büyük destek: uygulamayı arkadaşlarına önermek ve uygulamadaki <b>Sorun / istek</b> kutusundan fikirlerini yazmak.</p>
+        <p lang="en" style="margin:0">For now the best support is recommending the app to friends and sending your ideas through the in-app <b>Report / request</b> box.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -412,6 +559,73 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
   document.getElementById("fgrid").innerHTML = F.map(o => `<div class="f">${both(o, ([t, d, li], k) => `<div lang="${k}"><h3>${t}</h3><p class="mut" style="margin:0">${d}</p><ul>${li.map(x => `<li>${x}</li>`).join("")}</ul></div>`)}</div>`).join("");
   document.getElementById("grows").innerHTML = G.map(o => `<div class="row">${ico}${both(o, ([t, d], k) => `<p lang="${k}"><b>${t}</b>${d}</p>`)}</div>`).join("");
   document.getElementById("faq").innerHTML = Q.map(o => both(o, ([q, a], k) => `<details lang="${k}"><summary>${q}</summary><p>${a}</p></details>`)).join("");
+  // ---- Ek bölümler ----
+  const chk = '<svg viewBox="0 0 24 24" fill="none" stroke="#46d08a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const no = '<svg viewBox="0 0 24 24" fill="none" stroke="#ff7a7a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  const T = [
+    { tr: "Tamamen ücretsiz", en: "Completely free" }, { tr: "Hesap gerekmez", en: "No account needed" },
+    { tr: "Türkçe ve İngilizce", en: "Turkish and English" }, { tr: "Oyuna dokunmaz", en: "Never touches the game" }, { tr: "Kendini günceller", en: "Updates itself" },
+  ];
+  const TL = [
+    { tr: ["Sıra kabulü", "Sıra bulununca", "İstersen maçı otomatik kabul eder; kabul anını kendin ayarlarsın."], en: ["Queue pop", "When a match is found", "Optionally accepts the match for you; you choose the moment."] },
+    { tr: ["Şampiyon seçimi", "Seçim ekranında", "Rün, sihirdar büyüsü ve item setini aktarır; counter, ban önerisi ve iki takımın hasar dengesini gösterir."], en: ["Champion select", "In the lobby", "Imports runes, summoner spells and item set; shows counters, ban ideas and both teams' damage balance."] },
+    { tr: ["Yükleme ekranı", "Maç açılırken", "Takım planı, arkadaşlarınla kombolar, rakip takımın tehlikeleri ve koridor rakibinin derecesi."], en: ["Loading screen", "While the game loads", "Team plan, combos with your teammates, the enemy team's threats and your lane opponent's rank."] },
+    { tr: ["Oyun", "Tab'a basılıyken", "Nedenleriyle item seçenekleri, CS hedefi, ölünce strateji, isteğe bağlı objektif sayaçları ve otomatik klipler."], en: ["In game", "While holding Tab", "Item options with reasons, CS target, strategy after a death, optional objective timers and automatic clips."] },
+    { tr: ["Maç sonu", "Oyun bitince", "10 oyuncuyu puanlayan rapor, ölümlerinin altın bedeli ve Gelişim sayfasında haftalık ilerleme."], en: ["After the game", "When it ends", "A report rating all 10 players, the gold cost of your deaths and weekly progress on the Progress page."] },
+  ];
+  const W = [
+    { tr: ["Yeni başlayan", "Oyunu yeni öğreniyorsan nereden başlayacağını gösterir.", ["Yeni oyuncu rehberi ve 60'tan fazla terimlik sözlük", "Önerilen oyun içi ayarlar", "Ne alacağını nedenleriyle anlatan item önerileri", "Yanlışlarını tekrar soran bilgi testi"]], en: ["New player", "If you are just learning, it shows you where to start.", ["A new-player guide and a glossary of 60+ terms", "Recommended in-game settings", "Item suggestions that explain why", "A quiz that repeats what you got wrong"]] },
+    { tr: ["Geri dönen", "Uzun aradan sonra değişen her şeyi hızla yakalarsın.", ["Güncel yamaya göre tier listesi ve build'ler", "Yeni şampiyonların yetenekleri ve kombolar", "ARAM: Şamata güçlendirmeleri", "Kendi rün sayfaların bozulmadan yeni sayfa"]], en: ["Returning player", "Catch up quickly on everything that changed while you were away.", ["Tier list and builds for the current patch", "New champions' abilities and combos", "ARAM: Mayhem augments", "A new rune page without touching yours"]] },
+    { tr: ["Gelişmek isteyen", "Kendi maçlarından ölçülebilir hedefler çıkarır.", ["Ölüm haritası ve yetenek radarı", "Kendi oyun tarzına göre build yol haritası", "Haftalık rapor ve tilt uyarısı", "Lig grubuna göre counter ve eşleşmeler"]], en: ["Improving player", "It turns your own games into measurable goals.", ["Death map and skill radar", "A build roadmap for your play style", "Weekly report and tilt warning", "Counters and matchups by league bracket"]] },
+  ];
+  const Y = [
+    { tr: "Rakip büyü ve ulti bekleme süreleri", en: "Enemy summoner spell and ultimate timers" },
+    { tr: "Rakip orman kampı sayaçları", en: "Enemy jungle camp timers" },
+    { tr: "Oyunda görmediğin hiçbir bilgi", en: "Any information you can't see in game" },
+    { tr: "\"Şimdi şunu yap\" diyen anlık komutlar", en: "Live \"do this now\" commands" },
+    { tr: "İsimler gizliyken seçimde oyuncu bilgileri", en: "Player details in champion select while names are hidden" },
+  ];
+  const D = [
+    { tr: "Ayarların ve geçmişin exe'nin yanındaki \"ZetaCoach Veri\" klasöründe durur", en: "Settings and history live in the \"ZetaCoach Veri\" folder next to the exe" },
+    { tr: "Arayüz yalnızca bilgisayarının içinden açılır; her açılışta değişen rastgele bir anahtarla korunur", en: "The interface only opens from inside your PC and is protected by a random key that changes on every launch" },
+    { tr: "Reklam, izleme ya da analiz aracı yok", en: "No ads, tracking or analytics tools" },
+    { tr: "Yayınlanan meta dosyalarında yalnızca toplu sayılar var; oyuncu kimliği yok", en: "Published meta files contain only aggregated numbers, no player identities" },
+    { tr: "Her güncelleme kurulmadan önce SHA-256 özetiyle doğrulanır", en: "Every update is verified with a SHA-256 checksum before it installs" },
+  ];
+  const K = [
+    { tr: ["İndir", "ZetaCoach.exe'yi indir ve kendine bir klasör aç (ör. Masaüstü\\Zeta Coach)."], en: ["Download", "Download ZetaCoach.exe and put it in a folder of its own (e.g. Desktop\\Zeta Coach)."] },
+    { tr: ["Çalıştır", "Çift tıkla, kurulum yok. Windows uyarı verirse \"Ek bilgi\" → \"Yine de çalıştır\"."], en: ["Run it", "Double-click it, nothing to install. If Windows warns you, choose \"More info\" → \"Run anyway\"."] },
+    { tr: ["League'i aç", "Zeta Coach istemciyi kendisi bulur ve bağlanır."], en: ["Open League", "Zeta Coach finds the client and connects by itself."] },
+    { tr: ["Kenarlıksız mod", "Oyun içi kartlar için oyunda Ayarlar → Video → Pencere Modu: Kenarlıksız seç."], en: ["Borderless mode", "For the in-game cards, set Settings → Video → Window Mode: Borderless in game."] },
+  ];
+  const S = [
+    { tr: ["Sistem", "Windows 10 veya 11, 64 bit"], en: ["System", "Windows 10 or 11, 64-bit"] },
+    { tr: ["Boyut", "Yaklaşık 10 MB, tek dosya"], en: ["Size", "About 10 MB, one file"] },
+    { tr: ["Bileşen", "Windows'un yerleşik WebView2'si"], en: ["Component", "Windows' built-in WebView2"] },
+    { tr: ["Klip kaydı", "İsteğe bağlı; video aracı bir kez indirilir (~90 MB)"], en: ["Clip recording", "Optional; the video tool is downloaded once (~90 MB)"] },
+    { tr: ["Oyun modu", "Kenarlıksız ya da pencereli"], en: ["Game mode", "Borderless or windowed"] },
+    { tr: ["Hesap", "Gerekmez"], en: ["Account", "Not needed"] },
+  ];
+  const R = [
+    { tr: ["Yakında", "Klip paylaşımı", "İstersen en iyi anlarını Riot hesabınla doğrulanmış profilinde paylaş; etiket ve akışla keşfet."], en: ["Soon", "Clip sharing", "Share your best moments on a profile verified with your Riot account, if you want; discover through tags and a feed."] },
+    { tr: ["Yakında", "Takım arkadaşı bulma", "\"1/5 lobide, destek arıyoruz\" gibi ilanlarla aynı ligden oyuncularla tanış."], en: ["Soon", "Find teammates", "Meet players in your league through posts like \"1/5 in lobby, looking for support\"."] },
+    { tr: ["Planlanıyor", "Daha fazla sunucu", "Meta istatistiklerini daha çok bölgeden toplamak."], en: ["Planned", "More servers", "Collecting meta statistics from more regions."] },
+  ];
+  const Q2 = [
+    { tr: ["Oyunda FPS düşer mi?", "Fark edilmeyecek kadar az. Uygulama düşük öncelikte çalışır ve oyun içi kartlar yalnızca görünürken çizilir. Klip kaydı açıksa ekran kartının kodlayıcısı kullanılır."], en: ["Will my FPS drop?", "Barely noticeably. The app runs at low priority and the in-game cards are only drawn while visible. With clip recording on, your graphics card's encoder does the work."] },
+    { tr: ["Oyun içi kartlar görünmüyor", "Oyunun Kenarlıksız modda olduğundan ve Ayarlar'da oyun içi kartların açık olduğundan emin ol. Tam ekran modunda kartlar görünmez."], en: ["The in-game cards don't show", "Make sure the game is in Borderless mode and the in-game cards are turned on in Settings. They don't appear in full-screen mode."] },
+    { tr: ["Pencereyi kapatınca ne olur?", "Uygulama tamamen kapanır. Aktarımların ve oyun içi kartların çalışması için pencereyi küçültmen yeterli."], en: ["What happens if I close the window?", "The app closes completely. Minimise the window instead to keep imports and in-game cards working."] },
+    { tr: ["İndirdiğim dosyanın gerçek olduğunu nasıl anlarım?", "PowerShell'de Get-FileHash .\\ZetaCoach.exe komutunun verdiği değer, GitHub sayfasındaki surum.json dosyasındaki sha256 ile aynı olmalı. Zeta Coach'u yalnızca bu sitedeki ya da GitHub sayfasındaki bağlantıdan indir."], en: ["How do I know my download is genuine?", "In PowerShell, Get-FileHash .\\ZetaCoach.exe should match the sha256 in surum.json on the GitHub page. Only download Zeta Coach from this site or the GitHub page."] },
+  ];
+  document.getElementById("trust").innerHTML = T.map(o => `<span>${chk}<span lang="tr">${o.tr}</span><span lang="en">${o.en}</span></span>`).join("");
+  document.getElementById("tl").innerHTML = TL.map(o => `<div class="st5">${both(o, ([h, t, p], k) => `<div lang="${k}"><span class="t">${t}</span><h3>${h}</h3><p>${p}</p></div>`)}</div>`).join("");
+  document.getElementById("whog").innerHTML = W.map(o => `<div class="who">${both(o, ([h, p, li], k) => `<div lang="${k}"><h3>${h}</h3><p>${p}</p><ul>${li.map(x => `<li>${x}</li>`).join("")}</ul></div>`)}</div>`).join("");
+  document.getElementById("yokl").innerHTML = Y.map(o => `<li>${no}<span><span lang="tr">${o.tr}</span><span lang="en">${o.en}</span></span></li>`).join("");
+  document.getElementById("verl").innerHTML = D.map(o => `<li>${chk}<span><span lang="tr">${o.tr}</span><span lang="en">${o.en}</span></span></li>`).join("");
+  document.getElementById("kurl").innerHTML = K.map(o => `<li>${both(o, ([b, t], k) => `<div lang="${k}"><b>${b}</b><span>${t}</span></div>`)}</li>`).join("");
+  document.getElementById("specl").innerHTML = S.map(o => both(o, ([a, b], k) => `<dt lang="${k}">${a}</dt><dd lang="${k}">${b}</dd>`)).join("");
+  document.getElementById("roadl").innerHTML = R.map(o => `<div class="rd">${both(o, ([t, b, p], k) => `<span class="tg" lang="${k}">${t}</span><div lang="${k}"><b>${b}</b><span>${p}</span></div>`)}</div>`).join("");
+  document.getElementById("faq").innerHTML += Q2.map(o => both(o, ([q, a], k) => `<details lang="${k}"><summary>${q}</summary><p>${a}</p></details>`)).join("");
 
 
   // ---- Uygulama önizlemesi: gerçek menüler, örnek verilerle sayfa görünümleri ----
