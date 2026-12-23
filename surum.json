@@ -1,6 +1,6 @@
 {
-  "version": "2.1.6",
+  "version": "2.1.7",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d17ba7718b937a3fcb071bfb601034d79cb70f67278f3976f11c1e95a8b7240e",
-  "notes": "Counter: bilinen counter'lar artık yalnızca o rolde oynanan şampiyonlardan gelir (orta Yasuo'ya üst koridor Renekton'u önerilmez); verinin counter olmadığını gösterdiği eşleşmeler elenir. Quiz'deki counter sorusu da buna göre düzeldi. Counter rozetleri renkli: doğal kırmızı, normal lig sarı, üst lig mor, alt lig mavi; üzerine gelince maç sayısı ve kaybetme oranı."
+  "sha256": "fdeceb8edb9c998b67a289861152a484339444a9cbbd07bdb8d1e55adc0b8f2b",
+  "notes": "Overlay: Tab kilit görevi görür. Tab basılıyken kartlar sürüklenir ve kartın altındaki düğmeyle Sabit ya da Tab seçilir; Tab bırakılınca kartlar kilitlenir, oyunda yanlışlıkla dokunulmaz. Ayarlardaki 'Item kartını sabitle' ve düzenleme modu düğmesi kaldırıldı."
 }
