@@ -1,6 +1,6 @@
 {
-  "version": "2.1.5",
+  "version": "2.1.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "f98b17165b04e517fffc4943d2faa06b23c23255e28c75b673a6d8172347bbe2",
-  "notes": "Terim sözlüğü: Rehber'de 60'tan fazla terim; uygulamadaki metinlerde terimlerin üzerine gelince açıklama (kapatılabilir). Bilgi testi Rehber'de: konu seçimi (yetenek, item, counter, rün), yeni item soruları ve yanlış cevaplanan soruların aralıklı tekrarı. Maç sonu raporunda 'Bu maçta öğrendiğin' kartı: tek somut ders ve Rehber'deki bölümüne bağlantı."
+  "sha256": "d17ba7718b937a3fcb071bfb601034d79cb70f67278f3976f11c1e95a8b7240e",
+  "notes": "Counter: bilinen counter'lar artık yalnızca o rolde oynanan şampiyonlardan gelir (orta Yasuo'ya üst koridor Renekton'u önerilmez); verinin counter olmadığını gösterdiği eşleşmeler elenir. Quiz'deki counter sorusu da buna göre düzeldi. Counter rozetleri renkli: doğal kırmızı, normal lig sarı, üst lig mor, alt lig mavi; üzerine gelince maç sayısı ve kaybetme oranı."
 }
