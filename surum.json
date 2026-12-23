@@ -1,6 +1,6 @@
 {
-  "version": "2.2.5",
+  "version": "2.2.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "065e96860bd022714ba9c4e918c3ad0d42a8cf3bc488c7e338a69cce0aab3316",
-  "notes": "Genel inceleme: güncelleme önce ayrı dosyaya indiriliyor (bekleyen güncelleme varken yeni sürüm çıkarsa yarım dosya kurulmuyor), çöken istemcinin eski lockfile'ı yeniden bağlanmayı engellemiyor, otomatik ban'da iki Zeta kullanıcısı aynı şampiyonda sürekli yer değiştirmiyor ve elle işaretlenen ban'a dokunulmuyor, Şamata oyun içinde ve ARAM Clash seçim ekranında doğru tanınıyor, toplayıcı Şamata maçlarını doğru sırayla topluyor."
+  "sha256": "bb8c5bf87eab9a75583a848fe9601c60976ebbdfab9fadc8764dec149db6c5c6",
+  "notes": "Maç sonu tekrardan klip özelliği kapatıldı (tekrar penceresi zıplıyor, kamera yanlış yerde kalıyor, bilgisayarı uzun süre meşgul ediyordu); klipler artık yalnızca oyun içi kayıt motoruyla. Eski açık ayar etkisiz, oyunun ayar dosyasına dokunulmuyor."
 }
