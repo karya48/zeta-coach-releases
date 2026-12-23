@@ -1,6 +1,6 @@
 {
-  "version": "2.0.93",
+  "version": "2.0.94",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "b7776ffee7dae29cee24caf3a68e2447b7b1a4dd422e54bb755cebc7c87d1fec",
-  "notes": "Sesli öneriler kaldırıldı; bildirimler kalıyor. Geçmiş özeti önceki ve bu sezonun normal ve dereceli maçlarını kapsıyor (sezon 7-8 Ocak 2026'da başladı, önceki sezon 8 Ocak 2025'te)."
+  "sha256": "a56549e34f67d9264d3d79f21cbb329fb155fa4620c0df767a17629b782c9c82",
+  "notes": "Otomatik ban rol bazlı oldu: her rol için en fazla 3 öncelikli ban. Program listedeki ilk uygun şampiyonu işaretler, takım ya da rakip o şampiyonu banlarsa bir sonrakine geçer, son 3 saniyede işareti dondurur; ban istemci tarafından kilitlenir."
 }
