@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ec3e75b0579e2a77c2d04d501eb02e892191831dc598ff6dd260460e12cbcac1",
-  "notes": "Alt lig (Gold–Diamond) toplayıcısı yalnız Sihirdar Vadisi eşleşmelerini toplar; ARAM sorguları kaldırıldı, Riot anahtarının limiti korunur."
+  "sha256": "e1f7fbca9e7efa9483707b71a6594a142b84dadfb8312119d03f09d724fdd85f",
+  "notes": "Counter verisi üç lig grubuna ayrıldı: alt lig (Demir, Bronz, Gümüş), normal lig (Altın, Platin, Zümrüt, Elmas), üst lig (Master, Grandmaster, Challenger). Her grup ayrı rozetle gösterilir; doğal counter rozeti kalır."
 }
