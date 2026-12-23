@@ -1,0 +1,427 @@
+{
+ "id": "Amumu",
+ "yama": "26.24",
+ "kit": "79f5a050501526ae",
+ "kimlik": "A tank jungler who can single-handedly initiate teamfights, stunning everyone around him with his R.",
+ "plan": [
+  "Q has two charges: one for engage, one for follow-up or escape.",
+  "Passive: Basic attacks apply a curse to enemies; cursed enemies take a portion of incoming magic damage as bonus true damage. Refresh the curse while W is active.",
+  "W drains mana while active; toggle it off when the fight ends.",
+  "E passively reduces physical damage taken, and its cooldown is reduced every time you are hit by a basic attack."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Catch and stun with the first Q, deal damage with E, then hold the fleeing enemy again with the second Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "Q",
+    "R",
+    "E"
+   ],
+   "aciklama": "Dive into the crowd with Q, press R as soon as you land; everyone gets stunned, sustain damage with E and W.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flash-R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Flash into the middle of the crowd and press R immediately; enemies won't have time to react.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q hits the first unit",
+   "aciklama": "Q goes to the first enemy hit; do not cast it through a minion wave."
+  },
+  {
+   "baslik": "Always keep Q at two charges",
+   "aciklama": "Ganking while charges are stored ensures a guaranteed follow-up with the second Q."
+  },
+  {
+   "baslik": "E is used frequently",
+   "aciklama": "As enemies target you with attacks, E becomes ready very quickly; stay on the frontline and spam E."
+  },
+  {
+   "baslik": "Save your R",
+   "aciklama": "Instead of wasting R on a single enemy, save it for Dragon/Baron fights."
+  }
+ ],
+ "hatalar": [
+  "Wasting R on a single enemy.",
+  "Using both Q charges on engage and having no follow-up.",
+  "Leaving W active and running out of mana."
+ ],
+ "guc": [
+  "Level 3 gank: Strong with Q and E.",
+  "Level 6: Objective fights with R.",
+  "Teamfight initiator with tank items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Amumu is an easy-to-learn yet high-impact tank jungler with one of the strongest AoE crowd-control ultimates in the game. He clears the jungle quickly with W and E, dashes from long range while stunning with two Q charges, and can freeze all five enemies in place with R. He is one of the best junglers for beginners; true mastery comes from using R at the right moment and angle.",
+   "zorluk": "Kolay",
+   "ogrenme": "Jungle pathing and landing Q are the first things to learn. Repositioning by casting Q on minions or monsters, as well as learning Q-R and Q/R-Flash combos, is the second step.",
+   "tavan": "A master Amumu converts every off-cooldown R into a kill, uses Q's two charges—one for engage and one for follow-up—extends R with Flash to catch the enemy team grouped, and sustains through fights on the frontline with tank items without dying.",
+   "guclu": [
+    "One of the strongest multi-target CCs in the game with R",
+    "Fast and healthy jungle clear with W and E",
+    "Two Q charges: engage and follow-up",
+    "Flexible with both tank and AP items"
+   ],
+   "zayif": [
+    "Weak against early invades and skirmishes",
+    "No escape route; if Q misses, engage fails",
+    "Loses early game duels to many junglers",
+    "R is blocked by spell shields"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf",
+    "not": "Clear quickly and avoid the enemy jungler; do not force Scuttle Crab or invade fights."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Every gank becomes a kill threat with R. Head to a lane as soon as R is ready."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Multi-target catches with R during teamfights, main engage for the team in objective fights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Initiates fights on the frontline as a tank with R; statistically gets stronger as the game goes on."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Clear camps quickly with W and E; do not lose experience so you reach level 6 early.",
+     "If the enemy jungler is an invader (like Lee Sin, Kindred), alter your path towards the opposite side.",
+     "Do not force yourself into bad situations for Scuttle Crab or anything else in the early game."
+    ]
+   },
+   {
+    "evre": "Level 3-5 ganks",
+    "yap": [
+     "Gank alongside laners with crowd control: if Q lands, kill potential increases with your laner's damage.",
+     "If you miss Q, save the second charge for chasing; do not force the gank if the first Q misses."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Gank a lane whenever R is ready; every R should result in a kill.",
+     "Kill with Q - W mid-air - auto-attack upon landing - E - R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Group camps together and clear with W and E AoE damage; W's percentage damage is effective against tanky monsters.",
+   "When exiting the jungle to gank, you can quickly reposition by casting Q on a minion or monster.",
+   "Be with your team around Dragon and Voidgrubs; R is your most valuable tool in objective fights.",
+   "W constantly drains mana; turn off W outside of fights."
+  ],
+  "takas": [
+   {
+    "ad": "Q accuracy",
+    "aciklama": "Q stuns the first enemy hit and pulls you to them. Cast it at enemies in open angles, not behind minion waves."
+   },
+   {
+    "ad": "Two Q charges",
+    "aciklama": "Q has two charges (with a 3-second cooldown between them). Use the first for engage, and the second when the enemy flees or uses Flash."
+   },
+   {
+    "ad": "E cooldown",
+    "aciklama": "Every basic attack that hits you reduces E's cooldown by 0.75 seconds; marksmen and fighters will let you cast E much more frequently as they hit you."
+   },
+   {
+    "ad": "Curse damage",
+    "aciklama": "Your attacks and R curse enemies: cursed targets take bonus true damage from incoming magic damage. Apply attacks or R first, then magic damage abilities."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Gank combo",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Dash to the enemy with Q, activate W mid-air, auto-attack - E - auto-attack upon landing.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Level 6 gank",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "E",
+     "R",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Dash with Q, activate W mid-air, auto-attack upon landing, E and immediately R; follow up with basic attacks.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Group engage (Q-R)",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "E"
+    ],
+    "aciklama": "Dash to the group with Q and pre-press R mid-air; W and E upon landing.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Press R and use Flash during the cast time: R goes off where Flash lands. Follow up with W, Q, and E.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "R",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Cast Q and use Flash during the windup to extend the range; W and R upon landing, followed by auto-attack - E - auto-attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Close range",
+    "tuslar": [
+     "W",
+     "E",
+     "F",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "If outside melee range, activate W and E together, immediately Flash and engage with Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Flash during cast time",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "Q, E, and R trigger from Amumu's location at the end of the cast time; using Flash during the cast time fires the ability from the new position.",
+    "kaynak": 2
+   },
+   {
+    "ad": "W during Q dash",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "W can be toggled on during the Q dash; damage starts before landing.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q dash is hard to stop",
+    "aciklama": "Q's dash is not interrupted by root effects; if Q connects, you will reach the enemy. If the enemy moves more than 2000 units away, you dash to their former location.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Spell shield does not stop Q dash",
+    "aciklama": "Even if a spell shield blocks Q's stun, Amumu still dashes; however, R is completely blocked by spell shields.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Mobility with Q",
+    "aciklama": "You can quickly reposition by casting Q on minions or jungle monsters, dashing over walls into camps or along escape routes.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Curse order",
+    "aciklama": "The curse is applied after the damage of the attack or R that triggers it; bonus true damage only works on targets already cursed. In teamfights, use R first (applies curse), then magic damage abilities.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E reduces damage",
+    "aciklama": "E's passive reduces every instance of physical damage taken by a flat amount (up to 50%); extremely effective against marksmen and minions with high hit frequency.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dying with a good R is worth it",
+    "aciklama": "Even if you die after a good R, the enemy team is locked down for 1.5 seconds; if your team is ready, care more about how many enemies your R hits than your own survival.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Don't forget to turn off W",
+    "aciklama": "W drains mana per second and toggles off automatically when out of mana; turn off W outside of combat to conserve mana for R.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kindred",
+     "plan": "Outpaces you with early invades and fast duels. Predict their invade side and clear near your laners."
+    },
+    {
+     "sampiyon": "Karthus",
+     "plan": "Clears quickly and applies global pressure with R. Ping your laners against his ganks; compete with him in gank frequency rather than direct duels."
+    },
+    {
+     "sampiyon": "Lillia",
+     "plan": "Dodges your Q with high movement speed and long-range sleep. Cast Q after she uses her E (sleep)."
+    },
+    {
+     "sampiyon": "Gwen",
+     "plan": "Her W (mist) negates the impact of your R and Q; wait for her to step out of the mist or control her once it ends."
+    },
+    {
+     "sampiyon": "Udyr",
+     "plan": "Strong and fast in early duels; avoid early skirmishes, play for post-level 6."
+    },
+    {
+     "sampiyon": "Sejuani",
+     "plan": "Strong in early jungle skirmishes; use your R to counter her engage during objective fights."
+    },
+    {
+     "sampiyon": "Rek'Sai",
+     "plan": "Very strong in early invades and ganks. Path away from her and establish early vision."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "Q and R lock him down whenever his R isn't up; save R for after his Q so he can't dodge it."
+    },
+    {
+     "sampiyon": "Graves",
+     "plan": "His attacks are weakened by E's passive damage reduction; wait for him to get close and catch him with Q."
+    },
+    {
+     "sampiyon": "Fiddlesticks",
+     "plan": "Very fragile; dies instantly if you catch his channel/engage with R."
+    },
+    {
+     "sampiyon": "Qiyana",
+     "plan": "Your R heavily punishes her engage in teamfights."
+    },
+    {
+     "sampiyon": "Rengar",
+     "plan": "Counter his leap with E and R."
+    },
+    {
+     "sampiyon": "Skarner",
+     "plan": "Your R provides a wider area of effect in grouped fights."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Hit as many enemies with R as possible: engage when enemies group up in narrow chokepoints, Dragon, or Baron pits.",
+   "Save one of your Q charges for engage and the other for enemies fleeing or Flashing after R.",
+   "Enemy spell shields (Banshee's Veil, Morgana E, Sivir E) block R; do not press R before those shields are used.",
+   "Deal AoE damage with W and E after engage, creating time for your team to deal damage."
+  ],
+  "makro": [
+   "Reach level 6 as fast as possible; plan a gank every time R is available.",
+   "Clear your jungle while R is on cooldown, and return to ganking once R is ready.",
+   "Group with your team for Dragon, Voidgrubs, and Baron fights; Amumu's main value lies in teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Jungle clear",
+    "hedef": "In Practice Tool, group camps together with W and E, clearing the first full route fast."
+   },
+   {
+    "adim": "2. Q accuracy",
+    "hedef": "Cast Q at moving target dummies; practice using both charges in sequence."
+   },
+   {
+    "adim": "3. R - Flash and Q - Flash",
+    "hedef": "Use Flash during the cast time to alter the origin point of R and Q."
+   },
+   {
+    "adim": "4. Level 6 combo",
+    "hedef": "Make the Q - W - auto-attack - E - R sequence smooth and fluid."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on setting up a gank every time R is ready and avoiding early invades."
+   }
+  ],
+  "hatalar": [
+   "Taking Scuttle Crab or invade fights in the early game.",
+   "Casting Q at an enemy behind minions and missing the engage.",
+   "Wasting R on a single enemy or hitting a spell shield with it.",
+   "Leaving W on outside of combat and running out of mana.",
+   "Only clearing jungle camps when R is available instead of ganking."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Amumu (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Amumu"
+   },
+   {
+    "ad": "Mobalytics: Amumu guide, combos and matchups",
+    "url": "https://mobalytics.gg/lol/champions/amumu/combos"
+   },
+   {
+    "ad": "Amumu Jungle guide (Tacter)",
+    "url": "https://www.tacter.com/es/lol/guides/amumu-jungle-build-guides-runes-items-and-abilities-7f0371b4"
+   },
+   {
+    "ad": "Multiple Amumu Jungle Builds by Savagefy (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/multiple-amumu-jungle-builds-by-savagefy-573144"
+   },
+   {
+    "ad": "Amumu matchup statistics (u.gg)",
+    "url": "https://u.gg/lol/champions/amumu/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the corresponding source. Numerical values are subject to change with patches."
+ },
+ "kaynak": "5d2dc5d8d1246cd0"
+}

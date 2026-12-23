@@ -1,0 +1,375 @@
+{
+ "id": "Blitzcrank",
+ "yama": "26.24",
+ "kit": "eb5f7c90a350bf70",
+ "kimlik": "A classic support who pulls enemies into the middle of his team with his hook, capable of changing the game with a single hit.",
+ "plan": [
+  "Q pulls the first enemy hit to you; do not hook enemies behind minions.",
+  "E empowers your next attack and knocks up the enemy; use it right after the pull ends to lock the target down.",
+  "While R is off cooldown, your attacks deal delayed shock damage to enemies. R's active silences surrounding enemies and destroys their shields.",
+  "Passive: Gain a shield based on your mana when your health drops low."
+ ],
+ "kombolar": [
+  {
+   "ad": "Hook-Punch",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Press E immediately when your hook lands; knock the enemy up with your attack the moment they reach you.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Silence Lockout",
+   "tuslar": [
+    "Q",
+    "E",
+    "R"
+   ],
+   "aciklama": "Silence the pulled enemy with R while they are airborne; they cannot use abilities to escape, and their shield is destroyed.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fast Approach",
+   "tuslar": [
+    "W",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Catch up to the enemy with W's movement speed and knock them up with an E-empowered attack. Keep in mind that you will be slowed for a short duration when W ends.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hook angle",
+   "aciklama": "Moments when the enemy steps out from behind minions to last hit are the best hook opportunities."
+  },
+  {
+   "baslik": "Hook threat",
+   "aciklama": "Even just standing in sight forces the enemy to back off; waiting in a bush yields higher accuracy."
+  },
+  {
+   "baslik": "R breaks shields",
+   "aciklama": "R's active destroys shields; if the enemy team has a shielding support, use R after that shield is cast."
+  },
+  {
+   "baslik": "The cost of W",
+   "aciklama": "When W ends, Blitzcrank is slowed for a short duration; use W sparingly if you need to escape after engaging."
+  }
+ ],
+ "hatalar": [
+  "Hooking behind minions and wasting the cooldown.",
+  "Throwing a hook when away from your team, pulling the enemy to yourself, and dying.",
+  "Wasting R before shields are cast."
+ ],
+ "guc": [
+  "Level 2: First hook opportunity with Q and E.",
+  "Level 6: Silence lock down.",
+  "Mid game: Hook picks in fog of war."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E immediately after your basic attack hits: this ability resets your attack timer, making your next attack come out instantly. Do not wait for the attack completion animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Power Fist"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Blitzcrank is a hook support capable of changing the game with a single hit. Q (Rocket Grab) stuns and pulls the first enemy hit to him, E knocks them up, and R destroys surrounding shields while silencing. Because he presents a constant hook threat, enemies fear him even while walking through lane and jungling. A Blitzcrank who finds good angles wins games through picks; if his hook misses, his pressure drops for a while.",
+   "zorluk": "Moderate",
+   "ogrenme": "Landing Q and choosing the right target (not a tank or engage support) is the most critical aspect. Using E and R in the correct order after a hook and leveraging vision angles is the second step.",
+   "tavan": "A master Blitzcrank throws hooks after an enemy dash or from the fog of war. Upon landing a hook, he knocks them up with E and uses R to nullify their Flash and shields. He pulls the enemy carry to his team using vision angles in the jungle and river, and never pulls an enemy tank into the middle of his team.",
+   "guclu": [
+    "Game-changing pick potential with a single hook",
+    "Very strong kill threat at Level 2",
+    "Shield breaking and silence with R",
+    "Constant threat: forces enemies to hide behind minions"
+   ],
+   "zayif": [
+    "Long cooldown when hook misses",
+    "Hooking the wrong target (tank, engage support) harms his own team",
+    "Weak against defensive and shielding supports",
+    "Low scaling; fully reliant on hooks in the late game"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1",
+    "durum": "orta",
+    "not": "The hook is extremely dangerous during Level 1 invades; utilize bushes and jungle entrances with your team."
+   },
+   {
+    "evre": "Level 2",
+    "durum": "çok güçlü",
+    "not": "If a hook hits the enemy support or ADC with Q and E, early kill chances are very high."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Shield breaking and silence with R; shuts down Flash escapes."
+   },
+   {
+    "evre": "Mid and Late Game",
+    "durum": "orta",
+    "not": "His power scales not with numbers but with the threat of his hook; create pick opportunities using vision."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Wait at jungle entrances with your team during Level 1 invades; hook the enemy if they approach to place vision.",
+     "Target enemies in lane who do not stand behind minions."
+    ]
+   },
+   {
+    "evre": "Level 2",
+    "yap": [
+     "If you reach Level 2 first, hook the enemy support or ADC and knock them up with E.",
+     "If the enemy is an engage support like Alistar, Leona, or Nautilus, do not hook them: you make it easier for them to reach your ADC; target their ADC instead."
+    ]
+   },
+   {
+    "evre": "Level 3-6",
+    "yap": [
+     "Throw your hook after the enemy uses their dash or mobility ability; a target without mobility is much easier to hit.",
+     "Fall back while hook is on cooldown; you have no pressure during its long cooldown.",
+     "At Level 6, save R to deny Flash escapes and shields after a hook."
+    ]
+   }
+  ],
+  "dalga": [
+   "Manage the wave with your ADC so the enemy cannot hide behind minions; pushing the wave deprives the enemy of minion cover.",
+   "Throw hooks not through minions, but through angles passing through gaps in the minion wave.",
+   "Vision: ward river and jungle entrances; hook angles come from the fog of war.",
+   "Go place wards in the mid lane or jungle while hook is on cooldown."
+  ],
+  "takas": [
+   {
+    "ad": "Hook - E",
+    "aciklama": "The hook stuns the enemy for 0.65 seconds while pulling them to you; the moment they arrive, knock them up for 1 second with an E-empowered attack. The crowd control chain gives your ADC plenty of time to deal damage."
+   },
+   {
+    "ad": "Hook target",
+    "aciklama": "Do not hook tanks or enemies with engage tools; pull the carry or a squishy target. Pulling someone with heavy CC like Amumu into the middle of your team loses the fight."
+   },
+   {
+    "ad": "Hook after dash",
+    "aciklama": "Waiting for the enemy to use their dash or mobility ability before hooking greatly increases your accuracy."
+   },
+   {
+    "ad": "Threat without hooking",
+    "aciklama": "While hook is ready, enemies hide behind minions and miss last hits; throwing the hook hastily ends this pressure."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Classic combo",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Pull with hook, knock up with E attack, break shields and silence with R.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash - Hook",
+    "tuslar": [
+     "F",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Change your angle at short range or from out of sight with Flash, then immediately hook. Flash cannot be cast during hook's windup; the order is always Flash first, then hook.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Shield break - Hook",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "Break shields on the target (e.g., enemy shield) with R, then hook.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Under-turret hook",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "If a hook hits under your own turret, knock them up with E to keep them locked down; the turret continues attacking the enemy.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E resets attack",
+    "tuslar": [
+     "E",
+     "AA"
+    ],
+    "aciklama": "The E attack resets the basic attack timer; using E immediately after an attack grants an extra attack.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "No movement during hook",
+    "aciklama": "Blitzcrank cannot move or attack while the hook is traveling and for 0.25 seconds after hit; throwing a hook from a dangerous position leaves you vulnerable during this moment.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hook doesn't pull if it kills",
+    "aciklama": "If the hook's damage kills the target, the enemy is not pulled.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R breaks shields",
+    "aciklama": "When R detonates, it destroys nearby enemy shields (excluding monster shields), deals magic damage, and silences for 0.5 seconds. Passively, attacks apply stacks to the target dealing minor damage every second.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Passive shield",
+    "aciklama": "When your health drops below 30%, you gain a shield equal to 35% of your maximum mana; if you get caught in the middle of the enemy team after a hook, this shield can save you.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E does not trigger on structures and wards",
+    "aciklama": "E-empowered attacks do not apply to structures, jungle plants, or wards; in this case, the E charge is not consumed and is saved for the next champion.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Vary hook timing",
+    "aciklama": "Do not always throw hooks with the same rhythm; enemies can easily side-step predictable timing. Holding the hook to make the enemy nervous is also pressure.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Taric",
+     "plan": "Punishes your hooks with his shield and stun; instead of hooking his ADC, wait for moments when they are isolated."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "Do not hook her: you make it easier for her to reach your ADC. Target the ADC and respond to her engage with R."
+    },
+    {
+     "sampiyon": "Braum",
+     "plan": "His shield (E) blocks your hook; throw hooks while his E is on cooldown."
+    },
+    {
+     "sampiyon": "Rakan",
+     "plan": "Wastes your hooks with his dashes and rescues targets you hook; throw hooks after his W has been used."
+    },
+    {
+     "sampiyon": "Maokai",
+     "plan": "His saplings block your hook and he wants to be hooked; do not hook him."
+    },
+    {
+     "sampiyon": "Thresh",
+     "plan": "Saves hooked targets by throwing his lantern to them; throw hooks while his lantern is on cooldown."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Lux",
+     "plan": "Immobile mage; if the hook hits, she cannot escape."
+    },
+    {
+     "sampiyon": "Karma",
+     "plan": "When you pull her with hook, break her shield with R."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "He is immobile; pull him with hook and finish him with E and R."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "Vulnerable to your hook; hook him before he steals your R."
+    },
+    {
+     "sampiyon": "Shaco",
+     "plan": "Clear his boxes with R and pull him with hook."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "In teamfights, hook the carry or a squishy target, not the enemy tank.",
+   "Use vision and fog of war angles to make a pick before the fight; a 5v4 fight is a won fight.",
+   "If your hook misses, peel for your own ADC with R and E.",
+   "Do not pull enemies with strong engage (like Amumu or Malphite) into the middle of your team."
+  ],
+  "makro": [
+   "Place wards on the map while hook is on cooldown; when it's ready, set up ambushes in river and jungle angles.",
+   "Gank mid lane with your jungler after Level 2-3; the hook is a threat in every lane.",
+   "Hooking the enemy jungler or carry before objectives secures the objective for free."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Hook range",
+    "hedef": "Memorize the range and speed by hooking moving dummies in Practice Tool."
+   },
+   {
+    "adim": "2. Hook - E - R",
+    "hedef": "Use E and R fluidly as soon as the hook hits."
+   },
+   {
+    "adim": "3. Flash - Hook",
+    "hedef": "Change your angle with Flash and immediately hook."
+   },
+   {
+    "adim": "4. Minion gaps",
+    "hedef": "Practice passing hooks through gaps in the minion wave."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus solely on hooking the right target (carry) and throwing it after an enemy dash."
+   }
+  ],
+  "hatalar": [
+   "Hooking a tank or engage support and pulling them to your team.",
+   "Throwing the hook hastily and ending your pressure.",
+   "Trying to use Flash during hook (Flash cannot be used during hook's windup).",
+   "Stepping forward while hook is on cooldown.",
+   "Looking for hook angles without vision."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Blitzcrank (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Blitzcrank"
+   },
+   {
+    "ad": "Loadingscreen Guide: Blitzcrank (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-15-loadingscreen-guide-greatest-support-575111"
+   },
+   {
+    "ad": "Pro Player Blitzcrank Guide by DIG IgNar (Dignitas)",
+    "url": "https://dignitas.gg/articles/pro-player-blitzcrank-guide-by-dig-ignar"
+   },
+   {
+    "ad": "Mobalytics: Blitzcrank tips and matchups",
+    "url": "https://mobalytics.gg/lol/champions/blitzcrank/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the underlying source. Numerical values may change with patches."
+ },
+ "kaynak": "6d61b5f39a15d9c6"
+}

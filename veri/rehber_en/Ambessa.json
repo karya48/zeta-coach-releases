@@ -1,0 +1,431 @@
+{
+ "id": "Ambessa",
+ "yama": "26.24",
+ "kit": "b03530f1dc03f5ec",
+ "kimlik": "An energy-based warlord who performs short dashes after every ability. Mastering her revolves around chaining passive dashes to dance around the enemy.",
+ "plan": [
+  "Passive: Issuing an attack or movement command while casting an ability causes you to perform a short dash once the ability finishes. Your next attack gains bonus range, damage, and attack speed, and restores energy.",
+  "Q is two-part: Sweep (enemies hit by the outer edge take bonus damage), followed by Slam (deals heavy damage to the first enemy hit).",
+  "W grants a shield and prepares a brief channel; taking damage from a champion, large monster, or tower during this time empowers your slam.",
+  "Triggering a passive dash after E causes you to perform an additional spin/hit.",
+  "R: You become Unstoppable, teleport to the furthest enemy champion in a line, suppress them, and slam them down to stun."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic chain",
+   "tuslar": [
+    "Q1",
+    "AA",
+    "Q2",
+    "AA"
+   ],
+   "aciklama": "Hit with the edge of Q1, use your passive dash to deliver an empowered auto attack, slam Q2 onto the first target, and deliver another empowered auto attack.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Bonus hit E combo",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q1",
+    "AA",
+    "Q2",
+    "AA"
+   ],
+   "aciklama": "Issue a movement command while using E; the dash triggers an extra E spin. Weave empowered auto attacks between every ability.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Backline dive",
+   "tuslar": [
+    "R",
+    "E",
+    "Q1",
+    "Q2",
+    "W"
+   ],
+   "aciklama": "Teleport to the furthest carry with R; burst them down with E and Qs while suppressed/stunned, then mitigate incoming damage with W when defenders react.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Dash direction",
+   "aciklama": "The passive dash moves in the direction of your input command; position your cursor accurately to slip behind the enemy and hit the outer edge of Q."
+  },
+  {
+   "baslik": "Energy management",
+   "aciklama": "Empowered auto attacks restore energy; weave auto attacks between skills rather than dumping abilities back-to-back."
+  },
+  {
+   "baslik": "Time W reactively",
+   "aciklama": "To get W's empowered slam, you must take damage during its channel duration; activate it right when you spot an incoming enemy attack."
+  },
+  {
+   "baslik": "R targeting",
+   "aciklama": "R selects the furthest enemy champion in line; adjust your angle to pass over front-line tanks and hit backline targets. R also passively grants armor penetration and ability healing."
+  }
+ ],
+ "hatalar": [
+  "Dumping all energy at once and leaving yourself vulnerable.",
+  "Spamming abilities back-to-back without triggering passive dashes.",
+  "Wasting W early before taking enemy damage."
+ ],
+ "guc": [
+  "Level 3: chained trade window.",
+  "Level 6: R dive potential.",
+  "Side lane pressure after completing the first Lethality item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Dash cancel (official)",
+   "tuslar": [
+    "Q1",
+    "AA",
+    "Q2"
+   ],
+   "aciklama": "According to Riot's passive description: issuing an attack or movement command while casting an ability causes you to dash briefly after the cast and empowers your next attack."
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ambessa is an energy-based fighter-assassin who performs short dashes (passive) after every ability, empowering her auto attacks. Ambessa excels in extended fights when executing the ability - dash - empowered attack rhythm correctly, and her R suppresses the furthest enemy target in line. If this rhythm is broken (running out of energy, getting CC'd), her damage and mobility collapse instantly.",
+   "zorluk": "Hard",
+   "ogrenme": "The core skill is directing her passive dash after every ability via movement or attack commands without missing empowered auto attacks in between. Energy management and hitting both parts of Q are secondary steps.",
+   "tavan": "A master Ambessa uses every passive dash to dodge skillshots or re-angle, times W's shield to absorb enemy damage for an empowered slam, hits the outer edge of Q for double damage, and opens teamfights by launching R onto the backline carry.",
+   "guclu": [
+    "Extremely high mobility with dashes after every ability",
+    "Strong extended trading (passive attacks, passive healing from R)",
+    "Catches and suppresses the furthest target in line with R",
+    "Dominant against tanks and immobile fighters"
+   ],
+   "zayif": [
+    "Dashes cannot cross terrain and are stopped by grounded/snared states",
+    "Rhythm collapses completely when out of energy",
+    "Struggles against bursty short-trade champs and ranged poke (Teemo, Kennen, Varus)",
+    "R cast time is telegraphed; spell shields and CC immunity negate it"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-3",
+    "durum": "orta",
+    "not": "Take short trades using your ability - dash - attack rhythm; be patient against ranged matchups."
+   },
+   {
+    "evre": "Level 4",
+    "durum": "güçlü",
+    "not": "First power spike with the second point in your main damage ability."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Unlocks kill potential and dive setup with R; R's passive grants healing on ability damage."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Strong in side lane duels and flank dives."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Statistically win rate climbs in long games; primary job is opening backlines with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Dash and use empowered auto attacks by issuing movement/attack commands after every ability; attacks restore energy.",
+     "Keep the wave on your side against ranged foes; do not waste abilities or drain energy needlessly."
+    ]
+   },
+   {
+    "evre": "Level 4-5",
+    "yap": [
+     "Aim to hit with the outer edge of Q (double damage); hitting lets you recast Q within 4 seconds.",
+     "Engage in extended trades when key enemy cooldowns are down; extended trades favor you."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Cast R when the enemy lacks spell shields or CC immunity; otherwise, you teleport to them without applying suppression.",
+     "If R would land you under tower range, the game places you outside tower range; you can R enemies under tower, but plan your exit."
+    ]
+   }
+  ],
+  "dalga": [
+   "Since you use energy, clear waves primarily with auto attacks rather than abilities; save abilities for trades.",
+   "Keep the wave close to your tower and play around your jungler against ranged poke champions.",
+   "Shove waves and pressure tanks and immobile fighters; extended trades are heavily in your favor.",
+   "In the mid game, push side lanes and take duels; in the late game, stick with the team and target the backline with R."
+  ],
+  "takas": [
+   {
+    "ad": "Ability - Dash - Attack",
+    "aciklama": "Every ability grants a passive stack (lasting 4 seconds, max 3). Dash after an ability and immediately attack: the empowered attack gives bonus range, attack speed, damage, and energy. Maintaining this rhythm continuously is the core of Ambessa."
+   },
+   {
+    "ad": "Time your W shield",
+    "aciklama": "Cast W right before taking damage: if the shield absorbs champion, large monster, or tower damage during preparation, the slam damage increases. Cast it too early, and the shield is wasted."
+   },
+   {
+    "ad": "Slow with E, finish with Q",
+    "aciklama": "E slows and spins an extra time for free after a dash; slow the enemy with E to guarantee landing Q's second cast (line slam)."
+   },
+   {
+    "ad": "Against short trades",
+    "aciklama": "If enemies attempt short burst trades and disengage, chase them down with dashes while tracking your energy; back off when energy runs low."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q - Attack - W - Attack - E",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Start with Q, dash and attack after each ability, follow up with W and E, finish with second Q and R if needed.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E Opener",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Open with E for the slow; weave empowered attacks between Q, W, and second Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "W Dash",
+    "tuslar": [
+     "W",
+     "Atılım"
+    ],
+    "aciklama": "Dashing during W places the slam location at the end of the dash; reposition W into fleeing enemies or close distance.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E Double Spin",
+    "tuslar": [
+     "E",
+     "Atılım"
+    ],
+    "aciklama": "Dashing after E causes an extra free spin at your destination: double damage and slow.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Post-R Dash",
+    "tuslar": [
+     "R",
+     "Atılım",
+     "AA"
+    ],
+    "aciklama": "The passive dash can be buffered at the end of R; right after suppression ends, dash instantly and land an empowered attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Buffer dash during ability cast",
+    "tuslar": [
+     "Q",
+     "Atılım"
+    ],
+    "aciklama": "Dashes for Q, E, and R can be buffered during the cast animation lockout or initiated within 0.275s after lockout ends; for W, this window is 0.25s. If multiple commands are issued, the last movement/attack command determines the dash direction.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Flash during cast lockout",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Flash can be cast during Q, W, and E lockouts (cannot be used during R).",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ability commands cancel passive dash",
+    "aciklama": "Issuing any command other than move or attack (e.g., casting another ability) cancels the passive dash. To dash, issue a movement/attack command first after using an ability.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dash cannot cross terrain",
+    "aciklama": "Passive dashes cannot cross walls and cannot be cast while grounded or snared; plan your escapes in open terrain.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Outer edge of Q deals double damage",
+    "aciklama": "The outer edge of Q1 (sweeping arc) deals double damage; Q2 (line slam) deals double damage to the first enemy hit.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R targets the furthest champion in line",
+    "aciklama": "R teleports behind the furthest enemy champion in a line and suppresses them. You can target backline carries even with tanks standing in front.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R interactions with spell shields and CC immunity",
+    "aciklama": "If the target has a spell shield, CC immunity, or knockback immunity, R still teleports you, but suppression, damage, and stun are negated. Hold R in these scenarios.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R passive provides healing",
+    "aciklama": "Unlocking R passively grants armor penetration and heals you for a portion of damage dealt by active abilities; this powers her extended trading strength.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "No Flash during R",
+    "aciklama": "Flash, Teleport, and items cannot be used during R's cast time or suppression; adjust your positioning prior to casting R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R will not drop you inside tower range",
+    "aciklama": "If R's teleport landing spot falls within enemy turret range, the game places you just outside turret range.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Teemo",
+     "plan": "His blind negates your empowered auto attacks and pokes you down from range. Engage after he uses Q blind."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Stops you with range and stuns. Do not approach when his stun marks are stacked; engage after his E (escape) ends."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Extremely oppressive in the first 15 minutes; forces long trades by dashing through minion waves. Trade when her passive is not stacked."
+    },
+    {
+     "sampiyon": "Warwick",
+     "plan": "His lifesteal and R (suppression) beat you in extended trades. Keep your HP high, do not dive deep until he uses R."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "Her W stops your dashes, and her wall stun catches you off guard. Engage when W is on cooldown, avoid fighting near walls."
+    },
+    {
+     "sampiyon": "Camille",
+     "plan": "Strong duelist whose R traps you. Take short trades; avoid extended duels when her R is up."
+    },
+    {
+     "sampiyon": "Varus",
+     "plan": "Pokes from range and his E reduces your healing. Keep the wave on your side and call your jungler."
+    },
+    {
+     "sampiyon": "Pantheon",
+     "plan": "Point-and-click stun interrupts your rhythm. Trade while his W is on cooldown."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Trundle",
+     "plan": "You outclass him in extended trades; bypass his pillar with dashes."
+    },
+    {
+     "sampiyon": "Dr. Mundo",
+     "plan": "R armor penetration and extended trade strength give you an edge over tanks."
+    },
+    {
+     "sampiyon": "Cho'Gath",
+     "plan": "Dodge his Q with dashes and beat him down in extended trades."
+    },
+    {
+     "sampiyon": "Rumble",
+     "plan": "Dash out of his Q flames; attack when he overheats."
+    },
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "Slow tank; has nothing to disrupt your spell-dash rhythm."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Cast R onto the enemy team's backline carry: R catches the furthest champion in line.",
+   "Wait for enemy hard CC spells and spell shields to be baited out before launching R.",
+   "Constantly reposition in fights by dashing after every ability; standing still makes you an easy target for CC.",
+   "Keep an eye on your energy: do not re-engage when low on energy without recovering it via empowered auto attacks."
+  ],
+  "makro": [
+   "In the mid game, take duels on side lanes; you win against most top laners in extended trades.",
+   "In the late game, group with your team; opening backlines with R is far more valuable than split pushing alone.",
+   "If facing ranged poke in lane, coordinate ganks early with your jungler."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Dash rhythm",
+    "hedef": "In Practice Tool, issue movement commands in different directions after every ability to direct your dash and follow up with attacks immediately."
+   },
+   {
+    "adim": "2. Q outer edge",
+    "hedef": "Land the outer edge of Q1 on a dummy, then hit Q2 line slam."
+   },
+   {
+    "adim": "3. W timing",
+    "hedef": "Practice casting W right before taking hit from an attacking dummy/enemy to trigger the empowered slam."
+   },
+   {
+    "adim": "4. Full combo",
+    "hedef": "Execute Q - attack - W - attack - E - attack - Q - R sequence without running out of energy."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on landing all empowered attacks and disengaging before draining energy completely in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Canceling passive dashes by casting another ability instead of issuing move/attack commands after an ability.",
+   "Spamming abilities without executing empowered auto attacks, draining energy.",
+   "Casting W too early before enemy damage hits, wasting the shield and slam empowerment.",
+   "Ulting into spell shields or CC-immune targets.",
+   "Forcing long trades against ranged and blinding opponents."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ambessa (ability mechanics)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ambessa"
+   },
+   {
+    "ad": "In-depth Guide For Top & JG Ambessa (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/in-depth-guide-for-top-amp-jg-ambessa-ambessa-build-lol-extra-details-for-all-items-listed-643789"
+   },
+   {
+    "ad": "Mobalytics: How to play Ambessa and counters",
+    "url": "https://mobalytics.gg/lol/champions/ambessa/counters"
+   },
+   {
+    "ad": "Ambessa counter stats (u.gg)",
+    "url": "https://u.gg/lol/champions/ambessa/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-elo player guides, and wiki; written by Zeta Coach in own words. The 📎 icon next to combos and tips links to the source. Numerical values subject to change with patches."
+ },
+ "kaynak": "892bd167d1cb4b14"
+}

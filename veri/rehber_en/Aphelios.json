@@ -1,0 +1,365 @@
+{
+ "id": "Aphelios",
+ "yama": "26.24",
+ "kit": "8adf0a4a8c43ad1e",
+ "kimlik": "A complex marksman who cycles through five weapons in order, each weapon pair having a different effect. Mastering him lies in knowing the weapon order in advance and playing around the right pair.",
+ "plan": [
+  "You have two weapons at the same time: a main hand and an off-hand weapon. W swaps them, and Q is the ability of your main-hand weapon.",
+  "Weapons: Calibrum (green rifle, long range and mark), Severum (red scythe-pistol, lifesteal), Gravitum (purple cannon, slow and root), Infernum (blue flamethrower, AoE damage), Crescendum (white chakram, close-range damage).",
+  "When a weapon runs out of ammo, it goes to the back of the queue and the next weapon arrives. Track the order from the HUD at the bottom of the screen.",
+  "When R hits a champion, it explodes, and you subsequently attack every hit champion with your main weapon; its effect varies based on your main weapon."
+ ],
+ "kombolar": [
+  {
+   "ad": "Calibrum poke",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "The green weapon's Q fires a long-range shot that marks the enemy; you can trigger an additional long-range attack on marked enemies.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Gravitum lock-down",
+   "tuslar": [
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Enemies hit by the purple weapon are slowed; using Q roots all slowed enemies.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight R",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Use R while AoE (blue) or close-range (white) is your main weapon; then swap weapons and add a second effect with Q.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Plan weapons in advance",
+   "aciklama": "Spend ammo knowing your next weapon; deplete ammo on the wave to transition into a good pair."
+  },
+  {
+   "baslik": "Crescendum sentry",
+   "aciklama": "The white weapon's Q places a sentry; the sentry attacks using the attack type of your off-hand weapon."
+  },
+  {
+   "baslik": "Healing with R",
+   "aciklama": "Using R while the red weapon is main-hand provides additional healing for every champion hit."
+  },
+  {
+   "baslik": "Disengaging with purple weapon",
+   "aciklama": "The purple weapon's root is your safest tool to disengage when being chased."
+  }
+ ],
+ "hatalar": [
+  "Trading without knowing your weapon order.",
+  "Using R with a weak weapon pair.",
+  "Mistaking the off-hand weapon's effect for the main-hand weapon's."
+ ],
+ "guc": [
+  "Early game: strong trades with good weapon pairs.",
+  "Teamfight power spike after two items.",
+  "Late game: massive AoE damage with R."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aphelios is the most complex marksman in the game, cycling through five different weapons in sequence. He carries a main-hand and an off-hand weapon at all times; each weapon has its own auto-attack style and Q ability, transitioning to the next weapon once its ammo is depleted. An Aphelios player who aligns the right weapon pair with the right fight can single-handedly melt enemies in teamfights; an Aphelios who cannot manage his weapon order gets stuck with the wrong weapons at the wrong time and dies quickly due to his lack of mobility.",
+   "zorluk": "Very hard",
+   "ogrenme": "First, you need to memorize what each weapon does and their starting order (Calibrum + Severum, then Gravitum, Infernum, Crescendum). Next comes managing ammo deliberately to control the cycle and learning the R effect for each weapon.",
+   "tavan": "A master Aphelios player dumps ammo before a fight to cycle into his desired pair, combines the Gravitum root with Calibrum or Infernum, places Crescendum sentries in optimal spots, saves Severum R when expecting a dive, and hits all five enemies with Infernum R.",
+   "guclu": [
+    "Versatile damage adaptable to any situation based on weapon pairs",
+    "Very strong wave clear and AoE damage with Infernum",
+    "Long-range poke with Calibrum",
+    "Multi-target damage and utility in teamfights with R"
+   ],
+   "zayif": [
+    "Zero mobility; highly vulnerable to dives",
+    "Remains weak in fights if weapon order is incorrect",
+    "Very steep learning curve",
+    "Weaker early game compared to many marksmen"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1",
+    "durum": "zayıf",
+    "not": "Q unlocks at level 2; level 1 only has basic attacks and weapon swapping (W)."
+   },
+   {
+    "evre": "Level 2-5",
+    "durum": "orta",
+    "not": "You are strong or weak depending on your weapon: good trades and wave control with Infernum, weak with Gravitum."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "R introduces unique effects for each weapon; you can turn fights around with the right weapon."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "With items, pairs like Crescendum and Infernum can single-handedly win teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Poke from range with Calibrum; your off-hand weapon attacks marked targets from long distance.",
+     "Use Severum as an off-hand weapon on minions to sustain between trades."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Infernum is the best laning weapon: wave control and reliable trades.",
+     "Do not take aggressive trades with Gravitum even when ahead; its damage is low. Gravitum's main value is setting up roots for your support.",
+     "Support hooks (Thresh, Blitzcrank) land easily following a Gravitum Q."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Save Severum R if a dive is expected: it provides flat healing per hit and is one of the best duel R's.",
+     "Calibrum R offers the highest single-target burst: two additional attacks via marks."
+    ]
+   }
+  ],
+  "dalga": [
+   "Each weapon has 50 ammo: basic attacks consume 1, Q consumes 10 ammo. R consumes no ammo.",
+   "You can cast Q with less than 10 ammo; it consumes whatever ammo is left. Use this to deplete a weapon early and cycle to your desired weapon.",
+   "Clear waves quickly with Infernum; its attacks hit all enemies in their path.",
+   "Sustain by hitting minions with Severum; basic attacking with Severum in a teamfight is a weak choice."
+  ],
+  "takas": [
+   {
+    "ad": "Calibrum mark",
+    "aciklama": "Calibrum attacks and Q mark enemies for 4.5 seconds; your off-hand weapon attacks marked targets from 1800 range, consuming the mark. The foundation of long-range poke."
+   },
+   {
+    "ad": "Gravitum root",
+    "aciklama": "Gravitum attacks slow enemies; Gravitum Q roots all slowed enemies on the map for 1 second. Follow up the root with Calibrum or Infernum."
+   },
+   {
+    "ad": "Infernum wave",
+    "aciklama": "Infernum Q hits all enemies in a cone and fires a volley of your off-hand weapon at each hit target. One of the strongest Qs for AoE damage and trading."
+   },
+   {
+    "ad": "Crescendum sentry",
+    "aciklama": "Crescendum Q places a sentry that attacks with a copy of your off-hand weapon. Crescendum's blade returns faster at close range: deals maximum damage in melee range."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Gravitum + Calibrum",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Slow with Gravitum and root with Q, swap to Calibrum with W and attack the marked target.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Gravitum + Infernum",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Root with Gravitum, swap to Infernum, and cast Infernum Q on the rooted enemies.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Crescendum + Severum",
+    "tuslar": [
+     "Q",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Stack chakrams with Severum Q, swap to Crescendum, and attack at close range. One of the best pairs for teamfights and survival.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Calibrum + Crescendum",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "One of the strongest pairs for dueling and fast Baron melts; place a Crescendum sentry with Calibrum off-hand to mark targets from long range.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Infernum R",
+    "tuslar": [
+     "R",
+     "AA"
+    ],
+    "aciklama": "When Infernum is main-hand, R's explosion is stronger and subsequent attacks deal AoE damage: hit all five enemies in a teamfight.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Buffer weapon Qs",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "All weapon Qs can be buffered; R cannot be buffered.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Manage weapon order with ammo",
+    "aciklama": "Before a fight, deplete ammo of unwanted weapons on minions or cast Q with less than 10 ammo so the cycle reaches your desired pair.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "New weapon takes 1 second to equip",
+    "aciklama": "When ammo runs out, the next weapon takes 1 second to equip during which you cannot swap weapons; the new weapon's Q also goes on a 1.5-second cooldown. Be careful about running out of ammo mid-fight.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "While Calibrum is off-hand",
+    "aciklama": "If Calibrum is in the off-hand, your main weapon performs an empowered attack on marked targets; it also empowers off-hand attacks from Crescendum sentries and Infernum Q.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Gravitum's weak pair",
+    "aciklama": "Crescendum is Gravitum's weakest pair: Gravitum Q has no off-hand effect and does not generate chakrams.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Chakram generation",
+    "aciklama": "Crescendum chakrams stack through abilities of other weapons (up to 20); Severum and Infernum Qs generate the most chakrams. Stacks are lost when Crescendum is swapped out / runs out of ammo.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Infernum critical strikes",
+    "aciklama": "Infernum's secondary splash attacks critically strike whenever the main attack crits.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Save Severum R",
+    "aciklama": "Severum R provides flat healing per hit; using Severum R instead of a damage R in fights where you expect to get dived keeps you alive longer.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "No ability points",
+    "aciklama": "Aphelios does not level up abilities directly; as you level up, you select bonus attack damage, attack speed, or lethality. Q unlocks at level 2, R at level 6.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Twitch",
+     "plan": "Catches you with stealth and you cannot escape due to lack of mobility. Move together with Control Wards and your support."
+    },
+    {
+     "sampiyon": "Ziggs",
+     "plan": "Pokes from range and destroys turrets quickly; respond with Calibrum long-range attacks and clear waves with Infernum."
+    },
+    {
+     "sampiyon": "Nilah",
+     "plan": "Extremely strong at close range; keep her away using Gravitum roots or your support."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Very strong in the early game; Exhaust is recommended in this matchup."
+    },
+    {
+     "sampiyon": "Tristana",
+     "plan": "Catches you with her jump; Exhaust is recommended."
+    },
+    {
+     "sampiyon": "Varus",
+     "plan": "Pokes from range and roots you with R; Cleanse or Exhaust is recommended."
+    },
+    {
+     "sampiyon": "Ashe",
+     "plan": "Locks you down with long-range arrows and R; Cleanse works well."
+    }
+   ],
+   "kolay": []
+  },
+  "takim_savasi": [
+   "Plan your weapon pair before a teamfight: Infernum for AoE damage, Calibrum for single target, Severum + Crescendum for survival.",
+   "You have no mobility; stay behind your frontline and rely on your support to peel for you.",
+   "Slow and root enemies with Gravitum and its Q to enable engage for your team.",
+   "If you will run out of ammo mid-fight, know what the next weapon is and make the transition at a safe moment."
+  ],
+  "makro": [
+   "Pressure objectives like Baron or Dragon when you get strong pairs like Calibrum + Crescendum.",
+   "Do not overstay alone in a side lane due to your lack of mobility.",
+   "Support choice is crucial: Braum, Thresh, and Rakan are the best pairs; Blitzcrank is strong in long-range lane matchups."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Get to know the weapons",
+    "hedef": "Try each weapon's Q and basic attack in Practice Tool; memorize the starting order."
+   },
+   {
+    "adim": "2. Ammo management",
+    "hedef": "Practice deliberately depleting a weapon's ammo to swap to the next one; cast Q with less than 10 ammo."
+   },
+   {
+    "adim": "3. Gravitum root",
+    "hedef": "Slow the dummy with Gravitum, root with Q, then swap to Calibrum or Infernum with W to attack."
+   },
+   {
+    "adim": "4. Crescendum sentry",
+    "hedef": "Place a sentry and attack at close range with Crescendum while observing chakram stacking."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, make it a habit to check which weapon pair is coming up before every fight."
+   }
+  ],
+  "hatalar": [
+   "Attacking with Severum in a teamfight.",
+   "Using a damage R instead of Severum's healing R in fights where you expect to be dived.",
+   "Taking aggressive trades with Gravitum when behind.",
+   "Being caught unprepared when running out of ammo mid-fight.",
+   "Stepping in front of your frontline without mobility."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aphelios (weapon mechanics)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aphelios"
+   },
+   {
+    "ad": "The Book of Aphelios (MOBAFire, Vapora Dark)",
+    "url": "https://mobafire.com/league-of-legends/build/the-book-of-aphelios-629052"
+   },
+   {
+    "ad": "In-Depth Guide from an Aphelios OTP (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/in-depth-guide-from-an-aphelios-otp-patch-13-24-631340"
+   },
+   {
+    "ad": "Aphelios Guide by koog, Master (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/593621"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written in Zeta Coach's own words. The 📎 symbol next to combos and tips opens the source it relies on. Numerical values may change with patches."
+ },
+ "kaynak": "d8fce772b1b2b486"
+}

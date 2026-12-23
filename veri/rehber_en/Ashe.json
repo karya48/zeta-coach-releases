@@ -1,0 +1,382 @@
+{
+ "id": "Ashe",
+ "yama": "26.24",
+ "kit": "47d6768b12d4c000",
+ "kimlik": "A marksman-initiator who chases down enemies with slowing arrows and fires a massive arrow across the map with R.",
+ "plan": [
+  "Passive: Your attacks slow the target and deal increased damage to slowed targets. Your critical strikes do not deal bonus damage; instead, they apply a stronger slow.",
+  "Attacks build Q stacks; once fully stacked, activate Q to increase your attack speed and damage.",
+  "E (Hawkshot) grants vision of any location on the map for 5 seconds and holds up to 2 charges; check Dragon/Baron pits.",
+  "R stuns the first enemy champion hit; the further it travels, the longer the stun duration."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "W",
+    "AA"
+   ],
+   "aciklama": "Hit the enemy with W and immediately auto attack; the slowed enemy cannot escape the trade.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Q burst",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Build Q stacks with auto attacks; activating Q increases your attack speed.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-range R",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Fire R from range, then attack the stunned target with W and Q.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Attack while fleeing",
+   "aciklama": "Since your attacks slow, firing even while running away prevents enemies from catching up to you."
+  },
+  {
+   "baslik": "Long-range R",
+   "aciklama": "R fired from across the map stuns for a very long duration; use it to initiate attacks for your teammates."
+  },
+  {
+   "baslik": "W hits once",
+   "aciklama": "Even if multiple arrows from W overlap on the same enemy, only the first arrow deals damage."
+  },
+  {
+   "baslik": "Save one Hawkshot charge",
+   "aciklama": "Keep one charge of E available for Dragon or Baron control."
+  }
+ ],
+ "hatalar": [
+  "Blindly firing R without vision.",
+  "Not attacking while running away (kiting).",
+  "Wasting E charges."
+ ],
+ "guc": [
+  "Level 6: Engage power with R.",
+  "Teamfight damage after two items.",
+  "Late game: long-range crowd control."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q right after your basic attack hits: this ability resets your attack timer, making your next attack hit without delay. Do not wait for the attack winddown animation. Requires full Q stacks. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Ranger's Focus"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ashe is a long-range marksman whose every attack slows. She pokes in lane with W, gains attack speed and damage with Q, reveals any part of the map with E (Hawkshot), and can stun enemies across the map with R's global arrow. She lacks mobility, but her continuous slow gives her natural kiting and chasing power. A well-positioned Ashe can both initiate and win teamfights.",
+   "zorluk": "Easy",
+   "ogrenme": "Her core gameplay is easy. The real skill comes from kiting (attack - step back), casting R on the right target at the right time, and using Hawkshot wisely to gather information.",
+   "tavan": "A master Ashe steps between every auto attack to deal damage without being touched, fires R from fog of war or unseen angles, tracks the jungler with Hawkshot to keep her lane safe, and saves R before objectives to initiate fights.",
+   "guclu": [
+    "Continuous slow with attacks: excels at chasing and kiting",
+    "Global stun and engage with R",
+    "Strong early poke with W",
+    "Information and vision with E (Hawkshot)"
+   ],
+   "zayif": [
+    "No mobility skills",
+    "Vulnerable to divers and assassins",
+    "Long cooldown when R misses",
+    "Shields and Cleanse effects negate R"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "güçlü",
+    "not": "600 attack range is longer than most marksmen in the early game; poke with W and zone the enemy from the wave. Track the jungle with Hawkshot at Level 2."
+   },
+   {
+    "evre": "First Recall",
+    "durum": "güçlü",
+    "not": "Around 1100 gold, Berserker's Greaves + Noonquiver is a major power spike; time your first recall accordingly."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Gains global pick potential and laning engage power with R."
+   },
+   {
+    "evre": "Mid and Late Game",
+    "durum": "güçlü",
+    "not": "Look for frequent picks as R's cooldown decreases; provide continuous backline slowing in teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Avoid leashing your jungler if possible: control the level 1 bush and scout the jungle with Hawkshot at level 2.",
+     "Space your auto attacks to dodge enemy skillshots and avoid drawing minion aggro."
+    ]
+   },
+   {
+    "evre": "Level 2-5",
+    "yap": [
+     "W is your main poke tool: zone enemies from the wave with its wide cone and slow. Using W excessively will drain your mana.",
+     "Taking Q at Level 2 can be better if your melee support is ready to engage.",
+     "Use Hawkshot at Level 2 to reveal the enemy jungle; track early-ganking junglers at their Red Brambleback."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Use R to initiate in lane when the enemy jungler or support lacks vision/control.",
+     "Freeze the wave close to your tower after your power spike, but don't let it grow too large."
+    ]
+   }
+  ],
+  "dalga": [
+   "Time your first recall around your power spike (Berserker's Greaves + Noonquiver).",
+   "After your power spike, freeze the wave close to your tower; enemies will be forced to walk up and get punished by your slows.",
+   "Hit both the wave and the enemy simultaneously with W; but avoid spending mana solely on minions.",
+   "Push the wave before objectives and check the objective area with Hawkshot."
+  ],
+  "takas": [
+   {
+    "ad": "Kiting",
+    "aciklama": "Attack, step back away from the enemy the moment the attack fires, then attack again. Since every attack slows, melee champions cannot catch up to you."
+   },
+   {
+    "ad": "Q stacks",
+    "aciklama": "Each attack grants a Focus stack for 4 seconds; Q can be activated at 4 stacks. Q resets the attack timer: using Q immediately after an attack grants an extra attack."
+   },
+   {
+    "ad": "W poke",
+    "aciklama": "W's damage comes from the first hit; it is strongest for laning poke and zone control. W applies a critical slow."
+   },
+   {
+    "ad": "Closest target",
+    "aciklama": "In teamfights, hit the closest target to you instead of diving, stepping back together with your team while attacking."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Safe trade",
+    "tuslar": [
+     "W",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Poke with W, stack Q with attacks, boost damage with Q, and continue attacking while stepping back.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Attack - Q reset",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Use Q immediately after the attack fires: the attack timer resets, instantly delivering a second attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hawkshot - R pick",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "Find the target with Hawkshot, fire R from fog of war or an unseen angle; R cast from long range stuns longer.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Defensive R",
+    "tuslar": [
+     "R",
+     "AA"
+    ],
+    "aciklama": "Fire R point-blank at an enemy diving you; stun them and disengage with your slow.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q resets the attack timer; used right after an attack, it grants an extra attack.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R scales with distance",
+    "aciklama": "R's stun duration increases from 1 to 3.5 seconds based on distance traveled, and the arrow speeds up over time. Long-range R stuns longer and arrives faster.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Fire R from fog of war",
+    "aciklama": "Visible cross-map trajectories are easy to dodge; cast R from fog of war or outside enemy vision.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R target selection",
+    "aciklama": "Target enemies lacking mobility or with dash abilities on cooldown. Avoid targeting enemies with Cleanse, Quicksilver Sash, or Banshee's Veil.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hold R before objectives",
+    "aciklama": "Do not waste R within 60 seconds before Baron or Dragon spawns; you will need it for the objective fight.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R slows nearby enemies",
+    "aciklama": "R deals identical splash damage and slows enemies surrounding the primary target; the effect is centered on the hit champion, not the impact point.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hawkshot reveals everything",
+    "aciklama": "Hawkshot grants vision along its flight path and reveals a 1000-unit area for 5 seconds at its destination; you get assists for revealed enemies. Holds up to 2 charges.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Flat damage reduction is effective against Q",
+    "aciklama": "Q's five-arrow flurry hits individually per arrow; flat damage reduction per hit (e.g., certain armor items) weakens Q.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Critical strikes double the slow",
+    "aciklama": "Critical strikes double Ashe's slow; on Ashe, crits grant stronger slows and bonus attack damage rather than extra damage on the strike itself.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Jhin",
+     "plan": "Makes the lane difficult with long-range poke and roots; focus on his support instead."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Prevent early snowballing; poke so he cannot catch axes and avoid trades."
+    },
+    {
+     "sampiyon": "Varus",
+     "plan": "His poke and R lock you down; position alongside your support."
+    },
+    {
+     "sampiyon": "Miss Fortune",
+     "plan": "High burst damage; focus on her teammates and stay out of her R range."
+    },
+    {
+     "sampiyon": "Seraphine",
+     "plan": "Forces a tough lane with long-range poke; focus on her teammates."
+    },
+    {
+     "sampiyon": "Bard",
+     "plan": "Hard to escape from; picking a more mobile marksman is recommended."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Ezreal",
+     "plan": "Space your attacks to dodge his Qs; apply pressure with your range and slows."
+    },
+    {
+     "sampiyon": "Zeri",
+     "plan": "Catch her with your slow; stay clear of her Qs."
+    },
+    {
+     "sampiyon": "Jinx",
+     "plan": "Apply pressure early with your range and W poke."
+    },
+    {
+     "sampiyon": "Xayah",
+     "plan": "Position to dodge her feathers and poke from range."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Do not dive in teamfights; hit the target closest to you and step back together with your team while attacking.",
+   "Anticipate enemy engages; protect yourself with your slow and R.",
+   "Look for fights when R is up; farm and scale when R is on cooldown or behind.",
+   "Don't be the first to die in fights: Ashe is a backline champion."
+  ],
+  "makro": [
+   "R's cooldown is 60 seconds at max rank; look for frequent pick opportunities.",
+   "Use Hawkshot to check objective fights, flanking enemies, and general map vision.",
+   "Track early-ganking junglers at their Red Brambleback; against full-clearing junglers, hold Hawkshot until you learn their pathing."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kiting",
+    "hedef": "Repeatedly practice attack-move step mechanics in Practice Tool; learn to step without cancelling your attack animation."
+   },
+   {
+    "adim": "2. Q reset",
+    "hedef": "Press Q immediately after an attack fires to observe the extra attack."
+   },
+   {
+    "adim": "3. Long-range R",
+    "hedef": "Cast R at dummies from various distances; observe how stun duration scales with distance."
+   },
+   {
+    "adim": "4. Hawkshot usage",
+    "hedef": "Make it a habit to cast Hawkshot along the enemy jungler's likely path at the start of the match."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on not casting R at targets with Cleanse/QSS and saving it before objectives."
+   }
+  ],
+  "hatalar": [
+   "Leashing the jungler and missing the opportunity to scout the level 2 jungle.",
+   "Taking Magical Footwear and delaying your actual boot power spike.",
+   "Casting R on targets with Cleanse, Quicksilver Sash, or available dashes.",
+   "Casting R along visible sightlines or right before major objectives.",
+   "Dying first in teamfights."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ashe (ability mechanics)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ashe"
+   },
+   {
+    "ad": "Lionel's Challenger Ashe Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-19-lionels-challenger-ashe-guide-your-kiting-fantasy-618023"
+   },
+   {
+    "ad": "Master Ashe Guide by Trixiefix (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/master-ashe-guide-patch-14-13-628910"
+   },
+   {
+    "ad": "Vapora's Guide to Ashe (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/vaporas-guide-to-ashe-510645"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 symbol next to combos and tips opens the source it is based on. Numerical values are subject to patch changes."
+ },
+ "kaynak": "226db42a457a4608"
+}
