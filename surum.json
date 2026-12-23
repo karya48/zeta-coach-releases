@@ -1,6 +1,6 @@
 {
-  "version": "2.0.87",
+  "version": "2.0.88",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "444ad3f1c28b631c84a8d18fbfd2e36fe48e9fe519dfa697dbd3b9de24d7ca93",
-  "notes": "Koç yorumları: rakip etiketi ve rakip doğrulaması güçlendirildi, item önerilerine neden eklendi, yapay zeka yanıt süresi sınırlandı, övgü açılışları çeşitlendi."
+  "sha256": "3f84a50cda1c5d8c278e7437aff3f1fc62f7b33931c18a3e1d68424b8e060196",
+  "notes": "Item önerileri artık rakip takımın gerçek durumuna göre gerekçeli: zırh/büyü direnci sayılarla, iyileştirici, tank, suikastçi, nişancı ve kendi şampiyonun ölçeklenmesi. Koç yanıtlarında 30 sn sınırı kaldırıldı, hızlı model korunuyor."
 }
