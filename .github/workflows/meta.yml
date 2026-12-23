@@ -43,7 +43,7 @@ jobs:
           ELLE: ${{ inputs.lig }}
         run: |
           case "$ELLE" in ust|normal|alt) L="$ELLE";;
-            *) case $(( $(date -u +%H) / 3 % 4 )) in 2) L=normal;; 3) L=alt;; *) L=ust;; esac;;
+            *) case $(( 10#$(date -u +%H) / 3 % 4 )) in 2) L=normal;; 3) L=alt;; *) L=ust;; esac;;
           esac
           echo "Lig grubu: $L"; echo "lig=$L" >> "$GITHUB_OUTPUT"
       - name: Önceki veriyi hazırla
