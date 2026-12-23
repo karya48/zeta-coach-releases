@@ -1,6 +1,6 @@
 {
-  "version": "2.1.7",
+  "version": "2.1.8",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "fdeceb8edb9c998b67a289861152a484339444a9cbbd07bdb8d1e55adc0b8f2b",
-  "notes": "Overlay: Tab kilit görevi görür. Tab basılıyken kartlar sürüklenir ve kartın altındaki düğmeyle Sabit ya da Tab seçilir; Tab bırakılınca kartlar kilitlenir, oyunda yanlışlıkla dokunulmaz. Ayarlardaki 'Item kartını sabitle' ve düzenleme modu düğmesi kaldırıldı."
+  "sha256": "47ba38e0ba2f5c2efc46c637e680eee1bb3de52a0e86db8d91ae7f2728c7f330",
+  "notes": "Koçum: şampiyon havuzu önerilerinde rol dışı şampiyonlar (ör. destek için Skarner, Zoe) çıkmaz. Beni Öv / Beni Göm: her durum için çok sayıda farklı cümle, her seferinde farklı seçilir. Yapay zekaya rol uydurmaması söylenir (ormanda oynanan maç destek diye yorumlanmaz). Gemini anlık yoğunken bir kez otomatik yeniden dener."
 }
