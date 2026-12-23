@@ -1,6 +1,8 @@
 name: Meta topla
 
-# Her 3 saatte bir birden çok sunucunun (EUW, KR, NA, EUNE, TR) Master+ dereceli maçlarını toplayıp veri/ klasörüne kaydeder.
+# Her 3 saatte bir birden çok sunucunun (EUW, KR, NA, EUNE, TR) dereceli maçlarını toplayıp veri/ klasörüne kaydeder.
+# Lig grupları sırayla toplanır (tek Riot anahtarının limiti bölünmesin diye): dört turun ikisi üst lig
+# (Master, Grandmaster, Challenger), biri normal lig (Altın–Elmas), biri alt lig (Demir–Gümüş).
 # Riot anahtarı depo ayarlarındaki gizli değişkenden (RIOT_API_KEY) gelir; hiçbir dosyaya yazılmaz.
 # Toplayıcı (arac/zc-toplayici) kaynak depodan derlenip buraya otomatik kopyalanır.
 on:
@@ -11,6 +13,9 @@ on:
       zincir:
         description: "Bundan sonra kaç tur daha otomatik başlatılsın (zamanlayıcı çalışmazsa yedek)"
         default: "0"
+      lig:
+        description: "Lig grubu (boşsa saate göre sıradaki): ust / normal / alt"
+        default: ""
   push:
     paths:
       - .github/workflows/meta.yml
@@ -32,6 +37,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: Toplayıcıyı hazırla
         run: cp arac/zc-toplayici ./zc && chmod +x ./zc
+      - name: Lig grubunu seç
+        id: lig
+        env:
+          ELLE: ${{ inputs.lig }}
+        run: |
+          case "$ELLE" in ust|normal|alt) L="$ELLE";;
+            *) case $(( $(date -u +%H) / 3 % 4 )) in 2) L=normal;; 3) L=alt;; *) L=ust;; esac;;
+          esac
+          echo "Lig grubu: $L"; echo "lig=$L" >> "$GITHUB_OUTPUT"
       - name: Önceki veriyi hazırla
         run: |
           mkdir -p calisma/meta veri
@@ -42,15 +56,16 @@ jobs:
           ZETA_DATA_DIR: ${{ github.workspace }}/calisma
           ZETA_PLATFORM: euw1,kr,na1,eun1,tr1
           ZETA_SURE: 55m
+          ZETA_LIG: ${{ steps.lig.outputs.lig }}
         run: ./zc --toplayici
       - name: Kaydet
         run: |
           cp calisma/meta/meta_*.json veri/ 2>/dev/null || true
-          cp calisma/meta/seen.json veri/ 2>/dev/null || true
+          cp calisma/meta/seen*.json veri/ 2>/dev/null || true
           git config user.name "zeta-meta-bot"
           git config user.email "zeta-meta-bot@users.noreply.github.com"
           git add veri
-          git commit -m "Meta güncellendi" || exit 0
+          git commit -m "Meta güncellendi (${{ steps.lig.outputs.lig }})" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
       - name: Sonraki turu başlat (zincir)
         if: always() && github.event_name != 'schedule'
