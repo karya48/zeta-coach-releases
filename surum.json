@@ -1,6 +1,6 @@
 {
-  "version": "2.0.91",
+  "version": "2.0.92",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "bc14485342c254e66a9c3ad470d2f21e4c019ac22b357995965d606ab8070d83",
-  "notes": "Item önerileri takım arkadaşlarının itemlerine bağlandı: aynı itemi tekrar önermez, takımdaki büyü direnci ve zırh eksiğini kapatır. Altın farkına ve yaklaşan Baron ya da ejder zamanlamasına göre öncelik değişir."
+  "sha256": "6a9f6a64b8165feb1d294031aa14c0a9765b92fe7e67cbd9b1e38b919ad0e89c",
+  "notes": "Şampiyon listesinde 'Sadece mevcut meta' filtresi eklendi; meta dışı şampiyonlar soluk görünür. Mantık senaryo testleri denetime eklendi."
 }
