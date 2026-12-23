@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "83d6f598fe5b39fcffcf81c0033878553ee910edb43eb369b57cdbfb554f7a0b",
-  "notes": "Oyun içi kayıt yenilendi: (1) Program bilgisayarı kendisi ölçer (ekran kartı kodlayıcısı, deneme kaydı, bellek, disk) ve kaliteyi seçer; uyarı yalnızca yetersiz bilgisayarlarda görünür. (2) Ölümlerin yanında kill, çoklu kill, ejder, Baron ve kule anları da kaydedilir. (3) Ctrl+Shift+K: son 30 saniyeyi kaydet. (4) Klip kütüphanesi: türe göre filtre, maça göre gruplama, favoriler, disk kullanımı ve 10 GB otomatik temizlik (favoriler silinmez)."
+  "sha256": "989f4f6077ab59bedf957aa620845dfb7e6f07ebba37970acfd2404b6efc6f36",
+  "notes": "Düzeltme: klip temizliğinde ayar okunamazsa çökme olasılığı giderildi. Yayın betiği artık testler geçmeden yayın yapmıyor."
 }
