@@ -1,6 +1,6 @@
 {
-  "version": "2.2.12",
+  "version": "2.2.13",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9cd85ca59e77a08cf6247a7ab9664d020c7cc68811f05c79ed1643037a5e1bd1",
-  "notes": "Ayarlardaki ve build sayfasındaki onay kutuları düzgün görünüyor. Büyü önerisinde ikinci en yaygın ikili de oranıyla gösteriliyor (ör. destekte Flash + Şifa ya da Flash + Tutuştur)."
+  "sha256": "a5bfbb95c115cf9dcc83fb11301209b784998676c3bc9c68305a7e45d9e32f05",
+  "notes": "Zeta Coach arka planda beklenmedik şekilde kapanırsa pencere bağlantısız kalmaz: uygulama kendiliğinden yeniden açılır. Çökme olursa nedeni kaydedilir ve sorun raporuna eklenir. 'Failed to fetch' yerine anlaşılır bir ileti gösterilir."
 }
