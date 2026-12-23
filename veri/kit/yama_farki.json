@@ -1,7 +1,7 @@
 {
  "surum": "16.24.1",
- "onceki": "16.23.1",
  "dil": "tr_TR",
+ "yamaSayisi": 10,
  "sampiyonlar": {
   "Ekko": {
    "ad": "Ekko",
@@ -12,9 +12,20 @@
      "ad": "Can yenileme",
      "eski": 9,
      "yeni": 8,
-     "yon": -1
+     "yon": -1,
+     "yama": "16.24.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "Q",
+     "ad": "Kurmalı Kapan",
+     "eski": "50/60/70/80/90",
+     "yeni": "40/50/60/70/80",
+     "yon": 1,
+     "yama": "16.18.1"
     }
-   ]
+   ],
+   "yeni": false
   },
   "Leona": {
    "ad": "Leona",
@@ -25,9 +36,11 @@
      "ad": "Zırh",
      "eski": 43,
      "yeni": 38,
-     "yon": -1
+     "yon": -1,
+     "yama": "16.24.1"
     }
-   ]
+   ],
+   "yeni": false
   },
   "MonkeyKing": {
    "ad": "Wukong",
@@ -39,9 +52,19 @@
      "ad": "Burgaç",
      "eski": "130/110/90",
      "yeni": "130/120/110",
-     "yon": -1
+     "yon": -1,
+     "yama": "16.24.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Can yenileme",
+     "eski": 3.5,
+     "yeni": 5.5,
+     "yon": 1,
+     "yama": "16.21.1"
     }
-   ]
+   ],
+   "yeni": false
   },
   "Nocturne": {
    "ad": "Nocturne",
@@ -52,9 +75,36 @@
      "ad": "Seviye başına zırh",
      "eski": 4.2,
      "yeni": 4.6,
-     "yon": 1
+     "yon": 1,
+     "yama": "16.24.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "R",
+     "ad": "Paranoya",
+     "eski": "140/115/90",
+     "yeni": "160/130/100",
+     "yon": -1,
+     "yama": "16.19.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 655,
+     "yeni": 640,
+     "yon": -1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Zırh",
+     "eski": 38,
+     "yeni": 36,
+     "yon": -1,
+     "yama": "16.17.1"
     }
-   ]
+   ],
+   "yeni": false
   },
   "Ziggs": {
    "ad": "Ziggs",
@@ -65,9 +115,2095 @@
      "ad": "Mana",
      "eski": 480,
      "yeni": 420,
-     "yon": -1
+     "yon": -1,
+     "yama": "16.24.1"
     }
-   ]
+   ],
+   "yeni": false
+  },
+  "Azir": {
+   "ad": "Azir",
+   "key": "268",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Menzil",
+     "eski": 525,
+     "yeni": 550,
+     "yon": 1,
+     "yama": "16.23.1"
+    }
+   ],
+   "yeni": false
+  },
+  "KSante": {
+   "ad": "K'Sante",
+   "key": "897",
+   "degisim": [
+    {
+     "tur": "bedel",
+     "tus": "W",
+     "ad": "Yolaçan",
+     "eski": "45/50/55/60/65",
+     "yeni": "45",
+     "yon": 1,
+     "yama": "16.23.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "W",
+     "ad": "Yolaçan",
+     "eski": "40/45/50/55/60",
+     "yeni": "45/50/55/60/65",
+     "yon": -1,
+     "yama": "16.20.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Quinn": {
+   "ad": "Quinn",
+   "key": "133",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "tus": "Q",
+     "ad": "Kör Eden Saldırı",
+     "metin": "Yetenek açıklaması değişti",
+     "yama": "16.23.1"
+    },
+    {
+     "tur": "mekanik",
+     "tus": "W",
+     "ad": "Keskin Duyular",
+     "metin": "Yetenek açıklaması değişti",
+     "yama": "16.23.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Syndra": {
+   "ad": "Syndra",
+   "key": "134",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "E",
+     "ad": "Zayıflara Acıma",
+     "eski": "15",
+     "yeni": "17/16.5/16/15.5/15",
+     "yon": -1,
+     "yama": "16.23.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "E",
+     "ad": "Zayıflara Acıma",
+     "eski": "50",
+     "yeni": "60",
+     "yon": -1,
+     "yama": "16.23.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "W",
+     "ad": "İrade Gücü",
+     "eski": "12/11/10/9/8",
+     "yeni": "13/12/11/10/9",
+     "yon": -1,
+     "yama": "16.18.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Kayle": {
+   "ad": "Kayle",
+   "key": "10",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "Q",
+     "ad": "Işığın Hükmü",
+     "eski": "12/11/10/9/8",
+     "yeni": "10/9.5/9/8.5/8",
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "R",
+     "ad": "Yüce Adalet",
+     "eski": "160/120/80",
+     "yeni": "140/110/80",
+     "yon": 1,
+     "yama": "16.22.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Mel": {
+   "ad": "Mel",
+   "key": "800",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 630,
+     "yeni": 590,
+     "yon": -1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına can",
+     "eski": 99,
+     "yeni": 107,
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Mana",
+     "eski": 480,
+     "yeni": 455,
+     "yon": -1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına zırh",
+     "eski": 5.2,
+     "yeni": 5.4,
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı gücü",
+     "eski": 54,
+     "yeni": 52,
+     "yon": -1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına saldırı hızı",
+     "eski": 2.5,
+     "yeni": 2.75,
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "Q",
+     "ad": "Pırıltılı Salvo",
+     "eski": "70/75/80/85/90",
+     "yeni": "60/65/70/75/80",
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "mekanik",
+     "tus": "Q",
+     "ad": "Pırıltılı Salvo",
+     "metin": "Yetenek açıklaması değişti",
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "W",
+     "ad": "Ret",
+     "eski": "38/35/33/29/26",
+     "yeni": "30/28.5/27/25.5/24",
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "W",
+     "ad": "Ret",
+     "eski": "80/60/40/20/0",
+     "yeni": "100/75/50/25/0",
+     "yon": -1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "mekanik",
+     "tus": "W",
+     "ad": "Ret",
+     "metin": "Yetenek açıklaması değişti",
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "E",
+     "ad": "Güneş Kapanı",
+     "eski": "50/60/70/80/90",
+     "yeni": "40/50/60/70/80",
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "R",
+     "ad": "Altın Tutulma",
+     "eski": "120/100/80",
+     "yeni": "120/90/60",
+     "yon": 1,
+     "yama": "16.22.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Thresh": {
+   "ad": "Thresh",
+   "key": "412",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı gücü",
+     "eski": 56,
+     "yeni": 54,
+     "yon": -1,
+     "yama": "16.22.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Viktor": {
+   "ad": "Viktor",
+   "key": "112",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına can",
+     "eski": 100,
+     "yeni": 105,
+     "yon": 1,
+     "yama": "16.22.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Hareket hızı",
+     "eski": 335,
+     "yeni": 330,
+     "yon": -1,
+     "yama": "16.21.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Zaahen": {
+   "ad": "Zaahen",
+   "key": "904",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "Q",
+     "ad": "Darkin Mızrağı",
+     "eski": "10/9/8/7/6",
+     "yeni": "8/7.5/7/6.5/6",
+     "yon": 1,
+     "yama": "16.22.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Darius": {
+   "ad": "Darius",
+   "key": "122",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "Q",
+     "ad": "Biçen Balta",
+     "eski": "9/8/7/6/5",
+     "yeni": "9/7.75/6.5/5.25/4",
+     "yon": 1,
+     "yama": "16.21.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Jinx": {
+   "ad": "Jinx",
+   "key": "222",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 630,
+     "yeni": 610,
+     "yon": -1,
+     "yama": "16.21.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "LeeSin": {
+   "ad": "Lee Sin",
+   "key": "64",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "W",
+     "ad": "Koruma Güdüsü / Demir İrade",
+     "eski": "7",
+     "yeni": "8",
+     "yon": -1,
+     "yama": "16.21.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Locke": {
+   "ad": "Locke",
+   "key": "805",
+   "degisim": [
+    {
+     "tur": "bedel",
+     "tus": "W",
+     "ad": "Ruh Yangını",
+     "eski": "50/55/60/65/70",
+     "yeni": "60/65/70/75/80",
+     "yon": -1,
+     "yama": "16.21.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 655,
+     "yeni": 620,
+     "yon": -1,
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Sion": {
+   "ad": "Sion",
+   "key": "14",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına can",
+     "eski": 87,
+     "yeni": 95,
+     "yon": 1,
+     "yama": "16.21.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Cassiopeia": {
+   "ad": "Cassiopeia",
+   "key": "69",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 630,
+     "yeni": 610,
+     "yon": -1,
+     "yama": "16.20.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Mana",
+     "eski": 480,
+     "yeni": 450,
+     "yon": -1,
+     "yama": "16.20.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "E",
+     "ad": "İkiz Diş",
+     "eski": "40",
+     "yeni": "45",
+     "yon": -1,
+     "yama": "16.18.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Khazix": {
+   "ad": "Kha'Zix",
+   "key": "121",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "tus": "E",
+     "ad": "Çullan",
+     "metin": "Yetenek açıklaması değişti",
+     "yama": "16.20.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Mordekaiser": {
+   "ad": "Mordekaiser",
+   "key": "82",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "R",
+     "ad": "Ölüler Âlemi",
+     "eski": "140/120/100",
+     "yeni": "120/110/100",
+     "yon": 1,
+     "yama": "16.20.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "E",
+     "ad": "Ecelin Eli",
+     "eski": "18/16/14/12/10",
+     "yeni": "16/14/12/10/8",
+     "yon": 1,
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Swain": {
+   "ad": "Swain",
+   "key": "50",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Zırh",
+     "eski": 25,
+     "yeni": 23,
+     "yon": -1,
+     "yama": "16.20.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 31,
+     "yeni": 34,
+     "yon": 1,
+     "yama": "16.20.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "W",
+     "ad": "İmparatorluğun Gözü",
+     "eski": "22/21/20/19/18",
+     "yeni": "20/19/18/17/16",
+     "yon": 1,
+     "yama": "16.20.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Vayne": {
+   "ad": "Vayne",
+   "key": "67",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Can yenileme",
+     "eski": 4,
+     "yeni": 5.5,
+     "yon": 1,
+     "yama": "16.20.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "Q",
+     "ad": "Takla",
+     "eski": "46/42/38/34/30",
+     "yeni": "30",
+     "yon": 1,
+     "yama": "16.20.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 550,
+     "yeni": 580,
+     "yon": 1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına can",
+     "eski": 103,
+     "yeni": 98,
+     "yon": -1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına saldırı hızı",
+     "eski": 3.3,
+     "yeni": 2.8,
+     "yon": -1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Can yenileme",
+     "eski": 3.5,
+     "yeni": 4,
+     "yon": 1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "Q",
+     "ad": "Takla",
+     "eski": "30",
+     "yeni": "46/42/38/34/30",
+     "yon": -1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Aatrox": {
+   "ad": "Aatrox",
+   "key": "266",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "W",
+     "ad": "Cehennem Prangası",
+     "eski": "20/18/16/14/12",
+     "yeni": "18/16.5/15/13.5/12",
+     "yon": 1,
+     "yama": "16.19.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Draven": {
+   "ad": "Draven",
+   "key": "119",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı gücü",
+     "eski": 62,
+     "yeni": 64,
+     "yon": 1,
+     "yama": "16.19.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Fiora": {
+   "ad": "Fiora",
+   "key": "114",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına can",
+     "eski": 99,
+     "yeni": 105,
+     "yon": 1,
+     "yama": "16.19.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Lillia": {
+   "ad": "Lillia",
+   "key": "876",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Zırh",
+     "eski": 22,
+     "yeni": 24,
+     "yon": 1,
+     "yama": "16.19.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Ryze": {
+   "ad": "Ryze",
+   "key": "13",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına zırh",
+     "eski": 4.2,
+     "yeni": 4.7,
+     "yon": 1,
+     "yama": "16.19.1"
+    },
+    {
+     "tur": "bedel",
+     "tus": "E",
+     "ad": "Büyü Akışı",
+     "eski": "35/45/55/65/75",
+     "yeni": "40/50/60/70/80",
+     "yon": -1,
+     "yama": "16.19.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Vi": {
+   "ad": "Vi",
+   "key": "254",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı gücü",
+     "eski": 63,
+     "yeni": 61,
+     "yon": -1,
+     "yama": "16.19.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Bard": {
+   "ad": "Bard",
+   "key": "432",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Zırh",
+     "eski": 34,
+     "yeni": 32,
+     "yon": -1,
+     "yama": "16.18.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına zırh",
+     "eski": 5,
+     "yeni": 4.7,
+     "yon": -1,
+     "yama": "16.18.1"
+    }
+   ],
+   "yeni": false
+  },
+  "MasterYi": {
+   "ad": "Master Yi",
+   "key": "11",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına zırh",
+     "eski": 4.5,
+     "yeni": 5,
+     "yon": 1,
+     "yama": "16.18.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Nautilus": {
+   "ad": "Nautilus",
+   "key": "111",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı gücü",
+     "eski": 61,
+     "yeni": 58,
+     "yon": -1,
+     "yama": "16.18.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Seraphine": {
+   "ad": "Seraphine",
+   "key": "147",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "E",
+     "ad": "Sert Ritim",
+     "eski": "11/10.5/10/9.5/9",
+     "yeni": "11",
+     "yon": -1,
+     "yama": "16.18.1"
+    }
+   ],
+   "yeni": false
+  },
+  "AurelionSol": {
+   "ad": "Aurelion Sol",
+   "key": "136",
+   "degisim": [
+    {
+     "tur": "bedel",
+     "tus": "Q",
+     "ad": "Işığın Nefesi",
+     "eski": "35/40/45/50/55",
+     "yeni": "30/35/40/45/50",
+     "yon": 1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "W",
+     "ad": "Astral Seyahat",
+     "eski": "22/20.5/19/17.5/16",
+     "yeni": "22/20/18/16/14",
+     "yon": 1,
+     "yama": "16.17.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Leblanc": {
+   "ad": "LeBlanc",
+   "key": "7",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına saldırı hızı",
+     "eski": 2.35,
+     "yeni": 1.5,
+     "yon": -1,
+     "yama": "16.17.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Xerath": {
+   "ad": "Xerath",
+   "key": "101",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 596,
+     "yeni": 575,
+     "yon": -1,
+     "yama": "16.17.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Akshan": {
+   "ad": "Akshan",
+   "key": "166",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Aphelios": {
+   "ad": "Aphelios",
+   "key": "523",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Ashe": {
+   "ad": "Ashe",
+   "key": "22",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Belveth": {
+   "ad": "Bel'Veth",
+   "key": "200",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına can",
+     "eski": 110,
+     "yeni": 105,
+     "yon": -1,
+     "yama": "16.16.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Can",
+     "eski": 610,
+     "yeni": 580,
+     "yon": -1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına can",
+     "eski": 105,
+     "yeni": 110,
+     "yon": 1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Mana",
+     "eski": 60,
+     "yeni": 45,
+     "yon": -1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Zırh",
+     "eski": 32,
+     "yeni": 28,
+     "yon": -1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına zırh",
+     "eski": 4.7,
+     "yeni": 5,
+     "yon": 1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı gücü",
+     "eski": 60,
+     "yeni": 55,
+     "yon": -1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı hızı",
+     "eski": 0.85,
+     "yeni": 0.67,
+     "yon": -1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "Q",
+     "ad": "Hiçlik Akını",
+     "eski": "1",
+     "yeni": "4/3.25/2.5/1.75/1",
+     "yon": -1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "E",
+     "ad": "Asil Girdap",
+     "eski": "20/19/18/17/16",
+     "yeni": "24/21/18/15/12",
+     "yon": 0,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "mekanik",
+     "tus": "R",
+     "ad": "Ebedi Şölen",
+     "metin": "Yetenek açıklaması değişti",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Caitlyn": {
+   "ad": "Caitlyn",
+   "key": "51",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Camille": {
+   "ad": "Camille",
+   "key": "164",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Mana",
+     "eski": 339,
+     "yeni": 375,
+     "yon": 1,
+     "yama": "16.16.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "W",
+     "ad": "Keskin Çelme",
+     "eski": "15/14/13/12/11",
+     "yeni": "12/11.5/11/10.5/10",
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Corki": {
+   "ad": "Corki",
+   "key": "42",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Ezreal": {
+   "ad": "Ezreal",
+   "key": "81",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Graves": {
+   "ad": "Graves",
+   "key": "104",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Jhin": {
+   "ad": "Jhin",
+   "key": "202",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Kaisa": {
+   "ad": "Kai'Sa",
+   "key": "145",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Kalista": {
+   "ad": "Kalista",
+   "key": "429",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Kindred": {
+   "ad": "Kindred",
+   "key": "203",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "KogMaw": {
+   "ad": "Kog'Maw",
+   "key": "96",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Lucian": {
+   "ad": "Lucian",
+   "key": "236",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "MissFortune": {
+   "ad": "Miss Fortune",
+   "key": "21",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Poppy": {
+   "ad": "Poppy",
+   "key": "78",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Mana",
+     "eski": 280,
+     "yeni": 300,
+     "yon": 1,
+     "yama": "16.16.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Saldırı gücü",
+     "eski": 60,
+     "yeni": 56,
+     "yon": -1,
+     "yama": "16.16.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "Can yenileme",
+     "eski": 8,
+     "yeni": 9,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Samira": {
+   "ad": "Samira",
+   "key": "360",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Senna": {
+   "ad": "Senna",
+   "key": "235",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Sivir": {
+   "ad": "Sivir",
+   "key": "15",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Smolder": {
+   "ad": "Smolder",
+   "key": "901",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Tristana": {
+   "ad": "Tristana",
+   "key": "18",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 28,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Twitch": {
+   "ad": "Twitch",
+   "key": "29",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Varus": {
+   "ad": "Varus",
+   "key": "110",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Xayah": {
+   "ad": "Xayah",
+   "key": "498",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Yunara": {
+   "ad": "Yunara",
+   "key": "804",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Zeri": {
+   "ad": "Zeri",
+   "key": "221",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Büyü direnci",
+     "eski": 30,
+     "yeni": 33,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Alistar": {
+   "ad": "Alistar",
+   "key": "12",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Hareket hızı",
+     "eski": 330,
+     "yeni": 335,
+     "yon": 1,
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Jade_Ahri": {
+   "ad": "Ahri",
+   "key": "60103",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Alistar": {
+   "ad": "Alistar",
+   "key": "60012",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Amumu": {
+   "ad": "Amumu",
+   "key": "60032",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Anivia": {
+   "ad": "Anivia",
+   "key": "60034",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Annie": {
+   "ad": "Annie",
+   "key": "60001",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Ashe": {
+   "ad": "Ashe",
+   "key": "60022",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Blitzcrank": {
+   "ad": "Blitzcrank",
+   "key": "60053",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Brand": {
+   "ad": "Brand",
+   "key": "60063",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Chogath": {
+   "ad": "Cho'Gath",
+   "key": "60031",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Corki": {
+   "ad": "Corki",
+   "key": "60042",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_DrMundo": {
+   "ad": "Dr. Mundo",
+   "key": "60036",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Evelynn": {
+   "ad": "Evelynn",
+   "key": "60028",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Ezreal": {
+   "ad": "Ezreal",
+   "key": "60081",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Fiddlesticks": {
+   "ad": "Fiddlesticks",
+   "key": "60009",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Gangplank": {
+   "ad": "Gangplank",
+   "key": "60041",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Garen": {
+   "ad": "Garen",
+   "key": "60086",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Gragas": {
+   "ad": "Gragas",
+   "key": "60079",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Heimerdinger": {
+   "ad": "Heimerdinger",
+   "key": "60074",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Janna": {
+   "ad": "Janna",
+   "key": "60040",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_JarvanIV": {
+   "ad": "Jarvan IV",
+   "key": "60059",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Jax": {
+   "ad": "Jax",
+   "key": "60024",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Karthus": {
+   "ad": "Karthus",
+   "key": "60030",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Kassadin": {
+   "ad": "Kassadin",
+   "key": "60038",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Katarina": {
+   "ad": "Katarina",
+   "key": "60055",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Kayle": {
+   "ad": "Kayle",
+   "key": "60010",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_KogMaw": {
+   "ad": "Kog'Maw",
+   "key": "60096",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_LeeSin": {
+   "ad": "Lee Sin",
+   "key": "60064",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Leona": {
+   "ad": "Leona",
+   "key": "60089",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Lulu": {
+   "ad": "Lulu",
+   "key": "60117",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Lux": {
+   "ad": "Lux",
+   "key": "60099",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Malphite": {
+   "ad": "Malphite",
+   "key": "60054",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Malzahar": {
+   "ad": "Malzahar",
+   "key": "60090",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_MasterYi": {
+   "ad": "Master Yi",
+   "key": "60011",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_MissFortune": {
+   "ad": "Miss Fortune",
+   "key": "60021",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Morgana": {
+   "ad": "Morgana",
+   "key": "60025",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Nasus": {
+   "ad": "Nasus",
+   "key": "60075",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Nidalee": {
+   "ad": "Nidalee",
+   "key": "60076",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Nunu": {
+   "ad": "Nunu ve Willump",
+   "key": "60020",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Olaf": {
+   "ad": "Olaf",
+   "key": "60002",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Pantheon": {
+   "ad": "Pantheon",
+   "key": "60080",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Rammus": {
+   "ad": "Rammus",
+   "key": "60033",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Ryze": {
+   "ad": "Ryze",
+   "key": "60013",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Shaco": {
+   "ad": "Shaco",
+   "key": "60035",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Singed": {
+   "ad": "Singed",
+   "key": "60027",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Sion": {
+   "ad": "Sion",
+   "key": "60014",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Sivir": {
+   "ad": "Sivir",
+   "key": "60015",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Skarner": {
+   "ad": "Skarner",
+   "key": "60072",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Sona": {
+   "ad": "Sona",
+   "key": "60037",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Soraka": {
+   "ad": "Soraka",
+   "key": "60016",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Taric": {
+   "ad": "Taric",
+   "key": "60044",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Teemo": {
+   "ad": "Teemo",
+   "key": "60017",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Tristana": {
+   "ad": "Tristana",
+   "key": "60018",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Tryndamere": {
+   "ad": "Tryndamere",
+   "key": "60023",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_TwistedFate": {
+   "ad": "Twisted Fate",
+   "key": "60004",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Twitch": {
+   "ad": "Twitch",
+   "key": "60029",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Vayne": {
+   "ad": "Vayne",
+   "key": "60067",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Veigar": {
+   "ad": "Veigar",
+   "key": "60045",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Warwick": {
+   "ad": "Warwick",
+   "key": "60019",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Wukong": {
+   "ad": "Wukong",
+   "key": "60062",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Jade_Zilean": {
+   "ad": "Zilean",
+   "key": "60026",
+   "degisim": [
+    {
+     "tur": "yeni",
+     "metin": "Yeni şampiyon",
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": true
+  },
+  "Volibear": {
+   "ad": "Volibear",
+   "key": "106",
+   "degisim": [
+    {
+     "tur": "bekleme",
+     "tus": "Q",
+     "ad": "Şimşek Darbesi",
+     "eski": "14/13/12/11/10",
+     "yeni": "12/11.5/11/10.5/10",
+     "yon": 1,
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": false
+  },
+  "Zac": {
+   "ad": "Zac",
+   "key": "154",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "Seviye başına zırh",
+     "eski": 4.7,
+     "yeni": 5.2,
+     "yon": 1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "bekleme",
+     "tus": "E",
+     "ad": "Elastik Sapan",
+     "eski": "22/19/16/13/10",
+     "yeni": "21/18/15/12/9",
+     "yon": 1,
+     "yama": "16.15.1"
+    }
+   ],
+   "yeni": false
   }
  },
  "itemler": {
@@ -76,9 +2212,496 @@
    "degisim": [
     {
      "tur": "mekanik",
-     "metin": "Item açıklaması değişti"
+     "metin": "Item açıklaması değişti",
+     "yama": "16.24.1"
+    },
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "4015": {
+   "ad": "Çetrefil",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.23.1"
+    }
+   ]
+  },
+  "773134": {
+   "ad": "Hırpalayan",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.23.1"
+    },
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.21.1"
+    }
+   ]
+  },
+  "1086": {
+   "ad": "Doran'ın Yayı",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 8,
+     "yeni": 7,
+     "yon": -1,
+     "yama": "16.22.1"
+    }
+   ]
+  },
+  "2501": {
+   "ad": "Savaş Beyinin Kanzırhı",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 30,
+     "yeni": 40,
+     "yon": 1,
+     "yama": "16.22.1"
+    }
+   ]
+  },
+  "3008": {
+   "ad": "Açgözlü Çizmeleri",
+   "degisim": [
+    {
+     "tur": "fiyat",
+     "eski": 1000,
+     "yeni": 1100,
+     "yon": -1,
+     "yama": "16.21.1"
+    }
+   ]
+  },
+  "3168": {
+   "ad": "Ebedi Yol",
+   "degisim": [
+    {
+     "tur": "fiyat",
+     "eski": 1000,
+     "yeni": 1100,
+     "yon": -1,
+     "yama": "16.21.1"
+    }
+   ]
+  },
+  "773005": {
+   "ad": "Atma'nın Mızrağı",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatCritChanceMod",
+     "eski": 0.15,
+     "yeni": 0.18,
+     "yon": 1,
+     "yama": "16.21.1"
+    }
+   ]
+  },
+  "773064": {
+   "ad": "Doğanın Kudreti",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPRegenMod",
+     "eski": 4,
+     "yeni": 8,
+     "yon": 1,
+     "yama": "16.20.1"
+    }
+   ]
+  },
+  "773065": {
+   "ad": "Ruh Gömleği",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPRegenMod",
+     "eski": 0.8,
+     "yeni": 4,
+     "yon": 1,
+     "yama": "16.20.1"
+    }
+   ]
+  },
+  "773083": {
+   "ad": "Warmog'un Zırhı",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPRegenMod",
+     "eski": 2,
+     "yeni": 6,
+     "yon": 1,
+     "yama": "16.20.1"
+    }
+   ]
+  },
+  "3109": {
+   "ad": "Şövalyenin Adağı",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.19.1"
+    }
+   ]
+  },
+  "323109": {
+   "ad": "Şövalyenin Adağı",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.19.1"
+    }
+   ]
+  },
+  "3865": {
+   "ad": "Dünya Atlası",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPPoolMod",
+     "eski": 30,
+     "yeni": 0,
+     "yon": -1,
+     "yama": "16.19.1"
+    }
+   ]
+  },
+  "773512": {
+   "ad": "Zz'Rot Kapısı",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.19.1"
+    }
+   ]
+  },
+  "223033": {
+   "ad": "Fani Hatıratı",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 30,
+     "yeni": 40,
+     "yon": 1,
+     "yama": "16.17.1"
+    }
+   ]
+  },
+  "223036": {
+   "ad": "Dominik Efendi'nin Hürmetleri",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 30,
+     "yeni": 45,
+     "yon": 1,
+     "yama": "16.17.1"
+    }
+   ]
+  },
+  "223095": {
+   "ad": "Fırtınabiçen",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "PercentAttackSpeedMod",
+     "eski": 0.2,
+     "yeni": 0.25,
+     "yon": 1,
+     "yama": "16.17.1"
+    }
+   ]
+  },
+  "3095": {
+   "ad": "Fırtınabiçen",
+   "degisim": [
+    {
+     "tur": "fiyat",
+     "eski": 3000,
+     "yeni": 3200,
+     "yon": -1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "PercentAttackSpeedMod",
+     "eski": 0.2,
+     "yeni": 0.25,
+     "yon": 1,
+     "yama": "16.17.1"
+    }
+   ]
+  },
+  "6610": {
+   "ad": "Yarık Gökyüzü",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPPoolMod",
+     "eski": 450,
+     "yeni": 400,
+     "yon": -1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 45,
+     "yeni": 40,
+     "yon": -1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPPoolMod",
+     "eski": 400,
+     "yeni": 450,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "773084": {
+   "ad": "Zindelik Broşu",
+   "degisim": [
+    {
+     "tur": "fiyat",
+     "eski": 2650,
+     "yeni": 2250,
+     "yon": 1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPPoolMod",
+     "eski": 430,
+     "yeni": 500,
+     "yon": 1,
+     "yama": "16.17.1"
+    }
+   ]
+  },
+  "773154": {
+   "ad": "Wriggle'ın Feneri",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "PercentAttackSpeedMod",
+     "eski": 0,
+     "yeni": 0.3,
+     "yon": 1,
+     "yama": "16.17.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 25,
+     "yeni": 0,
+     "yon": -1,
+     "yama": "16.17.1"
+    }
+   ]
+  },
+  "223071": {
+   "ad": "Kara Balta",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 40,
+     "yeni": 45,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "226610": {
+   "ad": "Yarık Gökyüzü",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatHPPoolMod",
+     "eski": 350,
+     "yeni": 400,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "3006": {
+   "ad": "Savaşçı Çizmeleri",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "PercentAttackSpeedMod",
+     "eski": 0.25,
+     "yeni": 0.3,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "3068": {
+   "ad": "Günateşi Kalkanı",
+   "degisim": [
+    {
+     "tur": "fiyat",
+     "eski": 2700,
+     "yeni": 2800,
+     "yon": -1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "3071": {
+   "ad": "Kara Balta",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 40,
+     "yeni": 45,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "3077": {
+   "ad": "Tiamat",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatPhysicalDamageMod",
+     "eski": 20,
+     "yeni": 25,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "3085": {
+   "ad": "Runaan'ın Kasırgası",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "PercentMovementSpeedMod",
+     "eski": 0.04,
+     "yeni": 0.05,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "3172": {
+   "ad": "Bakır-Çinko Çizmeler",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "PercentAttackSpeedMod",
+     "eski": 0.4,
+     "yeni": 0.45,
+     "yon": 1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "3173": {
+   "ad": "Zincirli Eziciler",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "FlatSpellBlockMod",
+     "eski": 30,
+     "yeni": 25,
+     "yon": -1,
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "773085": {
+   "ad": "Runaan'ın Kasırgası",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.16.1"
+    }
+   ]
+  },
+  "222065": {
+   "ad": "Shurelya'nın Savaş Şarkısı",
+   "degisim": [
+    {
+     "tur": "mekanik",
+     "metin": "Item açıklaması değişti",
+     "yama": "16.15.1"
+    }
+   ]
+  },
+  "223032": {
+   "ad": "Yun Tal Yabanokları",
+   "degisim": [
+    {
+     "tur": "istatistik",
+     "ad": "PercentAttackSpeedMod",
+     "eski": 0.4,
+     "yeni": 0.45,
+     "yon": 1,
+     "yama": "16.15.1"
+    }
+   ]
+  },
+  "2520": {
+   "ad": "Hisaryıkan",
+   "degisim": [
+    {
+     "tur": "fiyat",
+     "eski": 3200,
+     "yeni": 3000,
+     "yon": 1,
+     "yama": "16.15.1"
+    }
+   ]
+  },
+  "3032": {
+   "ad": "Yun Tal Yabanokları",
+   "degisim": [
+    {
+     "tur": "fiyat",
+     "eski": 3100,
+     "yeni": 3000,
+     "yon": 1,
+     "yama": "16.15.1"
+    },
+    {
+     "tur": "istatistik",
+     "ad": "PercentAttackSpeedMod",
+     "eski": 0.4,
+     "yeni": 0.45,
+     "yon": 1,
+     "yama": "16.15.1"
     }
    ]
   }
- }
+ },
+ "onceki": "16.14.1"
 }
