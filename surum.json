@@ -1,6 +1,6 @@
 {
-  "version": "2.0.90",
+  "version": "2.0.91",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3a7ac719f8ed0f1e59e04252b9d8ba3e084e70a05f2d055ab4f3b48ad9bc34f2",
-  "notes": "Item önerileri artık rakibin tamamladığı itemlere göre de karşı önerir: koruma itemi (delme ve patlama), kritik itemi (zırh ve can), Ağır Yaralar (can çalma düşer)."
+  "sha256": "bc14485342c254e66a9c3ad470d2f21e4c019ac22b357995965d606ab8070d83",
+  "notes": "Item önerileri takım arkadaşlarının itemlerine bağlandı: aynı itemi tekrar önermez, takımdaki büyü direnci ve zırh eksiğini kapatır. Altın farkına ve yaklaşan Baron ya da ejder zamanlamasına göre öncelik değişir."
 }
