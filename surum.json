@@ -1,6 +1,6 @@
 {
-  "version": "2.2.13",
+  "version": "2.2.14",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a5bfbb95c115cf9dcc83fb11301209b784998676c3bc9c68305a7e45d9e32f05",
-  "notes": "Zeta Coach arka planda beklenmedik şekilde kapanırsa pencere bağlantısız kalmaz: uygulama kendiliğinden yeniden açılır. Çökme olursa nedeni kaydedilir ve sorun raporuna eklenir. 'Failed to fetch' yerine anlaşılır bir ileti gösterilir."
+  "sha256": "1bfb43cb2e721ff52ce285e4bb15b7701ce38405feb4e2f6b423626fc22e8105",
+  "notes": "Hata Klipleri artık maç maç: her maç şampiyon görseliyle bir kart, tıklayınca o maçın ölüm, kill ve objektif klipleri. Alt koridorda iki koridor rakibine ölmek artık 'rakip dolaştı' sayılmıyor: 'Koridor savaşı (2'ye 2)' ya da nişancın düştüyse '2'ye 1 kaldın' olarak, ona uygun ipuçlarıyla gösteriliyor. Yuumi gibi özel durumlu rakipler için ek ipucu."
 }
