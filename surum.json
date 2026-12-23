@@ -1,6 +1,6 @@
 {
-  "version": "2.2.6",
+  "version": "2.2.7",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "bb8c5bf87eab9a75583a848fe9601c60976ebbdfab9fadc8764dec149db6c5c6",
-  "notes": "Maç sonu tekrardan klip özelliği kapatıldı (tekrar penceresi zıplıyor, kamera yanlış yerde kalıyor, bilgisayarı uzun süre meşgul ediyordu); klipler artık yalnızca oyun içi kayıt motoruyla. Eski açık ayar etkisiz, oyunun ayar dosyasına dokunulmuyor."
+  "sha256": "00fb1708a81d44cc98591c9db047c1552d459574298c6fd062a6b760b8df2ded",
+  "notes": "Geliştirici paneli parolası yenilendi (yalnızca özet programda)."
 }
