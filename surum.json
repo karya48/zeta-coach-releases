@@ -1,6 +1,6 @@
 {
-  "version": "2.0.96",
+  "version": "2.0.97",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "66ee96e356425114654286f8d959363219d28717d2632af017989735ad7dc3ff",
-  "notes": "Ana sayfadaki bağlantı ve meta veri kartları geliştirici paneline taşındı. Şampiyon counter'larına Doğal ve Master+ rozetleri eklendi."
+  "sha256": "9e64de2d2c67187861cc79f705c0acfbf638ca1632cb494aad7c591c614e66f0",
+  "notes": "Ana sayfadaki bağlantı kartları yerinde kaldı; yalnızca meta verisi kartı geliştirici paneline taşındı."
 }
