@@ -1,6 +1,6 @@
 {
-  "version": "2.1.10",
+  "version": "2.1.11",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "cfb2cd5f19393b5effaa96bb90170baab9f2365c715f7482c409f3e520eb9cfe",
-  "notes": "Item önerileri: mağazada olmayan ve Arena/Şamata'ya özel itemler (ör. Gaddarlık) Sihirdar Vadisi önerisine girmez; durumsal öneriler yalnızca SR maçlarında gerçekten alınan itemlerden gelir."
+  "sha256": "52d14c3d6899d9e9bde1caa3d385fb8b7a539123f9967654afa18e77509320f3",
+  "notes": "Rehber'e 'Önerilen ayarlar' sekmesi: hızlı kullanım, saldırı-hareket ve vur-kaç, kamera, arayüz, görüntü ve fare ayarları adım adım, menü adları Türkçe ve İngilizce."
 }
