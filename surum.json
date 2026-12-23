@@ -1,6 +1,6 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3d7835068644e02e212ac0c9f97e671cc8026bacaafcc95109d61e81d1263ea8",
-  "notes": "Kayıt motoru 2. inceleme: parçalar artık zaman damgası sıfırlanmadan kaydediliyor (birleştirmede zaman geri sıçramıyor), klip başlangıcı anahtar kareye hizalandı (ölüm anı klipte tam doğru yerde), canlı veri kısa süre yanıt vermezse kayıt yarıda kesilmiyor, her maç ayrı geçici klasör, 5.1/7.1 kulaklıkta stereo ses, 24 bit ses çıkışı desteği, ses aygıtı değişince sessizlikle bekleyip yeniden bağlanma, oyun sırasında sistem ölçümü engellendi, hata kaydı ilerleme satırlarıyla dolmuyor."
+  "sha256": "065e96860bd022714ba9c4e918c3ad0d42a8cf3bc488c7e338a69cce0aab3316",
+  "notes": "Genel inceleme: güncelleme önce ayrı dosyaya indiriliyor (bekleyen güncelleme varken yeni sürüm çıkarsa yarım dosya kurulmuyor), çöken istemcinin eski lockfile'ı yeniden bağlanmayı engellemiyor, otomatik ban'da iki Zeta kullanıcısı aynı şampiyonda sürekli yer değiştirmiyor ve elle işaretlenen ban'a dokunulmuyor, Şamata oyun içinde ve ARAM Clash seçim ekranında doğru tanınıyor, toplayıcı Şamata maçlarını doğru sırayla topluyor."
 }
