@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "989f4f6077ab59bedf957aa620845dfb7e6f07ebba37970acfd2404b6efc6f36",
-  "notes": "Düzeltme: klip temizliğinde ayar okunamazsa çökme olasılığı giderildi. Yayın betiği artık testler geçmeden yayın yapmıyor."
+  "sha256": "fe32694586f1b4b49bafc632cb343d52d98e63a42def22085f81a186e993d095",
+  "notes": "Oyun içi kayıt artık oyun sesini de kaydeder (Windows ses çıkışının kopyası). Ses yakalanamazsa kayıt sessiz devam eder, görüntü kesilmez."
 }
