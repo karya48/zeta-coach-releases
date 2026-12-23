@@ -1,6 +1,6 @@
 {
-  "version": "2.1.9",
+  "version": "2.1.10",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9855b9ffa38f1b7384fd1a6fed2ce8d679282caef88325096d32c750c7e49ffc",
-  "notes": "Meta: lig filtresi (Üst lig / Normal lig / Alt lig). Şamata: en çok kazandıran augment'ler simgeleriyle; şampiyon detayında o şampiyonun augment'leri; üzerine gelince augment'in ne işe yaradığı uygulamanın dilinde (Türkçe/İngilizce) görünür. Koçum ban önerileri kaynağına göre rozetli (senin maçların / doğal counter / üst lig) ve doğru gerekçeli."
+  "sha256": "cfb2cd5f19393b5effaa96bb90170baab9f2365c715f7482c409f3e520eb9cfe",
+  "notes": "Item önerileri: mağazada olmayan ve Arena/Şamata'ya özel itemler (ör. Gaddarlık) Sihirdar Vadisi önerisine girmez; durumsal öneriler yalnızca SR maçlarında gerçekten alınan itemlerden gelir."
 }
