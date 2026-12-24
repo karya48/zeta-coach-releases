@@ -1,6 +1,6 @@
 {
-  "version": "2.2.21",
+  "version": "2.2.22",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a4bf570870c3a2edc70d5f068a38ed3cde8cb3df8b3385da115066218ba6a35e",
-  "notes": "Topluluk için kapalı deneme altyapısı."
+  "sha256": "9c4c3c60ef5724bbf9bfe1aaa9a526c96a93c6b72f86b1a0127a42f43754e2aa",
+  "notes": "Ana sayfada geliştirici için aktif kullanıcı sayacı (anonim)."
 }
