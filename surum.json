@@ -1,6 +1,6 @@
 {
-  "version": "2.2.23",
+  "version": "2.2.24",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "b8a9b951a8c7d072b11d25217210252a3819724d04d0e3e23a9cf9ee6372bc57",
-  "notes": "Kullanıcı sayacı dakikada bir güncellenir."
+  "sha256": "370cbdd2975056c6c4d54d42946e61f088f61b21b55ac68413e2541f0e88128c",
+  "notes": "Bilgi testi şıkları artık üst üste binmiyor. Tier hesabı kazanma oranına dayanıyor; çok seçilen ama az kazanan şampiyonlar artık S görünmüyor. Meta sayfasında maç sayısı yalnızca geliştirici panelinde."
 }
