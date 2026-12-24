@@ -1,6 +1,6 @@
 {
-  "version": "2.2.18",
+  "version": "2.2.19",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c45f80011b4dc352a9ff637aa8eb2833569a879b3c910433753ed1ea008a5cda",
-  "notes": "Güvenlik güncellemesi: arayüze katı güvenlik politikası (dışarıdan kod çalıştırılamaz), kaydedilen API anahtarları ve topluluk oturumu artık Windows tarafından şifreli saklanıyor, yerel bağlantı anahtarı daha güvenli karşılaştırılıyor."
+  "sha256": "83ee487fa8be506e2a1ec859a6b499dac713c109ca98f1879fc9345fed609f2d",
+  "notes": "Önemli düzeltme: Türkçe kullanımda maç bitince Zeta Coach'un aniden kapanmasına yol açan hata giderildi (maç sonu raporunda oyun modu adı sonsuz döngüye giriyordu)."
 }
