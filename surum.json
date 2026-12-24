@@ -1,6 +1,6 @@
 {
-  "version": "2.2.16",
+  "version": "2.2.17",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c67bf3e8dd2c73a5e3a5514bbdb631a3d481d1a14b7791c5fdf4688f2b8d32ba",
-  "notes": "Toplulukta paylaşılan klipler 30 gün sonra kendiliğinden silinir; paylaşım ekranında bu artık yazıyor."
+  "sha256": "1cc457527d99ed055ff2baafdc3f0b455f47175a22a8a4ca64027312c1e1a9db",
+  "notes": "Zaten açıkken Zeta Coach'a tekrar tıklayınca açılan pencere hemen kapanmıyor (çökme korumasındaki bir hata düzeltildi). Favoriler görünümü düzenlendi."
 }
