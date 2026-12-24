@@ -1,6 +1,6 @@
 {
-  "version": "2.2.15",
+  "version": "2.2.16",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "7c99afc0d4ac42bf3337e95d39fb4579f708fc6480a0fb22517d59da0b72d42c",
-  "notes": "Yama numaraları Riot'un duyurduğu adla gösteriliyor (16.24 yerine 26.24). Ana sayfada 'League istemcisi' yerine kısaca 'İstemci'."
+  "sha256": "c67bf3e8dd2c73a5e3a5514bbdb631a3d481d1a14b7791c5fdf4688f2b8d32ba",
+  "notes": "Toplulukta paylaşılan klipler 30 gün sonra kendiliğinden silinir; paylaşım ekranında bu artık yazıyor."
 }
