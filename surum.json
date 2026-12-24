@@ -1,6 +1,6 @@
 {
-  "version": "2.2.17",
+  "version": "2.2.18",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "1cc457527d99ed055ff2baafdc3f0b455f47175a22a8a4ca64027312c1e1a9db",
-  "notes": "Zaten açıkken Zeta Coach'a tekrar tıklayınca açılan pencere hemen kapanmıyor (çökme korumasındaki bir hata düzeltildi). Favoriler görünümü düzenlendi."
+  "sha256": "c45f80011b4dc352a9ff637aa8eb2833569a879b3c910433753ed1ea008a5cda",
+  "notes": "Güvenlik güncellemesi: arayüze katı güvenlik politikası (dışarıdan kod çalıştırılamaz), kaydedilen API anahtarları ve topluluk oturumu artık Windows tarafından şifreli saklanıyor, yerel bağlantı anahtarı daha güvenli karşılaştırılıyor."
 }
