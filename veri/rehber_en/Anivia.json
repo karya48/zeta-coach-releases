@@ -1,0 +1,390 @@
+{
+ "id": "Anivia",
+ "yama": "26.24",
+ "kit": "6dca311d580a1bf3",
+ "kimlik": "A zone-control mage who splits the map with her wall and has a second life with her egg.",
+ "plan": [
+  "Q (Flash Frost) deals damage and Chills (slows) enemies it passes through. At max range or upon reactivation, it detonates and stuns.",
+  "E deals significantly more damage to Chilled enemies; always cast E on a Chilled target.",
+  "R grows over time; upon reaching full size, it Chills enemies inside. R drains mana while active.",
+  "Passive: Upon taking lethal damage, you transform into an egg; if the egg survives, you revive with full health."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Throw Q and reactivate it to detonate next to the enemy; cast E on the stunned and Chilled enemy.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Catch with wall",
+   "tuslar": [
+    "Q",
+    "W",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Place W wall behind the enemy while Q travels toward them; the enemy cannot retreat and gets caught in the detonation.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Full-size R",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "Open R beforehand; once it reaches full size, enemies inside become Chilled and E deals significantly more damage.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Cutoff with wall",
+   "aciklama": "Blocking an escaping enemy's path with W, especially when fleeing under turret, guarantees a kill."
+  },
+  {
+   "baslik": "Pre-cast R",
+   "aciklama": "R Chills when it reaches full size; open it slightly before rather than in the middle of a fight."
+  },
+  {
+   "baslik": "Detonation timing",
+   "aciklama": "If you don't manually detonate Q, it explodes at max range; reactivate it right as it passes next to the enemy escaping it."
+  },
+  {
+   "baslik": "Egg safety",
+   "aciklama": "If the egg is broken, you die; do not rely on your egg when the enemy has burst damage."
+  }
+ ],
+ "hatalar": [
+  "Misplacing W and blocking a teammate's path.",
+  "Leaving R active and running out of mana.",
+  "Casting E on an unchilled target."
+ ],
+ "guc": [
+  "Level 6: Waveclear and zone control with R.",
+  "Keeping R active for extended periods with mana items.",
+  "Late game: Teamfight control with wall and R."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Anivia is a mage who stands as one of the map's strongest zone controllers. She stuns from range with Q, builds an impassable ice wall with W, deals double damage to Chilled enemies with E, and melts waves and enemies with R's expanding storm. Her passive (egg) forgives one death. In the right hands, she dictates where the enemy team can walk; however, lacking mobility, her positioning is everything.",
+   "zorluk": "Hard",
+   "ogrenme": "Detonating Q at the right moment and landing the Q-E timing for double damage is the first step. Utilizing the wall (W) properly, especially to interrupt dashes, is the champion's most difficult skill.",
+   "tavan": "A master Anivia blocks enemy escape routes with the wall to force them into Q, interrupts dashes mid-air, pushes enemies back into her storm with R and W, fits two double-damage Es into a single rotation, and splits the enemy team in half during objective fights with her wall.",
+   "guclu": [
+    "Unique zone control and dash interruption with Wall (W)",
+    "Extremely fast waveclear and AoE damage with R",
+    "Second chance with passive egg",
+    "Burst damage with Q stun and double-damage E"
+   ],
+   "zayif": [
+    "Zero mobility; vulnerable to assassins",
+    "Early game mana issues",
+    "Abilities are slow and predictable; mobile enemies can dodge",
+    "Not suited for solo side-lane pushing"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Focus on last hitting and enemy mistakes; with Electrocute and Ignite, you can punish mistakes starting from level 2."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Waveclear and zone control arrive with R; you can trap enemies inside the storm with R + W."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Clear waves quickly and move with your jungler; zone objectives with your wall."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "Dictate enemy team movement in teamfights with your wall and storm."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Last hit and wait for the enemy to step into range or for your jungler's gank.",
+     "Harass melee champions with basic attacks.",
+     "Level 2 combo: attack - E - attack - Q - attack - attack - E (surprise trade with Electrocute and Ignite)."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Cast Q and E back-to-back so they hit simultaneously; deal damage before the enemy can trade back.",
+     "Be extremely cautious against assassins (Zed, Fizz, LeBlanc) while Q is on cooldown."
+    ]
+   },
+   {
+    "evre": "Post-level 6",
+    "yap": [
+     "Clear waves quickly with R; monitor your mana, a manaless Anivia is no threat.",
+     "Push the enemy back into the storm with R + W, followed by double-damage E and Q."
+    ]
+   }
+  ],
+  "dalga": [
+   "Drop R on the wave and wait for it to reach full size; the expanded storm deals triple tick damage.",
+   "By placing the wall next to the turret, you can block the enemy wave and pull it under turret to safely last hit.",
+   "You can break an enemy freeze with one or two wall blocks.",
+   "Do not push the wave unless your jungler is nearby or the enemy jungler and support are spotted; stay in the mid lane."
+  ],
+  "takas": [
+   {
+    "ad": "Simultaneous Q-E",
+    "aciklama": "Throw Q and cast E just as Q is about to hit the enemy; if both land together, E deals double damage and the enemy cannot react. The Chill effect from Q must still be active when E hits."
+   },
+   {
+    "ad": "Weave attacks",
+    "aciklama": "Weave in a basic attack into every combo when possible; this triggers Electrocute or Phase Rush."
+   },
+   {
+    "ad": "Q with Wall",
+    "aciklama": "Block the enemy's path with the wall to force them to walk into Q, or knock them into Q with the wall."
+   },
+   {
+    "ad": "Mana tracking",
+    "aciklama": "When out of mana, you can neither waveclear nor trade; secure blue buff whenever possible."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q-E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Throw Q, cast E as Q approaches the enemy: both hit simultaneously and E deals double damage.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Level 2 surprise",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Early surprise trade with Electrocute and Ignite: weave E and Q between auto attacks.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Trapped in the storm",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Drop R on the enemy, block their escape path with W to knock them back into the storm; the fully formed storm Chills, E deals double damage, stun with Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Double E",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "E"
+    ],
+    "aciklama": "Chill with Q and cast E; once R reaches full size, the enemy is Chilled again, cast a second double-damage E as soon as its cooldown resets.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Dash interruption",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "Interrupt an enemy dash mid-way by placing a wall in their path (e.g., Lee Sin Q2, Zac E, Pantheon, Rek'Sai). The champion's most difficult mechanic.",
+    "seviye": "uzman",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Wall interrupts channels",
+    "aciklama": "The wall displaces enemies standing on it and can interrupt channeled abilities such as Teleport, Recall, and Taliyah R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Wall does not block vision",
+    "aciklama": "The wall is impassable terrain but does not block vision; you can still see and cast abilities on enemies behind it. Spell shields do not block the wall either.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Wall displaces",
+    "aciklama": "Champions hit by the wall are displaced approximately 120 units to the side; with proper placement, you can shove the enemy in your desired direction (into the storm or into Q).",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E does not go on cooldown if canceled",
+    "aciklama": "If the target becomes untargetable, dies, or leaves vision during E's cast time, E is canceled, costing no mana and not going on cooldown.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "If Chill expires mid-air",
+    "aciklama": "If the Chill debuff expires while E is mid-air, double damage will not apply; Q's slow lasts 3 seconds, ensure E hits before this duration ends.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Storm trail reveals stealth",
+    "aciklama": "R's slow visual effect reveals even invisible enemies; you can track champions like Akali, Evelynn, and Twitch inside the storm.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Moving away from the storm",
+    "aciklama": "R cancels if you move too far from the storm, run out of mana, or get hit by crowd control that interrupts channels. However, Zhonya's Hourglass does not cancel the storm.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Teleport continues during Egg",
+    "aciklama": "Channeling Teleport continues while in egg form, whereas other channels are interrupted. Egg breaks tethers.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Weak early but easily blinks over your wall and Q with his R. Apply early pressure, save your wall for escape post-level 6."
+    },
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Easily reaches you with her pack mates and dash. Try to interrupt her dash with the wall, throw Q after her dash."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Zhonya's Hourglass and Mejai's path recommended; negate his R with Zhonya's."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Punishes you and the map with wall hops and roams; rush an early Zhonya's."
+    },
+    {
+     "sampiyon": "Syndra",
+     "plan": "Outranges you and has high burst damage. Consider mitigating her R with Banshee's Veil."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Long-range poke exceeds your range; preserve your HP and play for wave pressure post-6."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Try to block her Sleepy Trouble Bubble (E) with the wall; stay patient against her long-range poke."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Reaches you by dashing through the wave; try to interrupt her dash chain with the wall."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Malzahar",
+     "plan": "Lacks mobility; easily trap him with storm and wall."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Punish him with wall and storm once his Sanguine Pool ends."
+    },
+    {
+     "sampiyon": "Tristana",
+     "plan": "Interrupt her Rocket Jump with the wall and catch her with Q."
+    },
+    {
+     "sampiyon": "Ziggs",
+     "plan": "Favorable matchup statistically; clear the wave quickly with R."
+    },
+    {
+     "sampiyon": "Ryze",
+     "plan": "Short-ranged; poke with Q-E and block his approach with the wall."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay in range to follow up CC when your team engages: keep the enemy team locked down with Q, W, and R.",
+   "When the enemy engages, peel for the priority target or delay the enemy backline with your wall and storm.",
+   "In objective fights (Dragon, Baron), block enemy approach routes with the wall and establish zone control with Q.",
+   "You can also melt objectives (Dragon, Baron) quickly with R and E."
+  ],
+  "makro": [
+   "Avoid solo pushing side lanes; do not push unless your jungler is nearby or the enemy jungler and support are spotted.",
+   "Stay in mid lane as much as possible; if your bot lane has to rotate mid, pick up side waves.",
+   "If the wave is frozen under the enemy turret, look for deep vision or assist your jungler.",
+   "Only take turret plates when there is nothing else to do and you are safe."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q-E timing",
+    "hedef": "In Practice Tool, throw Q at a dummy and cast E so both land simultaneously; observe the double damage."
+   },
+   {
+    "adim": "2. Q detonation",
+    "hedef": "Practice manually detonating Q as it passes beside a moving dummy to land the stun."
+   },
+   {
+    "adim": "3. Wall displacement",
+    "hedef": "Practice placing the wall directly on a dummy to shove it in your intended direction."
+   },
+   {
+    "adim": "4. Dash interruption",
+    "hedef": "Practice how the wall interrupts dashes with a friend or using a Blast Cone."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on managing your mana and not pushing the wave when your jungler is away."
+   }
+  ],
+  "hatalar": [
+   "Pushing the wave when your jungler is absent and enemies are missing.",
+   "Attempting to solo split push in a side lane.",
+   "Running completely out of mana, unable to either waveclear or trade.",
+   "Using Wall haphazardly instead of holding it for disengage or dash interrupts.",
+   "Stepping forward against assassins while Q is on cooldown."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Anivia (ability details)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Anivia"
+   },
+   {
+    "ad": "Challenger Anivia guide by Poliko (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/606139"
+   },
+   {
+    "ad": "ArticunoGod's Anivia Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/6-10-updated-freelo-anivia-guide-mid-top-468008"
+   },
+   {
+    "ad": "Mobalytics: Anivia guide and matchups",
+    "url": "https://mobalytics.gg/lol/champions/anivia/counters/mid"
+   },
+   {
+    "ad": "Anivia matchup statistics (u.gg)",
+    "url": "https://u.gg/lol/champions/anivia/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-elo guides, and the wiki; written in Zeta Coach's own words. The 📎 icon next to combos and tips opens the corresponding source. Numeric values are subject to change with patches."
+ },
+ "kaynak": "5acbfb9770347f41"
+}

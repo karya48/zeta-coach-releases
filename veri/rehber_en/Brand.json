@@ -1,0 +1,376 @@
+{
+ "id": "Brand",
+ "yama": "26.24",
+ "kit": "c98e4db3c0d92ca5",
+ "kimlik": "A mage with extremely strong area-of-effect damage who chains his abilities to detonate enemies with his passive.",
+ "plan": [
+  "Passive: Your abilities ignite the target, stacking up to 3 times. At 3 stacks, it detonates after 2 seconds, dealing massive area damage.",
+  "Q alone only deals damage; if the target is ablaze, it stuns. Therefore, do not use Q at the start of a combo, but after applying Blaze.",
+  "W deals increased damage to ablaze units; E spreads over a wider area from an ablaze target.",
+  "R launches a bouncing fireball that bounces up to 5 times between enemies or Brand, prioritizing completing passive stacks on champions."
+ ],
+ "kombolar": [
+  {
+   "ad": "Classic stun",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Ignite with E, then stun with Q. The safest combo for a guaranteed hit.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long-range stun",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Cast W on the enemy, then stun with Q while the ablaze enemy tries to escape the explosion.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Full burst",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "Stun with E and Q, guarantee your W, and detonate the passive with R; in teamfights, throw R into the crowd so it bounces many times.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Passive detonation",
+   "aciklama": "When 3 stacks are reached on a champion, it detonates shortly after, dealing damage to everyone around them; extremely powerful in crowded fights."
+  },
+  {
+   "baslik": "R bounce",
+   "aciklama": "R also bounces back to you if there are few nearby enemies; against a single enemy, stand close to them to increase bounces."
+  },
+  {
+   "baslik": "E waveclear",
+   "aciklama": "Casting E on an ablaze minion doubles its spread radius; use it to clear waves quickly."
+  },
+  {
+   "baslik": "Mana refund",
+   "aciklama": "You refund mana when killing an ablaze target."
+  }
+ ],
+ "hatalar": [
+  "Casting Q before applying Blaze, missing the stun.",
+  "Casting W on a moving enemy without calculating its delay.",
+  "Casting R at an isolated enemy from long range, wasting the bounces."
+ ],
+ "guc": [
+  "Level 3: E-Q stun.",
+  "Level 6: AoE damage with R.",
+  "Teamfight burst with the first AP item."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Brand is a mage with extremely high area-of-effect damage who relies on his Blaze passive; he is played in support, mid, and even jungle. Every ability sets the enemy ablaze; against ablaze targets, Q stuns, W deals more damage, E spreads, and R prioritizes ablaze champions. Enemies reaching 3 Blaze stacks detonate shortly after. He can win fights single-handedly with R against grouped enemy teams; however, because he lacks mobility, he is very fragile against assassins and dives.",
+   "zorluk": "Moderate",
+   "ogrenme": "Setting enemies ablaze before Q for the stun (with E or W) and casting R into grouped enemies are the fundamental steps. Managing mana and positioning is the second step.",
+   "tavan": "A master Brand guarantees stuns with E - Q, sets up surprise stuns by casting Q and applying E while Q is mid-air, positions so R bounces back to himself, cancels channeled enemy abilities with stuns, and ignites the entire team with W + E spread in teamfights.",
+   "guclu": [
+    "Extremely high AoE damage and percent-health burn",
+    "Multi-target burst in teamfights with R",
+    "Reliable stun with E - Q",
+    "Strong poke and waveclear"
+   ],
+   "zayif": [
+    "Immobile: fragile against assassins and dives",
+    "Mana issues",
+    "Requires setting the target ablaze first for the Q stun",
+    "R effectiveness drops against spread-out enemies"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "güçlü",
+    "not": "Poking with W and stunning with E - Q is strong early game; as support, be aggressive before level 6 against engage supports like Alistar."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Extremely high burst damage in lane and skirmishes with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "You win fights with R and E spread when teams group up."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Percent burn is effective against tanks as well; but mispositioning means instant death."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Poke with W but watch your mana.",
+     "Cast W on the wave when the enemy is nearby and spread it to the enemy with E."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Basic combo: E - Q (stun) - W.",
+     "Save E/R + Q to interrupt with a stun when the enemy channels or starts their R (e.g. Qiyana, Fiddlesticks)."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Full all-in with E - Q - W - R; step closer to the enemy so R bounces back to you, then attack.",
+     "Clear the wave with W + E and join your jungler or objectives."
+    ]
+   }
+  ],
+  "dalga": [
+   "You clear waves quickly with W and E; E spreads with double radius on ablaze targets.",
+   "If playing jungle, clear camps quickly at level 2 by detonating three stacks with Q - W.",
+   "As support, poke by hitting both the wave and the enemy with W + E when the wave is pushed.",
+   "Balance your mana usage between waveclear and trading."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q",
+    "aciklama": "Ignite with E, immediately cast Q: Q stuns an ablaze target. The most reliable combo."
+   },
+   {
+    "ad": "Surprise stun",
+    "aciklama": "Cast Q and use E while Q is mid-air: when Q lands, the enemy is already ablaze and gets stunned."
+   },
+   {
+    "ad": "W poke",
+    "aciklama": "W detonates after a short delay; cast it where the enemy will walk. It deals extra damage to ablaze targets."
+   },
+   {
+    "ad": "Three stacks",
+    "aciklama": "An enemy with three Blaze stacks detonates after 2 seconds and takes percent-health damage; the same target cannot be detonated again within 4 seconds."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "E - Q - W",
+    "tuslar": [
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Ignite with E, stun with Q, W during the stun.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - E surprise",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Cast Q, ignite with E before Q lands; follow up with W and R on the stunned enemy, then auto attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "AoE damage",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Ignite grouped enemies with E and W, immediately R and Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "W"
+    ],
+    "aciklama": "If out of range, cast Q and Flash during the windup; E before Q lands and follow with W.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Self-bounce R",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Post-level 6 E - Q, followed by W - R; step forward so R bounces back to you, finish with auto attacks. On a single target, R bounces between you and the enemy to deal more damage.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "R bounces back to self",
+    "aciklama": "R's bounce priority: ablaze enemy champions, other enemy champions, other valid targets, and finally Brand himself. Against a single enemy, R bounces between you and the enemy, hitting them multiple times.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Blaze continues after death",
+    "aciklama": "Blaze continues dealing damage even if Brand dies.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E spread hits even during escape",
+    "aciklama": "Once E's spread starts, it lands even if enemies dash/walk away; the spread radius doubles on ablaze targets.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Cancel channels with stun",
+    "aciklama": "You can cancel enemy ultimates (like Qiyana, Fiddlesticks, Katarina) by stunning them with E/R + Q; save these abilities for them.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Mana restore",
+    "aciklama": "Killing an ablaze enemy or hitting any enemy with an ability restores mana.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Don't cast R into Fizz or Zed",
+    "aciklama": "R cast during Fizz's E or Zed's R can fizzle out; cast R after they use their abilities.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Qiyana",
+     "plan": "One of the toughest matchups in mid lane: you get rooted by river element and burst down. Post-level 6, cancel her R by stunning her with Q while she casts it."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "His E dodges your abilities; save E + Q or R + Q for after he uses his R/E."
+    },
+    {
+     "sampiyon": "Pyke",
+     "plan": "Catches you with hook and stealth; stay behind minions."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "Her engage catches you; punish her engage with E - Q, keep your distance."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "Can steal your R and catches you with engages; dodge his E chain."
+    },
+    {
+     "sampiyon": "Galio",
+     "plan": "Resistant to magic damage and his engage catches you; keep your distance."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Outranges you; conserve your health."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Alistar",
+     "plan": "Constantly poke and stun with E - Q before level 6."
+    },
+    {
+     "sampiyon": "Ryze",
+     "plan": "Favorable according to stats; use your range advantage."
+    },
+    {
+     "sampiyon": "Sion",
+     "plan": "Slow and large; percent-health burn melts him."
+    },
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Pressure early game by poking with W and E."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "Poke from distance and don't get caught by his E root."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Cast R when enemies group up; since R prioritizes ablaze champions, ignite them with E and W first.",
+   "Stay in the backline; save your stun to self-peel against enemy divers.",
+   "If about to die, unleash maximum damage quickly with R - E - W - Q.",
+   "In front-to-back fights, peel with E - Q, then follow up with W and R."
+  ],
+  "makro": [
+   "Clear waves quickly and join objective fights; Brand is most valuable in grouped teamfights.",
+   "Do not roam alone without vision; your lack of mobility makes you an easy target.",
+   "When enemies are spread out, focus a single target with E - Q - W instead of wasting R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "In Practice Tool, muscle-memory igniting with E and immediately stunning with Q."
+   },
+   {
+    "adim": "2. Q havadayken E",
+    "hedef": "Practice casting Q and applying E before Q lands to get the stun."
+   },
+   {
+    "adim": "3. R sekmesi",
+    "hedef": "Cast R at a single dummy and position yourself so it bounces back to you; count how many times it hits."
+   },
+   {
+    "adim": "4. W isabeti",
+    "hedef": "Hit moving dummies with W by predicting its delay."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "In your first 10 games, focus on never casting Q without applying Blaze first and staying in the backline against assassins."
+   }
+  ],
+  "hatalar": [
+   "Casting Q without Blaze applied, wasting the stun.",
+   "Wasting mana on poke and running out of mana during an all-in.",
+   "Standing on the frontline and getting caught by assassins.",
+   "Casting R on spread-out enemies or an isolated single target from long range."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Brand (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Brand"
+   },
+   {
+    "ad": "Brand Mid/APC Guide (MOBAFire, 25.20)",
+    "url": "https://www.mobafire.com/league-of-legends/build/brand-mid-apc-guide-patch-25-20-649510"
+   },
+   {
+    "ad": "Brand: Burning a path to Masters (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/in-progress-brand-14-burning-a-path-to-masters-634172"
+   },
+   {
+    "ad": "Mobalytics: Brand combos and matchups",
+    "url": "https://mobalytics.gg/lol/champions/brand/combos"
+   },
+   {
+    "ad": "CounterStats: Brand",
+    "url": "https://www.counterstats.net/league-of-legends/brand"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the source it is based on. Numerical values may change with patches."
+ },
+ "kaynak": "f172e5b1eb5bb7da"
+}

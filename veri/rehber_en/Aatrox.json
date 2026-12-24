@@ -1,0 +1,486 @@
+{
+ "id": "Aatrox",
+ "yama": "26.24",
+ "kit": "0bcb38fa36dc2821",
+ "kimlik": "A fighter who wins through extended trades, draining health as he lands the sweetspots of his Q. The core of mastery: hitting the enemy with the very tip of the blade on Q1 and Q2, and the center of the circle on Q3.",
+ "plan": [
+  "The sweetspot for Q1 and Q2 is the furthest edge, while for Q3 it is the center of the circle. Enemies hit by the sweetspot are briefly knocked up and take significantly more damage.",
+  "Cast W (chains) before your Qs: if the enemy cannot escape the chain zone, they are pulled back to the center. This makes it easier to land your Q sweetspots.",
+  "Your Passive (empowered attack) becomes ready periodically, dealing damage based on the enemy's max health and healing you. Initiate trades when your Passive is up.",
+  "E passively heals you for a portion of the damage you deal to champions; this healing is Aatrox's primary strength in extended fights."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q1",
+    "E",
+    "Q2",
+    "AA"
+   ],
+   "aciklama": "Land the edge of Q1, adjust the distance with E as the enemy runs away, and hit with the edge of Q2. Weave in an auto attack in between to use your Passive.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Chain lock",
+   "tuslar": [
+    "W",
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "aciklama": "Cast W; hit with your Qs while the enemy tries to leave the chain zone. If they cannot escape, they are pulled back to the center of the zone, right into the center of Q3.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Repositioning Q with E",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "E can be used during the cast animation of Q. If you dash with E right after pressing Q, the hit area dashes with you; this is the primary way to land the sweetspot on the enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Mid-air Flash",
+   "tuslar": [
+    "W",
+    "E",
+    "Q1",
+    "AA",
+    "Q2",
+    "AA",
+    "Q3",
+    "F"
+   ],
+   "aciklama": "One of the community's best-known advanced combos: using Flash during the cast time of Q3 to guarantee the sweetspot. Quickly chain W, E, Q1, then auto attack and Q2, auto attack and Q3.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "R",
+    "E",
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "aciklama": "R grants attack damage, movement speed, and increased healing, and its duration is extended by champion takedowns. Reposition with E to hit as many targets as possible and slam your Qs into the clump.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Sweetspot map",
+   "aciklama": "Q1: the furthest edge of the rectangle. Q2: the outer edge of the cone. Q3: the center of the circle. With each cast, the hitbox moves closer to Aatrox."
+  },
+  {
+   "baslik": "Window between Qs",
+   "aciklama": "You have a short window to recast Q; if the timer expires, Q goes on cooldown. Use Q2 and Q3 without rushing, but without letting the window expire."
+  },
+  {
+   "baslik": "Passive cooldown",
+   "aciklama": "The cooldown of your Passive is reduced whenever you hit champions with abilities; hitting with the sweetspot of Q doubles this cooldown reduction."
+  },
+  {
+   "baslik": "W pull-back",
+   "aciklama": "If champions and large jungle monsters do not leave the chain zone quickly, they are pulled back to the center and take the same damage again."
+  },
+  {
+   "baslik": "R does not revive",
+   "aciklama": "Current Aatrox's R no longer grants a revive; R provides bonus attack damage, speed, and increased self-healing. Activate it while you still have health rather than right before dying, so you can benefit from the healing."
+  }
+ ],
+ "hatalar": [
+  "Spamming Qs without calculating the sweetspot: a Q that does not hit the sweetspot deals very little damage.",
+  "Trying to hit with the outer edge on Q3 like Q1-Q2; Q3's sweetspot is the center.",
+  "Wasting E just to engage and losing the ability to reposition your Q.",
+  "Relying on extended fights against an enemy who bought Grievous Wounds items."
+ ],
+ "guc": [
+  "All three casts of Q are available from level 1; the first strong trading window opens when Q, W, and E are all unlocked (level 3).",
+  "Level 6: Kill threat in lane significantly increases with R.",
+  "Side lane pressure ramps up once the first item is completed."
+ ],
+ "iptaller": [
+  {
+   "ad": "Auto attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E as soon as your basic attack lands: this ability resets your basic attack timer, making your next attack come out without delay. Do not wait for the attack's recovery animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Umbral Dash"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aatrox is a fighter who battles by healing through extended trades and dealing terrifying damage whenever he lands the sweetspots of his Q. An Aatrox who hits his Qs constantly knocks up and crushes his opponent; an Aatrox who misses his Qs becomes slow and an easy target. He reaches his peak power in the mid game on the side lane and on the front line in teamfights.",
+   "zorluk": "Hard",
+   "ogrenme": "The core skill is hitting the sweetspot on all three casts of Q: the tip of the first cast, the furthest edge of the second cast, and the center of the circle on the third cast. Learning to use E during Q for alignment takes about 20-30 games.",
+   "tavan": "A master Aatrox tethers opponents with W, aligns every Q sweetspot with E, weaves in his Passive when enemies least expect it, and pops R at the optimal moment—chaining resets to fight like an unkillable raid boss in teamfights.",
+   "guclu": [
+    "High healing in extended trades (E passive, R)",
+    "Chained knock-ups with Q sweetspots",
+    "Mid game side lane and turret pressure",
+    "Zone control on the front line in teamfights"
+   ],
+   "zayif": [
+    "Damage and crowd control drop drastically if Qs are missed",
+    "Healing reduction items (Grievous Wounds) weaken him significantly",
+    "Mobile and ranged opponents (Vayne, Kennen, Irelia) can kite and dance around him easily",
+    "Loses late game fights without R"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-3",
+    "durum": "zayıf",
+    "not": "Weak early game: focus on last-hitting, avoid risky trades."
+   },
+   {
+    "evre": "Level 4",
+    "durum": "güçlü",
+    "not": "A second point in Q gives a major damage spike; level 4 is your first key power spike."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "R grants bonus attack damage, healing, and movement speed; kill threat opens up in most matchups."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Your strongest phase: push side lanes, secure objectives, set up vision."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Not the strongest top laner in the late game; peel for and protect your carries around Baron and Elder Dragon instead of split pushing alone."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Focus on last-hitting and respect your opponent; do not take risky trades before levels 4 and 6.",
+     "If on weakside, freeze the wave near your turret and ward the river.",
+     "Poke with the tip of Q when the opponent steps forward; do not waste early Qs on minions."
+    ]
+   },
+   {
+    "evre": "Level 4-5",
+    "yap": [
+     "Trading power increases with the second point in Q: tether with W, followed by a sweetspot Q chain.",
+     "Do not commit to an all-in trade before baiting out the enemy's dash, shield, or parry/defensive ability (e.g. Fiora W).",
+     "Plan for Voidgrubs as one of the early objectives."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Do not activate R on every target immediately; wait for a better moment or a fight where you can extend it with a takedown.",
+     "While R is active, enemy minions are feared and slowed; you can quickly clear the wave and run the opponent down all the way to their turret."
+    ]
+   }
+  ],
+  "dalga": [
+   "If on weakside, freeze the wave near your turret; ward the river against enemy jungler ganks.",
+   "W deals double damage to minions; you can secure difficult last-hits with W.",
+   "In the mid game, push side lanes and pressure objectives (turrets, Dragon, Rift Herald).",
+   "If the enemy is hiding behind minions, do not waste W on a minion; wait for an open angle."
+  ],
+  "takas": [
+   {
+    "ad": "Sweetspot trade",
+    "aciklama": "The inner part of Q deals low damage. On every cast, hit the opponent with the tip (1st and 2nd casts) or the center of the circle (3rd cast); this provides both bonus damage and a brief knock-up."
+   },
+   {
+    "ad": "W setup",
+    "aciklama": "W's chain is not reliable on its own, but it slows and tethers the enemy. Predict the direction the enemy will run to escape after W and cast Q there."
+   },
+   {
+    "ad": "Sidestepping opponent",
+    "aciklama": "Casting Q or W on an opponent fleeing sideways out of the slow zone almost always results in a won trade."
+   },
+   {
+    "ad": "Passive trade",
+    "aciklama": "When your empowered attack is ready, the opponent can see and hear it. Either use it as bait to force them back, or reduce its cooldown with auto attacks and Q sweetspots to unleash it unexpectedly."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q-E alignment",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Cast E during the wind-up of Q: Q is not canceled, and Aatrox hits from wherever he dashes. If the enemy dodges outside the sweetspot, reposition with E to land the edge on them.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Triple Q + E",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Use all three Qs to extend the trade, holding E to guarantee the final Q lands. Weave in auto attacks between Qs: your Passive cooldown is reduced with every hit.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Level 3 dive",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Cast W, immediately use E-Q to hold the enemy in place, then follow up with AA-Q2 and AA-Q3.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q-Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Use Flash during the wind-up of Q: Q will strike from the position you arrive at with Flash. Done correctly, opponents have almost no time to react.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full combo + Flash",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "Q",
+     "E",
+     "F"
+    ],
+    "aciklama": "W-E-Q in quick succession, then AA-Q2, AA-Q3; guarantee the sweetspot of the third Q while in the air with E and Flash.",
+    "seviye": "uzman",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Auto attack - E cancel",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E resets the basic attack timer: using E the moment the attack damage registers cancels the backswing animation and immediately lets you attack again.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E during Q",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "E can be cast during the wind-up of Q without canceling Q (and vice versa). Q strikes from wherever Aatrox ends up at the end of the wind-up.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash during Q",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Flash can be used during Q's wind-up; the orientation of Q stays the same, but its origin shifts to where Flash lands.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Sweetspots accelerate Passive",
+    "aciklama": "Attacks and abilities hitting champions reduce Passive cooldown by 2 seconds, while Q sweetspots reduce it by 4 seconds. The cooldown reduction applies even if hitting a shield.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Drop Q early for lower cooldown",
+    "aciklama": "Q has a long cooldown that only starts after the window expires if not all three casts are used. When you only want to poke, not continuing after the first Q allows Q to come back off cooldown much sooner.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Center of 3rd Q matters",
+    "aciklama": "While clipping the outer edge of the hitbox is enough for the sweetspot on Q1 and Q2, on Q3 the enemy's center must be inside the circular zone; place Q3 directly on top of them.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E dashes through walls",
+    "aciklama": "E can cross narrow terrain (e.g. Raptor camp walls), and dashing over walls extends its range up to 500. These shortcuts can be lifesavers when escaping.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Dodge by dashing sideways during Q",
+    "aciklama": "By dashing sideways or backwards with E while winding up Q, you can dodge enemy skillshots while simultaneously hitting Q from a new angle.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R extends on takedown",
+    "aciklama": "R lasts 10 seconds; scoring a champion takedown extends the duration by 5 seconds (cannot exceed initial duration). Activate it mid-fight and keep the chain going with resets.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R applies to revives",
+    "aciklama": "R's healing amp also applies to revive effects; when reviving from an item like Guardian Angel, R's amp increases the health you revive with.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Manually toggle Passive stance",
+    "aciklama": "The Passive automatically transitions into an empowered ready stance when an enemy champion is within W range; you can also toggle this manually with Ctrl+5 if desired.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Brief auto attack lockout after Q",
+    "aciklama": "You cannot basic attack for a brief moment immediately after Q; fill this gap with E (which also resets the attack timer) or with the next Q cast.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Escape speed against W",
+    "aciklama": "Enemies need exceptionally high movement speed to escape W's chain in a straight line; if you land W on a target without a dash, the pull-back is virtually guaranteed.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Irelia",
+     "plan": "One of the toughest matchups due to her mobility and damage reduction. Dodge her E, do not give her dash opportunities through large minion waves with your Qs, and never overextend."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "She pokes you down from range and tumbles away from your Qs. A spell shield item like Edge of Night is favored as a first item; keep the wave close to your turret."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Fast and difficult to combo. Be patient until you get Mercury's Treads and defensive stats; engage once his E (his only escape) is on cooldown."
+    },
+    {
+     "sampiyon": "Fiora",
+     "plan": "Her W Riposte punishes your Qs; track her W cooldown and only cast Q when her W is down."
+    },
+    {
+     "sampiyon": "Riven",
+     "plan": "Keep your spacing, bait out her W (stun), and respect her Ignite."
+    },
+    {
+     "sampiyon": "Kled",
+     "plan": "Do not fight early; sidestep his Q, and punish him when he gets dismounted."
+    },
+    {
+     "sampiyon": "Pantheon",
+     "plan": "Dodge his Qs, last-hit under turret if necessary; look for extended trades after level 6."
+    },
+    {
+     "sampiyon": "Yone",
+     "plan": "Bait out his W (shield) before trading; do not overextend."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Dr. Mundo",
+     "plan": "Stay close and constantly pummel him with Q; be wary if he rushes Grievous Wounds."
+    },
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "Slow tank; easy to hit Q sweetspots on."
+    },
+    {
+     "sampiyon": "Sion",
+     "plan": "Sidestep his Q with your dash and punish him with sweetspots."
+    },
+    {
+     "sampiyon": "Nasus",
+     "plan": "Apply early pressure, do not let him free-farm stacks."
+    },
+    {
+     "sampiyon": "Olaf",
+     "plan": "Dodge his axes, do not fight while his R is active; punish him with a Q chain as his R expires."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Halt the enemy frontline and dives with Q knock-ups; sweetspots serve as crowd control in teamfights as well.",
+   "Pop R in the thick of the fight so you can extend its duration with takedowns; do not enter a late game teamfight without R.",
+   "Peel for and protect your carries around Baron and Elder Dragon in the late game instead of staying split pushed alone on a side lane.",
+   "Dying in the late game leaves your team shorthanded for nearly a minute; fight on the frontline, but avoid dying needlessly."
+  ],
+  "makro": [
+   "The mid game is your strongest peak: push side lanes, take objectives, and place wards in key locations.",
+   "Level 4 and Voidgrubs are early game priorities; play around them with your jungler.",
+   "Stop split pushing alone in the late game and group with your team."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Sweetspot",
+    "hedef": "Try landing all three Q sweetspots on a target dummy in Practice Tool; observe the difference in damage numbers."
+   },
+   {
+    "adim": "2. Q-E alignment",
+    "hedef": "While the dummy is outside the sweetspot, dash with E during Q's wind-up to land the edge on it."
+   },
+   {
+    "adim": "3. W setup",
+    "hedef": "Cast W, and position your Q sweetspot where the dummy will be pulled as the chain snaps back."
+   },
+   {
+    "adim": "4. Q-Flash",
+    "hedef": "Reposition the hit area by using Flash during Q's wind-up; build muscle memory for the timing."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on sweetspot accuracy and avoiding all-ins without baiting the opponent's key spell first."
+   }
+  ],
+  "hatalar": [
+   "Overextending against champions like Irelia, Vayne, and Yone.",
+   "Entering late game fights when R is not off cooldown.",
+   "Wasting Q on enemies who can easily dodge it or negate the damage (riposte, shield).",
+   "Activating R at the first opportunity and failing to extend it with takedowns.",
+   "Unnecessary late game deaths."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aatrox (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aatrox"
+   },
+   {
+    "ad": "Fundamentals of Aatrox, Season 16 (MOBAFire, 26.4)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-4-fundamentals-of-aatrox-season-16-guide-632525"
+   },
+   {
+    "ad": "Aatrox guide from JP Challenger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/aatrox-guide-from-jp-challenger-605029"
+   },
+   {
+    "ad": "D2 Aatrox OTP Complete guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/diamond-3-complete-season-14-aatrox-guide-630818"
+   },
+   {
+    "ad": "Mobalytics: Aatrox combos and matchups",
+    "url": "https://mobalytics.gg/lol/champions/aatrox/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides, and wiki data; written in custom wording by Zeta Coach. The 📎 icon next to combos and tips indicates the underlying source. Numerical values are subject to change across patches."
+ },
+ "kaynak": "e4ee854a921a48cb"
+}
