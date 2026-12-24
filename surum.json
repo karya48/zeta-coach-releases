@@ -1,6 +1,6 @@
 {
-  "version": "2.2.20",
+  "version": "2.2.21",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ce98f83ca193ff131d55b880e5768ab393c5d82d0f8ca110cf7b0853229ca398",
-  "notes": "Toplulukta geliştirici paneli açıkken hesabı profil simgesini değiştirmeden yönetici parolasıyla doğrulama seçeneği."
+  "sha256": "a4bf570870c3a2edc70d5f068a38ed3cde8cb3df8b3385da115066218ba6a35e",
+  "notes": "Topluluk için kapalı deneme altyapısı."
 }
