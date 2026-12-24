@@ -1,6 +1,6 @@
 {
-  "version": "2.2.14",
+  "version": "2.2.15",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "1bfb43cb2e721ff52ce285e4bb15b7701ce38405feb4e2f6b423626fc22e8105",
-  "notes": "Hata Klipleri artık maç maç: her maç şampiyon görseliyle bir kart, tıklayınca o maçın ölüm, kill ve objektif klipleri. Alt koridorda iki koridor rakibine ölmek artık 'rakip dolaştı' sayılmıyor: 'Koridor savaşı (2'ye 2)' ya da nişancın düştüyse '2'ye 1 kaldın' olarak, ona uygun ipuçlarıyla gösteriliyor. Yuumi gibi özel durumlu rakipler için ek ipucu."
+  "sha256": "7c99afc0d4ac42bf3337e95d39fb4579f708fc6480a0fb22517d59da0b72d42c",
+  "notes": "Yama numaraları Riot'un duyurduğu adla gösteriliyor (16.24 yerine 26.24). Ana sayfada 'League istemcisi' yerine kısaca 'İstemci'."
 }
