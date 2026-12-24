@@ -1,6 +1,6 @@
 {
-  "version": "2.2.31",
+  "version": "2.2.32",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "94114f5d1b57152fb7285f0b2a2a39d49f8b7b899fd8929582ad40006e46aab9",
-  "notes": "Hata Klipleri: art arda düşen Boşluk Kurtçukları ve kuleler tek klipte birleşir."
+  "sha256": "7c7fb0dc80b2c4fa8c829431b51a16d2dabf07323803f80ea56db5e3485f95ec",
+  "notes": "Hata taraması: İngilizce arayüzde 120'ye yakın çevrilmemiş yazı düzeltildi; İngilizcede bozuk tekrarların sonsuza kadar yeniden denenmesi düzeltildi; klip başlıkları iki dilde; yeni klip, favoriler sınırı doldurduğunda silinmez; büyük harfle yazılan build istekleri anlaşılır."
 }
