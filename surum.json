@@ -1,6 +1,6 @@
 {
-  "version": "2.2.32",
+  "version": "2.2.33",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "7c7fb0dc80b2c4fa8c829431b51a16d2dabf07323803f80ea56db5e3485f95ec",
-  "notes": "Hata taraması: İngilizce arayüzde 120'ye yakın çevrilmemiş yazı düzeltildi; İngilizcede bozuk tekrarların sonsuza kadar yeniden denenmesi düzeltildi; klip başlıkları iki dilde; yeni klip, favoriler sınırı doldurduğunda silinmez; büyük harfle yazılan build istekleri anlaşılır."
+  "sha256": "715fd084038650d7c64c0e564f508325fdac7a04ca3b4ef84d249dda7e33bdef",
+  "notes": "Otomatik ban/seçim mesajları İngilizcede de çevrili."
 }
