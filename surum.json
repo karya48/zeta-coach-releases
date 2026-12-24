@@ -1,6 +1,6 @@
 {
-  "version": "2.2.27",
+  "version": "2.2.28",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5fa898dc284b0a03beb65a3c8e79399749b9d99ee300c040992e9229fb5d4322",
-  "notes": "Güncelleme ve Sorun bildir / istek gönder ana sayfada. Klip kayıt ayarları yalnızca Hata Klipleri sayfasında."
+  "sha256": "24cb4bcefbe22badb7e1fb01b58acab7d40bd24c73513fb72a370d833665cf08",
+  "notes": "Sana göre build: 13 tarz (kritik, full can, saldırı hızı, ölümcüllük…), birden çok seçilebilir ya da yazarak anlatılabilir. Item seti mağazada en üstte; rakip takımdaki her şampiyona karşı item önerisi bloğu eklendi ve rakipler belli oldukça yenilenir."
 }
