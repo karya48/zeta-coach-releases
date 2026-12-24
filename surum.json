@@ -1,6 +1,6 @@
 {
-  "version": "2.2.30",
+  "version": "2.2.31",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ee2273ffd5c203f7c5a43f1f61dbeec3f2cc6c7dca9ec35fef5a8510f58418b1",
-  "notes": "Şampiyon Seçimi: Eşleşme paneli (iki şampiyonu karşılaştır, lig gruplarına göre kazanma, eşleşmeye özel rün/büyü/item, Riot ipuçları); tek tıkla şu anki eşleşme."
+  "sha256": "94114f5d1b57152fb7285f0b2a2a39d49f8b7b899fd8929582ad40006e46aab9",
+  "notes": "Hata Klipleri: art arda düşen Boşluk Kurtçukları ve kuleler tek klipte birleşir."
 }
