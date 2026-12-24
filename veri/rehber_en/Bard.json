@@ -1,0 +1,378 @@
+{
+ "id": "Bard",
+ "yama": "26.24",
+ "kit": "c959b3066f94a0dc",
+ "kimlik": "A creative support who roams the map collecting chimes, carries his team with portals, and freezes fights with R. Mastering him means landing Q against a wall or a second enemy and using R at the right moment.",
+ "plan": [
+  "Passive: Collect randomly spawning chimes; chimes grant experience, mana, and out-of-combat movement speed. Collecting enough chimes causes your meeps to deal area of effect damage and slow.",
+  "Q deals damage to the first two enemies hit; the first enemy is slowed. If the missile strikes a second enemy or a wall, the targets hit are stunned.",
+  "W creates health shrines; heals the first ally to step on it and grants movement speed, growing in power over time. If an enemy champion steps on it, it is destroyed.",
+  "E opens a one-way portal through terrain; any champion can use it.",
+  "R freezes all units and structures (ally and enemy) in the target area for a short duration (stasis)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Wall stun",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "When the enemy is in front of a wall, fire Q through them toward the wall; the missile stuns them when it passes through and hits the terrain.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Double enemy",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "If an enemy is standing behind a minion or champion, fire Q to pass through both; both are stunned.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Portal catch",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Exit from an unexpected angle using a portal, pin the enemy to a wall with Q, and deal damage with meep-empowered auto attacks.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "R save",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "When an ally is about to die, freeze them with R so enemies cannot deal damage. The same R can also freeze enemies, so choose your angle carefully.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "The two faces of R",
+   "aciklama": "R does not distinguish between friend and foe. It can be used to catch a fleeing enemy, save an ally, temporarily freeze a turret, or stall an objective like Dragon/Baron to delay the enemy from taking it."
+  },
+  {
+   "baslik": "Shrine management",
+   "aciklama": "W has charges; placing shrines in lane and the jungle before a fight provides continuous healing for your team. If an enemy champion steps on a shrine, it is destroyed."
+  },
+  {
+   "baslik": "Portal escape",
+   "aciklama": "If you use E on your own escape path, enemies can also travel through the portal; cast the portal with timing so they cannot follow you immediately."
+  },
+  {
+   "baslik": "Chime pathing",
+   "aciklama": "Go collect chimes when the lane is quiet; chime count permanently empowers your meeps."
+  }
+ ],
+ "hatalar": [
+  "Throwing Q at a single target in open space without a wall, applying only a slow.",
+  "Freezing your own team's damage output with R.",
+  "Leaving your carry alone for too long while collecting chimes."
+ ],
+ "guc": [
+  "Levels 2-3: Lane engages with Q stuns.",
+  "Level 6: Fight control with R.",
+  "Meeps empowering as chime count increases."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Bard is a map-roaming support champion with a very steep learning curve. He grows stronger by collecting chimes that spawn on the map; stuns by hitting a wall or a second enemy with Q, sets up healing shrines with W, opens a portal through terrain with E, and freezes everything in an area (ally, enemy, turret, epic monster) for 2.5 seconds with R. Used correctly, he initiates teamfights, saves teammates, and delays objectives; used incorrectly, he locks his own team out of the fight.",
+   "zorluk": "Very hard",
+   "ogrenme": "Learning Q's range and missile speed, R's timing, and when to roam versus stay in lane takes a long time. Memorizing Q range in Practice Tool is the first step.",
+   "tavan": "A master Bard roams at the right time based on wave state, guarantees Q using meep slows, stuns enemies against walls as they exit portals, gives allies a free Zhonya's with R, separates enemy junglers from objectives using R, and protects his own turret against Herald with R.",
+   "guclu": [
+    "Map-wide roaming and pressure",
+    "Unique initiation, saves, and objective stalls with R",
+    "Double stuns with Q",
+    "Escapes and surprise engages via E portal"
+   ],
+   "zayif": [
+    "Misused R loses teamfights",
+    "Roams leave the ADC alone",
+    "Weak in extended trades",
+    "Shielding and speed-buffing supports (Karma, Lulu, Morgana) counter his playstyle"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-2",
+    "durum": "orta",
+    "not": "If you collect 3 chimes before laning, you can reach level 2 early and harass."
+   },
+   {
+    "evre": "5 chimes",
+    "durum": "güçlü",
+    "not": "Meeps slow on hit: auto attacking with meeps first makes landing Q stuns much easier."
+   },
+   {
+    "evre": "First boots and level 6",
+    "durum": "güçlü",
+    "not": "Roaming power increases with boots; R unlocks initiation and saves."
+   },
+   {
+    "evre": "15 and 35 chimes",
+    "durum": "çok güçlü",
+    "not": "Meeps deal area of effect damage and the cone widens; Bard's damage and utility scale significantly with chimes in the late game."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-2",
+    "yap": [
+     "Collect chimes along the path before arriving in lane.",
+     "Take short, bursty trades; extended trades will hurt you more.",
+     "Control the farthest undisputed bush; back off if the enemy tries to contest it."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Approach only with a ready meep and World Atlas charges; land Q off the meep auto attack slow.",
+     "Recover from a bad trade using shrines (W).",
+     "Watch out for counter-engages like Leona E, Blitzcrank hook, or Alistar/Rell combos."
+    ]
+   },
+   {
+    "evre": "Level 6 and roaming",
+    "yap": [
+     "Roam if the wave is pushing toward you or frozen on your side; do not roam on a wave frozen on the enemy side.",
+     "Stay in lane if your ADC cannot 1v2 (e.g. Vayne into Caitlyn-Karma).",
+     "Roaming top lane is costly; it is best done as a 3-man gank with your jungler after Herald."
+    ]
+   }
+  ],
+  "dalga": [
+   "Every time you leave base, walk through the river to establish vision in bottom river; river vision protects both lanes and your jungler's pathing.",
+   "Collect chimes while pathing elsewhere (mid roams, Herald); do not abandon lane pressure solely for chimes.",
+   "Spend your mana in lane before collecting chimes; chimes restore mana.",
+   "If your ADC is the win condition, stay in bot lane and play like a mage support."
+  ],
+  "takas": [
+   {
+    "ad": "Meep - Q",
+    "aciklama": "Slow the enemy with a meep auto attack, then throw Q: Q is much easier to land on a slowed target."
+   },
+   {
+    "ad": "Double stun with Q",
+    "aciklama": "Q slows the first target; if it then hits terrain or a second enemy, it stuns both. Q continues for a fixed distance after hitting the first target: striking near the edge can reach a second target behind it. One stun is worth three slows."
+   },
+   {
+    "ad": "Portal - Q",
+    "aciklama": "Stun the enemy against the wall with Q as they exit the portal."
+   },
+   {
+    "ad": "Short trade",
+    "aciklama": "Bard loses extended trades; take short, bursty trades, then back off."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Meep auto attack - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Slow with a meep auto attack, then stun against a wall or second target with Q.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Portal exit stun",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Open a portal and stun the enemy against the wall with Q as they travel through the exit.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Q",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "Freeze enemies with R and line up Q at their exit position before stasis ends; if your team's follow-up damage is ready, engage the fight.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Free Zhonya's on an ally",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "Cast R on a dying ally: they take no damage for 2.5 seconds, giving your team time to arrive.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Protect turret from Herald with R",
+    "aciklama": "If Herald is about to charge your turret before minute 14, freezing your own turret with R prevents Herald's charge damage.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R stalls objectives and turrets",
+    "aciklama": "R also freezes crowd-control immune epic monsters and turrets. Use it to freeze the monster when enemies are finishing Baron or Dragon, or to protect your turret.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Separate the enemy jungler from Smite",
+    "aciklama": "Stunning the enemy jungler with Q or freezing them with R before an objective contest denies their Smite.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Stop recalls with R",
+    "aciklama": "While a teammate is pressuring a side lane, you can stop enemies from recalling to defend turrets/inhibitors using R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Portals are open to everyone",
+    "aciklama": "Enemy champions can also use the E portal, but allies travel faster inside it. Choose the longest portal path when escaping; escaping through alcoves near turrets is the safest route.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Exit base via portal",
+    "aciklama": "Using E at the base fountain exit allows you to return to the map faster.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Shrines are destroyed by enemies",
+    "aciklama": "W shrines are destroyed when stepped on by an enemy; you can maintain up to 3 shrines, and their heal increases over time.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Chime paths",
+    "aciklama": "Each chime restores 12% of maximum mana, grants experience, and stacking out-of-combat movement speed. Meeps are empowered at 5, 15, and 35 chimes.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Karma",
+     "plan": "Her Mantra Q oppressive in lane and her E denies your abilities; worth banning. Be patient and engage when her E is down."
+    },
+    {
+     "sampiyon": "Lulu",
+     "plan": "Her movement speed buff and polymorph shut down R and Q engages. Engage while her W (polymorph) is on cooldown."
+    },
+    {
+     "sampiyon": "Morgana",
+     "plan": "Her Black Shield blocks Q, stuns, and R. Do not commit major abilities until her Black Shield is baited."
+    },
+    {
+     "sampiyon": "Thresh",
+     "plan": "His lantern saves allies from your R and dives; look for fights when his lantern is on cooldown."
+    },
+    {
+     "sampiyon": "Zilean",
+     "plan": "His speed buffs and R deny your picks; play around his R cooldown."
+    },
+    {
+     "sampiyon": "Blitzcrank",
+     "plan": "Avoid his hooks by staying behind minions."
+    },
+    {
+     "sampiyon": "Janna",
+     "plan": "Skill matchup; punish her mistakes."
+    },
+    {
+     "sampiyon": "Maokai",
+     "plan": "You lose bush control and his R counter-engages; position carefully."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Lux",
+     "plan": "Immobile mages: dodge her skillshots and win."
+    },
+    {
+     "sampiyon": "Brand",
+     "plan": "Win trades by dodging his skillshots."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Dodge his skillshots; punish his immobility with Q."
+    },
+    {
+     "sampiyon": "Vel'Koz",
+     "plan": "Immobile; easy to stun against walls with Q."
+    },
+    {
+     "sampiyon": "Taric",
+     "plan": "Dodge his stun by walking perpendicularly."
+    },
+    {
+     "sampiyon": "Senna",
+     "plan": "Immobile; easy to catch against walls with Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Use R to initiate when your team's follow-up damage or crowd control is ready; if your team is not ready, R will just save the enemy.",
+   "Interrupt backline divers like Zac with R to buy time for your team.",
+   "Do not clump with teammates and get caught together by enemy engages.",
+   "Look for angles that turn Q slows into stuns: wall edges and two lined-up enemies."
+  ],
+  "makro": [
+   "Roam when the wave is pushing in your favor or frozen on your side; crash the wave into the turret or call your jungler before roaming off an enemy-side freeze.",
+   "Roaming mid lane is the most efficient roam; roaming top lane is only worthwhile alongside your jungler.",
+   "Keep E ready for escapes when placing deep vision."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q range",
+    "hedef": "Memorize Q range and speed in Practice Tool; practice stuns on target dummies near walls."
+   },
+   {
+    "adim": "2. Meep - Q",
+    "hedef": "Slow with a meep auto attack and immediately cast Q."
+   },
+   {
+    "adim": "3. Portal exit",
+    "hedef": "Open a portal and practice stunning targets against the wall as they exit."
+   },
+   {
+    "adim": "4. R timing",
+    "hedef": "Test R missile travel time and AoE size at various distances."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus solely on roaming when wave state is favorable and using R when your team is ready."
+   }
+  ],
+  "hatalar": [
+   "Roaming purely to collect chimes.",
+   "Roaming on a wave frozen on the enemy side.",
+   "Walking directly to bot lane from base without routing through the river.",
+   "Eating every skillshot from mage supports.",
+   "Clumping together with teammates against enemy engages.",
+   "Getting tilted after missing Q and R."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Bard (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Bard"
+   },
+   {
+    "ad": "Beefy's Challenger Bard Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-s1-2-na-beefys-challenger-bard-guide-607952"
+   },
+   {
+    "ad": "Mobalytics: Bard Guide",
+    "url": "https://mobalytics.gg/lol/champions/bard/guide"
+   },
+   {
+    "ad": "Bard LoL Guide (Strafe)",
+    "url": "https://www.strafe.com/articles/read/bard-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips links to the source it is based on. Numerical values may change with patches."
+ },
+ "kaynak": "1967fab339fb702d"
+}
