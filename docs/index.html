@@ -191,21 +191,29 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
 </section>
 
 <style>
-#ozellikler .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
-.f{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.f .n{font:700 15px Rajdhani,sans-serif;color:var(--gold);margin-bottom:6px}
-.f ul{margin:10px 0 0;padding-inline-start:18px;color:var(--mut);font-size:15px}
-.f li{margin:4px 0}
-@media(max-width:980px){#ozellikler .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){#ozellikler .grid{grid-template-columns:minmax(0,1fr)}}
+#ozellikler .ftabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+#ozellikler .ftabs button{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--mut);font:600 15px Inter,sans-serif;cursor:pointer}
+#ozellikler .ftabs button[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#1a1405}
+#ozellikler .fintro{margin:18px 0 0;color:var(--mut);max-width:52em}
+#ozellikler .flist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.fi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.fi h3{font-size:18px;margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.fi p{margin:0;color:var(--mut);font-size:15px}
+.etk{font:600 12px Inter,sans-serif;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+.etk.k{border-color:#5a4b2a;color:var(--gold2)}.etk.y{border-color:#2b4a6b;color:var(--blue)}
+.fleg{margin-top:16px;font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media(max-width:760px){#ozellikler .flist{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="ozellikler" class="band">
   <div class="w">
-    <h2 lang="tr">Maçın her anında, tek uygulamada</h2>
-    <h2 lang="en">Every phase of the game, one app</h2>
-    <p class="mut" lang="tr" style="max-width:46em">Ayrı ayrı programlar yerine tek bir hafif uygulama. Özelliklerin hepsi ücretsiz ve her biri ayrı açılıp kapatılabilir.</p>
-    <p class="mut" lang="en" style="max-width:46em">One lightweight app instead of several. Every feature is free and can be turned on or off on its own.</p>
-    <div class="grid" id="fgrid"></div>
+    <h2 lang="tr">Bütün özellikler</h2>
+    <h2 lang="en">Every feature</h2>
+    <p class="mut" lang="tr" style="max-width:46em">Hepsi ücretsiz ve tek uygulamada. Özellikleri maçın hangi anında işine yaradığına göre grupladık; bir başlığa dokun, o bölümdekileri gör.</p>
+    <p class="mut" lang="en" style="max-width:46em">All free, all in one app. Features are grouped by the moment of the game they help with; tap a heading to see that group.</p>
+    <div class="ftabs" id="ftabs" role="tablist"></div>
+    <p class="fintro" id="fintro"></p>
+    <div class="flist" id="flist" role="tabpanel"></div>
+    <div class="fleg"><span class="etk k" lang="tr">İsteğe bağlı</span><span class="etk k" lang="en">Optional</span><span lang="tr">ayarlardan açıp kapatabilirsin</span><span lang="en">turn it on or off in Settings</span><span class="etk y" lang="tr">Yakında</span><span class="etk y" lang="en">Coming soon</span><span lang="tr">şu an kapalı denemede</span><span lang="en">in closed testing right now</span></div>
   </div>
 </section>
 
@@ -543,19 +551,64 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
 
 <script>
 {
-  const F = [
-    { tr: ["Şampiyon seçiminde", "Rünlerini, sihirdar büyülerini ve item setini tek tıkla aktarır.", ["Koridor rakibine göre counter ve ban önerileri", "Takımların fiziksel/büyü hasarı dengesi", "İsteğe bağlı otomatik sıra kabulü", "İsteğe bağlı otomatik ban/seçim: yalnızca kendi listen (varsayılan kapalı)"]],
-      en: ["Champion select", "Imports your runes, summoner spells and item set in one click.", ["Counter and ban suggestions for your lane opponent", "Physical/magic damage balance of both teams", "Optional auto-accept", "Optional auto-ban/pick: only your own list (off by default)"]] },
-    { tr: ["Oyunda", "Tab'a basılıyken görünen hafif bir katman. Her öneri nedeniyle gelir.", ["Rakiplerin itemlerine ve takım yapısına göre item seçenekleri", "Ejder, Baron ve inhibitör sayaçları (herkese açık olaylardan)", "Ölünce, ölüm sebebine göre kısa strateji", "CS hedefi ve şampiyon ipuçları"]],
-      en: ["In game", "A light overlay shown while you hold Tab. Every suggestion comes with its reason.", ["Item options based on enemy items and team composition", "Dragon, Baron and inhibitor timers (from public events)", "A short strategy tip when you die, based on the cause", "CS target and champion tips"]] },
-    { tr: ["Maçtan sonra", "Kendi maçlarından, gerçek verilerle koçluk.", ["10 oyuncuyu puanlayan maç sonu raporu", "Her ölümün yaklaşık altın bedeli ve yeri", "Gelişim: yetenek radarı, ölüm haritası, hedefler", "Tilt uyarısı ve haftalık karşılaştırma"]],
-      en: ["After the game", "Coaching from your own matches, with real data.", ["End-of-game report rating all 10 players", "Approximate gold cost and location of each death", "Progress: skill radar, death map, goals", "Tilt warning and weekly comparison"]] },
-    { tr: ["Klipler", "Oyun içi kayıt motoru: ölüm, kill, çoklu kill ve objektif anlarını kendiliğinden keser.", ["Ekran kartı kodlayıcısıyla, oyunu yormadan", "Oyun sesiyle birlikte", "Ctrl+Shift+K ile son 30 saniye", "Bilgisayarına göre kalite: önce sistemi ölçer"]],
-      en: ["Clips", "An in-game recording engine that cuts deaths, kills, multikills and objectives automatically.", ["Uses your graphics card's encoder, light on the game", "With game audio", "Ctrl+Shift+K saves the last 30 seconds", "Quality matched to your PC: it measures your system first"]] },
-    { tr: ["Meta", "Lig gruplarına göre ayrılmış toplu istatistikler.", ["Tier listesi, build'ler ve rünler", "Eşleşmeler ve counter'lar", "Demir–Gümüş, Altın–Elmas ve Master+ ayrı ayrı", "ARAM ve ARAM: Şamata güçlendirmeleri"]],
-      en: ["Meta", "Aggregated statistics split by league bracket.", ["Tier list, builds and runes", "Matchups and counters", "Iron–Silver, Gold–Diamond and Master+ separately", "ARAM and ARAM: Mayhem augments"]] },
-    { tr: ["Öğren", "Yeni başlayanlar için baştan sona.", ["Yeni, normal ve profesyonel seviye rehberler", "60'tan fazla terimlik sözlük", "Yanlış cevapları tekrar soran bilgi testi", "Türkçe ve İngilizce arayüz"]],
-      en: ["Learn", "From the very beginning, for new players.", ["Guides for new, regular and advanced players", "A glossary of 60+ terms", "A quiz that repeats what you got wrong", "Turkish and English interface"]] },
+  // Özellik grupları: [sekme adı, kısa açıklama], öğeler: [[tr başlık, tr açıklama], [en başlık, en açıklama], etiket]
+  const FG = [
+    { tr: ["Şampiyon seçimi", "Lobiye girdiğin andan şampiyonunu kilitleyene kadar."], en: ["Champion select", "From entering the lobby until you lock in."], l: [
+      [["Rün, büyü ve item aktarımı", "Şampiyonunu kilitleyince rün sayfası, sihirdar büyüleri ve item seti tek seferde kurulur. Kendi rün sayfalarına dokunmaz."], ["Runes, spells and item set", "When you lock in, a rune page, summoner spells and an item set are set up at once. Your own rune pages are left alone."]],
+      [["Counter ve ban önerileri", "Koridor rakibine göre güçlü seçimler ve ban fikirleri. Senin oynadığın şampiyonlar yıldızla işaretlenir."], ["Counter and ban suggestions", "Strong picks and ban ideas against your lane opponent. Champions you play are marked with a star."]],
+      [["Counter bul", "Bir rakip şampiyon ve rol seç; ona karşı en iyi seçimleri listeler."], ["Counter finder", "Pick an enemy champion and role to list the best picks against it."]],
+      [["Takım hasar dengesi", "İki takımın fiziksel ve büyü hasarı oranını gösterir, zırh mı büyü direnci mi gerekeceğini önceden görürsün."], ["Team damage balance", "Shows each team's physical vs. magic damage, so you know early whether you'll need armor or magic resist."]],
+      [["Otomatik sıra kabulü", "Maç bulununca kabul eder. Kaçıncı saniyede kabul edeceğini sen seçersin."], ["Auto-accept", "Accepts the match when it pops. You choose at which second."], "o"],
+      [["Otomatik ban ve seçim", "Yalnızca senin önceden hazırladığın listeyi uygular; program kendi kafasına göre seçmez. Varsayılan olarak kapalıdır."], ["Auto-ban and pick", "Only applies a list you prepared in advance; the app never picks on its own. Off by default."], "o"],
+      [["Mola kilidi", "Üst üste kaybettikten sonra kısa bir süre sıra aramayı durdurur ve mola vermeni hatırlatır."], ["Tilt break", "After a losing streak it stops queueing for a short time and reminds you to take a break."], "o"],
+    ] },
+    { tr: ["Oyun içi", "Oyun yüklenirken ve oynarken. Kartlar sadece sen istediğinde görünür."], en: ["In game", "While the game loads and while you play. Cards show only when you want them."], l: [
+      [["Maç brifingi", "Yükleme ekranında takım planı, takım arkadaşlarınla kombolar, rakip takımın tehlikeleri ve koridor rakibinin derecesi."], ["Match briefing", "On the loading screen: team plan, combos with your teammates, enemy threats and your lane opponent's rank."], "o"],
+      [["Canlı item önerileri", "Tab'a basılı tutunca rakiplerin hasar türüne, iyileşmesine ve senin altınına göre en iyi itemler çıkar. Her öneri nedeniyle gelir."], ["Live item suggestions", "Hold Tab to see the best items for the enemy's damage type, healing and your gold. Every suggestion comes with its reason."]],
+      [["Ölünce ipucu kartı", "Öldüğünde ölüm sebebine göre kısa bir strateji, şampiyonunun kombosu ve seni öldürene karşı bir ipucu."], ["Death tip card", "When you die: a short strategy based on the cause, your champion's combo and a tip against whoever killed you."], "o"],
+      [["Objektif sayaçları", "Ejder, Baron ve inhibitörlerin yeniden doğmasına kalan süre minimapte görünür. Sadece herkese açık olaylardan hesaplanır."], ["Objective timers", "Time until Dragon, Baron and inhibitors respawn, shown on the minimap. Calculated only from public events."], "o"],
+      [["Köşe bildirimleri", "Mini haritanın üstünde birkaç saniyelik kısa notlar: öne çıkan item ya da ölüm ipucunun özeti."], ["Corner notifications", "Short notes above the minimap for a few seconds: a standout item or a summary of the death tip."], "o"],
+      [["Oyuncu kartları", "Herkesin rankı, kazanma oranı ve şampiyon ustalığı. Riot kuralı gereği şampiyon seçiminde değil, yüklemeden itibaren görünür."], ["Player cards", "Everyone's rank, win rate and champion mastery. Per Riot's rules, shown from the loading screen on, not in champion select."]],
+      [["Kartları istediğin yere taşı", "Tab basılıyken kartları sürükleyip bırak; her maçta aynı yerde çıkarlar."], ["Place cards anywhere", "Drag cards while holding Tab; they appear in the same place every game."]],
+      [["Antrenman ısınması", "Antrenman Modu'nda son maçlarındaki zayıflığa göre 5 dakikalık bir ısınma programı."], ["Practice warm-up", "In Practice Tool, a 5-minute warm-up based on the weak spots in your recent games."], "o"],
+    ] },
+    { tr: ["Klipler", "Önemli anların kendiliğinden kaydedilir, sonra koçluk notlarıyla izlersin."], en: ["Clips", "Your key moments are recorded automatically, then you watch them with coaching notes."], l: [
+      [["Otomatik klipler", "Ölüm, kill, çoklu kill ve objektif anlarını kendiliğinden keser. Kaydı açman yeterli."], ["Automatic clips", "Cuts deaths, kills, multikills and objectives on its own. Just turn recording on."], "o"],
+      [["Son 30 saniye", "Ctrl+Shift+K ile o anı istediğin zaman kaydet."], ["Last 30 seconds", "Press Ctrl+Shift+K to save the moment whenever you like."]],
+      [["Oyunu yormayan kayıt", "Ekran kartının kodlayıcısını kullanır, oyun sesini de alır. İlk açılışta bilgisayarını ölçüp kaliteyi ona göre seçer."], ["Recording that stays light", "Uses your graphics card's encoder and records game audio. It measures your PC first and picks the quality to match."]],
+      [["Maçlara göre düzen", "Klipler maç maç gruplanır; beğendiklerini favorilere ekleyip tek yerde toplarsın."], ["Organized by match", "Clips are grouped by game; star the ones you like to keep them in one place."]],
+      [["Koçluk notları", "Her ölüm klibinde ne olduğunu ve bir dahaki sefere ne yapabileceğini anlatan notlar."], ["Coaching notes", "Every death clip comes with notes on what happened and what to try next time."]],
+      [["Yapay zekâ ile video yorumu", "Kendi ücretsiz Gemini anahtarını eklersen yapay zekâ klibi izleyip yorumlar."], ["AI video review", "Add your own free Gemini key and AI watches the clip and comments on it."], "o"],
+    ] },
+    { tr: ["Maç sonu ve gelişim", "Kendi maçlarından, gerçek verilerle koçluk. Yapay zekâ gerekmez."], en: ["After the game", "Coaching from your own matches with real data. No AI needed."], l: [
+      [["Maç sonu raporu", "10 oyuncuyu puanlar; ölümlerinin yaklaşık altın bedelini ve haritadaki yerini gösterir."], ["Post-game report", "Rates all 10 players and shows the approximate gold cost and map location of your deaths."]],
+      [["Koçum", "Son 40 maçından sana özel öneriler: neyi iyi yapıyorsun, neye çalışmalısın."], ["My coach", "Personal advice from your last 40 games: what you do well and what to work on."]],
+      [["Sana göre build", "Şampiyonunu ve oynama tarzını seç; rakip takıma göre sıralı bir item yol haritası çıkar."], ["Build for you", "Pick your champion and play style to get an item roadmap ordered for the enemy team."]],
+      [["Gelişim sayfası", "Yetenek radarı, ölüm haritası, ölçülebilir hedefler ve bu hafta ile geçen haftanın karşılaştırması."], ["Progress page", "Skill radar, death map, measurable goals and this week compared with last week."]],
+      [["Ne zaman daha iyi oynuyorsun?", "Hangi saatlerde ve kimlerle daha çok kazandığını gösterir."], ["When do you play best?", "Shows at what times and with whom you win more."]],
+      [["Geçmiş maç analizi", "Maçlarını tek tek inceler: hatalar, iyi yaptıkların ve hedefler. Ücretsiz Zeta Analiz ya da isteğe bağlı yapay zekâ ile."], ["Match history review", "Reviews your games one by one: mistakes, what went well and goals. With free Zeta Analysis or optional AI."]],
+      [["Eğlence modu", "\"Beni göm\" ya da \"Beni öv\": istatistiklerine göre şakacı bir yorum."], ["Fun mode", "\"Roast me\" or \"Hype me\": a playful take based on your stats."]],
+    ] },
+    { tr: ["Öğren ve meta", "Yeni başlayandan deneyimliye, oyunu öğrenmek ve güncel kalmak için."], en: ["Learn and meta", "For new and experienced players alike: learn the game and stay current."], l: [
+      [["Meta", "Tier listesi, build'ler, rünler ve eşleşmeler. Demir–Gümüş, Altın–Elmas ve Master+ için ayrı ayrı."], ["Meta", "Tier list, builds, runes and matchups, split into Iron–Silver, Gold–Diamond and Master+."]],
+      [["Şampiyonlar", "Her şampiyon için build, counter'lar, yetenekler, Riot'un ipuçları ve kombolar."], ["Champions", "Builds, counters, abilities, Riot's tips and combos for every champion."]],
+      [["ARAM: Şamata", "En çok kazandıran güçlendirmeler (augment) ve açıklamaları."], ["ARAM: Mayhem", "The augments that win the most, with explanations."]],
+      [["Rehber", "Yeni, normal ve profesyonel seviyeye göre bilmen gerekenler."], ["Guides", "What to know at new, regular and advanced level."]],
+      [["Sözlük ve bilgi testi", "60'tan fazla terim ve yanlış cevaplarını tekrar soran bir test."], ["Glossary and quiz", "60+ terms and a quiz that asks again what you got wrong."]],
+    ] },
+    { tr: ["Topluluk", "Şu an kapalı denemede. Hazır olunca herkese açılacak."], en: ["Community", "In closed testing now. It will open to everyone when ready."], l: [
+      [["Klip paylaş", "En iyi anlarını paylaş, başkalarınınkini izle. Paylaşılan klipler 30 gün sonra kendiliğinden silinir."], ["Share clips", "Share your best moments and watch others'. Shared clips are deleted automatically after 30 days."], "y"],
+      [["Takım arkadaşı bul", "Rolünü ve ligini yazıp ilan aç, birlikte oynayacak birini bul."], ["Find teammates", "Post your role and rank to find someone to play with."], "y"],
+      [["Doğrulanmış profil", "Hesabının gerçekten sana ait olduğu doğrulanır; başkası senin adınla paylaşım yapamaz."], ["Verified profile", "Your account is verified as yours, so nobody can post in your name."], "y"],
+    ] },
+    { tr: ["Uygulama", "Programın kendisiyle ilgili kolaylıklar."], en: ["The app", "Conveniences of the app itself."], l: [
+      [["Kurulum gerektirmez", "Hesap, anahtar ya da ayar istemez. League'i açman yeterli."], ["Nothing to set up", "No account, key or setup needed. Just open League."]],
+      [["Kendini günceller", "Yeni sürüm arka planda iner, maç bittiğinde kurulur. Maç sırasında asla yeniden başlamaz. Yama ve meta verisi her zaman kendiliğinden gelir."], ["Updates itself", "New versions download in the background and install after the game, never mid-match. Patch and meta data always update on their own."]],
+      [["Kompakt mod", "Küçük bir pencerede sadece önemli bilgiler."], ["Compact mode", "Only the essentials, in a small window."]],
+      [["Tanılama", "Bir şey çalışmıyorsa bağlantıyı adım adım dener ve nedenini söyler."], ["Diagnostics", "If something doesn't work, it tests the connection step by step and tells you why."]],
+      [["Türkçe ve İngilizce", "Arayüzün tamamı iki dilde; tek tıkla değişir."], ["Turkish and English", "The whole interface in two languages, switched with one click."]],
+      [["Hafif", "Zayıf bilgisayarlarda da rahat çalışır."], ["Lightweight", "Runs comfortably on low-end PCs too."]],
+    ] },
   ];
   const G = [
     { tr: ["Oyun belleğine ve dosyalarına dokunmaz", "Yalnızca Riot'un resmi arayüzlerini kullanır."], en: ["Never touches game memory or files", "Uses only Riot's official interfaces."] },
@@ -574,7 +627,19 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
   const l = () => document.documentElement.dataset.l;
   const ico = '<svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>';
   const both = (o, f) => ["tr", "en"].map(k => f(o[k], k)).join("");
-  document.getElementById("fgrid").innerHTML = F.map(o => `<div class="f">${both(o, ([t, d, li], k) => `<div lang="${k}"><h3>${t}</h3><p class="mut" style="margin:0">${d}</p><ul>${li.map(x => `<li>${x}</li>`).join("")}</ul></div>`)}</div>`).join("");
+  {
+    const etk = { o: ["İsteğe bağlı", "Optional"], y: ["Yakında", "Coming soon"] };
+    const tabs = document.getElementById("ftabs"), list = document.getElementById("flist"), intro = document.getElementById("fintro");
+    tabs.innerHTML = FG.map((g, i) => `<button type="button" role="tab" aria-selected="${i === 0}" data-i="${i}"><span lang="tr">${g.tr[0]}</span><span lang="en">${g.en[0]}</span></button>`).join("");
+    const goster = i => {
+      const g = FG[i];
+      tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.i == i));
+      intro.innerHTML = `<span lang="tr">${g.tr[1]}</span><span lang="en">${g.en[1]}</span>`;
+      list.innerHTML = g.l.map(([tr, en, e]) => `<div class="fi">${[tr, en].map((x, k) => `<div lang="${k ? "en" : "tr"}"><h3>${x[0]}${e ? `<span class="etk ${e === "y" ? "y" : "k"}">${etk[e][k]}</span>` : ""}</h3><p>${x[1]}</p></div>`).join("")}</div>`).join("");
+    };
+    tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (b) goster(+b.dataset.i); });
+    goster(0);
+  }
   document.getElementById("grows").innerHTML = G.map(o => `<div class="row">${ico}${both(o, ([t, d], k) => `<p lang="${k}"><b>${t}</b>${d}</p>`)}</div>`).join("");
   document.getElementById("faq").innerHTML = Q.map(o => both(o, ([q, a], k) => `<details lang="${k}"><summary>${q}</summary><p>${a}</p></details>`)).join("");
   // ---- Ek bölümler ----
