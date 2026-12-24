@@ -1,6 +1,6 @@
 {
-  "version": "2.2.28",
+  "version": "2.2.29",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "24cb4bcefbe22badb7e1fb01b58acab7d40bd24c73513fb72a370d833665cf08",
-  "notes": "Sana göre build: 13 tarz (kritik, full can, saldırı hızı, ölümcüllük…), birden çok seçilebilir ya da yazarak anlatılabilir. Item seti mağazada en üstte; rakip takımdaki her şampiyona karşı item önerisi bloğu eklendi ve rakipler belli oldukça yenilenir."
+  "sha256": "6713a30776d6b596ade4993fcb07fe33e4c885354f3c614d7a18aba59aeacea4",
+  "notes": "Gelişim: Riot \"Exception decrypting\" hatası düzeltildi (kendi hesabın istemciden okunur). Eğlence modu aynı cümleleri art arda tekrar etmez, en iyi/en kötü maçına özel satırlar ekler. Bilgi testi: \"anahtar rün\"."
 }
