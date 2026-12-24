@@ -43,6 +43,7 @@ a{color:var(--gold2)}p{margin:0 0 1em}
 .btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
 .mut{color:var(--mut)}.sm{font-size:14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.dlnot{margin:12px 0 0;font-size:14px;color:var(--gold2);max-width:34em}.dlnot a{color:var(--gold2);font-weight:600}
 </style>
 </head>
 <body>
@@ -149,6 +150,7 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
           <a class="btn g" href="https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe"><span lang="tr">Windows için indir</span><span lang="en">Download for Windows</span></a>
           <a class="btn o" href="#ozellikler"><span lang="tr">Neler yapar?</span><span lang="en">What it does</span></a>
         </div>
+        <p class="dlnot" lang="tr">⚠ İndirdikten sonra exe'yi masaüstünde açtığın bir klasörün içine taşı, öyle aç. <a href="#kurulum">Nasıl yapılır?</a></p><p class="dlnot" lang="en">⚠ After downloading, move the exe into a folder of its own (for example on your desktop), then open it. <a href="#kurulum">How?</a></p>
         <p class="mut sm" style="margin:0"><span lang="tr">Sürüm</span><span lang="en">Version</span> <span id="ver">2.2.7</span> · Windows 10/11 · <span lang="tr">Türkçe ve İngilizce</span><span lang="en">Turkish and English</span></p>
       </div>
     </div>
@@ -180,6 +182,18 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
 <div class="trust">
   <div class="w" id="trust"></div>
 </div>
+<section id="kurulum" class="band">
+  <div class="w">
+    <div>
+      <h2 lang="tr">Beş adımda hazır</h2><h2 lang="en">Ready in five steps</h2>
+      <ol class="steps" id="kurl"></ol>
+    </div>
+    <div class="spec">
+      <h3 lang="tr">Sistem gereksinimi</h3><h3 lang="en">Requirements</h3>
+      <dl id="specl"></dl>
+    </div>
+  </div>
+</section>
 <section id="mac" class="band">
   <div class="w">
     <h2 lang="tr">Bir maç boyunca Zeta Coach</h2>
@@ -259,7 +273,7 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
 </section>
 
 <style>
-#yok .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+#yok .w{display:grid;grid-template-columns:minmax(0,1fr);max-width:760px}
 .box{border-radius:16px;padding:24px;border:1px solid var(--line);background:var(--panel)}
 .box h3{font-size:23px}
 .box ul{margin:8px 0 0;padding-inline-start:0;list-style:none}
@@ -270,12 +284,6 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
 </style>
 <section id="yok" class="band">
   <div class="w">
-    <div class="box">
-      <h3 lang="tr">Bilerek eklemediklerimiz</h3><h3 lang="en">What we deliberately left out</h3>
-      <p class="mut" lang="tr" style="margin:0">Riot'un yardımcı uygulamalara izin vermediği özellikler Zeta Coach'ta yok. Kural değişirse ilgili özellik uzaktan kapatılabilir.</p>
-      <p class="mut" lang="en" style="margin:0">Features Riot doesn't allow in companion apps are not in Zeta Coach. If a rule changes, the related feature can be switched off remotely.</p>
-      <ul id="yokl"></ul>
-    </div>
     <div class="box">
       <h3 lang="tr">Verilerin bilgisayarında kalır</h3><h3 lang="en">Your data stays on your PC</h3>
       <p class="mut" lang="tr" style="margin:0">Hesap açman gerekmez. Ayarların, maç geçmişin ve istatistiklerin yalnızca senin bilgisayarında durur.</p>
@@ -299,18 +307,6 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
 kbd{font:600 13px Inter,sans-serif;padding:1px 7px;border-radius:6px;border:1px solid #3a4560;background:#0b111c;color:var(--ink)}
 @media(max-width:860px){#kurulum .w{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="kurulum" class="band">
-  <div class="w">
-    <div>
-      <h2 lang="tr">Dört adımda hazır</h2><h2 lang="en">Ready in four steps</h2>
-      <ol class="steps" id="kurl"></ol>
-    </div>
-    <div class="spec">
-      <h3 lang="tr">Sistem gereksinimi</h3><h3 lang="en">Requirements</h3>
-      <dl id="specl"></dl>
-    </div>
-  </div>
-</section>
 
 <style>
 #sss .w{max-width:900px}
@@ -374,7 +370,7 @@ details p{color:var(--mut);margin:0 0 14px}
       <p class="mut" lang="en" style="margin:0">No installer: a single file, always up to date.</p>
       <div class="req"><span>Windows 10 / 11</span><span lang="tr">64 bit</span><span lang="en">64-bit</span><span>~10 MB</span></div>
     </div>
-    <a class="btn g" href="https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe"><span lang="tr">ZetaCoach.exe'yi indir</span><span lang="en">Download ZetaCoach.exe</span></a>
+    <div><a class="btn g" href="https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe"><span lang="tr">ZetaCoach.exe'yi indir</span><span lang="en">Download ZetaCoach.exe</span></a><p class="dlnot" lang="tr">⚠ İndirdikten sonra exe'yi masaüstünde açtığın bir klasörün içine taşı, öyle aç. <a href="#kurulum">Nasıl yapılır?</a></p><p class="dlnot" lang="en">⚠ After downloading, move the exe into a folder of its own (for example on your desktop), then open it. <a href="#kurulum">How?</a></p></div>
   </div>
 </section>
 
@@ -663,23 +659,17 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
     { tr: ["Geri dönen", "Uzun aradan sonra değişen her şeyi hızla yakalarsın.", ["Güncel yamaya göre tier listesi ve build'ler", "Yeni şampiyonların yetenekleri ve kombolar", "ARAM: Şamata güçlendirmeleri", "Kendi rün sayfaların bozulmadan yeni sayfa"]], en: ["Returning player", "Catch up quickly on everything that changed while you were away.", ["Tier list and builds for the current patch", "New champions' abilities and combos", "ARAM: Mayhem augments", "A new rune page without touching yours"]] },
     { tr: ["Gelişmek isteyen", "Kendi maçlarından ölçülebilir hedefler çıkarır.", ["Ölüm haritası ve yetenek radarı", "Kendi oyun tarzına göre build yol haritası", "Haftalık rapor ve tilt uyarısı", "Lig grubuna göre counter ve eşleşmeler"]], en: ["Improving player", "It turns your own games into measurable goals.", ["Death map and skill radar", "A build roadmap for your play style", "Weekly report and tilt warning", "Counters and matchups by league bracket"]] },
   ];
-  const Y = [
-    { tr: "Rakip büyü ve ulti bekleme süreleri", en: "Enemy summoner spell and ultimate timers" },
-    { tr: "Rakip orman kampı sayaçları", en: "Enemy jungle camp timers" },
-    { tr: "Oyunda görmediğin hiçbir bilgi", en: "Any information you can't see in game" },
-    { tr: "\"Şimdi şunu yap\" diyen anlık komutlar", en: "Live \"do this now\" commands" },
-    { tr: "İsimler gizliyken seçimde oyuncu bilgileri", en: "Player details in champion select while names are hidden" },
-  ];
   const D = [
     { tr: "Ayarların ve geçmişin exe'nin yanındaki \"ZetaCoach Veri\" klasöründe durur", en: "Settings and history live in the \"ZetaCoach Veri\" folder next to the exe" },
     { tr: "Arayüz yalnızca bilgisayarının içinden açılır; her açılışta değişen rastgele bir anahtarla korunur", en: "The interface only opens from inside your PC and is protected by a random key that changes on every launch" },
-    { tr: "Reklam, izleme ya da analiz aracı yok", en: "No ads, tracking or analytics tools" },
+    { tr: "Reklam ve izleme aracı yok; sadece kaç kişinin kullandığını sayan anonim bir sayaç var", en: "No ads or tracking tools; only an anonymous counter of how many people use it" },
     { tr: "Yayınlanan meta dosyalarında yalnızca toplu sayılar var; oyuncu kimliği yok", en: "Published meta files contain only aggregated numbers, no player identities" },
     { tr: "Her güncelleme kurulmadan önce SHA-256 özetiyle doğrulanır", en: "Every update is verified with a SHA-256 checksum before it installs" },
   ];
   const K = [
-    { tr: ["İndir", "ZetaCoach.exe'yi indir ve kendine bir klasör aç (ör. Masaüstü\\Zeta Coach)."], en: ["Download", "Download ZetaCoach.exe and put it in a folder of its own (e.g. Desktop\\Zeta Coach)."] },
-    { tr: ["Çalıştır", "Çift tıkla, kurulum yok. Windows uyarı verirse \"Ek bilgi\" → \"Yine de çalıştır\"."], en: ["Run it", "Double-click it, nothing to install. If Windows warns you, choose \"More info\" → \"Run anyway\"."] },
+    { tr: ["Bir klasör aç", "Masaüstünde boş bir yere sağ tıkla → Yeni → Klasör. Adını \"Zeta Coach\" koy."], en: ["Make a folder", "Right-click an empty spot on your desktop → New → Folder. Name it \"Zeta Coach\"."] },
+    { tr: ["İndir ve klasöre taşı", "ZetaCoach.exe'yi indir. İndirilenler klasöründen tutup az önce açtığın \"Zeta Coach\" klasörünün içine sürükle. Program ayarlarını ve kliplerini kendi yanına kaydeder; İndirilenler'de bırakırsan dosyaları oraya dağılır."], en: ["Download and move it", "Download ZetaCoach.exe, then drag it from your Downloads folder into the \"Zeta Coach\" folder you just made. The app saves its settings and clips next to itself; left in Downloads, its files end up scattered there."] },
+    { tr: ["Çalıştır", "Klasörün içindeki ZetaCoach.exe'ye çift tıkla, kurulum yok. Windows uyarı verirse \"Ek bilgi\" → \"Yine de çalıştır\". Sonraki seferlerde de bu dosyadan aç."], en: ["Run it", "Double-click ZetaCoach.exe inside the folder; there is nothing to install. If Windows warns you, choose \"More info\" → \"Run anyway\". Always open it from this file."] },
     { tr: ["League'i aç", "Zeta Coach istemciyi kendisi bulur ve bağlanır."], en: ["Open League", "Zeta Coach finds the client and connects by itself."] },
     { tr: ["Kenarlıksız mod", "Oyun içi kartlar için oyunda Ayarlar → Video → Pencere Modu: Kenarlıksız seç."], en: ["Borderless mode", "For the in-game cards, set Settings → Video → Window Mode: Borderless in game."] },
   ];
@@ -705,7 +695,6 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
   document.getElementById("trust").innerHTML = T.map(o => `<span>${chk}<span lang="tr">${o.tr}</span><span lang="en">${o.en}</span></span>`).join("");
   document.getElementById("tl").innerHTML = TL.map(o => `<div class="st5">${both(o, ([h, t, p], k) => `<div lang="${k}"><span class="t">${t}</span><h3>${h}</h3><p>${p}</p></div>`)}</div>`).join("");
   document.getElementById("whog").innerHTML = W.map(o => `<div class="who">${both(o, ([h, p, li], k) => `<div lang="${k}"><h3>${h}</h3><p>${p}</p><ul>${li.map(x => `<li>${x}</li>`).join("")}</ul></div>`)}</div>`).join("");
-  document.getElementById("yokl").innerHTML = Y.map(o => `<li>${no}<span><span lang="tr">${o.tr}</span><span lang="en">${o.en}</span></span></li>`).join("");
   document.getElementById("verl").innerHTML = D.map(o => `<li>${chk}<span><span lang="tr">${o.tr}</span><span lang="en">${o.en}</span></span></li>`).join("");
   document.getElementById("kurl").innerHTML = K.map(o => `<li>${both(o, ([b, t], k) => `<div lang="${k}"><b>${b}</b><span>${t}</span></div>`)}</li>`).join("");
   document.getElementById("specl").innerHTML = S.map(o => both(o, ([a, b], k) => `<dt lang="${k}">${a}</dt><dd lang="${k}">${b}</dd>`)).join("");
