@@ -1,6 +1,6 @@
 {
-  "version": "2.2.25",
+  "version": "2.2.26",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "8e53c2707eddf0d5bd283f5632baaeb48b9416eaae799d1ac0c2622d4553b1ff",
-  "notes": "Yan menüdeki dil düğmeleri küçük pencerelerde de görünür. Hata Klipleri: hangi anların kaydedileceğini seçebilirsin (ölüm, kill, çoklu kill, objektif); çoklu kill'ler için ayrı filtre, seçtiğin filtre hatırlanır."
+  "sha256": "3d765320036094f3e502dec8ddfbf4eddffbfe57b90210183eb9960f06641b1e",
+  "notes": "Topluluk menüsünde durum etiketi (Yakında / Deneme)."
 }
