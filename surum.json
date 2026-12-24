@@ -1,6 +1,6 @@
 {
-  "version": "2.2.19",
+  "version": "2.2.20",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "83ee487fa8be506e2a1ec859a6b499dac713c109ca98f1879fc9345fed609f2d",
-  "notes": "Önemli düzeltme: Türkçe kullanımda maç bitince Zeta Coach'un aniden kapanmasına yol açan hata giderildi (maç sonu raporunda oyun modu adı sonsuz döngüye giriyordu)."
+  "sha256": "ce98f83ca193ff131d55b880e5768ab393c5d82d0f8ca110cf7b0853229ca398",
+  "notes": "Toplulukta geliştirici paneli açıkken hesabı profil simgesini değiştirmeden yönetici parolasıyla doğrulama seçeneği."
 }
