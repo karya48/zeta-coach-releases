@@ -1,6 +1,6 @@
 {
-  "version": "2.2.26",
+  "version": "2.2.27",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3d765320036094f3e502dec8ddfbf4eddffbfe57b90210183eb9960f06641b1e",
-  "notes": "Topluluk menüsünde durum etiketi (Yakında / Deneme)."
+  "sha256": "5fa898dc284b0a03beb65a3c8e79399749b9d99ee300c040992e9229fb5d4322",
+  "notes": "Güncelleme ve Sorun bildir / istek gönder ana sayfada. Klip kayıt ayarları yalnızca Hata Klipleri sayfasında."
 }
