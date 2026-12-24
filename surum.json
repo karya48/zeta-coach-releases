@@ -1,6 +1,6 @@
 {
-  "version": "2.2.29",
+  "version": "2.2.30",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6713a30776d6b596ade4993fcb07fe33e4c885354f3c614d7a18aba59aeacea4",
-  "notes": "Gelişim: Riot \"Exception decrypting\" hatası düzeltildi (kendi hesabın istemciden okunur). Eğlence modu aynı cümleleri art arda tekrar etmez, en iyi/en kötü maçına özel satırlar ekler. Bilgi testi: \"anahtar rün\"."
+  "sha256": "ee2273ffd5c203f7c5a43f1f61dbeec3f2cc6c7dca9ec35fef5a8510f58418b1",
+  "notes": "Şampiyon Seçimi: Eşleşme paneli (iki şampiyonu karşılaştır, lig gruplarına göre kazanma, eşleşmeye özel rün/büyü/item, Riot ipuçları); tek tıkla şu anki eşleşme."
 }
