@@ -1,6 +1,6 @@
 {
-  "version": "2.2.36",
+  "version": "2.2.37",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "1b027d140b18546f0b52849464f74af2e955260f5b0230d3123a3e96e0db9884",
-  "notes": "Rün aktarımı kendi rün sayfalarına asla dokunmaz (sınır doluysa sayfa eklenmez, söylenir). Rün/büyü/item aktarımı ve klip kaydı da uzaktan kapatılabilir."
+  "sha256": "b2b945b9ae349bd5afa6e4398b8599640357eb0e793f57b61a4cd9e4a84e253f",
+  "notes": "Mola kilidi süreleri ayarlardaki aralıkta (2-4 kayıp, 10-30 dk) tutulur. Oyuncu kartları ve ban işaretleme de uzaktan kapatılabilir."
 }
