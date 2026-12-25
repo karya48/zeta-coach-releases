@@ -1,6 +1,6 @@
 {
-  "version": "2.2.33",
+  "version": "2.2.34",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "715fd084038650d7c64c0e564f508325fdac7a04ca3b4ef84d249dda7e33bdef",
-  "notes": "Otomatik ban/seçim mesajları İngilizcede de çevrili."
+  "sha256": "32d86c2b4ec3f5d27044aef550b914f6d08d934127013fb2d59bce95c5d53281",
+  "notes": "Riot kurallarına uyum: otomatik ban ve seçim kaldırıldı (oyun kararları oyuncunun). Gerekirse bazı özellikler uzaktan kapatılabilir."
 }
