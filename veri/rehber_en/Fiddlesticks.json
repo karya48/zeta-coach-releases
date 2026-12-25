@@ -1,0 +1,316 @@
+{
+ "id": "Fiddlesticks",
+ "yama": "26.24",
+ "kit": "c223cad6b4397886",
+ "kimlik": "A jungle fear god who approaches unseen to spread terror, descending upon teamfights with crows via R.",
+ "plan": [
+  "Passive: You use Scarecrow Effigies instead of stealth wards; enemies can mistake them for Fiddlesticks.",
+  "Q passively causes your ability damage to fear enemies while you are unseen and out of combat (or pretending to be an effigy). Active Q also fears; deals increased damage to recently feared targets.",
+  "W drains health from nearby enemies; if completed uninterrupted, a large portion of its cooldown is refunded.",
+  "E deals damage and slows; enemies in the center are silenced.",
+  "R channels for a brief time, then blinks to the target location to deal damage with a murder of crows."
+ ],
+ "kombolar": [
+  {
+   "ad": "Unseen gank",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Approach unseen: silence with E to trigger passive fear, fear again with Q, drain health with W.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Crow descent",
+   "tuslar": [
+    "R",
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Channel R from out of vision, land in the middle of the crowd, silence with E, drain with W, and fear with Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Scarecrow deception",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Enemies might mistake your scarecrow effigies for you; surprise enemies by standing motionless next to effigies.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Start unseen",
+   "aciklama": "Passive fear only triggers while unseen or posing as an effigy; initiate from bushes and the fog of war."
+  },
+  {
+   "baslik": "Complete W",
+   "aciklama": "If W completes without being interrupted, its cooldown is significantly reduced; fully channel W during jungle clears as well."
+  },
+  {
+   "baslik": "R channel",
+   "aciklama": "R can be interrupted while channeling; start it from an unseen and safe spot."
+  },
+  {
+   "baslik": "Silence center",
+   "aciklama": "Enemies caught in the center of E are silenced; aim at the center of the target for the sweet spot."
+  }
+ ],
+ "hatalar": [
+  "Channeling R from vision and getting interrupted.",
+  "Interrupting W early and losing the cooldown refund.",
+  "Relying on passive fear while in vision."
+ ],
+ "guc": [
+  "Level 3: feared ganks.",
+  "Level 6: teamfight engages with R.",
+  "AoE damage with AP items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Fiddlesticks is an AP jungler who approaches unseen and can single-handedly turn teamfights around with R (Crowstorm). His passive replaces his trinket slot with Scarecrow Effigies; effigies act as wards, and when you stand motionless, enemies might mistake you for an effigy. Abilities used while unseen or posing as an effigy fear enemies. Q fears, W drains health from surrounding enemies and deals execute damage at the end, E slows and silences targets in the center, and R blinks to a distant target location after a short channel, unleashing a crowstorm that deals continuous damage to the surrounding area.",
+   "zorluk": "Hard",
+   "ogrenme": "Using W for clearing camps, starting R from out of vision, and reaching multiple targets with Flash - W after R are the first steps.",
+   "tavan": "A master Fiddlesticks starts R from unwarded bushes and behind walls, extends the AoE upon R landing with Flash, places effigies where they mimic him to deceive opponents, casts other abilities before W (so as not to interrupt W), and tracks enemy team vision to execute surprise engages.",
+   "guclu": [
+    "One of the strongest teamfight engages in the game with R",
+    "Fearing with abilities while unseen",
+    "Strong sustain and camp clearing with W",
+    "Free vision and deception with effigies"
+   ],
+   "zayif": [
+    "Very weak in early jungle duels",
+    "Effectiveness drops against teams that ward well",
+    "Grievous Wounds weakens W",
+    "Squishy; dies immediately if crowd controlled"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf",
+    "not": "Avoid early duels; stay away from the enemy jungler and use flexible pathing for ganks."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Ganks and teamfights from out of vision with R."
+   },
+   {
+    "evre": "First items",
+    "durum": "çok güçlü",
+    "not": "You can melt multiple enemies in a single engage with R and W."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "A well-placed R in a teamfight wins the game."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-5",
+    "yap": [
+     "Clear camps with W; W is very strong against monster camps.",
+     "Stay away from the enemy jungler and set up ganks through unseen routes."
+    ]
+   },
+   {
+    "evre": "Gank",
+    "yap": [
+     "Approach from brushes or behind walls where there is no vision; the first ability used while unseen fears.",
+     "Fear with Q, slow and silence with E, and finish by draining with W."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Channel R from inside the jungle and descend upon enemies.",
+     "Extend the range of your fear and drain with Flash and W after R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear jungle camps with W; use W after other abilities.",
+   "Use effigies as wards; scout the enemy jungle and objectives.",
+   "Track the enemy team's ward placements and path through unwarded routes.",
+   "Do not blind pick Fiddlesticks; pick him after knowing the enemy team composition."
+  ],
+  "takas": [
+   {
+    "ad": "Use W last",
+    "aciklama": "Use your other abilities before W; casting abilities during W interrupts its channel."
+   },
+   {
+    "ad": "Fear from unseen",
+    "aciklama": "Abilities cast while out of combat and unseen, or while posing as an effigy, fear enemies. If the enemy sees you, R will not fear, even if you are posing as an effigy."
+   },
+   {
+    "ad": "Posing as an effigy",
+    "aciklama": "When standing motionless, enemies may mistake you for an effigy; the first ability you cast during this state fears."
+   },
+   {
+    "ad": "Fearing monster camps",
+    "aciklama": "W does not fear monsters unless you are posing as an effigy or monsters cannot see you."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic gank",
+    "tuslar": [
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "While unseen, fear with Q, slow and silence with E, and finish by draining with W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Channel R from out of vision, Flash into the center of the area upon landing, drain with W, and lock down with Q and E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R with Zhonya's",
+    "tuslar": [
+     "R",
+     "W",
+     "Zhonya"
+    ],
+    "aciklama": "Engage with R, drain with W, and activate Zhonya's when enemies focus you; R continues dealing damage during the stasis.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W channel",
+    "tuslar": [
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "Use W after other abilities; casting another ability during W interrupts W.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Channel R out of vision",
+    "aciklama": "Start R from a spot where enemies cannot see you: if the enemy sees you when you start R, it will not fear.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Effigies and Sweeper",
+    "aciklama": "Placing an effigy after level 6 also summons a Sweeper Drone for 6 seconds at that spot; clear enemy wards with effigies.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Nearsight",
+    "aciklama": "Nearsight effects reduce the enemy's vision radius and help you proc fear.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Grievous Wounds",
+    "aciklama": "If enemies build early Grievous Wounds, W's effectiveness drops; be cautious in fights.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Flexible gank paths",
+    "aciklama": "Since you are weak in early duels, choose unexpected gank paths by avoiding the enemy jungler.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Erken güçlü ormancılar",
+     "plan": "Get team support against invades from champions like Lee Sin and Xin Zhao; do not duel them."
+    },
+    {
+     "sampiyon": "İyi göz koyan takımlar",
+     "plan": "Finding unwarded angles becomes difficult; clear wards with effigies."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Toplu savaşan takımlar",
+     "plan": "Engage into grouped enemies with R and win the fight."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Engage with R from an unseen angle in teamfights.",
+   "Reach multiple targets with Flash upon R landing and drain with W.",
+   "Do not engage before enemy crowd control abilities are baited; they will try to stop you.",
+   "Survive throughout R's duration with Zhonya's."
+  ],
+  "makro": [
+   "Focus on farming and safe ganks before level 6.",
+   "Clear vision before objectives and prepare a suitable position for R.",
+   "Get ready to engage with R before your team initiates the fight."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W clearing",
+    "hedef": "Clear camps in Practice Tool by casting Q - E first, then W."
+   },
+   {
+    "adim": "2. R range",
+    "hedef": "Learn R's blink range and channel duration."
+   },
+   {
+    "adim": "3. R - Flash",
+    "hedef": "Reposition the AoE area with Flash upon R landing."
+   },
+   {
+    "adim": "4. Effigy placement",
+    "hedef": "Practice placing effigies for vision and deception."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on starting R from out of vision in your first 10 matches."
+   }
+  ],
+  "hatalar": [
+   "Starting R while the enemy has vision of you.",
+   "Casting another ability during W and interrupting it.",
+   "Dueling the enemy jungler in the early game.",
+   "Roaming without tracking enemy vision and getting caught."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Fiddlesticks",
+    "url": "https://wiki.leagueoflegends.com/Fiddlesticks"
+   },
+   {
+    "ad": "Mobalytics: Fiddlesticks Jungle build and tips",
+    "url": "https://mobalytics.gg/lol/champions/fiddlesticks/build"
+   },
+   {
+    "ad": "OP.GG: Fiddlesticks Jungle",
+    "url": "https://www.op.gg/lol/champions/fiddlesticks/build/jungle"
+   },
+   {
+    "ad": "Mobalytics: Fiddlesticks guide",
+    "url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-tier player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the supporting source. Numerical values may change with patches."
+ },
+ "kaynak": "8e5ad7124e2e3ffc"
+}

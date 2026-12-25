@@ -1,0 +1,333 @@
+{
+ "id": "Draven",
+ "yama": "26.24",
+ "kit": "66b3471e6e8b2259",
+ "kimlik": "A showman marksman who sustains his damage by catching spinning axes and gains bonus gold from Adoration stacks.",
+ "plan": [
+  "Q readies a Spinning Axe: your next attack deals bonus damage and ricochets into the air. Catching it readies another axe; you can hold two axes at the same time.",
+  "W grants ghosting, movement speed, and attack speed; catching an axe resets W's cooldown.",
+  "Passive: Catching axes and killing minions/monsters/turrets grants Adoration stacks; killing a champion cashes out these stacks for bonus gold.",
+  "R hurls two massive axes; they return upon hitting a champion or reactivating the ability. Executes enemies if their health drops below a threshold based on Adoration stacks."
+ ],
+ "kombolar": [
+  {
+   "ad": "Axe Loop",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Use both axes rhythmically; walk to where the axe will land after every attack and catch it.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Chase Down",
+   "tuslar": [
+    "W",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Catch up with W's speed, knock the enemy aside and slow them with E, then attack with spinning axes.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-Range Execute",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "Cast R at a fleeing enemy; if it starts to miss, reactivate it so the axes hit on the return path.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Axe Direction",
+   "aciklama": "The axe lands in the direction you are moving; adjust your movement direction while kiting or chasing to control where it lands."
+  },
+  {
+   "baslik": "W reset",
+   "aciklama": "Every caught axe resets W; as long as you keep catching axes, you maintain constant bonus speed."
+  },
+  {
+   "baslik": "R recall",
+   "aciklama": "Reactivating R returns the axes early, allowing you to hit targets twice on the return trip."
+  },
+  {
+   "baslik": "Adoration gold",
+   "aciklama": "Kills grant bonus gold based on Adoration stacks; dying loses a portion of your stacks, so avoid taking unnecessary risks."
+  }
+ ],
+ "hatalar": [
+  "Walking under turret range or into enemy skillshots just to catch an axe.",
+  "Taking extended trades without Q.",
+  "Dying and losing Adoration stacks."
+ ],
+ "guc": [
+  "Levels 1-3: some of the strongest laning trades in the game.",
+  "Kill threat upon completing your first item.",
+  "Gold snowball through accumulated Adoration stacks."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Draven is a marksman who deals massive attack damage by catching spinning axes and accumulates bonus gold through kills, aiming to win the lane early and snowball. His Q-empowered attack leaves an axe that ricochets off the target into the air; catching it empowers your next attack and resets W's cooldown. His passive stacks Adoration from killing minions, monsters, turrets, and catching axes, converting them into gold upon securing a champion kill. E knocks back and slows enemies, while R launches two giant axes across the map that return to him.",
+   "zorluk": "Hard",
+   "ogrenme": "Tracking where axes land and catching safe ones is the first and most important step. Using W right before catching an axe to keep W active continuously is the second step.",
+   "tavan": "A master Draven juggles two axes simultaneously, controls axe landing locations with movement, knows when to abandon a risky axe, interrupts dashes and channeled abilities with E, and recalls R to hit enemies twice.",
+   "guclu": [
+    "One of the highest early auto-attack damages in the game",
+    "Massive extra gold from kills via Adoration stacks",
+    "Permanently uptime W speed by constantly catching axes",
+    "Finishing low-health targets globally with R"
+   ],
+   "zayif": [
+    "Catching axes makes positioning predictable",
+    "Vulnerable to hard crowd control",
+    "Loses half of Adoration stacks on death if behind",
+    "Catching axes becomes difficult in chaotic teamfights"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "çok güçlü",
+    "not": "Enter lane with two axes ready; play aggressively with W at level 2."
+   },
+   {
+    "evre": "Level 3-5",
+    "durum": "çok güçlü",
+    "not": "Maintain laning aggression and cash out your stacks with kills."
+   },
+   {
+    "evre": "Level 6 & First Items",
+    "durum": "çok güçlü",
+    "not": "Finish fleeing targets with R; rush item spikes using cashout gold."
+   },
+   {
+    "evre": "Late Game",
+    "durum": "güçlü",
+    "not": "Extremely deadly if ahead; if behind, catching axes and surviving teamfights becomes difficult."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Early Game",
+    "yap": [
+     "Recast Q before it expires while leashing your jungler; enter lane with two axes.",
+     "Take Q at level 1 and W at level 2."
+    ]
+   },
+   {
+    "evre": "Level 2-5",
+    "yap": [
+     "Short trade: Q - auto attack - W - auto attack and catch the axe.",
+     "Press W right before catching the axe; catching it resets W's cooldown and refreshes the movement speed bonus.",
+     "Last hitting 6 minions in a row grants bonus Adoration stacks."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "All-in: spin two Qs, engage with your support, auto attack - W, interrupt escapes with E, finish with R.",
+     "Use R to snip low-health enemies across the map."
+    ]
+   }
+  ],
+  "dalga": [
+   "Last hit while catching axes; taking 6 minions consecutively grants bonus stacks.",
+   "Rotate to mid lane after taking the first turret to siege the mid turret.",
+   "Abandon dangerous axe drops; losing an axe is better than dying.",
+   "Counter enemy jungler ganks with E; E cancels dashes and channeled abilities."
+  ],
+  "takas": [
+   {
+    "ad": "Axe Catching",
+    "aciklama": "Upon hitting a target, the axe lands roughly 1.4 seconds later based on your movement direction; use your movement to control where the axe lands."
+   },
+   {
+    "ad": "W Reset",
+    "aciklama": "Catching an axe resets W's cooldown; activating W right before catching an axe immediately refreshes your speed boost."
+   },
+   {
+    "ad": "Risky Catching",
+    "aciklama": "Abandon the catch if the axe landing spot is within enemy range or near traps."
+   },
+   {
+    "ad": "Interrupting with E",
+    "aciklama": "E interrupts channeled abilities and dashes; stop an enemy's engage or escape with E."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short Trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Attack with Q, speed up with W, attack again while catching the axe.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-In",
+    "tuslar": [
+     "Q",
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Spin two axes, engage with your support, auto attack - W, stop their escape with E, and finish with R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R Recast",
+    "tuslar": [
+     "R",
+     "R"
+    ],
+    "aciklama": "Reactivating R while axes are in flight returns them early, dealing damage on the return. Use W and E to align the enemy into the return path to hit twice.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W Before Catch",
+    "tuslar": [
+     "W",
+     "yakala"
+    ],
+    "aciklama": "Use W right before catching an axe; the catch resets W and maintains seamlessly active bonus speed.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Enter Lane with Two Axes",
+    "aciklama": "Start Q around 1:35 while leashing your jungler and recast it before it expires; you will arrive in lane with two axes active.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Stack Loss on Death",
+    "aciklama": "You lose half of your Adoration stacks upon death; think carefully before entering risky fights with high stacks.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Gold Cashout",
+    "aciklama": "Killing a champion consumes all stacks and yields bonus gold based on stacks; assists do not trigger this effect.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R Grants Vision",
+    "aciklama": "R's axes grant vision as they travel and reveal area to your team on the minimap.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E Knock-back / Cancel",
+    "aciklama": "You can knock back engagement abilities mid-air, such as Tristana's dash, using E; time it right as the enemy casts their spell.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Brand",
+     "plan": "His AoE damage and poke punish you while catching axes; keep your landing spots safe."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "His Wind Wall blocks your axes and R; fight when Wind Wall is on cooldown."
+    },
+    {
+     "sampiyon": "Karthus",
+     "plan": "Long-range AoE damage makes axe landing spots dangerous."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Zeri",
+     "plan": "She is weak in the early game; play aggressively and cash out your stacks."
+    },
+    {
+     "sampiyon": "Kai'Sa",
+     "plan": "Cannot withstand early aggression; maintain constant pressure in lane."
+    },
+    {
+     "sampiyon": "Kalista",
+     "plan": "You win early trades against her."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind your frontline and attack the nearest target; drop axes in safe positions.",
+   "Abandon dangerous axe catches; surviving the fight takes priority.",
+   "Stop divers and channeled abilities with E.",
+   "Try to hit multiple enemies with R and recall it to strike a second time."
+  ],
+  "makro": [
+   "Win the lane early and take turret plates.",
+   "Rotate to mid lane after securing the first turret.",
+   "If ahead, cash out stacks to widen your item advantage; if behind, play safely."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Axe catching",
+    "hedef": "In Practice Tool, attack dummy while controlling axe landing spots with movement direction and catch them."
+   },
+   {
+    "adim": "2. Two axes",
+    "hedef": "Practice juggling and catching two axes simultaneously."
+   },
+   {
+    "adim": "3. W reset",
+    "hedef": "Practice casting W right before catching an axe."
+   },
+   {
+    "adim": "4. R recast",
+    "hedef": "Practice recasting R in mid-air to hit targets on the return path."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on dropping dangerous axes in your first 10 matches."
+   }
+  ],
+  "hatalar": [
+   "Dying while trying to catch a risky axe.",
+   "Landing axes within enemy range.",
+   "Dying needlessly with high stacks and losing half of them.",
+   "Wasting E randomly, leaving yourself vulnerable to dives/engages."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Draven",
+    "url": "https://wiki.leagueoflegends.com/en-us/Draven"
+   },
+   {
+    "ad": "Challenger: How to play Draven like a Pro (Tacter, jackspektra)",
+    "url": "https://tacter.com/lol/guides/how-to-play-draven-like-a-pro-season-14-guide-6a1cb088"
+   },
+   {
+    "ad": "In-depth Draven guide by bossamgoji (Inven Global)",
+    "url": "https://www.invenglobal.com/articles/1385/in-depth-draven-guide-by-bossamgoji"
+   },
+   {
+    "ad": "Draven: The Executioner's Guide (Juked)",
+    "url": "https://juked.gg/league-of-legends/game-guide/draven-in-league-of-legends"
+   },
+   {
+    "ad": "Mobalytics: Draven Bot Guide",
+    "url": "https://mobalytics.gg/lol/champions/draven/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the corresponding source. Numerical values are subject to change with patches."
+ },
+ "kaynak": "2a504af50995d760"
+}
