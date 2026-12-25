@@ -1,6 +1,6 @@
 {
-  "version": "2.2.35",
+  "version": "2.2.36",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6843bf222b3ef34092df65b858f87ebf50c24774bdd43f2a74b5e01a90ce1eba",
-  "notes": "İsteğe bağlı otomatik hata raporu: ilk açılışta sorulur, kişisel bilgiler göndermeden önce silinir, Ayarlar'dan kapatılabilir."
+  "sha256": "1b027d140b18546f0b52849464f74af2e955260f5b0230d3123a3e96e0db9884",
+  "notes": "Rün aktarımı kendi rün sayfalarına asla dokunmaz (sınır doluysa sayfa eklenmez, söylenir). Rün/büyü/item aktarımı ve klip kaydı da uzaktan kapatılabilir."
 }
