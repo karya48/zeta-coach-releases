@@ -1,0 +1,397 @@
+{
+ "id": "Briar",
+ "yama": "26.24",
+ "kit": "80b68f564ae01dcc",
+ "kimlik": "A bloodthirsty diver jungler who taunts herself to attack the nearest enemy and heals more the lower her health drops.",
+ "plan": [
+  "Passive: Your basic attacks and abilities apply a stacking bleed, and a portion of the bleed damage heals you. Healing increases based on your missing health; you have no innate health regeneration.",
+  "Dash with W to enter Blood Frenzy: you taunt yourself to the nearest enemy (prioritizing champions), gaining attack speed and movement speed. Recasting W empowers your next attack to deal damage based on missing health and heal you.",
+  "You lose control during Blood Frenzy; beginning to charge E ends the frenzy.",
+  "Q leaps to a target, stunning them and reducing their armor and magic resistance. Using Q on a minion or monster during Blood Frenzy removes champion targeting priority.",
+  "Fly to the first champion hit by R's projectile; you pursue that champion until they die, and other nearby enemies are feared."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Enter frenzy with W, stun with Q, and after landing basic attacks, recast W for a powerful strike and heal.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Disengage",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "If you are running toward the wrong target or find yourself in danger during frenzy, begin charging E: frenzy ends, granting damage reduction and healing.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Wall Stun",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "If E is fully charged, it knocks enemies back; enemies colliding with a wall are stunned and take bonus damage. Use when an enemy has terrain behind them.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Chase",
+   "tuslar": [
+    "R",
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Fly to the target with R; while other enemies flee in fear, collapse on your prey with W and Q.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Target priority",
+   "aciklama": "Frenzy targets the nearest enemy; if a tank is closest, you will attack the tank. Ensure your intended target is the closest enemy before engaging."
+  },
+  {
+   "baslik": "Redirecting with Q",
+   "aciklama": "Casting Q on a minion or monster during frenzy removes champion targeting priority; this can be used to avoid getting dragged under a turret or onto a dangerous target."
+  },
+  {
+   "baslik": "Strong at low health",
+   "aciklama": "Since your healing scales with missing health, you can win extended fights at low HP; however, do not delay recalling since you lack innate health regeneration."
+  },
+  {
+   "baslik": "R's fear",
+   "aciklama": "Enemies around the landing zone other than your target are briefly feared; landing in a crowd during a teamfight creates space."
+  }
+ ],
+ "hatalar": [
+  "Entering frenzy, losing control, and getting dragged under an enemy turret.",
+  "Forgetting to use E to disengage.",
+  "Relying on extended fights while at full health."
+ ],
+ "guc": [
+  "Level 3: W-Q ganks.",
+  "Level 6: Long-range catches with R.",
+  "Strong jungle dueling after the first item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q as soon as your basic attack lands: this ability resets your attack timer, making your next attack strike without delay. Do not wait for the attack's recovery animation. W and W's recast (Snack Attack) also reset attacks. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Head Rush"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Briar is a difficult-to-control diver jungler whose abilities cost health, but who heals as she deals damage. She enters a frenzy with W, automatically attacking the nearest enemy (prioritizing champions) while gaining attack speed and movement speed. She leaps and stuns with Q, screams and knocks back with E (stunning those hit into walls), and kicks a projectile across the map with R to fly to the struck target. When she engages the right target, she is unstoppable; if she locks onto the wrong target in frenzy, she can drag herself to her death.",
+   "zorluk": "Hard",
+   "ogrenme": "Learning that the W frenzy targets the nearest enemy and can be canceled with E is the most critical step. Engaging the right target with Q and only using R in winnable fights is the next step.",
+   "tavan": "A master Briar activates W right next to the target so frenzy locks onto the correct enemy, charges E during enemy knockups to slam them into walls, aims R where fleeing enemies are heading, and escapes bad engages by canceling frenzy with E and healing.",
+   "guclu": [
+    "Extremely high healing and sustained damage",
+    "Cross-map engage with R",
+    "Crowd control with Q and E",
+    "Healing increases based on missing health"
+   ],
+   "zayif": [
+    "Limited control during frenzy; can lock onto the wrong target",
+    "Abilities cost health",
+    "Escape is primarily limited to E",
+    "Weak against fast-clearing, non-interactive junglers (Karthus)"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-3",
+    "durum": "güçlü",
+    "not": "Strong in early duels thanks to W and passive healing; but do not dive under turrets during frenzy."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Cross-map ganks with R; every lane is under threat."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Your strongest phase in skirmishes around Dragon and Herald."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Engages become riskier as enemy crowd control and healing reduction increase."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Start with a buff; clear camps quickly by entering frenzy with W.",
+     "Frenzy does not automatically end when a camp dies: heal with Snack Attack (W recast) or cancel frenzy with E."
+    ]
+   },
+   {
+    "evre": "Ganks",
+    "yap": [
+     "Leap and stun the target with Q, then follow up with W.",
+     "Do not dive under turrets with frenzy in the early game; frenzy can keep you trapped inside turret range."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Only cast R in fights where you are confident in the outcome; R locks you onto the target and there is no turning back.",
+     "Aim R at where the escaping enemy is heading."
+    ]
+   }
+  ],
+  "dalga": [
+   "Your passive grants zero base health regen, but all your healing increases based on your missing health; your healing is highest at low HP.",
+   "Each ability costs 5% of your current health; rely on frenzy's healing to manage your health pool while clearing camps.",
+   "Be ready for skirmishes around Dragon and Herald; this is where Briar's mid-game power shines.",
+   "Against fast-clearing enemy junglers (Karthus), win the tempo race by ganking lanes on the side of the map he is pathing through."
+  ],
+  "takas": [
+   {
+    "ad": "Frenzy targeting",
+    "aciklama": "If enemies are nearby, W forces you to attack the closest enemy (prioritizing champions). Activate W right next to your intended target; if activated in the wrong spot, you will lock onto a tank or minion."
+   },
+   {
+    "ad": "Canceling frenzy with E",
+    "aciklama": "E cancels W frenzy and also ends R's Hematomania early. On a bad engage, cancel frenzy with E to gain damage reduction, heal, and disengage."
+   },
+   {
+    "ad": "Wall scream",
+    "aciklama": "Fully charging E knocks enemies back; enemies colliding with terrain take bonus damage and are stunned longer. Cast fully charged E against enemies standing near walls."
+   },
+   {
+    "ad": "Health cost",
+    "aciklama": "Each ability costs 5% of your current health; instead of spamming abilities at very low health, rely on frenzy's healing."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic engage",
+    "tuslar": [
+     "W",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Enter frenzy with W, heal with Snack Attack, stun with Q, and finish with E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash - W",
+    "tuslar": [
+     "F",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Close the gap to the target with Flash and activate W (locking onto the correct target), followed by Q and E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Lead with charged E",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Charge E, leap in with Q, attack, and finish with W and Snack Attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "Q",
+     "W",
+     "W",
+     "E"
+    ],
+    "aciklama": "Fly to the target with R, stun with Q, reposition with W, and finish with Snack Attack and E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E during knockup",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "Charge E while the enemy knocks you airborne; upon landing, knock them into a wall to stun them and safely heal.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q and W reset basic attacks",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q and W reset the basic attack timer; use them immediately after a basic attack to gain an extra attack.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Flash during E channel",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "Flash can be used while charging E; you release the scream from the new location.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R travels across the map",
+    "aciklama": "R's projectile travels up to 12,000 units, marking and revealing the first enemy champion hit; Briar flies to them, fears surrounding enemies, and gains resistances, lifesteal, and movement speed while fixated on the target.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q shreds resistances",
+    "aciklama": "Q reduces the target's armor and magic resistance for 5 seconds; your allies' damage is increased as well.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "No healing on invulnerable targets",
+    "aciklama": "The passive bleed does not heal against targets that cannot take damage (e.g., Zhonya's, Kayle R); locking onto that target wastes health.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Catch escaping enemies with R",
+    "aciklama": "Against enemies escaping with mobility abilities like Elise's Rappel, you can secure a guaranteed kill by firing R at their landing spot.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rek'Sai R and frenzy",
+    "aciklama": "Post-6 against Rek'Sai, activate W near allies or monsters so her R does not waste your frenzy.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Poor R targets",
+    "aciklama": "Firing R into a tank in the middle of the enemy team or at a target with crowd control ready loses the fight; target squishy, isolated champions.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Rek'Sai",
+     "plan": "Burrowing and her knockup interrupts your engage, and her R ends your healing. Engage immediately with W when she jumps onto your team; post-6, activate W near allies or monsters."
+    },
+    {
+     "sampiyon": "Karthus",
+     "plan": "He clears faster, reaches level 6 first, and avoids interacting with you. Match his tempo with gank count, and gank lanes on the opposite side of the map from where he is."
+    },
+    {
+     "sampiyon": "Elise",
+     "plan": "Do not W - Q blindly: she can Cocoon you mid-air or escape with Rappel. Only punish her within W - Q range; if she uses Rappel to escape, fire R where she lands."
+    },
+    {
+     "sampiyon": "Shaco",
+     "plan": "His stealth and clone make your frenzy lock onto the wrong target; save Q or E for the moment he exits stealth and protect your ADC."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "Favorable according to stats: your Q and E crowd control catch him right after his Q."
+    },
+    {
+     "sampiyon": "Nasus",
+     "plan": "Slow in the early game; put him behind through early duels."
+    },
+    {
+     "sampiyon": "Sejuani",
+     "plan": "You have the advantage in early duels."
+    },
+    {
+     "sampiyon": "Kayn",
+     "plan": "Put him behind with early pressure before he gets his form."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "First jump onto squishy, high-priority targets with Q, then enter frenzy with W.",
+   "Only cast R into fights where your team can follow up; do not fly solo into the middle of the enemy team.",
+   "On a bad engage, cancel frenzy with E, reduce incoming damage, heal, and disengage.",
+   "You can also use E to knock back grouped enemies and peel for your team."
+  ],
+  "makro": [
+   "Use your early dueling power for invades into the enemy jungle and Scuttle Crab fights.",
+   "Post-Level 6, establish global gank threat with R.",
+   "Take the lead in skirmishes around Dragon and Herald; mid game is your strongest spike."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Frenzy control",
+    "hedef": "Activate W near various targets in Practice Tool and observe which target it locks onto."
+   },
+   {
+    "adim": "2. Canceling with E",
+    "hedef": "Practice canceling frenzy with E and disengaging."
+   },
+   {
+    "adim": "3. Wall scream",
+    "hedef": "Place a dummy near a wall, charge E to knock it into the wall, and observe the extended stun."
+   },
+   {
+    "adim": "4. R accuracy",
+    "hedef": "Cast R at distant targets to learn the projectile speed and range."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on activating W next to the correct target and only casting R in winnable fights."
+   }
+  ],
+  "hatalar": [
+   "Activating W in the wrong spot and locking onto a tank or minion.",
+   "Diving turrets early with frenzy.",
+   "Casting R onto a tank or into the middle of the enemy team.",
+   "Spamming abilities at low health and dying to health costs.",
+   "Forgetting to cancel frenzy with E on a bad engage."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Briar (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Briar"
+   },
+   {
+    "ad": "Ultimate Briar Jungle Guide (MOBAFire, 25.21)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-briar-jng-guide-25-21-643257"
+   },
+   {
+    "ad": "Mobalytics: Briar combos",
+    "url": "https://mobalytics.gg/lol/champions/briar/combos"
+   },
+   {
+    "ad": "Briar matchup statistics (u.gg)",
+    "url": "https://u.gg/lol/champions/briar/build/jungle"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-tier player guides, and the wiki; written in Zeta Coach's own words. The 📎 icon next to combos and tips opens the underlying source. Numerical values may change with patches."
+ },
+ "kaynak": "d436447a88abf653"
+}
