@@ -1,6 +1,6 @@
 {
-  "version": "2.2.34",
+  "version": "2.2.35",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "32d86c2b4ec3f5d27044aef550b914f6d08d934127013fb2d59bce95c5d53281",
-  "notes": "Riot kurallarına uyum: otomatik ban ve seçim kaldırıldı (oyun kararları oyuncunun). Gerekirse bazı özellikler uzaktan kapatılabilir."
+  "sha256": "6843bf222b3ef34092df65b858f87ebf50c24774bdd43f2a74b5e01a90ce1eba",
+  "notes": "İsteğe bağlı otomatik hata raporu: ilk açılışta sorulur, kişisel bilgiler göndermeden önce silinir, Ayarlar'dan kapatılabilir."
 }
