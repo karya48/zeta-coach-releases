@@ -1,0 +1,371 @@
+{
+ "id": "Braum",
+ "yama": "26.24",
+ "kit": "e2187705002c8742",
+ "kimlik": "A guardian support who stops projectiles with his shield and dashes to allies to protect them.",
+ "plan": [
+  "Passive: Your attacks apply stacks of stun; after the first stack, allies' basic attacks also apply stacks. At 4 stacks, the enemy is stunned and takes damage.",
+  "Q damages and slows the first enemy hit, applying a passive stack.",
+  "With W you leap to an ally champion or minion, granting armor and magic resist to both of you.",
+  "E raises your shield in a chosen direction: intercepting projectiles coming from that direction. The first projectile deals no damage, and subsequent ones deal reduced damage.",
+  "R sends out a fissure: knocking up enemies in its path and beside it; the first target hit is knocked up longer the further it is from Braum."
+ ],
+ "kombolar": [
+  {
+   "ad": "Passive stun",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Apply the first stack with Q, complete to 4 with attacks. If your carry attacks too, the stun lands very fast.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Protective leap",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Leap to an ally in danger with W and immediately intercept incoming projectiles with your E shield.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Engage",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Knock up multiple enemies with R, then quickly stack passive charges with Q and basic attacks.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "W to minion",
+   "aciklama": "W can also be used on minions; by leaping into the wave, you can both escape and change your angle."
+  },
+  {
+   "baslik": "E direction",
+   "aciklama": "E protects a specific direction; if you don't raise it towards where projectiles come from, it won't work. You also gain movement speed while the shield is active."
+  },
+  {
+   "baslik": "Long R",
+   "aciklama": "The further away the first enemy hit by R is, the longer they stay knocked up; target the distant carry."
+  },
+  {
+   "baslik": "Passive lockout",
+   "aciklama": "After a stun, new stacks cannot be applied to the same enemy for a short duration, but Braum's attacks deal bonus damage."
+  }
+ ],
+ "hatalar": [
+  "Raising E in the wrong direction.",
+  "Leaping to an isolated ally with W and both of you dying.",
+  "Casting R from a close range and reducing the knockup duration."
+ ],
+ "guc": [
+  "Levels 1-3: strong laning with passive stun.",
+  "Level 6: engage potential with R.",
+  "Protecting the carry with E in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Braum is a protective support tank. His passive builds stacks on an enemy with basic attacks; after the first stack, allies' attacks also add stacks, stunning the target at four stacks. With W, he dashes to an ally or minion to grant both resistance, intercepts projectiles from a direction and reduces damage with his E shield, and knocks enemies up along a line with R. He is the ultimate bodyguard for his ADC against engage and assassin enemies.",
+   "zorluk": "Easy",
+   "ogrenme": "Landing Q and stacking passive charges alongside your marksman is the first step. Raising E at the right moment and direction, and leaping to a minion with W to initiate a trade is the second step.",
+   "tavan": "A master Braum leaps to a minion near the enemy with W to immediately start building stacks, raises E right into critical enemy projectiles (Ashe R, Jinx R, Caitlyn R), targets the carry taking advantage of R's first-hit longer knockup, and times the stun with their marksman's attacks.",
+   "guclu": [
+    "Very strong protection against engage supports and assassins",
+    "Intercepting projectiles and damage reduction with E",
+    "Passive stun synergizes with team attacks",
+    "Quick repositioning with W"
+   ],
+   "zayif": [
+    "Neutralizes lanes rather than outright winning them",
+    "Landing Q becomes difficult against long-range pokers",
+    "Vulnerable once E ends",
+    "Low damage output"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-2",
+    "durum": "orta",
+    "not": "Apply stacks with Q and set up stuns with your ADC's basic attacks."
+   },
+   {
+    "evre": "Levels 3-5",
+    "durum": "güçlü",
+    "not": "Trade defense is complete with E and W; you neutralize the lane against engage supports."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Peel and engage with R: knock up divers or grouped enemies."
+   },
+   {
+    "evre": "Mid and late game",
+    "durum": "güçlü",
+    "not": "A shield protecting carries on the frontline: absorbs damage with E and W."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-2",
+    "yap": [
+     "Apply the first stack to the enemy with Q or an attack, then complete the stun with your ADC's attacks.",
+     "Have your ADC trigger the passive when the enemy ADC starts taking damage."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Leap to a minion near the enemy with W and immediately start stacking.",
+     "Focus on neutralizing the lane rather than winning it outright; avoid losing and look to impact other lanes.",
+     "When an enemy engage support (Nautilus, Alistar) engages, immediately retaliate with Q and passive."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Use R against diving or grouped enemies; the first target hit stays knocked up longer."
+    ]
+   }
+  ],
+  "dalga": [
+   "Move together with your ADC; stay within W range so you can leap to them at any time.",
+   "If the enemy is poke-heavy, hitting Q through minions becomes hard; look for angles while the wave is pushed.",
+   "Don't stray too far from your ADC while warding; keep an ally or minion nearby as a W target.",
+   "Stand on the frontline before objective fights and prepare to block incoming abilities with E."
+  ],
+  "takas": [
+   {
+    "ad": "Passive chain",
+    "aciklama": "Apply the first stack yourself (Q or basic attack); afterwards, every attack from your ADC also adds a stack. At four stacks, the enemy is stunned and takes damage. Stunned enemies cannot receive new stacks for a short duration, but take bonus damage from your attacks."
+   },
+   {
+    "ad": "W - minion trade",
+    "aciklama": "Leap to an ally minion near the enemy with W, immediately attack and build stacks; if your ADC joins in, the stun will trigger."
+   },
+   {
+    "ad": "Intercepting projectiles with E",
+    "aciklama": "E intercepts projectiles coming from the direction raised and completely negates the first champion damage; it does not block turret damage."
+   },
+   {
+    "ad": "Don't waste the shield",
+    "aciklama": "Instead of wasting E on minor projectiles, save it for critical abilities (ADC ultimates, hooks, mage bursts)."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q - attacks",
+    "tuslar": [
+     "Q",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Slow and apply the first stack with Q; with the movement speed gained, catch up to the enemy and stack four charges with basic attacks (and your ADC's attacks).",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "W - E save",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "Leap to an endangered teammate with W and raise E mid-dash: providing both resistances and a projectile shield.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Minion dive",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Leap to a minion near the enemy with W, attack, slow with Q, and complete the stacks.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Q",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Knock up with R, slow with Q as they fall, and complete the stun with attacks.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E during dash",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "E can be cast during the W dash; the shield will be ready at the end of the dash.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E does not block turret damage",
+    "aciklama": "E's shield intercepts projectiles but does not stop turret shots; do not rely on it during tower dives.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W positions between enemies",
+    "aciklama": "If an enemy champion is near the ally you leap to with W, Braum positions himself between the two; if the dash is interrupted, the resistance bonus is canceled. Wards and invisible traps are not valid targets.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q grants movement speed",
+    "aciklama": "When Q hits, you gain a brief movement speed burst towards the target; this allows you to get in range to stack your passive.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Let your team trigger passive",
+    "aciklama": "Teammates' basic attacks also add stacks (as long as the first stack comes from you). In teamfights, apply the first stack with Q and let your team complete the stun.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Save E for your ADC's shield",
+    "aciklama": "Along with the shield from your support item, let your ADC's shield do its job instead of using E on minor projectiles; otherwise, you absorb all damage alone.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R's first target",
+    "aciklama": "The first target hit by R stays knocked up longer and the line leaves slowing ice for 4 seconds; use R at an angle that hits the most dangerous target first. Flash cannot be used during R's windup.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "His durability and Devour negate passive chains; avoid long trades."
+    },
+    {
+     "sampiyon": "Taric",
+     "plan": "Punishes your engages with shield and stun; dodge sideways from his stun."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "Her W stops dashes (your W); dash when her W is on cooldown."
+    },
+    {
+     "sampiyon": "Senna",
+     "plan": "Pokes from long range; landing your Q through minions is hard. Save E for her root (W)."
+    },
+    {
+     "sampiyon": "Vel'Koz",
+     "plan": "Pokes from afar; intercept Q and E with E, but save the shield for his R."
+    },
+    {
+     "sampiyon": "Heimerdinger",
+     "plan": "His turrets make the lane very difficult; stay outside turret range."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Nautilus",
+     "plan": "Counter his engage immediately with Q and passive; block his hook with E."
+    },
+    {
+     "sampiyon": "Alistar",
+     "plan": "After his W-Q engage, stun him with Q and passive."
+    },
+    {
+     "sampiyon": "Neeko",
+     "plan": "Block and mitigate her root (E) and R with E."
+    },
+    {
+     "sampiyon": "Sona",
+     "plan": "She is fragile; dash to a minion with W and quickly build stacks."
+    },
+    {
+     "sampiyon": "Lulu",
+     "plan": "She is fragile; pressure her with Q and basic attacks."
+    },
+    {
+     "sampiyon": "Milio",
+     "plan": "He is fragile; dash from a minion to exert pressure."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stand on the frontline in front of your carries and block incoming abilities with E.",
+   "Counter diving enemies immediately with Q and passive; your teammates' attacks will finish the stun.",
+   "Use R to knock up either divers or grouped enemies.",
+   "Do not separate from your team: if you don't peel, the enemy will engage while you're absent."
+  ],
+  "makro": [
+   "Focus on not losing the lane and impacting other lanes rather than winning it outright.",
+   "Stay on the frontline; a Braum not beside his carries is ineffective.",
+   "Establish vision before objectives, but don't stray too far from your ADC."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - attack",
+    "hedef": "In Practice Tool, use the speed burst after landing Q to reach the dummy and stack four charges."
+   },
+   {
+    "adim": "2. W - E",
+    "hedef": "Raise E while dashing to an ally minion with W."
+   },
+   {
+    "adim": "3. E direction",
+    "hedef": "Raise E in different directions to see which angles you cover."
+   },
+   {
+    "adim": "4. R first target",
+    "hedef": "Cast R at an angle that hits the furthest or most important target first."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on using E only for critical abilities and staying close to your ADC."
+   }
+  ],
+  "hatalar": [
+   "Wasting E on minor projectiles.",
+   "Straying away from your ADC and leaving them vulnerable to dives.",
+   "Forcing to win the lane.",
+   "Casting Q at an enemy behind minions."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Braum (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Braum"
+   },
+   {
+    "ad": "League of Legends Wiki: Braum/Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Braum/Strategy"
+   },
+   {
+    "ad": "Braum guide by Aerenax (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/628355"
+   },
+   {
+    "ad": "Skill Capped: Braum support",
+    "url": "https://www.skill-capped.com/lol/guides/builds/braum/support"
+   },
+   {
+    "ad": "Mobalytics: Braum matchups",
+    "url": "https://mobalytics.gg/lol/champions/braum/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and wiki; written in own words by Zeta Coach. The 📎 icon next to combos and tips indicates the underlying source. Numerical values are subject to change with patches."
+ },
+ "kaynak": "e8b1f49235a074f7"
+}
