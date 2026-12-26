@@ -1,6 +1,6 @@
 {
-  "version": "2.2.37",
+  "version": "2.2.38",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "b2b945b9ae349bd5afa6e4398b8599640357eb0e793f57b61a4cd9e4a84e253f",
-  "notes": "Mola kilidi süreleri ayarlardaki aralıkta (2-4 kayıp, 10-30 dk) tutulur. Oyuncu kartları ve ban işaretleme de uzaktan kapatılabilir."
+  "sha256": "96942dd1db16a78883a5dc44084634743852ba5da6cf53e6e133be21a9846c8c",
+  "notes": "İngilizce arayüzde kalan 30 çevrilmemiş yazı (İptal, Kilitlendi, sorun bildirme penceresi, build kutuları, yama radarı…) düzeltildi."
 }
