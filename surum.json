@@ -1,6 +1,6 @@
 {
-  "version": "2.2.41",
+  "version": "2.2.42",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "17a0f4c9b2575be9cd977db983d96b41745f0ac042fbeb68b008340dab6c11a2",
-  "notes": "Geliştirici paneli parolası yenilendi."
+  "sha256": "dee36c6c7eb647877bccec42a2c322fc2d6d82e41160a9106b2aaef8070c5697",
+  "notes": "Geliştirici parolası: metin genişleticilerin (Espanso vb.) sona eklediği boşluk ya da satır sonu artık sorun çıkarmaz."
 }
