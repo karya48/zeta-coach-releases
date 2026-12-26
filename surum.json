@@ -1,6 +1,6 @@
 {
-  "version": "2.2.38",
+  "version": "2.2.39",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "96942dd1db16a78883a5dc44084634743852ba5da6cf53e6e133be21a9846c8c",
-  "notes": "İngilizce arayüzde kalan 30 çevrilmemiş yazı (İptal, Kilitlendi, sorun bildirme penceresi, build kutuları, yama radarı…) düzeltildi."
+  "sha256": "7c1a3336268e8a9d13e048228ded37094bded48990d53c1de3418b9a2a8b71b6",
+  "notes": "Maç Sonu: program maçın bitişini kaçırırsa (maç sonunda güncelleme kurulup yeniden açıldıysa ya da maçtan sonra açıldıysa) en son maçın raporu açılışta kendiliğinden hazırlanır."
 }
