@@ -1,6 +1,6 @@
 {
-  "version": "2.2.40",
+  "version": "2.2.41",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "2d784d2cf1cbf65683481c36e8be367762904ef566df016faa5ad0901f6b0b2d",
-  "notes": "Sorun / istek gönder penceresi yenilendi: mesaj kutusu programın temasına uyduruldu, karakter sayacı eklendi."
+  "sha256": "17a0f4c9b2575be9cd977db983d96b41745f0ac042fbeb68b008340dab6c11a2",
+  "notes": "Geliştirici paneli parolası yenilendi."
 }
