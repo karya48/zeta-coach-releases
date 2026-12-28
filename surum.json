@@ -1,6 +1,6 @@
 {
-  "version": "2.2.88",
+  "version": "2.2.89",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3a45e5e652d28c466356699b79f67abb473f477eca52ebd8c30bd41aeaa22876",
-  "notes": "Seçim ekranında aktarılan item setine 'Bu rakiplere karşı' bloğu eklendi: rakip takımın durumuna göre yüksek lig maçlarında en çok kazandıran itemler burada yer alır."
+  "sha256": "0e9613ab32195cf2446cd7044fb5bde8597d5eed709496b869337f081851c1c9",
+  "notes": "Rakip takıma göre item verisinin eşikleri ilk gerçek verilere göre ayarlandı."
 }
