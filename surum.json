@@ -1,6 +1,6 @@
 {
-  "version": "2.2.78",
+  "version": "2.2.79",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "0c33885f7e979e5841bbb912ac590f3b954ac463f486de9ccfb31a8fa5b66675",
-  "notes": "Canlı item önerileri ve açıklamaları daha doğru: yanlış kontrol algılamaları düzeltildi (ör. Xerath'ın ve Taliyah'ın ultisi, Kha'Zix, Milio artık seni etkisiz bırakan rakip sayılmıyor; Rammus, Orianna, Skarner doğru tanınıyor), Kara Balta zırhı deldiği değil düşürdüğü için doğru anlatılıyor, destek olmayana destek itemi önerilmiyor (İblis Avcısı Oku, Gölgealev, Yarık Gökyüzü artık yanlışlıkla destek itemi sayılmıyor), Ivern ve Lulu gibi destekler, Kog'Maw gibi nişancılar 'tek kombosuyla öldüren' sayılmıyor, eşleşme gerekçesinde eşleşmenin ortalaması da yazılıyor ve az maçlı veri gerekçe olarak gösterilmiyor, aynı şey aynı rakip için iki kez yazılmıyor."
+  "sha256": "46d3170e43860655edc26f6c2f30b559d1ab945f7858ac62dcfb02434da1f123",
+  "notes": "Türkçe terimler artık Riot'un oyun içindeki terimleriyle aynı: Sıvışma (tenacity), zamanı durdurma (Zhonya), Can Simidi, Büyü Kalkanı, sindirme, sabitleme, ayartma, havaya savurma, geri savurma, Ağır Yara, büyü nüfuzu, zırh deşme. Ayrıca Sıvışma'nın havaya savurmayı ve sindirmeyi de kısalttığı yazıyordu; yanlıştı, düzeltildi. Rehberlerde de aynı terimler kullanılıyor."
 }
