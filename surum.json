@@ -1,6 +1,6 @@
 {
-  "version": "2.2.84",
+  "version": "2.2.85",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c89e58e5be325eb46b719e6725b917c54f633635b365d627c4c4c4703cabd121",
-  "notes": "Item Setleri sekmesinde Zeta Coach seti artık listenin en başında durur."
+  "sha256": "73703f5af9bdc0baaf522a28f2ec4e1bc83a25248639e5a4046dbb468bd9567c",
+  "notes": "Item Setleri sekmesinde Zeta Coach seti artık listenin en üstünde ve seçili olarak gelir."
 }
