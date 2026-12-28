@@ -1,6 +1,6 @@
 {
-  "version": "2.2.83",
+  "version": "2.2.84",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "3a1a39ceaf7a5a0ab2fc5334ca3fcb97666db31e421481fe6a289ddd4289f722",
-  "notes": "Oyun içi mağaza artık maçtan önce otomatik olarak Item Setleri sekmesiyle açılır; Zeta Coach seti doğrudan karşına çıkar. İstemezsen Ayarlar'dan 'Oyun içi mağaza item setimle açılsın' seçeneğini kapatabilirsin."
+  "sha256": "c89e58e5be325eb46b719e6725b917c54f633635b365d627c4c4c4703cabd121",
+  "notes": "Item Setleri sekmesinde Zeta Coach seti artık başka uygulamaların (Buildzcrank, iTero vb.) setlerinin önünde, listenin en başında durur. Mağaza da yine en son kullandığın sekmeyle açılır."
 }
