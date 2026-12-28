@@ -1,6 +1,6 @@
 {
-  "version": "2.2.81",
+  "version": "2.2.82",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "aa39932a797b7cf9d150557474931f291c8e322fa4c9ac539cd3bd28872ad2f9",
-  "notes": "Hesap hatırlama: istemciye bir kez bağlanan hesabın Riot ID'si (yalnız ad ve etiket, giriş bilgisi değil) hatırlanır. Program istemci kapalıyken açılınca bu hesap 'Zeta#4856 · istemci kapalı' şeklinde gösterilir; farklı bir hesapla girince kendiliğinden değişir. İstemci kapalıyken maç incelemelerinde de bu hesap kullanılır."
+  "sha256": "95321ae95b5e63cc9f79202237a18f0f89313e84824492a8d5455cf33b9e8904",
+  "notes": "Uygulama içindeki bazı açıklamalar sadeleştirildi; klip ayarlarındaki 'tekrar desteği' metinleri daha anlaşılır hale getirildi."
 }

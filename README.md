@@ -53,15 +53,15 @@ League of Legends için ücretsiz, hafif bir Windows yardımcı uygulaması. Bir
 3. League of Legends'ı aç. Zeta Coach istemciyi kendisi bulur.
 4. Overlay için oyunda **Ayarlar → Video → Pencere Modu: Kenarlıksız** seç. Tam ekran modunda overlay görünmez.
 
-**Sistem gereksinimi:** Windows 10 veya 11 (64 bit). Uygulama kendi penceresinde açılır; bunun için Windows'un yerleşik WebView2 bileşeni kullanılır.
+**Sistem gereksinimi:** Windows 10 veya 11 (64 bit).
 
 **Hesap ya da anahtar gerekmez.** İstersen Ayarlar'dan kendi ücretsiz yapay zeka anahtarını (Google Gemini veya Anthropic Claude) ekleyebilirsin. Bu durumda analizler daha serbest yazılır. Anahtar sadece senin bilgisayarında saklanır.
 
 ## Güvenli mi?
 
 - **Oyuna dokunmaz.** Oyunun belleğini okumaz, oyuna kod enjekte etmez, oyunu senin yerine oynamaz.
-- **Sadece resmi yollarla veri alır.** Riot'un istemciye ve oyuna yerleştirdiği yerel arayüzleri (LCU, Live Client Data API) ve Riot'un resmi verilerini (Data Dragon) kullanır. Benzer uygulamalar da aynı yöntemleri kullanır.
-- **Overlay oyunun içine çizilmez.** Oyunun üstünde duran ayrı, tıklamaları geçiren küçük bir penceredir.
+- **Sadece resmi yollarla veri alır.** Riot'un yardımcı uygulamalara izin verdiği yolları kullanır.
+- **Overlay oyunun içine çizilmez.** Oyunun üstünde duran ayrı bir penceredir.
 - **Riot'un yasakladığı özellikler bilerek yoktur:**
   - rakip büyü ve ulti sayaçları
   - rakip orman kampı sayaçları
@@ -69,7 +69,7 @@ League of Legends için ücretsiz, hafif bir Windows yardımcı uygulaması. Bir
   - "şimdi şunu yap" diyen bildirimler
   - şampiyon seçiminde oyuncu bilgileri (isimler gizliyken)
 
-> Hiçbir üçüncü parti uygulama için %100 garanti verilemez; Riot'un kuralları değişebilir. Bir kural değişirse ilgili özellik uzaktan kapatılabilir.
+> Hiçbir üçüncü parti uygulama için %100 garanti verilemez; Riot'un kuralları değişebilir. Riot'un kuralları değişirse bazı özellikler kaldırılabilir.
 
 ## Gizlilik
 
@@ -89,7 +89,7 @@ Bir güvenlik açığı bulduysan lütfen herkese açık bir konu (issue) açma;
 
 ## Sık sorulanlar
 
-**Oyunda FPS düşer mi?** Fark edilmeyecek kadar az. Uygulama düşük öncelikte çalışır ve overlay sadece görünürken çizilir.
+**Oyunda FPS düşer mi?** Fark edilmeyecek kadar az; uygulama hafif çalışır.
 
 **Pencereyi kapatınca ne olur?** Uygulama tamamen kapanır. Aktarımların ve overlay'in çalışması için pencereyi küçültmen yeterli.
 
@@ -109,7 +109,7 @@ Bir güvenlik açığı bulduysan lütfen herkese açık bir konu (issue) açma;
 - It shows a loading-screen briefing.
 - An in-game overlay, shown while you hold Tab, lists item options with reasons. You always make the decision.
 - It also has a post-game report, progress tracking and a live 10-player match overview.
-- It never reads game memory or injects code. It only uses Riot's official local client APIs and Data Dragon.
+- It never reads game memory or injects code. It only uses the official ways Riot allows companion apps to work.
 - Your data stays on your PC. No account or API key is needed.
 - Download only from the link at the top of this page.
 

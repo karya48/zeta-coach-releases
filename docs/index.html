@@ -267,8 +267,8 @@ nav .lk a{color:var(--mut);text-decoration:none;font-size:15px}nav .lk a:hover{c
     <div>
       <h2 lang="tr">Oyunun kurallarına uygun</h2>
       <h2 lang="en">Built within the game's rules</h2>
-      <p class="mut" lang="tr">Zeta Coach yalnızca Riot'un uygulamalar için açtığı resmi yolları kullanır: League istemcisinin arayüzü, oyunun canlı veri servisi ve Riot API. Oyunun dosyalarına ve belleğine dokunmaz.</p>
-      <p class="mut" lang="en">Zeta Coach only uses the official paths Riot provides for apps: the League Client API, the game's Live Client Data and the Riot API. It never touches game files or memory.</p>
+      <p class="mut" lang="tr">Zeta Coach yalnızca Riot'un yardımcı uygulamalara izin verdiği resmi yolları kullanır. Oyunun dosyalarına ve belleğine dokunmaz, senin yerine oynamaz.</p>
+      <p class="mut" lang="en">Zeta Coach only uses the official ways Riot allows companion apps to work. It never touches game files or memory and never plays for you.</p>
       <p class="mut" lang="tr">Oyun içinde gösterdiği her şey, senin de görebildiğin bilgilerden hesaplanır. Karar her zaman senin: öneri verir, senin yerine oynamaz.</p>
       <p class="mut" lang="en">Everything shown in game is computed from information you can already see. You always decide: it suggests, it never plays for you.</p>
     </div>
@@ -343,8 +343,8 @@ details p{color:var(--mut);margin:0 0 14px}
 <section id="yakinda" class="band">
   <div class="w">
     <h2 lang="tr">Sırada ne var?</h2><h2 lang="en">What's next?</h2>
-    <p class="mut" lang="tr" style="max-width:48em">Zeta Coach sık sık güncelleniyor. Yeni özellikler yayına girmeden önce Riot'un incelemesine sunuluyor.</p>
-    <p class="mut" lang="en" style="max-width:48em">Zeta Coach is updated often. New features are submitted to Riot for review before they ship.</p>
+    <p class="mut" lang="tr" style="max-width:48em">Zeta Coach sık sık güncelleniyor. Yeni özellikler hazır oldukça uygulamaya kendiliğinden gelir.</p>
+    <p class="mut" lang="en" style="max-width:48em">Zeta Coach is updated often. New features arrive in the app automatically when they're ready.</p>
     <div class="g">
       <div class="road" id="roadl"></div>
       <div class="don">
@@ -398,7 +398,7 @@ details p{color:var(--mut);margin:0 0 14px}
       <p>Uygulama şu anda ücretsizdir; reklam ya da ücretli özellik içermez. İleride bağış kabul edilebilir; bağış hiçbir özelliğin kilidini açmaz.</p>
       <h3>Riot Games ile ilişki</h3>
       <p>Zeta Coach, Riot Games tarafından onaylanmamıştır ve Riot Games'in ya da Riot Games mülklerinin üretimine veya yönetimine resmi olarak katılan kimsenin görüşlerini yansıtmaz. Riot Games ve ilgili tüm mülkler, Riot Games, Inc.'in ticari markaları veya tescilli ticari markalarıdır.</p>
-      <p>Uygulamayı kullanırken Riot Games'in kendi hizmet şartlarına uyman gerekir. Zeta Coach, Riot'un geliştiriciler için koyduğu kurallar içinde kalacak şekilde tasarlanmıştır; Riot bir özelliğin kapatılmasını isterse o özellik uzaktan kapatılabilir.</p>
+      <p>Uygulamayı kullanırken Riot Games'in kendi hizmet şartlarına uyman gerekir. Zeta Coach, Riot'un geliştiriciler için koyduğu kurallar içinde kalacak şekilde tasarlanmıştır; Riot'un kuralları değişirse bazı özellikler kaldırılabilir.</p>
       <h3>Kabul edilebilir kullanım</h3>
       <ul>
         <li>Uygulamayı değiştirerek ya da başka bir yazılımla birleştirerek oyunun belleğini okumak, oyunu otomatik oynatmak veya hile amacıyla kullanmak yasaktır.</li>
@@ -458,13 +458,13 @@ details p{color:var(--mut);margin:0 0 14px}
         <li>Girdiğin API anahtarları. Bunlar yalnızca senin bilgisayarındaki ayar dosyasında durur; bize gönderilmez.</li>
       </ul>
       <h3>Okunan oyun verileri</h3>
-      <p>Uygulama, League istemcisinin resmi arayüzünden (oyuncu adın, şampiyon seçimi, maç durumu) ve oyunun canlı veri servisinden (maç içi olaylar, itemler) bilgi okur. Bu bağlantılar senin bilgisayarının içinde kalır; bu bilgiler bize gönderilmez.</p>
+      <p>Uygulama, League'den oyuncu adını, şampiyon seçimini, maç durumunu ve maç içi olayları (itemler, ölümler) okur. Bu bilgiler bilgisayarında kalır, bize gönderilmez.</p>
       <h3>İnternete giden bağlantılar</h3>
       <ul>
         <li><b>GitHub:</b> güncelleme kontrolü, toplu meta istatistikleri ve uygulama kuralları buradan indirilir. GitHub, her internet sitesi gibi IP adresini görür.</li>
         <li><b>Otomatik hata raporu (isteğe bağlı; Supabase, İrlanda, AB):</b> sadece ilk açılışta "Evet" dersen açılır, Ayarlar'dan istediğin zaman kapatabilirsin. Program bir hatayla karşılaşınca hata mesajını, hangi özellikte olduğunu, program ve Windows sürümünü ve sayaçtaki rastgele kimliği gönderir. Riot ID, diğer oyuncuların adları, bilgisayarındaki kullanıcı adı ve dosya yolları, e-posta, IP adresleri ve anahtarlar göndermeden önce metinden silinir. Kayıtlar 30 gün sonra silinir. "Hayır" dersen hiçbir şey gönderilmez ve program aynen çalışır.</li>
         <li><b>Kullanıcı sayacı (Supabase, İrlanda, AB):</b> kaç kişinin programı kullandığını görebilmek için program açıkken rastgele bir kimlik ve sürüm numarası gönderilir. Bu kimlik Riot hesabına, adına ya da bilgisayarına bağlı değildir. Sayaç kaydında IP adresi tutulmaz (Supabase, her sunucu gibi bağlantı sırasında IP adresini görür). Kayıtlar 45 gün sonra silinir. Kimliği sıfırlamak için veri klasörünü silmen yeterli.</li>
-        <li><b>Riot Games (Data Dragon, Community Dragon):</b> şampiyon, item ve rün bilgileri indirilir.</li>
+        <li><b>Riot Games:</b> şampiyon, item ve rün bilgileri indirilir.</li>
         <li><b>Riot API:</b> yalnızca kendi Riot anahtarını girdiysen, kendi maç geçmişin doğrudan Riot'tan istenir.</li>
         <li><b>Google Gemini / Anthropic Claude:</b> yalnızca kendi anahtarını girip bir yapay zekâ yorumu istediğinde, o yorum için gereken maç istatistiklerin ve klip yorumunda klip videosu ya da kareleri doğrudan bu hizmete gönderilir. Bu hizmetlerin kendi gizlilik politikaları geçerlidir.</li>
         <li><b>Sorun / istek kutusu:</b> yalnızca sen gönderdiğinde mesajın, istersen bıraktığın iletişim bilgisi ve sürüm numarası geliştiriciye iletilir. "Günlüğü ekle"yi işaretlersen uygulama günlüğü de eklenir; anahtarlar ve parolalar gönderilmeden önce otomatik olarak silinir.</li>
@@ -480,7 +480,7 @@ details p{color:var(--mut);margin:0 0 14px}
       <ul>
         <li><b>Oturum:</b> e-posta ya da parola istenmez. Bilgisayarında anonim bir oturum açılır (Supabase, İrlanda, AB).</li>
         <li><b>Riot hesabı doğrulama:</b> paylaşmak, beğenmek ve ilan açmak için hesabının senin olduğunu uygulama içinden doğrularsın. Bunun için Riot ID'n, sunucun ve Riot'un verisinden alınan dereceli ligin saklanır ve diğer kullanıcılara gösterilir. Parolan ya da giriş bilgilerin hiçbir zaman istenmez.</li>
-        <li><b>Paylaştığın klipler:</b> yalnızca "Paylaş"a bastığın klip, başlığı ve etiketleriyle sunucumuza (Cloudflare R2) yüklenir ve herkese açık olur. Bilgisayarındaki diğer kliplerin yüklenmez. Paylaşılan klipler 30 gün sonra kendiliğinden silinir; daha önce istediğin an silebilirsin. Silinince dosya da sunucudan kaldırılır.</li>
+        <li><b>Paylaştığın klipler:</b> yalnızca "Paylaş"a bastığın klip, başlığı ve etiketleriyle sunucumuza (Cloudflare) yüklenir ve herkese açık olur. Bilgisayarındaki diğer kliplerin yüklenmez. Paylaşılan klipler 30 gün sonra kendiliğinden silinir; daha önce istediğin an silebilirsin. Silinince dosya da sunucudan kaldırılır.</li>
         <li><b>Beğeniler, takipler, şikâyetler:</b> akışı sana göre sıralamak ve kötüye kullanımı önlemek için saklanır. Seçtiğin roller ve en çok oynadığın şampiyonlar da akışı kişiselleştirmek için profilinde durur.</li>
         <li><b>Takım ilanları:</b> ilan, içine yazdığın not ve iletişim bilgisi (ör. Discord adın) diğer kullanıcılara gösterilir ve 30 dakika sonra kendiliğinden kalkar. İletişim bilgisini yazıp yazmamak senin kararın.</li>
         <li><b>Lobi üyeleri:</b> ilan açtığında, aynı lobideki oyuncuların görünen adları ve lobi sayısı istemciden okunup ilanda gösterilir (sahte sayıyı önlemek için); ilan kalkınca bu bilgi de silinir. İlana "AFK" gibi bir işaret koyarsan işaret ve zamanı ilanla birlikte görünür. Sıra cezan varsa yalnız ceza süresi gösterilir.</li>
@@ -510,13 +510,13 @@ details p{color:var(--mut);margin:0 0 14px}
         <li>Any API keys you enter. They are stored only in the settings file on your computer and are never sent to us.</li>
       </ul>
       <h3>Game data the app reads</h3>
-      <p>The app reads information from the official League Client API (your player name, champion select, game state) and the game's Live Client Data (in-game events, items). These connections stay inside your computer; this information is not sent to us.</p>
+      <p>The app reads your player name, champion select, game state and in-game events (items, deaths) from League. This stays on your computer and is not sent to us.</p>
       <h3>Connections to the internet</h3>
       <ul>
         <li><b>GitHub:</b> update checks, aggregated meta statistics and app rules are downloaded from here. Like any website, GitHub sees your IP address.</li>
         <li><b>Automatic error reports (optional; Supabase, Ireland, EU):</b> only turned on if you say "Yes" on first launch; you can turn it off in Settings at any time. When the app hits an error, it sends the error message, which feature it happened in, the app and Windows version and the counter's random ID. Your Riot ID, other players' names, your PC user name and file paths, e-mail addresses, IP addresses and keys are removed from the text before sending. Records are deleted after 30 days. If you say "No", nothing is sent and the app works the same.</li>
         <li><b>User counter (Supabase, Ireland, EU):</b> so we can see how many people use the app, it sends a random ID and the version number while it is open. This ID is not linked to your Riot account, name or computer. The counter record does not store your IP address (like any server, Supabase sees it while connecting). Records are deleted after 45 days. To reset the ID, delete the data folder.</li>
-        <li><b>Riot Games (Data Dragon, Community Dragon):</b> champion, item and rune data are downloaded.</li>
+        <li><b>Riot Games:</b> champion, item and rune data are downloaded.</li>
         <li><b>Riot API:</b> only if you entered your own Riot key, your own match history is requested directly from Riot.</li>
         <li><b>Google Gemini / Anthropic Claude:</b> only if you entered your own key and ask for an AI comment, the match statistics needed for it, and for clip comments the clip video or frames, are sent directly to that service. Their own privacy policies apply.</li>
         <li><b>Report / request box:</b> only when you send it, your message, any contact detail you choose to leave and the version number are delivered to the developer. If you tick "attach log", the app log is included; keys and passwords are removed automatically before sending.</li>
@@ -532,7 +532,7 @@ details p{color:var(--mut);margin:0 0 14px}
       <ul>
         <li><b>Session:</b> no email or password is asked. An anonymous session is created on your computer (Supabase, Ireland, EU).</li>
         <li><b>Riot account verification:</b> to share, like and post, you verify in the app that the account is yours. Your Riot ID, server and your ranked tier (taken from Riot's data) are stored and shown to other users. Your password or login details are never asked.</li>
-        <li><b>Clips you share:</b> only the clip you press "Share" on is uploaded to our server (Cloudflare R2) with its title and tags, and it becomes public. Your other clips are never uploaded. Shared clips are deleted automatically after 30 days; you can delete them earlier any time. Deleting removes the file from the server too.</li>
+        <li><b>Clips you share:</b> only the clip you press "Share" on is uploaded to our server (Cloudflare) with its title and tags, and it becomes public. Your other clips are never uploaded. Shared clips are deleted automatically after 30 days; you can delete them earlier any time. Deleting removes the file from the server too.</li>
         <li><b>Likes, follows, reports:</b> stored to personalize your feed and prevent abuse. The roles you pick and your most played champions are also kept on your profile to personalize the feed.</li>
         <li><b>Team posts:</b> the post, your note and the contact info you type (e.g. your Discord name) are shown to other users and expire after 30 minutes. Whether to add contact info is your choice.</li>
         <li><b>Lobby members:</b> when you post, the display names of the players in your lobby and the lobby count are read from the client and shown on the post (to prevent fake counts); this is deleted when the post goes away. If you mark someone (e.g. "AFK"), the mark and its time are shown with the post. If you have a queue penalty, only its duration is shown.</li>
@@ -634,17 +634,16 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
     ] },
   ];
   const G = [
-    { tr: ["Oyun belleğine ve dosyalarına dokunmaz", "Yalnızca Riot'un resmi arayüzlerini kullanır."], en: ["Never touches game memory or files", "Uses only Riot's official interfaces."] },
+    { tr: ["Oyun belleğine ve dosyalarına dokunmaz", "Yalnızca Riot'un izin verdiği resmi yolları kullanır."], en: ["Never touches game memory or files", "Uses only the official ways Riot allows."] },
     { tr: ["Senin yerine oynamaz", "Öneri verir; oyun içinde hiçbir tuşa basmaz."], en: ["Never plays for you", "It suggests; it never presses keys in game."] },
-    { tr: ["Programın içinde API anahtarı yok", "Anahtar gereken işler yalnızca bizim sunucumuzda çalışır."], en: ["No API key inside the app", "Work that needs a key runs only on our server."] },
-    { tr: ["Kişisel veri yayınlanmaz", "Meta dosyalarında yalnızca toplu sayılar var."], en: ["No personal data is published", "Meta files contain only aggregated numbers."] },
+    { tr: ["Kişisel veri yayınlanmaz", "İstatistiklerde yalnızca toplu sayılar var."], en: ["No personal data is published", "Statistics contain only aggregated numbers."] },
   ];
   const Q = [
     { tr: ["Gerçek bir koç mu, birebir ders mi veriyor?", "Hayır. Zeta Coach bir insan koç ya da birebir koçluk hizmeti değil; bilgisayarında çalışan ücretsiz bir yardımcı programdır. Koçluğu oyun sırasında ve maçtan sonra otomatik öneriler, nedenleriyle item seçenekleri ve kendi maçlarından çıkan analizlerle yapar."],
       en: ["Is it a real coach or 1-on-1 lessons?", "No. Zeta Coach is not a human coach or a 1-on-1 coaching service; it is a free helper app that runs on your PC. It coaches through automatic tips during and after the game, item options with reasons and analysis of your own matches."] },
     { tr: ["Ücretsiz mi?", "Evet, şu anda tüm özellikler ücretsiz; reklam ve ücretli özellik yok. Zeta Coach'u bağışlarla ayakta tutmayı planlıyoruz. Bağış kabul etmeye başladığımızda burada duyuracağız; destek olmak isteyenlere kapımız her zaman açık. Bağış hiçbir özelliğin kilidini açmaz."], en: ["Is it free?", "Yes, every feature is free right now, with no ads and no paid features. We plan to keep Zeta Coach going with donations. We will announce it here when we start accepting them; anyone who wants to help is always welcome. Donations never unlock features."] },
-    { tr: ["Hesabıma ban gelir mi?", "Zeta Coach yalnızca Riot'un yardımcı uygulamalar için açtığı resmi yolları kullanır: League istemcisinin arayüzü ve oyunun canlı veri servisi. Oyun belleğini okumaz, oyun dosyalarını değiştirmez ve senin yerine oynamaz; ban ya da şampiyon seçimini de senin yerine yapmaz. Tek istisna isteğe bağlıdır: maç sonu klip modunu açarsan, sadece senin izninle ve oyun kapalıyken, oyunun ayar dosyasına Riot'un belgelediği tek bir satır eklenir (önce yedek alınır)."], en: ["Can my account get banned?", "Zeta Coach only uses the official paths Riot provides for companion apps: the League Client API and the game's Live Client Data. It doesn't read game memory, doesn't modify game files and doesn't play for you; it doesn't ban or pick champions for you either. The one exception is optional: if you turn on after-game clip mode, one line documented by Riot is added to the game's settings file, only with your permission and while the game is closed (a backup is made first)."] },
-    { tr: ["Windows \"bilgisayarınız korundu\" uyarısı veriyor", "Uygulama henüz dijital olarak imzalanmadığı için Windows ilk açılışta bu uyarıyı gösterebilir. \"Ek bilgi\" ve \"Yine de çalıştır\" ile açabilirsin. Her güncelleme SHA-256 özetiyle doğrulanır."], en: ["Windows shows a \"Windows protected your PC\" warning", "The app isn't digitally signed yet, so Windows may show this on first launch. Choose \"More info\" and \"Run anyway\". Every update is verified with a SHA-256 checksum."] },
+    { tr: ["Hesabıma ban gelir mi?", "Zeta Coach yalnızca Riot'un yardımcı uygulamalara izin verdiği resmi yolları kullanır. Oyun belleğini okumaz, oyun dosyalarını değiştirmez ve senin yerine oynamaz; ban ya da şampiyon seçimini de senin yerine yapmaz. Tek istisna isteğe bağlıdır: maç sonu klip modunu açarsan, senin izninle oyunun ayarlarında bir seçenek açılır (önce yedeği alınır)."], en: ["Can my account get banned?", "Zeta Coach only uses the official ways Riot allows companion apps to work. It doesn't read game memory, doesn't modify game files and doesn't play for you; it doesn't ban or pick champions for you either. The one exception is optional: if you turn on after-game clip mode, one option in the game's settings is turned on with your permission (a backup is made first)."] },
+    { tr: ["Windows \"bilgisayarınız korundu\" uyarısı veriyor", "Uygulama henüz dijital olarak imzalanmadığı için Windows ilk açılışta bu uyarıyı gösterebilir. \"Ek bilgi\" ve \"Yine de çalıştır\" ile açabilirsin. Güncellemeler kurulmadan önce otomatik doğrulanır."], en: ["Windows shows a \"Windows protected your PC\" warning", "The app isn't digitally signed yet, so Windows may show this on first launch. Choose \"More info\" and \"Run anyway\". Updates are checked automatically before they install."] },
     { tr: ["Zayıf bilgisayarda çalışır mı?", "Evet. Uygulama hafiftir; klip kaydını açarsan önce bilgisayarını ölçer ve kaliteyi ona göre seçer. Yetersiz sistemlerde kaydın kapalı kalması önerilir."], en: ["Does it run on a low-end PC?", "Yes. The app is lightweight; if you turn on clip recording it measures your PC first and picks the quality to match. On weak systems it recommends leaving recording off."] },
     { tr: ["Yapay zekâ yorumu için ne gerekiyor?", "İsteğe bağlı. Google AI Studio'dan alacağın ücretsiz bir Gemini anahtarını Ayarlar'a girersen maç ve klip yorumları yapay zekâyla yazılır. Anahtar yalnızca senin bilgisayarında saklanır."], en: ["What do I need for AI comments?", "It's optional. Enter a free Gemini key from Google AI Studio in Settings and match and clip comments are written by AI. The key is stored only on your computer."] },
     { tr: ["Hangi bölgelerde çalışır?", "Meta istatistikleri şu anda Türkiye, Avrupa (Batı ve Kuzeydoğu), Kuzey Amerika ve Kore sunucularının dereceli maçlarından hesaplanıyor. Diğer sunucular için destek ilerleyen sürümlerde gelecek. Çin sunucuları desteklenmiyor: oradaki istemci ve veriler Riot Games değil Tencent tarafından işletildiği için uygulamanın bazı işlevleri orada çalışmaz."], en: ["Which regions does it support?", "Meta statistics are currently computed from ranked matches on the Turkey, EU West, EU Nordic & East, North America and Korea servers. Support for other servers is coming in future versions. Chinese servers are not supported: the client and data there are run by Tencent, not Riot Games, so some features would not work."] },
@@ -688,10 +687,9 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
   ];
   const D = [
     { tr: "Ayarların ve geçmişin exe'nin yanındaki \"ZetaCoach Veri\" klasöründe durur", en: "Settings and history live in the \"ZetaCoach Veri\" folder next to the exe" },
-    { tr: "Arayüz yalnızca bilgisayarının içinden açılır; her açılışta değişen rastgele bir anahtarla korunur", en: "The interface only opens from inside your PC and is protected by a random key that changes on every launch" },
     { tr: "Reklam ve izleme aracı yok; sadece kaç kişinin kullandığını sayan anonim bir sayaç var", en: "No ads or tracking tools; only an anonymous counter of how many people use it" },
-    { tr: "Yayınlanan meta dosyalarında yalnızca toplu sayılar var; oyuncu kimliği yok", en: "Published meta files contain only aggregated numbers, no player identities" },
-    { tr: "Her güncelleme kurulmadan önce SHA-256 özetiyle doğrulanır", en: "Every update is verified with a SHA-256 checksum before it installs" },
+    { tr: "Meta istatistiklerinde yalnızca toplu sayılar var; oyuncu kimliği yok", en: "Meta statistics contain only aggregated numbers, no player identities" },
+    { tr: "Güncellemeler kurulmadan önce otomatik doğrulanır", en: "Updates are checked automatically before they install" },
   ];
   const K = [
     { tr: ["Bir klasör aç", "Masaüstünde boş bir yere sağ tıkla → Yeni → Klasör. Adını \"Zeta Coach\" koy."], en: ["Make a folder", "Right-click an empty spot on your desktop → New → Folder. Name it \"Zeta Coach\"."] },
@@ -703,7 +701,6 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
   const S = [
     { tr: ["Sistem", "Windows 10 veya 11, 64 bit"], en: ["System", "Windows 10 or 11, 64-bit"] },
     { tr: ["Boyut", "Yaklaşık 10 MB, tek dosya"], en: ["Size", "About 10 MB, one file"] },
-    { tr: ["Bileşen", "Windows'un yerleşik WebView2'si"], en: ["Component", "Windows' built-in WebView2"] },
     { tr: ["Klip kaydı", "İsteğe bağlı; video aracı bir kez indirilir (~90 MB)"], en: ["Clip recording", "Optional; the video tool is downloaded once (~90 MB)"] },
     { tr: ["Oyun modu", "Kenarlıksız ya da pencereli"], en: ["Game mode", "Borderless or windowed"] },
     { tr: ["Hesap", "Gerekmez"], en: ["Account", "Not needed"] },
@@ -714,10 +711,10 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
     { tr: ["Planlanıyor", "Daha fazla sunucu", "Meta istatistiklerini daha çok bölgeden toplamak."], en: ["Planned", "More servers", "Collecting meta statistics from more regions."] },
   ];
   const Q2 = [
-    { tr: ["Oyunda FPS düşer mi?", "Fark edilmeyecek kadar az. Uygulama düşük öncelikte çalışır ve oyun içi kartlar yalnızca görünürken çizilir. Klip kaydı açıksa ekran kartının kodlayıcısı kullanılır."], en: ["Will my FPS drop?", "Barely noticeably. The app runs at low priority and the in-game cards are only drawn while visible. With clip recording on, your graphics card's encoder does the work."] },
+    { tr: ["Oyunda FPS düşer mi?", "Fark edilmeyecek kadar az. Uygulama hafif çalışır, oyunu yavaşlatmaz."], en: ["Will my FPS drop?", "Barely noticeably. The app is light and doesn't slow the game down."] },
     { tr: ["Oyun içi kartlar görünmüyor", "Oyunun Kenarlıksız modda olduğundan ve Ayarlar'da oyun içi kartların açık olduğundan emin ol. Tam ekran modunda kartlar görünmez."], en: ["The in-game cards don't show", "Make sure the game is in Borderless mode and the in-game cards are turned on in Settings. They don't appear in full-screen mode."] },
     { tr: ["Pencereyi kapatınca ne olur?", "Uygulama tamamen kapanır. Aktarımların ve oyun içi kartların çalışması için pencereyi küçültmen yeterli."], en: ["What happens if I close the window?", "The app closes completely. Minimise the window instead to keep imports and in-game cards working."] },
-    { tr: ["İndirdiğim dosyanın gerçek olduğunu nasıl anlarım?", "Zeta Coach'u yalnızca resmi bağlantıdan indir. Uygulama her güncellemede indirdiği dosyanın imzasını (sha256) kendisi doğrular; bozuk ya da değiştirilmiş dosya kurulmaz."], en: ["How do I know my download is genuine?", "Only download Zeta Coach from the official link. Every update is checked by the app itself against its signature (sha256); a corrupted or modified file is never installed."] },
+    { tr: ["İndirdiğim dosyanın gerçek olduğunu nasıl anlarım?", "Zeta Coach'u yalnızca resmi bağlantıdan indir. Uygulama her güncellemeyi kurmadan önce kendisi doğrular; bozuk ya da değiştirilmiş dosya kurulmaz."], en: ["How do I know my download is genuine?", "Only download Zeta Coach from the official link. The app checks every update itself before installing it; a corrupted or modified file is never installed."] },
   ];
   document.getElementById("trust").innerHTML = T.map(o => `<span>${chk}<span lang="tr">${o.tr}</span><span lang="en">${o.en}</span></span>`).join("");
   document.getElementById("tl").innerHTML = TL.map(o => `<div class="st5">${both(o, ([h, t, p], k) => `<div lang="${k}"><span class="t">${t}</span><h3>${h}</h3><p>${p}</p></div>`)}</div>`).join("");
@@ -745,7 +742,7 @@ footer p{margin:0;font-size:13.5px;color:#7d8597;max-width:70em}
   const ph = (h, p, extra = "") => `<div class="ph"><div><div class="baslik" role="presentation">${h}</div>${p ? `<p>${p}</p>` : ""}</div>${extra}</div>`;
   const pct = v => (l() === "tr" ? "%" + v : v + "%");
   const V = {
-    home: () => ph(x("Hoş geldin, Zeta", "Welcome, Zeta"), x("Tüm veriler Riot'un resmi kaynaklarından: Riot API, Data Dragon, istemci API'si ve oyunun Live Client API'si.", "All data comes from Riot's official sources: Riot API, Data Dragon, the client API and the game's Live Client API.")) +
+    home: () => ph(x("Hoş geldin, Zeta", "Welcome, Zeta"), x("Tüm veriler Riot'un resmi kaynaklarından.", "All data comes from Riot's official sources.")) +
       `<div class="g4" style="margin-bottom:12px">${[[x("İstemci", "Client"), x("Bağlı", "Connected"), "ok"], [x("Oyun verisi", "Game data"), x("Yama", "Patch") + " 26.24", ""], [x("Meta", "Meta"), x("Güncel", "Up to date"), "ok"], [x("Yapay zeka", "AI"), "Gemini", "gd"]].map(([a, b, c]) => `<div class="st"><small>${a}</small><b class="${c}">${b}</b></div>`).join("")}</div>` +
       `<div class="g2">${[[x("Şampiyon seçimi", "Champion select"), x("Kilitleyince rün, büyü ve build otomatik aktarılır. Koridor rakibine göre counter önerileri.", "Runes, spells and build are imported when you lock in. Counter suggestions for your lane opponent.")], [x("Oyun içi", "In game"), x("Tab basılıyken item seçenekleri ve nedenleri; isteğe bağlı ejder / baron / inhibitör sayaçları.", "Item options and their reasons while you hold Tab; optional dragon / baron / inhibitor timers.")], [x("Türkçe maç analizi", "Match analysis"), x("Maçlarını inceler: hatalar, iyi yaptıkların, ölçülebilir hedefler.", "Reviews your games: mistakes, what you did well, measurable goals.")], [x("Meta", "Meta"), x("Lig gruplarına göre tier listesi, build, rün, eşleşmeler.", "Tier list, builds, runes and matchups by league bracket.")]].map(([a, b]) => `<div class="cd" style="margin:0"><h2>${a}</h2><p class="m" style="margin:0;font-size:13px">${b}</p></div>`).join("")}</div>`,
     select: () => ph(x("Şampiyon Seçimi", "Champion Select"), "") +
