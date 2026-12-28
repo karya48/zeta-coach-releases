@@ -1,6 +1,6 @@
 {
-  "version": "2.2.87",
+  "version": "2.2.88",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a659366c38c359517ecc905a95443f67dd73e32586421a09f536a8695bf6a67b",
-  "notes": "Durumsal item önerileri artık yüksek lig maçlarının gerçek sonuçlarını da kullanıyor: rakip takım büyü hasarı ağırlıklıyken, çok iyileşirken ya da iki tank varken hangi itemin gerçekten daha çok kazandırdığına bakılıyor. Veri her yamada kendiliğinden yenilenir; birkaç gün içinde doldukça öneriler buna göre şekillenecek."
+  "sha256": "3a45e5e652d28c466356699b79f67abb473f477eca52ebd8c30bd41aeaa22876",
+  "notes": "Seçim ekranında aktarılan item setine 'Bu rakiplere karşı' bloğu eklendi: rakip takımın durumuna göre yüksek lig maçlarında en çok kazandıran itemler burada yer alır."
 }
