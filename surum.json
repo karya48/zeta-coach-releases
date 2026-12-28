@@ -1,6 +1,6 @@
 {
-  "version": "2.2.77",
+  "version": "2.2.78",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "db31aa44b5ba49c1ee70cc446bfd31d7950a79f4dfe694cb331947ea0a4537db",
-  "notes": "Item seti kesin en üstte: sıra numarası artık 32 bitte taşmıyor (başka uygulamaların büyük sayıları yüzünden eksiye dönüp en alta düşebiliyordu), bu şampiyonda görünen diğer setlerin öncelik işareti kaldırılıyor (setleri silinmez), kilitlemeden 1,5 sn sonra ve oyun açılırken yeniden kontrol."
+  "sha256": "0c33885f7e979e5841bbb912ac590f3b954ac463f486de9ccfb31a8fa5b66675",
+  "notes": "Canlı item önerileri ve açıklamaları daha doğru: yanlış kontrol algılamaları düzeltildi (ör. Xerath'ın ve Taliyah'ın ultisi, Kha'Zix, Milio artık seni etkisiz bırakan rakip sayılmıyor; Rammus, Orianna, Skarner doğru tanınıyor), Kara Balta zırhı deldiği değil düşürdüğü için doğru anlatılıyor, destek olmayana destek itemi önerilmiyor (İblis Avcısı Oku, Gölgealev, Yarık Gökyüzü artık yanlışlıkla destek itemi sayılmıyor), Ivern ve Lulu gibi destekler, Kog'Maw gibi nişancılar 'tek kombosuyla öldüren' sayılmıyor, eşleşme gerekçesinde eşleşmenin ortalaması da yazılıyor ve az maçlı veri gerekçe olarak gösterilmiyor, aynı şey aynı rakip için iki kez yazılmıyor."
 }
