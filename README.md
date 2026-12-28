@@ -1,6 +1,6 @@
 # Zeta Coach
 
-League of Legends için ücretsiz, hafif bir Windows koç uygulaması. Arayüz Türkçe ve İngilizce.
+League of Legends için ücretsiz, hafif bir Windows yardımcı uygulaması. Bir programdır; insan koç ya da birebir koçluk hizmeti değildir. Arayüz Türkçe ve İngilizce.
 
 **[⬇ En güncel sürümü indir (ZetaCoach.exe)](https://github.com/karya48/zeta-coach-releases/raw/main/yayin/ZetaCoach.exe)** · Web sitesi: **[zetacoach.app](https://zetacoach.app)**
 
