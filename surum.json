@@ -1,6 +1,7 @@
 {
-  "version": "2.2.79",
+  "version": "2.2.80",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "46d3170e43860655edc26f6c2f30b559d1ab945f7858ac62dcfb02434da1f123",
-  "notes": "Türkçe terimler artık Riot'un oyun içindeki terimleriyle aynı: Sıvışma (tenacity), zamanı durdurma (Zhonya), Can Simidi, Büyü Kalkanı, sindirme, sabitleme, ayartma, havaya savurma, geri savurma, Ağır Yara, büyü nüfuzu, zırh deşme. Ayrıca Sıvışma'nın havaya savurmayı ve sindirmeyi de kısalttığı yazıyordu; yanlıştı, düzeltildi. Rehberlerde de aynı terimler kullanılıyor."
+  "sha256": "8f81dff29147a0e24546c552efb6afc4529330b86c442094934f7d934c79a3f5",
+  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
+  "gizli": true
 }

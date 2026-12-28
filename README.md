@@ -74,12 +74,8 @@ League of Legends için ücretsiz, hafif bir Windows koç uygulaması. Arayüz T
 ## Gizlilik
 
 - Ayarların, maç geçmişin ve istatistiklerin **sadece senin bilgisayarında** durur. Konumu: exe'nin yanındaki `ZetaCoach Veri` klasörü (yazılamazsa `%APPDATA%\ZetaCoach`).
-- Uygulamanın arayüzü yalnızca bilgisayarının içinden erişilebilen bir yerel adreste (`127.0.0.1`) çalışır ve her açılışta değişen rastgele bir anahtarla korunur. Ağdaki başka bir cihaz ona bağlanamaz.
-- Uygulamanın bağlandığı yerler:
-  - Riot'un resmi veri sunucusu (Data Dragon): şampiyon, item ve rün bilgileri
-  - bu GitHub deposu: meta verisi, güncellemeler ve kurallar
-  - Google veya Anthropic, sadece kendi yapay zeka anahtarını eklediysen
-- Hiçbir kişisel veri toplanmaz, bir sunucuya gönderilmez, reklam ya da izleme yoktur.
+- Program kullanım sayısını görmek için rastgele bir kimlik gönderir; isteğe bağlı hata raporları da kişisel bilgiler silinerek gönderilir. Ayrıntılar [zetacoach.app](https://zetacoach.app) gizlilik bölümünde.
+- Reklam ya da izleme yoktur. Kendi yapay zeka anahtarını eklediysen yorumlar doğrudan Google veya Anthropic'e gider.
 - Meta istatistikleri (tier listesi, build, eşleşmeler) yüksek elo dereceli maçlardan **anonim toplamlar** olarak hesaplanır. Oyuncu kimliği içermez.
 
 ## Güvenlik ipuçları
