@@ -1,0 +1,350 @@
+{
+ "id": "JarvanIV",
+ "yama": "26.24",
+ "kit": "e2efb7d5ebeda8a2",
+ "kimlik": "The prince of Demacia, who dashes to his standard to knock enemies up and traps them in an arena with R.",
+ "plan": [
+  "Passive: your first attack on an enemy deals bonus physical damage based on their current health; it can't trigger again on the same enemy for a few seconds.",
+  "Q extends his lance and lowers armor; if it hits the Demacian Standard (E), he is pulled to the standard and knocks up enemies along the way.",
+  "W slows nearby enemies and grants a shield that grows with the number of champions hit.",
+  "E passively grants attack speed; actively it plants the standard in the ground and grants attack speed to nearby allies.",
+  "R leaps to a champion and creates an impassable arena around them; recast it to collapse the arena."
+ ],
+ "kombolar": [
+  {
+   "ad": "Classic EQ",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Throw the standard behind the enemy and immediately pull yourself to it with Q; enemies in the way are knocked up.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "EQ-Flash",
+   "tuslar": [
+    "E",
+    "Q",
+    "F"
+   ],
+   "aciklama": "Using Flash during EQ's pull is a well-known advanced technique: the knock-up area moves to the new position. Try it in Practice Tool first.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Arena",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "W"
+   ],
+   "aciklama": "Knock up with EQ, trap the enemy in the arena with R and slow with W; let your team come in.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "The standard hops walls",
+   "aciklama": "If the standard is thrown behind a wall, you can go over the wall with EQ; use it for escapes and ganks."
+  },
+  {
+   "baslik": "Collapse the arena",
+   "aciklama": "R's arena can leave your allies outside too; if the fight turns bad, recast to collapse it."
+  },
+  {
+   "baslik": "Passive on every target",
+   "aciklama": "The passive applies to the same enemy once every few seconds; in teamfights, hit different enemies to multiply it."
+  },
+  {
+   "baslik": "W shield",
+   "aciklama": "W's shield grows with the number of champions hit; use it in the middle of a crowd."
+  }
+ ],
+ "hatalar": [
+  "Throwing the standard too close to the enemy and getting a short pull.",
+  "Using R where your team isn't and trapping yourself.",
+  "Not saving EQ for escaping."
+ ],
+ "guc": [
+  "Level 3: early ganks with EQ.",
+  "Level 6: guaranteed catches with R.",
+  "Starting teamfights after the first item."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jarvan IV is a jungle fighter with very strong early ganks who knocks enemies up with his flag-and-lance combo (E - Q) and traps them in an arena with R. His passive deals bonus damage based on current health on his first attack against each target (it can't trigger again on the same target for a short time). Q extends his lance to deal damage and reduce armor; if a flag is in its path, it pulls Jarvan to the flag and knocks up enemies on the way. W grants a shield and slows those around him. E throws the flag, which grants attack speed to allies. R leaps to an enemy and creates a ring of impassable terrain around them.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are doing the E - Q combo quickly, using R after the enemy has burned Flash, and ganking the same lane again.",
+   "tavan": "A master Jarvan throws the flag from outside the enemy's vision to cut their reaction time, uses Flash and R just before reaching the flag during E - Q, reverses the angle with Flash - R, uses R at low health to trap an enemy and then escape himself with E - Q, and breaks the wall with Q if his team is stuck inside R.",
+   "guclu": [
+    "Strong ganks from level 2",
+    "Reliable engage and escape with E - Q",
+    "Traps the carry or several enemies with R",
+    "Flexible: can be built as a tank, fighter or assassin"
+   ],
+   "zayif": [
+    "Flash and dashes easily nullify E - Q and R",
+    "His combo is predictable",
+    "A badly placed R can trap his own team or save the enemy",
+    "No hard stun that lasts"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 2-3",
+    "durum": "çok güçlü",
+    "not": "You can gank with E - Q from level 2."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Catch and kill pressure with R."
+   },
+   {
+    "evre": "Two core items",
+    "durum": "güçlü",
+    "not": "A strong mid game with ability haste items."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "If your engage doesn't work, protect your team's back line."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Start on red buff and head to a gank quickly with a short jungle path.",
+     "Do a level 3 gank and set up vision."
+    ]
+   },
+   {
+    "evre": "Ganking",
+    "yap": [
+     "Go in with E - Q, attack, trap with R, attack.",
+     "If the enemy has Flash, make them burn it first, then use R.",
+     "Gank the same lane again: take their Flash in one gank, then visit that player over and over."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Immobile carries without Flash are your best targets.",
+     "Track Flash cooldowns."
+    ]
+   }
+  ],
+  "dalga": [
+   "Gank early using short jungle paths.",
+   "Track enemy Flashes and gank targets without Flash.",
+   "At objectives, keep the enemy away from the pit with E - Q.",
+   "Throw the flag from places without vision."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q",
+    "aciklama": "Throw the flag, pull yourself to it with Q and knock up enemies in the way. If Q hits several flags, you are pulled to the farthest one. Even while rooted or grounded, Q still pulls you to the flag."
+   },
+   {
+    "ad": "Passive",
+    "aciklama": "The passive's damage is based on the target's current health before the attack and can't trigger again on the same target for a short time; attack several targets in a fight to multiply it."
+   },
+   {
+    "ad": "Q armor reduction",
+    "aciklama": "Q reduces the armor of enemies in its path; your team's physical damage goes up."
+   },
+   {
+    "ad": "W shield",
+    "aciklama": "W grants a shield that grows for each nearby enemy champion and slows them."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic gank",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Knock up with E - Q, attack, trap with R and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Fast combo",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Use Q, E and R back to back very quickly, then attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Long-range engage",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "While being pulled by E - Q, just before reaching the flag, leap to the target with Flash and R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Flash - R",
+    "tuslar": [
+     "F",
+     "R",
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Flash on top of the target, immediately R, attack, then E - Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Low-health trap",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "R",
+     "F"
+    ],
+    "aciklama": "Go in with E - Q, trap the enemy with W and R, then Flash out of R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Q speed",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Press Q as soon as you use E; Q starts before the flag lands and the enemy has no time to react.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Flag out of vision",
+    "aciklama": "Throw the flag from outside the enemy's vision; it cuts their reaction time.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Breaking the R wall",
+    "aciklama": "If your teammates are left outside R, you can break the R wall with Q to let them in.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Escaping over walls",
+    "aciklama": "You can escape by throwing the flag to the other side of an impassable wall and pulling yourself to it with Q.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Escape route after R",
+    "aciklama": "Save E - Q to escape after R, especially on deep engages.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ending R early",
+    "aciklama": "R can be collapsed early by pressing it again.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Hareketli ormancılar",
+     "plan": "They escape E - Q and R with Flash or dashes; make them use their dashes first."
+    },
+    {
+     "sampiyon": "Hecarim",
+     "plan": "Can be strong in early duels; if you land E - Q, the advantage is yours."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz koridorcular",
+     "plan": "Gank targets without Flash over and over."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Trap the enemy carry or several enemies with R.",
+   "Knock up several enemies with E - Q.",
+   "If your engage doesn't work, switch to protecting your back line.",
+   "Don't use R in a way that leaves your team outside."
+  ],
+  "makro": [
+   "Gank the same lane again and again, especially enemies without Flash.",
+   "Track Flash cooldowns.",
+   "Force objective fights in the mid game."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "In Practice Tool, practise doing the E - Q combo quickly."
+   },
+   {
+    "adim": "2. E - Q - Flash - R",
+    "hedef": "Practise using Flash and R before reaching the flag."
+   },
+   {
+    "adim": "3. R placement",
+    "hedef": "Learn the size of the R ring and pick a spot that keeps your team inside."
+   },
+   {
+    "adim": "4. Wall escape",
+    "hedef": "Practise throwing the flag beyond a wall and pulling yourself to it with Q."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on using R after the enemy has burned Flash."
+   }
+  ],
+  "hatalar": [
+   "Using R while the enemy has Flash ready.",
+   "Leaving your team outside with R.",
+   "Spending E - Q on the engage and leaving no escape route.",
+   "Slowly throwing the flag where the enemy can see it."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jarvan IV",
+    "url": "https://wiki.leagueoflegends.com/en-us/Jarvan_IV"
+   },
+   {
+    "ad": "Jarvan IV: The Exemplar of Demacia, Master jungle guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/jarvaniv-das-vorbild-von-demacia-414268"
+   },
+   {
+    "ad": "EUW Challenger Peak Jungler Jarvan Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/euw-challenger-peak-jungler-jarvan-guide-628964"
+   },
+   {
+    "ad": "Skill Capped: Jarvan IV Jungle",
+    "url": "https://www.skill-capped.com/lol/guides/builds/jarvaniv/jungle"
+   },
+   {
+    "ad": "Mobalytics: Jarvan IV combos",
+    "url": "https://mobalytics.gg/lol/champions/jarvaniv/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "0fc3b9660e345d9c",
+ "cevirmen": "claude"
+}

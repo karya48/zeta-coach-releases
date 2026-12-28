@@ -1,0 +1,322 @@
+{
+ "id": "Corki",
+ "yama": "26.24",
+ "kit": "0bade5f43580eee7",
+ "kimlik": "A ranged marksman-mage who deals a portion of his basic attack damage as true damage and pokes from afar with his rockets.",
+ "plan": [
+  "Passive: A portion of basic attack damage is dealt as bonus true damage.",
+  "Q launches a bomb, briefly granting sight of the target area and champions hit.",
+  "W flies along a path, burning the ground left behind.",
+  "E fires a rapid spray of bullets in front of you, reducing armor and magic resistance.",
+  "R holds charges; every third rocket deals massive damage (The Big One). Attacking champions reduces charge replenish time."
+ ],
+ "kombolar": [
+  {
+   "ad": "Poke",
+   "tuslar": [
+    "R",
+    "Q"
+   ],
+   "aciklama": "Poke from a distance with R rockets and Q bombs; quickly replenish R charges with basic attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Deal damage with Q, shred resistances with E, and finish with basic attacks and R.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "W Escape",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Fly away with W to escape or chase; the trail left behind burns and deals damage to enemies.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "The Big One",
+   "aciklama": "Every third rocket is a Big One; save the Big One for enemy champions."
+  },
+  {
+   "baslik": "Q vision",
+   "aciklama": "Since Q reveals the area and champions it hits, it is useful for checking brushes and dealing with invisible enemies."
+  },
+  {
+   "baslik": "E resistance shred",
+   "aciklama": "While E is active, the enemy's armor and magic resistance are reduced; initiate trades with E."
+  },
+  {
+   "baslik": "Attacks speed up R",
+   "aciklama": "Attacking champions reduces R charge time; make sure not to neglect basic attacking during trades."
+  }
+ ],
+ "hatalar": [
+  "Wasting W offensively and having no escape.",
+  "Wasting the Big One on minions.",
+  "Using E when there are no enemies around."
+ ],
+ "guc": [
+  "Level 6: Poke power with R.",
+  "Trading power after first item.",
+  "Mid game: Long-range siege."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Corki is a mixed-damage marksman-mage who excels at long-range poke. His basic attacks deal bonus true damage, Q provides area-of-effect damage and vision, W lets him dash forward while leaving a blazing trail behind, E continuously fires in a cone ahead to shred armor and magic resistance, and R's rockets offer consistent poke—with every third rocket being bigger and having longer range. In the mid game, he becomes a potent poke-damage threat with rockets and Sheen items.",
+   "zorluk": "Medium",
+   "ogrenme": "Weaving R rockets between basic attacks (to proc Sheen and Trinity Force), poking with Q, and saving W for escapes are the first steps.",
+   "tavan": "A master Corki utilizes every Sheen proc with an attack-ability-attack rhythm, tracks and times R's Big One, accelerates rocket reloads by hitting champions with basic attacks, and combines E and W to dash forward while dealing continuous damage.",
+   "guclu": [
+    "Constant long-range poke with R rockets",
+    "Mixed damage: a portion of basic attack damage is true damage",
+    "Dash with W: escape or all-in",
+    "AoE damage and vision with Q"
+   ],
+   "zayif": [
+    "Mediocre early laning phase",
+    "W is the only escape; vulnerable to dives once spent",
+    "Item-reliant; struggles if falling behind early",
+    "Vulnerable if caught by close-range divers"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Balance poking with last hitting; trade using Q and basic attacks."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Constant poke begins with R rockets."
+   },
+   {
+    "evre": "First Sheen item",
+    "durum": "güçlü",
+    "not": "Trading damage increases noticeably through the attack-ability-attack rhythm."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "With multiple items, poke from rockets and Q can win teamfights before they even start."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Positioning is everything; poke safely from behind the frontline."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Balance poking and waveclearing with Q.",
+     "If against a melee opponent, contest their last hits with basic attacks."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Use the attack - Q - attack rhythm to proc Sheen.",
+     "Save W for escapes; do not engage with W without knowing the enemy jungler's location."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Poke constantly by weaving R between basic attacks.",
+     "If the enemy is low on health, dash in with W - E for an all-in."
+    ]
+   }
+  ],
+  "dalga": [
+   "Quickly clear the wave with Q and E, then poke the enemy with R.",
+   "Push the wave to roam or rotate to objectives; R rockets can assist from a distance.",
+   "Track R rocket charge count and the upcoming Big One.",
+   "Since W is your only escape, do not overextend without knowing the jungler's position."
+  ],
+  "takas": [
+   {
+    "ad": "Attack - Ability - Attack",
+    "aciklama": "Weave a basic attack after every ability to proc Sheen; R rockets are perfect for this."
+   },
+   {
+    "ad": "The Big One",
+    "aciklama": "Every third rocket is a Big One: deals double damage with increased range and blast radius. Initiate important trades when The Big One is ready."
+   },
+   {
+    "ad": "Rocket recharge",
+    "aciklama": "Basic attacks against champions reduce R's charge cooldown; do not neglect your basic attacks during trades."
+   },
+   {
+    "ad": "E direction",
+    "aciklama": "When E begins, it points towards your cursor; issuing an attack command on an enemy turns you toward them immediately, whereas attack-move will not."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic poke",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Weave Q and R between basic attacks to proc Sheen with every rotation.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Open up armor with Q, dash in with W while casting E mid-dash, and finish with basic attacks and R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E mid-dash",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "E can be cast during W's dash; this allows you to fire and shred enemy resistances while dashing forward.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Rocket weaving",
+    "tuslar": [
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Cast R immediately after a basic attack to cancel the attack's backswing animation into the rocket and proc Sheen.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E shreds armor and resistances",
+    "aciklama": "Each tick of E shreds armor and magic resistance up to 4 stacks; start E before committing to an all-in.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q grants vision",
+    "aciklama": "Q reveals the area and champions hit for 6 seconds; check brushes and river entrances with Q.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "The Big One is retained upon death",
+    "aciklama": "Progress toward The Big One is not reset upon death; plan around the counter when respawning.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W flame trail",
+    "aciklama": "The burning trail left by W lasts for 2.5 seconds and burns for an additional 1 second after leaving the zone; punish chasers in choke points with W's trail.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Passive true damage",
+    "aciklama": "Basic attacks deal bonus true damage equal to 20% AD and can critically strike; you remain effective even against enemies stacking armor.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "Against champions like Xerath and Vel'Koz, stay out of their range and trade back with R."
+    },
+    {
+     "sampiyon": "Dalıcı suikastçılar",
+     "plan": "Save W for escapes; do not use W offensively before the enemy burns their gap-closers."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Punish their last hits using your range advantage and R poke."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind the frontline and poke enemies with R before fights break out.",
+   "Shred the enemy frontline's resistances with E to boost your team's damage.",
+   "Save W to reposition or disengage; use it at the end of the fight to clean up low-health targets.",
+   "Position carefully, as your escape options are limited."
+  ],
+  "makro": [
+   "Push waves with R and roam to join skirmishes or secure objectives.",
+   "In the mid game, try to win teamfights through poke; whittle down enemies with R before objectives.",
+   "Capitalize on your range during sieges."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Rocket weaving",
+    "hedef": "Practice the attack - R - attack rhythm in Practice Tool."
+   },
+   {
+    "adim": "2. Big One counter",
+    "hedef": "Track the rocket counter and save The Big One for crucial moments."
+   },
+   {
+    "adim": "3. W - E",
+    "hedef": "Practice buffering and casting E during W's dash."
+   },
+   {
+    "adim": "4. Q vision",
+    "hedef": "Check brushes and river entrances with Q."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on saving W for escapes and weaving basic attacks after every ability."
+   }
+  ],
+  "hatalar": [
+   "Casting abilities in quick succession and missing Sheen procs.",
+   "Wasting W offensively and getting stranded without an escape.",
+   "Mindlessly firing rockets and hitting trivial targets with The Big One.",
+   "Overextending in lane and getting caught by the enemy jungler."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Corki (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Corki"
+   },
+   {
+    "ad": "Off Meta Trinity Corki 26.07 (MOBAFire, NikMelon05)",
+    "url": "https://www.mobafire.com/league-of-legends/build/off-meta-trinity-corki-26-07-636057"
+   },
+   {
+    "ad": "Corki Mid Lane In-depth Guide (Tacter, PhoenixKola)",
+    "url": "https://tacter.com/lol/guides/corki-6b9bb32b"
+   },
+   {
+    "ad": "Mobalytics: Corki Mid Guide",
+    "url": "https://mobalytics.gg/lol/champions/corki/guide/mid"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-tier player guides, and wiki data; written in Zeta Coach's own words. The 📎 icon next to combos and tips opens the corresponding source. Numerical values are subject to change with patches."
+ },
+ "kaynak": "a0afb0cd1169358e"
+}

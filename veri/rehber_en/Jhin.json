@@ -1,0 +1,332 @@
+{
+ "id": "Jhin",
+ "yama": "26.24",
+ "kit": "736dec8f1618ffeb",
+ "kimlik": "An artist marksman whose four-shot gun always crits on the last bullet and who plays with a fixed attack speed.",
+ "plan": [
+  "Passive: your gun fires at a fixed rate and only holds four bullets. The fourth bullet always crits and deals bonus damage based on missing health. You gain move speed when you crit.",
+  "Q throws a grenade that bounces to nearby enemies who haven't been hit yet. If a hit enemy dies shortly after, the following bounces deal more damage.",
+  "W is a long-range shot; it roots a champion that an allied champion has damaged in the last few seconds.",
+  "E places an invisible lotus trap (2 charges); an enemy who steps on it is slowed and it explodes shortly after. A trap also blooms and explodes where champions you kill fall.",
+  "R channels and fires four powerful shots; the shots grow with missing health and slow, and the fourth shot crits."
+ ],
+ "kombolar": [
+  {
+   "ad": "Fourth-bullet trade",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Save the fourth bullet for an enemy champion; don't waste it on minions.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Q bounce trick",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Throw Q at a minion that is about to die; if the minion dies, the grenade powers up and bounces to the enemy behind it.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-range root",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Fire W the moment your ally damages the enemy; place an E trap under the rooted enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Curtain call",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Use R's four shots on fleeing enemies in turn; the shots get stronger with missing health, so target the lowest-health enemy first.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Reloading",
+   "aciklama": "When your four bullets run out you reload; start trades with a full clip."
+  },
+  {
+   "baslik": "Crit speed",
+   "aciklama": "You gain speed on every crit; hit with the fourth bullet and back off quickly."
+  },
+  {
+   "baslik": "Vision with traps",
+   "aciklama": "E traps are invisible and last a long time; put them at river entrances and escape routes."
+  },
+  {
+   "baslik": "W condition",
+   "aciklama": "W only roots champions recently damaged by an allied champion; combine it with your jungler's gank."
+  }
+ ],
+ "hatalar": [
+  "Wasting the fourth bullet on a minion.",
+  "Firing W without the condition met and waiting for a root that won't come.",
+  "Channelling R in a dangerous position."
+ ],
+ "guc": [
+  "Fourth-bullet burst with the first crit item.",
+  "Level 6: finishing from range with R.",
+  "Mid game: picks with W."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jhin is a marksman who fires at a fixed rate with his four-shot gun, and every fourth bullet is a guaranteed crit. His passive converts attack speed and crit chance into attack damage; crits grant a short burst of move speed. After the fourth bullet you need to reload. Q throws a bomb that bounces to up to four targets; each target it kills increases the damage of later bounces. W fires a very long-range shot and roots the first champion recently damaged by his team. E places invisible traps. R fires four long-range shots inside a big cone; the fourth crits and deals bonus damage based on missing health.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are saving the fourth bullet for trades, bouncing Q onto the enemy through low-health minions and using W to root after a teammate's crowd control.",
+   "tavan": "A master Jhin always walks around with his fourth bullet ready in the mid and late game, throws Q so it kills three minions and lands the fourth bounce on the enemy, places E traps while retreating and on objective paths, fires W from range to root after his team's crowd control, and uses R from a safe position inside the cone while saving the last bullet for a low-health target.",
+   "guclu": [
+    "Strong poke and executes with the fourth bullet",
+    "Very long-range root with W",
+    "Finishing from range with R",
+    "Move speed from crits"
+   ],
+   "zayif": [
+    "Vulnerable while reloading",
+    "Fixed attack speed; weak in long duels",
+    "No escape ability",
+    "Needs flexible items against tanks"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "güçlü",
+    "not": "Strong poke in lane with the fourth bullet and Q."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Finishing from range and catching fleeing enemies with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "orta",
+    "not": "If you're not ahead, you aren't the best mid-game marksman; farm and play with your team."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "You are effective in teamfights from range with the fourth bullet, W and R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Save the fourth bullet for the enemy; it crits and deals execute damage based on missing health.",
+     "Use Q for last hits or to bounce onto the enemy through low-health minions."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "If your support marks (damages) an enemy, root them with W.",
+     "Place E traps in brushes and on the enemy's approach paths."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Use R on low-health enemies from range.",
+     "All-in: attack, E, Q, W and attack; give commands quickly to cancel the animations."
+    ]
+   }
+  ],
+  "dalga": [
+   "With four bullets, managing the wave is hard; throw Q at single minions and take the last hits you'd miss with W.",
+   "To push the wave, use E and Q on casters, attacks on melee minions, and W if needed.",
+   "Don't go to a side lane alone in the mid game; play with your team.",
+   "Keep R ready before Baron and Dragon."
+  ],
+  "takas": [
+   {
+    "ad": "Fourth bullet",
+    "aciklama": "The fourth bullet is a guaranteed crit and deals bonus damage based on the target's missing health; start or finish your trade with it."
+   },
+   {
+    "ad": "Avoiding reloads",
+    "aciklama": "In the mid and late game, walk around with the fourth bullet ready; don't fire needlessly and leave yourself exposed while reloading."
+   },
+   {
+    "ad": "Q bounce",
+    "aciklama": "If Q kills a target, later bounces deal more damage; throw it so it kills three low-health minions and lands the fourth bounce on the enemy."
+   },
+   {
+    "ad": "W mark",
+    "aciklama": "Champions recently damaged by your team or you, or who stepped on a trap, are marked; if W hits the first marked champion, they are rooted."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Attack, then quickly use E, Q and W, then attack; give commands fast to cancel the animations.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Duel",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W",
+     "F",
+     "R"
+    ],
+    "aciklama": "Attack, quickly E, Q, W; Flash backwards during W's animation and use R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Fourth-bullet finish",
+    "tuslar": [
+     "F",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "With your fourth bullet ready, close in with Flash and finish with Q and the fourth bullet.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Fast commands",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Giving E, Q and W quickly after an attack cancels the animations.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Trap kills",
+    "aciklama": "When you kill an enemy champion, a blooming trap appears on their body (assists don't count).",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W speed",
+    "aciklama": "When W hits, you also gain move speed as if you had crit.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R's last bullet",
+    "aciklama": "R's last bullet deals at least twice the damage of the others; save it for the lowest-health target.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R cooldown refund",
+    "aciklama": "Part of R's cooldown is refunded for each unused bullet; cancel R early if it's dangerous.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Retreating with traps",
+    "aciklama": "Place traps while retreating; together with your jungler you can slow and punish chasers.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Saldırgan dalıcılar",
+     "plan": "They jump on you while you reload; save the fourth bullet and W for defence."
+    },
+    {
+     "sampiyon": "Braum",
+     "plan": "He can see and break your traps, and his shield blocks W and R."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kırılgan nişancılar",
+     "plan": "Poke them in lane with the fourth bullet and Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Use the fourth bullet and W from range behind your team.",
+   "Root with W after your team's crowd control.",
+   "Use R from a safe position and save the last bullet for a low-health target.",
+   "Tanky enemies can block W and R shots; watch your angles."
+  ],
+  "makro": [
+   "Play with your team in the mid game; don't go to a side lane alone.",
+   "Keep R ready for Baron and Dragon.",
+   "Set up vision and zone control with traps."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Four-bullet rhythm",
+    "hedef": "In Practice Tool, practise saving the fourth bullet for the enemy."
+   },
+   {
+    "adim": "2. Q bounce",
+    "hedef": "Bounce Q onto a dummy through three low-health minions."
+   },
+   {
+    "adim": "3. W root",
+    "hedef": "Land W on a marked dummy from range."
+   },
+   {
+    "adim": "4. Aiming R",
+    "hedef": "Learn R's cone and the last bullet's damage."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on walking around with the fourth bullet ready."
+   }
+  ],
+  "hatalar": [
+   "Wasting the fourth bullet on minions and not having it for a trade.",
+   "Stepping into the enemy's range while reloading.",
+   "Firing W at an unmarked target and getting no root.",
+   "Using R from a dangerous position and dying."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jhin/Strategy",
+    "url": "https://leagueoflegends.fandom.com/wiki/Jhin/Strategy"
+   },
+   {
+    "ad": "Jhin Guide by Antiwis, Master OTP (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-17-master-jhin-otp-mastery-107-efficient-guide-633981"
+   },
+   {
+    "ad": "Challenger: How to play Jhin like a Pro (Tacter)",
+    "url": "https://tacter.com/lol/guides/challenger-or-patch-1410-or-how-to-play-jhin-like-a-pro-season-14-guide-1d24c822"
+   },
+   {
+    "ad": "Jhin Guide for Low Elo Players (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/13-20-jhin-guide-for-low-elo-players-625923"
+   },
+   {
+    "ad": "Mobalytics: Jhin combos",
+    "url": "https://mobalytics.gg/lol/champions/Jhin/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "5cb1604079b3c11d",
+ "cevirmen": "claude"
+}

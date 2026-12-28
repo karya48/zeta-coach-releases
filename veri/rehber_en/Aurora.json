@@ -1,0 +1,399 @@
+{
+ "id": "Aurora",
+ "yama": "26.24",
+ "kit": "9af072a648fab306",
+ "kimlik": "A mobile mage who hops between the spirit realm and reality, leaping with invisibility.",
+ "plan": [
+  "Passive: Your abilities and attacks exorcise spirits from enemies; these spirits follow you and heal you.",
+  "Q fires cursed energy first; recasting ends the curse and pulls spirits back, dealing damage increased based on the enemy's missing health. Recasts automatically if the duration expires.",
+  "Hop and turn invisible with W; participating in champion takedowns resets W's cooldown.",
+  "Leap and create an area with R: inside the area you can hop from one edge to another, while enemies attempting to enter or exit are slowed."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Cast Q, hop back while slowing the enemy with E, then recast Q to deal the secondary damage.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Invisible escape",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Hop with W and turn invisible; reposition to confuse the enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "R zone",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Set up the zone with R, hop from edge to edge to find angles, deal damage with Q and E; if you get a kill, reset with W.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E knocks you back",
+   "aciklama": "When using E, Aurora hops backward a short distance; cast E toward the enemy when escaping."
+  },
+  {
+   "baslik": "Missing health damage",
+   "aciklama": "Q's return damage increases with the enemy's missing health; save the recast until the end to execute."
+  },
+  {
+   "baslik": "W reset",
+   "aciklama": "Participating in a takedown resets W; you can leap repeatedly in teamfights."
+  },
+  {
+   "baslik": "Cast the realm on their escape route",
+   "aciklama": "Enemies trying to enter or exit the R realm are slowed; cast the realm directly over the enemy's escape path."
+  }
+ ],
+ "hatalar": [
+  "Wasting W on entry and being unable to escape.",
+  "Wasting R on a single enemy.",
+  "Forgetting E's backward hop and getting pinned against a wall."
+ ],
+ "guc": [
+  "Level 6: Catching enemies with R.",
+  "Side lane pressure after first item.",
+  "Cleaning up in teamfights with W resets."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aurora is a mobile mage played in mid and top lane. She marks with Q and recasts it to deal increased damage based on missing health, hops and turns briefly invisible with W, slows enemies while pushing herself back with E, and creates an area with R where she can leap from one edge to the other side. Her passive heals her with spirits torn from enemies. An Aurora who forces out enemy cooldowns and enters at the right moment dominates both lane and roams.",
+   "zorluk": "Hard",
+   "ogrenme": "The first things to learn are not using the second stage of Q immediately, but after the enemy's health drops or when it will hit the most targets, and saving W only for a clear entry or escape.",
+   "tavan": "A master Aurora marks minions and the enemy simultaneously with Q, steps in front of the enemy while they are careless to recast it, buffers hard crowd control with E, leaps through R's edges to cross behind enemies, and resets W with takedowns for consecutive re-engages.",
+   "guclu": [
+    "Hopping and brief invisibility with W",
+    "Leaping across edges in R realm",
+    "Missing health damage scaling and strong wave clear with Q",
+    "Healing via Passive spirits"
+   ],
+   "zayif": [
+    "Weakest phase at Levels 1-2",
+    "Abilities are short-ranged; long-range mages struggle her",
+    "Vulnerable while W and R are on cooldown",
+    "Fragile against assassins"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-2",
+    "durum": "zayıf",
+    "not": "Her weakest phase; use Q to mark the enemy along with minions when they go for a last hit."
+   },
+   {
+    "evre": "Levels 4-5",
+    "durum": "orta",
+    "not": "Wave clear with Q begins; at level 5, clear the wave in one go with Q and auto-attacks, then use the time for vision and objectives."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Poke the enemy down to half HP, then go all-in with R."
+   },
+   {
+    "evre": "First item",
+    "durum": "güçlü",
+    "not": "Lost Chapter solves your mana issues; you play much more aggressively after your first item."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Multi-target impact in teamfights with R realm and W resets."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-2",
+    "yap": [
+     "Q is usually better than E at level 1: throw Q at the enemy and wave together as they go for a last hit.",
+     "Against melees, mark both with Q and recast quickly to stack your passive.",
+     "Auto-attack the wave early to gain priority and wave control."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade while the enemy is last hitting; if low on mana or health, recall instead of trying to poke.",
+     "If you lack priority, place an early ward at the raptor camp or mid side brush.",
+     "Recall around level 4 with about 1200 gold for Lost Chapter."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Poke the enemy to half HP, then engage with R.",
+     "Clear the wave in one go, set up vision, and roam in the fog of war."
+    ]
+   }
+  ],
+  "dalga": [
+   "Auto-attack the wave in the early game to keep priority and wave control.",
+   "At level 7, you can kill caster minions instantly with Q, Q recast, and E.",
+   "If you constantly have mid lane priority, swap your trinket ward to Oracle Lens.",
+   "Keep a ward in lane against long-range opponents like Xerath and Zoe."
+  ],
+  "takas": [
+   {
+    "ad": "Hold Q recast",
+    "aciklama": "Q's return damage increases based on missing health. After hitting the enemy, delay the recast as long as possible; lower their HP first, then recast."
+   },
+   {
+    "ad": "Minion-marked Q",
+    "aciklama": "Throw Q at both enemy and minions. Even if the first hit misses the enemy, wait on the recast, step ahead of the enemy while they're careless, and recast: energy returning from all marked minions deals heavy damage and stacks."
+   },
+   {
+    "ad": "E buffer",
+    "aciklama": "Cast E the moment you are caught by hard crowd control like hooks, Sion Q, Azir R, or knockbacks; E provides your backward hop while slowing the enemy."
+   },
+   {
+    "ad": "Save W for a clear entry",
+    "aciklama": "Do not use W toward the enemy unless you have a clear all-in or trade; it is your main escape tool."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Q - Auto - Q",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Mark with Q, add a passive stack with an auto-attack, recast Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Use Flash during Q's windup to fire Q from the new position (like Ahri's E - Flash).",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "W - Flash and E - Flash",
+    "tuslar": [
+     "W",
+     "F"
+    ],
+    "aciklama": "W and E can also be combined with Flash; you change the direction of the hop or dash at the last moment.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R edge hop behind enemy",
+    "tuslar": [
+     "R",
+     "W",
+     "W"
+    ],
+    "aciklama": "Set up the R realm, hit the edge with W or E to cross behind the enemy; if W resets on a kill, W to the edge again to hop back to the other side.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Level 6 all-in",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Poke enemy to half HP, enter with R; slightly delay Q and E so the enemy panics and hits the wall (hitting the edge slows them), then recast Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q recast buffer",
+    "tuslar": [
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Q recast unlocks shortly after the initial cast and can be pre-buffered up to 0.66 seconds; the buffer works even if the mark expires.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W before a kill",
+    "aciklama": "W resets when a champion you damaged dies within 3 seconds. Use W beforehand when about to get a kill so you can use it again once reset (mana is still consumed).",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Full invisibility with W from fog",
+    "aciklama": "If you cast W inside a brush or fog of war and then walk toward the enemy, you remain completely invisible; casting it inside vision can briefly reveal you.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W hops over walls",
+    "aciklama": "You can hop over medium and small walls with W to escape or chase. R also crosses small and medium walls.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R edge works even while crowd-controlled",
+    "aciklama": "Hitting the edge of the R realm teleports you to the opposite side even if you are rooted or grounded; initial R cast cannot be used under these effects.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Self-returning Q refreshes passive",
+    "aciklama": "Q returning automatically refreshes the 4-second duration of passive stacks and leaves the enemy at 2 stacks; the next attack pops bonus damage.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "When to recast Q immediately?",
+    "aciklama": "Recast Q immediately if the enemy has Second Wind and Doran's Shield, or if the return path can hit additional minions and champions.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "No Flash during R",
+    "aciklama": "Flash cannot be used and abilities cannot be pre-buffered during R's dash and edge hops; other summoner spells like Ignite, Exhaust, and Barrier can be used.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Katarina",
+     "plan": "Do not use W unless her E is on cooldown or you can bait it; try to interrupt her R with E or Q."
+    },
+    {
+     "sampiyon": "Syndra",
+     "plan": "Do not engage with W while her E is up; go in when her Q or E is on cooldown and survive until level 6."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Dodge with W when she throws her E (Sleepy Trouble Bubble); respond with R if she goes for an all-in."
+    },
+    {
+     "sampiyon": "Orianna",
+     "plan": "Stand on the opposite side of her ball, apply pressure immediately after she uses it; dodge her Q-W combo with W or E."
+    },
+    {
+     "sampiyon": "Viktor",
+     "plan": "Engage with W while his Q or E is on cooldown; survive until level 6."
+    },
+    {
+     "sampiyon": "Annie",
+     "plan": "Slow her with E when stunned; engage with W if she whiffs Tibbers."
+    },
+    {
+     "sampiyon": "Tristana",
+     "plan": "Be aggressive when her E or Q is down; do not enter with W unless going for an all-in."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Statistically difficult; do not use W early, manage the wave, and recall with Teleport if low on HP."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Twisted Fate",
+     "plan": "Trade continuously with him; hit him with Q while he tries to draw a gold card."
+    },
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Trade when his Q is on cooldown; do not recast Q immediately after his Q shield."
+    },
+    {
+     "sampiyon": "Galio",
+     "plan": "Buffer his E with your E; extended trades favor you."
+    },
+    {
+     "sampiyon": "Hwei",
+     "plan": "Bait his Q or E; go all-in when his W or E is down and his HP is below 65%."
+    },
+    {
+     "sampiyon": "Lux",
+     "plan": "Play around her Q and E cooldowns; engage with W if she makes a positioning error."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "Respect his E (12s); bait his E while standing behind minions."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Do not enter before forcing out enemy cooldowns; Aurora's strength lies in entering at the right moment.",
+   "Set up R when enemies are grouped; enemies hitting the realm edge are slowed while you continuously reposition by hopping across edges.",
+   "Reset W with takedowns and move to the next target.",
+   "Save E as a buffer against hard crowd control."
+  ],
+  "makro": [
+   "After level 6, clear the wave in one go, establish vision, and roam in the fog of war.",
+   "Clear the wave and join your jungler for objectives.",
+   "Do not try to poke when behind; recall and complete your item."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Delaying Q recast",
+    "hedef": "In Practice Tool, cast Q on a dummy and recast at different times; observe the damage increasing based on missing health."
+   },
+   {
+    "adim": "2. Minion Q",
+    "hedef": "Cast Q on a minion wave, step in front of the dummy, and recast; watch the damage returning from marked minions."
+   },
+   {
+    "adim": "3. R edge hop",
+    "hedef": "Set up the R realm and hit the edge with W and E to cross to the opposite side."
+   },
+   {
+    "adim": "4. Wall hops with W",
+    "hedef": "Practice hopping over different walls with W."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on not recasting Q early and not wasting W without a clear engage."
+   }
+  ],
+  "hatalar": [
+   "Recasting Q immediately instead of waiting for return damage.",
+   "Delaying trades too long when low on mana.",
+   "Engaging onto the enemy with W without a clear all-in or trade.",
+   "Trying to poke when behind instead of recalling."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aurora (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aurora"
+   },
+   {
+    "ad": "10x Challenger Peng's Aurora Guide (MOBAFire, 25.22)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-22-10x-challenger-pengs-aurora-guide-649256"
+   },
+   {
+    "ad": "Aurora Guide (Tacter)",
+    "url": "https://tacter.com/lol/guides/new-aurora-guide-aurora-is-broken-new-bunny-mage-in-league-of-legends-41edb5f0"
+   },
+   {
+    "ad": "Aurora Matchup Stats (u.gg)",
+    "url": "https://u.gg/lol/champions/aurora/counter"
+   },
+   {
+    "ad": "Mobalytics: Aurora Counters",
+    "url": "https://mobalytics.gg/lol/champions/aurora/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written in their own words by Zeta Coach. The 📎 icon next to combos and tips opens the source it is based on. Numerical values are subject to patch changes."
+ },
+ "kaynak": "ea843738426beac6"
+}

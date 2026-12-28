@@ -1,0 +1,348 @@
+{
+ "id": "Galio",
+ "yama": "26.24",
+ "kit": "3ad94c7a1da83958",
+ "kimlik": "A colossal tank-mage durable against magic damage, flying to allies across the map with R and taunting enemies.",
+ "plan": [
+  "Passive: Every few seconds, your next attack deals bonus magic damage in an area.",
+  "Q fires two blasts of wind; where they converge, a tornado forms that deals damage based on maximum health.",
+  "W passively grants a magic shield after not taking damage for a duration. While charging, you reduce incoming damage; releasing it taunts enemy champions. As charge time increases, taunt duration, damage, and range increase.",
+  "E dashes forward and knocks up the first champion hit; stops if it hits terrain.",
+  "R selects an ally's location as a landing point, granting a shield to allies there; Galio flies up, lands, and knocks up enemies."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic crowd control",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Knock up with E, charge and release W as they land to taunt.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Waveclear and poke",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "A tornado forms where Q's two blasts meet; try to keep the enemy inside the tornado.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long-range rescue",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Fly to an ally engaging in battle with R; the landing knocks up, then taunt with W and deal damage with Q.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R landing timing",
+   "aciklama": "R landing is delayed; using R slightly before your ally engages the enemy yields the best result."
+  },
+  {
+   "baslik": "E hits walls",
+   "aciklama": "E stops if it hits terrain; account for a shorter E range near walls."
+  },
+  {
+   "baslik": "Long W charge",
+   "aciklama": "Charging W longer increases taunt duration and range, but slows you down while charging."
+  },
+  {
+   "baslik": "Against mages",
+   "aciklama": "W's passive shield is against magic damage; you are very resilient against mages in lane."
+  }
+ ],
+ "hatalar": [
+  "Using R after the fight is already over.",
+  "Using E into a wall, causing it to stop short.",
+  "Releasing W immediately without charging, resulting in a short taunt."
+ ],
+ "guc": [
+  "Level 6: Map-wide assistance with R.",
+  "Teamfight crowd control after the first item.",
+  "Mid-game strength against magic damage enemies."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Galio is a tank-mage who is highly durable against magic damage, possesses strong area control, and flies across a large portion of the map with R to save teammates. His passive empowers his next attack every few seconds to deal area damage; hitting each new champion with abilities reduces the passive cooldown. Q launches two blasts of wind that form a gust where they converge, W taunts in a growing radius as it charges while passively granting a magic shield, E steps back and lunges forward to knock up the first champion hit, and R lands at an ally's location, knocking up surrounding enemies and granting magic shields to allies.",
+   "zorluk": "Moderate",
+   "ogrenme": "Guaranteed taunt with E - W, clearing waves and roaming with Q, and timing R for allies' fights are the first steps.",
+   "tavan": "A master Galio casts E with his back against a wall to eliminate the backward step delay, leaving enemies with no reaction time; chains CC by releasing W right before the opponent lands from a knock-up; pulls off unexpected taunts with Flash - W; uses R the moment the enemy engages rather than before; and buys time upon landing with Zhonya's.",
+   "guclu": [
+    "Highly durable against magic damage; strong against mages",
+    "Joins fights across a large portion of the map with R",
+    "Immense area control with E, W, and R",
+    "High roaming potential"
+   ],
+   "zayif": [
+    "Low durability against attack damage opponents",
+    "Reliant on team coordination; effectiveness drops if team doesn't follow up on R",
+    "E stops at the first champion; enemies can bodyblock it",
+    "Low sustained damage"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Clear waves and poke with Q; prepare to roam around level 5-6."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Join fights in other lanes with R; roaming power peaks."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Dictates skirmishes and fights using R and crowd control abilities."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Frontline mage: engages and peeling for carries."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Clear waves and poke the opponent with Q.",
+     "Deal area damage in short trades with passive."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Short trade: knock up with E, charge and release W, Q, and auto attack.",
+     "If your jungler ganks, Flash then charge/release W; Galio cannot use Flash while charging W."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Shove the wave and join fights in other lanes with R.",
+     "Upon landing with R, immediately CC the main target with W, Q, and E."
+    ]
+   }
+  ],
+  "dalga": [
+   "Quickly shove the wave with Q, then roam or join fights with R.",
+   "You can assist with R without walking far; quickly return to lane if the fight opportunity fades.",
+   "Do not allow the enemy laner free farm in mid lane.",
+   "Keep R ready before major objectives."
+  ],
+  "takas": [
+   {
+    "ad": "E - W",
+    "aciklama": "After knocking up with E, charge W and release it right before the enemy lands; guarantees the taunt hit."
+   },
+   {
+    "ad": "W charge duration",
+    "aciklama": "The longer W is charged, the larger the taunt range and duration; however, overcharging and missing is worse than a short, accurate taunt."
+   },
+   {
+    "ad": "Passive cooldown refresh",
+    "aciklama": "Hitting each new champion with abilities reduces passive cooldown; counts even if shielded by magic shields."
+   },
+   {
+    "ad": "E direction",
+    "aciklama": "E stops on the first champion hit and terrain; target the enemy's escape path."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Knock up with E, charge and release W, Q, and empowered auto attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash - W",
+    "tuslar": [
+     "F",
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Flash next to the opponent, immediately release W, cast E backward, Q, and auto attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Wall E",
+    "tuslar": [
+     "F",
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Flash near a wall and cast E with your back against it: reduces the backward step delay and enemy reaction time. Release W upon landing, Q, and auto attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R Engage",
+    "tuslar": [
+     "R",
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Land on your ally with R, charge and release W upon landing, followed by Q, E, and auto attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Cast Q and Flash toward the enemy during the animation, finishing with an empowered auto attack.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "No Flash during W charge",
+    "tuslar": [
+     "F",
+     "W"
+    ],
+    "aciklama": "Flash cannot be used while charging W; Flash first, then use W.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R interruption",
+    "aciklama": "R's channel can only be interrupted by hard crowd control during the first 1.25 seconds; after that, landing is guaranteed.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R and Nearsight",
+    "aciklama": "You cannot use R on allies you cannot see while under Nearsight effects.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Backward E",
+    "aciklama": "Casting E with your back against a wall gives the enemy less reaction time; but if the enemy has Flash, direct E toward their escape path.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Landing with Zhonya's",
+    "aciklama": "After landing with R and taunting with W, use Zhonya's Hourglass to stall the enemy team.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Tornado",
+    "aciklama": "When Q's two wind gusts converge, a tornado forms dealing max HP damage; cast it on CC'd enemies.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Saldırı hasarlı orta koridorcular",
+     "plan": "Magic shield is ineffective against opponents like Zed, Talon, Yasuo; play cautiously and create impact by roaming."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Clear waves with Q and impact the game with R."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Büyücü suikastçılar",
+     "plan": "Extremely durable against burst damage thanks to your magic shield and natural tankiness."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "Your magic damage shield and CC shut him down."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Decide before fights whether to engage or peel.",
+   "Engage: flank with E, taunt with W, and extend CC with R.",
+   "Peel: when divers jump on your carry, land on them with R and taunt enemies.",
+   "Draw out enemy CC upon landing with R, then survive using Zhonya's."
+  ],
+  "makro": [
+   "Shove the wave and assist other lanes with R.",
+   "Combine Teleport with R to reach anywhere on the map.",
+   "Keep R ready before objective fights and coordinate with your team."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - W",
+    "hedef": "Practice knocking up with E and releasing W right upon landing in Practice Tool."
+   },
+   {
+    "adim": "2. Wall E",
+    "hedef": "Practice using E with your back against a wall."
+   },
+   {
+    "adim": "3. Flash - W",
+    "hedef": "Practice Flashing first, then releasing W."
+   },
+   {
+    "adim": "4. R range",
+    "hedef": "Learn R's range and landing cast time."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on shoving waves and roaming with R in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Overcharging W and letting the enemy escape.",
+   "Casting R too early before the fight begins and wasting it.",
+   "Roaming without shoving the wave, losing tower health and XP.",
+   "Relying on magic shield against AD opponents."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Galio",
+    "url": "https://wiki.leagueoflegends.com/Galio"
+   },
+   {
+    "ad": "Mobalytics: Galio Combos",
+    "url": "https://mobalytics.gg/lol/champions/galio/combos"
+   },
+   {
+    "ad": "Tacter: Galio Mid Guide",
+    "url": "https://tacter.com/lol/guides/galio-mid-lane-build-guides-runes-items-and-abilities-c88de25a"
+   },
+   {
+    "ad": "Galio Support: I Don't Break Easy (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/updated-december-2025-galio-support-quot-i-dont-break-easy-quot-650271"
+   },
+   {
+    "ad": "The Ultimate Galio Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-ultimate-galio-support-guide-573574"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written in Zeta Coach's own words. The 📎 symbol next to combos and tips opens the source it is based on. Numerical values may change with patches."
+ },
+ "kaynak": "10db775834a3bff0"
+}

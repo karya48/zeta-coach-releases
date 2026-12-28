@@ -1,0 +1,349 @@
+{
+ "id": "Hecarim",
+ "yama": "26.24",
+ "kit": "79d9e5e4ffe6549f",
+ "kimlik": "A cavalry jungler who gains attack damage the faster he goes, knocks enemies back with E and charges into fights with a fear on R.",
+ "plan": [
+  "Passive: you gain attack damage equal to a percentage of your bonus move speed; move speed items also raise your damage.",
+  "Q damages enemies around you; on hit it gains a stack, its cooldown shortens and its damage grows.",
+  "W damages enemies around you; part of the damage nearby enemies take heals you, and you gain armor and magic resist.",
+  "E makes you ghosted and grants ever-increasing move speed; your next attack knocks the enemy back. The longer you run, the bigger the knockback and damage.",
+  "R charges forward with spectral riders; at the end of the charge you fear enemies, and the fear lasts longer the further you travelled."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Build up speed with E from far away, knock the enemy towards your team, then deal damage with Q and W.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Fight engage",
+   "tuslar": [
+    "E",
+    "R",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Speed up with E, charge into the group with R to fear them, and heal with W while building Q stacks.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Knockback angle",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "E's knockback goes in the direction you are running; come from behind the enemy and you knock them into your team.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Long E",
+   "aciklama": "Start E from far away, before you reach the fight; the knockback and damage grow as you run."
+  },
+  {
+   "baslik": "Long R",
+   "aciklama": "R's fear lasts longer the further you charge; use it from long range."
+  },
+  {
+   "baslik": "Q stacks",
+   "aciklama": "Landing Q repeatedly shortens its cooldown; keep your stacks during jungle clears too."
+  },
+  {
+   "baslik": "Speed items",
+   "aciklama": "Bonus move speed turns into attack damage, so items and spells that grant speed work double for Hecarim."
+  }
+ ],
+ "hatalar": [
+  "Using E from short range and lowering the knockback and damage.",
+  "Knocking the enemy away from your team.",
+  "Casting R from short range and shortening the fear."
+ ],
+ "guc": [
+  "Level 3: fast ganks with E.",
+  "Level 6: fight engages with R.",
+  "Jungle control after the first item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E the moment your basic attack lands: it resets your attack timer, so your next attack comes without delay. Don't wait for the attack's end animation. Source: LoL Wiki list of attack resets (December 2026).",
+   "dogrula": "Devastating Charge"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Hecarim is a jungle fighter who gains attack damage from move speed and is one of the fastest champions on the map. His passive converts part of his bonus move speed into attack damage. Q damages nearby enemies, gaining stacks on hit for more damage and a shorter cooldown. W damages the area for a few seconds, grants resistances and heals for part of the damage nearby enemies take. E steadily speeds up and lets him pass through units; his next attack deals more damage based on the distance travelled and knocks the enemy back. R charges forward with spectral riders and fears enemies on landing.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are clearing camps quickly, filling Q stacks before fights, and running with E to knock the enemy towards your team with the attack.",
+   "tavan": "A master Hecarim kites camps while clearing, fills his Q stacks on monsters or minions before a fight, times E so it is still active even if the enemy Flashes, casts Q and W during the R and E dashes, and throws R at grouped enemies from long range to extend the fear.",
+   "guclu": [
+    "One of the fastest champions on the map; strong ganking and roaming",
+    "Mass fear and teamfight engage with R",
+    "High healing in fights from W",
+    "Fast and healthy jungle clear"
+   ],
+   "zayif": [
+    "Slows and crowd control cut his speed",
+    "Falls off late (weakest after 40 minutes)",
+    "Loses E's bonus range while rooted or grounded",
+    "Gets cut off from his team and dies if played too aggressively"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "güçlü",
+    "not": "Fast clear and aggressive ganks from level 3."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Long-range ganks and mass fear with R."
+   },
+   {
+    "evre": "First items",
+    "durum": "çok güçlü",
+    "not": "Speed and damage grow together; his strongest period is 0-25 minutes."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "His impact drops; be careful of crowd control."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Camp clearing",
+    "yap": [
+     "Kite the camps while clearing; keep your Q stacks.",
+     "Use the rhythm of a full clear, then one action (gank, invade or objective), then a back."
+    ]
+   },
+   {
+    "evre": "Gank",
+    "yap": [
+     "Turn E on early enough that it stays active after the enemy's Flash, and knock them towards your laner.",
+     "With Ghost you can walk past wards and gank."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Run with E, go in with R, W mid-air, attack, Q and attack.",
+     "R's fear grows with the distance travelled; use it from far away."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear camps quickly and keep your Q stacks by kiting.",
+   "You are a strong duelist, so invade weak junglers.",
+   "Fill your Q stacks on camps, minions or objectives before a fight.",
+   "Try to end the game during your strongest period (0-25 minutes)."
+  ],
+  "takas": [
+   {
+    "ad": "Q stacks",
+    "aciklama": "Q gains a stack each time it hits an enemy; stacks raise its damage and shorten its cooldown. A stacked Q is much stronger than an unstacked one."
+   },
+   {
+    "ad": "E distance",
+    "aciklama": "The longer you run with E, the more damage your next attack deals and the further it knocks the enemy back."
+   },
+   {
+    "ad": "W healing",
+    "aciklama": "During W you heal for part of the damage nearby enemies take; this is its most valuable moment in teamfights."
+   },
+   {
+    "ad": "Abilities during dashes",
+    "aciklama": "Hecarim can use all his abilities while dashing; use Q and W during R and E."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic fight",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Run to the target with E, W once in range, knock them back with the attack, then Q and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Short fight with R",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Run with E, go in with R, W mid-air, attack, Q and attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Knocking from behind",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Run with E and get behind the enemy, use W and Q, and only attack once you are behind them: you knock them into your team.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Q during R",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "Using Q during R's animation lets you collect Phase Rush, Black Cleaver or Conqueror stacks.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Abilities during dashes",
+    "tuslar": [
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "You can use your other abilities during R and E; by the time R lands you have already finished W and Q.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Stack Q in advance",
+    "aciklama": "Fill your Q stacks on camps, minions or objectives before a fight; entering with full stacks cuts its cooldown significantly.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Walls with R",
+    "aciklama": "R can pass through thin walls; use it for unexpected engages and escapes.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E doesn't work while rooted",
+    "aciklama": "When rooted or grounded you lose E's bonus attack range, and the empowered attack can't be used while rooted.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Ganking with Ghost",
+    "aciklama": "In early ganks, walk past wards with Ghost and turn E on so it is still active after Flash.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Jarvan IV",
+    "aciklama": "If you dodge Jarvan IV's E - Q combo, you win the duel with equal items and Q stacks.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrol ağırlıklı ormancılar",
+     "plan": "Slows and roots cut your speed; go in after they have used their crowd control."
+    },
+    {
+     "sampiyon": "Jarvan IV",
+     "plan": "Hard in high elo; you win if you dodge his E - Q combo."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Zayıf erken ormancılar",
+     "plan": "Invade them and push them out of their camps."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Engage on grouped enemies from long range with R.",
+   "Hold the front line while healing with W.",
+   "Knock the enemy carry into your team with E.",
+   "Don't go in before their crowd control is used."
+  ],
+  "makro": [
+   "Keep the rhythm of full clear, one action, back.",
+   "Try to end the game during your strongest period.",
+   "Use your speed to pressure every part of the map."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Kiting camps",
+    "hedef": "In Practice Tool, practise kiting camps while clearing."
+   },
+   {
+    "adim": "2. Q stacks",
+    "hedef": "Watch your damage while keeping your Q stacks."
+   },
+   {
+    "adim": "3. E knockback angle",
+    "hedef": "Practise getting behind a dummy and knocking it in the direction you want."
+   },
+   {
+    "adim": "4. Abilities during R",
+    "hedef": "Practise casting W and Q during R."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on filling Q stacks before fights."
+   }
+  ],
+  "hatalar": [
+   "Going into fights with an unstacked Q.",
+   "Turning E on too early so it runs out before you reach the enemy.",
+   "Getting cut off from your team and diving too deep.",
+   "Using R while their crowd control is ready."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Hecarim",
+    "url": "https://wiki.leagueoflegends.com/Hecarim"
+   },
+   {
+    "ad": "Doaenel's Hecarim Guide, 4M mastery (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/4-000-000-mastery-doaenels-season-11-hecarim-guide-588782"
+   },
+   {
+    "ad": "Challenger Hecarim Build Guide by Huncho1v9 (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/14-8-challenger-hecarim-build-guide-by-huncho1v9-636454"
+   },
+   {
+    "ad": "Tacter: Hecarim Jungle guide",
+    "url": "https://www.tacter.com/lol/guides/hecarim-jungle-build-guides-runes-items-and-abilities-6d5cd83f"
+   },
+   {
+    "ad": "Mobalytics: Hecarim combos",
+    "url": "https://mobalytics.gg/lol/champions/hecarim/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "42d0fe31d491013a",
+ "cevirmen": "claude"
+}

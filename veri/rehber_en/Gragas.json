@@ -1,0 +1,353 @@
+{
+ "id": "Gragas",
+ "yama": "26.24",
+ "kit": "a286ab0d27733065",
+ "kimlik": "A brewmaster who sends enemies flying with his barrel, dives in with a belly slam and makes plays from unexpected angles.",
+ "plan": [
+  "Passive: you heal at regular intervals when you use abilities.",
+  "Q rolls a cask; the longer it waits before exploding, the more damage and slow it deals. Recast it to detonate early.",
+  "W reduces incoming damage and makes your next attack deal area damage based on max health.",
+  "E charges forward, slams into the first enemy and knocks up those nearby; hitting an enemy shortens its cooldown.",
+  "R throws a cask that knocks enemies in the blast outward from the centre."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic combo",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Knock up with E, throw Q on top of them and hit with the W-empowered attack.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "E Flash",
+   "tuslar": [
+    "E",
+    "F"
+   ],
+   "aciklama": "Flashing during E's charge is a well-known advanced technique: the slam continues from the new position and the enemy can't escape.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Knocking them into your team",
+   "tuslar": [
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Throw R behind the enemy so they fly towards you and your team; then lock them down with E and Q.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R angle",
+   "aciklama": "R pushes enemies outward from the centre of the blast; throw it behind them and they come towards you, throw it in front and they fly away from you."
+  },
+  {
+   "baslik": "Holding Q",
+   "aciklama": "Don't detonate Q immediately; if the enemy can't escape, wait and use the charged explosion."
+  },
+  {
+   "baslik": "E cooldown reduction",
+   "aciklama": "If E hits an enemy its cooldown is shortened; miss it and you're without E for a long time."
+  },
+  {
+   "baslik": "W for jungle clear",
+   "aciklama": "The W-empowered attack deals area damage, so it is strong on jungle camps too."
+  }
+ ],
+ "hatalar": [
+  "Throwing R at the wrong angle and sending the enemy away from your team.",
+  "Hitting a minion with E and not reaching the enemy.",
+  "Detonating Q immediately instead of letting it charge."
+ ],
+ "guc": [
+  "Level 3: E-Q ganks.",
+  "Level 6: knock-backs with R.",
+  "Mid-game control with ability power or tank items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Gragas is a fighter-mage who stuns enemies by slamming into them with his belly and launches them in the direction he wants with the cask from his R. His passive heals a portion of his max health at intervals when he uses abilities. Q rolls a cask on the ground; the longer it sits the more it ferments, raising its damage and slow, and you can detonate it whenever you like. W, after a short drink, grants damage reduction and an empowered area attack. E dashes forward and stuns the first enemy it hits, and its cooldown drops if it connects. R throws a cask that pushes enemies in the impact area outward from the centre.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are stunning with E and dealing damage with Q and W, throwing R at an angle that pushes the enemy towards your team, and learning the E - Flash combo.",
+   "tavan": "A master Gragas casts Q and R during E's dash so the enemy has no time to react, throws R from behind an enemy to push them into his team and isolate them alone, places Q in advance and lets it ferment, holds his abilities until E connects when the enemy has low resistances so they aren't wasted, and interrupts dashes like Lee Sin's Q with E.",
+   "guclu": [
+    "Strong engage and isolation with E and R",
+    "Disrupts or picks enemies in teamfights with R",
+    "Lane sustain from his passive and W",
+    "Flexible: can be played as a tank or as a burst mage"
+   ],
+   "zayif": [
+    "Loses a lot of damage if E misses",
+    "A badly angled R saves the enemy",
+    "Struggles against crowd control and displacement abilities",
+    "Falls off as a jungler if he gets behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "güçlü",
+    "not": "Strong in early ganks and lane trades."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Push enemies into your team for kills with E - R - Flash."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Picks and disruption with R in skirmishes."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "One good R can win a teamfight on its own."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Clear the wave with Q and poke the enemy.",
+     "If the enemy walks over your cask, pre-cast W and be ready to trade."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Stun with E, deal damage with Q and W, then back off.",
+     "If you miss E, don't fight; you lose most of your damage."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Push the enemy towards your tower or jungler with E - Flash - R.",
+     "Join teamfights with Teleport."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave with Q; a fermented cask deals more damage.",
+   "As a jungle Gragas, gank early; your early game is strong.",
+   "Clear vision before objectives; engaging on an enemy without vision is much more effective.",
+   "If your team fights, join with Teleport."
+  ],
+  "takas": [
+   {
+    "ad": "Let the cask ferment",
+    "aciklama": "Q ferments the longer it sits on the ground; fully fermented, it deals more damage and slow. Place the cask in advance and then bring the enemy onto it."
+   },
+   {
+    "ad": "Abilities after E",
+    "aciklama": "If the enemy has low resistances, use Q or R after E connects: if E misses, you don't waste your other cooldowns."
+   },
+   {
+    "ad": "Interrupting with E",
+    "aciklama": "E can interrupt dashes like Lee Sin's Q."
+   },
+   {
+    "ad": "W first",
+    "aciklama": "Use W before a trade: you get damage reduction and your next attack deals area damage."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Stun with E, deal damage with Q and W, then the empowered attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Start E and Flash during the dash: E continues from the Flash position. Then Q, attack and R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Pushing them into your team",
+    "tuslar": [
+     "E",
+     "R",
+     "F"
+    ],
+    "aciklama": "Stun with E, throw R behind the enemy and fix the angle with Flash if needed: the enemy is pushed towards your team.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full bomb",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Pre-cast W, dash with E, R and Flash mid-air, Q after landing.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Pre-placed cask",
+    "tuslar": [
+     "Q",
+     "E",
+     "F",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Place the cask in advance, go in with E - Flash, R mid-air to push the enemy onto the cask and detonate it.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q and R during E",
+    "tuslar": [
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Q and R can be cast during E's dash; it leaves the enemy no time to react.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "If you Flash during E, the dash ends immediately and affects enemies at the Flash position.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q detonation timing",
+    "aciklama": "The cask can't be detonated while it is rolling; you can only detonate it once it arrives. The fermentation timer starts after the cask stops.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Vision and engage",
+    "aciklama": "Engaging on an enemy without vision is much more effective; use Oracle Lens and Control Wards.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Don't engage after missing E",
+    "aciklama": "If you miss E, don't fight; you lose most of your damage.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Facing after the slam",
+    "aciklama": "Units hit by E are turned to face away from Gragas.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Gnar",
+     "plan": "If he dodges your E, he chases you or escapes; only use E when it will certainly land."
+    },
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "Clear the wave with Q and wait for a gank."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz dövüşçüler",
+     "plan": "With E and R you can enter and leave fights whenever you want."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Push the enemy carry towards your team with R, or split the enemy team in two.",
+   "Peel: push divers away from your carries with R.",
+   "Use E to stun the carry.",
+   "Take damage reduction with W and hold the front line."
+  ],
+  "makro": [
+   "Join teamfights with Teleport.",
+   "Control vision and create pick opportunities.",
+   "At objectives, push the enemy out of the pit with R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Flash",
+    "hedef": "In Practice Tool, practise Flashing during E."
+   },
+   {
+    "adim": "2. R angle",
+    "hedef": "Practise throwing R behind a dummy to push it in the direction you want."
+   },
+   {
+    "adim": "3. Q - R during E",
+    "hedef": "Practise casting Q and R during E's dash."
+   },
+   {
+    "adim": "4. Cask fermentation",
+    "hedef": "Learn how long the cask takes to ferment."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on throwing R at angles that push the enemy towards your team."
+   }
+  ],
+  "hatalar": [
+   "Throwing R from the wrong angle and saving the enemy.",
+   "Missing E and fighting anyway.",
+   "Always opening with E on enemies who have vision and becoming predictable.",
+   "Detonating the cask early and dealing low damage."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Gragas",
+    "url": "https://wiki.leagueoflegends.com/Gragas"
+   },
+   {
+    "ad": "Challenger Gragas Top Guide by Bomba Guy (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-gragas-top-guide-by-bomba-guy-580545"
+   },
+   {
+    "ad": "Beginner to Expert Gragas Guide by looca (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/s15-beginner-gt-expert-level-details-gragas-guide-646583"
+   },
+   {
+    "ad": "Gragas: Bomba in the Jungle (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/gragas-bomba-in-the-jungle-647226"
+   },
+   {
+    "ad": "Mobalytics: Gragas combos",
+    "url": "https://mobalytics.gg/lol/champions/gragas/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "08048291122c2f08",
+ "cevirmen": "claude"
+}

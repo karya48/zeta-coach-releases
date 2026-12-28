@@ -1,0 +1,318 @@
+{
+ "id": "Jinx",
+ "yama": "26.24",
+ "kit": "dd67ea5450f8c16f",
+ "kimlik": "A marksman who switches between a minigun and a rocket launcher and goes wild after kills.",
+ "plan": [
+  "Passive: when you take part in killing a champion, epic monster or structure, you gain huge move speed and attack speed.",
+  "Q switches weapons: the rocket launcher grants area damage and bonus range but costs mana; minigun attacks grant stacking attack speed.",
+  "W fires a long-range shock that slows and reveals the first enemy it hits.",
+  "E drops three traps that explode and root when an enemy champion touches them.",
+  "R fires a rocket that can travel across the whole map; it explodes on the first champion hit, deals damage that grows with missing health, and its damage increases during the first second of flight."
+ ],
+ "kombolar": [
+  {
+   "ad": "Rocket poke",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Switch to the rocket launcher and use your range advantage to deal area damage to the enemy and the minions near them; then switch back to the minigun.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Trap lockdown",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Throw traps on the enemy's escape path; slow and hit the rooted enemy with W.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-range finish",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Send R at a low-health enemy who is running; a rocket fired from far away deals more damage.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Weapon choice",
+   "aciklama": "Use the rocket launcher for wave clear and poke, the minigun for single targets and long fights."
+  },
+  {
+   "baslik": "Frenzy chain",
+   "aciklama": "Taking part in a kill activates your passive; in teamfights, speed up after a kill and move on to the next target."
+  },
+  {
+   "baslik": "Defensive traps",
+   "aciklama": "When an enemy is about to jump on you, throw E in front of yourself; the diving enemy gets rooted."
+  },
+  {
+   "baslik": "Mana",
+   "aciklama": "Rocket attacks cost mana; forget to switch back to the minigun and you'll run out of mana."
+  }
+ ],
+ "hatalar": [
+  "Forgetting you're on rockets and running out of mana.",
+  "Not saving E for escaping.",
+  "Spending R on a kill your team would have got anyway."
+ ],
+ "guc": [
+  "Teamfight power after two items.",
+  "Chain kills in teamfights with the passive.",
+  "Late game: the highest sustained damage."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jinx is a late-game marksman who switches between her two weapons and chains speed boosts from kills in teamfights. Her passive grants big, decaying move speed and attack speed when she takes part in the death of an enemy champion, tower or epic monster; during this she can exceed the attack speed cap. Q switches between the minigun (attack speed stacks) and the rocket launcher (bonus range, area damage, costs mana). W slows the first enemy hit with a long-range electric shot. E throws three traps that root champions who step on them. R fires a rocket across the whole map; its damage grows during the first second and it deals bonus damage based on missing health.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are using the minigun on close targets and rockets on far targets and minion clusters, throwing E traps in the path of enemies fleeing or approaching, and making survival your first priority in teamfights.",
+   "tavan": "A master Jinx switches to rockets to extend her range while keeping her minigun stacks, deals free damage by last hitting with rockets on minions near enemies, chains kills in teamfights with passive resets, pre-places E traps on divers' dash paths and uses R after the enemy's shield (Braum E, Sivir E) is gone.",
+   "guclu": [
+    "One of the strongest sustained-damage marksmen in the late game",
+    "Chain kills in teamfights with passive resets",
+    "Long range and area damage with rockets",
+    "Finishing from anywhere on the map with R"
+   ],
+   "zayif": [
+    "No escape ability; very vulnerable to divers",
+    "Average in the early game",
+    "Rockets drain mana",
+    "Punishes positioning mistakes very harshly"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Farm safely; deal free damage with rockets to enemies standing near minions."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta-güçlü",
+    "not": "Finishing from range with R."
+   },
+   {
+    "evre": "Two-three items",
+    "durum": "güçlü",
+    "not": "Damage rises noticeably with attack speed and crit."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "You can win teamfights on your own with passive resets."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Last hit with the minigun; if the enemy is close to the minion they're last hitting, hit it with a rocket so the area damage hits them too.",
+     "Poke with W and deny their last hits."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "If the enemy closes in, switch to the minigun; a fully stacked minigun is very strong.",
+     "Place E traps on enemy engage paths or in front of brushes."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Use R on low-health enemies from range, after their shields are gone.",
+     "Play aggressively once your passive triggers and move on to the next target."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear minion clusters with rockets; watch your mana.",
+   "Your passive also triggers when a tower falls; use the speed during sieges.",
+   "If the enemy places Rift Herald, your passive can trigger from it too.",
+   "Stay with your team in the late game; you have no escape."
+  ],
+  "takas": [
+   {
+    "ad": "Weapon choice",
+    "aciklama": "The minigun is strong on close single targets, rockets on far and grouped targets. Minigun stacks are kept when you switch to rockets."
+   },
+   {
+    "ad": "Passive reset",
+    "aciklama": "When your passive triggers you gain huge move speed and attack speed; move quickly to the next target."
+   },
+   {
+    "ad": "E timing",
+    "aciklama": "E traps take a moment to arm; throw them in front of a fleeing enemy or where a diver will land."
+   },
+   {
+    "ad": "Landing W",
+    "aciklama": "Fire W when the enemy is caught in a trap or under crowd control."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Crowd control chain",
+    "tuslar": [
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Root with an E trap, slow with W and finish with attacks.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Fleeing enemy",
+    "tuslar": [
+     "E",
+     "W",
+     "R"
+    ],
+    "aciklama": "Throw a trap in front of the fleeing enemy, slow with W and finish with R.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Teamfight",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Poke with rockets from range, switch to the minigun when the enemy approaches and attack the nearest target.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Keeping stacks",
+    "tuslar": [
+     "AA",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Build three stacks with the minigun, then switch to rockets: the stacks are kept and you attack quickly with rockets.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R damage",
+    "aciklama": "R's damage grows as it travels during the first second; fired from far away it deals full damage. The missing-health bonus is calculated from each target's own missing health.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Spell shields",
+    "aciklama": "A spell shield doesn't block R's explosion.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Wait out shields",
+    "aciklama": "Use R after Braum's shield or Sivir's spell shield has ended.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Survive first",
+    "aciklama": "Your most important priority in teamfights is surviving; passive resets only come if you stay alive.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Ezreal",
+    "aciklama": "When played well, Ezreal is one of Jinx's easiest marksman matchups.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Dalıcı destekler ve nişancılar",
+     "plan": "You have no escape; pre-place your traps on their engage paths."
+    },
+    {
+     "sampiyon": "Erken saldırgan nişancılar",
+     "plan": "Against opponents like Draven and Lucian, farm safely and scale."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Ezreal",
+     "plan": "When played well, you come out ahead in lane."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind the front line and attack the nearest target.",
+   "Poke with rockets from range and switch to the minigun when the enemy approaches.",
+   "When your passive triggers, move quickly to the next target.",
+   "Protect yourself by placing E traps on divers' paths."
+  ],
+  "makro": [
+   "Farm safely and scale in the early game.",
+   "Use your passive speed during tower sieges.",
+   "Move together with your team in the late game."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Weapon switching",
+    "hedef": "In Practice Tool, practise building minigun stacks and switching to rockets."
+   },
+   {
+    "adim": "2. Rocket last hits",
+    "hedef": "Deal area damage with rockets to a dummy standing near minions."
+   },
+   {
+    "adim": "3. E trap",
+    "hedef": "Practise throwing traps in the path of a moving dummy."
+   },
+   {
+    "adim": "4. R distance",
+    "hedef": "Watch how R's damage grows with distance."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on positioning and surviving in teamfights."
+   }
+  ],
+  "hatalar": [
+   "Walking onto the front line with no escape.",
+   "Using rockets constantly and running out of mana.",
+   "Throwing E traps randomly.",
+   "Using R while a shield is ready."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jinx",
+    "url": "https://wiki.leagueoflegends.com/en-us/Jinx?veaction=edit"
+   },
+   {
+    "ad": "The Comprehensive Guide To Jinx by Vapora Dark (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-comprehensive-guide-to-jinx-492531"
+   },
+   {
+    "ad": "Rank 1 Jinx NA: Ultimate Jinx Guide by TianDaMan (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-jinx-guide-14-20-644103"
+   },
+   {
+    "ad": "Challenger: How to play Jinx like a Pro (Tacter)",
+    "url": "https://tacter.com/lol/guides/challenger-or-patch-149-or-how-to-play-jinx-like-a-pro-complete-season-14-guide-1e20c516"
+   },
+   {
+    "ad": "Jinx Guide by misterfirstblood (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/-470410"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "ba5f1ce4f8636bf7",
+ "cevirmen": "claude"
+}

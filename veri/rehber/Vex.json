@@ -1,0 +1,312 @@
+{
+ "id": "Vex",
+ "yama": "26.24",
+ "kit": "bfa29f308d7343b4",
+ "kimlik": "Atılma kullanan rakipleri işaretleyen, güçlenmiş yeteneğiyle korkutan, R ile hedefe atılıp öldürmelerle sıfırlanan kasvetli bir yordle.",
+ "plan": [
+  "Pasif: Belirli aralıklarla güçlenirsin; sonraki temel yeteneğin rakipleri korkutur ve atılmaları keser. Yakındaki bir rakip atılma yaptığında ona Kasvet işareti koyarsın; işareti tüketmek ek hasar verir ve güçlenme bekleme süresini kısaltır.",
+  "Q bir sis dalgası gönderir; bir süre sonra dalga küçülüp hızlanır. Kasvet işaretini tüketir.",
+  "W kalkan kazanır ve etrafına şok dalgası yayarsın; Kasvet işaretini tüketir.",
+  "E Gölge'yi bir noktaya gönderirsin; ilerledikçe büyür, varınca hasar verip yavaşlatır ve Kasvet işareti koyar. Bununla öldürmek güçlenme bekleme süresini kısaltır.",
+  "R Gölge ileri atılır, ilk vurduğu şampiyonu işaretler; yeniden kullanınca ona atılırsın. İşaretli şampiyon kısa süre içinde ölürse R'nin bekleme süresi geçici olarak sıfırlanır."
+ ],
+ "kombolar": [
+  {
+   "ad": "İşaretle ve patlat",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "E ile Kasvet işareti koy, Q ve W ile işareti tüketip ek hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dalış karşıtı",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Pasif güçlüyken bir rakip üstüne atlarsa W ile korkut ve atılmasını kes.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Sıfırlamalı R",
+   "tuslar": [
+    "R",
+    "R",
+    "E",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "R ile işaretle ve atıl, kombonla öldür; R sıfırlanırsa sıradaki hedefe atıl.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Atılmalı rakipler",
+   "aciklama": "Vex, atılma kullanan şampiyonlara karşı çok güçlüdür; atılmaları kendi işaretini getirir."
+  },
+  {
+   "baslik": "Güçlenmiş yetenek",
+   "aciklama": "Pasif hazırken hangi yeteneği güçlendireceğini seç: uzak korku için Q, yakın savunma için W."
+  },
+  {
+   "baslik": "Q hızlanması",
+   "aciklama": "Q'nun ikinci yarısı daha hızlı ama dar; uzak hedeflerde zamanlamayı hesapla."
+  },
+  {
+   "baslik": "R sıfırlama",
+   "aciklama": "R'nin sıfırlanması için işaretli şampiyonun kısa süre içinde ölmesi gerekir; az canlı hedefleri seç."
+  }
+ ],
+ "hatalar": [
+  "Pasif hazırken korkutmayı yanlış yeteneğe harcamak.",
+  "R ile tam canlı hedefe atılıp sıfırlamayı kaçırmak.",
+  "Kasvet işaretlerini tüketmeden takası bitirmek."
+ ],
+ "guc": [
+  "Seviye 6: R ile sıfırlamalı dalış.",
+  "İlk büyü gücü eşyası sonrası patlama.",
+  "Atılmalı rakiplere karşı takım savaşı."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Vex, atılım kullanan rakipleri cezalandıran ve korkutan bir büyücüdür; orta koridorda oynanır. Pasifi Kıyamet ve Hüzün iki parçadır: Kıyamet – belirli aralıklarla bir sonraki temel yeteneğin atılımları keser ve rakipleri korkutur. Hüzün – yakınında atılım ya da ışınlanma kullanan rakip şampiyonlar ve E'nin vurduğu rakipler işaretlenir; işareti tüketmek ek hasar verir ve Kıyamet'in bekleme süresini kısaltır. Q (Mistral Oku) ileri bir mermi fırlatır; mermi yolda hızlanır ve hasar verir. W (Kişisel Alan) kalkan kazanır ve çevrene hasar verirsin. E (Yaklaşan Karanlık) bir alan çağırır; alandaki rakipler hasar alır, yavaşlar ve Hüzün ile işaretlenir. R (Gölge Dalgası) ilk vurduğu rakip şampiyonu işaretleyen bir füze fırlatır; tekrar basarak gölgenle ona doğru atılır ve ek hasar verirsin. İşaretli hedef kısa süre içinde ölürse R'yi tekrar kullanabilirsin.",
+   "zorluk": "Orta",
+   "ogrenme": "Önce E > Q kombosunu (yavaşlat, işaretle, patlat) öğren; Kıyamet hazırken korkutmayı rakibin girişine ya da ormancının baskınına sakla.",
+   "tavan": "Usta bir Vex atılımlı rakiplerin atılım anında W ya da E ile korkutma uygular, E'yi rakibin arkasına atarak korkutmanın onu sana doğru değil uzağa sürmesini kontrol eder, ön hattın önce girmesini bekleyip rakip atılımları harcanınca E > Q ile dürter, R sıfırlamalarıyla takım savaşında zincir öldürme yapar ve gerekirse Zhonya ile hayatta kalır.",
+   "guclu": [
+    "Atılımlı şampiyonlara karşı çok güçlü",
+    "Korkutma ile alan kontrolü",
+    "R sıfırlamalarıyla zincir öldürme",
+    "Hızlı dalga temizliği"
+   ],
+   "zayif": [
+    "Geriye doğru hareketliliği yok",
+    "Kontrolü bol, atılımsız rakiplere karşı pasifi zayıflar",
+    "R2 rakip karşı yeteneklerine karşı riskli",
+    "Kırılgan"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "güçlü",
+    "not": "E > Q ile dürtme ve dalga temizliği."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile koridor dışı öldürmeler."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Gezinti ve takım savaşı."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "güçlü",
+    "not": "R sıfırlamaları ve korkutma."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "E'yi minyonlara at ve Q ile hepsini patlatarak dalgayı temizle.",
+     "E > Q ile rakibi dürt."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Yakın dövüşçülere karşı korkutmayı W ile tetikle, sonra E > Q.",
+     "Kıyamet hazırsa korkutmayı orman baskınına sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "Rakip düşük canlıyken R ile bitir.",
+     "Diğer koridorlara R ile gezinti."
+    ]
+   }
+  ],
+  "dalga": [
+   "E ve Q ile dalgayı hızla temizle.",
+   "Takım savaşında ön hattın önce girmesini bekle.",
+   "Atılımlı rakip takımlara karşı pasifinle cezalandır.",
+   "R'yi kaçan ve düşük canlı hedeflere kullan."
+  ],
+  "takas": [
+   {
+    "ad": "Korkutma yönü",
+    "aciklama": "Korkutma rakipleri yeteneğin çıktığı yerden uzağa sürer; E'nin çıkış noktası ayrı olduğu için yönünü kontrol edebilirsin."
+   },
+   {
+    "ad": "Kıyamet sadece temel yetenek",
+    "aciklama": "Kıyamet yalnızca temel yeteneklerde tetiklenir; R korkutmayı tüketmez."
+   },
+   {
+    "ad": "Hüzün işaretleri",
+    "aciklama": "Atılan rakipler işaretlenir; işareti tüketerek ek hasar ve Kıyamet bekleme süresi azaltması kazan."
+   },
+   {
+    "ad": "W zamanlaması",
+    "aciklama": "Rakip tam saldırıya geçince W ile kalkan kazan ve korkut."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Dürtme",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile yavaşlat ve işaretle, Q ile patlat, saldırı.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Yakın dövüşe karşı",
+    "tuslar": [
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "W ile korkutmayı tetikle, sonra garantili E > Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Bitirme",
+    "tuslar": [
+     "E",
+     "Q",
+     "R",
+     "R"
+    ],
+    "aciklama": "E > Q ile dürt, R ile işaretle ve atılarak bitir; ölürse R'yi tekrar kullan.",
+    "seviye": "orta",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "R2 ve karşı R",
+    "aciklama": "Cassiopeia gibi rakipler R'leriyle R2'ni cezalandırabilir; R'leri beklemedeyken atıl.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "E ile dalga",
+    "aciklama": "Dalgayı temizlerken önce E, sonra Q kullanmak temizliği hızlandırır.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Orman baskını",
+    "aciklama": "Kıyamet hazırsa korkutmayı rakibin tam saldırısını ya da ormancının baskınını cezalandırmak için sakla.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Zhonya",
+    "aciklama": "R ile arka hatta girdiysen Zhonya ile hayatta kal; sıfırlamalar beşli öldürme getirebilir.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Cassiopeia",
+     "plan": "Geri hareketin yok; R'si hazırken R2 kullanma."
+    },
+    {
+     "sampiyon": "Atılımı az, menzilli büyücüler",
+     "plan": "Pasifinin değeri düşer; dalga temizliğine odaklan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Atılımlı suikastçılar ve dövüşçüler",
+     "plan": "Atılımlarını korkutma ile kes."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Ön hattın önce girmesini bekle.",
+   "Rakipler atılım yeteneklerini harcayınca E > Q ile dürt.",
+   "R ile kaçan ya da düşük canlı hedefleri bitir.",
+   "W ile dalışçıları korkut."
+  ],
+  "makro": [
+   "Dalgayı temizleyip gezintiye çık.",
+   "R ile diğer koridorlara katıl.",
+   "Atılımlı takımlara karşı seç."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E > Q",
+    "hedef": "Antrenman Modu'nda E > Q'yu alıştır."
+   },
+   {
+    "adim": "2. Korkutma yönü",
+    "hedef": "E ile korkutma yönünü kontrol etmeyi alıştır."
+   },
+   {
+    "adim": "3. R",
+    "hedef": "R ile işaretleme ve atılmayı alıştır."
+   },
+   {
+    "adim": "4. W",
+    "hedef": "W ile korkutma tetiklemeyi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta Kıyamet zamanlamasına odaklan."
+   }
+  ],
+  "hatalar": [
+   "Korkutmayı boşa harcamak.",
+   "R2'yi rakip R'si hazırken kullanmak.",
+   "Takım savaşına ilk girmek.",
+   "Hüzün işaretlerini tüketmeyi unutmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: How to Play Vex",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-vex"
+   },
+   {
+    "ad": "Dexerto: Vex Guide",
+    "url": "https://www.dexerto.com/league-of-legends/lol-vex-guide-best-build-runes-tips-tricks-skins-1659724/"
+   },
+   {
+    "ad": "MOBAfire: Challenger Vex Mid Lane Guide by Azz",
+    "url": "https://www.mobafire.com/league-of-legends/build/patch-11-20-season-11-vex-challenger-mid-lane-guide-by-azz-602888"
+   },
+   {
+    "ad": "MOBAfire: Vex Have Some Misery",
+    "url": "https://www.mobafire.com/league-of-legends/build/651014"
+   },
+   {
+    "ad": "MOBAfire: Vex Mid Guide",
+    "url": "https://Mobafire.Com/league-of-legends/build/11-20-vex-mid-guide-603075"
+   },
+   {
+    "ad": "MetaBot: Vex",
+    "url": "https://metabot.gg/en/league/guides/Vex"
+   },
+   {
+    "ad": "MOBAfire: Ultimate Vex Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-vex-mid-top-sup-guide-ss11-599294"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
+ }
+}

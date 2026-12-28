@@ -1,0 +1,388 @@
+{
+ "id": "Jax",
+ "yama": "26.24",
+ "kit": "67bb5f70f3e99f13",
+ "kimlik": "A weapons master who can leap onto anything, dodges and stuns with E, and is deadly in extended fights.",
+ "plan": [
+  "Passive: consecutive basic attacks keep increasing your attack speed.",
+  "Q leaps to an allied or enemy unit or a ward; if it's an enemy, it deals damage.",
+  "W adds bonus magic damage to your next attack or Q.",
+  "E enters a defensive stance: it dodges basic attacks and reduces damage from area abilities. When it ends or you recast it, it damages and stuns those around you; every dodged attack increases the damage.",
+  "R passively adds bonus magic damage to every third attack. Active R damages enemies around you; if it hits a champion you gain armor and magic resist, and every second attack deals bonus damage for the duration."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Start dodging with E, leap in with Q, hit with the W-empowered attack and recast E to stun.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ward hop",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q leaps to wards too; place your own ward and jump to it to cross a wall or escape.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Leap into the crowd with Q, dodge attacks with E, raise your resistances with R and stay in the extended fight.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E against melee champions",
+   "aciklama": "E dodges basic attacks; it is strong against melee champions and marksmen, but against ability damage it only reduces damage from area abilities."
+  },
+  {
+   "baslik": "Early stun",
+   "aciklama": "You can recast E before the enemy escapes to trigger the stun early."
+  },
+  {
+   "baslik": "Third hit",
+   "aciklama": "R's passive bonus damage comes on every third attack; don't interrupt your attacks in long trades."
+  },
+  {
+   "baslik": "Escaping with Q",
+   "aciklama": "Q also leaps to allied minions; use it to escape from under a tower."
+  }
+ ],
+ "hatalar": [
+  "Wasting E against ability-focused mages.",
+  "Using Q to engage and losing your escape route.",
+  "Avoiding extended fights and not using Jax's strength."
+ ],
+ "guc": [
+  "Level 6: fighting power with R.",
+  "A side-lane monster after two items.",
+  "Late game: a very strong duelist."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W the moment your basic attack lands: it resets your attack timer, so your next attack comes without delay. Don't wait for the attack's end animation. Source: LoL Wiki list of attack resets (December 2026).",
+   "dogrula": "Empower"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jax is an attack-speed-based fighter who becomes almost unbeatable one-on-one and in the side lane late in the game. His passive grants an attack speed stack on every attack. Q leaps to a unit (ally, enemy, minion or ward) and strikes it if it's an enemy. W empowers his next attack or Q with bonus magic damage, resets his attack and grants 50 bonus range to the attack. E dodges all basic attacks for a short time and reduces area damage; when recast or when it ends, it stuns those around him, with damage growing with the number of attacks dodged. R passively deals bonus damage on every third attack; actively it damages the area and grants bonus resistances.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are using E against the enemy's attack-heavy trades, using Q while E is active to stun on landing, and resetting your attack with W.",
+   "tavan": "A master Jax balances using E aggressively and reactively, escapes or engages by leaping to wards with Q, recasts E while Q is in the air to stun on landing, collects passive stacks before fights, uses W during Q to raise the leap's damage, and late in the game stalls the whole enemy team alone in a side lane.",
+   "guclu": [
+    "One of the strongest one-on-one fighters late game",
+    "Dodges basic attacks and stuns with E",
+    "Leaps to any unit (wards included) with Q",
+    "Side-lane pressure and tower taking"
+   ],
+   "zayif": [
+    "Weak early; struggles against opponents who poke from range",
+    "E doesn't dodge magic and ability damage (it only reduces it)",
+    "Impact drops if he falls behind",
+    "Relies on expensive items"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf-orta",
+    "not": "Farm safely; short trades after level 3."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta",
+    "not": "Dueling power rises with R."
+   },
+   {
+    "evre": "First items",
+    "durum": "güçlü",
+    "not": "You win duels with attack speed and damage."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "With several items you can fight even one versus five."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Farm safely; you are weak early.",
+     "Collect passive stacks by attacking minions before a fight."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Short trade: Q, E, attack, W, attack and back off.",
+     "If the enemy follows you after your E ends, go all-in."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "In long trades, deal big damage with attack - W - attack and R's passive on every third attack.",
+     "Build side-lane pressure."
+    ]
+   }
+  ],
+  "dalga": [
+   "Farm safely early and scale.",
+   "Build side-lane pressure; late game, force the enemy to send more than one person to stop you.",
+   "Create escape routes by leaping to wards with Q.",
+   "Be careful if you fall behind; Jax's impact drops when behind."
+  ],
+  "takas": [
+   {
+    "ad": "Using E",
+    "aciklama": "E dodges all basic attacks and some on-hit abilities (Gangplank Q, Ezreal Q, Renekton W, Twisted Fate W) and reduces area damage. Every attack you dodge increases the stun's damage."
+   },
+   {
+    "ad": "E - Q",
+    "aciklama": "Turn on E, leap to the target with Q and recast E in the air to stun on landing."
+   },
+   {
+    "ad": "W reset",
+    "aciklama": "W resets your attack and grants 50 bonus range; it can also be used during Q to raise the leap's damage."
+   },
+   {
+    "ad": "Passive stacks",
+    "aciklama": "Collect attack speed stacks by attacking minions before entering a fight."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short trade",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Leap in with Q, dodge with E, attack, reset with W, attack and back off.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Against ranged",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Attack the first target, leap to the main target with Q, then attack and W on landing.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Multi-stun",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Turn on E, two attacks on the first target, leap to the main target with Q and recast E in the air while both are in range; attack - W - attack on landing.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Ward hop",
+    "tuslar": [
+     "E",
+     "Göz",
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Turn on E, place a ward and leap to it with Q, stun with E on landing, attack - W - attack.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Guaranteed stun",
+    "tuslar": [
+     "E",
+     "F",
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Turn on E, close in with Flash after the lockout and immediately recast E; then attack, W, Q and attack.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W during Q",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "Use W during Q to raise the leap's damage.",
+    "kaynak": 2
+   },
+   {
+    "ad": "E with abilities",
+    "tuslar": [
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "While E is active you can use all your abilities; use Q and W without turning E off.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q on any unit",
+    "aciklama": "Q can leap to allies, enemies, minions and wards; place a ward and use Q to escape or engage.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Damage while retreating",
+    "aciklama": "While retreating, use E, attack, attack - W, get away with Q and recast E during the leap to damage those around you.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Long trades",
+    "aciklama": "Jax is strong in long trades; avoid short trades and force the enemy into extended fights.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E doesn't dodge magic",
+    "aciklama": "E doesn't dodge magic or most ability damage; E is worth less against mages.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Poppy",
+     "plan": "Her W stops your Q; go in while W is on cooldown."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "He pokes from range and your E doesn't block his magic damage; farm safely."
+    },
+    {
+     "sampiyon": "Illaoi",
+     "plan": "Her tentacles crush you in long trades; use E when she attacks you."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yone",
+     "plan": "He relies on attacks; you nullify his trades with E."
+    },
+    {
+     "sampiyon": "Volibear",
+     "plan": "Dodge his attacks with E."
+    },
+    {
+     "sampiyon": "Kayle",
+     "plan": "Pressure her early; she becomes dangerous late."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Go past the front line and leap onto the carries with Q.",
+   "Stun several enemies with E.",
+   "Gain bonus resistances with R and survive in the middle of the fight.",
+   "Side-lane pressure is often worth more than a teamfight."
+  ],
+  "makro": [
+   "Scale in the early game, then pressure the side lane from the mid game on.",
+   "Force the enemy to send more than one person to stop you.",
+   "Set up vision and create escape routes by leaping to wards with Q."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "In Practice Tool, turn on E, leap with Q and recast E in the air."
+   },
+   {
+    "adim": "2. Ward hop",
+    "hedef": "Practise placing a ward and leaping to it with Q."
+   },
+   {
+    "adim": "3. W reset",
+    "hedef": "Practise the attack - W - attack rhythm."
+   },
+   {
+    "adim": "4. Passive stacks",
+    "hedef": "Practise stacking on minions before a fight."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on farming safely early and scaling."
+   }
+  ],
+  "hatalar": [
+   "Playing aggressively against strong opponents in the early game.",
+   "Wasting E against magic-heavy opponents.",
+   "Spending Q on the engage and leaving no escape route.",
+   "Letting the enemy poke you with short trades."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jax",
+    "url": "https://wiki.leagueoflegends.com/Jax"
+   },
+   {
+    "ad": "Ultimate Challenger Jax OTP Matchup Guide",
+    "url": "https://docs.google.com/spreadsheets/d/1HgQ06cRW5SA3Fj10qNYHbPV5b9q_s2d5sAUcS8f8XXA/edit"
+   },
+   {
+    "ad": "Raen's Jax Guide with Tips and Tricks (Tacter)",
+    "url": "https://tacter.com/lol/guides/raens-jax-guide-with-tipsandtricks-b92bfb08"
+   },
+   {
+    "ad": "Mobalytics: Jax combos",
+    "url": "https://mobalytics.gg/lol/champions/jax/combos"
+   },
+   {
+    "ad": "Mobalytics: Jax counters",
+    "url": "https://mobalytics.gg/lol/champions/Jax/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "db13fa944f7c3373",
+ "cevirmen": "claude"
+}

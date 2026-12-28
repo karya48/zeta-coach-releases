@@ -1,0 +1,409 @@
+{
+ "id": "Camille",
+ "yama": "26.24",
+ "kit": "db533546fec12b3f",
+ "kimlik": "A precision fighter who hooks onto walls to dash and deals true damage with the second cast of her Q.",
+ "plan": [
+  "Passive: Attacking champions grants a short-duration shield against that champion's primary damage type (physical or magic).",
+  "Q empowers your next attack; you can recast it within a set duration. If the second cast comes long enough after the first, it deals increased damage and converts a portion of the damage into true damage.",
+  "Enemies hit by the outer half of W are slowed and take bonus damage based on their maximum health; hitting them with the outer half heals you for a portion of this bonus damage.",
+  "E fires a hookshot at a wall, and the second cast dashes off the wall towards enemies, stunning the first champion hit. Dashing towards an enemy champion goes twice as far.",
+  "With R, you become untargetable and leap onto an enemy champion, locking them inside an inescapable zone for a short duration while knocking back other enemies."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Empower your attack with Q, hit the enemy with the outer half of W, and pull back.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hookshot engage",
+   "tuslar": [
+    "E",
+    "E",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Fire Hookshot at a wall, dash to the enemy to stun them, and deal damage with Q-empowered attacks during the stun.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "True damage second Q",
+   "tuslar": [
+    "Q",
+    "AA",
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Wait after the first Q; weave in actions like W, then cast the empowered second Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Lockdown",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Lock down the target with R; they cannot escape the zone. Attacks deal bonus magic damage based on current health.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Delaying second Q",
+   "aciklama": "Do not recast Q immediately; use it when the indicator fills up to get the true damage portion."
+  },
+  {
+   "baslik": "Extended Hookshot",
+   "aciklama": "The second cast of E travels twice as far if directed towards an enemy champion; you can engage even from distant walls."
+  },
+  {
+   "baslik": "Use shield smartly",
+   "aciklama": "The passive shield depends on the enemy's damage type; in extended trades, space out your attacks to refresh the shield."
+  },
+  {
+   "baslik": "R interrupts channels",
+   "aciklama": "R interrupts channelled abilities; it can be used to stop an enemy's channelled ultimate."
+  }
+ ],
+ "hatalar": [
+  "Using the second Q immediately and missing out on the true damage.",
+  "Hitting W with the inner half.",
+  "Relying on E when there are no walls nearby."
+ ],
+ "guc": [
+  "Level 3: Initial engages with E.",
+  "Level 6: Guaranteed lockdown with R.",
+  "Side lane pressure and dives after the first two items."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q immediately after your auto attack hits: this ability resets your attack timer, making your next attack strike without delay. Do not wait for the attack completion animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Precision Protocol"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Camille is a skirmisher-assassin who hooks onto walls to jump onto targets, isolating and destroying single enemies. Timing her second Q cast properly deals true damage, poking and healing with the outer edge of W, hooking to walls and dashing to stun with E, and trapping her target in an inescapable zone with R. A Camille who applies side-lane pressure and catches carries can single-handedly carry the game.",
+   "zorluk": "Hard",
+   "ogrenme": "Waiting approximately 1.5 seconds for Q's second cast to deliver true damage, landing the outer edge of W, and learning wall angles for E are the first steps.",
+   "tavan": "A master Camille knows wall angles in every area by heart, combos W while in mid-air during E, extends Hookshot range with E - Flash, aligns Q2 with the true damage window, and uses R at the right moment to isolate the carry from their team.",
+   "guclu": [
+    "Surprise engage and escape by leaping off walls with E",
+    "Effective even against tanks thanks to Q2's true damage",
+    "Single-target isolation with R",
+    "Side-lane pressure and dueling power"
+   ],
+   "zayif": [
+    "Limited engage in open areas without walls",
+    "Struggles against heavy crowd control and ranged pokers",
+    "Mistimed Q2 severely reduces damage in early trades",
+    "Damage falls off in the late game; heavily reliant on snowballing"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Short trades: attack - Q and disengage. Start with W in hard matchups to poke from the outer edge and heal."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Kill threat by isolating the enemy with R."
+   },
+   {
+    "evre": "First core item",
+    "durum": "çok güçlü",
+    "not": "Dueling powerspike significantly increases with your first core item (usually a Spellblade item)."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Her strongest period with side-lane pressure and carry hunting."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Damage falls off; but isolating a carry with R is still extremely valuable."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Start Q if the enemy walks up poorly to the wave; start E if within range; otherwise start W.",
+     "If you started W, respond with W after the opponent pokes you with Q: you both regain health while their Q is on cooldown."
+    ]
+   },
+   {
+    "evre": "Level 2-5",
+    "yap": [
+     "Short trade: attack - Q - Q and back off.",
+     "Slow push the wave and crash it into the tower on the third or fourth wave.",
+     "Do not take extended trades while your passive shield is on cooldown."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Engage with E - W - E, attack, Q, R, auto attacks, and finish with Q2.",
+     "Dodge dangerous enemy abilities (e.g., Yasuo's third Q) with R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Slow push the wave to crash it into the tower, then roam or place vision.",
+   "Keep surrounding walls in mind for escape while applying side-lane pressure.",
+   "Freeze the wave near your tower in difficult matchups and set up ganks with your jungler.",
+   "Push the side lane in the mid game to force the enemy to send two people to stop you."
+  ],
+  "takas": [
+   {
+    "ad": "Q2 timing",
+    "aciklama": "Use Q with an attack, wait about 1.5 seconds before casting the second Q: its damage doubles and a large portion becomes true damage. Pressing Q2 too early loses this bonus."
+   },
+   {
+    "ad": "W outer edge",
+    "aciklama": "Enemies in the outer half of W's cone are slowed, take bonus damage, and heal you for that bonus damage. Cast W at a distance that keeps the enemy on the outer edge."
+   },
+   {
+    "ad": "Passive shield",
+    "aciklama": "Attacking a champion grants a shield based on the primary damage type they deal; initiate trades when the shield is ready."
+   },
+   {
+    "ad": "Short trade with E",
+    "aciklama": "When the enemy's key ability is on cooldown, jump in with E, do attack - Q - Q, and pull back."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Attack, reset attack with Q, use second Q during the true damage window.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - W - E",
+    "tuslar": [
+     "E",
+     "W",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Fire Hookshot at wall, cast W while in mid-air, dash to the enemy with second E; attack and Q upon landing.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "R",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Engage with E - W - E, attack - Q, trap with R, finish with attacks and true damage Q2.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hookshot - Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "E"
+    ],
+    "aciklama": "Use Flash when Hookshot latches onto a wall: during wall latching, second E can be cast within 0.3 seconds after Flash, extending dash range.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R dodge",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "You become untargetable during R's leap; you can dodge a dangerous ability (e.g. knockup) with R while simultaneously sticking to the enemy.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q resets attacks",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Both casts of Q reset your auto attack timer; cast each Q immediately following an attack.",
+    "kaynak": 2
+   },
+   {
+    "ad": "W during E mid-air",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "By using W during Hookshot dash, you channel W's long animation mid-air; you can attack immediately upon landing.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q2 window is flexible",
+    "aciklama": "The time required for Q2 to empower is approximately 1.5 seconds, and this window has up to 0.25 seconds of leeway; learn by rhythm, not by counting.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Wall latching",
+    "aciklama": "Hookshot latches onto any terrain for up to 1 second; during this time you can direct the second E. Fire Hookshot from walls the enemy doesn't expect.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E stuns multiple targets",
+    "aciklama": "If the dash hits a champion, it knocks back all surrounding enemy champions and stuns them for 0.75 seconds; you also gain attack speed.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Flash cancels the dash",
+    "aciklama": "If you use Flash during second E's dash, the dash is canceled; use Flash after wall-latching but before dashing.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "No escape from R zone",
+    "aciklama": "The target of R cannot leave the area, and other enemies are knocked away; inside the area, your attacks deal bonus magic damage. It ends if you leave the zone or die.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Multiple heals with W",
+    "aciklama": "If W's outer edge hits multiple champions, you get a massive heal; cast W across multiple enemies in teamfights.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Jax",
+     "plan": "His E (Counter Strike) dodges your dash and attacks; engage when his E is on cooldown."
+    },
+    {
+     "sampiyon": "Renekton",
+     "plan": "Strong in early trades; do not fight when his Fury is full, stick to short trades."
+    },
+    {
+     "sampiyon": "Teemo",
+     "plan": "Wears you down with blind and ranged poke; engage with E after he uses his blind."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Sion",
+     "plan": "Slow and large; you easily wear him down with Q2's true damage."
+    },
+    {
+     "sampiyon": "Cho'Gath",
+     "plan": "Dodge his Q and beat him down with Q2 true damage."
+    },
+    {
+     "sampiyon": "Gnar",
+     "plan": "Jump in with E while he is in Mini form; finish the trade before he shifts into Mega form."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Flank teamfights using wall angles; isolate the carry from their team with R.",
+   "Look for angles with E to hit multiple enemies with the stun.",
+   "Use R also to dodge a dangerous ability.",
+   "Applying side-lane pressure to split the enemy team is often more valuable than joining a teamfight."
+  ],
+  "makro": [
+   "Push side lanes in the mid game to force the enemy to send two players.",
+   "Keep wall angles in mind for escapes while in side lanes; Camille's main escape is E.",
+   "You rely on snowballing: once you get ahead early, start hunting carries."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q2 rhythm",
+    "hedef": "In Practice Tool, repeat Q2 after Q until you master the true damage window timing."
+   },
+   {
+    "adim": "2. W outer edge",
+    "hedef": "Cast W at a distance that keeps the dummy on the outer edge and observe the healing."
+   },
+   {
+    "adim": "3. Wall angles",
+    "hedef": "Hook onto different walls across each area to memorize dash angles."
+   },
+   {
+    "adim": "4. E - W - E and E - Flash",
+    "hedef": "Use W while the hook is in mid-air; extend range with Flash during wall latching."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on using Q2 in the true damage window and saving E for escape."
+   }
+  ],
+  "hatalar": [
+   "Pressing Q2 early and missing the true damage.",
+   "Casting W in a way that keeps the enemy on the inner edge.",
+   "Expending E on engage and leaving yourself with no escape.",
+   "Being forced into fights in open areas without walls.",
+   "Using R on a target in the middle of the enemy team while your team is far away."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Camille (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Camille"
+   },
+   {
+    "ad": "League of Legends Wiki: Camille/Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Camille/Strategy"
+   },
+   {
+    "ad": "Queen Rane's Camille Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-24-spicy-ranes-camille-guide-590294"
+   },
+   {
+    "ad": "Camille Handbook (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/camille-handbook-646146"
+   },
+   {
+    "ad": "Mobalytics: Camille combos",
+    "url": "https://mobalytics.gg/lol/champions/camille/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the underlying source. Numerical values may change with patches."
+ },
+ "kaynak": "21400a89eafeefa9"
+}

@@ -1,0 +1,373 @@
+{
+ "id": "Zeri",
+ "yama": "26.24",
+ "kit": "ece950ecf8e2229e",
+ "kimlik": "Saldırıları yetenek sayılan, E ile duvarların üzerinden kayan, R ile aşırı yüklenip zincirleme ateş eden Zaun koşucusu.",
+ "plan": [
+  "Pasif: Saldırıların büyü hasarı verir ve yetenek sayılır. Hareket etmek ve Q kullanmak sırt çantanda enerji biriktirir; tam dolunca sonraki saldırın ek hasar verir.",
+  "Q bir seri atış yapar ve ilk vurulana hasar verir; saldırı sayılır (Zeri'nin ana hasar kaynağı).",
+  "W bir elektrik dalgası atar; ilk vurduğunu yavaşlatır. Bir araziye çarparsa lazere dönüşüp alanda etkiler ve şampiyonlara kritik vurur.",
+  "E kısa bir atılma yapar; değdiği araziyi atlayarak çok daha uzağa gidersin. Birkaç saniye Q atışların delip geçer ve ilk hedefe ek hasar verir. Saldırılar E'nin bekleme süresini kısaltır (kritikler daha çok).",
+  "R etrafına elektrik patlaması yayar; bir şampiyona değerse saldırı ve hareket hızı kazanırsın. Şampiyonlara vurmak süreyi uzatır ve hız yükü verir; Q üçlü atışa dönüşüp yakındakilere zincirlenir."
+ ],
+ "kombolar": [
+  {
+   "ad": "Duvar kayması",
+   "tuslar": [
+    "E",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "E'yi bir duvara doğru kullan: duvarın üzerinden kayıp beklenmedik açıdan delici Q'larla ateş et.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Duvar lazeri",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "W'yi önündeki bir duvara doğru at; dalga duvara çarpınca lazere dönüşür, alandaki rakiplere ulaşır ve şampiyonlara kritik vurur.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Aşırı yük",
+   "tuslar": [
+    "R",
+    "Q",
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "R ile şampiyonlara değ, zincirlenen Q'larla vur ve hızlandıkça E ile konum değiştir.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hareket hâlinde ateş",
+   "aciklama": "Zeri'nin Q'su hareket ederken de kullanılır; durmadan kayarak ateş et."
+  },
+  {
+   "baslik": "Duvar haritası",
+   "aciklama": "E'nin uzun mesafesi duvarlara bağlıdır; savaşı duvarlara yakın kur."
+  },
+  {
+   "baslik": "Kritik ve E",
+   "aciklama": "Kritik vuruşlar E'yi daha çok kısaltır; kritik eşyalarıyla daha sık kayarsın."
+  },
+  {
+   "baslik": "R süresi",
+   "aciklama": "R sırasında şampiyonlara vurmaya devam etmek süreyi uzatır; savaştan kopma."
+  }
+ ],
+ "hatalar": [
+  "E'yi duvarsız açık alanda kısa mesafeyle harcamak.",
+  "W'yi duvara çarptırmadan sadece yavaşlatma için atmak.",
+  "R sırasında şampiyonlara vurmayıp süreyi kısa tutmak."
+ ],
+ "guc": [
+  "İlk kritik eşyalar sonrası hız ve hasar.",
+  "Seviye 6: R ile takım savaşı.",
+  "Geç oyun: yüksek hareketli taşıyıcı."
+ ],
+ "iptaller": [
+  {
+   "ad": "Saldırı sıfırlama (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Temel saldırın isabet eder etmez E'yi kullan: bu yetenek saldırı zamanlayıcını sıfırlar, bir sonraki saldırın beklemeden gelir. Saldırının bitiş animasyonunu bekleme. Kaynak: LoL Wiki saldırı sıfırlama listesi (Aralık 2026).",
+   "dogrula": "Spark Surge"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Zeri, elektrikle koşan, duvarların üzerinden kayan ve Q ile sürekli ateş eden hareketli bir nişancıdır; alt koridorda oynanır. Pasifi Canlı Batarya: normal saldırıların yavaştır ve şarj edilir; tam şarjlı saldırı canı az olan minyonları infaz eder. Kalkanlara hasar verdiğinde kendin kalkan kazanırsın. Asıl hasarını Q ile verirsin. Q (Seri Atış) ilk vurduğu hedefe hasar veren kısa bir mermi yağmuru atarsın; isabet etkilerini uygular ve normal saldırı gibi sayılır. Mermiler minyonlara takılabilir. W (Ultra Şok Lazeri) vurduğu ilk rakibe hasar verip yavaşlatan bir elektrik atımı atarsın; atım bir duvara çarparsa duvarın arkasından çok uzun menzilli, kritik vuruş yapabilen bir lazere dönüşür. E (Kıvılcım Dalgası) kısa bir atılma yaparsın; bir duvara atılırsan duvarın üzerinden kayarak uzun mesafe gidersin. Sonraki birkaç Q'n hedefleri deler. R (Şimşek Çarpması) çevrene hasar veren bir elektrik patlaması yaparsın; bir süre aşırı yüklenir, saldırı hızı ve giderek artan hız kazanırsın, Q'ların yakındaki rakiplere sıçrar.",
+   "zorluk": "Yüksek",
+   "ogrenme": "Önce Q ile minyon kesip saldırmayı, sonra W'yi duvarın arkasından lazer olarak kullanmayı öğren. E'yi her zaman yakın bir duvarla kaçış için sakla.",
+   "tavan": "Usta bir Zeri duvarları oyun kurma açıları olarak kullanır: E ile duvarın üzerinden kayarken W ve R kullanır, W'yi duvar üzerinden çok uzun menzilli lazer olarak atıp yavaşlatır, R ile uzun savaşlarda hız biriktirerek neredeyse yakalanamaz olur ve E'nin erken oyundaki uzun bekleme süresine göre risk alır.",
+   "guclu": [
+    "Çok yüksek hareketlilik",
+    "Duvar W'si ile uzun menzilli dürtme",
+    "R ile uzun savaşlarda güçlü",
+    "E ile duvar üzerinden kaçış"
+   ],
+   "zayif": [
+    "Q minyonlara takılabilir",
+    "E bekleme süresindeyken savunmasız",
+    "Duvarsız açık alanlarda zayıf",
+    "Mekanik olarak zor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta",
+    "not": "Q ile çiftçilik ve W ile dürtme."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "R ile savaşlar."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Eşyalarla güçlenir."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Üç eşya sonrası ön-arka takım savaşları."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Q ile minyon kes.",
+     "Mavi tarafta nehre doğru yürüyüp W'yi duvarın üzerinden kullanarak dürt."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Q, saldırı, E, W, Q ile takas.",
+     "E'yi kaçış için sakla."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "R ile uzun savaşlara gir.",
+     "Duvar açılarıyla oyun kur."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q ile minyon kes.",
+   "E sonrası delen Q'lar dalga temizlemeyi kolaylaştırır.",
+   "Kaçış için her zaman yakında bir duvar olsun.",
+   "Açık alanlarda savaşmaktan kaçın."
+  ],
+  "takas": [
+   {
+    "ad": "Duvar W'si",
+    "aciklama": "W bir duvara çarparsa duvarın arkasından uzun menzilli lazere dönüşür."
+   },
+   {
+    "ad": "E duvar",
+    "aciklama": "E ile duvara atılırsan duvarın üzerinden kayarsın."
+   },
+   {
+    "ad": "Q minyonlar",
+    "aciklama": "Q'lar minyonlara takılabilir; E sonrası birkaç Q delici olur."
+   },
+   {
+    "ad": "R uzun savaş",
+    "aciklama": "Savaş ne kadar uzarsa R ile o kadar hız biriktirirsin."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Temel takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "W",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q, saldırı, E, W, Q, saldırı ve Q.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Duvar takas",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q, saldırı, E ile duvara, Q ve saldırı.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Duvar üzerinden giriş",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "Q",
+     "Q",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E ile duvarın üzerinden geçerken W ve R, ardından Q'lar ve saldırı.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R tam saldırı",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "Q",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "R, Q, saldırı, E, saldırı, Q'lar, saldırı ve W.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E sırasında W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "E ile duvarın üzerinden geçerken W kullanabilirsin.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Q - saldırı",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q'dan hemen sonra saldırı ile gözleri hızla temizle.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Duvarlar",
+    "aciklama": "Duvarlar senin oyun kurma açıların; E ve W onlara bağlı. Konumunu duvarlara göre al.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Duvar arkasından kaçış yolu",
+    "aciklama": "Duvarın üzerinden geçmeden hemen önce W'yi rakibin kaçış yoluna at.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "E bekleme süresi",
+    "aciklama": "Erken oyunda E'nin bekleme süresi uzun; E kullanınca savunmasız kalırsın.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "Takım takibi",
+    "aciklama": "E - R kombosu çok güçlüdür ama takımın takip edemeyecekse kullanma.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Açık alanlarda dalışçılar",
+     "plan": "Duvarların yakınında kal."
+    },
+    {
+     "sampiyon": "Minyonların arkasındaki nişancılar",
+     "plan": "W ile dürt."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli nişancılar",
+     "plan": "W ile duvar üzerinden dürt."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "R ile uzun savaşlara gir.",
+   "Duvarlar yakınında konum al.",
+   "W ile yavaşlat.",
+   "Takımın takip edebilecekse E - R ile gir."
+  ],
+  "makro": [
+   "Üç eşyaya kadar ölçeklen.",
+   "Ön-arka takım savaşları oyna.",
+   "Duvar açılarını kullan."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q",
+    "hedef": "Antrenman Modu'nda Q ile minyon kesmeyi alıştır."
+   },
+   {
+    "adim": "2. Duvar W",
+    "hedef": "W'yi duvar üzerinden lazer olarak alıştır."
+   },
+   {
+    "adim": "3. E duvar",
+    "hedef": "E ile duvar üzerinden kaymayı alıştır."
+   },
+   {
+    "adim": "4. E - W - R",
+    "hedef": "Duvar üzerinden girişi alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta duvar konumlarına odaklan."
+   }
+  ],
+  "hatalar": [
+   "E'yi kaçış için saklamamak.",
+   "Açık alanlarda savaşmak.",
+   "Takım takip edemezken E - R ile girmek.",
+   "Q'yu minyonların arkasındaki hedeflere atmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mobalytics: Zeri kombolar",
+    "url": "https://mobalytics.gg/lol/champions/zeri/combos?ysclid=123"
+   },
+   {
+    "ad": "Mobalytics: Zeri kombolar (R)",
+    "url": "https://mobalytics.gg/lol/champions/zeri/combos"
+   },
+   {
+    "ad": "Mobalytics: Zeri Mid Expert Video Guide",
+    "url": "https://mobalytics.gg/lol/champions/zeri/expert-videoguide/mid"
+   },
+   {
+    "ad": "Tacter: Zeri ADC Build Guide",
+    "url": "https://tacter.com/lol/guides/zeri-adc-build-guides-runes-items-and-abilities-ffa7e00"
+   },
+   {
+    "ad": "MOBAfire: Zeri Guide by misterfirstblood",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-11-zeri-guide-by-misterfirstblood-614062"
+   },
+   {
+    "ad": "MOBAfire: #1 Zeri NA",
+    "url": "https://www.mobafire.com/league-of-legends/build/1-zeri-na-junniseoul-648904"
+   },
+   {
+    "ad": "MOBAfire: AP Zeri",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-2-lightning-strikes-the-mid-lane-ap-zeri-unleashed-626177"
+   },
+   {
+    "ad": "lolstats: Zeri Guide",
+    "url": "https://lolstats.gg/champions/zeri/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
+ }
+}

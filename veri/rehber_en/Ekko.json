@@ -1,0 +1,382 @@
+{
+ "id": "Ekko",
+ "yama": "26.24",
+ "kit": "884c9651ba3a2683",
+ "kimlik": "An assassin who winds back time, stuns with a predictive W, and explodes with three-hit procs.",
+ "plan": [
+  "Passive: Every third attack or damage-dealing ability on the same target deals bonus magic damage; if the target is a champion, you gain a short burst of movement speed.",
+  "Q throws a device that expands and slows upon hitting a champion or at maximum range, then deals damage again as it returns to you.",
+  "W passively adds bonus damage based on missing health to your attacks against low-health enemies. The active W creates a sphere after a delay; if you enter the sphere, it detonates, stunning enemies inside and granting you a shield.",
+  "E dashes and grants bonus range to your next attack; the attack blinks you to the target.",
+  "R blinks you back to your location 4 seconds ago, dealing damage upon arrival and healing based on damage taken in the last 4 seconds."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Hit with Q, dash with E and complete the third hit with the blink attack.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Stun combo",
+   "tuslar": [
+    "W",
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Predictively cast W where the enemy will be, slow with Q, and dash in with E when the sphere forms: stun and shield.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Time leap",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Dive the enemy, deal your damage, and return to your position 4 seconds ago with R when you need to escape; you deal damage upon arrival and heal.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R shadow",
+   "aciklama": "The ghost clone showing where R will take you is visible on the map; make sure your clone is in a safe spot before diving."
+  },
+  {
+   "baslik": "Cast W in advance",
+   "aciklama": "W forms after a short delay; cast it predictively where the enemy is heading."
+  },
+  {
+   "baslik": "Third-hit movement speed",
+   "aciklama": "Your passive gives movement speed on the third hit against a champion; use it to disengage from trades."
+  },
+  {
+   "baslik": "R also deals damage",
+   "aciklama": "Since R deals damage at your arrival point, you can turn your escape into an attack: position your shadow near enemies."
+  }
+ ],
+ "hatalar": [
+  "Diving while R's shadow is in a dangerous zone.",
+  "Casting W directly on the enemy's current position and missing.",
+  "Spending E without saving it for an escape."
+ ],
+ "guc": [
+  "Level 6: Safe dives with R.",
+  "Burst power spike with the first AP item.",
+  "Mid game: Side-lane picks."
+ ],
+ "iptaller": [
+  {
+   "ad": "Auto attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E as soon as your basic attack lands: this ability resets your attack timer, making your next attack come out immediately. Do not wait for the attack end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Phase Dive"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ekko is a high-mobility AP assassin who rewinds time. Q throws a device that travels forward and returns, W creates a zone that opens after a few seconds—stunning enemies inside and granting Ekko a shield if he enters it. E gives a short dash followed by an empowered attack that blinks to the target from range, while R sends Ekko back to his location from a few seconds ago, healing him and dealing area-of-effect damage. His passive grants bonus damage and movement speed on three hits to the same target. Played in mid lane and jungle, he excels at hunting carries and escaping with R.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are mastering the core E - Q - E blink attack combo, keeping track of W's delay, and monitoring where R will take you back (the shadow behind you).",
+   "tavan": "A master Ekko casts W out of enemy vision and enters the zone with E or R just as it opens to land the stun, cancels the E dash animation with Flash to extend range, hides the R animation with the Q return and E blink attack, and combines W with Zhonya's to make game-changing plays.",
+   "guclu": [
+    "High mobility and burst damage",
+    "Escape almost any fight and heal with R",
+    "AoE stun with W",
+    "Strong burst in short trades with passive"
+   ],
+   "zayif": [
+    "Very vulnerable to chained crowd control",
+    "Low early game damage, stays moderate until 2-3 items",
+    "Main CC relies on W; effectiveness drops significantly if W misses",
+    "Easily punished after entering with E if there is no escape"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Hit both the wave and the opponent with Q; take short trades with your passive."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "R provides both damage and an escape; you can make bolder engages."
+   },
+   {
+    "evre": "2-3 Items",
+    "durum": "çok güçlü",
+    "not": "Burst damage reaches the point where you can one-combo squishy carries."
+   },
+   {
+    "evre": "Late Game",
+    "durum": "güçlü",
+    "not": "Flank to hunt down carries; watch out for enemy crowd control."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Try to hit both minions and the enemy with Q; the return path deals the second instance of damage.",
+     "Passive procs on three hits; take short trades with attack - Q."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Take quick trades using E - Q - E blink attack and disengage.",
+     "Cast W where the opponent will stand; entering the zone will stun them."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "All-in: cast W, then enter the zone with E - Q - E blink attack, finish with basic attacks; return with R if in danger.",
+     "Always track the position where R will take you (your shadow)."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear waves with Q and look for roam opportunities.",
+   "Stand in the middle of a jungle camp, recall, buy items, and use R to return to the camp: R can be used like a short-cooldown teleport.",
+   "As Jungle Ekko, balance farming, ganking, and catching targets with W.",
+   "Do not enter unwarded areas alone; you are vulnerable to hard crowd control."
+  ],
+  "takas": [
+   {
+    "ad": "Passive three hits",
+    "aciklama": "You gain bonus damage and movement speed on three hits against the same target; quickly trigger your passive with Q, E blink attack, and an auto attack."
+   },
+   {
+    "ad": "W delay",
+    "aciklama": "W opens after a few seconds, and enemies see the indicator after 2 seconds. If Ekko enters the zone, enemies inside are stunned and you gain a shield; passing through the zone with R also triggers the stun."
+   },
+   {
+    "ad": "E resets attack",
+    "aciklama": "E resets your basic attack timer, and you can cast all your abilities during the dash."
+   },
+   {
+    "ad": "Wall hop E",
+    "aciklama": "If E's dash is targeted over a wall, it extends up to 550 units; use it for unexpected engages and escapes over walls."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Dash with E, use Q during the dash, then trigger passive with the blink attack and one more auto attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in with W",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Cast W on the enemy, enter the zone with E as it opens to stun, finish with Q and auto attacks; use R to retreat if necessary.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Attack, cast Q and E quickly, cancel E's roll animation with Flash, and immediately attack; lets you reach distant targets.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "R into W stun",
+    "tuslar": [
+     "W",
+     "R",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Cast W, position so your R back-track destination passes through the zone: passing through with R also stuns. Then follow up with E blink attack, Q, and auto attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hidden R",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Cast Q and walk away; as Q returns, dash with E and cast R mid-animation, then attack immediately; this hides the R animation.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E into Q animation cancel",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "If you cast Q during the E dash, Q's animation is buffered/hidden within the dash.",
+    "kaynak": 2
+   },
+   {
+    "ad": "E into W animation cancel",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "Casting W during E cancels W's cast animation.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Cancel E roll with Flash",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "Cancel the end of E's roll with Flash to extend your overall gap-close distance.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Cast W out of vision",
+    "aciklama": "Enemies only see the W indicator after 2 seconds; cast W from fog of war or while the enemy is looking elsewhere.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E range while rooted",
+    "aciklama": "When rooted or grounded, you lose E's bonus attack blink range.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R teleport trick",
+    "aciklama": "Stand next to a jungle camp, recall, buy items, and use R to return to the camp; since R's cooldown is short, this can be used in the early and mid game.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zhonya's playmaking",
+    "aciklama": "Using Zhonya's after a deep dive wastes enemy dashes and CC spells; then follow up by returning with R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W while escaping",
+    "aciklama": "When being chased, dash away with E, cast W during the dash, retaliate with Q, and use R to return into the forming W for a surprise stun.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrol ağırlıklı büyücüler",
+     "plan": "Chained CC will kill you; engage after the enemy spends their key crowd control abilities."
+    },
+    {
+     "sampiyon": "Erken güçlü rakipler",
+     "plan": "Play safe until 2-3 items and farm/clear waves with Q."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Create short-trade opportunities with E - Q and all-in setups with W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Flank and target squishy carries; do not hit the frontline.",
+   "Cast W where multiple enemies will gather and enter the zone to stun them all.",
+   "Save R for an escape or a second engage; you can return with R and re-enter the fight.",
+   "Do not dive in before key enemy crowd control abilities are blown."
+  ],
+  "makro": [
+   "Roam from mid lane to create kill opportunities in side lanes.",
+   "As Jungle Ekko, balance ganking, farming, and catching enemies with W.",
+   "Do not enter the enemy jungle without vision."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q - E",
+    "hedef": "In Practice Tool, cast Q during the E dash and trigger passive with the blink attack."
+   },
+   {
+    "adim": "2. W timing",
+    "hedef": "Practice casting W and entering with E just as the zone forms."
+   },
+   {
+    "adim": "3. R shadow",
+    "hedef": "Track where R will take you and practice passing through the W zone with R."
+   },
+   {
+    "adim": "4. E - Flash",
+    "hedef": "Practice canceling E's roll animation with Flash."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on constantly tracking your R shadow in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Failing to track R shadow and backing into a dangerous spot with R.",
+   "Casting W in plain sight, allowing enemies to walk out of it.",
+   "Diving a carry while enemy CC Spells are still off cooldown.",
+   "Going in with E and dying for free when there is no escape route."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ekko",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ekko"
+   },
+   {
+    "ad": "Ekko Mid and Jungle Guide by OSG Rewynd (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ekko-mid-and-jungle-guide-613291"
+   },
+   {
+    "ad": "Mobalytics: Ekko combos",
+    "url": "https://mobalytics.gg/lol/champions/ekko/combos"
+   },
+   {
+    "ad": "Tacter: Ekko Jungle guide",
+    "url": "https://tacter.com/lol/guides/ekko-jungle-build-guides-runes-items-and-abilities-766670f2"
+   },
+   {
+    "ad": "Ekko Mid Lane Guide (Wombo Combo)",
+    "url": "https://www.wombocombo.gg/blog/champion-guides/ekko-mid-guide-2025"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the corresponding source. Numerical values may change with patches."
+ },
+ "kaynak": "06469369e60cbb05"
+}

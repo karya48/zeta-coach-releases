@@ -1,0 +1,352 @@
+{
+ "id": "Jayce",
+ "yama": "26.24",
+ "kit": "1eecfe9b4ad51956",
+ "kimlik": "An inventor who switches between hammer and cannon forms and deals huge damage from range with a shock blast fired through his gate.",
+ "plan": [
+  "Passive: you gain a short burst of move speed when you switch weapons.",
+  "Hammer form: Q leaps to the enemy and slows those around, W creates an electric field around you (hammer attacks passively restore mana), E knocks the enemy back and deals damage based on max health.",
+  "Cannon form: Q is Shock Blast, W is an attack speed burst, E is the Acceleration Gate. A shock blast that passes through the gate speeds up and deals more damage.",
+  "R switches between forms; switching to cannon makes your next attack lower armor and magic resist."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gated shock",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "In cannon form, place the gate in front of you and fire the shock blast through it; it's your strongest poke from range.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hammer engage",
+   "tuslar": [
+    "Q",
+    "W",
+    "E"
+   ],
+   "aciklama": "In hammer form, leap in with Q, deal area damage with W and knock the enemy back with E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Form-switch burst",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "Q",
+    "W",
+    "E"
+   ],
+   "aciklama": "Hit with the gated shock in cannon, switch to hammer, leap in for area damage and knock them back with E.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Two sets of cooldowns",
+   "aciklama": "Each form has its own ability cooldowns; when one form's abilities are on cooldown, switch to the other and keep going."
+  },
+  {
+   "baslik": "Escaping with E",
+   "aciklama": "Hammer E knocks the enemy far away; it's your best defence against an enemy who jumps on you."
+  },
+  {
+   "baslik": "Gate speed",
+   "aciklama": "The gate gives speed to allies too; place it in front of yourself when escaping or chasing."
+  },
+  {
+   "baslik": "Poke lane",
+   "aciklama": "Jayce's lane strength relies on poking with the gated shock; lower the enemy's health, then go in with the hammer."
+  }
+ ],
+ "hatalar": [
+  "Getting stuck in one form and not using the other's abilities.",
+  "Firing the shock without the gate and dealing low damage.",
+  "Diving deep in hammer form without an escape."
+ ],
+ "guc": [
+  "Early game: strong poke with the gated shock.",
+  "Lane dominance with the first item.",
+  "Mid game: poke before sieges."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W the moment your basic attack lands: it resets your attack timer, so your next attack comes without delay. Don't wait for the attack's end animation. This is the cannon form W (Hyper Charge). Source: LoL Wiki list of attack resets (December 2026).",
+   "dogrula": "Hyper Charge"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Jayce is a laner who switches between hammer (melee) and cannon (ranged) forms, with strong long-range poke and burst damage up close. His passive grants a short burst of move speed and lets him pass through units on every form switch. In cannon form, Q fires an energy orb; if it passes through the acceleration gate created with E, its speed, range, area and damage increase (E - Q). W briefly maxes out his attack speed. In hammer form, Q leaps to the target and slows, W damages the area and attacks restore mana, and E deals damage based on the target's max health and knocks them back. R switches between forms.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are poking with E - Q in cannon form, taking short trades with Q - attack - E in hammer form and using the bonuses of the first attack after a form switch.",
+   "tavan": "A master Jayce adjusts E - Q angles to hit several enemies, only switches to hammer when he has a clear advantage, answers enemy engages with the hammer E knockback, manages his cooldowns across both forms and uses hammer form's bonus resistances against dives.",
+   "guclu": [
+    "Very strong long-range poke with E - Q",
+    "Flexibility from having two forms",
+    "Knockback and max-health damage with hammer E",
+    "Lane pressure and sieging"
+   ],
+   "zayif": [
+    "Heavily dependent on landing skillshots",
+    "Squishy with no real escape",
+    "Hard to get out after going in with the hammer",
+    "Falls off late if his poke isn't enough"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "güçlü",
+    "not": "Bully melee champions with cannon form."
+   },
+   {
+    "evre": "First item component",
+    "durum": "güçlü",
+    "not": "You can poke with E - Q and then move into burst trades."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "With full items you can kill squishy targets with a single E - Q."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Use your poke before fights; don't force your way in with the hammer."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Poke melee champions in cannon form.",
+     "If the enemy comes at you with their E, switch to hammer form and knock them back with E."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Poke with E - Q; pick angles where it won't hit minions.",
+     "Short hammer trade: leap in with Q, attack and knock back with E, then switch to cannon form."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Poke the enemy with E - Q and finish with the hammer when their health is low.",
+     "Clear the wave and roam or help at objectives."
+    ]
+   }
+  ],
+  "dalga": [
+   "Keep the wave close to the enemy and pressure them with cannon form.",
+   "If the enemy can roam, keep the wave near your side but set up vision.",
+   "Clear the wave and hit the enemy at the same time with E - Q.",
+   "Use cannon form's range when sieging."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q angle",
+    "aciklama": "When Q passes through the acceleration gate, its speed, range, area and damage increase; adjust the angles to hit several enemies."
+   },
+   {
+    "ad": "Hammer E knockback",
+    "aciklama": "Hammer E deals magic damage based on the target's max health and knocks them back; save it to defend against enemies who engage. You can't use Q for a short time after hammer E."
+   },
+   {
+    "ad": "First attack after a switch",
+    "aciklama": "When you switch to cannon form, your first attack reduces the enemy's armor and magic resist; when you switch to hammer form, your first attack deals bonus damage."
+   },
+   {
+    "ad": "Hammer resistances",
+    "aciklama": "You gain bonus armor and magic resist in hammer form; switch to hammer form if you are being dived."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Poke",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "In cannon form, throw the gate and fire Q through it.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Short hammer trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Leap in with hammer Q, attack and knock back with E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "Q",
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "E"
+    ],
+    "aciklama": "Poke with E - Q in cannon form, switch to hammer form with R, leap in with Q, attack, W and knock back with E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Cannon finish",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Leap in with hammer Q, W and attack, switch to cannon form with R, shred resistances with an attack, then escape with E.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W during Q",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "You can use hammer W during the hammer Q leap.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Form speed",
+    "aciklama": "Every form switch gives you a short burst of move speed and lets you pass through units; switch forms when escaping and chasing.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Fizz",
+    "aciklama": "If Fizz goes in on you at level 6, switch to hammer form for the bonus resistances.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Enemy engages",
+    "aciklama": "If the enemy dashes onto you with something like their E, switch to hammer form and knock them back with E.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Forcing with the hammer",
+    "aciklama": "Don't go in with the hammer without a clear advantage; this is Jayce's most common mistake.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Galio",
+     "plan": "Durable and has a magic shield; hard to wear down with E - Q."
+    },
+    {
+     "sampiyon": "Atılımlı dövüşçüler",
+     "plan": "You have no escape; save hammer E for defence."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Bully the lane with cannon form's range."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "You win most trades; watch out for his level 6 ganks."
+    },
+    {
+     "sampiyon": "Anivia",
+     "plan": "She's weak before level 6; get ahead on last hits."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Poke enemies with E - Q before the fight.",
+   "Use the gate as a speed boost for your team as well.",
+   "Only switch to hammer form to finish a low-health enemy.",
+   "You have no escape, so watch your positioning."
+  ],
+  "makro": [
+   "Turn lane pressure into tower plates.",
+   "Roam to help the side lanes.",
+   "Win the fight before it starts by poking enemies before objectives."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "In Practice Tool, land E - Q from different angles."
+   },
+   {
+    "adim": "2. Hammer trade",
+    "hedef": "Practise the Q - attack - E combo."
+   },
+   {
+    "adim": "3. Form switches",
+    "hedef": "Practise using the first-attack bonuses after a form switch."
+   },
+   {
+    "adim": "4. Defensive E",
+    "hedef": "Practise knocking back an approaching dummy with hammer E."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on only going in with the hammer when you have a clear advantage."
+   }
+  ],
+  "hatalar": [
+   "Going in with the hammer without a clear advantage and being left with no escape.",
+   "Not poking with E - Q before fights.",
+   "Staying too long in hammer form.",
+   "Throwing E - Q at an angle where it hits minions."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Jayce",
+    "url": "https://wiki.leagueoflegends.com/en-us/Jayce?veaction=edit"
+   },
+   {
+    "ad": "Shok's Rank 1 Challenger Jayce Mid Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/14-9-shoks-rank-1-challenger-jayce-mid-guide-636422"
+   },
+   {
+    "ad": "Sanun's Diamond Jayce Guide (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/sanuns-diamond-jayce-guide-top-amp-mid-544239"
+   },
+   {
+    "ad": "Mobalytics: Jayce combos",
+    "url": "https://mobalytics.gg/lol/champions/jayce/combos"
+   },
+   {
+    "ad": "Mobalytics: Jayce guide",
+    "url": "https://mobalytics.gg/lol/champions/Jayce/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "8ecdc19610302045",
+ "cevirmen": "claude"
+}

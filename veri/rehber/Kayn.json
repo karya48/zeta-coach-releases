@@ -1,0 +1,361 @@
+{
+ "id": "Kayn",
+ "yama": "26.24",
+ "kit": "92a323c2930834cf",
+ "kimlik": "Rhaast ile mücadele ederek ya Darkin Katili ya da Gölge Suikastçısı formuna dönüşen, duvarların içinden geçen tırpan ustası.",
+ "plan": [
+  "Pasif: Oyun boyunca ya Darkin (yakın dövüş şampiyonlarına hasar verdikçe) ya da Gölge Suikastçısı (menzilli şampiyonlara hasar verdikçe) formunu açarsın. Darkin yetenek hasarıyla iyileşir, Gölge Suikastçısı savaşın ilk saniyelerinde ek hasar verir.",
+  "Q atılıp tırpanı döndürür; Darkin formunda azami cana göre hasar verir.",
+  "W yukarı doğru savurur ve yavaşlatır; Gölge formunda hareket ederken kullanılır ve menzili artar, Darkin formunda havaya da kaldırır.",
+  "E hız ve hayalet etkisi verir, duvarların içinden geçmeni sağlar; ilk kez araziye girince can kazanırsın. Hareketsiz bırakılırsan veya bir süre arazi dışında kalırsan biter.",
+  "R hasar verdiğin bir şampiyonun içine girip hedeflenemez olursun; sonra patlayarak çıkarsın."
+ ],
+ "kombolar": [
+  {
+   "ad": "Duvar gank'i",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "E ile duvarların içinden beklenmedik açıdan gel, W ile yavaşlat ve Q ile hasar ver.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Güvenli R",
+   "tuslar": [
+    "W",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Rakibe hasar ver (işaretlenir), tehlike gelince R ile içine girip hedeflenemez ol ve patlayarak çık.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Darkin dövüşü",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Darkin formunda W ile havaya kaldır, Q ile azami cana göre hasar ver ve R ile iyileş.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Form seçimi",
+   "aciklama": "Rakip takıma göre form seç: çok menzilli varsa Gölge Suikastçısı, çok yakın dövüşçü varsa Darkin. Form için hasar vermeye erken başla."
+  },
+  {
+   "baslik": "R ile kaçış",
+   "aciklama": "R sırasında hedeflenemezsin; kule veya patlama gelirken bir rakibin içine sığın."
+  },
+  {
+   "baslik": "E süresi",
+   "aciklama": "E arazi dışında uzun kalırsa erken biter; duvardan duvara planlı geç."
+  },
+  {
+   "baslik": "Gölge R'si",
+   "aciklama": "Gölge Suikastçısı formunda R'den çıkınca pasif yenilenir; ek hasar penceresi tekrar açılır."
+  }
+ ],
+ "hatalar": [
+  "Form açılmadan uzun süre dövüşten kaçınmak.",
+  "E'yi duvarsız alanda kullanıp boşa harcamak.",
+  "R'yi kaçış ihtiyacı varken saldırıda harcamak."
+ ],
+ "guc": [
+  "Form açılınca güç sıçraması.",
+  "Seviye 6: R ile güvenli dalışlar.",
+  "Orta oyun: duvar gank'leri."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kayn, iki farklı forma dönüşebilen bir orman oyuncusudur. Pasifi ikinci bir deneyim çubuğu gibi çalışır: yakın dövüş şampiyonlara vurdukça kırmızı (Rhaast/Darkin), menzilli şampiyonlara vurdukça mavi (Gölge Suikastçı) küre toplarsın ve hangisinden %50'den fazla toplarsan o forma geçebilirsin. Darkin formu büyü hasarından iyileşir ve Q ile R'si maksimum cana göre hasar verir, W'si havaya kaldırır; uzun savaşlar için bir dövüşçüdür. Gölge Suikastçı formu savaşın ilk saniyelerinde ek hasar verir, E'si hız ve yavaşlatma bağışıklığı sağlar, W'si hareket ederken kullanılır ve R'si daha uzaktan kullanılır; arka hattı öldürmek için bir suikastçıdır. Q bir atılım ve savurma, W bir çizgide hasar ve yavaşlatma, E duvarların içinden yürüme, R ise hasar verdiğin bir rakibin bedenine girip içinden patlamadır.",
+   "zorluk": "Orta",
+   "ogrenme": "Form seçimini rakip takıma göre yapmak, E ile duvarlardan beklenmedik açılarla baskın yapmak ve R ile hem hasar hem de tehlikeli yeteneklerden kaçmak ilk adımlardır.",
+   "tavan": "Usta bir Kayn Q'yu duvara doğru kullanarak atılım animasyonunu kısaltıp hasarını hızlandırır, E içindeyken Sıçra ile duvara girer, kombo yeteneklerini R içinde bekleyip çıkar çıkmaz yeniden kullanır ve formunu rakip takımın yapısına göre seçerek oyunun kalanını şekillendirir.",
+   "guclu": [
+    "İki formla esnek oyun",
+    "E ile duvarlardan geçip benzersiz baskın açıları",
+    "R ile hasar ve kaçınma",
+    "Darkin formunda yüksek iyileşme"
+   ],
+   "zayif": [
+    "Form öncesi erken oyunda zayıf",
+    "İstila ve erken çatışmalara açık",
+    "Darkin formu menzilli rakiplerce kolay uzaklaştırılır",
+    "Gölge Suikastçı geç oyunda zayıflar"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Çiftçilik yap ve form için küre topla."
+   },
+   {
+    "evre": "Form öncesi",
+    "durum": "orta",
+    "not": "E ile duvar baskınları; tehlikeli çatışmalardan kaçın."
+   },
+   {
+    "evre": "Form sonrası",
+    "durum": "güçlü",
+    "not": "Seçtiğin formun gücüyle oyunu domine et."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "Darkin güçlü, Suikastçı orta",
+    "not": "Darkin uzun savaşlarda güçlüdür; Suikastçı fırsat öldürmelerine odaklanır."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "İlk temizlik",
+    "yap": [
+     "Tam temizlik planlıyorsan W yerine ikinci puanı Q'ya ver; erken baskın planlıyorsan W al.",
+     "Q'yu tek canavarlı kamplarda (Gromp ve tılsımlar) duvara doğru kullanarak daha hızlı temizle."
+    ]
+   },
+   {
+    "evre": "Form öncesi baskınlar",
+    "yap": [
+     "E ile duvarların içinden beklenmedik açılardan baskın yap.",
+     "Hedef forma göre rakiplere vur: menzilliye vurmak mavi, yakın dövüşçüye vurmak kırmızı küre verir."
+    ]
+   },
+   {
+    "evre": "Form sonrası",
+    "yap": [
+     "Rakip takımda 2-3 kırılgan hedef varsa mavi, tank ağırsa kırmızı formu seç.",
+     "Formu aldığında hemen takip et ve güç sıçramanı kullan."
+    ]
+   }
+  ],
+  "dalga": [
+   "Küreler oyun ilerledikçe daha hızlı dolar; 10. dakikadan sonra hızlanır.",
+   "Mavi form küreleri kırmızıya göre daha hızlı birikir.",
+   "Zaman içinde süren hasarlar ve İlk Vuruş küre vermez.",
+   "Haritanın dış duvarlarından yürüyerek koridorlara daha hızlı ulaş."
+  ],
+  "takas": [
+   {
+    "ad": "R ile kaçınma",
+    "aciklama": "R, hasar verdiğin bir rakibin bedenine girer; bu sırada hedeflenemezsin ve tehlikeli yetenekleri atlatabilirsin."
+   },
+   {
+    "ad": "Q duvar iptali",
+    "aciklama": "Q'yu duvara doğru kullanmak atılım animasyonunu kısaltır ama hasarı yine verir."
+   },
+   {
+    "ad": "E iyileşme",
+    "aciklama": "E ile duvardayken iyileşirsin; Gölge Suikastçı formunda hız ve yavaşlatma bağışıklığı da alırsın."
+   },
+   {
+    "ad": "Saldırı - Q",
+    "aciklama": "Saldırı isabet eder etmez Q kullanarak saldırı animasyonunu iptal et."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Darkin tam saldırı",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W ile kaldır, saldır, Q, saldır; gerektiğinde R ile gir ve çıkışta W - saldırı - Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Suikastçı tam saldırı",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "E ile yaklaş, W ve Q, saldır; öldüremiyorsan R, çıkışta Q - saldırı - W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Suikastçı dalış",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Form aldıktan sonra arka hatta dalmak için W - Q - saldırı - R - Q.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Dürt ve kaç",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "Mavi formda W'yi kullanırken hemen geriye Q at: hem hasar verirsin hem de gelen yeteneklerden kaçarsın.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q duvar iptali",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q'yu duvara doğru kullanırsan atılım animasyonu kısalır ve hasar hızlanır; savaşta ve kamplarda işe yarar.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Saldırı - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Saldırı isabet eder etmez Q kullanarak saldırı animasyonunu iptal et.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Sıçra",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E içindeyken Sıçra ile duvara girerek kaçış şansını artır.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q büyü kalkanı",
+    "aciklama": "Q iki hasar verdiği için büyü kalkanı yalnızca birini engeller.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Duvar içinde W",
+    "aciklama": "Duvarın içindeyken W kullanabilirsin.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "R içinde Çarpma",
+    "aciklama": "R içindeyken Çarpma kullanabilirsin.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Q hızla uzar",
+    "aciklama": "Q atılım hızı ve menzili hareket hızınla artar; E hızı son anda bir öldürme için Q menzilini uzatabilir.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Kırmızı tılsım hilesi",
+    "aciklama": "Riskli bir strateji: rakip kırmızı tılsımı alırken onların raptorlarından başlayıp E'yi açar ve kırmızı tılsımı Çarpma ile çalabilirsin.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Erken istilacı orman oyuncuları",
+     "plan": "Form öncesi zayıfsın; istilaya karşı dikkatli ol ve takımınla koordineli hareket et."
+    },
+    {
+     "sampiyon": "Uzaklaştıran menzilliler (Darkin)",
+     "plan": "Darkin formu kolayca uzaklaştırılır; ön hatta kal."
+    },
+    {
+     "sampiyon": "Sert kontrol",
+     "plan": "Sert kontrol E süresini bitirir; dikkatli kullan."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kırılgan arka hatlar",
+     "plan": "Mavi formla yanlardan dalıp öldür."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Mavi formda yanlardan dal ve arka hattı öldür.",
+   "Darkin formunda ön hatta kal ve uzun savaşta iyileş.",
+   "R'yi hem hasar hem de tehlikeli yeteneklerden kaçmak için kullan.",
+   "E ile duvarlardan beklenmedik açılardan gir."
+  ],
+  "makro": [
+   "Form için hangi rakiplere vurduğuna dikkat et.",
+   "E ile benzersiz baskın açıları yarat.",
+   "Formu rakip takımın yapısına göre seç."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q duvar",
+    "hedef": "Antrenman Modu'nda Q'yu duvara doğru kullanarak animasyonu kısaltmayı alıştır."
+   },
+   {
+    "adim": "2. Temizlik",
+    "hedef": "Q duvar iptaliyle hızlı orman temizliğini alıştır."
+   },
+   {
+    "adim": "3. E rotaları",
+    "hedef": "Duvar içinden baskın rotalarını öğren."
+   },
+   {
+    "adim": "4. R kaçınma",
+    "hedef": "Tehlikeli yetenekleri R ile atlatmayı alıştır."
+   },
+   {
+    "adim": "5. Gerçek maç",
+    "hedef": "İlk 10 maçta form seçimine ve küre toplamaya odaklan."
+   }
+  ],
+  "hatalar": [
+   "Rakip takıma uymayan formu seçmek.",
+   "Form öncesi riskli çatışmalara girmek.",
+   "E içindeyken sert kontrolle yakalanmak.",
+   "R'yi erken kullanıp tehlikeli yeteneklere açık kalmak."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kayn",
+    "url": "https://wiki.leagueoflegends.com/Kayn"
+   },
+   {
+    "ad": "League of Legends Wiki: Kayn Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kayn/Strategy"
+   },
+   {
+    "ad": "r/KaynMains: All the Kayn small tricks I know",
+    "url": "https://www.reddit.com/r/KaynMains/comments/10pe3vr/all_the_kayn_small_tricks_i_know/"
+   },
+   {
+    "ad": "Simple efficient Kayn guide by Ractick (Tacter)",
+    "url": "https://tacter.com/lol/guides/simple-efficient-kayn-guide-from-master-1m-mastery-ractick-c9c212f4"
+   },
+   {
+    "ad": "Skill Capped: Kayn Jungle Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kayn/jungle"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Forumlar, üst düzey oyuncu rehberleri ve wiki karşılaştırılarak derlendi; Zeta Coach tarafından kendi cümleleriyle yazıldı. Kombo ve ipuçlarının yanındaki 📎 işareti dayandığı kaynağı açar. Sayısal değerler yamayla değişebilir."
+ }
+}

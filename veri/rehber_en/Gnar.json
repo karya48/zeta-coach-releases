@@ -1,0 +1,338 @@
+{
+ "id": "Gnar",
+ "yama": "26.24",
+ "kit": "6641930ffb7a9d33",
+ "kimlik": "A fighter who transforms from small and fast Mini Gnar into giant Mega Gnar as he builds up Rage.",
+ "plan": [
+  "Passive: You generate Rage in combat; when Rage is full, your next ability transforms you into Mega Gnar. Controlling the transformation timing is the key to mastering Gnar.",
+  "Mini Gnar Q throws a boomerang that slows; catching the boomerang refunds cooldown. Mini Gnar W: every third hit on the same enemy deals bonus damage based on max health and grants move speed.",
+  "Mini Gnar E leaps; if you land on a unit, you bounce further (if it's an enemy, you deal damage and slow them).",
+  "Mega Gnar R knocks back nearby enemies; those hit into walls are stunned and take bonus damage."
+ ],
+ "kombolar": [
+  {
+   "ad": "Mini trade",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Slow with boomerang and trigger the third hit bonus with auto attacks; don't forget to catch the boomerang.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Transform engage",
+   "tuslar": [
+    "E",
+    "R",
+    "W"
+   ],
+   "aciklama": "Leap near the enemy with E as your Rage fills, knock them into a wall with R while transforming into Mega Gnar, then stun with Mega W.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Bounce escape",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "In Mini form, casting E on a minion or monster allows you to bounce further; very useful for escaping.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Rage management",
+   "aciklama": "Delay using abilities when Rage is about to fill to avoid wasting Mega form at the start of combat; transform at the right moment."
+  },
+  {
+   "baslik": "Wall R",
+   "aciklama": "Knocking enemies into a wall with Mega R stuns them; try to set up fights near terrain."
+  },
+  {
+   "baslik": "Catching boomerang",
+   "aciklama": "Catching the boomerang significantly reduces its cooldown; walk into its return path in lane."
+  },
+  {
+   "baslik": "Mini escape",
+   "aciklama": "You can kite and avoid being chased using Mini Gnar's range and speed; disengage as soon as Mega form ends."
+  }
+ ],
+ "hatalar": [
+  "Building up Rage randomly and wasting Mega form at the wrong time.",
+  "Using Mega R in open areas where there are no walls.",
+  "Poking without catching the boomerang."
+ ],
+ "guc": [
+  "Level 6: Teamfight control with Mega R.",
+  "Lane pressure with first item.",
+  "Well-timed transformation in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Gnar is a laner who transforms from a small, mobile ranged form (Mini Gnar) into a large melee form (Mega Gnar) as he builds up Rage. Rage builds as he deals and takes damage; at 100 Rage, your next ability transforms you into Mega Gnar, or you automatically transform after a short duration. In Mini Gnar, Q throws a returning boomerang (catching it reduces cooldown), W passively deals max health damage and grants movement speed on every third hit, and E leaps, bouncing off a unit's head to travel further. In Mega Gnar, W is an AoE stun, E is an AoE damage landing, and R knocks enemies in a direction, stunning those who hit a wall.",
+   "zorluk": "Hard",
+   "ogrenme": "Poking by triggering W's three stacks with Q and auto attacks in Mini Gnar, along with charging your Rage bar before fights, are the first steps.",
+   "tavan": "A master Gnar maintains Rage around 80-90 to time the transformation precisely when desired, freezes the wave to manage Rage, transforms inside brushes to throw enemies into walls with R, extends distance with Flash after Mini Gnar E, and engages via double-bounce by transforming with E.",
+   "guclu": [
+    "Crushes immobile juggernauts/melee champions with kiting and poke in Mini form",
+    "AoE stun and teamfight initiation with R in Mega form",
+    "Max health damage with W; effective against tanks",
+    "Strong escape with E and safety against ganks"
+   ],
+   "zayif": [
+    "Rage management is difficult; transformation sometimes happens at bad moments",
+    "Short early range and weak wave clear in Mini form",
+    "Dashing opponents catch Mini Gnar",
+    "Vulnerable to ganks if E is wasted"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Early range is short (400); last hitting and kiting can be tricky. Poke immobile melee champions with Q and W."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Wall slam and kill opportunities with Mega Gnar's R."
+   },
+   {
+    "evre": "First item",
+    "durum": "güçlü",
+    "not": "Poke and dueling power increase; you can force opponents back to base frequently."
+   },
+   {
+    "evre": "Mid and late game",
+    "durum": "güçlü",
+    "not": "Mega Gnar R can turn the game around in teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Poke with Q and auto attacks; if the opponent has two W stacks, attack to trigger the third.",
+     "Save E until the opponent or jungler moves in."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Watch your Rage bar: force fights when near transformation, delay them otherwise.",
+     "Keep Rage around 80-90 when under gank threat so you can transform immediately if they engage."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Lure the opponent near brushes, transform into Mega Gnar, and throw them into walls with R.",
+     "Deal AoE damage and stuns with W and E in Mega Gnar."
+    ]
+   }
+  ],
+  "dalga": [
+   "Mini Gnar's wave clear is weak; hit multiple minions with Q and trigger W stacks by auto attacking them.",
+   "Freeze the wave when necessary to preserve Rage.",
+   "Clear waves quickly in Mega Gnar.",
+   "Save E when under gank threat."
+  ],
+  "takas": [
+   {
+    "ad": "W three stacks",
+    "aciklama": "Three hits on the same target trigger W: magic damage based on max health and bonus movement speed. Q's first hit also counts as a stack."
+   },
+   {
+    "ad": "Catch the boomerang",
+    "aciklama": "If you catch Q, its cooldown is significantly reduced; calculate its return trajectory."
+   },
+   {
+    "ad": "Rage management",
+    "aciklama": "Rage begins decaying after 13 seconds out of combat. After transforming back, Mini Gnar cannot gain Rage for 15 seconds; factor this into your plans."
+   },
+   {
+    "ad": "Transform ability",
+    "aciklama": "Most players transform with E (Hop followed by Crunch landing); but instantly transforming with W to stun when needed is also effective."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Mini trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Slow and apply a stack with Q, trigger W with two auto attacks.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Transform engage",
+    "tuslar": [
+     "E",
+     "E",
+     "W",
+     "R",
+     "Q"
+    ],
+    "aciklama": "When Rage is full, jump with Mini E and land with Mega E, stun with W, throw into a wall with R, finish with Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Brush R",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Lure the opponent into a brush, transform and throw into a wall with R, finish with W and Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "E",
+     "F"
+    ],
+    "aciklama": "Extend distance with Flash after the second bounce on Mini Gnar.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Ability during Crunch",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "Mega Gnar can buffer the next ability during Crunch's cast time; press W immediately after E.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Rage at 80-90",
+    "aciklama": "Keep Rage around 80-90 when under gank threat in lane; this allows you to transform whenever you want without accidentally transforming early.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R with Flash",
+    "aciklama": "In Mega Gnar, Flash behind the enemy to knock them into your team or a wall with R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "On-hit effects and Rage",
+    "aciklama": "Bonus Rage from attacks is considered an on-hit effect and is also triggered by Runaan's Hurricane and Guinsoo's Rageblade.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Veigar's wall",
+    "aciklama": "In Mega form, if enemies hit structures like Veigar's cage, you don't need a wall to stun them with R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Watch out for Poppy",
+    "aciklama": "Poppy's W stops your E bounce and escape.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı dövüşçüler",
+     "plan": "Save E for escaping against enemies who can close the gap on you."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "Her W cancels your bounce; use E while her W is on cooldown."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Mordekaiser",
+     "plan": "Immobile; poke from range with Mini Gnar and kite."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Immobile; poke with Q and W, dodge his Q with E."
+    },
+    {
+     "sampiyon": "Gragas",
+     "plan": "If you dodge his E, you can chase him down or disengage."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Force teamfights when transformation is near; delay fighting otherwise.",
+   "Look for angles to slam the enemy team into walls in Mega Gnar.",
+   "Poke from a safe distance in Mini Gnar and melt tanks with W.",
+   "Communicate your transformation timing to your team."
+  ],
+  "makro": [
+   "Plan your Rage bar around teamfights.",
+   "Apply side lane pressure as Mini Gnar, join fights as Mega Gnar.",
+   "Try to stack Rage before objective fights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Catching Boomerang",
+    "hedef": "Practice throwing Q and catching its return in Practice Tool."
+   },
+   {
+    "adim": "2. W Stacks",
+    "hedef": "Practice triggering W with Q and auto attacks."
+   },
+   {
+    "adim": "3. Transformation",
+    "hedef": "Transform with E at max Rage and follow up with W and R."
+   },
+   {
+    "adim": "4. Wall R",
+    "hedef": "Learn the angles to knock target dummies into walls."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on building up Rage before fighting in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Transforming back into Mini Gnar mid-fight and becoming vulnerable.",
+   "Transforming at a meaningless moment when Rage is full.",
+   "Wasting E offensively and leaving yourself vulnerable to ganks.",
+   "Neglecting to catch the boomerang."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Gnar",
+    "url": "https://wiki.leagueoflegends.com/Gnar"
+   },
+   {
+    "ad": "Diamond Gnar Guide by Thing in the Ice (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-1-diamond-gnar-guide-thing-in-the-ice-gnar-otp-546377"
+   },
+   {
+    "ad": "Detailed Guide for Every Lane (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-3-detailed-guide-for-every-lane-608860"
+   },
+   {
+    "ad": "Gnar Top Lane OTP Guide (Tacter, PhoenixKola)",
+    "url": "https://www.tacter.com/lol/guides/gnar-6a3321b4"
+   },
+   {
+    "ad": "Mobalytics: Gnar Top Guide",
+    "url": "https://mobalytics.gg/lol/champions/gnar/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the underlying source. Numerical values are subject to change with patches."
+ },
+ "kaynak": "844e98ee755b69a9"
+}

@@ -1,0 +1,342 @@
+{
+ "id": "DrMundo",
+ "yama": "26.24",
+ "kit": "e3a697c4fc5f9205",
+ "kimlik": "A tank who pokes with his cleaver dealing a portion of the target's current health and keeps marching forward with massive health regeneration.",
+ "plan": [
+  "Passive: Resists the first immobilizing effect that hits you; instead, you lose health and drop a canister nearby. Picking up the canister restores health and reduces the passive cooldown. Your health regen is also very high.",
+  "Q (cleaver) deals damage based on the first hit target's current health and slows; if it hits a champion or monster, you gain back more health.",
+  "W continuously deals damage around you and stores a portion of incoming damage as grey health; reactivating it detonates it, and if it hits a champion, you recover a larger portion of grey health.",
+  "R grants maximum health, movement speed, and regeneration based on missing health; at rank 3, healing increases with the number of nearby enemy champions."
+ ],
+ "kombolar": [
+  {
+   "ad": "Poke",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Throw Q at the enemy in lane; since it deals damage based on current health, it is strongest at the start of a trade.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Turn on W, slow with Q, deal damage with auto attacks and E; detonate W near a champion to recover grey health.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "R",
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Gain max health and movement speed with R to march into the frontline, manage grey health with W.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Pick up the canister",
+   "aciklama": "If you pick up the canister dropped by your passive, you regain health and your passive refreshes faster; walk towards the canister during fights."
+  },
+  {
+   "baslik": "Detonate W on a champion",
+   "aciklama": "The grey health restored by W is significantly higher if the explosion hits a champion."
+  },
+  {
+   "baslik": "E scales with missing health",
+   "aciklama": "E's damage increases with your missing health; an E-empowered attack at low health is your strongest strike."
+  },
+  {
+   "baslik": "Q everywhere",
+   "aciklama": "You also regain health when last hitting minions with Q; use Q for last hitting in lane."
+  }
+ ],
+ "hatalar": [
+  "Detonating W away from champions and wasting grey health.",
+  "Forgetting to pick up the canister.",
+  "Activating R at full health and wasting its value."
+ ],
+ "guc": [
+  "Level 6: A walking tank with R.",
+  "Very high regeneration after buying health items.",
+  "Late game: hard-to-stop frontline."
+ ],
+ "iptaller": [
+  {
+   "ad": "Auto attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Blunt Force Trauma"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Dr. Mundo is a tank-juggernaut who becomes almost unkillable in the late game thanks to his massive health regeneration and durability. His passive resists the first immobilizing effect and drops a canister; collecting the canister restores health. Q deals damage based on current health and slows, W converts a portion of damage taken into recoverable grey health, E resets his auto attack and scales with missing health while being able to knock back minions or monsters into enemies, and R grants huge health and regeneration. His early game is weak; he scales to dominate side lanes and teamfights from mid game onward.",
+   "zorluk": "Easy",
+   "ogrenme": "Last hitting and poking from range with Q, using E after auto attacks, and timing W during heavy incoming damage are the first steps.",
+   "tavan": "A master Mundo times W during the enemy's highest damage burst (e.g., Sett W, Darius R), uses R first at low health before detonating W to reclaim grey health most efficiently, knocks back minions or monsters with E to damage enemies from range, and applies solo side lane pressure.",
+   "guclu": [
+    "Nearly unkillable durability in the late game",
+    "Safe ranged poke and last hitting with Q",
+    "Immunity to the first immobilizing effect via passive",
+    "Strong waveclear with E"
+   ],
+   "zayif": [
+    "Very weak early game",
+    "Enemies dealing percent health damage (Fiora, Sett, Gwen, Vayne) melt him",
+    "Grievous Wounds effects cut his regeneration",
+    "Limited mobility and crowd control"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf",
+    "not": "You lack fighting power against most opponents; poke with Q and E, keep the wave on your side."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta",
+    "not": "R increases health regeneration and durability; you can start taking duels."
+   },
+   {
+    "evre": "First tank items",
+    "durum": "güçlü",
+    "not": "As your health pool grows, R regeneration increases; side lane pressure begins."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "You can charge into the middle of teamfights and reach the enemy backline."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Keep the wave close to your side; if you push, the opponent will initiate trades or freeze you out.",
+     "Last hit from distance with Q; if you kill a minion with Q, its full health cost is refunded.",
+     "If the enemy pressures you, poke with Q and step back."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Auto attack first, then E: E resets your attack timer; always land a basic attack first for extra damage.",
+     "Save W for the opponent's main damage combo."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Regenerate massive health in a short time with R; if at low health, cast R first then use W.",
+     "Don't force plays until you scale; focus on farming."
+    ]
+   }
+  ],
+  "dalga": [
+   "You can clear waves quickly with E; you can stop side-lane pushers.",
+   "Keep the wave close to your tower in the early game.",
+   "Last hit from range with Q in tough matchups.",
+   "From mid game onward, push side lanes and force the enemy to send two champions to stop you."
+  ],
+  "takas": [
+   {
+    "ad": "W timing",
+    "aciklama": "W converts most of the damage taken in the first 0.75 seconds into grey health; time W to match a burst damage moment (Sett W, Volibear E, fully charged Gwen Q, Darius R, Jax combo)."
+   },
+   {
+    "ad": "Auto - E",
+    "aciklama": "E resets the attack timer and scales with missing health; land a basic attack first, followed immediately by E."
+   },
+   {
+    "ad": "Q poke",
+    "aciklama": "Q deals magic damage based on current health and slows; if it hits, a portion of the health cost is refunded."
+   },
+   {
+    "ad": "Canister pickup",
+    "aciklama": "Passive resists the first immobilizing effect and drops a canister; pick up the canister, if the opponent steps on it, it gets destroyed."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Slow with Q, approach, auto attack and reset with E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Defensive trade with W",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "W"
+    ],
+    "aciklama": "Activate W when the enemy starts their combo, trade back with auto - E, and press W again to reclaim grey health.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Low health recovery",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "When low on health and holding grey health, activate R first, then detonate W; grey health is reclaimed much more efficiently under R's boost.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E resets attack",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E resets your basic attack timer; use E immediately after an auto attack in every trade.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E knockback",
+    "aciklama": "Hitting a minion or monster with E knocks it backward, dealing damage to enemies hit; use it to reach enemies hiding behind minions.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q last hit refund",
+    "aciklama": "Killing a minion with Q refunds its full health cost; farm with Q in difficult matchups.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Beware percent damage",
+    "aciklama": "Enemies like Fiora, Sett, Gwen, or champions with percent health damage like Kai'Sa, Kog'Maw, Brand will melt you despite your high health; fight carefully against them.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Stop side lane pushers",
+    "aciklama": "Thanks to E's waveclear, you can single-handedly stall side lane pushers.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Beware Trundle",
+    "aciklama": "Trundle's R steals a portion of your bonus health; your durability drops significantly in this matchup.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Fiora",
+     "plan": "Melts you with true and percent health damage; farm from range with Q, do not duel."
+    },
+    {
+     "sampiyon": "Gwen",
+     "plan": "Has high percent health damage; save W for her fully charged Q."
+    },
+    {
+     "sampiyon": "Sett",
+     "plan": "His W deals massive damage; time your Mundo W to match his W."
+    },
+    {
+     "sampiyon": "Trundle",
+     "plan": "His R steals your bonus health; avoid extended trades."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Poke with Q in the early game; once scaled, you are extremely tanky against him."
+    },
+    {
+     "sampiyon": "Rumble",
+     "plan": "Match his magic damage with your regeneration and W."
+    },
+    {
+     "sampiyon": "Udyr",
+     "plan": "Outlast him in extended trades thanks to your regeneration."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Dive into the middle of teamfights to draw enemy focus and abilities.",
+   "Activate R at the start of the fight; reach the backline with the extra regen and movement speed.",
+   "Save W for heavy burst damage moments.",
+   "Watch out for Grievous Wounds effects; retreat while under these effects."
+  ],
+  "makro": [
+   "Focus on farming in the early game, wait to scale.",
+   "From mid game onward, push side lanes and generate pressure.",
+   "As Jungle Mundo, secure Dragon and Rift Herald with E and R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q last hitting",
+    "hedef": "In Practice Tool, last hit minions from distance using Q."
+   },
+   {
+    "adim": "2. Auto - E",
+    "hedef": "Practice using E immediately after a basic attack."
+   },
+   {
+    "adim": "3. W timing",
+    "hedef": "Practice timing W to absorb burst damage moments."
+   },
+   {
+    "adim": "4. R - W",
+    "hedef": "Practice activating R first then detonating W at low health."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on not forcing plays in the early game and keeping the wave on your side."
+   }
+  ],
+  "hatalar": [
+   "Fighting against strong opponents in the early game.",
+   "Activating W randomly so it is unavailable during burst damage moments.",
+   "Detonating W before R at low health.",
+   "Staying in fights while suffering from Grievous Wounds."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Challenger Dr. Mundo Top Guide by Federals1 (MOBAFire, 26.23)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-challenger-dr-mundo-top-guide-642014"
+   },
+   {
+    "ad": "In-depth Dr. Mundo Masterclass by Bonkk (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/652112"
+   },
+   {
+    "ad": "Dr. Mundo Top Lane OTP Guide (Tacter, PhoenixKola)",
+    "url": "https://tacter.com/lol/guides/dr-mundo-6da4538c"
+   },
+   {
+    "ad": "Mobalytics: Dr. Mundo Top guide",
+    "url": "https://mobalytics.gg/lol/champions/drmundo/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-level player guides, and the wiki; written by Zeta Coach in own words. The 📎 icon next to combos and tips opens the source it is based on. Numerical values may change with patches."
+ },
+ "kaynak": "36ef4fb90abb6bfc"
+}

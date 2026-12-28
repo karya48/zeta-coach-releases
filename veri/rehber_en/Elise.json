@@ -1,0 +1,345 @@
+{
+ "id": "Elise",
+ "yama": "26.24",
+ "kit": "633230a1e7e9eb41",
+ "kimlik": "A jungler who swaps between human and spider form, stuns with Cocoon and bursts targets with her spiderlings.",
+ "plan": [
+  "Passive: in human form, every ability that hits an enemy readies a dormant spiderling. In spider form, your attacks deal bonus magic damage and heal you.",
+  "Human Q deals damage based on the target's current health; Human W sends out an exploding spider; Human E (Cocoon) stuns and reveals the first enemy it hits.",
+  "R switches between the two forms; when you turn into a spider, your dormant spiderlings are summoned.",
+  "Spider form has its own Q (bite), W (attack speed) and E (Rappel); each form has separate cooldowns."
+ ],
+ "kombolar": [
+  {
+   "ad": "Classic gank",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Stun with Cocoon, use human Q and W, switch to spider, add spider Q and W, and finish with attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Rappel dive",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "In spider form, use E to rise up, become untargetable and drop next to the enemy; use it to catch a fleeing target.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fast burst",
+   "tuslar": [
+    "Q",
+    "W",
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Switch to spider right after your human damage abilities; using both forms' abilities deals the most damage.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Rappel escape",
+   "aciklama": "You're untargetable while rising with spider E; use it to dodge incoming abilities and tower shots."
+  },
+  {
+   "baslik": "Save your Cocoon",
+   "aciklama": "Cocoon is your most important ability; if you miss it in a gank, avoid risky engages."
+  },
+  {
+   "baslik": "Spiderling count",
+   "aciklama": "More ability hits in human form means more spiderlings in spider form."
+  },
+  {
+   "baslik": "Form cooldowns",
+   "aciklama": "While swapping forms, keep track of whether the other form's abilities are on cooldown."
+  }
+ ],
+ "hatalar": [
+  "Missing Cocoon and diving in anyway.",
+  "Sticking to one form and not using the other form's abilities.",
+  "Not saving Rappel for an escape."
+ ],
+ "guc": [
+  "Level 3: strong early gank pressure with Cocoon.",
+  "Tower dives after level 6.",
+  "Burst once you have your first ability power item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W the moment your basic attack lands: it resets your attack timer, so your next attack comes without waiting. Don't wait for the attack's follow-through animation. This is the spider form W (Skittering Frenzy). Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Skittering Frenzy"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Elise is a jungler who swaps between human and spider form, dominates the early game and snowballs it with tower dives. In human form, Q deals damage based on current health, W sends an exploding spider and E (Cocoon) stuns and reveals the first enemy it hits; every human ability that lands readies a spiderling. In spider form, Q deals damage based on missing health and leaps to the target, W grants attack speed and healing, and E (Rappel) lifts you into the air, untargetable, before you drop onto a target. She wins through the pressure she creates early.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are landing Cocoon, then switching forms to attack with your spiderlings, and using Rappel both to engage and to escape.",
+   "tavan": "A skilled Elise drops human W next to herself and then leaps onto the target with spider Q so the W spider jumps to the target too, dodges abilities and tower shots with Rappel, dives towers at level 3 and keeps harassing the enemy jungler throughout the early game.",
+   "guclu": [
+    "One of the strongest early-game gank and tower-dive junglers",
+    "Long-range stun with Cocoon",
+    "Untargetability with Rappel: dodge abilities and tower damage",
+    "Human Q deals real damage even to tanks"
+   ],
+   "zayif": [
+    "Falls off in the late game",
+    "Rappel has a long cooldown; you're vulnerable after using it",
+    "Gank power drops sharply if Cocoon misses",
+    "Mechanically demanding; needs constant swapping between forms"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 3",
+    "durum": "çok güçlü",
+    "not": "Strong ganks and tower dives with three abilities."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "More spiderlings and higher burst damage."
+   },
+   {
+    "evre": "First magic penetration items",
+    "durum": "güçlü",
+    "not": "You melt squishy targets with a single combo."
+   },
+   {
+    "evre": "Late game",
+    "durum": "zayıf-orta",
+    "not": "Your impact drops; shift to picking with Cocoon and shredding tanks."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Clear quickly and look for a gank or tower dive at level 3.",
+     "Send your spiderlings in front against jungle camps to keep your health up."
+    ]
+   },
+   {
+    "evre": "Gank",
+    "yap": [
+     "Stun with E in human form, follow up instantly with W and Q; then switch to spider form with R, leap in with spider Q and finish with attacks and W.",
+     "From spider form, Rappel onto the enemy or a nearby minion, switch back to human form with R and throw Cocoon immediately."
+    ]
+   },
+   {
+    "evre": "Tower dive",
+    "yap": [
+     "Drop tower aggro with Rappel: the tower can't target you while you're in the air; let your laner take the tower aggro.",
+     "If the enemy uses Flash, follow them with Rappel."
+    ]
+   }
+  ],
+  "dalga": [
+   "Keep ganking lanes in the early game and steal the enemy jungler's camps.",
+   "You're not a farming jungler; try to break the game open before 20 minutes.",
+   "If you burned the enemy's Flash, come back to the same lane within 5 minutes.",
+   "Use Cocoon picks and Rappel for a safe escape around objectives."
+  ],
+  "takas": [
+   {
+    "ad": "Human Q first",
+    "aciklama": "Human Q deals damage based on current health; use it at the start of a fight. Spider Q deals damage based on missing health; use it to finish the combo."
+   },
+   {
+    "ad": "Spiderlings",
+    "aciklama": "When your human abilities hit an enemy or a camp, a spiderling is readied and appears when you switch to spider form; you can summon as many spiderlings as your R rank."
+   },
+   {
+    "ad": "Untargetable with Rappel",
+    "aciklama": "You're untargetable during Rappel; dodge dangerous abilities and tower damage. The second cast of Rappel can be used even while you're crowd controlled."
+   },
+   {
+    "ad": "Cocoon vision",
+    "aciklama": "Cocoon stuns the enemy it hits and reveals them unless they're invisible."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic gank",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Cocoon, W and Q in human form; switch to spider form with R, leap in with spider Q, finish with an attack and W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Rappel engage",
+    "tuslar": [
+     "R",
+     "E",
+     "R",
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "In spider form, Rappel onto the enemy or a minion, switch to human form with R and immediately throw Cocoon, then W, Q and an attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Jumping spider",
+    "tuslar": [
+     "W",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "In human form, drop W next to or behind yourself, switch to spider form with R and leap onto the target with spider Q: the W spider jumps straight to the target too.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Form swap",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "Switch to spider form with R right after Cocoon; the form swap has no cast time, so the combo continues without interruption.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Drop tower aggro",
+    "aciklama": "When diving, rise into the air with Rappel to shake off the tower's aggro; let your laner or minions take the tower shots.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Tank camps with spiderlings",
+    "aciklama": "Send your spiderlings ahead on jungle buffs; your health stays high and you're ready to gank.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rappel over walls",
+    "aciklama": "Use Rappel on minions or monsters behind walls to gank from unexpected angles.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Cocoon starts combat",
+    "aciklama": "Cocoon puts you in combat even though it deals no damage; use it knowing that.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Revisit",
+    "aciklama": "If the enemy burned Flash, come back to the same lane within a few minutes.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Güçlü erken düellocular",
+     "plan": "Don't duel opponents like Lee Sin or Xin Zhao; win through ganks."
+    },
+    {
+     "sampiyon": "Tanklı takımlar",
+     "plan": "Shred tanks with human Q; try to end the game before it goes late."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Çiftçi ormancılar",
+     "plan": "Steal their camps and leave them behind with early ganks."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Catch a key carry with Cocoon and finish them with your team.",
+   "Deal damage to divers and tanks with human Q.",
+   "Save Rappel to escape or dodge a dangerous ability.",
+   "In the late game, don't go in on the front line; take on the Cocoon pick role."
+  ],
+  "makro": [
+   "Open the game with a gank or tower dive at level 3.",
+   "Play to end the game before 20 minutes.",
+   "Control vision around objectives and create Cocoon pick opportunities."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Form swap",
+    "hedef": "In Practice Tool, make finishing your human combo and switching to spider form with R feel smooth."
+   },
+   {
+    "adim": "2. Cocoon",
+    "hedef": "Practice landing Cocoon on a moving dummy."
+   },
+   {
+    "adim": "3. Jumping spider",
+    "hedef": "Drop W beside you, leap in with spider Q and watch the W spider jump to the target."
+   },
+   {
+    "adim": "4. Rappel",
+    "hedef": "Practice dropping onto minions and monsters with Rappel, and escaping with it."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on level 3 ganks in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Missing Cocoon and continuing the gank anyway.",
+   "Spending Rappel to engage and having no escape left.",
+   "Wasting your early-game strength by farming.",
+   "Going in on the front line in the late game and dying."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Elise",
+    "url": "https://wiki.leagueoflegends.com/en-us/Elise"
+   },
+   {
+    "ad": "Rank 1 Elise Ultimate Comprehensive Guide by IMissedMyQ (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-14-challengers-ultimate-guide-to-elise-589620"
+   },
+   {
+    "ad": "Every Web A Masterpiece by Demonsedge90 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/every-web-a-masterpiece-618524"
+   },
+   {
+    "ad": "Mobalytics: Elise combos",
+    "url": "https://mobalytics.gg/lol/champions/elise/combos"
+   },
+   {
+    "ad": "WZStats: Elise guide",
+    "url": "https://wzstats.gg/lol/en/champions/elise/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "81b62a7546903430",
+ "cevirmen": "claude"
+}

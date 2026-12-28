@@ -1,0 +1,387 @@
+{
+ "id": "Fizz",
+ "yama": "26.24",
+ "kit": "5378f9fb4de6d269",
+ "kimlik": "A fish assassin who becomes untargetable by hopping onto his trident and one-shots targets with his shark R.",
+ "plan": [
+  "Passive: You can move through units and take a flat amount of reduced damage from all sources.",
+  "Q dashes through an enemy; W adds a bleed to your attacks and actively empowers your next attack.",
+  "With E, you hop onto your trident, becoming briefly untargetable; upon landing, you deal AOE damage and slow. Recasting while untargetable makes you dash again (smaller radius, no slow).",
+  "R throws a fish that attaches to the first champion hit; the farther the fish travels, the greater the slow and shark damage."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "W",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Dash in with Q, strike with W-empowered attack, and disengage with E while the enemy responds.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long-range shark",
+   "tuslar": [
+    "R",
+    "Q",
+    "W",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Cast R from as far as possible (more damage and slow), then follow up with Q, W, and E to complete the burst before the shark emerges.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Guaranteed R with E",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Hop with E and cast R before landing; makes it much harder for the enemy to dodge the fish.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Dodging with E",
+   "aciklama": "You are untargetable during E; use it to dodge the opponent's most critical ability."
+  },
+  {
+   "baslik": "R distance",
+   "aciklama": "The fish is stronger if attached from long distance; a close-range R is much weaker."
+  },
+  {
+   "baslik": "W reset",
+   "aciklama": "If a W-empowered attack kills the target, mana is refunded and its cooldown is drastically reduced; use W to last-hit in waves."
+  },
+  {
+   "baslik": "Two-stage E",
+   "aciklama": "Recasting E early lands you faster; use it to gain distance when escaping."
+  }
+ ],
+ "hatalar": [
+  "Using E for engaging and failing to dodge key spells.",
+  "Casting R from close range, reducing its damage.",
+  "Taking uncontrolled trades before Level 6."
+ ],
+ "guc": [
+  "Level 3: Strong trading with Q-W-E.",
+  "Level 6: One-shot potential with R.",
+  "Side lane assassination power with first AP item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W as soon as your auto attack lands: this ability resets your attack timer, making your next attack strike instantly. Do not wait for the attack winddown animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Seastone Trident"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Fizz is an assassin who dodges key abilities by becoming untargetable with E and one-shots squishy targets using the shark from his R. His Passive allows him to move through units and reduces incoming damage by a flat amount. Q dashes through a target and applies on-hit effects, W empowers his attack with bleed damage and adds bonus damage on subsequent attacks, E lets him hop onto his trident to become briefly untargetable and hop again with a second cast, and R throws a sticking fish that summons a shark shortly after to knock up the target. The farther the fish travels, the larger the shark becomes.",
+   "zorluk": "Medium",
+   "ogrenme": "The first step is taking short trades with Q - AA - W while saving E to escape or dodge abilities. The second step is landing a long-range R with a large shark.",
+   "tavan": "A master Fizz dodges the enemy's most critical ability with E (Katarina's daggers, Jayce's E - Q combo, Twisted Fate's stun card), masks the shark by casting R during the Q dash, extends range using Flash during E's descent, and nullifies burst damage with Zhonya's.",
+   "guclu": [
+    "Ability dodging and untargetability with E",
+    "One-shot execution capability with R",
+    "High mobility: engage and disengage with Q and E",
+    "Durability against auto-attack damage due to Passive"
+   ],
+   "zayif": [
+    "Very vulnerable while E is on cooldown",
+    "Struggles against durable opponents and heavy CC",
+    "R can be dodged with dashes or cleansed if telegraphed",
+    "Weak waveclear"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Farm safely, stick to short trades, and dodge abilities with E."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "You can one-shot squishy opponents with R."
+   },
+   {
+    "evre": "First core item",
+    "durum": "çok güçlü",
+    "not": "Burst damage and roaming potential increase significantly."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "You can one-shot squishy marksmen in teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Take E at level 1 if you can dodge enemy abilities; otherwise take W for last hitting minions.",
+     "Short trade: Q - AA - W and disengage with E."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Waiting about 2 seconds after activating W to max out its damage greatly increases your damage output; use it in extended trades.",
+     "Save E to dodge the opponent's most critical ability."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Cast R from long distance, then engage with Q or E, finishing with AA - W.",
+     "Roam to side lanes if opponents are in kill range."
+    ]
+   }
+  ],
+  "dalga": [
+   "Since your waveclear is weak, manage the wave carefully and look for roam opportunities.",
+   "If you kill a minion with W, its cooldown is reduced and mana is refunded; use it for last hitting.",
+   "Roam to side lanes after Level 6.",
+   "Keep the wave close to your tower against opponents with strong CC."
+  ],
+  "takas": [
+   {
+    "ad": "Short trade",
+    "aciklama": "Deal quick damage with Q - AA - W; use E either to engage or disengage. Q - AA - W is enough to trigger Electrocute."
+   },
+   {
+    "ad": "Dodging with E",
+    "aciklama": "You are untargetable for 0.75 seconds on E's first hop; dodge the enemy's main spell during this window."
+   },
+   {
+    "ad": "Q rules",
+    "aciklama": "Q only crosses walls if the target is on the other side, and deals no damage if the target becomes untargetable."
+   },
+   {
+    "ad": "W attack reset",
+    "aciklama": "W resets the attack timer; use W immediately after an auto attack."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E"
+    ],
+    "aciklama": "Dash in with Q, strike with AA - W, and disengage with E.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full R all-in",
+    "tuslar": [
+     "R",
+     "E",
+     "E",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Throw the shark with R, engage with E, finish with AA - W and Q upon landing.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Hidden shark",
+    "tuslar": [
+     "Q",
+     "R",
+     "E",
+     "E",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Cast R mid-Q dash to hide the R animation inside the dash. Then quickly double cast E to reach range and finish with AA - W.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Hop towards the enemy with E and Flash onto the target mid-descent before touching the ground; follow up with AA - W and Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Guaranteed R",
+    "tuslar": [
+     "Q",
+     "R",
+     "F"
+    ],
+    "aciklama": "Use R mid-Q dash and Flash onto the target during the R animation: the fish is guaranteed to hit.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R during Q",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "W and R can be used during Q dash; buffer the R animation into the dash to cast it discreetly.",
+    "kaynak": 2
+   },
+   {
+    "ad": "W attack reset",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "W resets the attack timer.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Dodging R abilities with E",
+    "aciklama": "With perfect timing, you can completely dodge major spells using E or Zhonya's.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Shark size",
+    "aciklama": "The farther the fish travels, the larger the shark becomes and the more damage it deals; cast R from maximum range whenever possible.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W healing reduction",
+    "aciklama": "W active applies Grievous Wounds (healing reduction); valuable against healing targets.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zhonya's and E",
+    "aciklama": "Nullify enemy burst damage with Zhonya's, then re-engage with E.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Alternative Flash setups",
+    "aciklama": "Flash has less value against immobile champions like Galio and Sett; Teleport can be considered in these matchups.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Galio",
+     "plan": "Resistant to magic damage and has stuns; avoid all-ins."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "Can steal your R and is durable; stick to short trades."
+    },
+    {
+     "sampiyon": "Heimerdinger",
+     "plan": "His turrets punish you; dodge his empowered W and E with your E, and avoid fighting in his turret field."
+    },
+    {
+     "sampiyon": "Jayce",
+     "plan": "Dodge his E - Q combo with E and trade back."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Twisted Fate",
+     "plan": "Dodge his gold card and Q with E; play very aggressively post-level 6."
+    },
+    {
+     "sampiyon": "Katarina",
+     "plan": "Dodge her daggers with E."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Flank and target squishy carries.",
+   "Cast R from long distance and engage as the shark emerges.",
+   "Save E to dodge enemy crowd control.",
+   "Survive with Zhonya's and re-engage."
+  ],
+  "makro": [
+   "Roam to side lanes after Level 6.",
+   "Look for flank angles; Fizz wins through angles, not head-on 1v1s.",
+   "Look for pick opportunities when enemy carries are isolated."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Short trade",
+    "hedef": "Make the Q - AA - W - E sequence fluid in Practice Tool."
+   },
+   {
+    "adim": "2. R distance",
+    "hedef": "Cast R from various distances to observe shark size scaling."
+   },
+   {
+    "adim": "3. Q - R",
+    "hedef": "Practice casting R during the Q dash."
+   },
+   {
+    "adim": "4. E - Flash",
+    "hedef": "Practice Flashing during E's descent."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on holding E to dodge the enemy's main spell."
+   }
+  ],
+  "hatalar": [
+   "Wasting E on engage, leaving yourself with no escape.",
+   "Casting R at close range, dealing low damage with a small shark.",
+   "Going all-in against durable targets with heavy CC.",
+   "Neglecting wave management despite weak waveclear."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Fizz",
+    "url": "https://wiki.leagueoflegends.com/en-us/Fizz/LoL"
+   },
+   {
+    "ad": "Saiyans' Challenger Fizz Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/589639"
+   },
+   {
+    "ad": "Rank 1 Fizz Guide (MOBAFire)",
+    "url": "https://Mobafire.com/league-of-legends/build/11-14-rank-1-fizz-nas-tp-ignite-secret-to-challenger-599855"
+   },
+   {
+    "ad": "Comprehensive Fizz Mid Lane Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/comprehensive-fizz-mid-lane-guide-410945"
+   },
+   {
+    "ad": "Mobalytics: Fizz Combos",
+    "url": "https://mobalytics.gg/lol/champions/fizz/combos"
+   },
+   {
+    "ad": "The Slippery Assassin: Fizz Midlane Guide (Dignitas)",
+    "url": "https://dignitas.gg/articles/the-slippery-assassin-fizz-midlane-guide-for-season-8"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 symbol next to combos and tips opens the corresponding source. Numerical values may change with patches."
+ },
+ "kaynak": "12162e41788532a9"
+}

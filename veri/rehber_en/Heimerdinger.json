@@ -1,0 +1,354 @@
+{
+ "id": "Heimerdinger",
+ "yama": "26.24",
+ "kit": "1fa82ff8cb0ede86",
+ "kimlik": "An inventor who sets up zones with his turrets, stuns with E and upgrades his abilities with R.",
+ "plan": [
+  "Passive: you gain move speed near allied towers and your own turrets.",
+  "Q builds a turret (it has charges); turrets attack nearby enemies and charge up over time for a powerful shot. If you go too far away, the turrets shut down after a while.",
+  "W fires rockets; every rocket that hits a champion adds charge to nearby turrets.",
+  "E throws a grenade that slows the area and stuns those in the centre. If it hits a champion, nearby turrets become fully charged.",
+  "R upgrades your next (non-R) ability: a giant turret, a rocket swarm or an upgraded grenade."
+ ],
+ "kombolar": [
+  {
+   "ad": "Turret zone",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Build your turrets close to each other and next to the wave; when the enemy approaches, they all fire together.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Stun + charge",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Stun with E (turrets become fully charged) and deal damage with W's rockets.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Upgraded burst",
+   "tuslar": [
+    "E",
+    "R",
+    "W"
+   ],
+   "aciklama": "Stun with E, upgrade W with R and deal huge damage with the rocket swarm.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Turret range",
+   "aciklama": "Don't go too far from your turrets; if you do, they shut down."
+  },
+  {
+   "baslik": "E centre",
+   "aciklama": "The stun only happens in the centre; aim right on top of the enemy."
+  },
+  {
+   "baslik": "Defensive setup",
+   "aciklama": "Building turrets in front of a tower under siege makes the enemy's siege much harder."
+  },
+  {
+   "baslik": "Choosing what to upgrade",
+   "aciklama": "Which ability you upgrade with R depends on the situation: the giant turret for zone defence, the rocket swarm for burst."
+  }
+ ],
+ "hatalar": [
+  "Spreading turrets out and letting them be destroyed one by one.",
+  "Using E without landing it in the centre.",
+  "Fighting far away from your turrets."
+ ],
+ "guc": [
+  "Early game: lane pressure with turrets.",
+  "Level 6: burst with upgraded abilities.",
+  "Zone control when sieging and defending."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Heimerdinger is a mage who controls zones and sieges with turrets he builds on the ground. His passive grants move speed near allied towers and his own turrets. Q builds up to three turrets; they fire at nearby enemies and shoot a powerful beam once charged, and shut down if you walk away. W fires rockets that converge at the cursor; every rocket that hits a champion charges nearby turrets' beams. E throws a grenade that stuns enemies hit directly, slows those around them and fully charges turret beams. R hugely empowers his next basic ability: a giant turret, a rocket storm or chain-stunning grenades.",
+   "zorluk": "Medium-hard",
+   "ogrenme": "The first steps are building turrets next to the wave so they support each other, stunning with E to charge the turret beams and poking with W.",
+   "tavan": "A master Heimerdinger spreads out or stacks his turrets depending on the enemy's area damage, builds a turret while E is in the air so the new turret gets its beam charged instantly, spends R on the right ability for the enemy and team situation, cancels R after 3 seconds when needed to keep the cooldown, and always saves at least one turret charge for fights.",
+   "guclu": [
+    "Strong zone control and sieging with turrets",
+    "Very strong lane against melee champions",
+    "Area stun with E",
+    "Versatile upgrades with R"
+   ],
+   "zayif": [
+    "Very squishy; vulnerable to assassins and dashes",
+    "Very exposed to ganks",
+    "Turrets can be destroyed quickly by area damage",
+    "Weak in open areas before his turrets are set up"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "güçlü",
+    "not": "Control the lane with turrets and punish melee champions."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Empowered abilities with R; an R - E chain or an R - W burst."
+   },
+   {
+    "evre": "Level 11",
+    "durum": "çok güçlü",
+    "not": "A second point in R greatly increases his power."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Strong at sieging and defending objectives, weak in open-field fights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Build turrets next to the wave; they prioritise your targets and anyone attacking you.",
+     "Spread your turrets out or place them to support each other depending on the enemy's area damage."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Stun with E: the turret beams charge, then poke with W.",
+     "If the enemy jungler comes to gank, stay next to your turrets and save E."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "If the enemy goes all-in, build the giant turret with R, stun with E, then Q and W.",
+     "If your jungler ganks, use the empowered E with R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Push the wave with your turrets and collect tower plates.",
+   "If the enemy roams, don't follow; push the wave and take tower plates.",
+   "Always save at least one turret charge for fights.",
+   "Build turrets around the pit before objectives."
+  ],
+  "takas": [
+   {
+    "ad": "Turret beam",
+    "aciklama": "Each W rocket that hits a champion charges the turret beams by 20%; an E hit charges them fully. Once charged, the turret fires a powerful piercing shot."
+   },
+   {
+    "ad": "Turret range",
+    "aciklama": "If you go more than about 1000 units from your turrets they shut down; fight next to your turrets."
+   },
+   {
+    "ad": "E centre",
+    "aciklama": "E stuns the enemy hit directly and slows those around them. Throw E slightly in front of the enemy so they stay in the centre."
+   },
+   {
+    "ad": "Cancelling R",
+    "aciklama": "If you press R again after 3 seconds to cancel it, the cooldown is refunded."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Stun with E, build a turret, poke with W and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Mid-air turret",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Quickly build a turret while E is in the air: if E hits, the new turret gets its beam instantly.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Defence",
+    "tuslar": [
+     "Q",
+     "Q",
+     "Q",
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Build three turrets, stun with E, build the giant turret with R, attack and W.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Throw E and Flash closer to the target, then immediately Q, W and attack.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - E teamfight",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "In teamfights, the R-empowered E stuns several enemies and charges every turret's beam.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Turret while E is in the air",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Building a turret while E is in the air also charges the new turret's beam when E hits.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Turret charges",
+    "aciklama": "Turret charges come back over time (up to 3); save at least one charge for fights.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Turret targeting",
+    "aciklama": "Turrets prioritise the target you hit and anyone attacking you; steer them by attacking the enemy.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Turret damage",
+    "aciklama": "Turrets deal half damage to structures.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Irelia",
+    "aciklama": "When Irelia goes all-in, use the giant turret with R and Q; when she jumps on you, use E point blank, then Q and W.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Fizz",
+    "aciklama": "Don't throw E while Fizz's E is up; his E and Q can dodge the grenade.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Neeko",
+     "plan": "Her E passes through minions and turrets and stuns you; be ready to escape."
+    },
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "They can destroy your turrets from range; spread your turrets out."
+    },
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "Use E when they dash in and stay next to your turrets."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "You lock down the lane with turrets and E."
+    },
+    {
+     "sampiyon": "Taliyah",
+     "plan": "When she comes close to use her E, stun her with E first, then Q and W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Build your turrets before the fight starts.",
+   "Stun several enemies with the R-empowered E.",
+   "Stay next to your turrets; walk away and they shut down.",
+   "Prefer fighting in tight spaces and objective pits."
+  ],
+  "makro": [
+   "Take tower plates quickly with your turrets.",
+   "Build turrets around the pit before objectives.",
+   "Don't walk through unwarded areas; you are very squishy."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Turret placement",
+    "hedef": "In Practice Tool, build turrets so they support the wave and each other."
+   },
+   {
+    "adim": "2. E centre",
+    "hedef": "Land E's centre on a moving dummy."
+   },
+   {
+    "adim": "3. E - Q",
+    "hedef": "Practise building a turret while E is in the air."
+   },
+   {
+    "adim": "4. Choosing R",
+    "hedef": "Try all three R upgrades and learn their differences."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on saving a turret charge for fights."
+   }
+  ],
+  "hatalar": [
+   "Spending every turret charge and having no turrets in a fight.",
+   "Walking away from your turrets and shutting them down.",
+   "Building turrets in one spot against an enemy with area damage.",
+   "Walking into unwarded areas and getting caught."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Heimerdinger",
+    "url": "https://wiki.leagueoflegends.com/Heimerdinger"
+   },
+   {
+    "ad": "In-Depth Heimerdinger Guide, Mid/Top/Bot/Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-11-in-depth-heimerdinger-guide-mid-top-bot-support-616072"
+   },
+   {
+    "ad": "Diamond Midlane Heimerdinger In-Depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/9-8-s8-s9-diamond-midlane-heimerdinger-in-depth-guide-547594"
+   },
+   {
+    "ad": "Mid-Lane Heimer Guide by thefeedski (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/mid-lane-heimer-guide-carry-to-diamond-538032"
+   },
+   {
+    "ad": "Mobalytics: Heimerdinger combos",
+    "url": "https://mobalytics.gg/lol/champions/heimerdinger/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "84dc042bea6123c3",
+ "cevirmen": "claude"
+}

@@ -1,0 +1,382 @@
+{
+ "id": "Graves",
+ "yama": "26.24",
+ "kit": "acedd34841864bf5",
+ "kimlik": "A jungle marksman whose shotgun is lethal at close range, constantly repositioning with E.",
+ "plan": [
+  "Passive: Once your shotgun runs out of ammo, you must reload. Your attacks fire 4 pellets; pellets do not pierce through units. More pellets hit when close to the enemy.",
+  "Q fires a powder round; it detonates after 1 second or immediately upon colliding with terrain, dealing damage along the path again.",
+  "W creates a smoke cloud: enemies inside are slowed and have their vision reduced.",
+  "E dashes and reloads one shell; you also gain a stack of armor and magic resist (two stacks if dashing toward an enemy champion). Each pellet hit from your attacks reduces E's cooldown.",
+  "R fires an explosive shell that recoils you backward; it deals damage to the first enemy hit, then explodes in a cone."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Perform a basic attack, close in and reload a shell with E, then fire again.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Wall Q",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Fire Q at an enemy with a wall behind them; it detonates instantly upon hitting terrain.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Burst",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "Close in with E and hit, follow up with Q and an attack, finish with R while also recoiling to a safe distance.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Close range",
+   "aciklama": "Stay close to the enemy so all pellets hit; Graves's damage drops at longer ranges."
+  },
+  {
+   "baslik": "E is defensive",
+   "aciklama": "Resistance stacks from E keep you alive; constantly use E in fights to refresh stacks."
+  },
+  {
+   "baslik": "Blind with Smoke Screen",
+   "aciklama": "W prevents enemies from seeing outside; it is a very potent fight opener against marksmen and long-range champions."
+  },
+  {
+   "baslik": "R escape",
+   "aciklama": "Because you are knocked backward when using R, it can also be used as an escape tool."
+  }
+ ],
+ "hatalar": [
+  "Attacking from long range and wasting pellets.",
+  "Losing resistance stacks by not using E for a prolonged period.",
+  "Entering a fight with empty ammo."
+ ],
+ "guc": [
+  "Levels 3-4: strong in jungle duels.",
+  "Taking over the jungle upon completing the first item.",
+  "Mid game: close-range burst damage."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Cast E the moment your basic attack hits: this ability resets your attack timer, so your next attack comes out without delay. Do not wait for the attack's end animation. E also reloads one shell. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Quickdraw"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Graves is a marksman jungler who deals massive damage at close range with his double-barrel shotgun and constantly resets his E through basic attacks. His passive grants his shotgun two shells; each attack fires multiple pellets in a cone, pellets do not pierce through units, and they knock back non-champion units. After two attacks, a lengthy reload is required. Q fires a shell; the round detonates after a delay or instantly explodes backward upon colliding with a wall to deal second-instance damage. W slows with a smoke cloud and denies outside vision to those inside. E dashes, reloads one shell, and grants an armor stack; each pellet hit from an attack reduces E's cooldown. R fires a massive blast that recoils you backward.",
+   "zorluk": "Medium-Hard",
+   "ogrenme": "Learning the Attack - E - Attack rhythm (E reloads one shell and resets the attack) and firing Q into walls for instant detonation are the first steps.",
+   "tavan": "A master Graves cancels animations by using abilities between basic attacks, avoids casting E while sitting on two shells (wasting an attack), guarantees double damage by aiming Q into walls in tight spaces, crosses walls by chaining R's recoil with E, and kites camps cleanly by pushing them back while moving without taking damage.",
+   "guclu": [
+    "Fast and healthy jungle clear",
+    "High burst damage at close range",
+    "Mobility and armor with E",
+    "Strong dueling in tight jungle corridors with Q"
+   ],
+   "zayif": [
+    "Short-range marksman; struggles against ranged opponents",
+    "Vulnerable during reload",
+    "Dependent on hitting Q and R",
+    "Damage drops against enemies stacking armor"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Fast clear and strong early skirmishing; you can invade the enemy jungler."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Execution and escape with R."
+   },
+   {
+    "evre": "First items",
+    "durum": "çok güçlü",
+    "not": "You can burst squishy targets in two basic attacks."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta-güçlü",
+    "not": "Watch your positioning in teamfights due to your short attack range."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Camp clearing",
+    "yap": [
+     "Kite camps by knocking them back with basic attacks while moving; your health remains high.",
+     "Cast Q into the wall behind the camp; it detonates instantly.",
+     "Keep refreshing your armor stacks (E) on camps."
+    ]
+   },
+   {
+    "evre": "Ganking",
+    "yap": [
+     "Slow with W, close in with E, basic attack, weave Q between attacks, attack again, finish with R.",
+     "Slow with W as the enemy flees and immediately cancel its animation with E."
+    ]
+   },
+   {
+    "evre": "Skirmishing",
+    "yap": [
+     "Deal double damage by casting Q against walls in tight jungle choke points.",
+     "Never engage without ammo; reload at least one shell with E first."
+    ]
+   }
+  ],
+  "dalga": [
+   "Invade the enemy jungler with your fast clear and steal their camps.",
+   "Clear camps while kiting backward to take minimal damage.",
+   "Deny enemy vision using Control Wards and Oracle Lens.",
+   "Set up vision around objectives in advance and stay ready to skirmish."
+  ],
+  "takas": [
+   {
+    "ad": "Attack - E - Attack",
+    "aciklama": "E reloads one shell and resets your basic attack. Do not use E with two full shells; you will waste an attack. After your first attack, use E immediately to chain into the second and third attacks."
+   },
+   {
+    "ad": "E reset",
+    "aciklama": "Each pellet hit from an attack reduces E's cooldown by 0.5 seconds; at close range, you can shave off 1.5 seconds in a single attack."
+   },
+   {
+    "ad": "Wall Q",
+    "aciklama": "If Q hits a wall, it explodes in 0.2-0.25 seconds; aim Q toward terrain against enemies near walls."
+   },
+   {
+    "ad": "E armor",
+    "aciklama": "E grants armor stacks; dashing toward an enemy champion gives two stacks. Attacks refresh the duration of these stacks."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Attack, cancel the animation and reload a shell with Q and E, then attack again.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Gank",
+    "tuslar": [
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Slow with W, close in with E, attack, weave Q between attacks, attack, and finish with R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Quick burst",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Open with W and Q, chain Attack - E - Attack, R, and a final attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Long-range execute",
+    "tuslar": [
+     "Q",
+     "E",
+     "F",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Fire Q, immediately enter range with E and Flash, attack, and execute with R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Escape",
+    "tuslar": [
+     "W",
+     "Q",
+     "E",
+     "R",
+     "F"
+    ],
+    "aciklama": "Cast W and Q, use E away; as E ends, recoil backward with R and widen the gap with Flash during R's animation.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack cancel",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E cancels the basic attack animation; use E immediately after an attack lands.",
+    "kaynak": 3
+   },
+   {
+    "ad": "W cancel",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "W's animation can be canceled with Q, E, or Flash; cast E immediately after W.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Wall E",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "Dashing into a wall with E shortens the dash animation, allowing you to attack faster against camps.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Never enter without shells",
+    "aciklama": "Do not enter a fight with empty ammo; reload while moving, then engage with E - Attack.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Crossing walls with R",
+    "aciklama": "R's recoil combined with E can be used to hop over walls.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Smoke Screen and nearsight",
+    "aciklama": "W applies nearsight even to untargetable units; spell shields block the damage and slow, but not the vision-denial cloud itself.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Extra armor stacks",
+    "aciklama": "You gain an extra armor stack if a visible enemy champion is within 1300 range in front of you during E; clones also count.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Beware of Diana",
+    "aciklama": "Enemies like Diana who can dash behind you reduce the effectiveness of your pellets; manage your positioning carefully.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Diana",
+     "plan": "Dashes behind you and deals burst damage; play carefully and save E for disengaging."
+    },
+    {
+     "sampiyon": "Zırh dizen ormancılar",
+     "plan": "Your damage falls off against picks like Rammus; focus on team skirmishes."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Erken zayıf ormancılar",
+     "plan": "Invade with your fast clear speed and steal their camps."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay right behind your frontline due to your short range.",
+   "Maintain your armor stacks with E and reset E's cooldown through attacks.",
+   "Deny enemy vision with W to disrupt targeted abilities.",
+   "Hit multiple enemies with R or use it to reposition defensively."
+  ],
+  "makro": [
+   "Invade the enemy jungle and steal camps.",
+   "Control vision and prepare for skirmishes.",
+   "Establish vision control prior to neutral objectives."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Attack - E - Attack",
+    "hedef": "Practice the Attack - E - Attack rhythm in Practice Tool."
+   },
+   {
+    "adim": "2. Wall Q",
+    "hedef": "Practice detonating Q instantly against terrain."
+   },
+   {
+    "adim": "3. Camp clearing",
+    "hedef": "Practice clearing camps by kiting and knocking them back."
+   },
+   {
+    "adim": "4. R - E",
+    "hedef": "Try hopping over walls using R recoil and E."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on not casting E while holding two shells across your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Using E with two full shells and losing an attack.",
+   "Entering fights with an empty chamber.",
+   "Firing Q into open space and causing a delayed explosion.",
+   "Stepping onto the direct frontline in teamfights."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Graves",
+    "url": "https://wiki.leagueoflegends.com/en-us/Graves"
+   },
+   {
+    "ad": "Graves Jungle 12.3 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/graves-jungle-12-3-609316"
+   },
+   {
+    "ad": "Graves Build Guide S13.18 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s13-18-graves-build-guide-628926"
+   },
+   {
+    "ad": "Top 10 Tips to Get Better at Graves (Blog of Legends)",
+    "url": "https://blogoflegends.com/2020/05/04/league-of-legends-guide-top-10-tips-graves"
+   },
+   {
+    "ad": "Mobalytics: Graves combos",
+    "url": "https://mobalytics.gg/lol/champions/graves/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-tier player guides, and wiki entries; written by Zeta Coach in his own words. The 📎 icon next to combos and tips opens the respective source. Numerical values are subject to change with patches."
+ },
+ "kaynak": "9a3b4959c78a9c87"
+}

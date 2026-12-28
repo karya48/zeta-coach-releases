@@ -1,0 +1,366 @@
+{
+ "id": "Garen",
+ "yama": "26.24",
+ "kit": "4634e4ca6370c8d0",
+ "kimlik": "Simple but effective: the sword of Demacia, with a silencing Q, a spinning E and an R that deals true damage based on missing health.",
+ "plan": [
+  "Passive: if you take no damage or enemy abilities for a while, you regenerate a percentage of your health every second; back off between trades and regenerate.",
+  "Q removes slows on you, grants move speed and makes your next attack silence.",
+  "W passively grants armor and magic resist and permanently stacks resistances as you kill units. Active W reduces damage taken and grants a shield and tenacity.",
+  "E spins your sword; the nearest enemy takes extra damage and champions hit enough times lose armor.",
+  "R executes with true damage that grows with missing health."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Silence with Q and hit, spin with E and back off before the enemy can answer.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long fight",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "W",
+    "R"
+   ],
+   "aciklama": "Deal damage with Q and E, reduce damage with W while the enemy fights back, and finish with R once their health is low.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Escape",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q removes slows and grants move speed, so it is also used for escaping.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Use R late",
+   "aciklama": "R's damage grows with missing health; don't use it before the enemy is low enough."
+  },
+  {
+   "baslik": "Recast E",
+   "aciklama": "You can recast E to end it early; spinning next to the enemy with no minions around deals more damage because the nearest-target bonus goes to them."
+  },
+  {
+   "baslik": "Lane with your passive",
+   "aciklama": "Because you regenerate quickly when you take no damage, backing off after short trades is how Garen wins lane."
+  },
+  {
+   "baslik": "Save W for their key ability",
+   "aciklama": "Use W's tenacity and damage reduction against the enemy's most important crowd control or burst."
+  }
+ ],
+ "hatalar": [
+  "Using R early and not getting the kill.",
+  "Spinning E inside minions and dealing little damage to the enemy.",
+  "Trading constantly before your passive has kicked in."
+ ],
+ "guc": [
+  "Level 1-3: strong short trades.",
+  "Level 6: execute with R.",
+  "Side-lane pressure after the first item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q the moment your basic attack lands: it resets your attack timer, so your next attack comes without delay. Don't wait for the attack's end animation. Source: LoL Wiki list of attack resets (December 2026).",
+   "dogrula": "Decisive Strike"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Garen is a simple but extremely effective fighter-tank. His passive regenerates health quickly after he takes no damage for a while. Q cleanses slows, grants move speed and silences the enemy with his next attack. W grants big damage reduction for a short time and permanent resistances. E spins to damage everyone around him; repeated hits shred armor and it can critically strike. R executes a low-health enemy with true damage. He is very strong at building side-lane pressure and punishing fed enemies with R.",
+   "zorluk": "Easy",
+   "ogrenme": "The first step is trading briefly with Q - attack - E, backing off and waiting for your passive to regenerate. The second step is timing W against the enemy's burst.",
+   "tavan": "A master Garen times Q to silence a key enemy ability (a dash or channel), lines up W with burst damage, cancels E early to go into R with a final attack, guarantees the silence with Q - Flash and plays mind games with opponents (e.g. making Jax waste his E by opening with E instead of Q).",
+   "guclu": [
+    "Simple and reliable; easy to learn",
+    "Strong lane sustain thanks to his passive",
+    "Slow cleanse and silence with Q",
+    "True damage execute with R"
+   ],
+   "zayif": [
+    "Ranged opponents (Teemo, Vayne, Quinn) make the lane hard",
+    "No escapes; no mobility apart from Q",
+    "Vulnerable to heavy crowd control",
+    "Struggles against strong fighters like Darius and Sett"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-3",
+    "durum": "güçlü",
+    "not": "Gain lane priority at level 1 with brush ambushes and aggressive trades."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Execute with R; a full Q - E - R all-in kills most opponents."
+   },
+   {
+    "evre": "First items",
+    "durum": "güçlü",
+    "not": "Side-lane pressure and dueling power increase."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "If you reach the carries, R kills them quickly."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Gain lane priority with brush ambushes and frequent trades.",
+     "Short trade: attack - Q - E and back off; let your passive regenerate your health."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Save Q to cleanse the enemy's slows.",
+     "Use W against the enemy's biggest damage spike or crowd control."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "All-in: speed up with Q, attack, E, cancel E into an attack and R.",
+     "If you are ahead, freeze the wave and deny the enemy's farm."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave quickly with Q and E.",
+   "Build side-lane pressure and force the enemy to send two people to stop you.",
+   "Control vision with Control Wards and Oracle Lens; Garen's priority is getting close to the enemy.",
+   "Back off if needed to wait for your passive; the regeneration keeps you in lane."
+  ],
+  "takas": [
+   {
+    "ad": "Q cleanse",
+    "aciklama": "Q cleanses slows and grants move speed; save it for the enemy's slow."
+   },
+   {
+    "ad": "Cancelling E early",
+    "aciklama": "You can press E again to end it early, letting you go straight into R with a final attack."
+   },
+   {
+    "ad": "W resistances",
+    "aciklama": "W grants big damage reduction at first and resistances for a short time; time it against the enemy's burst combo."
+   },
+   {
+    "ad": "Passive regeneration",
+    "aciklama": "If you take no damage for a while your passive regenerates health quickly; damage fully blocked by a shield doesn't interrupt it."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Attack, reset and silence with Q, spin with E and back off.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Speed up with Q, attack, spin with E, attack once E ends and execute with R.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "E",
+     "R"
+    ],
+    "aciklama": "Activate Q, Flash once you are in attack range, silence with the empowered attack and finish with E and R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "You can reposition by using Flash during R's animation.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q resets attacks",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q resets your attack timer; use Q right after an attack.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Cancel E",
+    "tuslar": [
+     "E",
+     "E"
+    ],
+    "aciklama": "Cancel E early and go straight into an attack and R.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q silence",
+    "aciklama": "Time Q's silence not only to engage but also to interrupt the enemy's dash or channelled ability.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q and thin walls",
+    "aciklama": "Q's dash can pass through very thin walls; on other walls it still hits the target.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Mind games",
+    "aciklama": "Against opponents like Jax, open with E to make them waste their E, then use Q.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Akali",
+    "aciklama": "If Akali lands E and starts the recast, answer with W, Q and E before she goes invisible.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Darius",
+    "aciklama": "Save Q to cleanse slows and meet his E pull with W; fight when Darius wastes Q or E.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Teemo",
+     "plan": "He pokes and blinds from range; approach through brushes and be patient."
+    },
+    {
+     "sampiyon": "Darius",
+     "plan": "Cleanse his slows with Q; fight once he wastes his Q or E."
+    },
+    {
+     "sampiyon": "Sett",
+     "plan": "His W deals huge damage; save your W for his W."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "She beats you from range; keep the wave close to your tower and ask your jungler for help."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Cho'Gath",
+     "plan": "After he misses his abilities, you can kill him with attack - E - attack - Q and Ignite."
+    },
+    {
+     "sampiyon": "Yakın dövüş tanklar",
+     "plan": "Your passive keeps you in lane and you come out ahead with short trades."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Go in from the flank and target the carries; speed up and silence with Q.",
+   "Hit several enemies with E.",
+   "Use R on a low-health carry.",
+   "Don't dive deep before the enemy's crowd control is used."
+  ],
+  "makro": [
+   "Build side-lane pressure and take towers.",
+   "Approach through brushes while controlling the enemy's vision.",
+   "Don't pick Garen first; he is stronger as a counter-pick."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Short trade",
+    "hedef": "In Practice Tool, practise the attack - Q - E combo."
+   },
+   {
+    "adim": "2. Cancelling E",
+    "hedef": "Practise cancelling E early into an attack and R."
+   },
+   {
+    "adim": "3. Q - Flash",
+    "hedef": "Guarantee the silence by Flashing with Q active."
+   },
+   {
+    "adim": "4. R threshold",
+    "hedef": "Learn at what health R kills."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on short trades and regenerating with your passive."
+   }
+  ],
+  "hatalar": [
+   "Taking long trades and missing your passive regeneration.",
+   "Spending Q on the engage and having nothing to cleanse slows.",
+   "Using W randomly.",
+   "Constantly attacking ranged opponents and getting poked."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Garen",
+    "url": "https://wiki.leagueoflegends.com/en-us/Garen"
+   },
+   {
+    "ad": "OTP Garen (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/otp-garen-613569"
+   },
+   {
+    "ad": "Aberrant Demon's Garen Top Matchups Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/aberrant-demons-garen-top-matchups-guide-611997"
+   },
+   {
+    "ad": "Garen matchup guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/620122"
+   },
+   {
+    "ad": "Mobalytics: Garen combos",
+    "url": "https://mobalytics.gg/lol/champions/garen/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "3d2df070adfa4f03",
+ "cevirmen": "claude"
+}

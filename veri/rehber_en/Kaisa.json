@@ -1,0 +1,343 @@
+{
+ "id": "Kaisa",
+ "yama": "26.24",
+ "kit": "e35d2c067cca379a",
+ "kimlik": "A Void hunter who evolves her abilities with items, bursts with plasma stacks and blinks to enemies under crowd control with R.",
+ "plan": [
+  "Passive: your attacks build plasma stacks and deal increasing bonus magic damage; allies' immobilising effects also add stacks. As you buy items, your abilities evolve.",
+  "Q fires missiles split among nearby enemies; near a single target, all the missiles go to it. With enough bonus attack damage it fires more missiles.",
+  "W is a long-range Void blast; it adds plasma stacks and reveals the first enemy hit. With enough ability power it adds more stacks, and its cooldown shortens if it hits a champion.",
+  "E grants speed and ghosting while you charge, then attack speed; attacks shorten E's cooldown. With enough bonus attack speed you also become briefly invisible.",
+  "R dashes you next to an enemy champion affected by plasma and grants you a shield."
+ ],
+ "kombolar": [
+  {
+   "ad": "Isolated Q",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q when the enemy is away from minions; all the missiles go to a single target.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long-range W",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Apply plasma stacks from range with W and reveal the enemy; afterwards you can dash in with R.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Follow-up",
+   "tuslar": [
+    "W",
+    "R",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Apply plasma with W or an ally's crowd control, dash next to them with R, then pop it with Q and attacks.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Evolution order",
+   "aciklama": "Which ability you evolve first depends on the items you buy; follow the ability indicator in the shop."
+  },
+  {
+   "baslik": "Use R to escape",
+   "aciklama": "You can also use R to escape danger: dash to the safe side of an enemy with plasma."
+  },
+  {
+   "baslik": "Allied crowd control",
+   "aciklama": "An enemy stunned by a teammate gets plasma stacks; play in sync with your jungler's ganks."
+  },
+  {
+   "baslik": "E reset",
+   "aciklama": "Attacking shortens E's cooldown; use E constantly in long fights."
+  }
+ ],
+ "hatalar": [
+  "Using Q in the middle of minions and spreading the missiles out.",
+  "Using R to dash into the middle of a crowd and die.",
+  "Buying items without knowing the evolutions."
+ ],
+ "guc": [
+  "First evolution (usually Q or E).",
+  "Level 6: follow-up and dives with R.",
+  "Mid game: teamfights with evolved abilities."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (R)",
+   "tuslar": [
+    "AA",
+    "R",
+    "AA"
+   ],
+   "aciklama": "Use R the moment your basic attack lands: it resets your attack timer, so your next attack comes without delay. Don't wait for the attack's end animation. Source: LoL Wiki list of attack resets (December 2026).",
+   "dogrula": "Killer Instinct"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kai'Sa is a mixed-damage marksman-assassin who evolves her abilities based on the items she buys and hunts isolated targets. Her passive adds Plasma stacks with attacks and W; at the fifth stack there's a big explosion based on missing health. Allies' immobilising effects add stacks too. Q rains missiles on nearby targets; if one target is alone, all the missiles go to it. W fires a long-range beam that reveals the target and adds Plasma. E grants speed while charging, then attack speed. R dashes next to an enemy with Plasma stacks and grants a shield. Q evolves with 100 bonus attack damage, W with 100 ability power and E with 100 bonus attack speed.",
+   "zorluk": "Medium-hard",
+   "ogrenme": "The first steps are throwing Q at isolated targets, popping Plasma quickly with attack - Q - attack and using R at a safe moment rather than to attack.",
+   "tavan": "A master Kai'Sa buys items while planning around evolution thresholds, plays like an assassin after E evolves by casting W while invisible and going in with R, uses Q during E's charge so missiles fill the time she can't attack, also uses R to cross walls, and combines Plasma stacks with her teammates' crowd control.",
+   "guclu": [
+    "Very high burst on isolated targets with evolved Q",
+    "Flexible engage and shield with R",
+    "Ability and playstyle flexibility through evolutions",
+    "Invisibility with evolved E"
+   ],
+   "zayif": [
+    "Weak lane before the first evolution",
+    "No real escape apart from R; E's charge takes time",
+    "Dependent on items and evolutions",
+    "Q spreads out in crowded teamfights"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf-orta",
+    "not": "Your lane is weak before the first evolution; farm safely and settle for short trades."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Follow your support's crowd control with R for kills."
+   },
+   {
+    "evre": "First evolution (usually Q)",
+    "durum": "güçlü",
+    "not": "Huge damage to isolated targets with Q."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "You can kill squishy champions with two attacks and Q."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Farm safely; Kai'Sa's early lane is weak.",
+     "Short trade: pop Plasma quickly with attack - Q - attack."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "If your support locks down an enemy, Plasma stacks build up; follow up.",
+     "Poke with W and gain vision."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "All-in: add Plasma with W, go in with R, attack - Q - attack.",
+     "Use R for follow-ups and escapes, not as your main engage tool."
+    ]
+   }
+  ],
+  "dalga": [
+   "The Q evolution also strengthens your wave clear.",
+   "Hunt isolated enemies in side lanes and at objectives.",
+   "Prefer small skirmishes over crowded teamfights.",
+   "Poke and control vision with the W evolution."
+  ],
+  "takas": [
+   {
+    "ad": "Isolated Q",
+    "aciklama": "Q deals its highest burst when all its missiles go to a single isolated target; throw it at enemies away from minions."
+   },
+   {
+    "ad": "Plasma explosion",
+    "aciklama": "The fifth Plasma stack causes a big explosion based on missing health; W adds 2 stacks (3 when evolved)."
+   },
+   {
+    "ad": "W vision",
+    "aciklama": "W reveals the champion it hits for 4 seconds; valuable against enemies who use invisibility."
+   },
+   {
+    "ad": "E charge",
+    "aciklama": "You can't attack while E charges, but you speed up; Q's missiles keep firing during E's charge."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Attack, Q and attack; fill Plasma stacks quickly.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "W",
+     "R",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Add Plasma from range with W, dash in with R, attack - Q - attack.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Invisible assassination",
+    "tuslar": [
+     "E",
+     "W",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "While invisible from the E evolution, throw W, go in with R, attack and Q.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - E",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "Press R and immediately use E; with evolved E you get a long invisible dash.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Throw Q and immediately start charging E: the missiles keep dealing damage during the time you can't attack.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Evolution thresholds",
+    "aciklama": "Q evolves with 100 bonus attack damage, W with 100 ability power and E with 100 bonus attack speed; plan your item order around the evolution you want.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Evolving while dead",
+    "aciklama": "Even if you die during the evolution, you still get it; you can also evolve an ability you haven't learned yet.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Walls with R",
+    "aciklama": "R can cross almost any wall; use it to reposition and become unreachable.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W - Flash",
+    "aciklama": "If you combine W with Flash at exactly the right time, the projectile animation passes through enemies and hits another target.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Nilah",
+    "aciklama": "Don't go in on Nilah with R; save R to escape her R.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Draven",
+     "plan": "You can't withstand his early aggression; farm safely."
+    },
+    {
+     "sampiyon": "Nilah",
+     "plan": "She's strong up close; save R for escaping."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Vayne",
+     "plan": "You reveal her with Q and W and answer her poke with your own."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Poke from behind the front line and go in with R on an isolated carry.",
+   "Use R after your team's crowd control.",
+   "Q spreads out in crowded fights; pick isolated targets if possible.",
+   "Save R for escaping when necessary."
+  ],
+  "makro": [
+   "Plan your items around evolutions.",
+   "Hunt isolated enemies in side lanes and at objectives.",
+   "Prefer small skirmishes over big teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Attack - Q - attack",
+    "hedef": "In Practice Tool, practise popping Plasma quickly."
+   },
+   {
+    "adim": "2. Isolated Q",
+    "hedef": "Send all the missiles to a dummy away from minions."
+   },
+   {
+    "adim": "3. W - R",
+    "hedef": "Add Plasma with W and go in with R."
+   },
+   {
+    "adim": "4. R walls",
+    "hedef": "Try crossing walls with R."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on not using R as your main engage."
+   }
+  ],
+  "hatalar": [
+   "Taking aggressive trades before your first evolution.",
+   "Using R as your main engage tool and dying.",
+   "Throwing Q at an enemy inside a minion cluster.",
+   "Timing E badly and getting caught while it charges."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kai'Sa",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kai%27Sa"
+   },
+   {
+    "ad": "The Ultimate Kai'Sa Guide (MOBAFire)",
+    "url": "https://www.Mobafire.com/league-of-legends/build/the-ultimate-kaisa-guide-599696"
+   },
+   {
+    "ad": "Challenger: How to play Kai'Sa like a Pro (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/challenger-or-patch-148-or-how-to-play-kaisa-like-a-pro-season-14-guide-da631b53"
+   },
+   {
+    "ad": "Best Kai'Sa Build and Guide 2026 (Dodge.gg)",
+    "url": "https://www.dodge.gg/lol/news/kaisa-build-2026"
+   },
+   {
+    "ad": "Kai'Sa Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kaisa-guide-647628"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "92f26c86c1b7f711",
+ "cevirmen": "claude"
+}

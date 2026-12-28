@@ -1,0 +1,365 @@
+{
+ "id": "Hwei",
+ "yama": "26.24",
+ "kit": "e56f2b0ab8e1cabd",
+ "kimlik": "A painter mage with three different abilities on each basic key (ten abilities in total). His mastery lies in picking the right 'painting' at the right moment.",
+ "plan": [
+  "Each key opens a subject, then you pick that subject's ability with Q, W or E. Examples: QQ, QW, QE.",
+  "Disaster (Q): QQ is a fast fireball (damage based on max health), QW is a delayed lightning bolt (damage that grows with missing health against isolated or immobile targets), QE is a path of explosions (area damage and zone control).",
+  "Serenity (W): WQ is a water current that grants speed, WW is a pool that shields allies, WE is lights that add bonus damage and mana to your next three attacks or abilities.",
+  "Torment (E): EQ is a face that fears the first enemy hit, EW is an eye that locks onto the first champion to enter and roots them, EE is a jaw that pulls enemies to its centre.",
+  "Passive: if you hit a champion with two different damaging abilities, a mark appears beneath them and explodes shortly after. R leaves an image stuck to a champion that grows, slows and finally explodes."
+ ],
+ "kombolar": [
+  {
+   "ad": "Control + lightning",
+   "tuslar": [
+    "EQ",
+    "QW"
+   ],
+   "aciklama": "First fear with EQ (the target is immobile/under crowd control), then deal damage that grows with missing health using the QW lightning.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Pull and burst",
+   "tuslar": [
+    "EE",
+    "QQ"
+   ],
+   "aciklama": "Pull enemies to the centre with EE and hit them with QQ; the two damaging abilities complete the passive.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-range zone",
+   "tuslar": [
+    "EW",
+    "QE"
+   ],
+   "aciklama": "Place the EW eye where the enemy will walk; hit the rooted enemy with QE's area damage.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "R",
+    "EE",
+    "QE"
+   ],
+   "aciklama": "Stick R onto a champion, gather the group with EE and blow up the area with QE.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Lightning on isolated targets",
+   "aciklama": "QW deals much more damage to isolated or immobile targets; crowd control first, then lightning."
+  },
+  {
+   "baslik": "WE for mana",
+   "aciklama": "WE's lights grant bonus damage and a mana refund to your next three attacks or abilities; it solves mana problems in lane."
+  },
+  {
+   "baslik": "Shield pool",
+   "aciklama": "WW shields your allies; place it in front of them before a teamfight."
+  },
+  {
+   "baslik": "Passive chain",
+   "aciklama": "Landing two different damaging abilities on the same champion detonates the mark; build your combos to include two damaging abilities."
+  }
+ ],
+ "hatalar": [
+  "Mixing up the keys and picking the wrong painting.",
+  "Throwing QW at a freely moving target and dealing low damage.",
+  "Spending crowd control abilities (E) for damage."
+ ],
+ "guc": [
+  "Level 3: first strong combos with all three subjects open.",
+  "Level 6: zone control with R.",
+  "Long-range burst with ability power items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Hwei is a control and long-range mage who uses nine different spells across three subjects. You first pick a subject (Q Disaster: damage, W Serenity: support, E Torment: control), then use one of that subject's three spells with a second key. His passive leaves a delayed exploding mark under an enemy hit by two different damage spells. R launches a vortex of despair that sticks to an enemy and slows and damages those around it. Picking the right spell at the right moment is the whole of Hwei's power.",
+   "zorluk": "Very hard",
+   "ogrenme": "The first steps are last hitting and poking with QQ, clearing waves and recovering mana with WE, and fearing with EQ followed by finishing with QQ. Learn that after pressing Q, W or E you can cancel the subject for free with R.",
+   "tavan": "A master Hwei lands a control spell and then throws QW at the immobile enemy for bonus missing-health damage, clears the wave in one go with QE and EE, places EW in narrow chokepoints to guarantee the root, protects his team with the WW shield and keeps triggering his passive with two different damage spells.",
+   "guclu": [
+    "Versatile with nine spells: poke, control, wave clear, support",
+    "Huge damage to immobile enemies with long-range QW",
+    "Extra damage to grouped enemies in teamfights from his passive",
+    "Teamfight slows and damage with R"
+   ],
+   "zayif": [
+    "Mechanically very hard; you have to pick the right spell in every situation",
+    "No mobility; vulnerable to assassins",
+    "Weak in side lanes and on his own",
+    "Mana hungry"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Poke and last hit with QQ, recover mana and clear waves with WE."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Kill opportunities by catching enemies with a Torment spell and following up with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Zone control in teamfights with QE, EW and R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Runs teamfights with long-range QW and control spells."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Poke and last hit with QQ; it is a fast burst of area damage.",
+     "Gain mana while clearing the wave with WE."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Fast wave clear: gather and clear minions with WE, QE and EE; but positioning badly for EE gives the enemy an opening.",
+     "Attack the tower with WE for tower plates."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Land a Torment spell and follow up with R.",
+     "Fear with EQ together with your jungler, then finish with QQ."
+    ]
+   }
+  ],
+  "dalga": [
+   "QE is the best wave-clear spell but can miss last hits; watch the timing.",
+   "Clear the wave with WE for bonus damage and mana.",
+   "Push the wave to create roam or back opportunities.",
+   "You are weak alone in a side lane; move with your team."
+  ],
+  "takas": [
+   {
+    "ad": "Cancelling a subject",
+    "aciklama": "After picking a subject you can cancel it with R without spending mana or cooldown."
+   },
+   {
+    "ad": "Triggering the passive",
+    "aciklama": "The passive needs two different damage spells: WE-empowered attacks, the explosion and burn parts of a single QE, or R on its own don't trigger it."
+   },
+   {
+    "ad": "QW on immobile targets",
+    "aciklama": "QW deals bonus missing-health damage to immobile or isolated enemies; use QW after a control spell."
+   },
+   {
+    "ad": "Picking a subject",
+    "aciklama": "The three spells in each subject have separate purposes; pick the one the situation calls for."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "W",
+     "E",
+     "E",
+     "Q",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Empower with WE, fear with EQ, finish with QQ.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in with R",
+    "tuslar": [
+     "W",
+     "E",
+     "E",
+     "Q",
+     "R",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Empower with WE, fear with EQ, use R and finish with QQ.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Teamfight",
+    "tuslar": [
+     "R",
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "Open with R, cover the area with QE and squeeze enemies together with EE.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "EQ - Flash",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "R",
+     "W",
+     "E",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Throw EQ and adjust its range with Flash, then finish with R, WE, QQ and an attack.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Wave clear",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "Clear the wave in one go with WE, QE and EE; the passive damages minions and the enemy too.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Cancelling a subject",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "If you picked the wrong subject, cancel it for free with R and pick the right one.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "EW in chokepoints",
+    "aciklama": "Placing EW in narrow chokepoints guarantees a root when the enemy groups up or escapes.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "QE cuts the front line",
+    "aciklama": "A well-placed QE cuts off the enemy front line or deals heavy damage to it.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "WE sieging",
+    "aciklama": "You can siege an undefended tower with WE to take plate gold.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "WW shield",
+    "aciklama": "Allies in the WW area get a shield instantly and it grows the longer they stay in it; use it defensively.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Level 6 catch",
+    "aciklama": "At level 6, catch the enemy with a Torment spell and follow up with R to get the first kill.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Atılımlı suikastçılar",
+     "plan": "You have no mobility, so save EQ or EW for their dashes."
+    },
+    {
+     "sampiyon": "Uzun menzilli dürtücüler",
+     "plan": "Clear the wave with WE and QE and focus on teamfights."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Hareketsiz büyücüler",
+     "plan": "Poke them from range with QW and QQ."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind your team and poke from range with QW.",
+   "Lock enemies down with EW or EE, then deal area damage with QE and R.",
+   "Protect your team with WW.",
+   "Throw two different damage spells at grouped enemies to trigger your passive."
+  ],
+  "makro": [
+   "Clear the wave with WE and roam.",
+   "Don't stay alone in a side lane; move with your team.",
+   "Prepare good angles for EW and QE before objectives."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Subjects and spells",
+    "hedef": "In Practice Tool, try each of the nine spells and learn its purpose."
+   },
+   {
+    "adim": "2. EQ - QQ",
+    "hedef": "Practise fearing and finishing with QQ."
+   },
+   {
+    "adim": "3. QW",
+    "hedef": "Land QW after a control spell."
+   },
+   {
+    "adim": "4. Wave clear",
+    "hedef": "Clear the wave in one go with WE, QE and EE."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on triggering your passive with two different damage spells."
+   }
+  ],
+  "hatalar": [
+   "Picking the wrong subject and forgetting to cancel it with R.",
+   "Positioning badly for EE and giving the enemy a kill opportunity.",
+   "Throwing QW at a moving enemy and missing.",
+   "Staying alone in a side lane and getting caught."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Hwei",
+    "url": "https://wiki.leagueoflegends.com/en-us/Hwei"
+   },
+   {
+    "ad": "Your True Colors: Complete Hwei Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-your-true-colors-complete-hwei-guide-631817"
+   },
+   {
+    "ad": "Hwei Abilities Rundown, Riot Emizery (League of Legends)",
+    "url": "https://www.leagueoflegends.com/en-us/event/hwei-abilities-rundown/"
+   },
+   {
+    "ad": "Mobalytics: Hwei combos",
+    "url": "https://mobalytics.gg/lol/champions/hwei/combos"
+   },
+   {
+    "ad": "Mobalytics: How to Play Hwei",
+    "url": "https://mobalytics.gg/blog/lol-how-to-play-hwei-abilities/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "4229448b9b4a9cd2",
+ "cevirmen": "claude"
+}

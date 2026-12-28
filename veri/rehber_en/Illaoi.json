@@ -1,0 +1,444 @@
+{
+ "id": "Illaoi",
+ "yama": "26.24",
+ "kit": "74f1910ea2245dbc",
+ "kimlik": "A priestess who summons tentacles from walls and punishes the enemy whose spirit she rips out.",
+ "plan": [
+  "Passive: Illaoi and the spirits she creates spawn tentacles in nearby impassable terrain. Tentacles slam spirits, marked enemies and the W target; when they hit a champion, they heal Illaoi.",
+  "Q passively increases tentacle damage; actively it makes a tentacle slam in front of you.",
+  "W makes you leap to the target with your next attack, dealing bonus damage based on max health; nearby tentacles also slam the target.",
+  "E rips out a champion's spirit: part of the damage dealt to the spirit is passed on to its owner. If the spirit dies or the owner leaves its range, the owner becomes marked and slowed.",
+  "R damages enemies around you and spawns a tentacle for each champion hit; for its duration the tentacles are untargetable and slam faster, and W's cooldown is greatly reduced."
+ ],
+ "kombolar": [
+  {
+   "ad": "Spirit punishment",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Pull out the spirit with E and hit it with attacks and Q; the damage dealt to the spirit is passed on to its owner.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Fighting by walls",
+   "tuslar": [
+    "E",
+    "W",
+    "R"
+   ],
+   "aciklama": "Drag the enemy into a fight near walls; the more tentacles there are, the more damage and healing.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "R",
+    "W",
+    "W",
+    "W"
+   ],
+   "aciklama": "Use R so it hits many champions, then keep triggering tentacles with the shortened W.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Use the walls",
+   "aciklama": "Tentacles spawn in impassable terrain; Illaoi is weak in open areas and strong along walls."
+  },
+  {
+   "baslik": "Spirit escape",
+   "aciklama": "If the enemy whose spirit you pulled escapes its range, they become marked and slowed; while marked, tentacles slam them automatically."
+  },
+  {
+   "baslik": "E gets blocked by minions",
+   "aciklama": "E goes to the first champion it touches; don't throw it at an enemy standing behind minions."
+  },
+  {
+   "baslik": "R timing",
+   "aciklama": "Use R when it will hit several champions, not on a single enemy."
+  }
+ ],
+ "hatalar": [
+  "Fighting in open areas without tentacles.",
+  "Throwing E where minions block it.",
+  "Spending R on a single person."
+ ],
+ "guc": [
+  "Level 6: fighting power with R.",
+  "Side lane after the first item.",
+  "Multiple tentacles in teamfights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W the moment your basic attack lands: it resets your attack timer, so your next attack comes without delay. Don't wait for the attack's end animation. Source: LoL Wiki list of attack resets (December 2026).",
+   "dogrula": "Harsh Lesson"
+  }
+ ],
+ "derin": {
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "potansiyel": {
+   "ozet": "Illaoi is a zone controller who fights on ground of her own choosing. Her tentacles rise from walls, keep pounding the enemy whose spirit she pulled out (E) and heal her on every hit. In the right place, in the middle of her tentacles and with E landed, she can win one-versus-two or even one-versus-three fights; if E misses or she is caught away from her tentacles, she is an ordinary, slow melee champion.",
+   "zorluk": "Medium",
+   "ogrenme": "Her basic gameplay is easy, but mastery rests on two skills: landing E and putting tentacles in the right place (placement timing). The biggest step in your first games is learning to back off when you miss E.",
+   "tavan": "A master Illaoi plans her tentacle placement in advance, forces the enemy into a 'spirit or vessel' choice with E and turns the fight on her own by using R just as the enemy is about to cast crowd control; she splits the enemy team by pressuring the side lane.",
+   "guclu": [
+    "Incredible extended fighting power and healing inside her tentacle zone",
+    "E puts the enemy in a 'come here or lose your spirit' dilemma",
+    "W's cooldown halves after R: melts towers and champions",
+    "Very strong in outnumbered fights (1v2, 1v3) in the mid and late game",
+    "Dominant against tanks and melee champions who stand and fight"
+   ],
+   "zayif": [
+    "No dash; enemies who poke from range and kite (Vayne, Teemo, Kayle, Kennen) wear her down",
+    "Mordekaiser's R cuts her off from her tentacles and the spirit",
+    "Her trading power drops for a long time after E misses",
+    "May have to play passively early (levels 1-2)"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "zayıf",
+    "not": "Instead of trading, take the first minions with Q and tag the enemy from range. Don't trade much at level 2."
+   },
+   {
+    "evre": "Level 3-5",
+    "durum": "orta",
+    "not": "Once E is unlocked you can trade in most matchups; but don't miss E, and back off if you do."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "R crushes the cannon minions and the enemy. Push the wave while R is up; a double kill when the jungler comes often ends the lane."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Side-lane pressure and outnumbered fights with her first two items are her strongest period."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "She sets up a zone on the front line in teamfights, but ranged and crowd-control-heavy teams can break her up from afar."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Take the first three minions with Q and tag the enemy with the tip of Q if you get the chance.",
+     "The early game is passive: last hit, let the wave come to you and freeze it near your tower."
+    ]
+   },
+   {
+    "evre": "Level 2-5",
+    "yap": [
+     "Once E unlocks at level 3, trade in most matchups, but only near your tentacles.",
+     "Avoid long early trades except against pure tanks like Ornn and Sion.",
+     "Against ranged pokers like Quinn and hard-hitting melee champions like Darius, take your last hits with Q until the wave comes to you.",
+     "Throw Q carefully: unnecessary Qs push the wave into the enemy tower."
+    ]
+   },
+   {
+    "evre": "Level 6",
+    "yap": [
+     "Push the wave while R is up; you crush the cannon minions and the enemy at the same time.",
+     "Throw E at the enemy when they come for a last hit; if it misses, back off immediately.",
+     "Be a 'lightning rod' that draws the enemy jungler's attention: if the jungler comes while R is up, fight in the middle of your tentacles."
+    ]
+   }
+  ],
+  "dalga": [
+   "Your first tentacle decides the rest: on red side try to place it in front of your tower (hard when coming back from the river), on blue side you come back via the lane so place it accordingly.",
+   "Stand near your tentacles and pull the minions away from the enemy's; don't let them use enemy minions as cover to block your E.",
+   "Track your passive's cooldown: tentacles can't spawn too close to each other, so a tentacle in the wrong place blocks a better spot.",
+   "Until levels 5-6, poke with Q instead of making the enemy a 'vessel' with E; tentacles also hit the minions around a vessel and you lose wave control.",
+   "You clear the wave with many abilities, so mana is critical: that's why Presence of Mind or Manaflow Band are common runes."
+  ],
+  "takas": [
+   {
+    "ad": "Basic trade",
+    "aciklama": "E - attack - W - Q - attack. Throw Q right after an attack or W. If the spirit is about to leave range, skip the attack before W so the spirit dies before the enemy escapes."
+   },
+   {
+    "ad": "Spirit or vessel?",
+    "aciklama": "When E lands, the enemy has to choose: stay next to their spirit and get beaten up, or run and become a 'vessel' when the spirit dies (tentacles slam them for 4 seconds and new tentacles spawn next to them). Focus on the spirit; if the enemy becomes a vessel, the trade is usually yours."
+   },
+   {
+    "ad": "Q on spirit + champion",
+    "aciklama": "After pulling the spirit, throw Q so the spirit and the enemy are in a line: part of the damage to the spirit is passed on to the enemy, and the enemy is also hit directly."
+   },
+   {
+    "ad": "If the enemy dodges E",
+    "aciklama": "When E misses, your trading power is very low for 12-16 seconds; don't fight during that time, just last hit."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Pull the spirit, start with an attack, make the tentacles slam the spirit with W, throw Q while the spirit and enemy are lined up, finish with an attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R trade",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Damage the spirit first so the enemy is forced to come into range, then R. When the enemy becomes a vessel, the low-health spirit dies instantly and tentacles start slamming them on their own. W's cooldown is halved during R, so press W after every attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "Use Flash during R's animation: you move the landing on top of the enemies. If you Flash first, the enemy reacts; the order is always R then Flash.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Close the gap with W, then E",
+    "tuslar": [
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Leap onto the enemy with W; E is hard to dodge from close range. If you throw E late while the enemy is running, they have less time to react.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E off a teammate's crowd control",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "Throw E when a crowd control spell like Morgana Q or Thresh Q lands: E on an immobilised enemy is nearly guaranteed.",
+    "seviye": "temel",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - W cancel",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "W resets your basic attack timer. In close trades, attack first and press W as soon as the damage comes out: you skip the attack's end animation and get a second attack immediately.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Attack - Q cancel",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q can also cancel the attack's end animation; throwing Q right after an attack is the most efficient order in a trade.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Spam W during R",
+    "aciklama": "W's cooldown is halved during R. Using W right after R makes tentacles slam instantly; press W after every attack throughout R. It is also very effective for melting towers.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Nullify crowd control with R",
+    "aciklama": "At the start of R you are immune to displacement. Press R just as the enemy is about to knock you up or back.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Where R tentacles appear",
+    "aciklama": "R spawns one tentacle for each champion hit (up to 6, for 8 seconds). Tentacles appear 700 units away at angles that depend on the number hit; if there is a wall, they stick to it. Spirits and clones count too: pull a spirit with E before casting R and you get an extra tentacle.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E on the vessel tank",
+    "aciklama": "In teamfights, throwing E at the enemy tank and going into R keeps tentacles spawning next to the tank as a vessel; the tank can't escape the fight and the tentacles pressure everyone around them.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W hops walls",
+    "aciklama": "W's leap crosses small walls. By using W on monsters like Gromp or on a ward, you can open an escape or engage path.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E from a brush",
+    "aciklama": "Clearing the brush with a Control Ward, or throwing E from somewhere the enemy can't see, raises your hit chance. If the enemy can't see you, they can't react to E.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "The vessel is cleansed by death",
+    "aciklama": "A vessel enemy only gets rid of the mark if they kill you. If the marked enemy can't escape for 4 seconds, keep staying in the middle of your tentacles.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q can lower tentacle damage",
+    "aciklama": "If several tentacles hit the same enemy within 0.66 seconds, later hits deal 50% less damage (up to 75%). Q counts as a tentacle too: throwing Q right after W's tentacles hit lowers the damage of Q and the following tentacles. Slot Q between tentacle hits.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "The spirit takes half damage from towers",
+    "aciklama": "The spirit takes half damage from tower shots, can't be healed and can't be shielded. Even if you land E under a tower, killing the spirit takes longer than usual.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tentacles going dormant",
+    "aciklama": "If neither you nor a vessel enemy is within 2000 units, tentacles go dormant and disappear after 30 seconds. While pressuring the side lane, don't go too far, to keep your tentacle network.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Mordekaiser",
+     "plan": "One of the hardest matchups: his R cuts you off from your tentacles and the spirit and pulls you into his own realm, where you have no tentacles. Dodge his Q, keep your health high before you eat his R and don't take long trades until he has used it. According to the OTP guide, buying Quicksilver Sash doesn't help in this matchup."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "She keeps hitting you from range and tumbles out of E. Wait for her tumble before throwing E; keep the wave near your tower and play with your jungler."
+    },
+    {
+     "sampiyon": "Teemo",
+     "plan": "Blinding and fast; he wears you down from range. Stay next to your tentacles, throw E when you're not blinded and keep the wave on your side."
+    },
+    {
+     "sampiyon": "Kayle",
+     "plan": "Weak early but stalls you by poking in lane; punish her with E before level 6 and keep up the pressure until the late game."
+    },
+    {
+     "sampiyon": "Gwen",
+     "plan": "Her W (mist) leaves you outside and dodges your tentacles; don't dive into the mist, wait for her to come out."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "He stalls you with mobility and stuns. Keep the wave near your tower and throw E when his dash (E) is down."
+    },
+    {
+     "sampiyon": "Sett",
+     "plan": "The centre of his W deals true damage and his R can drag you away from your tentacles. Don't stand in the centre of his W and don't stray from your tentacles."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "His passive regeneration and R punish your healing-based game; don't fight when your health is low."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Akali",
+     "plan": "She has to enter your tentacles; when she throws her shroud and comes close, punish her with W-E."
+    },
+    {
+     "sampiyon": "Jayce",
+     "plan": "When he comes close in hammer form, your tentacles crush him."
+    },
+    {
+     "sampiyon": "Tahm Kench",
+     "plan": "A slow tank; an easy matchup to win with E and tentacles."
+    },
+    {
+     "sampiyon": "Ornn",
+     "plan": "One of the rare matchups where you can trade early against a pure tank."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Position yourself inside your own tentacles where you can survive and trigger E.",
+   "Every E hit forces the enemy either to run from it or to clear the tentacle; this buys your team a few valuable seconds.",
+   "What matters is winning the fight, not your survival: drawing enemies onto you lets your carries deal damage.",
+   "If the enemy is grouped in a narrow corridor, Flash + R (even without E) can end the fight on its own.",
+   "Against dive teams like Leona, Rell and Diana, play grouped if your team has no front line; you are a very strong front line against these teams."
+  ],
+  "makro": [
+   "Decide when you come back from base: push the side lane, or group for an objective.",
+   "If the enemy top laner is strong in teamfights, push the side lane yourself; if they are a strong side laner, stand against their pressure.",
+   "Pressure before Baron or Dragon: with Teleport up, the enemy has to lose either the tower or the objective. Push top for Dragon and bot for Baron.",
+   "If the enemy sends two or three people at you, either join your team with Teleport or accept the 1v2 or 1v3 in the mid-late game; Illaoi can win these.",
+   "Light up the jungle on the side you are pushing with plenty of wards so you see enemy rotations early."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Practice Tool: tentacle placement",
+    "hedef": "Watch where tentacles spawn while tracking your passive's cooldown in lane, and try building a tentacle network in front of the tower and beside brushes."
+   },
+   {
+    "adim": "2. Basic trade",
+    "hedef": "Throw E at a dummy, then repeat attack - W - Q - attack until it flows. Throw Q while the spirit and dummy are lined up."
+   },
+   {
+    "adim": "3. R + W",
+    "hedef": "Press W right after R and repeat W after every attack during R; see W's cooldown halve."
+   },
+   {
+    "adim": "4. R - Flash",
+    "hedef": "After pressing R, use Flash during the animation to shift the landing."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, only throw E when the hit chance is high and make backing off after a missed E a habit."
+   }
+  ],
+  "hatalar": [
+   "Continuing the fight after missing E.",
+   "Fighting in open areas away from your tentacles.",
+   "Making the enemy a vessel at early levels and losing wave control.",
+   "Throwing Q right after the tentacles hit and lowering your damage.",
+   "Using Flash before R and giving the enemy time to react.",
+   "Forgetting to use W during R."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Illaoi (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Illaoi"
+   },
+   {
+    "ad": "Illaoi OTP Advanced Guide (MOBAFire, 26.19)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-19-illaoi-otp-advanced-guide-618052"
+   },
+   {
+    "ad": "Ultimate Guide to Tentacle Domination (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s11-ultimate-guide-to-tentacle-domination-590897"
+   },
+   {
+    "ad": "Illaoi matchup statistics (u.gg)",
+    "url": "https://u.gg/lol/champions/illaoi/counter"
+   },
+   {
+    "ad": "Illaoi matchup statistics (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/champions/illaoi/counters"
+   }
+  ],
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "106df276ecbe583e",
+ "cevirmen": "claude"
+}

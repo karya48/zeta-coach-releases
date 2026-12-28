@@ -1,0 +1,355 @@
+{
+ "id": "Ezreal",
+ "yama": "26.24",
+ "kit": "08f2fa509feb3588",
+ "kimlik": "A long-range marksman who plays around landing skillshots, with a Q that lowers all of his cooldowns.",
+ "plan": [
+  "Passive: every ability you land grants attack speed, stacking up to 5 times.",
+  "Q damages the first enemy it hits and reduces the cooldowns of all your abilities.",
+  "W sticks to the first champion, structure or epic monster it hits; hitting that target with an attack or ability detonates it. Detonating it with an ability refunds that ability's mana plus extra mana.",
+  "E blinks you a short distance and fires a bolt at the nearest enemy; the bolt prioritises targets marked by W."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic poke",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Stick W to the enemy and detonate it with Q; you get a mana refund.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Blink burst",
+   "tuslar": [
+    "W",
+    "E"
+   ],
+   "aciklama": "Stick W, then blink with E; E's bolt flies to the W-marked target and detonates it.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Tower siege",
+   "tuslar": [
+    "W",
+    "AA"
+   ],
+   "aciklama": "W sticks to structures too; throwing W on a tower and popping it with an attack speeds up sieges.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Cooldowns with Q",
+   "aciklama": "Landing Q on minions also reduces every cooldown, E and R included; use Q on the wave too."
+  },
+  {
+   "baslik": "E safety",
+   "aciklama": "Save E for escaping rather than attacking; Ezreal's survival depends on E."
+  },
+  {
+   "baslik": "R clears waves",
+   "aciklama": "R sends a long-range wave; even though it deals reduced damage to minions, it is used to clear a wave from afar or finish a fleeing enemy."
+  },
+  {
+   "baslik": "Passive stacks",
+   "aciklama": "Before a trade, land Q on minions to build attack speed stacks."
+  }
+ ],
+ "hatalar": [
+  "Spending E to attack and then being unable to escape.",
+  "Missing Q and losing the cooldown reduction.",
+  "Leaving W undetonated."
+ ],
+ "guc": [
+  "Q poke after the first item.",
+  "Two items: trading and sieging power.",
+  "Late game: safe damage from range."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ezreal is one of the safest and most mobile marksmen in the game, dealing damage by landing skillshots. Q lowers all cooldowns by 1.5 seconds on hit and applies on-attack effects; W leaves an orb stuck to the target that your next attack or ability detonates; E blinks a short distance and fires a bolt at the nearest enemy (prioritising the W-marked target); R fires a huge beam that travels across the whole map. His passive grants attack speed for every ability that lands. The higher your Q hit rate, the stronger Ezreal is.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are landing Q consistently, detonating W with W - Q and saving E for escapes.",
+   "tavan": "A master Ezreal combines Q and W with Flash so the ability comes out of an unexpected position, casts abilities right after an attack to apply the Trinity Force effect, dodges crowd control like Blitzcrank's hook with E, repositions with Flash during R's animation and keeps E's cooldown low with constant Q hits.",
+   "guclu": [
+    "One of the safest marksmen thanks to E",
+    "Constant poke with long-range Q",
+    "Strong from the early game (level 1 included)",
+    "Finishing and wave clear from anywhere on the map with R"
+   ],
+   "zayif": [
+    "Weak wave clear",
+    "Damage drops a lot when Q misses",
+    "Mana hungry; needs an early item",
+    "Lower sustained damage than auto-attack marksmen"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-3",
+    "durum": "güçlü",
+    "not": "The early game is stronger than expected; poke with Q."
+   },
+   {
+    "evre": "First item",
+    "durum": "güçlü",
+    "not": "Mana issues are solved; constant pressure with Q."
+   },
+   {
+    "evre": "2-3 items",
+    "durum": "çok güçlü",
+    "not": "Q's cooldown gets very short; poke and dueling power grow."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta-güçlü",
+    "not": "Poke from a safe position and area damage with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Poke the enemy with Q; throw it at angles where it won't hit minions.",
+     "Detonate W with W - Q for extra damage."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "When Q lands, blink forward with E and attack; weave W between attacks and your next attack detonates it.",
+     "Save E for escaping, especially against hook and dive supports."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Fire R at a low-health enemy far away or at several enemies.",
+     "R can also clear the wave or help other lanes."
+    ]
+   }
+  ],
+  "dalga": [
+   "Your wave clear is weak, so try to keep the wave even.",
+   "R can clear big minion waves, but consider saving the cooldown for important moments.",
+   "W sticks to towers too; add extra damage with W while sieging.",
+   "Q hits reduce all cooldowns; throwing Q at minions also speeds up E."
+  ],
+  "takas": [
+   {
+    "ad": "Q cooldown reduction",
+    "aciklama": "If Q hits an enemy, all your cooldowns are reduced by 1.5 seconds; minion hits count too."
+   },
+   {
+    "ad": "Detonating W",
+    "aciklama": "W sticks to the target and your next attack or ability detonates it. Pop it with W - Q or by weaving W - attack between auto-attacks."
+   },
+   {
+    "ad": "E target priority",
+    "aciklama": "E's bolt prioritises the W-marked enemy; use E after W to guarantee the detonation."
+   },
+   {
+    "ad": "Passive attack speed",
+    "aciklama": "Every ability hit grants an attack speed stack; you can also keep stacks by throwing W at a teammate or yourself and walking into it."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "When Q lands, blink forward with E, attack, weave W between attacks and pop it with the next attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Fast trade",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Throw W, immediately blink forward with E, then Q and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Long-range finish",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "R"
+    ],
+    "aciklama": "Blink towards the target with E and use Q, W and R back to back.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - Flash chase",
+    "tuslar": [
+     "E",
+     "F",
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Blink forward with E, immediately Flash to reach the target and attack, then Q - W and a final attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash during R",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA",
+     "R",
+     "F"
+    ],
+    "aciklama": "You can Flash during R's 1-second cast; start R and Flash in the middle of the animation to create distance.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "If you start Q and Flash immediately, Q comes out from the Flash position towards your cursor; if you delay the Flash a little, Q comes out from your old position. W works the same way. Flashing into fog hides the cast animation completely.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Attack - ability",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "If you cast an ability right after your attack projectile leaves, the Trinity Force effect is applied to the ability even though the attack is still in the air.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Cancelling crowd control with E",
+    "aciklama": "With perfect timing, E makes some crowd control abilities miss; use it especially against Blitzcrank's hook.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q buffer",
+    "aciklama": "If you press Q just before its cooldown ends, it is cast automatically the moment it comes back.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R from a brush",
+    "aciklama": "Hide in a brush for surprise R finishes; R needs a 1-second wind-up.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Doran's Blade",
+    "aciklama": "Start Doran's Blade in almost every matchup.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Twitch",
+     "plan": "If he locks you down, his sustained damage kills you; dodge his abilities and poke from range."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Strong in early duels; poke with your range and save E for escaping."
+    },
+    {
+     "sampiyon": "Kancalı destekler",
+     "plan": "Against Blitzcrank and Thresh, save E for the hooks."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Kısa menzilli nişancılar",
+     "plan": "Poke constantly with Q and deny their last hits."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Poke the nearest target with Q from a safe position.",
+   "Save E for escaping; it is your most important tool against divers.",
+   "Land R on several enemies.",
+   "Keep your attack speed high by landing abilities."
+  ],
+  "makro": [
+   "Help other lanes and objectives from afar with R.",
+   "During sieges, stick W to the tower for extra damage.",
+   "Wear enemies down before objectives with Q's long range."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Landing Q",
+    "hedef": "In Practice Tool, land Q on moving dummies."
+   },
+   {
+    "adim": "2. W - Q",
+    "hedef": "Practise detonating W with Q."
+   },
+   {
+    "adim": "3. Q - Flash",
+    "hedef": "Try Q - Flash with both an instant and a delayed Flash."
+   },
+   {
+    "adim": "4. R - Flash",
+    "hedef": "Practise Flashing during R's animation."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on saving E for escapes and raising your Q hit rate."
+   }
+  ],
+  "hatalar": [
+   "Spending E to attack and having no escape against a hook or dive.",
+   "Throwing Q at an enemy behind minions and missing.",
+   "Leaving W undetonated.",
+   "Neglecting mana management."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ezreal",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ezreal"
+   },
+   {
+    "ad": "Challenger: How to play Ezreal like a Pro (Tacter, jackspektra)",
+    "url": "https://www.tacter.com/lol/guides/challenger-patch-1412-how-to-play-ezreal-like-a-pro-season-14-guide-7e7046e3"
+   },
+   {
+    "ad": "Tacter: Ezreal ADC guide",
+    "url": "https://www.tacter.com/lol/guides/ezreal-adc-build-guides-runes-items-and-abilities-40aee332"
+   },
+   {
+    "ad": "Mobalytics: Ezreal combos",
+    "url": "https://mobalytics.gg/lol/champions/ezreal/combos"
+   },
+   {
+    "ad": "Ezreal's Novel: In-depth Ezreal Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/ezreals-novel-in-depth-ezreal-guide-635024"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "939430b423fb65d8",
+ "cevirmen": "claude"
+}

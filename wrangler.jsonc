@@ -1,0 +1,9 @@
+// Cloudflare: tanıtım sitesi (zetacoach.app). docs/ klasöründeki dosyalar olduğu gibi sunulur; kod çalışmaz.
+{
+  "name": "zetacoach",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./docs",
+    "not_found_handling": "single-page-application"
+  }
+}

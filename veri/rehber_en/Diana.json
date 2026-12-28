@@ -1,0 +1,364 @@
+{
+ "id": "Diana",
+ "yama": "26.24",
+ "kit": "78f25e8720a52cc2",
+ "kimlik": "A lunar assassin who dashes to targets marked by Q using E, then pulls in multiple enemies and bursts them down with R.",
+ "plan": [
+  "Passive: Every third strike deals bonus magic damage to surrounding enemies; gain attack speed for 5 seconds after using an ability.",
+  "Q marks enemies with Moonlight. Dashing to a Moonlight-marked enemy with E resets E's cooldown.",
+  "W creates spheres that explode around you and grant a shield; gain an additional shield when the final sphere detonates.",
+  "R pulls in nearby enemies and slows them; if at least one champion is hit, it triggers an explosion dealing increased damage for each additional champion pulled."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic Engage",
+   "tuslar": [
+    "Q",
+    "E",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Mark with Q, dash with E (resets cooldown), detonate W spheres, and trigger the passive with attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Double E",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "E"
+   ],
+   "aciklama": "Engage with Q and E, pull with R; use the reset E on a fleeing or newly marked enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight Dive",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "W"
+   ],
+   "aciklama": "Dash with E to a marked target in the middle of the crowd and pull multiple champions with R; each additional champion pulled increases the damage.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E Without a Mark",
+   "aciklama": "Using E on an unmarked target does not reset its cooldown; save E if you need an escape."
+  },
+  {
+   "baslik": "Q Grants Vision",
+   "aciklama": "Moonlight reveals marked (non-stealthed) enemies."
+  },
+  {
+   "baslik": "Shield Timing",
+   "aciklama": "Activate W before incoming damage; you gain an extra shield as the spheres detonate."
+  },
+  {
+   "baslik": "Grouped R",
+   "aciklama": "R's explosion grows stronger with each additional champion pulled; use it on a group rather than a single target."
+  }
+ ],
+ "hatalar": [
+  "Using E without landing Q first and losing your escape option.",
+  "Wasting R on a single opponent.",
+  "Activating W late and letting the shield go to waste."
+ ],
+ "guc": [
+  "Level 3: Q-E engages.",
+  "Level 6: Burst with R.",
+  "Teamfight dives after the first item."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Diana is a fighter-assassin who resets her E with the Moonlight mark to dash to targets repeatedly. Q curves outward and marks struck enemies with Moonlight; casting E to a marked target resets E almost instantly. W grants a shield and detonating spheres, while R pulls in surrounding enemies and deals more damage for each additional champion pulled. Played in mid lane and jungle, she excels at bursting single targets and clumping up crowds with R.",
+   "zorluk": "Medium",
+   "ogrenme": "Mastering the Q-then-E sequence (for the E reset), casting W before entering combat, and utilizing the passive's third-strike burst are the first steps.",
+   "tavan": "A master Diana can cast E onto a first target before Q hits a second target, setting up a triple E chain, execute unexpected pulls with R - Flash, extend Q range with Q - Flash, and catch multiple carries in teamfights with R.",
+   "guclu": [
+    "High mobility thanks to E resets via Moonlight",
+    "Ability to pull multiple enemies and deal high burst damage with R",
+    "Inherent durability with W shield",
+    "Strong jungle clear and wave clear"
+   ],
+   "zayif": [
+    "E has a long cooldown if Q misses",
+    "R can be dodged with Flash or dashes",
+    "Limited hard crowd control",
+    "Weak escape options without R"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Clear the wave and poke with Q; if Q hits, go for short trades with Q - E."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Full all-in with Q - E - W - R; you can execute squishy opponents in a single combo."
+   },
+   {
+    "evre": "First Core Item",
+    "durum": "çok güçlü",
+    "not": "Burst damage and roaming potential increase significantly."
+   },
+   {
+    "evre": "Mid to Late Game",
+    "durum": "güçlü",
+    "not": "Pulling multiple enemies with R in teamfights can completely turn the game around."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Clear waves and poke opponents with Q.",
+     "Only use E on targets marked by Moonlight; otherwise, it goes on a long cooldown.",
+     "You deal area-of-effect damage every three attacks with your passive; use this during short trades."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Execute short trades with Q - E - W and disengage.",
+     "You can cast Q on minions or monsters and use E for a quick escape or engage."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Full all-in: Q - E, W mid-air, attack upon landing - R - attack, then E and attack.",
+     "Roam to side lanes to finish off carries farming alone using R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Quickly clear the wave with Q and W, then look for roaming opportunities.",
+   "In the jungle, using Q first and then W speeds up camp clears; use E on Moonlight-marked monsters.",
+   "Push the wave and gank side lanes.",
+   "Position with your team prior to objectives when R is off cooldown."
+  ],
+  "takas": [
+   {
+    "ad": "Q First, Then E",
+    "aciklama": "Casting E to a Moonlight-marked target consumes the mark and reduces E's cooldown to 0.25 seconds. If you use E on an unmarked target, it enters a long cooldown."
+   },
+   {
+    "ad": "W Shield",
+    "aciklama": "W grants a shield and creates three spheres; if all three detonate, the shield refreshes and stacks. Activate W before entering combat."
+   },
+   {
+    "ad": "Passive Burst",
+    "aciklama": "Your passive builds stacks on attacks; the attack after two stacks deals magic damage to surrounding enemies. Your attack speed is also temporarily increased after using an ability."
+   },
+   {
+    "ad": "Engage via Minion",
+    "aciklama": "Cast Q on a minion when the enemy is in range and dash to the minion with E; then use Q's hit on the second target for a second E onto the enemy champion."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic Trade",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Mark with Q, dash with E, finish the trade with W and attacks.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full All-In",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Dash with Q - E, use W mid-air, attack upon landing, pull with R, attack, then E and attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Start R and immediately Flash; you pull unexpectedly from a long distance. Then finish with Q, W, and attack - E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "W - Flash - E - Q",
+    "tuslar": [
+     "W",
+     "F",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Activate W to burst a low-health target, close in with Flash, and use E and Q extremely quickly.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Triple E",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "When Q is about to hit two targets, cast E on the first target before Q hits the second; this grants additional E resets while Q is still traveling.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q during E",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Casting Q during E's dash can mark multiple targets as it travels and reset E multiple times.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "If you start Q and cast Flash during the animation, Q fires with extended range; ideal for catching fleeing targets.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Moonlight Grants Vision",
+    "aciklama": "Enemies marked by Q are revealed for 3 seconds; reveal enemies hiding in bushes with Q.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R Bonus Damage",
+    "aciklama": "If R pulls a champion, a delayed moonbeam strikes; damage increases for each additional champion pulled. Use R in the middle of a crowd.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Escaping R",
+    "aciklama": "R strikes after a short delay and can be dodged with Flash or dashes; cast it after the opponent's mobility abilities are spent.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hunting Solo Carries",
+    "aciklama": "You can one-combo a marksman farming alone in a side lane with Q - E - R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q First, E Second",
+    "aciklama": "Do not use E if Q misses; E goes on a long cooldown, leaving you without an escape.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Uzun menzilli büyücüler",
+     "plan": "They poke you from afar; clear waves with Q and look for all-in opportunities at level 6."
+    },
+    {
+     "sampiyon": "Kontrol ağırlıklı rakipler",
+     "plan": "You can be interrupted during your E dash; engage after forcing out the enemy's crowd control abilities."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçü suikastçılar",
+     "plan": "You prevail in short trades with your W shield and passive."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Try to reach the carries first: mark with Q, dash with E, pull everyone nearby with R.",
+   "Pull multiple enemies from an unexpected angle with R - Flash.",
+   "Activate W before entering the fight; the shield ensures your survival.",
+   "Do not engage before enemy crowd control abilities are spent."
+  ],
+  "makro": [
+   "Roam from mid lane to create kill opportunities in side lanes.",
+   "As jungle Diana, your gank power increases significantly after level 6.",
+   "Prepare to fight with your team before objectives when R is available."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "In Practice Tool, observe that E resets after Q hits."
+   },
+   {
+    "adim": "2. Full All-In",
+    "hedef": "Make the Q - E - W - attack - R - attack - E combo fluid."
+   },
+   {
+    "adim": "3. R - Flash",
+    "hedef": "Practice starting R and immediately Flashing."
+   },
+   {
+    "adim": "4. Triple E",
+    "hedef": "Practice casting E on the first target while Q is traveling to two targets."
+   },
+   {
+    "adim": "5. Real Match",
+    "hedef": "In your first 10 matches, focus on using E only on marked targets."
+   }
+  ],
+  "hatalar": [
+   "Using E before Q hits and putting it on a long cooldown.",
+   "Using R while the opponent's escape ability is ready.",
+   "Activating W after entering the fight.",
+   "Wasting your full all-in on the frontline tank instead of the enemy carry."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Diana (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Diana"
+   },
+   {
+    "ad": "#1 Diana Mid Guide by Xalt (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-15-diana-mid-guide-567503"
+   },
+   {
+    "ad": "Mobalytics: Diana guide (former rank 1 Diana tips)",
+    "url": "https://mobalytics.gg/blog/lol-s12-diana-guide/"
+   },
+   {
+    "ad": "Mobalytics: Diana combos",
+    "url": "https://mobalytics.gg/lol/champions/diana/combos"
+   },
+   {
+    "ad": "Tacter: Diana Mid guide",
+    "url": "https://www.tacter.com/lol/guides/diana-mid-lane-build-guides-runes-items-and-abilities-4a1b9b42"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the source it relies on. Numerical values may change with patches."
+ },
+ "kaynak": "e2c854d047e9e947"
+}

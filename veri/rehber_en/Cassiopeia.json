@@ -1,0 +1,376 @@
+{
+ "id": "Cassiopeia",
+ "yama": "26.24",
+ "kit": "01453f8dc793f55d",
+ "kimlik": "A snake mage who deals DPS by spamming E on poisoned enemies.",
+ "plan": [
+  "Passive: All movement speed bonuses are more effective on Cassiopeia.",
+  "Q poisons enemies; if it hits a champion, you gain decaying movement speed.",
+  "E's cooldown is very short; it deals bonus damage to poisoned enemies and heals you. If you kill a unit with E, you refund mana.",
+  "W poisons, slows, and grounds enemies inside its cloud (they cannot use dashes).",
+  "R stuns enemies facing you and slows those facing away."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "E",
+    "E",
+    "E"
+   ],
+   "aciklama": "Poison with Q and spam E while the poison lasts.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Prevent escape",
+   "tuslar": [
+    "W",
+    "Q",
+    "E",
+    "E"
+   ],
+   "aciklama": "Deny the enemy's dashes with the W cloud, poison with Q, and commit with E's.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fight engage",
+   "tuslar": [
+    "R",
+    "Q",
+    "W",
+    "E",
+    "E",
+    "E"
+   ],
+   "aciklama": "Stun enemies facing you with R, then poison with Q and W and deal damage with E's.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Last hitting with E",
+   "aciklama": "Killing minions with E refunds mana; use E for last hits to avoid running out of mana in lane."
+  },
+  {
+   "baslik": "Grounding",
+   "aciklama": "Enemies in W cannot use dash or Flash abilities; it is your strongest tool against mobile champions."
+  },
+  {
+   "baslik": "R direction",
+   "aciklama": "R only stuns enemies facing you; if you use it while an enemy is running at you, the stun is guaranteed."
+  },
+  {
+   "baslik": "Q speed",
+   "aciklama": "You gain movement speed when Q hits a champion; use it to maintain distance."
+  }
+ ],
+ "hatalar": [
+  "Casting E on an unpoisoned enemy.",
+  "Casting R on enemies facing away and only slowing them.",
+  "Spamming E without managing mana."
+ ],
+ "guc": [
+  "Level 6: Fight control with R.",
+  "Continuous trading after getting a mana item.",
+  "Late game: extremely high DPS."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Cassiopeia is a DPS mage who poisons targets and deals sustained damage with her extremely short cooldown E (Twin Fang). She cannot buy boots, but her passive empowers movement speed bonuses. She poisons enemies with Q and W, dealing massive damage and healing by spamming E on poisoned targets. W prevents enemy dash abilities, while R stuns enemies facing her. She is one of the highest damage-dealing mages in extended fights and teamfights.",
+   "zorluk": "Hard",
+   "ogrenme": "First learn to hit Q and then spam E; mana management and W placement are the second step. Casting E while moving (E does not interrupt movement commands) is the most basic kiting technique.",
+   "tavan": "A master Cassiopeia continuously kites the enemy by casting E while moving, locks down divers by placing W in their dash paths, pulls off unexpected stuns with R - Flash, and petrifies multiple enemies with R in teamfights.",
+   "guclu": [
+    "Highest DPS with extremely low cooldown E on poisoned targets",
+    "Preventing dash abilities with W (grounding)",
+    "AoE stun and strong anti-gank with R",
+    "Sustain in extended fights through E healing"
+   ],
+   "zayif": [
+    "No mobility/escape abilities",
+    "Cannot buy boots; struggles against long-range pokers",
+    "High mana consumption",
+    "Damage drops significantly if Q misses"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 2",
+    "durum": "güçlü",
+    "not": "Strong all-in potential with Q and E; attack squishy enemies early in favorable matchups."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "All-in and anti-gank capability with R."
+   },
+   {
+    "evre": "First core items",
+    "durum": "çok güçlü",
+    "not": "Mana issues lessen; dueling and teamfight strength increase with DPS."
+   },
+   {
+    "evre": "Level 11 and late game",
+    "durum": "çok güçlü",
+    "not": "Cooldown decreases upon putting the second point in R; one of the most dangerous teamfight mages in the late game."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Poison the enemy with Q, then spam E.",
+     "Watch your mana: because your abilities have short cooldowns, mana drains faster than you think.",
+     "Last hit with E; if E kills a target, mana is refunded."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Control space with Q and W using your range advantage against melee enemies.",
+     "Look for all-in opportunities against ranged mages with poison and E.",
+     "Extended trades favor you; E's damage and healing scale up over time."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "All-in: R - W - E - E - Q - E - E - E.",
+     "Answer jungler ganks with R; R is a very powerful anti-gank tool."
+    ]
+   }
+  ],
+  "dalga": [
+   "Last hit with E; mana is refunded on killed minions.",
+   "Fast clear the wave with Q and W to prepare for roams or objectives.",
+   "Since you lack mobility, do not over-push the wave without knowing the jungler's location.",
+   "Keep the wave close to your tower against long-range pokers."
+  ],
+  "takas": [
+   {
+    "ad": "Poison first",
+    "aciklama": "E deals extra damage to poisoned targets and heals you; always save E for poisoned enemies."
+   },
+   {
+    "ad": "Q - E timing",
+    "aciklama": "If you cast E right after Q, E waits for Q's detonation so that the first E hits with the poison bonus."
+   },
+   {
+    "ad": "E while moving",
+    "aciklama": "E does not interrupt movement commands; combine running and dealing damage by spamming E while retreating or chasing."
+   },
+   {
+    "ad": "Extended trade",
+    "aciklama": "Extended trades favor you; bait out enemy abilities with short trades and then enter an extended fight."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "Poison with Q, spam E.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - W - E",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "W",
+     "E",
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Start with Q, cast E's, slow and ground with W, continue with E's, finish with a second Q and E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in with R",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "E",
+     "Q",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "Stun with R, lock down with W, then finish with E and Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Start R and immediately use Flash: R casts from your location at the end of the cast time. You can Flash behind an enemy thinking they escaped and stun them.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E while moving",
+    "tuslar": [
+     "E",
+     "sağ tık"
+    ],
+    "aciklama": "E has a very short cast time of 0.125 seconds and does not interrupt movement commands; press E while moving to combine running and attacking.",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "Flash can be used during R; the ability casts from the post-Flash location.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W blocks dashes",
+    "aciklama": "Enemies in W's clouds are grounded (cannot use dash abilities) and slowed; place W in the path of divers and fleeing enemies. These effects cannot be cleansed.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Wind Wall",
+    "aciklama": "Yasuo's Wind Wall blocks the part of W that it intersects; do not cast W behind the wall.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R direction prediction",
+    "aciklama": "Enemies facing you are stunned, while those facing away are slowed. Good players will turn away when seeing R; do not rely fully on R, use it when the enemy is moving towards you.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E range",
+    "aciklama": "Although E's center-to-center range is 700, its edge-to-edge range is roughly 570, which is almost identical to your auto attack range; maintain this distance while kiting.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q movement speed",
+    "aciklama": "If Q hits a champion, you gain decaying movement speed; your passive empowers this. Use Q for this speed boost when chasing and kiting as well.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Mana refund",
+    "aciklama": "If E kills a target, mana is refunded; conserve mana by last hitting with E.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Syndra",
+     "plan": "Pressures you with her long-range poke; stay out of range and look for all-in opportunities."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "A very long-range pokey champion; keep the wave close to your tower."
+    },
+    {
+     "sampiyon": "Vel'Koz",
+     "plan": "Pokes from range; dodge his abilities and all-in when you get close."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Wind Wall blocks W in addition to Q; attack after baiting out the wall."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yakın dövüşçüler",
+     "plan": "Control space with Q and W using your range advantage; W blocks their dashes."
+    },
+    {
+     "sampiyon": "Singed",
+     "plan": "You can use E after his poison; even if you don't get movement speed, you get the bonus damage."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind your team and deal DPS to the nearest target with poison and E.",
+   "Place W in the dash paths of divers; grounded enemies cannot reach you.",
+   "Try to hit multiple enemies with R; petrifying five people wins the teamfight.",
+   "Do not walk into the front line as you have no escape abilities."
+  ],
+  "makro": [
+   "In the mid game, putting the second point in R gives you strong kill threat; roam and create opportunities.",
+   "Do not enter unwarded areas alone since you lack mobility.",
+   "Position with your team before objectives; teamfights are your main strength."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "Hit Q and spam E in Practice Tool."
+   },
+   {
+    "adim": "2. E while moving",
+    "hedef": "Practice casting E while moving around the dummy and observe that movement is not interrupted."
+   },
+   {
+    "adim": "3. W placement",
+    "hedef": "Practice placing W in the dash path of a diver."
+   },
+   {
+    "adim": "4. R - Flash",
+    "hedef": "Practice starting R and immediately Flashing."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on mana management and using E only on poisoned targets."
+   }
+  ],
+  "hatalar": [
+   "Casting E on an unpoisoned target.",
+   "Neglecting mana management and running out of mana in the middle of a fight.",
+   "Entering unwarded areas without mobility.",
+   "Over-relying on R and failing to account for enemies turning away."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Cassiopeia (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Cassiopeia"
+   },
+   {
+    "ad": "Cassiopeia Mid Guide In-Depth (MOBAFire, bboyxje123)",
+    "url": "https://www.mobafire.com/league-of-legends/build/cassiopeia-mid-guide-in-depth-650519"
+   },
+   {
+    "ad": "Cassiopeia OTP Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/cassiopeia-guide-554593"
+   },
+   {
+    "ad": "Mobalytics: Cassiopeia guide and combos",
+    "url": "https://mobalytics.gg/lol/champions/cassiopeia/guide"
+   },
+   {
+    "ad": "Tacter: Cassiopeia guide",
+    "url": "https://www.tacter.com/lol/guides/cassiopeia-mid-lane-build-guides-runes-items-and-abilities-94564ecf"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the supporting source. Numerical values may change with patches."
+ },
+ "kaynak": "e5ddeb143169576b"
+}

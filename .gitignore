@@ -1,0 +1,9 @@
+ZetaCoach Veri/
+ayarlar.json
+gunluk.txt
+*.log
+*sorun-raporu*.zip
+.env
+*.pem
+*.key
+*.tmp

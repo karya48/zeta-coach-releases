@@ -1,0 +1,345 @@
+{
+ "id": "Kalista",
+ "yama": "26.24",
+ "kit": "e1790842216aaddb",
+ "kimlik": "A spirit marksman who hops after every attack, stacks spears and rips them out with E, and throws her Oathsworn ally with R.",
+ "plan": [
+  "Passive: if you give a move command while your basic attack or Q is winding up, you do a short hop as the attack fires. Kalista's whole game is built on these hops.",
+  "E passively leaves your spears in the target for 4 seconds and they stack without limit. Active E rips the spears out; every spear after the first deals bonus damage and slows. If it kills at least one target, E is refreshed and refunds mana.",
+  "Q throws a spear; if it kills the target, the spear continues and carries its spear stacks to the next target.",
+  "W passively deals bonus damage based on max health when you and your Oathsworn ally attack the same target. Active W sends a soul on patrol to grant vision.",
+  "R pulls your Oathsworn ally into stasis next to you; the ally clicks to launch, stops at the first champion and knocks back those around."
+ ],
+ "kombolar": [
+  {
+   "ad": "Hopping attacks",
+   "tuslar": [
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Press a direction at the wind-up moment of every attack: you hop as the attack fires and keep your distance.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Last hitting with E",
+   "tuslar": [
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Stack spears and kill several minions with E; E is refreshed.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Q transfer",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Throw Q through a minion that's about to die and into the enemy; the spear stacks are carried to the enemy, then rip them out with E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Oathsworn launch",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Pull your support in with R and launch them into the enemy group; enemies are knocked back on landing.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Attack speed and hops",
+   "aciklama": "The more attack speed you have, the more often you hop; but the hop distance is set by your move command."
+  },
+  {
+   "baslik": "E finisher",
+   "aciklama": "E's damage multiplies as spear stacks build up; finishing monsters and objectives with E is a safe method."
+  },
+  {
+   "baslik": "Choosing your Oathsworn",
+   "aciklama": "You choose your Oathsworn ally with the Black Spear; usually pick your lane support."
+  },
+  {
+   "baslik": "Vision with W",
+   "aciklama": "W's patrolling soul watches distant areas; send it to check Dragon or Baron."
+  }
+ ],
+ "hatalar": [
+  "Not using the hop while attacking and standing still.",
+  "Spending E when only a few spears have stacked.",
+  "Using R in a way that launches your ally into a bad spot."
+ ],
+ "guc": [
+  "Level 2-3: one of the harshest marksmen in lane.",
+  "Trading power with the first item.",
+  "Objective control (finishing with E)."
+ ],
+ "iptaller": [
+  {
+   "ad": "Hopping attacks (official)",
+   "tuslar": [
+    "AA"
+   ],
+   "aciklama": "According to Riot's ability description: if you give a move command while your attack or Q is winding up, you do a short hop as the attack fires. Doing this on every attack is Kalista's core mechanic."
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kalista is a marksman who does a small hop after every attack, sticks spears into enemies and rips them all out at once with E for damage, and forms a soul bond with her support. Her passive makes you hop in the direction of a move command given during an attack or Q once the attack fires; her attacks can't be cancelled. At the start of the game you make an ally your Oathsworn. Q throws a long-range spear; if it kills the target, the spear stacks transfer to the next target. If you and your Oathsworn hit the same enemy with W's passive you deal bonus damage; actively it sends a ghostly sentinel. E rips out all embedded spears; if the target dies, E resets and refunds mana. R pulls your Oathsworn to you, makes them untargetable and lets them launch in any direction to knock enemies up.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are hopping with the attack - move rhythm, embedding a few spears and ripping them out with E, and using E to kill minions so it resets.",
+   "tavan": "A master Kalista sticks enough spears in a minion to kill it and then kills it with Q to transfer all the stacks to the enemy, weaves hops between attacks and Q to kite without ever stopping, sticks enough spears in a minion to kill it with E and then presses E mid-air while attacking the enemy to both slow and reset, crosses walls with hops, and uses R to save her support or launch them at the enemy. She secures Dragon and Baron with E more easily than with Smite.",
+   "guclu": [
+    "One of the best kiting patterns in the game",
+    "Burst damage and slow with E",
+    "Engage or rescue with her support using R",
+    "Securing objectives with E"
+   ],
+   "zayif": [
+    "Very dependent on her support; weak with an incompatible support",
+    "Her attacks can't be cancelled; hopping in the wrong direction is punished",
+    "A short-range marksman",
+    "Vulnerable to fast burst damage"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "çok güçlü",
+    "not": "At level 1, hop in and attack the enemy marksman twice, then deal big damage with E."
+   },
+   {
+    "evre": "Level 3-5",
+    "durum": "güçlü",
+    "not": "Stack spears and trade with E; look for all-in chances with your support."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Your chasing power peaks when you launch your support at the enemy with R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Strong in long fights with attack speed and crit."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Walk up with the first wave, hop in for two attacks on the enemy marksman and back off before their support reacts.",
+     "With three spears in them, E can take most of the enemy's health."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Short trade: attack - Q - attack - E.",
+     "Send a sentinel to the river with W and set up vision against ganks."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "If your support is an engage champion, launch them at the enemy with R.",
+     "If your support gets caught, save them with R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kill minions with E to reset it and gain mana.",
+   "Set up objective and river vision with W sentinels.",
+   "Secure Dragon and Baron with E; with enough spears and attack damage, E deals more damage than Smite.",
+   "Don't walk forward unless your support is within R range."
+  ],
+  "takas": [
+   {
+    "ad": "Hop rhythm",
+    "aciklama": "Give a move command while the attack or Q is winding up; you hop in that direction when the attack fires. Since the attack remembers its target, just clicking the ground is enough to keep hopping."
+   },
+   {
+    "ad": "Spear transfer",
+    "aciklama": "Stick lots of spears into a minion, then kill it with Q: Q passes through the minion and transfers the stacks to the enemy behind it."
+   },
+   {
+    "ad": "E reset",
+    "aciklama": "If E kills a target its cooldown resets and mana is refunded; try to kill minions with E."
+   },
+   {
+    "ad": "Mid-air E",
+    "aciklama": "Stick enough spears in a minion to kill it with E, then press E mid-air while attacking the enemy or throwing Q: you both slow the enemy and reset E."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Attack, Q, attack and rip the spears out with E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Spear transfer",
+    "tuslar": [
+     "AA",
+     "AA",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Attack a minion three times, kill it with Q to transfer the stacks to the enemy, then E.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "E while retreating",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q, attack, and slow and damage with E as you leave the fight.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Wall hop",
+    "tuslar": [
+     "AA",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Cross walls by hopping while attacking nearby units, and finish with Q and E.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E during a hop",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E can be pressed during a hop or a Q cast; its effect triggers even in the middle of the action.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Attacks can't be cancelled",
+    "aciklama": "Kalista's attacks can't be cancelled; once you start an attack, it fires. Choose your hop direction carefully.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R rules",
+    "aciklama": "Your Oathsworn must be within about 1100 units for R. R can be used even if your Oathsworn is untargetable or in a zombie state (Sion, Kog'Maw, Karthus passives); Kalista dying doesn't cancel R.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Spear blockers",
+    "aciklama": "If an attack is dodged (Jax E), blocked (Shen W) or misses due to blind, no spear is embedded.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hopping with Q",
+    "aciklama": "Q also triggers the passive; you can hop with Q even when no enemy is nearby.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ezreal",
+     "plan": "He wins short trades with Q; either go all-in or be patient."
+    },
+    {
+     "sampiyon": "Hızlı patlama hasarlılar",
+     "plan": "Opponents like Lucian and Samira make up for your hops with burst damage."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Zeri",
+     "plan": "Your constant hopping makes it hard for her to land her Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kite with a constant attack - hop rhythm and stack spears.",
+   "Use E when the enemy is fleeing or to secure a kill.",
+   "Launch your support into the enemy team with R, or save them.",
+   "Don't step forward unless your support is within R range."
+  ],
+  "makro": [
+   "Build lane and objective pressure together with your support.",
+   "Secure Dragon and Baron with E.",
+   "Control vision with W sentinels."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Hop rhythm",
+    "hedef": "In Practice Tool, practise hopping by combining attack and move commands."
+   },
+   {
+    "adim": "2. E reset",
+    "hedef": "Practise killing minions with E to reset it."
+   },
+   {
+    "adim": "3. Spear transfer",
+    "hedef": "Stick spears in a minion and kill it with Q to transfer the stacks to a dummy."
+   },
+   {
+    "adim": "4. Wall hop",
+    "hedef": "Try crossing walls by hopping with attacks."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on moving together with your support."
+   }
+  ],
+  "hatalar": [
+   "Choosing the wrong hop direction and hopping towards the enemy.",
+   "Stepping forward while out of your support's R range.",
+   "Ripping out E early and wasting the spears.",
+   "Picking Kalista with an incompatible support."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kalista (Martial Poise)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Kalista/I"
+   },
+   {
+    "ad": "Lionel's Challenger Kalista Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/12-19-lionels-challenger-kalista-guide-615925"
+   },
+   {
+    "ad": "Spear of Vengeance: Diamond Guide with All Matchups (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/10-18-spear-of-vengeance-diamond-guide-with-all-matchups-579760"
+   },
+   {
+    "ad": "Kalista Guide (Agata Smurf)",
+    "url": "https://agatasmurf.com/lol-guides/kalista/"
+   },
+   {
+    "ad": "The Spear of Vengeance: In-depth Kalista Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/653317"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "bbe782f37ff38b3e",
+ "cevirmen": "claude"
+}

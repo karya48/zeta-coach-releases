@@ -1,0 +1,439 @@
+{
+ "id": "Akali",
+ "yama": "26.24",
+ "kit": "bffe1c02a0331eb3",
+ "kimlik": "An energy-based assassin who becomes invisible inside her shroud. Mastering her requires managing energy, stepping outside her passive ring, and striking with an empowered attack at the right time.",
+ "plan": [
+  "Passive: Dealing ability damage to a champion creates an energy ring around them. Exiting the ring grants your next attack bonus range and damage.",
+  "The tip of Q slows the enemy; cast Q when the enemy is at maximum tip range.",
+  "You become invisible while inside W (shroud); your maximum energy also increases while the shroud is active.",
+  "R has two stages: R1 leaps over the enemy, while R2 is a dash that deals damage scaling with missing health."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Hit with Q, step outside the ring that forms, strike the enemy with the empowered attack, and back off.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Full combo",
+   "tuslar": [
+    "R1",
+    "E1",
+    "E2",
+    "Q",
+    "AA",
+    "R2"
+   ],
+   "aciklama": "Engage with R1, mark with E1, dash to the marked enemy with E2, deal damage with Q and empowered attack, save R2 for last as a finisher.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "E into Shroud",
+   "tuslar": [
+    "W",
+    "E1",
+    "E2"
+   ],
+   "aciklama": "E1 marks the first enemy or shroud hit. Casting E1 into your own shroud allows E2 to take you back into the shroud, providing both an escape and invisible repositioning.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Reverse E escape",
+   "tuslar": [
+    "E1"
+   ],
+   "aciklama": "E1 flips you backward. Turn around toward the enemy while escaping and cast E1; you will mark the enemy while moving away, and if suitable, return with E2.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Step out of the ring",
+   "aciklama": "If you back off without stepping out of the ring, you waste your empowered attack."
+  },
+  {
+   "baslik": "R2 finishes",
+   "aciklama": "R2's damage increases based on the enemy's missing health; use it to finish off enemies, not for initiating."
+  },
+  {
+   "baslik": "Energy threshold",
+   "aciklama": "Do not enter a full combo when low on energy; spamming Q drains energy quickly."
+  },
+  {
+   "baslik": "Invisibility limit",
+   "aciklama": "True sight sources like Control Wards reveal Akali in her shroud; do not blindly trust the shroud if the enemy has true sight."
+  }
+ ],
+ "hatalar": [
+  "Backing off without stepping out of the ring.",
+  "Using R2 at the start of a fight and losing finisher damage.",
+  "Relying on the shroud in an area with true sight."
+ ],
+ "guc": [
+  "Level 6: Solo kill potential with R.",
+  "Lane and side lane pressure after first item.",
+  "Mid-game picks."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Akali is an energy-based assassin who dives in and out of the enemy backline using her shroud (W) and three distinct dashes (E, two-stage R). She derives her power from her empowered attack after stepping out of her passive ring and remaining invisible inside her shroud. When played well, she constantly harasses her lane opponent and can solo kill two or three targets in teamfights; however, she is very vulnerable to point-and-click crowd control and abilities that grant true sight.",
+   "zorluk": "Very Hard",
+   "ogrenme": "You must first learn when the passive ring forms and how to step outside to get the empowered attack, then master the two stages of E (backflip and dash to marked target) and using R's second dash at the right enemy health threshold.",
+   "tavan": "A master Akali forms the ring before trading to prepare an empowered attack, places her shroud away from enemy true sight abilities, escapes by returning to her shroud with E, extends R's dashes with Flash to kill the backline, and enters fights from angles where the enemy cannot see her.",
+   "guclu": [
+    "Extremely high mobility with three dashes and invisibility",
+    "Very strong burst damage in short trades",
+    "Teamfight survivability inside the shroud",
+    "Versatile flex pick playable in both mid and top lane"
+   ],
+   "zayif": [
+    "Point-and-click CC (Malzahar R, Lissandra R) is extremely effective against her",
+    "Abilities that grant true sight invalidate her shroud",
+    "Energy is limited in the early game; a failed trade takes a long time to recover from",
+    "Impact drops in the late game against tanky and durable team compositions"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "orta",
+    "not": "Against melee champions, you can trade with empowered attack - Q - attack; be patient against ranged mages."
+   },
+   {
+    "evre": "Level 3-5",
+    "durum": "güçlü",
+    "not": "Trades extend with W and E, providing mobility and escapes; strike when the opponent's key spell is on cooldown."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "R's two dashes grant kill range and a second chance; this is your first solo kill window in many matchups."
+   },
+   {
+    "evre": "First item",
+    "durum": "çok güçlü",
+    "not": "Your roaming and kill threat peaks with your first core item (most notably Hextech Gunblade)."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "As enemies get tankier, your ability to burst down single targets decreases; enter the backline only at the exact right moment."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Hit the enemy with an ability to form a ring before trading, then step out of the ring to prepare your empowered attack.",
+     "Against melee: empowered attack - Q - attack. Against ranged mages, do not waste your Qs; your energy is limited."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Trade: empowered attack - Q - W toward the enemy - attack - (after level 3) E.",
+     "E is usually used at the end of the combo; if you can reset E with a low-health minion, use it early.",
+     "Engage when the opponent's dive or CC spells are on cooldown."
+    ]
+   },
+   {
+    "evre": "Level 6+",
+    "yap": [
+     "Engage with R1, deal damage with Q and attacks, and finish with R2 when the enemy's health drops (R2 damage scales with missing health).",
+     "Know your Flash + R range; catch enemies off guard from places they think are safe.",
+     "You can level up inside your shroud to surprise your opponent."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave with basic attacks since energy is limited; balance your Q usage between trading and wave clearing.",
+   "Do not overextend inside your shroud if the enemy jungler is missing and the opponent has a true sight ability.",
+   "Push the wave after your first item and roam to side lanes: skirmishes in side lanes are where Akali is strongest.",
+   "In difficult ranged matchups, Doran's Shield and patient last-hitting are better than risking a lost lane."
+  ],
+  "takas": [
+   {
+    "ad": "Ring setup",
+    "aciklama": "Hitting an enemy with an ability creates an invisible ring around them. Stepping outside the ring grants movement speed and a double-range empowered attack. Create the ring and step out to prepare your attack before entering a trade."
+   },
+   {
+    "ad": "Short trade",
+    "aciklama": "Empowered attack - Q - disengage. Repeat as your energy regenerates."
+   },
+   {
+    "ad": "Shroud trade",
+    "aciklama": "Cast Q, place W toward the enemy, attack, and exit with E if needed. The enemy cannot target you in the shroud, but you briefly become visible when using attacks or abilities."
+   },
+   {
+    "ad": "Bait enemy cooldowns",
+    "aciklama": "Akali's trades begin after the enemy spends key spells (such as Lissandra W, Galio E, or Vex fear); do not jump in while those spells are available."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Level 1 trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Start with an empowered attack, cast Q, finish with an attack. Effective against melee champions.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Skirmish combo",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Mark with E and dash in, empowered attack, Q, W, and another empowered attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Assassination combo",
+    "tuslar": [
+     "R",
+     "E",
+     "AA",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Engage with R1, mark with E, lower their health with attacks and Q, finish with R2.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "Both dashes of R can be extended with Flash: using Flash during the dash interrupts the animation but still deals damage to enemies collided with at the landing location. Catches enemies from safe distances.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q during R2",
+    "tuslar": [
+     "R",
+     "Q"
+    ],
+    "aciklama": "Cast Q during the second R dash to stack the damage simultaneously with the dash.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q and R during E2",
+    "tuslar": [
+     "E",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Q and R can be cast during E's second dash; buffer your damage before reaching the target.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Ability cast during E2",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Q and R can be cast during E's dash back to the marked target; damage begins before the dash animation ends.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E into your own shroud",
+    "aciklama": "E's shuriken marks the first enemy or shroud it hits. If you cast E into your shroud, you can return to it with E2: serving as both an escape and a way back into invisibility.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Wall hop with E",
+    "aciklama": "If E's backflip collides with terrain, Akali slides right or left or hugs the wall. Standing at the correct angle allows you to jump over thin walls with E.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Know true sight abilities",
+    "aciklama": "Certain abilities reveal Akali inside her shroud with true sight: Twisted Fate R, Lee Sin Q and R, Morgana R, Fizz R, Karma E, Kled Q and E, Vex E, Malzahar R, Thresh Q, Caitlyn traps and R, Illaoi E, Kai'Sa R, Mordekaiser R, Sett R, Yasuo R. Do not rely on shroud when these abilities are up.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Ring before trade",
+    "aciklama": "Hit the enemy with an ability to create a ring and step out before trading; this opens the trade with an empowered attack and leaves time for a second empowered attack.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R2 deals missing health damage",
+    "aciklama": "R2's damage scales from 0% to 200% based on enemy missing health. You must wait 2.5 seconds after R1 and use it within 10 seconds: lower their health with Q and attacks first, saving R2 for last.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Re-stealth delay in shroud",
+    "aciklama": "After attacking or using abilities inside the shroud, there is a short delay (1 to 0.625s depending on level) before you become invisible again. Enemies will cast spells during this window; strike and wait briefly rather than attacking continuously inside the shroud.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W grants energy and speed",
+    "aciklama": "W instantly restores energy and grants movement speed; when out of energy, W allows you to both escape and regain energy for a new trade.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Not invisible during dashes",
+    "aciklama": "Even inside the shroud, you are visible while dashing (E, R) and while Recalling.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tip of Q slows",
+    "aciklama": "Enemies hit by the outer tip of Q are briefly slowed; hit fleeing enemies with the maximum tip range of Q.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Galio",
+     "plan": "His W (taunt) and E punish your engages, while his R supports his team. Do not enter without baiting his W and E; be patient in lane and create side lane pressure."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Her passive gains stacks and fears on every dash you use; her E reveals your shroud. Do not dash while her fear is ready; trade when fear is on cooldown."
+    },
+    {
+     "sampiyon": "Malzahar",
+     "plan": "His R is point-and-click and reveals your shroud, making wave clearing difficult. Do not look for kills while his R is up; consider Mercury's Treads or magic resist."
+    },
+    {
+     "sampiyon": "Lissandra",
+     "plan": "Her W root and R lock down your engages. Do not engage without baiting her W; forcing her to use R on you instead of your carry is a good trade."
+    },
+    {
+     "sampiyon": "Twisted Fate",
+     "plan": "His R reveals your shroud and exerts map pressure with roams. Apply early lane pressure and ping when he roams."
+    },
+    {
+     "sampiyon": "Taliyah",
+     "plan": "Her E (minefield) punishes your dashes. Engage when her E is down; do not dash into mines with E or R."
+    },
+    {
+     "sampiyon": "Kennen",
+     "plan": "Harasses you in top lane with range and stuns. Do not approach when his stun stacks are full (3 marks)."
+    },
+    {
+     "sampiyon": "Pantheon",
+     "plan": "His point-and-click stun (W) catches you even in your shroud. Trade when his W is on cooldown."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Forced to get close; you win in ring and shroud trades."
+    },
+    {
+     "sampiyon": "Yone",
+     "plan": "Dodge his Qs with E and punish the spot he returns to after his E (soul form) ends."
+    },
+    {
+     "sampiyon": "Viktor",
+     "plan": "Low mobility; dive in while staying outside his W (cage)."
+    },
+    {
+     "sampiyon": "Azir",
+     "plan": "Engage outside his soldiers and kill him after baiting his R."
+    },
+    {
+     "sampiyon": "Orianna",
+     "plan": "Dive when her ball is far away; try to waste her R using your shroud."
+    },
+    {
+     "sampiyon": "Ziggs",
+     "plan": "Limited escapes; dive during the cooldown of his W (satchel)."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Do not engage first: enter the backline after enemy crowd control and true sight abilities have been spent.",
+   "Place your shroud on the edge of the teamfight rather than right in the middle; keep it out of range of true sight abilities.",
+   "Use R1 on the carry and R2 on the lowest health target; the second R acts as both an execute and an escape route.",
+   "Always keep an escape route ready by throwing E into your shroud or toward an enemy in your escape direction."
+  ],
+  "makro": [
+   "Roam to side lanes after your first item and pick off enemies wandering alone in the jungle.",
+   "When drawing pressure in a side lane, escape with shroud if the enemy wave clearer arrives; do not fight 1v2 alone.",
+   "Your single-target burst drops in the late game; focus on picking off targets and following up on your team's engage."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Ring and empowered attack",
+    "hedef": "Cast Q on a target dummy in Practice Tool, step out of the ring, and observe the doubled range of the empowered attack."
+   },
+   {
+    "adim": "2. E2 return",
+    "hedef": "Try throwing E at a dummy and into your shroud, then returning with E2; use Q during E2."
+   },
+   {
+    "adim": "3. R1 - R2",
+    "hedef": "Engage with R1, wait 2.5 seconds, and cast R2 on a low-health dummy; observe how R2 damage increases based on missing health."
+   },
+   {
+    "adim": "4. R - Flash",
+    "hedef": "Extend the dash range by using Flash during R; learn from what distance you can catch targets."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on tracking enemy true sight abilities and CC spells, engaging only when they are down."
+   }
+  ],
+  "hatalar": [
+   "Relying on shroud while the opponent's true sight ability is ready.",
+   "Running out of energy and being left vulnerable mid-trade.",
+   "Using R2 early when the enemy's health is high.",
+   "Wasting E at the start of a combo and losing your escape route.",
+   "Diving an enemy who has point-and-click CC ready."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Akali (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Akali"
+   },
+   {
+    "ad": "The Ultimate Guide to Akali the Rogue Assassin (MOBAFire, 26.18)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-ultimate-guide-to-akali-the-rogue-assassin-587802"
+   },
+   {
+    "ad": "Challenger Mid/Top Akali guide by Daito (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-23-challenger-mid-top-akali-guide-by-daito-in-depth-627712"
+   },
+   {
+    "ad": "Akali Top guide (MOBAFire, Xiott)",
+    "url": "https://www.mobafire.com/league-of-legends/build/akali-top-guide-614566"
+   },
+   {
+    "ad": "Akali matchup statistics (u.gg)",
+    "url": "https://u.gg/lol/champions/akali/counter"
+   },
+   {
+    "ad": "Akali matchup statistics (lolalytics)",
+    "url": "https://lolalytics.com/lol/akali/counters/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 symbol next to combos and tips opens the supporting source. Numerical values are subject to change with patches."
+ },
+ "kaynak": "c606b0422c06f55a"
+}

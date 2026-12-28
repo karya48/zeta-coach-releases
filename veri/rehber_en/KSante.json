@@ -1,0 +1,346 @@
+{
+ "id": "KSante",
+ "yama": "26.24",
+ "kit": "6676e139e7c9dc95",
+ "kimlik": "A guardian who plays like a tank with his ntofo shields and turns into a fighter with R's 'All Out' mode.",
+ "plan": [
+  "Passive: your abilities mark enemies; your next attack on a marked enemy deals more damage. In All Out mode, all your attacks and abilities deal more damage.",
+  "Q slows and grants a stack on hit; at 2 stacks it fires a shockwave that stuns and pulls.",
+  "W makes you unstoppable and reduces damage, then you dash forward to knock back and stun enemies; the stun lasts longer the more it was charged.",
+  "E dashes and grants you a shield; dashing to an ally greatly extends the distance and shields the ally too.",
+  "R knocks a champion back and you dash after them, entering All Out mode. If the enemy would hit a wall, they are sent through it and struck a second time. In this mode you lose health and resistances, but your attack damage and lifesteal increase."
+ ],
+ "kombolar": [
+  {
+   "ad": "Q stacks",
+   "tuslar": [
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Land the first Q; the second Q becomes a shockwave that stuns and pulls the enemy.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Crowd control chain",
+   "tuslar": [
+    "Q",
+    "Q",
+    "W",
+    "E"
+   ],
+   "aciklama": "Pull with the shockwave, knock back and stun with W, adjust your position with E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Through the wall",
+   "tuslar": [
+    "R",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Use R when there's a wall behind the enemy: they are sent through the wall and separated from their team, then unload Q and W in All Out mode.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R's cost",
+   "aciklama": "All Out mode is strong but fragile; use it to separate an enemy from their team and finish them quickly."
+  },
+  {
+   "baslik": "E to an ally",
+   "aciklama": "If E is cast towards an ally, the distance grows a lot; use it to dash in and protect a teammate."
+  },
+  {
+   "baslik": "Unstoppable W",
+   "aciklama": "You are unstoppable while charging W; answer the enemy's crowd control with W."
+  },
+  {
+   "baslik": "All Out W",
+   "aciklama": "In this mode W's cooldown is refreshed and it deals true damage instead of knocking back and stunning."
+  }
+ ],
+ "hatalar": [
+  "Using R in a way that throws the enemy into their own team.",
+  "Staying inside a crowd for too long in All Out mode.",
+  "Trading without building your Q stacks."
+ ],
+ "guc": [
+  "Level 6: isolating carries with R.",
+  "Front line after tank items.",
+  "A well-timed All Out in teamfights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q the moment your basic attack lands: it resets your attack timer, so your next attack comes without delay. Don't wait for the attack's end animation. Source: LoL Wiki list of attack resets (December 2026).",
+   "dogrula": "Ntofo Strikes"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "K'Sante is a top laner who is normally a durable tank and turns into a heavy-hitting fighter when he uses R (All Out). His passive marks enemies hit by his abilities; attacking a marked enemy deals bonus damage based on max health. Q damages and slows in a short line in front of him; after two hits, the third Q becomes a shockwave that pulls enemies towards him. W reduces damage and makes him unstoppable while charging, and on release he dashes forward to knock back and stun. E dashes a short distance and grants a shield; passing through an ally makes it go further and shields them too. R knocks an enemy back, sends them to the other side if they hit a wall, and he goes All Out, converting his resistances into damage.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are building Q stacks and pulling with the third Q, using W against burst damage and using R to separate an enemy from their team.",
+   "tavan": "A master K'Sante dashes onto an enemy with E and immediately uses the empowered Q to throw them behind him (even through walls), pushes the carry to the other side of a wall with R to isolate them, uses the fact that E can cross walls during All Out, and fills his Q stacks before going into R (entering R with two stacks resets Q's cooldown).",
+   "guclu": [
+    "Big front line and crowd control as a tank",
+    "Isolates the carry from their team with R",
+    "Durability and unstoppability against burst with W",
+    "Multi-layered crowd control: Q pull, W stun, R knockback"
+   ],
+   "zayif": [
+    "Mechanically hard; loses a lot of value if he wastes R and E",
+    "Can't trade if he fails to land W",
+    "Loses part of his health during All Out; dies if he uses it at the wrong time",
+    "Impact drops if he falls behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Poke and clear the wave with Q; save W for the enemy's all-in."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Kill pressure in All Out with R, and separating the enemy."
+   },
+   {
+    "evre": "Resistance items",
+    "durum": "güçlü",
+    "not": "Armor and magic resist raise both his durability and his passive damage."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Crowd control in teamfights and isolating the carry with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-3",
+    "yap": [
+     "Poke with Q to leave a mark, then consume it with an attack.",
+     "Take E at level 2 and W at level 3: mobility and escape."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Fill your Q stacks, pull the enemy with the third Q and attack.",
+     "Use W against the enemy's burst or against the crowd control in a jungle gank."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Fill your Q stacks and go into R: Q's cooldown resets.",
+     "Push the enemy away from their tower or team with R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave and poke with Q; Q is your main ability.",
+   "Protect your teammates by dashing to them with E and shielding them.",
+   "In the side lane, know your escape path with R and E.",
+   "As a tank, get ready to be your team's front line in objective fights."
+  ],
+  "takas": [
+   {
+    "ad": "Q stacks",
+    "aciklama": "Q grants a stack on each hit; after two stacks, the third Q becomes a shockwave that pulls enemies towards you. Q also resets your attack."
+   },
+   {
+    "ad": "W defence",
+    "aciklama": "W reduces damage while charging and makes you unstoppable; use it against burst damage and crowd control. On release it knocks back and stuns."
+   },
+   {
+    "ad": "E to an ally",
+    "aciklama": "If E passes through an ally it goes further and shields both of you. Q and R can be used during E."
+   },
+   {
+    "ad": "All Out",
+    "aciklama": "In All Out, Q's cooldown shortens but it doesn't slow, W's damage reduction increases but it doesn't knock back or stun, E can cross walls, and the passive deals bonus true damage."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Mark with Q, consume it with an attack, second Q and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "The throw",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Dash onto the enemy with E and immediately use the empowered Q: the enemy is thrown behind you, even through walls.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Engage",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E, stun with W, complete your Q stacks, shockwave and R.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "AA",
+     "R",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "With Q stacks, go in on the enemy with E - Q and Flash, attack, R, attack, W, attack, Q and attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - R during E",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Q and R can be used during the E dash; throw the enemy with the empowered Q at the end of the dash.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R and Q stacks",
+    "aciklama": "Your Q stacks reset when you enter All Out; if you use R with two stacks, Q's cooldown resets.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Wall R",
+    "aciklama": "Push the enemy towards a wall with R; if they hit it, they go to the other side and are separated from their team.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "All Out health cost",
+    "aciklama": "You lose part of your health when entering All Out; be careful using R at low health.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Resistances and damage",
+    "aciklama": "Stacking armor and magic resist also increases your passive's damage and lets you use the empowered Q more often.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Yüzdesel can ve gerçek hasar verenler",
+     "plan": "Against opponents like Vayne, Fiora and Gwen, resistances don't help; settle for short trades."
+    },
+    {
+     "sampiyon": "Kaçışlı menzilliler",
+     "plan": "Landing W gets harder; play together with your jungler."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Saldırı ağırlıklı yakın dövüşçüler",
+     "plan": "You nullify their trades with your resistances and W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Push the enemy carry to the other side of a wall with R to isolate and kill them.",
+   "As a tank, control enemy divers with Q, W and E.",
+   "Shield your allies with E.",
+   "Have an escape or kill plan before going All Out."
+  ],
+  "makro": [
+   "Be your team's front line and provide crowd control in objective fights.",
+   "Look for chances to isolate an enemy with R in the side lane.",
+   "Raise both your durability and your damage with resistance items."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q stacks",
+    "hedef": "In Practice Tool, practise building Q stacks and pulling with the third Q."
+   },
+   {
+    "adim": "2. E - Q throw",
+    "hedef": "Dash onto a dummy with E and immediately throw it behind you with the empowered Q."
+   },
+   {
+    "adim": "3. R wall",
+    "hedef": "Practise pushing a dummy to the other side of a wall with R."
+   },
+   {
+    "adim": "4. W timing",
+    "hedef": "Learn how long to charge and release W."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on going into R with two Q stacks."
+   }
+  ],
+  "hatalar": [
+   "Wasting E and R and being left with no escape.",
+   "Using W randomly and losing the trade.",
+   "Going All Out at low health and dying.",
+   "Pushing the enemy into their own team with R."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: K'Sante",
+    "url": "https://wiki.leagueoflegends.com/Ksante"
+   },
+   {
+    "ad": "K'Sante 2026 by Auroline (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ksante-2026-653162"
+   },
+   {
+    "ad": "K'Sante Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/624722"
+   },
+   {
+    "ad": "Mobalytics: How to Play K'Sante",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-ksante"
+   },
+   {
+    "ad": "Mobalytics: K'Sante combos",
+    "url": "https://mobalytics.gg/lol/champions/ksante/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "42d16c0b081111c6",
+ "cevirmen": "claude"
+}

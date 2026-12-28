@@ -1,0 +1,445 @@
+{
+ "id": "Alistar",
+ "yama": "26.24",
+ "kit": "02b183e791f628c1",
+ "kimlik": "A classic engage support who delivers enemies to their team with Headbutt and Pulverize, while reducing most incoming damage with R.",
+ "plan": [
+  "The W (Headbutt) and Q (Pulverize) combo is Alistar's foundation; master the timing in Practice Tool.",
+  "While E is active, you gain stacks as you hit surrounding champions; at full stacks, your next attack stuns. You can pass through units during E.",
+  "Passive: Stunning or displacing enemies (or nearby enemy deaths) charges your roar; when full, you and nearby allies heal.",
+  "R instantly cleanses all crowd control effects and reduces incoming damage for a duration; activate it after engaging when enemies focus you."
+ ],
+ "kombolar": [
+  {
+   "ad": "Classic WQ",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Headbutt the enemy with W and press Q before W's dash finishes. This knocks the enemy airborne without pushing them away.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Flash-Q",
+   "tuslar": [
+    "F",
+    "Q"
+   ],
+   "aciklama": "Flash next to the enemy and immediately press Q to knock up multiple targets.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Insec Push",
+   "tuslar": [
+    "F",
+    "W"
+   ],
+   "aciklama": "Flash behind the enemy and use W to push them towards your team. The primary way to deliver a carry to your team.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Stunning E",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Approach the enemy with E active, crowd control with WQ, then extend the stun duration with your auto attack once E stacks are full.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "WQ Timing",
+   "aciklama": "If you press Q too late after W, the enemy will be pushed out of Q range."
+  },
+  {
+   "baslik": "Push under turret",
+   "aciklama": "If you get behind the enemy and push them toward your turret with W, the turret will attack them."
+  },
+  {
+   "baslik": "R Cleanses",
+   "aciklama": "The moment you use R, crowd control effects like stuns are removed from you; you can escape with R when locked down."
+  },
+  {
+   "baslik": "Use passive for poke recovery",
+   "aciklama": "Charge your passive with your CC abilities to heal yourself and your carry in lane."
+  }
+ ],
+ "hatalar": [
+  "Using W at the wrong angle and knocking the enemy away from your team.",
+  "Pressing Q too late after W.",
+  "Going too deep without R available."
+ ],
+ "guc": [
+  "Level 2: First engage opportunity with WQ.",
+  "Level 6: Long frontline durability with R.",
+  "Multi-man Q in clustered teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Alistar is one of the tank supports with the most reliable engage combos: he dashes to a target with W (Headbutt), knocks up and stuns everyone around with Q (Pulverize). His R cleanses all crowd control and massively reduces incoming damage, allowing him to survive right in the middle of the enemy team. When engaging at the right angle, he can single-handedly open up a teamfight; when reversed, the same combo is the best tool for peeling his carry.",
+   "zorluk": "Moderate",
+   "ogrenme": "Learning the timing of the W-Q combo (pressing Q mid-W dash), Q-Flash, and the insec kickback maneuver are tasks for your first few games. The real mastery comes from knowing when to engage versus when to peel for your carry.",
+   "tavan": "A master Alistar sets up ambushes in bushes to make picks with W-Q, extends CC chains by knocking enemies into walls, engages from unexpected angles with Q-Flash, flashes behind enemy carries to knock them into his team, and draws all enemy CC onto himself with R.",
+   "guclu": [
+    "Reliable multi-target knockup with W-Q",
+    "CC cleanse and high damage reduction with R",
+    "Capable of both engage and peel",
+    "Sustain in lane and fights via Passive"
+   ],
+   "zayif": [
+    "Short range: poor positioning is punished heavily",
+    "Ranged poke supports (Janna, Nami, Soraka) wear him down in lane",
+    "Engage angles are predictable without Flash",
+    "Offers little utility outside of his combo"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1",
+    "durum": "orta",
+    "not": "Limited to only Q or W; be patient against ranged supports."
+   },
+   {
+    "evre": "Level 2",
+    "durum": "çok güçlü",
+    "not": "Unlocks the W-Q combo. If you hit level 2 first (alongside your ADC), it is one of your strongest lane powerspikes; high kill potential with Ignite."
+   },
+   {
+    "evre": "Level 3-5",
+    "durum": "güçlü",
+    "not": "Gains additional stun with E (Trample); constant engage threat if coordinated with your ADC."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Tower dives and deep engages into the enemy team become safe with R."
+   },
+   {
+    "evre": "Mid and Late Game",
+    "durum": "güçlü",
+    "not": "As teams group up, multi-target knockups with W-Q and frontlining become crucial."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Start with Q or W; don't step too far forward against ranged supports.",
+     "Track your ADC's level 2 timing: first wave + 3 melee minions from the second wave."
+    ]
+   },
+   {
+    "evre": "Level 2",
+    "yap": [
+     "Engage with W-Q the moment you hit level 2 first; high kill chance with Ignite if your ADC is ready.",
+     "Back off if the enemy will reach level 2 before you; avoid taking their level 2 engage."
+    ]
+   },
+   {
+    "evre": "Level 3-6",
+    "yap": [
+     "Activate E before or immediately after the combo to stack it up; at 5 stacks, your next attack provides an extra stun.",
+     "Engage when the enemy support's CC spell (e.g., Morgana shield, Janna Q) is on cooldown.",
+     "Lead tower dives when Level 6 and R are available."
+    ]
+   }
+  ],
+  "dalga": [
+   "If your ADC is slow pushing the wave, the W-Q threat is stronger near enemy turret range; watch for enemy recalls and missteps.",
+   "Know the enemy's level 2 timing: reaching level 2 simultaneously or first dictates the lane's fate.",
+   "Set up death bushes before Dragon or Baron spawns and catch passing enemies with W-Q.",
+   "Light up the river and tribushes with Control Wards; Alistar's engages start with vision."
+  ],
+  "takas": [
+   {
+    "ad": "W-Q Timing",
+    "aciklama": "Press Q in the middle of W's dash. If you press Q late, Headbutt will push the enemy away from your team; if you press Q during the dash, the knockback distance is reduced and the enemy is knocked up in place."
+   },
+   {
+    "ad": "Stacking E",
+    "aciklama": "Activate E right before or right after your combo: you gain a stack for each tick hitting an enemy, and at 5 stacks your next attack applies an additional stun. The easiest way to extend your CC chain."
+   },
+   {
+    "ad": "Peeling your carry",
+    "aciklama": "When an enemy assassin or diver jumps onto your carry, knock up the area with Q, then knock them away from your team with W."
+   },
+   {
+    "ad": "Wait for enemy CC cooldowns",
+    "aciklama": "Keep your health high against difficult support matchups, track their cooldowns, and punish their mistakes."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "W-Q",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "Dash to the target with W and press Q mid-dash: the target and surrounding enemies are knocked up and stunned.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "W-E-Q",
+    "tuslar": [
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Engage with W, activate E, and immediately use Q; E stacks extend the crowd control chain.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Insec Kickback",
+    "tuslar": [
+     "Q",
+     "F",
+     "W"
+    ],
+    "aciklama": "Press Q, Flash behind the target during the Q animation, and knock the target toward your team with W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q-Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Press Q and immediately Flash: Q triggers where Flash lands. Flash-Q (Flash first) is too slow, giving enemies time to react; the correct order is Q then Flash.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Group Knockback + Flash",
+    "tuslar": [
+     "W",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Knock an enemy into a group, close the gap with Flash, and knock up multiple enemies with Q. Do this from flanks or behind so you don't overshoot your team.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Wall Slam",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "If you knock an enemy into a wall, the knockback stops at the wall; turn on E upon impact, follow up with Q, then stun with your E-stacked attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Double Knockup",
+    "tuslar": [
+     "W",
+     "F",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "When W connects, Flash to where the enemy will land, use Q and E before they hit the ground, followed by an attack and an E-stacked attack.",
+    "seviye": "uzman",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q during W",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "Q can be buffered during W's dash, coming out with a shorter windup when the dash ends. This reduces Headbutt's knockback distance.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash during Q",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Q triggers from where Alistar is located at the end of its cast time; Flashing during the Q animation casts Q from the new position.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q timing determines the knockback",
+    "aciklama": "If you press Q during W, Headbutt's knockback is reduced from 700 to 200 units. If you want to push the enemy into your team, press Q late; if you want to knock them up in place, press it mid-dash.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Knockback immunity does not prevent the stun",
+    "aciklama": "Even if an enemy is immune to knockbacks, the stun from Q and W is still applied.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Headbutt can push through walls",
+    "aciklama": "W can push enemies over thin terrain; against impassable walls, the knockback stops, but the stun duration remains unchanged.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Post-dash attack lock",
+    "aciklama": "Your attack range drops during W's dash, so you cannot attack immediately upon arrival; cover the arrival moment with Q.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Susceptible to CC again after R",
+    "aciklama": "R cleanses all CC instantly upon activation, but does not protect against new CC afterwards; use R either after absorbing the enemy's main CC or for damage reduction.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R does not reduce true damage",
+    "aciklama": "R's damage reduction does not work against true damage; don't stay in fights too long with R against true damage dealers like Vayne or Fiora.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Passive Stacks",
+    "aciklama": "Passive gains stacks from stunning and knocking back enemy champions as well as nearby deaths; at 7 stacks, it heals both you and nearby teammates. An enemy champion or large monster death grants 7 stacks instantly.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Death Bush",
+    "aciklama": "Hide in a bush before objectives and catch passing enemies with W-Q; take the objective once a target dies.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Janna",
+     "plan": "Her Q (tornado) and R interrupt your engage, while her E shields her ADC. Engage when Janna's Q is down."
+    },
+    {
+     "sampiyon": "Morgana",
+     "plan": "Her Black Shield (E) protects her ADC against your CC. Do not use W-Q before her shield is used; wait for her to waste it on someone else."
+    },
+    {
+     "sampiyon": "Nami",
+     "plan": "Wears you down in lane with her poke and bubble (Q). Keep your health high and engage when her Q misses."
+    },
+    {
+     "sampiyon": "Soraka",
+     "plan": "Her heals negate your trades; try to get an early kill with a level 2 engage, and use Ignite to reduce her healing."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "Pokes you with Q, E, and attacks, while turning your engage around with his E. Dodge his E sideways and engage when his E is down."
+    },
+    {
+     "sampiyon": "Brand",
+     "plan": "Wears you down with long-range poke and AOE damage; keep your health high and punish his missteps with W-Q."
+    },
+    {
+     "sampiyon": "Poppy",
+     "plan": "Her W (Steadfast Presence) stops dashes, thus blocking your W. Engage while her W is on cooldown."
+    },
+    {
+     "sampiyon": "Karma",
+     "plan": "Negates engages with her shield and movement speed; engage when her E is down."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Leona",
+     "plan": "When she engages, answer with Q or push her away from your ADC with W; you can cleanse her CC with R."
+    },
+    {
+     "sampiyon": "Blitzcrank",
+     "plan": "When his hook lands, push Blitzcrank back with W to save your ADC."
+    },
+    {
+     "sampiyon": "Nautilus",
+     "plan": "Answer his hook with R; you excel in close range with W-Q."
+    },
+    {
+     "sampiyon": "Braum",
+     "plan": "Don't let him stack his passive; engage first with W-Q."
+    },
+    {
+     "sampiyon": "Pyke",
+     "plan": "Intervene with W to negate his hook; win close-range fights with your tankiness."
+    },
+    {
+     "sampiyon": "Rell",
+     "plan": "Respond to her engage with Q; cleanse her CC with R."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "If your team is ready, initiate the fight: knock up multiple enemies with W-Q from a flank or behind.",
+   "If your team isn't ready to engage or the enemy has divers, peel for your carry: knock up nearby enemies with Q and push the diver away with W.",
+   "Use R to survive in the middle of the enemy team; as enemies waste abilities on you, your team wins.",
+   "Make sure Flash is available before engaging; engage angles without Flash are predictable."
+  ],
+  "makro": [
+   "Roam mid lane after Level 2-3 to setup ganks together with your jungler.",
+   "Establish vision before objectives and wait in ambush bushes.",
+   "Grouping phases are Alistar's strongest power spikes; move with your team and look for picks."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W-Q timing",
+    "hedef": "Practice pressing Q mid-W in Practice Tool and observe how pressing Q late changes the knockback."
+   },
+   {
+    "adim": "2. Q-Flash",
+    "hedef": "Knock up a dummy from long range by using Flash immediately after pressing Q."
+   },
+   {
+    "adim": "3. Insec",
+    "hedef": "Get behind the dummy using Q - Flash and knock it in your intended direction with W."
+   },
+   {
+    "adim": "4. Wall and E",
+    "hedef": "Knock a dummy into a wall, activate E, follow up with Q, and stun with an E-stacked attack."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on tracking level 2 timing and engaging when the enemy support's CC spell is down."
+   }
+  ],
+  "hatalar": [
+   "Pressing Q too late after W and pushing the enemy away from your team.",
+   "Doing Flash-Q (Flash first), giving enemies time to react.",
+   "Engaging alone when your team cannot follow up.",
+   "Wasting your engage while the enemy support's shield or CC spell is ready.",
+   "Assuming R guarantees survival against enemies dealing true damage."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Alistar (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Alistar"
+   },
+   {
+    "ad": "League of Legends Wiki: Alistar/Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Alistar/Strategy"
+   },
+   {
+    "ad": "You can't milk those! - A comprehensive Alistar guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/623299"
+   },
+   {
+    "ad": "Support Alistar by S4 Low Challenger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/alistar-support-417911"
+   },
+   {
+    "ad": "Mobalytics: Alistar combos and matchups",
+    "url": "https://mobalytics.gg/lol/champions/alistar/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and wiki; written by Zeta Coach in his own words. The 📎 icon next to combos and tips opens the underlying source. Numerical values may change with patches."
+ },
+ "kaynak": "a338b1b23d071f1c"
+}

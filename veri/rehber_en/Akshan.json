@@ -1,0 +1,405 @@
+{
+ "id": "Akshan",
+ "yama": "26.24",
+ "kit": "1b93e5325568d707",
+ "kimlik": "A marksman-assassin who swings around terrain with his grappling hook, firing at enemies and taking vengeance on those who kill his allies.",
+ "plan": [
+  "Passive: Your attacks and abilities deal bonus damage on every third hit; if the target is a champion, you also gain a shield.",
+  "With every attack, you fire a second, weaker shot. If you cancel the second shot by moving, you gain movement speed.",
+  "The first cast of E attaches the hook to terrain, the second swings around it (firing at the nearest enemy while swinging), and the third jumps off the rope. Takedowns refresh E's cooldown.",
+  "R locks onto a champion and stores bullets; when recast, the bullets deal increased damage based on the target's missing health."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Start with an attack, boost damage with Q (boomerang), complete the third hit, and gain the shield.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hook swing",
+   "tuslar": [
+    "E",
+    "E",
+    "E"
+   ],
+   "aciklama": "Fire your hook at a wall, auto-fire while swinging, and jump off the rope at the right moment with a third E to fire the final shot.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Finisher",
+   "tuslar": [
+    "Q",
+    "E",
+    "R"
+   ],
+   "aciklama": "Deal damage with Q, reposition safely with E, and launch R at a fleeing low-health enemy.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Cancel speed",
+   "aciklama": "Canceling the second shot to gain speed grants distance both during trades and while escaping."
+  },
+  {
+   "baslik": "Hook terrain only",
+   "aciklama": "E only attaches to terrain; plan nearby walls before a fight. If you collide with a champion or terrain while swinging, the swing ends early."
+  },
+  {
+   "baslik": "Refreshed E",
+   "aciklama": "Takedowns refresh E; you can chain swing around in teamfights."
+  },
+  {
+   "baslik": "W and vengeance",
+   "aciklama": "W marks enemies who kill your allies; killing these enemies revives your allies. Prioritize marked enemies after a fight."
+  }
+ ],
+ "hatalar": [
+  "Relying on E in open areas without walls and getting caught.",
+  "Leaving trades without completing the third hit.",
+  "Ignoring W marks."
+ ],
+ "guc": [
+  "Early levels: strong trades thanks to passive.",
+  "Roam and catch potential with the first item.",
+  "Comebacks in teamfights through ally revives."
+ ],
+ "iptaller": [
+  {
+   "ad": "Second shot cancel (official)",
+   "tuslar": [
+    "AA"
+   ],
+   "aciklama": "According to Riot's passive description: if you cancel the second, weaker attack shot by moving, you gain movement speed. Use this when disengaging from trades."
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Akshan is a short-range marksman-assassin played in the mid and top lanes. He dominates the lane in short trades with his double-shot passive, uses E to swing around walls to both attack and escape, and can revive allies by killing enemies who killed them (Scoundrels) using his W. His snowball potential is high: an Akshan who gets ahead early takes over the map by roaming; when behind or hit by hard CC, his impact drops significantly.",
+   "zorluk": "Hard",
+   "ogrenme": "You need to learn to cancel the second shot for speed, use E with proper wall angles, and channel R after the enemy has used their CC spells.",
+   "tavan": "A master Akshan punishes every last-hit attempt in lane with double shots, pokes by extending Q range through minions, pre-plans wall angles to swing from the fog of war for kills, resets E with takedowns to chain movements in teamfights, and revives his team by killing the right Scoundrel.",
+   "guclu": [
+    "Strong early laning in short trades (double shot + shield)",
+    "Versatile mobility around walls with E, resets on takedowns",
+    "Roaming and ally revives with W",
+    "Long-range execution with R"
+   ],
+   "zayif": [
+    "Hard CC (Malphite R, Annie, Vex fear) stops him",
+    "R channel can be interrupted",
+    "E requires terrain; weak in open areas",
+    "Impact drops rapidly when behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "güçlü",
+    "not": "Punish the enemy coming for last hits in short trades using double-shot passive and shield."
+   },
+   {
+    "evre": "Level 3",
+    "durum": "güçlü",
+    "not": "First power spike when all three basic abilities unlock: E enables dives and escapes."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Execute low-health or fleeing enemies from long range with R; roaming power increases."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "His most impactful phase through roaming, side lane skirmishes, and hunting Scoundrels."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Cannot approach the front line against high-CC teams; falls back into a pick and execute role."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Trade with attack - Q - attack when the enemy steps up for last hits: three stacks trigger bonus damage and a shield; retreat with the shield.",
+     "Play more cautiously while the shield is on cooldown."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Q is your main waveclear tool; max/rank it early.",
+     "Hit the enemy with Q, an attack, or Ignite before casting E: E shots prioritize enemies with passive stacks.",
+     "Use E from fog and unseen angles; spending E without vision wastes your only long-range mobility option."
+    ]
+   },
+   {
+    "evre": "Post-level 6",
+    "yap": [
+     "Channel R after the enemy spends their CC spells; if interrupted, it goes on a 5-second cooldown.",
+     "You can swing with E during R channel to dodge obstacles and abilities.",
+     "Push the wave and roam along bush and wall edges with W."
+    ]
+   }
+  ],
+  "dalga": [
+   "Q extends its range with each enemy hit: poke distant enemies by passing it through minions.",
+   "The second shot deals full damage to minions; clear the wave quickly with auto attacks.",
+   "Push the wave after level 3 and roam; Akshan's strength lies in his map pressure.",
+   "In tough ranged matchups, hold the wave on your side and wait for the opponent to make a mistake."
+  ],
+  "takas": [
+   {
+    "ad": "Short trade",
+    "aciklama": "Attack - Q - attack. Three passive stacks deal bonus damage and grant a shield; take the shield and disengage."
+   },
+   {
+    "ad": "Cancel second shot",
+    "aciklama": "Issuing a movement command right after an attack cancels the second shot and grants a brief burst of movement speed scaling with attack speed. Canceling the second shot is often more valuable than the damage when chasing or escaping."
+   },
+   {
+    "ad": "E dive",
+    "aciklama": "Apply a stack to the enemy with Q or an attack first, then swing with E: E shots prioritize enemies with passive stacks."
+   },
+   {
+    "ad": "Without shield",
+    "aciklama": "The passive shield is available every few seconds; do not take extended trades when the shield is down."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Attack, Q, attack: rapidly stack passive three times to get bonus damage and a shield.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "E dive",
+    "tuslar": [
+     "Q",
+     "E",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Apply a stack with Q, hook the wall with E and swing so bullets target the enemy; upon landing, attack, Q, attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Takedown - E reset",
+    "tuslar": [
+     "E",
+     "E",
+     "E",
+     "E"
+    ],
+    "aciklama": "If you participate in a champion takedown during E, E's cooldown is reduced to 0.5 seconds. You can chain swings with takedowns in teamfights.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "E during R channel",
+    "tuslar": [
+     "R",
+     "E",
+     "E",
+     "R"
+    ],
+    "aciklama": "Swing with E while channeling R to dodge obstacles and skillshots; gather bullets without interrupting the channel and recast to fire.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Second shot cancel",
+    "tuslar": [
+     "AA",
+     "Hareket"
+    ],
+    "aciklama": "Issuing another command (movement) right after an attack cancels the second shot and grants a short movement speed buff scaling with attack speed.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Choose the right Scoundrel",
+    "aciklama": "Enemies who kill your allies become Scoundrels. If you score a takedown on a Scoundrel within 3 seconds of damaging them, the allies they killed are revived; however, after the first Scoundrel kill, other enemies' Scoundrel marks disappear. Target the enemy who killed the most allies.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W not broken by CC",
+    "aciklama": "W's camouflage is not broken by taking damage or CC; only attacking, casting abilities, or recasting breaks it. It lasts indefinitely near bushes and walls: extremely strong for escapes.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E bullet priority",
+    "aciklama": "E bullets prioritize enemies with passive stacks, then targets recently hit by abilities or Ignite, then the nearest target. Mark your target before using E so bullets don't hit minions.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E indicator short",
+    "aciklama": "E hook range is slightly longer than shown on the indicator; test walls near the edge.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E canceling effects",
+    "aciklama": "Dashes, teleports, roots, grounds, or polymorphs while the hook is in mid-air cancel all of E; Flash also cancels E. Silence, however, does not stop the swing or jump.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Wait out CC for R",
+    "aciklama": "Use R after enemies spend their CC or interruption spells; if interrupted, it goes on a short cooldown. R bullets hit the first obstacle (minions, structures) in their path: ensure a clear angle.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Q bush check",
+    "aciklama": "Q briefly grants vision inside bushes along its path; check bushes with Q before walking in.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R hits structures",
+    "aciklama": "R bullets also damage towers and structures and apply lifesteal.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Malphite",
+     "plan": "His armor and R stop you; pressure early, look for gains in side lanes and roams, and don't enter teamfights before he spends his R."
+    },
+    {
+     "sampiyon": "Annie",
+     "plan": "Do not approach while her passive is ready (stun up); trade when she spends her stun on a minion."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Your dashes (E) trigger her fear; use E while her fear is on cooldown."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "She approaches you with dashes through the wave; don't let her push the wave and save E for escaping."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "His W (Wind Wall) blocks your attacks and R bullets; use R when his W is down."
+    },
+    {
+     "sampiyon": "Diana",
+     "plan": "She wins short trades with her shielded dive; don't get hit by her Q, keep the wave on your side."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "Sustains and extends trades with his Pool and healing; Ignite and Grievous Wounds are effective."
+    },
+    {
+     "sampiyon": "Lux",
+     "plan": "Her Q (root) stops you and punishes E dives; go in when her Q is on cooldown."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tristana",
+     "plan": "You excel in short trades; press your advantage after she spends her E."
+    },
+    {
+     "sampiyon": "Cassiopeia",
+     "plan": "Stay at max range, turn away from her R; wear her down with short trades."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Her mobility is limited; dodge her E (Sleepy Trouble Bubble) with a sidestep and dive."
+    },
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Apply heavy early pressure; do not give him opportunities before level 6."
+    },
+    {
+     "sampiyon": "Yone",
+     "plan": "Wait at his return point when his E ends; capitalize on your range advantage."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Punish his engages with your shield and double shot."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Do not initiate fights from long range; enter with E from wall angles once enemy CC spells are spent.",
+   "Reset E with takedowns and swing between targets; remember that E is ready again after the first takedown.",
+   "If an ally dies, prioritize the Scoundrel who killed them and chase the revive.",
+   "Save R to execute low-health or fleeing targets at the end of the fight."
+  ],
+  "makro": [
+   "Push the wave at level 3 and beyond, then roam with W; ganking side lanes is your biggest strength.",
+   "Akshan's strength relies on snowballing; when ahead, hunt lone targets wandering in the jungle and side lanes.",
+   "The enemy team wants to fight when Akshan isn't around; stay close to your team so W revives aren't wasted."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Second shot cancel",
+    "hedef": "In Practice Tool, automate gaining speed by issuing a move command right after an attack."
+   },
+   {
+    "adim": "2. Q range",
+    "hedef": "Hit a distant dummy by passing Q through minions."
+   },
+   {
+    "adim": "3. E angles",
+    "hedef": "Hook and swing on different walls to control your jump direction; learn which walls offer good angles."
+   },
+   {
+    "adim": "4. R + E",
+    "hedef": "Swing with E while channeling R, then recast R to fire."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on retreating with the shield after short trades and avoiding spending E without vision."
+   }
+  ],
+  "hatalar": [
+   "Spending E without vision and losing your only long-range mobility tool.",
+   "Channeling R while enemy CC spells are available.",
+   "Killing the wrong Scoundrel and losing the revive opportunity.",
+   "Entering extended trades while the shield is on cooldown.",
+   "Fighting in open areas without nearby walls."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Akshan (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Akshan"
+   },
+   {
+    "ad": "In-Depth Akshan Guide (MOBAFire, 25.11)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-11-in-depth-akshan-guide-mid-top-632631"
+   },
+   {
+    "ad": "Mobalytics: How to play Akshan and counters",
+    "url": "https://mobalytics.gg/lol/champions/akshan/counters"
+   },
+   {
+    "ad": "Akshan matchup statistics (u.gg)",
+    "url": "https://u.gg/lol/champions/akshan/counter"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and wiki; written by Zeta Coach in his own words. The 📎 symbol next to combos and tips opens the source it relies on. Numerical values are subject to patch changes."
+ },
+ "kaynak": "eabee017e7e2ba8f"
+}

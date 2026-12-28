@@ -1,0 +1,395 @@
+{
+ "id": "Azir",
+ "yama": "26.24",
+ "kit": "f469551db2282157",
+ "kimlik": "The Emperor of Shurima who commands and attacks through Sand Soldiers. His mastery lies in soldier positioning and the community-famous combo known as the 'Shurima Shuffle'.",
+ "plan": [
+  "Summon a Sand Soldier with W (stores charges). When you attack an enemy near a soldier, the soldier attacks in your place.",
+  "Q commands all soldiers to dash to a target location, dealing damage and slowing enemies they pass through.",
+  "E grants you a shield and dashes you to one of your soldiers; it stops if you collide with an enemy champion, granting a soldier charge.",
+  "R summons a wall of soldiers that charge forward, knocking enemies back and blocking their path for a duration."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic poke",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Place your soldier near the enemy and execute basic attacks through the soldier.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Shurima Shuffle",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Place a soldier in front of you, cast Q behind the enemy while dashing to the soldier with E to slide behind the enemy alongside your soldiers. Then cast R to push the enemy into your team.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Flash Shuffle",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "F",
+    "R"
+   ],
+   "aciklama": "If the dash range falls short, Flash behind the enemy at the end of the combo and cast R.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E-Q timing",
+   "aciklama": "Casting Q mid-flight during E's dash is the cornerstone of the Shuffle; practice it first in an empty lane."
+  },
+  {
+   "baslik": "E stops on champion collision",
+   "aciklama": "If an enemy champion is in your E path, you will stop on collision; adjust your Shuffle angle accordingly."
+  },
+  {
+   "baslik": "Soldier duration",
+   "aciklama": "Soldiers expire after a set duration; stockpile charges before a fight breaks out."
+  },
+  {
+   "baslik": "Turret creation",
+   "aciklama": "Passive: You can summon a Sun Disc atop the ruins of destroyed allied or enemy turrets; exceptionally useful for defensive setups."
+  }
+ ],
+ "hatalar": [
+  "Placing soldiers directly into the enemy team and getting yourself killed with E.",
+  "Executing a Shuffle without planning an escape route.",
+  "Taking trades without any soldier charges available."
+ ],
+ "guc": [
+  "Soldier damage spike upon completing the first item.",
+  "Mid game: Catching carries with the Shuffle.",
+  "Late game: Safe, sustained DPS."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Azir is a mage who attacks through his Sand Soldiers: when he attacks an enemy within a soldier's attack range, the soldier strikes in a line in his stead. This grants him sustained damage from a safe distance and immense zone control. His signature maneuver is the 'Shurima Shuffle': dashing behind the enemy and shoving them into his team with the R wall. He is one of the hardest champions to master in the game, but when perfected, he dictates both lane and teamfights.",
+   "zorluk": "Very hard",
+   "ogrenme": "Soldier placement (managing W's two charges), attacking from soldier range, and extending the dash with E - Q are the foundational steps. The Shuffle and its variations are advanced; learning to play patiently through a weak early game is equally essential.",
+   "tavan": "A master Azir positions soldiers preemptively to block enemy approach angles, uses W - E to escape while gaining a shield, casts Q mid-flight to extend his E dash, uses Flash to extend the shuffle, and shoves the enemy carry straight into his team during teamfights.",
+   "guclu": [
+    "Sustained damage from a safe distance via soldiers",
+    "Unique engage and peel with the R wall (shuffle)",
+    "Long-range dash and escape using E - Q",
+    "Exceptional zone control and tower sieging"
+   ],
+   "zayif": [
+    "Weak early game, demands patience until the first recall",
+    "Steep, time-consuming learning curve",
+    "Extremely vulnerable if caught without soldiers",
+    "Poor soldier placement removes both damage and mobility simultaneously"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf",
+    "not": "Avoid heavy trading until your first recall; focus on last-hitting and staying alive."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Unlocks the shuffle and self-peel via R; strong kill threat alongside your jungler."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "orta",
+    "not": "Build lane pressure by poking with soldier attacks, then transition into all-ins or roams."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Use vision to spot flank angles and shuffle the enemy backline into your team; massive teamfight carry with sustained damage."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Azir's basic attack has a faster animation than soldiers; at level 1-2, secure last hits with your own basic attack and avoid dropping soldiers into the enemy wave.",
+     "Against melee champions and assassins, let the wave push toward you."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Poke by attacking from soldier range, but avoid committing to prolonged trades.",
+     "Always hold onto a W charge or an active soldier to escape with E if needed.",
+     "Track the enemy jungler's level 3 gank timings."
+    ]
+   },
+   {
+    "evre": "Level 6+",
+    "yap": [
+     "Shove the wave and punish the enemy in lane with soldier attacks; transition into all-ins or roams once ahead.",
+     "Only commit to a Shuffle if you can push the enemy into your team or under your turret."
+    ]
+   }
+  ],
+  "dalga": [
+   "Soldiers clear minion waves rapidly, but shoving the wave into the enemy turret early on is dangerous against assassins.",
+   "After taking down a turret, erect the passive Sun Disc: if your wave is pushing forward, you can freeze the enemy wave within the disc's range.",
+   "The Sun Disc deals magic damage and lacks base penetration; it is weaker than a standard turret until you acquire several items.",
+   "Soldiers expire faster when positioned near enemy turrets; factor this in when sieging."
+  ],
+  "takas": [
+   {
+    "ad": "Soldier attack",
+    "aciklama": "When you attack an enemy within a soldier's range, the soldier strikes in a line. Place soldiers where enemies will be forced to stay within range and attack from afar."
+   },
+   {
+    "ad": "W - E escape",
+    "aciklama": "When threatened, spawn a fresh soldier in your escape route and dash to it with E; E provides a brief shield."
+   },
+   {
+    "ad": "Baiting enemy engages",
+    "aciklama": "Bait dash-based abilities from enemies (Yone E+Q3, Zed Q, Vex E) by tethering at the edge of their range; punish them while those spells are on cooldown."
+   },
+   {
+    "ad": "Wind Wall interaction",
+    "aciklama": "Azir's basic attack is not a projectile and bypasses Yasuo's Wind Wall; however, Q soldier dashes are intercepted by projectile-blocking abilities."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "W - Attack",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "Spawn a soldier and attack an enemy in its range; basic trading pattern.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Shurima Shuffle",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Place a soldier behind (or beside) the target, dash to it with E, cast Q mid-flight toward your team to extend the dash behind the target, then cast R toward your team: the enemy is knocked into your allies.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Shuffle + Flash",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "Flash directly behind the enemy at the end of the E - Q dash and cast R toward your team; significantly extends engage range.",
+    "seviye": "uzman",
+    "kaynak": 2
+   },
+   {
+    "ad": "Full damage combo",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "Q",
+     "R",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Spawn a soldier and attack, engage with E - Q, knock back with R, and deploy a fresh soldier to continue attacking; since Q is on cooldown after R, spawn the new soldier right where the target lands.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Mid-E Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Use Flash mid-E dash to squeeze in an extra attack or correct your repositioning angle.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Mid-E ability cast",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Other abilities can be cast during the E dash; casting Q redirects soldiers to a new location while extending Azir's dash along with them.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E stops on champion collision",
+    "aciklama": "If the E dash collides with an enemy champion, it halts and refunds a W charge; when executing a shuffle, choose an angle that avoids clipping enemy frontliners.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R originates from Azir's position",
+    "aciklama": "The R wall emerges from Azir's position at the start of the cast time and knocks enemies back; allies can pass through freely. R cannot be cancelled even if Azir dies during cast time.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dual soldier Q spread",
+    "aciklama": "Q spreads multiple soldiers in a fan formation; with an even number of soldiers, they straddle the target point and can miss a centered target. Aim your Q accordingly.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q blocked by wind walls",
+    "aciklama": "Soldiers moved by Q are stopped by projectile blockers like Yasuo W or Samira W; Azir's E dash is also considered a projectile interaction.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Soldiers grant vision",
+    "aciklama": "If enemies see one of your soldiers, they will anticipate your approach; when flanking, keep soldier summons concealed in the fog of war.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Zhonya's Shuffle",
+    "aciklama": "Using Zhonya's Hourglass immediately after R keeps you alive in the middle of the enemy team; combining this with Flash is the highest-execution variant.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Never solo Shuffle",
+    "aciklama": "The Shuffle is only valuable when you can push enemies into your team or turret; shuffling while your team is far away leaves you stranded in the enemy backline.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Lissandra",
+     "plan": "Her W root and R shut down your engages; hold E for escapes and do not dive deep until she expends her R."
+    },
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Her packmates and targeted leap catch you when you lack soldiers; keep a W - E escape ready at all times."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Bait her E (fear) by feigning movement toward minions; never dash in with E while her fear passive is available."
+    },
+    {
+     "sampiyon": "Malzahar",
+     "plan": "His R is point-and-click suppression; consider Quicksilver Sash or early magic resist, and clear his voidlings with soldiers."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Outranges you severely; preserve your health against long-range poke and look for roams post-6."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "His Sanguine Pool dodges soldier attacks and he wins extended trades; build Grievous Wounds."
+    },
+    {
+     "sampiyon": "Ekko",
+     "plan": "Catches you with his W (stun zone) and E dash; stay well clear of his W landing area."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Your basic attack ignores Wind Wall; bait his E + Q3 at max range and punish him while his E is on cooldown."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "Use your range advantage to freeze the wave near your turret; track her passive stacks on minions."
+    },
+    {
+     "sampiyon": "Qiyana",
+     "plan": "Bait her W + Q combo; be mindful of wall positioning against her R."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Bait his Q by walking toward a low-health minion and immediately stepping back."
+    },
+    {
+     "sampiyon": "Swain",
+     "plan": "Statistically comfortable matchup; continuously poke him from outside his reach with soldier attacks."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "In front-to-back fights: keep a teammate in front of you, kite backward, and deal sustained damage with soldiers.",
+   "When acting as the primary initiator, track flank routes and vision; shuffle the enemy backline into your team from fog of war.",
+   "In a skirmisher role, hold the periphery and focus down isolated enemy marksmen.",
+   "Use R defensively for peel as well: knock back diving enemies with the soldier wall."
+  ],
+  "makro": [
+   "Be patient during the early game; Azir's power spikes arrive with his first items and level 6.",
+   "Erect the Sun Disc on fallen turrets to secure objective control and wave manipulation.",
+   "In the late game, clear vision with Oracle Lens, open flank routes, and fish for Shuffle opportunities."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Soldier range",
+    "hedef": "In Practice Tool, spawn soldiers in varied positions and practice attacking target dummies strictly from maximum soldier range."
+   },
+   {
+    "adim": "2. E - Q dash extension",
+    "hedef": "Cast Q while dashing to a soldier with E to extend your dash; test the maximum travel distance possible."
+   },
+   {
+    "adim": "3. The Shuffle",
+    "hedef": "Place a soldier behind a dummy, dash behind it with E - Q, and cast R to shove the dummy in your chosen direction."
+   },
+   {
+    "adim": "4. Shuffle + Flash",
+    "hedef": "Extend your engage distance by Flashing at the end of the E - Q dash before casting R."
+   },
+   {
+    "adim": "5. Live matches",
+    "hedef": "Across your first 10 games, prioritize always retaining an escape soldier and avoid unnecessary early game trades."
+   }
+  ],
+  "hatalar": [
+   "Over-trading in the early game and falling behind.",
+   "Failing to reserve a soldier or W charge for escaping.",
+   "Executing a solo Shuffle when your team is too far to follow up.",
+   "Placing soldiers into the enemy minion wave at level 1-2 and accidentally pushing the wave.",
+   "Placing soldiers in enemy vision, giving away your flank angle."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Azir (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Azir"
+   },
+   {
+    "ad": "The Most In-Depth Azir Guide Ever (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-most-in-depth-azir-guide-ever-645628"
+   },
+   {
+    "ad": "Shok's Rank 1 Challenger Azir Guide (MOBAFire)",
+    "url": "https://mobafire.com/league-of-legends/build/14-9-shoks-rank-1-challenger-azir-guide-636495"
+   },
+   {
+    "ad": "Azir guide (MOBAFire, LewisBlawk)",
+    "url": "https://www.mobafire.com/league-of-legends/build/azir-13-16-623609"
+   },
+   {
+    "ad": "Mobalytics: Azir Matchups",
+    "url": "https://mobalytics.gg/lol/champions/azir/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing community forums, high-elo player guides, and the official wiki; written in original phrasing by Zeta Coach. The 📎 icon beside combos and tips references the underlying source. Numeric values are subject to change across patch updates."
+ },
+ "kaynak": "07dc3357407f62fc"
+}

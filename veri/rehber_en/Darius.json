@@ -1,0 +1,387 @@
+{
+ "id": "Darius",
+ "yama": "26.24",
+ "kit": "ccd2a1ed0a6f41bd",
+ "kimlik": "The axe of Noxus who enrages upon reaching five Bleed stacks, chaining executions with R kills.",
+ "plan": [
+  "Passive: Your attacks and damaging abilities apply Bleed stacking up to 5 times. When a target reaches 5 stacks, you enrage and gain massive attack damage.",
+  "Q swings the axe: the outer blade deals full damage and heals you for a portion of your missing health per champion hit. Enemies hit by the handle take reduced damage and do not receive a Bleed stack.",
+  "W empowers your next attack and slows; if it kills the target, its mana cost is refunded and its cooldown is reduced.",
+  "E passively grants armor penetration; actively pulls enemies in, knocks them airborne, and slows them.",
+  "R is a true damage execution; each Bleed stack on the target increases its damage. If it kills, it can be recast within a short window; at rank 3, kills fully reset R's cooldown."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Stack Bleed with basic attacks and W, hit with the outer edge of Q to heal.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Pull combo",
+   "tuslar": [
+    "E",
+    "AA",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Pull the enemy with E, weave in an auto attack and W while they are slowed, step back and hit with the outer blade of Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Execution chain",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "R",
+    "R"
+   ],
+   "aciklama": "Stack five Bleeds and execute with R; upon killing, recast R on the next low-health enemy.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hit the outer edge",
+   "aciklama": "The inner circle (handle) of Q does not apply stacks and deals reduced damage. If the enemy gets into close range, take a step back and hit with the outer blade."
+  },
+  {
+   "baslik": "Use R with stacks",
+   "aciklama": "R's damage scales with Bleed stacks; using R without 5 stacks might fail to kill."
+  },
+  {
+   "baslik": "Last hitting with W",
+   "aciklama": "Killing a minion with W refunds its mana cost and reduces its cooldown."
+  },
+  {
+   "baslik": "Timing of E",
+   "aciklama": "E has a long cooldown; wait for the enemy to burn their escape ability before using E."
+  }
+ ],
+ "hatalar": [
+  "Hitting Q with the handle, missing out on healing and stacks.",
+  "Wasting E at the first opportunity and letting the enemy escape.",
+  "Using R with insufficient Bleed stacks."
+ ],
+ "guc": [
+  "Level 1-3: one of the strongest trades in lane.",
+  "Level 6: execution with R.",
+  "High damage with 5-stack Noxian Might after the first item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Auto attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W immediately after your basic attack lands: this ability resets your attack timer, making your next attack strike without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Crippling Strike"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Darius is a juggernaut who melts enemies with Bleed stacks and executes with true damage resets on R. His attacks and abilities apply Bleed stacks; reaching 5 stacks triggers Noxian Might, granting massive bonus attack damage. The outer edge of Q heals on champion hits, W resets his attack and practically stops the target, E pulls enemies in, and R refreshes upon kills. He is one of the strongest early-game lane bullies and can wipe an entire team in a single good fight.",
+   "zorluk": "Medium",
+   "ogrenme": "Landing the outer blade of Q, tracking 5 Bleed stacks, and casting R at the right moment are the first steps.",
+   "tavan": "A master Darius repositions Q's outer edge with Flash, hides the W animation with AA - W - Q, interrupts dashes and channels with E, Flashes onto the next target mid-leap after an R kill, and chains R resets across teamfights.",
+   "guclu": [
+    "Strongest early game lane presence",
+    "Chained executions with R resets",
+    "Healing from the outer blade of Q",
+    "Massive damage at 5 stacks with Noxian Might"
+   ],
+   "zayif": [
+    "No dash; vulnerable to being kited by ranged and mobile enemies",
+    "Struggles to reach targets without Ghost or Flash",
+    "Vulnerable to disengages while E is on cooldown",
+    "Can be shut down by crowd control when engaging in late-game teamfights"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-2",
+    "durum": "çok güçlü",
+    "not": "From level 2 onward, you bully most melee champions out of lane; establish early pressure with your jungler."
+   },
+   {
+    "evre": "Level 3-5",
+    "durum": "çok güçlü",
+    "not": "You win almost every extended trade at 5 stacks; keep chasing down targets with Ghost."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Execution and reset with R; R deals massive true damage at 5 stacks."
+   },
+   {
+    "evre": "Level 16 and late game",
+    "durum": "güçlü",
+    "not": "At rank 3, R loses its mana cost and recast timer constraint; chain R resets in teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "If the enemy is melee, fight at level 2; you win most matchups.",
+     "Apply pressure via brush ambushes or by zoning the enemy away from the three melee minions."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Short trade: Q, then auto - W once in range.",
+     "Extended trade: pull with E, auto - W, immediate Q, auto attack to reach 5 stacks.",
+     "Be patient against ranged opponents; sustain in lane by healing with the outer blade of Q."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Use R only at 5 stacks or after Noxian Might triggers; using R early wastes it.",
+     "If R resets, immediately jump onto the next target."
+    ]
+   }
+  ],
+  "dalga": [
+   "Control the wave in the early game to deny the enemy EXP and gold.",
+   "If low on health, heal by hitting large monsters like Gromp, Krugs, or Voidgrubs with the outer edge of Q.",
+   "Set up early ganks with your jungler; Darius is one of the most effective partners in the early game.",
+   "Apply side lane pressure; very few enemies can beat you in a 1v1 duel."
+  ],
+  "takas": [
+   {
+    "ad": "Q outer blade",
+    "aciklama": "Q's outer edge (blade) heals based on missing health for each champion hit and applies a Bleed stack; the handle deals less damage and applies no stack. Adjust your distance by moving during Q."
+   },
+   {
+    "ad": "Auto - W - Q",
+    "aciklama": "Use AA followed by W and immediate Q to cancel/hide the W animation; Q cancels W's attack animation while the attack still hits."
+   },
+   {
+    "ad": "5 stacks",
+    "aciklama": "Reaching 5 stacks grants bonus attack damage via Noxian Might and instantly applies 5 stacks to subsequent targets hit; this makes extended trades heavily favor you."
+   },
+   {
+    "ad": "E interrupt",
+    "aciklama": "You can interrupt enemy dashes or channeled abilities with E; save it for disengages and interrupts."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Start with Q, weave in an auto attack and W once you reach the target.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Pull with E, auto - W, immediate Q, auto attack to reach 5 stacks, then R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - W - outer blade Q",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Pull with E, W-empowered auto, then step back to land the outer blade of Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "W",
+     "R"
+    ],
+    "aciklama": "Flash during Q to reposition the outer blade onto the enemy; finish with auto - W and R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "R - Flash chain",
+    "tuslar": [
+     "R",
+     "F",
+     "AA",
+     "R"
+    ],
+    "aciklama": "After killing with R, Flash onto the next target as you land, auto attack, and finish with the reset R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Hide W animation with Q",
+    "tuslar": [
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Press Q immediately after W to cancel W's attack animation; the attack still lands and the enemy reacts to W later.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Moving during Q",
+    "aciklama": "During Q's 0.75-second windup, you can move freely but cannot attack or use E or R; use this time to space for the outer edge.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Flash prediction",
+    "aciklama": "Predict where the enemy will Flash and use Q - Flash to land the outer blade on that spot.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W reset",
+    "aciklama": "Killing a unit with W refunds half its cooldown and its mana cost; use W for last hitting.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R reset timing",
+    "aciklama": "R resets if the target dies shortly after; use R at 5 stacks or during Noxian Might, as an early R deals low true damage.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E armor penetration",
+    "aciklama": "E's passive grants armor penetration, making you effective even against tanks.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Chasing with Ghost",
+    "aciklama": "Ghost is Darius's strongest chasing tool; activate it in unavoidable fights once the enemy has committed their disengage.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Fiora",
+     "plan": "Mobile and her Riposte can punish your E or W; only engage after baiting out her Riposte."
+    },
+    {
+     "sampiyon": "Vayne",
+     "plan": "She kites you from range; reaching her without Ghost is extremely difficult."
+    },
+    {
+     "sampiyon": "Quinn",
+     "plan": "She is ranged and agile; freeze the wave near your tower and play with your jungler."
+    },
+    {
+     "sampiyon": "Kayle",
+     "plan": "Bully her out of lane in the early game; she outscales massively in the late game."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Nasus",
+     "plan": "He needs safe farming to stack; force continuous fights starting from level 2."
+    },
+    {
+     "sampiyon": "Sion",
+     "plan": "Slow and predictable; you can easily stack Hemorrhage in extended trades."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "He is melee; sustain with Q's outer blade and dominate extended trades."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Do not be the primary initiator; enter the fight after the enemy burns their key abilities.",
+   "Pull targets with E, stack Bleed on multiple enemies with AA - W - Q, then start R execution chains.",
+   "Upon securing a kill with R, Flash or walk directly to the next target as the leap lands.",
+   "Watch out for CC; use Ghost to bypass the frontline and reach enemy carries."
+  ],
+  "makro": [
+   "Win lane early and claim turret plates.",
+   "Pressure side lanes; force the enemy team to send at least two players to stop you.",
+   "Flank during teamfights to create opportunities for R reset chains."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q outer blade",
+    "hedef": "Practice moving during Q in Practice Tool to consistently land the outer blade."
+   },
+   {
+    "adim": "2. Auto - W - Q",
+    "hedef": "Practice hiding the W animation with Q."
+   },
+   {
+    "adim": "3. E - W - Q",
+    "hedef": "Pull with E and step back to hit the outer blade."
+   },
+   {
+    "adim": "4. Q - Flash",
+    "hedef": "Reposition the outer blade during Q using Flash."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on using R only after 5 stacks and saving E for enemy escapes."
+   }
+  ],
+  "hatalar": [
+   "Hitting Q with the handle and missing out on healing.",
+   "Using R before 5 stacks and failing to get the reset.",
+   "Chasing ranged enemies without Ghost.",
+   "Wasting E at the start of an engage and being unable to stop fleeing targets.",
+   "Initiating teamfights alone and getting locked down by CC."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Darius (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Darius"
+   },
+   {
+    "ad": "Challenger Darius Top Guide (MOBAFire, 26.20)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-challenger-darius-top-guide-636714"
+   },
+   {
+    "ad": "Lumijo's Darius Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/lumijos-darius-guide-592161"
+   },
+   {
+    "ad": "Mobalytics: Darius combos",
+    "url": "https://mobalytics.gg/lol/champions/darius/combos"
+   },
+   {
+    "ad": "Darius Build Guide 26.9 (Eneba)",
+    "url": "https://www.eneba.com/hub/games-guides/darius-build/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-elo player guides, and the wiki; written by Zeta Coach in original wording. The 📎 icon next to combos and tips opens the underlying source. Numerical values may change with patches."
+ },
+ "kaynak": "742179cddfface8d"
+}

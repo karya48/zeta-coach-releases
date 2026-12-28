@@ -1,0 +1,449 @@
+{
+ "id": "Ahri",
+ "yama": "26.24",
+ "kit": "70b14d4daa6499e3",
+ "kimlik": "A mobile mage assassin: if E (Charm) hits, the enemy dies; if it misses, reposition with R and try again.",
+ "plan": [
+  "Q deals magic damage on the way out and true damage on the return; cast Q at an angle so it hits the enemy on the return as well.",
+  "E stops at the first enemy hit; cast it at an exposed enemy, not at one behind the wave.",
+  "R is a dash that can be used three times. Participating in a champion takedown while R is active grants an additional R recast.",
+  "Passive: heal after killing 9 minions or monsters, heal more upon participating in a champion takedown."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic kill",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "If E charms, cast Q so it passes through the enemy to hit both ways. W fox-fires auto-target the enemy.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "R catch",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "R",
+    "W",
+    "R"
+   ],
+   "aciklama": "Close the distance with R, cast E from close range, then finish the damage with Q and further R dashes.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flash-E",
+   "tuslar": [
+    "F",
+    "E"
+   ],
+   "aciklama": "Flashing in and immediately casting E removes the enemy's reaction time. It is Ahri's most reliable surprise engage.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Return Q",
+   "tuslar": [
+    "Q",
+    "R"
+   ],
+   "aciklama": "After casting Q, dash behind the enemy with R; the returning Q will pass through the enemy to deal true damage.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Return is true damage",
+   "aciklama": "The returning part of Q deals true damage; placing the enemy in the return path is the most important part of the combo."
+  },
+  {
+   "baslik": "Extra R recast",
+   "aciklama": "Participating in a champion takedown while R is active grants an extra R recast and extends its duration. You can gain a new dash after a takedown in a teamfight."
+  },
+  {
+   "baslik": "Save R for escape",
+   "aciklama": "Holding onto one R dash allows you to disengage safely after going in."
+  },
+  {
+   "baslik": "W gives movement speed",
+   "aciklama": "Using W grants a brief burst of movement speed; useful when escaping or chasing."
+  }
+ ],
+ "hatalar": [
+  "Wasting E by casting it at an enemy behind minions.",
+  "Using all three R dashes on engage and having no way to escape.",
+  "Casting Q without accounting for its return path."
+ ],
+ "guc": [
+  "Level 6: First kill and roam window with R.",
+  "Fast waveclear with the first AP item.",
+  "Mid game: Side lane picks with R and E."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ahri is a highly mobile mage-assassin: she pokes from range and clears waves with Q, locks down single targets with E (Charm), and kills or escapes with R's three dashes. Her strength lies more in pick plays, roaming, and side lane pressure than front-to-back teamfights. When E hits, she can burst down almost any target with a single combo; when E misses and R is down, she is vulnerable.",
+   "zorluk": "Moderate",
+   "ogrenme": "Utilizing Q's return true damage, casting E when enemies are out of the minion line or from hidden angles, and learning to save R for escaping are tasks for the first 20 games.",
+   "tavan": "A master Ahri casts E from fog of war or mid-R dash, aligns Q's return trajectory using R, resets R with takedowns to make three to four dashes into the backline during teamfights, and constantly roams the map to generate leads in side lanes.",
+   "guclu": [
+    "One of the safest mobility tools in the game with R",
+    "True damage on Q return and strong waveclear",
+    "Reliable pick potential and dash interruption with E",
+    "Roaming and side lane pressure"
+   ],
+   "zayif": [
+    "High cooldowns and mana costs in the early game",
+    "E and Q are difficult skillshots to land",
+    "Lacks escapes when R and Flash are down",
+    "Vulnerable against assassins (Zed, Talon, Kassadin)"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf",
+    "not": "High cooldowns and mana costs; her weakest phase. Poke with auto-attacks and Q during enemy last hits, but don't waste mana."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "R unlocks both kill pressure and escape potential; play much more confidently when R is up."
+   },
+   {
+    "evre": "Level 9",
+    "durum": "güçlü",
+    "not": "Q starts one-shotting caster minions; waveclear and roaming become much easier."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Her peak phase for picks, roaming, and side lane pressure with high mobility and burst damage."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Flanks enemy backline with R; but if caught, dies to a single crowd control ability."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Trade: auto-attack - W - auto-attack. W fox-fires prioritize champions.",
+     "Poke with auto-attacks and Q whenever the enemy steps up to last hit."
+    ]
+   },
+   {
+    "evre": "Level 2-5",
+    "yap": [
+     "Keep the wave near your tower without letting it crash under tower: last hit safely while setting up ganks for your jungler.",
+     "Q deals true damage on the return; cast Q to land behind the enemy so it hits on the way back as well.",
+     "Do not cast E when the enemy is behind minions; wait for a clear angle."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Play more aggressively when R is available: close the distance with R if E hits.",
+     "Push the wave and roam: use R and W's movement speed to gank side lanes or invade enemy jungle.",
+     "Save R to escape enemy ganks; play cautiously while R is on cooldown."
+    ]
+   }
+  ],
+  "dalga": [
+   "Cast Q toward the back of the wave because it deals true damage on the return; it hits twice on the way out and back.",
+   "After level 9, Q one-shots caster minions: clear waves quickly and roam.",
+   "Do not waste mana just for passive stacks; passive healing is small, do not rely heavily on it.",
+   "If there are no objectives, gather gold in a side lane; roaming and side-laning are Ahri's main income sources."
+  ],
+  "takas": [
+   {
+    "ad": "Basic trade",
+    "aciklama": "E - Q - W - auto-attack. This is the foundation of all her major combos; if E misses, casting the rest is often a wasteful mana drain."
+   },
+   {
+    "ad": "Q poke",
+    "aciklama": "Cast Q towards the enemy as they step up for a last hit, but try to line up the return path through them: the return is true damage."
+   },
+   {
+    "ad": "Targeting with W",
+    "aciklama": "W fox-fires prioritize enemies hit by Charm, then champions, then last-hittable minions. If the enemy is among minions, auto-attack them right before W so the flames target the champion."
+   },
+   {
+    "ad": "Auto-attack - W",
+    "aciklama": "Take short trades at level 1 with auto-attack - W - auto-attack; W also grants a brief MS boost to escape counter-trades."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic combo",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Lock down with Charm, immediately cast Q, finish with W and an auto-attack. The base of all major combos.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Level 3 burst",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Q immediately after E, followed by W and an auto-attack simultaneously.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Hidden Charm (E-R)",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Cast E and immediately dash with R: E's animation gets hidden inside the dash. Use W mid-dash, Q upon landing.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Surprise E-Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "R",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Cast E and Flash during the windup: Charm fires from the Flash destination before the enemy can react. Follow up with Q, R right after Q finishes, W mid-air, and auto-attack upon landing.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q return with R",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "After casting Q, dash behind the enemy with R: since Q returns to you, its return path passes through the enemy dealing true damage.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Level 6 all-in",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "R",
+     "W",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Use R to create an angle for E, cast E-Q; line up Q's return with the second R dash, finish with W and auto-attacks, use the final R to chase or escape.",
+    "seviye": "uzman",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Flash during E/Q",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "E and Q fire from Ahri's location at the end of their cast windup. Flashing during windup casts the skill from the new location.",
+    "kaynak": 2
+   },
+   {
+    "ad": "W during R dash",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "W can be used during R dash; releases fox-fires mid-air without wasting time.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R resets on takedown",
+    "aciklama": "Participating in a champion takedown during R extends R's duration and grants an extra dash (stacks up to 3). You can get 4-5 dashes in teamfights through takedowns.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Charm interrupts dashes",
+    "aciklama": "E stops enemies mid-dash and knocks them down; hold E for dash timing against dashing enemies like LeBlanc, Akali, or Irelia.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Charm pierces slow immunity",
+    "aciklama": "E can apply its slow even to enemies normally immune to slows.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Cast Q into bushes",
+    "aciklama": "Casting Q into a bush makes a hit sound if an enemy is inside; check bushes with Q instead of walking blindly.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dashing into bushes with R",
+    "aciklama": "Do not dash with R into unrevealed bushes: sight delay in fog of war can prevent R bolts from targeting enemies, and enemies might be waiting for you.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Dodging with W movement speed",
+    "aciklama": "Using W instantly grants 40% movement speed decaying over 2 seconds; press W reactively to dodge skillshots.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q returns even if you die",
+    "aciklama": "Even if you die while Q is airborne, Q continues to return and deal damage.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q returns to you, not the target location",
+    "aciklama": "Q returns to your current position, not where you cast it. Sidestepping after casting Q lets you redirect the return path through the enemy.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Late game wave healing",
+    "aciklama": "With enough AP, casting Q into a minion wave quickly stacks passive charges to heal.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Weak early, but hunts you post-level 6 and late game. Pressure early, save R for escape post-6."
+    },
+    {
+     "sampiyon": "Fizz",
+     "plan": "His E (Playful / Trickster) dodges your Charm. Cast Charm only after he wastes E; Zhonya's Hourglass is high value."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Zhonya's Hourglass is almost mandatory as second item. Nullify his R with Zhonya's or an R dash."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Track his roams and ping missing; Zhonya's Hourglass is essential."
+    },
+    {
+     "sampiyon": "Vladimir",
+     "plan": "His Pool dodges Charm and he out-trades you in extended fights. Ignite and Grievous Wounds (Morellonomicon) are useful."
+    },
+    {
+     "sampiyon": "Annie",
+     "plan": "Do not get close when her passive stun is charged; Banshee's Veil reduces her burst."
+    },
+    {
+     "sampiyon": "LeBlanc",
+     "plan": "Hold Charm to interrupt her W dash; Banshee's Veil is valuable."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "Can steal your R; do not commit to extended trades before he wastes his E (chains)."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Galio",
+     "plan": "Slow and predictable; poke constantly with Q and dodge his E sideways."
+    },
+    {
+     "sampiyon": "Azir",
+     "plan": "Apply early poke pressure; your R allows you to bypass his ultimate wall."
+    },
+    {
+     "sampiyon": "Anivia",
+     "plan": "Poke and roam early game; don't miss last hits with Teleport."
+    },
+    {
+     "sampiyon": "Malzahar",
+     "plan": "Statistically favorable: clear waves and pressure map by roaming with R."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "Interrupt her dashes with Charm; do not cast E into her shroud."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Probe enemy frontline and carries first; then dash to the backline from a flank using R.",
+   "Remember that R essence bolts only target visible champions; do not dash into fog.",
+   "Using Charm to interrupt an enemy dive dash is often more valuable than securing a kill.",
+   "Reset R with takedowns and clean up fleeing enemies at the end of fights."
+  ],
+  "makro": [
+   "Prioritize towers over kills and dragons; take first mid tower with your team.",
+   "If no objectives or fights are active, farm side lanes or look to roam.",
+   "Late game priority order: Dragon Soul, then Baron, then Elder Dragon."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q return",
+    "hedef": "In Practice Tool, cast Q and walk sideways to guide the return trajectory through the dummy."
+   },
+   {
+    "adim": "2. Basic combo",
+    "hedef": "Practice the E - Q - W - auto-attack sequence until you can execute it seamlessly."
+   },
+   {
+    "adim": "3. E-Flash and E-R",
+    "hedef": "Try buffering Charm during E windup with Flash and R to hide the animation."
+   },
+   {
+    "adim": "4. Q pathing with R",
+    "hedef": "Cast Q, dash behind the dummy with R, and ensure the returning orb hits the target."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, make a habit of only casting E when enemies are clear of minions and keeping R available for escape."
+   }
+  ],
+  "hatalar": [
+   "Wasting mana for passive stacks and over-relying on passive healing.",
+   "Dashing into unrevealed bushes with R.",
+   "Rushing and missing Q and E.",
+   "Playing aggressively when Flash or R are unavailable.",
+   "Casting Charm at an enemy behind minions."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ahri (ability mechanics)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ahri"
+   },
+   {
+    "ad": "How to use Charm (MOBAFire, Fruxo)",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-use-charm-546803"
+   },
+   {
+    "ad": "Mobalytics: Ahri combos",
+    "url": "https://mobalytics.gg/lol/champions/ahri/combos"
+   },
+   {
+    "ad": "Ahri matchup stats (u.gg)",
+    "url": "https://u.gg/lol/champions/ahri/counter"
+   },
+   {
+    "ad": "Ahri matchup stats (lolalytics)",
+    "url": "https://lolalytics.com/lol/ahri/counters/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled from forums, high-level player guides, and wiki comparisons; written in Zeta Coach's own words. The 📎 symbol next to combos and tips opens the corresponding source. Numerical values may change with patches."
+ },
+ "kaynak": "983f0834c1fe5f17"
+}

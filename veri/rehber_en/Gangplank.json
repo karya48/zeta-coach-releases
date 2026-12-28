@@ -1,0 +1,360 @@
+{
+ "id": "Gangplank",
+ "yama": "26.24",
+ "kit": "b82b1dce878304d4",
+ "kimlik": "A pirate who chains powder kegs and rains cannonballs across the entire map. His mastery lies in barrel timing and chains.",
+ "plan": [
+  "E places a Powder Keg. If you destroy the barrel, it explodes: slows, deals the attack's damage ignoring a portion of armor, and adds bonus damage to champions. If an enemy destroys it, the barrel is defused.",
+  "The barrel's health decays over time; when it drops to one hit, detonate it with Q (Parrrley) or a basic attack. Barrels with overlapping explosion zones detonate in a chain.",
+  "W cleanses all crowd control effects and heals based on missing health.",
+  "R fires waves of cannonballs anywhere on the map and slows; you can purchase three different upgrades from the shop using currency earned from Parrrley.",
+  "Passive: Every few seconds, your next melee attack burns the enemy."
+ ],
+ "kombolar": [
+  {
+   "ad": "Single barrel",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Place the barrel next to the enemy and detonate it with Q once its health drops to one hit.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Double barrel",
+   "tuslar": [
+    "E",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Place the first barrel, fire Q at it, and while Q is mid-air, place the second barrel on the enemy overlapping the first's explosion radius; both explode together.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Chain slow",
+   "tuslar": [
+    "E",
+    "AA",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Place the first barrel nearby and prep it with a basic attack, chain the second into the enemy's escape route; the explosion slows, then finish with Q.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Cross-map support",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Assist a fight in another lane or at Dragon with R; the slow allows your team to chase.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Barrel health",
+   "aciklama": "Barrel health decays at set intervals; detonating it the moment it drops to one health tick produces the fastest explosion."
+  },
+  {
+   "baslik": "Ignoring armor",
+   "aciklama": "Barrel explosions deal attack damage while ignoring a portion of armor; this becomes extremely strong with critical strike items."
+  },
+  {
+   "baslik": "Escape with W",
+   "aciklama": "W instantly cleanses crowd control; use it when stunned to keep your combo uninterrupted."
+  },
+  {
+   "baslik": "R upgrades",
+   "aciklama": "With the special currency earned via Parrrley, you can upgrade R with extra waves, a center mega-cannonball dealing true damage, or bonus movement speed for allies."
+  }
+ ],
+ "hatalar": [
+  "Placing barrels where enemies can easily attack and defuse them.",
+  "Setting up barrel chains without calculating overlapping blast zones.",
+  "Wasting R on areas without vision."
+ ],
+ "guc": [
+  "Spike in barrel explosion damage with the first critical strike items.",
+  "Global map control with R upgrades.",
+  "Late game: blowing up teamfights with a single barrel chain."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Gangplank is a laner who deals massive area-of-effect damage with exploding barrels, gathers gold and Silver Serpents with Q to upgrade his R, and scales exceptionally well into the late game. His passive turns his next melee attack into a true damage burn every few seconds and grants movement speed; detonating a barrel immediately refreshes the passive. Q fires a ranged shot that grants bonus gold and Silver Serpents on unit kills, W cleanses all crowd control and heals, and E places an explosive barrel whose health decays over time until detonated with a last hit, triggering chains with connected barrels. R rains cannon barrages anywhere on the map.",
+   "zorluk": "Very Hard",
+   "ogrenme": "Learning the barrel health decay tick intervals, detonating barrels with Q, and last-hitting with Q to gather R upgrades are the first steps.",
+   "tavan": "A master Gangplank executes the triple barrel combo (placing the third barrel on the enemy while the chain is already detonating), repeatedly triggers his passive with melee barrel attacks, influences the entire map with R, cleanses critical CC with W, and clears waves with barrels to maintain side lane pressure.",
+   "guclu": [
+    "AoE damage and waveclear with barrels",
+    "Global cross-map assistance with R",
+    "Cleansing all crowd control effects with W",
+    "Massive late-game scaling"
+   ],
+   "zayif": [
+    "Mechanically very difficult; barrel timing requires extensive practice",
+    "No escape abilities; vulnerable to dives and ganks",
+    "Enemies can safely defuse barrels if they hit them first",
+    "Struggles in certain early game matchups"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-3",
+    "durum": "güçlü",
+    "not": "Strong at levels 1-3; poke with Q and take short trades with your passive."
+   },
+   {
+    "evre": "First item",
+    "durum": "güçlü",
+    "not": "Barrel damage and critical strike improve waveclear and trading power."
+   },
+   {
+    "evre": "Two to three items",
+    "durum": "çok güçlü",
+    "not": "Barrels critically strike; massive AoE burst from a single barrel."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "Huge multi-target damage in teamfights with barrel chains."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Last hit with Q: bonus gold and Silver Serpents upgrade your R.",
+     "Short trade when passive is ready: melee attack and back off."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Place a barrel near the enemy, then detonate it with Q when its health decays.",
+     "Detonating a barrel with a melee attack refreshes your passive; immediately hit the enemy right after."
+    ]
+   },
+   {
+    "evre": "Post-level 6",
+    "yap": [
+     "Assist other lanes with R or cut off enemy escape routes.",
+     "Clear the wave with barrels and apply pressure."
+    ]
+   }
+  ],
+  "dalga": [
+   "Last hit with Q to collect Silver Serpents; upgrade R in the shop.",
+   "Place barrels in the minion wave to clear it in one shot.",
+   "Place barrels at river entrances to guard against enemy jungler ganks.",
+   "Quickly clear side lanes with barrels to build pressure."
+  ],
+  "takas": [
+   {
+    "ad": "Barrel health",
+    "aciklama": "Barrel health decays over time; every 2 seconds at early levels, faster at higher levels. Detonate the barrel with a last hit; if the enemy lands the last hit, the barrel is defused with no effect."
+   },
+   {
+    "ad": "Chain detonation",
+    "aciklama": "Connected barrels explode in a chain with a 0.33-second delay between them; they do not deal damage multiple times to the same target."
+   },
+   {
+    "ad": "Passive reset",
+    "aciklama": "When a barrel explodes, your passive cooldown resets and you gain movement speed; detonate the barrel with a melee attack and immediately hit the enemy."
+   },
+   {
+    "ad": "Passive stacking",
+    "aciklama": "Reapplying your passive before the previous burn ends stacks the remaining damage; chain passive procs using barrel resets."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Single barrel",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Place a barrel, lower its health with basic attacks, detonate with Q, and follow up with a basic attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Double barrel",
+    "tuslar": [
+     "E",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Place the first barrel, link a second barrel next to the enemy, then detonate the first barrel with Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Triple barrel",
+    "tuslar": [
+     "E",
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Place two connected barrels, shoot the first with Q, and while the chain propagates, place the third barrel connected to the second on top of the enemy: leaves no reaction time.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash triple barrel",
+    "tuslar": [
+     "E",
+     "E",
+     "Q",
+     "F",
+     "E"
+    ],
+    "aciklama": "Place two barrels, detonate the first with Q, extend your range with Flash, and place the third barrel on the enemy.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Barrel with R",
+    "tuslar": [
+     "R",
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Slow with R, place a barrel, prep it with basic attacks, and detonate with Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Ghost double barrel",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Fire Q at the first barrel from max range and place the second barrel linked toward the enemy while Q is mid-air; the second barrel explodes as soon as it lands.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q can crit",
+    "aciklama": "Even though Q is an ability, it can critically strike and applies on-hit effects; detonating a barrel with Q also applies critical strike damage.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "No passive on Q",
+    "aciklama": "Passive is only applied via empowered melee attacks; Q and barrels do not apply the passive.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R upgrades",
+    "aciklama": "Spend Silver Serpents gathered from Q last hits in the shop to upgrade R: more waves, a center mega-cannonball, or ally movement speed.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R ally speed",
+    "aciklama": "Allies inside the R zone gain bonus movement speed; use it to assist your team in engaging or disengaging.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Escaping with barrels",
+    "aciklama": "When being chased, drop a barrel behind you and detonate it to slow enemies; you also gain movement speed from your passive reset.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kontrol ve dalış ağırlıklı rakipler",
+     "plan": "Since you have no mobility, save W strictly for critical crowd control."
+    },
+    {
+     "sampiyon": "Menzilli üst koridorcular",
+     "plan": "They can defuse your barrels from a distance; position them carefully."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Darius",
+     "plan": "Poke with Q from range and slow with barrels; do not take melee duels. Matchup statistics generally favor Gangplank."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Poke with barrels and kite; do not forget to cleanse his silence with W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Pre-place barrels in chokepoints where the enemy team is likely to group.",
+   "Slow enemies and cut off escape routes with R.",
+   "Save W for critical crowd control.",
+   "Watch your positioning closely as you have no escape abilities."
+  ],
+  "makro": [
+   "Last hit with Q to accumulate R upgrades.",
+   "Provide global map assistance with R.",
+   "Clear side lane waves with barrels to maintain pressure."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Barrel health",
+    "hedef": "In Practice Tool, observe the barrel health decay timing and detonate it with Q at the exact right tick."
+   },
+   {
+    "adim": "2. Double barrel",
+    "hedef": "Practice placing two connected barrels and detonating the first."
+   },
+   {
+    "adim": "3. Triple barrel",
+    "hedef": "Practice placing the third barrel while the chain is already propagating."
+   },
+   {
+    "adim": "4. Passive reset",
+    "hedef": "Detonate a barrel with a melee attack and immediately strike the target."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on Q last hitting and securing R upgrades during your first 10 matches."
+   }
+  ],
+  "hatalar": [
+   "Placing barrels in spots where enemies can hit them first.",
+   "Neglecting Q last hits and delaying R upgrades.",
+   "Wasting W carelessly and having it on cooldown during critical CC.",
+   "Forgetting your lack of escape mobility and overextending too deep."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Gangplank",
+    "url": "https://wiki.leagueoflegends.com/en-us/Gangplank"
+   },
+   {
+    "ad": "A Guide To Gangplank Barrel Mechanics (Dignitas)",
+    "url": "https://dignitas.gg/articles/a-guide-to-gangplank-barrel-mechanics"
+   },
+   {
+    "ad": "The Gangplank Compendium by Kippari (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-2-the-gangplank-compendium-564821"
+   },
+   {
+    "ad": "One-Shot Pirate: Playing Gangplank (Strafe)",
+    "url": "https://www.strafe.com/news/read/one-shot-pirate-playing-gangplank-in-league-of-legends/"
+   },
+   {
+    "ad": "Mobalytics: Gangplank combos",
+    "url": "https://mobalytics.gg/lol/champions/gangplank/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-elo player guides, and the wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the underlying source. Numerical values may change with patches."
+ },
+ "kaynak": "c865c9ff521c9b0f"
+}

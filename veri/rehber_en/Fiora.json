@@ -1,0 +1,379 @@
+{
+ "id": "Fiora",
+ "yama": "26.24",
+ "kit": "158d578d4cb830ec",
+ "kimlik": "A duelist who deals true damage by striking enemy Vitals and parries everything with W.",
+ "plan": [
+  "Passive: Vitals appear on enemy champions; hitting from that direction deals true damage based on maximum health, heals you, and grants movement speed.",
+  "Q lunges in a direction and lances the nearest enemy, ward, or structure; prioritizing Vitals and targets it can kill. If it hits an enemy, its cooldown is reduced.",
+  "W parries all damage, disables, and negative effects for a short duration, then lances out. If you parry an immobilizing effect, the enemy is stunned; otherwise, they are slowed.",
+  "E grants attack speed for your next two attacks; the first slows, and the second always critically strikes.",
+  "R reveals four Vitals on a champion; striking all four or if the enemy dies after hitting at least one heals nearby allies."
+ ],
+ "kombolar": [
+  {
+   "ad": "Vital trade",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Lunge into the Vital with Q, then follow up with two quick attacks using E (the second one critically strikes).",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Parry stun",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Parry an enemy's immobilizing ability (stun, root, knock-up) with W to stun the enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Grand duel",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "E",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Reveal all four Vitals with R, hitting them in sequence using Q and quick attacks; hitting all four heals your team.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Positioning relative to Vitals",
+   "aciklama": "A Vital appears on one side of an enemy; use Q to move to that side."
+  },
+  {
+   "baslik": "W timing",
+   "aciklama": "W lasts a short time; wait for the enemy's most important ability. If used too early, the enemy will just hold theirs."
+  },
+  {
+   "baslik": "Q cooldown refund",
+   "aciklama": "If Q hits an enemy, its cooldown is reduced; if you miss, you'll be left without Q for a long time."
+  },
+  {
+   "baslik": "R movement speed",
+   "aciklama": "During R, you gain Duelist's Dance movement speed near the target, making it easier to maneuver between Vitals."
+  }
+ ],
+ "hatalar": [
+  "Wasting W before the enemy uses their ability.",
+  "Attacking without considering the Vital's direction.",
+  "Missing Q on entry without keeping it for an escape."
+ ],
+ "guc": [
+  "Level 6: Dueling power spike with R.",
+  "Side lane pressure after first item.",
+  "Late game: hard to stop in side lanes."
+ ],
+ "iptaller": [
+  {
+   "ad": "Auto-attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E right after your basic attack hits: this ability resets your attack timer, making your next attack come without delay. Do not wait for the attack's recovery animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Bladework"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Fiora is one of the strongest duelists in the game, dealing true damage, healing, and gaining movement speed by striking Vitals that appear on enemy champions. Q lunges forward to attack while prioritizing the nearest Vital, W (Riposte) parries all incoming damage and crowd control for a short duration while striking back (stunning the target if an immobilizing effect was parried), E grants two quick attacks (the second critically strikes), and R reveals four Vitals on the target; striking all four creates a healing zone for nearby allies. She excels at applying side lane pressure and splitting the enemy team.",
+   "zorluk": "Zor",
+   "ogrenme": "Striking Vitals with Q, disengaging after short trades, and holding W for the enemy's key ability (crowd control or burst damage) are the first steps.",
+   "tavan": "A master Fiora knows the exact timing of every enemy ability to cast W at the perfect moment, parries instant crowd control mid-Q lunge, rapidly pops all four Vitals during R using Q, E, and Flash, predicts Vital spawn directions in advance, and forces the enemy team to collapse with multiple champions onto her side lane.",
+   "guclu": [
+    "One of the strongest duelists in the game; true damage via Vitals",
+    "Parrying damage and CC with W",
+    "Side lane pressure and tower taking",
+    "Short Q cooldown after level 9; high mobility"
+   ],
+   "zayif": [
+    "Extremely vulnerable to CC when W is on cooldown",
+    "Low impact on the front line in teamfights",
+    "Highly matchup-dependent; ineffective when falling behind",
+    "Enemies can escape R by disengaging"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "orta-güçlü",
+    "not": "Poke with Q at level 1, but do not take extended trades; you lose extended trades in most matchups."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "güçlü",
+    "not": "Dueling power spikes with R."
+   },
+   {
+    "evre": "Seviye 9-11",
+    "durum": "çok güçlü",
+    "not": "Q cooldown drops to 2-3 seconds; putting a second point in R significantly increases 1v1 kill pressure."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Almost unbeatable in side lane pressure and 1v1 duels."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-3",
+    "yap": [
+     "Hit a Vital with Q and disengage; hitting a Vital grants movement speed to dodge retaliation.",
+     "Avoid extended trades; you lose them at level 1 in most matchups."
+    ]
+   },
+   {
+    "evre": "Seviye 3-5",
+    "yap": [
+     "Short trades: Q onto a Vital, auto - E, and disengage.",
+     "Save W for the enemy's key ability, such as Renekton's W, Garen's Q and R, or Malphite's Q."
+    ]
+   },
+   {
+    "evre": "Seviye 6 sonrası",
+    "yap": [
+     "All-in: AA - E - empowered AA, R, W, attack Vitals, Q to the hardest Vital, final AA.",
+     "Freeze the wave if ahead; deny the enemy experience and gold."
+    ]
+   }
+  ],
+  "dalga": [
+   "Push side lanes and apply pressure; Fiora is a side lane champion.",
+   "Freeze the wave if you are ahead.",
+   "E's critical strike applies to towers as well, speeding up tower taking.",
+   "Be ready to join with Teleport if your team engages."
+  ],
+  "takas": [
+   {
+    "ad": "Vitals",
+    "aciklama": "Hitting a Vital deals true damage, heals, and grants movement speed. A Vital will not spawn if the enemy cannot see you, and disappears if you move too far away."
+   },
+   {
+    "ad": "W timing",
+    "aciklama": "W parries all incoming damage and crowd control (except tower shots) for a brief duration. Stuns the enemy if an immobilizing effect is parried; otherwise slows them. Some Riven players delay their abilities to bait out your W; stay patient."
+   },
+   {
+    "ad": "E attack reset",
+    "aciklama": "E resets the attack timer; the first attack slows and the second critically strikes."
+   },
+   {
+    "ad": "Q Vital priority",
+    "aciklama": "Q prioritizes Vitals and R targets; use Q to reach Vitals."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Hit a Vital with Q, auto-attack, reset with E and land the crit attack, then disengage.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "R all-in",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA",
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "AA - E - empowered attack, cast R and immediately W, attack the second Vital, Q to the hardest-to-reach Vital, final attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Fast R",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "After R, Lunge (Q) between two Vitals, attack the second Vital, and walk to the other side to finish.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Flash R",
+    "tuslar": [
+     "R",
+     "W",
+     "AA",
+     "E",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Cast R and immediately W, hit the second Vital, cast E and Flash mid-animation onto the third Vital, then Q to the last one. Must be executed very quickly.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W mid-Q",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "W can be used mid-Q lunge; you can parry instant immobilizing effects on the move and stun the enemy.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E attack reset",
+    "tuslar": [
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E resets the auto-attack timer; cast E right after an auto-attack.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "First Vital direction",
+    "aciklama": "The first spawned Vital is not random; it usually appears on the South or West side, giving a slight advantage when starting on Blue side.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Vitals grant vision",
+    "aciklama": "A Vital spawning indicates an enemy is nearby; use it as a vision tool against ambushes.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Epic monsters",
+    "aciklama": "W can also parry knock-ups from epic monsters; use it during objective fights.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Quinn",
+    "aciklama": "If you parry Quinn's E during its start-up animation, she gets stunned; if you parry after her E hits, she can dodge the Riposte strike.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Team healing with R",
+    "aciklama": "Completing all four Vitals on R or if the target dies creates a zone that heals nearby allies.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Quinn",
+     "plan": "Bullies you out of lane; parry her E during its wind-up animation and play aggressively."
+    },
+    {
+     "sampiyon": "Malphite",
+     "plan": "Dodge his Q and use W when your health is low and attack speed increases."
+    },
+    {
+     "sampiyon": "Kontrol ağırlıklı rakipler",
+     "plan": "Do not engage while W is on cooldown."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Akali",
+     "plan": "Very weak in the early game; play aggressively before level 6 and parry her Q."
+    },
+    {
+     "sampiyon": "Garen",
+     "plan": "Parry his Q and R; push the wave with Tiamat."
+    },
+    {
+     "sampiyon": "Darius",
+     "plan": "Parry his E pull with W; your Vitals heal you against his passive."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Do not enter the front line of teamfights; flank and target the carries.",
+   "Hold W for the enemy's engage ability; it can save your team.",
+   "Use R on a carry and pop the Vitals to heal your team.",
+   "Applying side lane pressure is often more valuable than teamfighting."
+  ],
+  "makro": [
+   "Push side lanes and force the enemy to send two people to stop you.",
+   "Be ready to join teamfights with Teleport.",
+   "Your impact drops if you fall behind; play with matchup knowledge."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Vital",
+    "hedef": "Practice hitting Vitals with Q in Practice Tool."
+   },
+   {
+    "adim": "2. Short trade",
+    "hedef": "Make the Q - auto - E - auto combo smooth."
+   },
+   {
+    "adim": "3. R Vitals",
+    "hedef": "Practice rapidly completing all four Vitals on R."
+   },
+   {
+    "adim": "4. W mid-Q",
+    "hedef": "Try casting W mid-Q lunge."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "Focus on holding W for the enemy's key ability in your first 10 matches."
+   }
+  ],
+  "hatalar": [
+   "Using W randomly and leaving yourself vulnerable to CC.",
+   "Taking extended trades at level 1.",
+   "Running into the front line of teamfights and dying.",
+   "Auto-attacking without striking Vitals."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Fiora",
+    "url": "https://wiki.leagueoflegends.com/Fiora"
+   },
+   {
+    "ad": "League of Legends Wiki: Fiora/Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Fiora/Strategy?oldid=3841177"
+   },
+   {
+    "ad": "Fiora Guide by Enrique, GM OTP (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/15-7-fiora-guide-647084"
+   },
+   {
+    "ad": "Fiora Guide by Yamikaze ve Forgotten Project (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/445898"
+   },
+   {
+    "ad": "The Duelist's Guide (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/the-duelists-guide-to-league-of-legends-v2-wip-551918"
+   },
+   {
+    "ad": "Mobalytics: Fiora combos",
+    "url": "https://mobalytics.gg/lol/champions/fiora/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and wiki; written by Zeta Coach in their own words. The 📎 icon next to combos and tips opens the source it relies on. Numerical values are subject to change with patches."
+ },
+ "kaynak": "a2284dec8162cdf1"
+}

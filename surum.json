@@ -1,0 +1,6 @@
+{
+  "version": "2.2.77",
+  "exe": "yayin/ZetaCoach.exe",
+  "sha256": "db31aa44b5ba49c1ee70cc446bfd31d7950a79f4dfe694cb331947ea0a4537db",
+  "notes": "Item seti kesin en üstte: sıra numarası artık 32 bitte taşmıyor (başka uygulamaların büyük sayıları yüzünden eksiye dönüp en alta düşebiliyordu), bu şampiyonda görünen diğer setlerin öncelik işareti kaldırılıyor (setleri silinmez), kilitlemeden 1,5 sn sonra ve oyun açılırken yeniden kontrol."
+}

@@ -1,0 +1,387 @@
+{
+ "id": "Caitlyn",
+ "yama": "26.24",
+ "kit": "69c82c1a525e0c1e",
+ "kimlik": "A very long-range marksman who controls zones with her traps and bullies the lane with Headshots.",
+ "plan": [
+  "Passive: Every few attacks, you fire a Headshot; against targets caught in a trap or net, Headshot is immediately primed and its range is doubled.",
+  "W traps root and reveal the first champion to step on them. Trapped targets take increased damage from Headshots.",
+  "E net knocks Caitlyn backward and slows the first target hit; you can also fire a double-range Headshot at the netted target.",
+  "Q widens after hitting the first target; enemies revealed by traps always take full damage."
+ ],
+ "kombolar": [
+  {
+   "ad": "Net Headshot",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "Hit the enemy with E; you can fire a double-range Headshot at the netted target.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Net-Q",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Slow the enemy with E and immediately fire Q; the slowed enemy cannot dodge Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Trap lockdown",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Place a trap in the enemy's path or under a crowd-controlled target; once rooted, burst them with E, Q, and a Headshot.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Trap on CC'd targets",
+   "aciklama": "Place a trap under the enemy's feet when an ally stuns them; as the stun ends, the trap will trigger."
+  },
+  {
+   "baslik": "Defensive trap",
+   "aciklama": "Place a trap in front of yourself when an enemy is about to dash onto you; diving enemies will step into it."
+  },
+  {
+   "baslik": "Long-range laning",
+   "aciklama": "Harass the enemy through the minion wave using your range advantage; initiate a trade if Headshot is primed."
+  },
+  {
+   "baslik": "R can be blocked",
+   "aciklama": "Another enemy champion can body-block R; make sure to cast it on an open target."
+  }
+ ],
+ "hatalar": [
+  "Expending E offensively instead of saving it for an escape.",
+  "Placing traps haphazardly and missing crowd control chaining opportunities.",
+  "Casting R in angles where it can easily be blocked."
+ ],
+ "guc": [
+  "Levels 1-5: lane bullying through superior range.",
+  "Headshot burst spikes with early critical strike items.",
+  "Trap zone control during turret and objective sieges."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Caitlyn has the longest base attack range among marksmen in the game and dominates the lane with this advantage. Every few attacks (faster in brush), she deals bonus damage with Headshot; enemies stepping on her trap (W) or caught in her net (E) grant a free, double-range Headshot. She pokes from afar with Q, dashes backward with E, and executes fleeing targets from long range with R. She wins games by establishing heavy turret and lane pressure in the early to mid game; because her mobility is limited, she requires caution against dives.",
+   "zorluk": "Medium",
+   "ogrenme": "Using your range advantage to zone enemies off last hits, tracking your Headshot counter, and basic combos like E - Q and E - W are the first steps. Trap placement is the second and deepest skill to master.",
+   "tavan": "A master Caitlyn predicts enemy pathing to place traps, buffers Q and traps while dashing back with E, deals full damage to trapped enemies with Q followed by Headshot, drops traps under CC'd enemies for guaranteed Headshots, and tears down turret plates early to open up the map.",
+   "guclu": [
+    "Longest base attack range in the game: lane and turret pressure",
+    "Free, powerful Headshots via traps and net",
+    "Backward dash and escape with E",
+    "Long-range execute with R"
+   ],
+   "zayif": [
+    "Vulnerable once collapsed on by a short-range dive",
+    "Roots herself in place during Q and R; can be interrupted by CC",
+    "Impact of R falls off when falling behind",
+    "Mediocre 1v1 dueling capability"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-3",
+    "durum": "çok güçlü",
+    "not": "Zone enemies away from last hits with your range advantage and stack Headshots faster using brush."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Finish off fleeing enemies with R; full all-in burst with E - Q - W - R."
+   },
+   {
+    "evre": "First items",
+    "durum": "güçlü",
+    "not": "Tear down turret plates to open up the map; high siege power in the mid game."
+   },
+   {
+    "evre": "Level 13 and late game",
+    "durum": "güçlü",
+    "not": "Headshot damage scales heavily with levels; reaching level 13 quickly is important. In the late game, positioning is everything."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Abuse your range advantage: attack whenever the enemy steps up to last hit.",
+     "Headshot stacks build twice as fast in brush; charge up in brush before trading.",
+     "Place traps to zone the enemy support out of the lane brushes and push them toward river side."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Basic short trade: E - Q - auto attack.",
+     "Always hold onto at least one trap; you may need it for an opportunity or an escape.",
+     "Place traps at your feet if the enemy attempts to crowd-control you."
+    ]
+   },
+   {
+    "evre": "Level 6 onwards",
+    "yap": [
+     "Full all-in: trap - auto attack - E - Q - R - auto attack.",
+     "Pressure turret plates; your range is a massive advantage when sieging towers."
+    ]
+   }
+  ],
+  "dalga": [
+   "Shove waves with your range to collect early turret plates.",
+   "Cast Q through the wave at enemies: the first target hit takes full damage, subsequent ones take 60%. Use it when few minions remain or the enemy steps forward.",
+   "Establish zone control by placing traps along the wave edges and brush entrances.",
+   "Place traps in front of your own turret and at the river entrance to deter enemy ganks."
+  ],
+  "takas": [
+   {
+    "ad": "E - Q",
+    "aciklama": "Fire E net and immediately cast Q while recoiling backward. The netted enemy takes both the free Headshot and Q simultaneously; your bread-and-butter trade."
+   },
+   {
+    "ad": "Trap first",
+    "aciklama": "Enemies who step on a trap are rooted and revealed for 3 seconds; fire Q first (trapped targets take full damage), then follow up with Headshot."
+   },
+   {
+    "ad": "Trap under CC",
+    "aciklama": "Place a trap under the feet of an enemy caught in ally crowd control (stun, root): the trap arms in 1 second and guarantees a root once the initial CC expires."
+   },
+   {
+    "ad": "Do not stand still",
+    "aciklama": "You root yourself in place during Q and R; move after every action and avoid unnecessarily locking yourself down."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "E - Q",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Fire net, cast Q while dashing back, finish with an auto attack.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "E - W",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Slow with net and drop a trap under the enemy while dashing back; you can chain two consecutive Headshots.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full all-in",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "Q",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Place a trap under the enemy, auto attack during the root, E - Q and immediately R; auto attack after R concludes.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Cast Q and immediately Flash: Q fires from your initial position, while your champion shifts away.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Long-range execute",
+    "tuslar": [
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Dash sideways with E and quickly finish off the fleeing target with Q and R.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q during E",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Pressing Q during E's cast time buffers Q to start immediately after E; since you can cast abilities during the dash, part of Q's animation is masked by the recoil.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Auto attack cancel",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Using Q, W, or E immediately after an auto attack cancels the attack's recovery animation into the ability.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Trap on Zhonya's and Guardian Angel",
+    "aciklama": "Place a trap under an enemy in Zhonya's Hourglass stasis or reviving with Guardian Angel; the trap is guaranteed to trigger the moment they become targetable.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Trap immunity",
+    "aciklama": "Enemies hit by a trap are immune to further traps for 3 seconds; avoid stacking traps on top of each other in the exact same spot.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Target-switching bonus",
+    "aciklama": "Switching your attack to a trapped or netted target while your auto attack is on cooldown partially resets the attack timer; you can land two rapid attacks between targets.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Brush Headshots",
+    "aciklama": "Headshot stacks build twice as fast in brush (proccing in 4 attacks instead of 5 or 6); stack up inside brush before trading.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Trap charges",
+    "aciklama": "You can store a maximum of 3 to 5 traps; placing more destroys the oldest active trap. Traps take 1 second to arm and last for a long duration.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Allies blocking R",
+    "aciklama": "Enemy champions can intercept Caitlyn's R bullet by standing in its path; use R on distant enemies only when no one can body-block it. If canceled, R goes on a short cooldown.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Remaining stationary",
+    "aciklama": "You cannot move during Q and R; use these abilities with caution when under threat of an enemy dive.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Samira",
+     "plan": "Melts you quickly once up close; utilize your range advantage and prepare a trap for her dash."
+    },
+    {
+     "sampiyon": "Draven",
+     "plan": "Strong early game; use your range to punish his axe drop locations."
+    },
+    {
+     "sampiyon": "Kalista",
+     "plan": "Highly mobile and aggressive; restrict her hops with well-placed traps."
+    },
+    {
+     "sampiyon": "Sivir",
+     "plan": "Her Spell Shield can negate your Q and net; execute combos only after baiting out her E."
+    },
+    {
+     "sampiyon": "Ezreal",
+     "plan": "Pokes from afar and escapes easily; contest his last hits with your range and block his Qs behind minions."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Vayne",
+     "plan": "Short-ranged; you can bully her out of lane in the early game."
+    },
+    {
+     "sampiyon": "Kog'Maw",
+     "plan": "Weak and immobile early game; poke him relentlessly with your range advantage."
+    },
+    {
+     "sampiyon": "Twitch",
+     "plan": "Bully him early with your range; place traps along common flanking routes against his stealth."
+    },
+    {
+     "sampiyon": "Aphelios",
+     "plan": "Crush him in the early game using your superior range advantage."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay at maximum attack range and hit the closest priority target; never step into the frontline.",
+   "Place traps along enemy dive paths and directly in front of yourself; diving champions will step into them.",
+   "Save E for self-peel; using it offensively leaves you vulnerable to dives.",
+   "Use R at the end of fights to pick off escaping low-health enemies."
+  ],
+  "makro": [
+   "Tear down turret plates and towers quickly in the early and mid game; your range is your greatest asset in sieges.",
+   "Place traps around monster pit choke points prior to neutral objective fights.",
+   "Stay behind your team in the late game; deliver reliable damage from maximum range."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "In Practice Tool, cast net and immediately fire Q during the backward recoil."
+   },
+   {
+    "adim": "2. E - W",
+    "hedef": "Drop a trap under the enemy during your net dash to chain two consecutive Headshots."
+   },
+   {
+    "adim": "3. Headshot counter",
+    "hedef": "Track your stack counter and initiate trades only when Headshot is fully primed."
+   },
+   {
+    "adim": "4. Trap prediction",
+    "hedef": "Place traps along a moving target dummy's path to predict and hit them."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on always keeping one trap in reserve and moving after every action."
+   }
+  ],
+  "hatalar": [
+   "Rooting yourself unnecessarily with Q and R.",
+   "Expending all trap charges without saving one for an escape or opportunistic CC chain.",
+   "Wasting E offensively and being left with no escape against dives.",
+   "Playing passively in lane despite having a significant range advantage."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Caitlyn (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Caitlyn"
+   },
+   {
+    "ad": "Caitlyn in Depth Guide by misterfirstblood (MOBAFire, 15.24)",
+    "url": "https://www.mobafire.com/league-of-legends/build/-459466"
+   },
+   {
+    "ad": "Caitlyn ADC (MOBAFire, nintendhoe)",
+    "url": "https://www.mobafire.com/league-of-legends/build/caitlyn-adc-638167"
+   },
+   {
+    "ad": "Challenger: How to play Caitlyn like a Pro (Tacter)",
+    "url": "https://www.tacter.com/es/lol/guides/challenger-or-patch-1410-or-how-to-play-caitlyn-like-a-pro-season-14-guide-2194e9a8"
+   },
+   {
+    "ad": "Caitlyn guide and combos (Tacter)",
+    "url": "https://tacter.com/lol/guides/caitlyn-adc-build-guides-runes-items-and-abilities-657d8160"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by cross-referencing forums, high-tier player guides, and the wiki; written in original phrasing by Zeta Coach. The 📎 icon next to combos and tips opens the source it is based on. Numerical values are subject to change with patches."
+ },
+ "kaynak": "9196788ff333385a"
+}

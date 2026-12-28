@@ -1,0 +1,354 @@
+{
+ "id": "Janna",
+ "yama": "26.24",
+ "kit": "918e89bfb5d7be78",
+ "kimlik": "A wind spirit support who uses her tornado, wind and shield to both protect her carry and push enemies away.",
+ "plan": [
+  "Passive: allies moving towards you gain move speed; part of your bonus move speed is added to your attacks and W as bonus magic damage.",
+  "Q summons a tornado; the bigger it grows, the further it travels, the more damage it deals and the longer it knocks up. Recast it to send it early.",
+  "W passively grants speed and ghosting; actively it hits and slows an enemy.",
+  "E grants a shield and attack damage to an allied champion or tower; when you impair an enemy's movement with an ability, part of E's cooldown is refunded.",
+  "R knocks back nearby enemies, then heals allies for a few seconds; moving or using an ability ends R."
+ ],
+ "kombolar": [
+  {
+   "ad": "Protection",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Give E to your carry when they trade; the shield both protects them and adds attack damage.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tornado and slow",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Send the tornado down the escape path and slow the enemy with W so the tornado hits more easily.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Breaking a dive",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "When enemies jump onto your carry, knock them all back with R; then stand still and heal your allies.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Insec R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Flashing behind an enemy and casting R pushes them towards your team; risky but game-changing.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E refund",
+   "aciklama": "Impairing a champion's movement with Q or W lets you use E more often."
+  },
+  {
+   "baslik": "Shielding towers",
+   "aciklama": "E can also be given to towers; it raises the tower's damage during sieges."
+  },
+  {
+   "baslik": "Tornado direction",
+   "aciklama": "Set the tornado along enemy mages' wave-clear path or along an escape lane."
+  },
+  {
+   "baslik": "Don't break R",
+   "aciklama": "Moving during R ends the heal; if you are safe after the knockback, stay still."
+  }
+ ],
+ "hatalar": [
+  "Using R at an angle that pushes enemies into your own team.",
+  "Wasting E when there is no trade.",
+  "Sending the tornado immediately without letting it grow (it ends up short and weak)."
+ ],
+ "guc": [
+  "Early game: poke with W and protection with E.",
+  "Level 6: breaking dives with R.",
+  "Protecting carries in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Janna is one of the strongest peel supports in the game: she knocks up and pushes back every enemy who dives and protects her team with shields. Her passive grants move speed to allies moving towards her and adds part of her bonus move speed to her attacks as damage. Q prepares a tornado; the longer it charges, the more its range and knock-up duration grow, and it is launched when you press it again or the time runs out. W damages and slows the target and passively grants move speed. E grants a shield and bonus attack damage to an ally or a tower. R knocks back nearby enemies and then heals allies.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are timing the E shield against the enemy's trade, launching Q immediately against dives and saving R to break dives.",
+   "tavan": "A master Janna charges Q from the fog and throws it from unexpected angles, Flashes behind an enemy to push them into her team with R, interrupts channels and suppressions with Q, uses Q to check brushes safely, and also gives E to towers to earn gold and kills from tower dives.",
+   "guclu": [
+    "The strongest peel tools in the game: Q, R and E",
+    "Positions her team with move speed",
+    "Interrupts channelled abilities and suppressions",
+    "Team-wide healing after level 6"
+   ],
+   "zayif": [
+    "Low attack damage; little kill pressure on her own",
+    "Squishy",
+    "A reactive champion who waits for the enemy to engage",
+    "Can struggle early in lane against strong engage supports"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-3",
+    "durum": "orta",
+    "not": "Reach level 2 quickly: a safe lane with shield and tornado. Play passively and safely early."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Team healing and last-resort peel with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Guide your team with your move speed and shield."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "One of the best in the game at protecting carries."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Reach level 2 quickly, especially against engage supports like Blitzcrank and Leona.",
+     "Time the shield with your marksman's trade; it wins trades against poke."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Trade: charge Q from the fog, close in for W and an attack, press Q again and attack.",
+     "Charge Q into brushes to ward or check them safely."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Save R for dives.",
+     "You can shield the tower too; if the tower kills the enemy, the kill is credited to you."
+    ]
+   }
+  ],
+  "dalga": [
+   "Leave the wave to your marksman; Janna isn't a wave-clearing support.",
+   "Roam and set up vision often; your move speed makes roaming easy.",
+   "During tower dives, give E to the tower to raise its damage.",
+   "Check brushes safely with Q."
+  ],
+  "takas": [
+   {
+    "ad": "Shield timing",
+    "aciklama": "E grants a shield and bonus attack damage; use it when your marksman starts a trade or when enemy poke is coming."
+   },
+   {
+    "ad": "Q now or charged",
+    "aciklama": "Against dives, press Q twice and launch it immediately; charging it raises its range and knock-up duration, but the enemy sees it and escapes."
+   },
+   {
+    "ad": "Interrupts",
+    "aciklama": "Q interrupts channelled abilities and suppressions."
+   },
+   {
+    "ad": "W speed",
+    "aciklama": "W passively grants move speed; when you cast it, you lose that speed."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Charge Q from the fog, close in, W and attack, launch Q and attack.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Long trade",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Give E to your marksman, attack, W, attack, double-tap Q and attack.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "Insec R",
+    "tuslar": [
+     "F",
+     "R",
+     "W"
+    ],
+    "aciklama": "Flash behind the enemy and immediately push them towards your team with R, W while they are in the air.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Tornado - R",
+    "tuslar": [
+     "Q",
+     "F",
+     "R",
+     "W"
+    ],
+    "aciklama": "Charge Q, and just as it is about to launch, Flash and R to push the enemy into the tornado's path, then W.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Aggressive engage",
+    "tuslar": [
+     "F",
+     "Q",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Close in with Flash and launch Q immediately, attack, W and attack.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Instant Q",
+    "tuslar": [
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Press Q twice quickly to launch it without charging; the fastest response to dives.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Tower shield",
+    "aciklama": "You can give E to an allied tower; the tower gains bonus attack damage, and if the shielded tower kills an enemy, the kill is credited to you.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Warding with Q",
+    "aciklama": "Charge Q into a brush; the knock-up buys you time to ward or check the brush safely.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Forgiving E",
+    "aciklama": "E's targeting has a 175-unit tolerance area; you can easily give it even to fast-moving allies.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Against Morgana",
+    "aciklama": "Morgana's Black Shield only blocks magic damage; E's attack damage bonus still works.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Güçlü poke destekleri",
+     "plan": "Time your shield against the poke and reach level 2 quickly."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Blitzcrank",
+     "plan": "After his hook, you save your marksman with Q and R; reach level 2 quickly."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "You interrupt her engage with Q and knock her back with R."
+    },
+    {
+     "sampiyon": "Neeko",
+     "plan": "You can break her engage with Q or R; reduce the poke on your marksman with your shield."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay next to your carry and break dives with Q and R.",
+   "Give the E shield to the ally who takes or deals the most damage.",
+   "Use R to scatter enemies and then heal your team.",
+   "Interrupt channelled enemy abilities with Q."
+  ],
+  "makro": [
+   "Roam and set up vision using your move speed.",
+   "Help your team position and chase enemies.",
+   "At objectives, push enemies out of the pit with R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Charging Q",
+    "hedef": "In Practice Tool, charge Q for different lengths and watch the range difference."
+   },
+   {
+    "adim": "2. E timing",
+    "hedef": "Practise timing the shield to the moment of the trade."
+   },
+   {
+    "adim": "3. Insec R",
+    "hedef": "Practise Flashing behind and pushing in the direction you want with R."
+   },
+   {
+    "adim": "4. Q - R",
+    "hedef": "Try pushing the enemy into the tornado's path with R."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on saving Q and R for dives."
+   }
+  ],
+  "hatalar": [
+   "Spending Q on poke and not having it ready for a dive.",
+   "Using R in the wrong direction and pushing enemies into your own team.",
+   "Giving the shield after the trade is over.",
+   "Playing needlessly aggressively in the early game."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Janna",
+    "url": "https://wiki.leagueoflegends.com/Janna"
+   },
+   {
+    "ad": "A Guide to Janna for Mains or Auto-Filled Supports (Dignitas)",
+    "url": "https://dignitas.gg/articles/a-guide-to-janna-for-mains-or-auto-filled-supports"
+   },
+   {
+    "ad": "Pre-Season 9 Janna Support Guide by Pickle (Inven Global)",
+    "url": "https://www.invenglobal.com/lol/guide/Janna/92/pre-season-9-janna-support-guide-former-top-65-janna-world"
+   },
+   {
+    "ad": "Mobalytics: Janna combos",
+    "url": "https://mobalytics.gg/lol/champions/janna/combos"
+   },
+   {
+    "ad": "Janna Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/janna-428096"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "936d4bce20dd45f4",
+ "cevirmen": "claude"
+}

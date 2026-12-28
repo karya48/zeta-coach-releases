@@ -1,0 +1,329 @@
+{
+ "id": "Ivern",
+ "yama": "26.24",
+ "kit": "a0082c3f9436a109",
+ "kimlik": "A support-flavoured jungler who never attacks jungle monsters, grows groves on camps to free them and protects his allies.",
+ "plan": [
+  "Passive: you can't attack non-epic monsters and they don't attack you. You create groves on camps; once a grove has grown, you free the monsters and gain gold and experience.",
+  "Q roots the first enemy it hits; allies who attack the rooted enemy dash next to them. Recast it to dash yourself. If it hits a non-epic monster, its cooldown is halved.",
+  "W creates a brush; while in it and briefly after leaving, your attacks deal bonus damage, and nearby allies benefit as well.",
+  "E shields an allied champion or Daisy; when the shield bursts, it damages and slows nearby enemies.",
+  "R summons Daisy; on her third consecutive attack against the same champion or epic monster, she knocks enemies up with a shockwave."
+ ],
+ "kombolar": [
+  {
+   "ad": "Root and dash",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Root with Q; your ally dashes to the enemy when they attack. In ganks it carries your laner to the enemy.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Protective shield",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Give E to the ally who is attacking and boost their damage by creating a brush with W.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Daisy fight",
+   "tuslar": [
+    "R",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Send Daisy into the fight, root with Q, give E to Daisy and slow with the shield burst.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Camp management",
+   "aciklama": "Waiting for groves to grow and freeing the monsters defines your jungle path; the enemy jungler can steal your grove, so be careful."
+  },
+  {
+   "baslik": "Brush vision",
+   "aciklama": "The brush you create with W grants vision; use it for vision control around Dragon and Baron."
+  },
+  {
+   "baslik": "Command Daisy",
+   "aciklama": "Recast R to order Daisy to attack or move."
+  },
+  {
+   "baslik": "Q ally dash",
+   "aciklama": "Allies who attack the rooted enemy dash next to them; even long-range carries will go to the enemy, so use it carefully."
+  }
+ ],
+ "hatalar": [
+  "Wasting time trying to take camps before the groves have grown.",
+  "Throwing Q at a bad enemy and putting your allies in danger.",
+  "Not controlling Daisy."
+ ],
+ "guc": [
+  "Early game: strong ganks with Q.",
+  "Level 6: fight control with Daisy.",
+  "Protecting the carry in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ivern is a unique, support-oriented jungler who collects gold and experience by growing groves on jungle camps and freeing them instead of killing monsters. His passive builds a grove on a camp with a 2.5-second channel; once it has grown, you free the camp. From level 5 you can share red and blue buffs with your teammates. Q throws a vine that roots the first enemy hit; you and your allies can dash to the rooted target. W creates a brush and adds bonus damage to attacks from inside it. E shields an ally; at the end the shield bursts and slows enemies. R summons a giant Daisy that you can control.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are learning to grove camps in order, letting teammates dash to the target rooted by Q and giving the E shield to the carry.",
+   "tavan": "A master Ivern clears very fast by touching camps first and collecting them afterwards, steals the enemy jungler's buffs with Smite, dashes to camps with Q during the first clear to save time, uses R after landing Q so Daisy runs straight to the target, and takes Dragon alone with Daisy before securing it with Smite.",
+   "guclu": [
+    "Very strong at stealing the enemy jungle with Smite",
+    "Lets his team dash in with Q and has reliable crowd control",
+    "Protects the team with the E shield and Daisy",
+    "Vision control and surprise brushes"
+   ],
+   "zayif": [
+    "Low damage on his own; dependent on his team",
+    "Limited escape if caught",
+    "Weak in early fights",
+    "Impact drops if his team isn't coordinated"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Fast clear and stealing buffs from the enemy jungle."
+   },
+   {
+    "evre": "Level 5-6",
+    "durum": "güçlü",
+    "not": "Give buffs to your teammates; Daisy from R strengthens ganks."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Objective control and protection in teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Protecting the carries and disrupting fights with Daisy."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Touch the camps first to build groves, then collect the grown ones in order.",
+     "Between camps, dash to camps with Q to save time.",
+     "Touch Krugs and use Smite to reach level 4, then gank or take Scuttle."
+    ]
+   },
+   {
+    "evre": "Ganking",
+    "yap": [
+     "Attack using red buff's slow or slow with E, then throw Q.",
+     "Throw Q towards the enemy's escape direction, slightly behind them.",
+     "Wait in a brush inside the lane and set up the gank."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Use R after Q lands; Daisy runs straight to the rooted target and prioritises them.",
+     "Let Daisy tank the tower damage during tower dives."
+    ]
+   }
+  ],
+  "dalga": [
+   "When Smite is up, steal the enemy jungler's buff by building a grove and Smiting.",
+   "After level 5, give the red or blue buff to your mid laner or marksman.",
+   "Take Dragon or Herald with Daisy and secure it with Smite.",
+   "W brushes don't show up on the map; use them for gank paths."
+  ],
+  "takas": [
+   {
+    "ad": "Grove channel",
+    "aciklama": "The grove channel can only be stopped by interrupting it or by the camp being killed during the channel; be careful when an enemy is nearby."
+   },
+   {
+    "ad": "Q dash",
+    "aciklama": "You and your allies can dash to the target rooted by Q; the dash ends at the target's attack range. If Q hits a camp, you can dash to it as well."
+   },
+   {
+    "ad": "E shield",
+    "aciklama": "E shields for 2 seconds, then bursts and slows enemies; give it to the ally who goes in, or to Daisy."
+   },
+   {
+    "ad": "Brush bonus",
+    "aciklama": "While in the brush, your attacks and those of nearby allies deal bonus magic damage."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic engage",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Shield yourself with E, throw Q and attack when it lands.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Engage with Daisy",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Summon Daisy with R, give her E and immediately root the enemy with Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Safe combo",
+    "tuslar": [
+     "Q",
+     "W",
+     "R",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q and W, R once Q lands; when Daisy appears, give her E and keep attacking.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Attacking without dashing",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Create a brush with W, throw Q and walk up to the enemy with attack-move instead of dashing: you attack without triggering the dash.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - R",
+    "tuslar": [
+     "Q",
+     "R"
+    ],
+    "aciklama": "Use R after Q lands; Daisy runs to the rooted target and prioritises them.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Stealing buffs",
+    "aciklama": "Building a grove takes 2 seconds; if Smite is up, you can steal the enemy jungler's buff very easily.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Sharing buffs",
+    "aciklama": "After level 5, clearing a red or blue buff camp leaves a copy your allies can pick up.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Daisy's speed",
+    "aciklama": "Daisy gains bonus speed for 5 seconds when summoned; use it to catch fleeing enemies.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Objectives with Daisy",
+    "aciklama": "You can take Dragon or Herald alone with Daisy and secure it with Smite.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Health cost",
+    "aciklama": "Groves cost health and mana; if you don't have enough, the ability waits until you do.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Erken saldırgan ormancılar",
+     "plan": "Protect your camps, ask your team for help and don't fight."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Çiftçi ormancılar",
+     "plan": "Steal their buffs and take control of the jungle."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay with your team; Ivern is a support jungler.",
+   "Give the E shield to your carry or to the fighter who goes in.",
+   "Keep enemy divers away from your carries with Daisy.",
+   "Catch an enemy with Q and let your team dash to them."
+  ],
+  "makro": [
+   "Steal buffs from the enemy jungle and give them to your team.",
+   "Create vision and brushes around objectives with W.",
+   "Deal damage with Daisy at objectives and secure them with Smite."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Clear order",
+    "hedef": "In Practice Tool, practise touching the camps and then collecting them."
+   },
+   {
+    "adim": "2. Q dash",
+    "hedef": "Practise dashing to camps and dummies with Q."
+   },
+   {
+    "adim": "3. Daisy control",
+    "hedef": "Practise directing Daisy by recasting R."
+   },
+   {
+    "adim": "4. Giving buffs",
+    "hedef": "After level 5, try leaving a buff copy for an ally."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on staying with your team and giving the E shield to the right ally."
+   }
+  ],
+  "hatalar": [
+   "Splitting from your team and fighting alone.",
+   "Throwing Q randomly and wasting your only crowd control.",
+   "Forgetting to give buffs to your teammates.",
+   "Starting a grove channel while an enemy is nearby."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ivern",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ivern"
+   },
+   {
+    "ad": "League of Legends Wiki: Ivern/Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ivern/Strategy?oldid=3841189"
+   },
+   {
+    "ad": "Challenger Ivern Guide, 5 Million Mastery (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/season-14-challenger-ivern-guide-5-million-mastery-621914"
+   },
+   {
+    "ad": "Doubtfull's Challenger Ivern Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s12-doubtfulls-challenger-ivern-guide-best-build-path-more-593937"
+   },
+   {
+    "ad": "Mobalytics: Ivern combos",
+    "url": "https://mobalytics.gg/lol/champions/ivern/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "74b79470ccda4a2f",
+ "cevirmen": "claude"
+}

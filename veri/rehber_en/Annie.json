@@ -1,0 +1,386 @@
+{
+ "id": "Annie",
+ "yama": "26.24",
+ "kit": "cbff532e7bd2b896",
+ "kimlik": "A simple yet lethal mage who stuns after four abilities and bursts instantly with Tibbers.",
+ "plan": [
+  "Passive: After casting 4 abilities, your next damage ability stuns. You start the game and spawn with your stun ready.",
+  "E (shield) also counts as an ability; you can use it to stack your stun.",
+  "If you kill a unit with Q, its mana cost is refunded and its cooldown is halved; last hit the wave with Q.",
+  "Tibbers gains Enrage (attack speed and movement speed) when summoned, when Annie stuns a champion, and when Annie dies."
+ ],
+ "kombolar": [
+  {
+   "ad": "Stun trade",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Stun with Q while passive is ready and follow up with an auto attack to increase damage.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Flash-Tibbers",
+   "tuslar": [
+    "F",
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Close the distance with Flash while passive is ready, drop Tibbers on the enemy with R (stuns), and finish with W and Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Stun setup",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "If you need one more stack for your passive, use E on yourself or an ally to prepare the stun.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Control Tibbers",
+   "aciklama": "You can manually command Tibbers by pressing R again; direct him toward enemies he isn't attacking."
+  },
+  {
+   "baslik": "Stun indicator",
+   "aciklama": "A visual aura appears around Annie when her stun is ready; enemies can see this too, so they will play cautiously when it's up."
+  },
+  {
+   "baslik": "E applies to Tibbers",
+   "aciklama": "When summoned, Tibbers always gains the effects of E."
+  },
+  {
+   "baslik": "Mana refund",
+   "aciklama": "Last hitting with Q solves your mana problems in lane."
+  }
+ ],
+ "hatalar": [
+  "Using R when stun is not ready.",
+  "Forgetting to micro/command Tibbers.",
+  "Wasting the stun on minions."
+ ],
+ "guc": [
+  "Level 6: One-shot potential with Flash-R.",
+  "Instant burst potential with your first AP item.",
+  "Multi-target stuns in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Annie is a simple yet highly effective burst mage. Her passive charges after using four abilities, causing her next Q, W, or R to stun. Tibbers (R) at level 6, combined with Flash, can stun multiple enemies at once and win fights instantly. She is very beginner-friendly; mastery comes from saving your stun for the right moment and target.",
+   "zorluk": "Easy",
+   "ogrenme": "Counting passive stacks, holding the stun for key moments, using point-and-click Q to guarantee stuns, and mastering the Flash-Tibbers engage are all you need.",
+   "tavan": "A master Annie silently prepares the 4th stack with E, interrupts critical enemy abilities (like Katarina R or Fiddle R) with her stun, lands 5-man Flash-Tibbers stuns to melt primary targets, and uses Tibbers to block skillshots, tank tower shots, or disrupt recalls.",
+   "guclu": [
+    "Guaranteed stun and high burst damage",
+    "Multi-target stun with Flash-Tibbers",
+    "Easy to learn",
+    "Strong pick and roam potential"
+   ],
+   "zayif": [
+    "Short range",
+    "No mobility/escape abilities",
+    "High mana consumption",
+    "Tibbers cast time can be predictable; can be avoided without Flash"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "orta",
+    "not": "Short trades with Auto - Q; enemies cannot approach when stun is ready. Minions killed with Q refund mana and half the cooldown."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Major power spike with Tibbers; kill and roam opportunities with Flash and stun."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Multi-person stuns with Tibbers during team grouping; look for picks by roaming to side lanes."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Effectiveness drops as enemies get tankier and spread out; focus on bursting the most dangerous high-priority target."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-2",
+    "yap": [
+     "Your auto-attack range is longer than your abilities; walk up and auto attack first, then Q.",
+     "Last hit with Q: minions killed with Q refund mana and half of its cooldown."
+    ]
+   },
+   {
+    "evre": "Level 3-5",
+    "yap": [
+     "Use stun with Q instead of W pre-6: Q is point-and-click, guaranteeing the stun.",
+     "Melee opponents won't dare approach when your stun is up; control the wave using this pressure.",
+     "Early pressure: stun - Q - W - auto attack."
+    ]
+   },
+   {
+    "evre": "Post-Level 6",
+    "yap": [
+     "Prepare the 4th stack with E (E also grants a stack, invisible to enemies until cast), then Tibbers - Ignite - Q/W.",
+     "If you can't kill your laner, shove the wave and roam to side lanes with Tibbers."
+    ]
+   }
+  ],
+  "dalga": [
+   "Conserve mana by last hitting with Q; Annie consumes a lot of mana.",
+   "Use W to clear waves while building stacks; save the stun for trading.",
+   "Shove the wave post-6 and roam; high kill threat in side lanes with Tibbers.",
+   "You can also use Tibbers to clear a bad wave state or to tank tower shots."
+  ],
+  "takas": [
+   {
+    "ad": "Auto attack - Q",
+    "aciklama": "Walk up and auto attack first (range is longer than Q), then Q. The simplest and safest trade."
+   },
+   {
+    "ad": "Guaranteed stun with Q",
+    "aciklama": "Use Q to stun a fleeing target: Q is point-and-click and tracks the enemy even if they Flash."
+   },
+   {
+    "ad": "Wait while Q is in mid-air",
+    "aciklama": "Do not cast another ability while stun-charged Q is traveling; stun applies to the first hit ability and might be wasted on the wrong spell."
+   },
+   {
+    "ad": "Hold the stun",
+    "aciklama": "After reaching four stacks, you can hold your stun for critical enemy abilities (like Katarina R, Fiddlesticks R, or dashes)."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Walk up, auto attack, then Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Early pressure",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Stun Q, followed by W and an auto attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Prepare the 4th stack with E, stun with Tibbers, Ignite, then finish with W and Q while walking (order situational).",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash - Tibbers",
+    "tuslar": [
+     "E",
+     "F",
+     "R",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Prepare stack with E, close distance with Flash and immediately stun with Tibbers; follow with Q and W. Combine with Flash because Tibbers' cast delay is predictable.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash - Q (single target)",
+    "tuslar": [
+     "F",
+     "Q"
+    ],
+    "aciklama": "If you need to close distance to kill a single target, Flash - Q is more reliable than Flash - Tibbers: enemies can Flash away reactively to Tibbers, but Q will track them.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "E gives a stack, hidden from enemy",
+    "aciklama": "Since E is an ability, it grants a passive stack. Complete your 4th stack with E to prepare your stun without warning the enemy beforehand.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Stun goes to first hit",
+    "aciklama": "When stun is ready, if W hits first, the stun goes to W. Control who gets stunned with your ability cast order.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q cancellation is free",
+    "aciklama": "If the target dies, becomes untargetable, or loses vision during Q's windup, Q cancels without consuming mana or cooldown. Killing with Q also refunds mana and half the cooldown.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W hits behind you",
+    "aciklama": "W's cone hits targets behind you whose hitbox overlaps with the cone origin. W fires from where Annie finishes her cast animation.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Block skillshots with Tibbers",
+    "aciklama": "Tibbers is a unit: use him to block projectiles like Zoe's Sleepy Trouble Bubble, tank tower shots, or interrupt enemy recalls.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tibbers revenge",
+    "aciklama": "If you die while Tibbers is active, he heals 50% of his missing health, gains Enrage for 10 seconds, and chases your killer.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Stun enrages Tibbers",
+    "aciklama": "Hitting a champion with your passive stun enrages Tibbers: he gains speed and ghosting.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Controlling Tibbers works while silenced",
+    "aciklama": "Commanding Tibbers (re-casting R) works even while silenced and doesn't interrupt your Recall.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E burns attackers",
+    "aciklama": "While E's shield is active, enemies attacking the shielded target take magic damage; cast E on your ADC or a teammate being dived.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Kassadin",
+     "plan": "Scales past you late game; pressure early and assist other lanes."
+    },
+    {
+     "sampiyon": "Diana",
+     "plan": "Can win full trades from Level 2-3 onward; do not push up to her tower."
+    },
+    {
+     "sampiyon": "Sylas",
+     "plan": "Don't get hit by his E chain and lose trades; play slow and force him to waste E. If he steals your R, he gets to use your Tibbers."
+    },
+    {
+     "sampiyon": "Talon",
+     "plan": "Catches you with wall hops and fast engages; save your stun for his engage."
+    },
+    {
+     "sampiyon": "Brand",
+     "plan": "Outranges you; preserve your health against his poke and punish him post-6 with Flash-Tibbers."
+    },
+    {
+     "sampiyon": "Cassiopeia",
+     "plan": "Strong in extended trades; turn away from her R (Petrifying Gaze) and stick to short trades."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Block her Sleepy Trouble Bubble with Tibbers or minions; be patient against her long-range poke."
+    },
+    {
+     "sampiyon": "Galio",
+     "plan": "Cannot be killed early; avoid his knock-up."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Cannot approach when stun is ready; Q is point-and-click and Wind Wall does not stop it."
+    },
+    {
+     "sampiyon": "Akshan",
+     "plan": "Statistically very favorable; respond to his E dive with a stun."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "Punish with stun before she enters her shroud; save stun for her R engage."
+    },
+    {
+     "sampiyon": "Ahri",
+     "plan": "Block her Charm (E) by standing behind minions; win short trades with stun."
+    },
+    {
+     "sampiyon": "Katarina",
+     "plan": "Instantly interrupt her R with your stun."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Find the biggest threat and melt them first, then clean up the rest with your team.",
+   "Save Flash for 5v5 or objective fights; don't waste it on low-value kills in the early game.",
+   "Multi-target stuns with Tibbers are most effective when the enemy team groups together.",
+   "Use Q to stun a single high-priority target about to Flash."
+  ],
+  "makro": [
+   "Shove the wave post-6 and roam to side lanes with Tibbers.",
+   "Do not enter unwarded bushes without vision since you lack mobility.",
+   "Track your mana; Annie is not a threat when out of mana."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Counting stacks",
+    "hedef": "In Practice Tool, build a habit of completing the fourth stack with E."
+   },
+   {
+    "adim": "2. Flash - Tibbers",
+    "hedef": "Approach dummies with Flash and instantly cast Tibbers; you may need to pause very briefly after Flash."
+   },
+   {
+    "adim": "3. Flash - Q",
+    "hedef": "Stun a single target with Flash - Q."
+   },
+   {
+    "adim": "4. Directing Tibbers",
+    "hedef": "Direct Tibbers to different targets by re-pressing R."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 games, focus on holding stun for key moments and not wasting Flash on low-value kills."
+   }
+  ],
+  "hatalar": [
+   "Entering bushes without vision; Annie has no escape.",
+   "Wasting Flash early on a low-value kill.",
+   "Running out of mana.",
+   "Standing outside ability range.",
+   "Casting another spell while stun-charged Q is in mid-air and wasting the stun on the wrong spell."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Annie (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Annie"
+   },
+   {
+    "ad": "Rank 1 Annie Complete Guide by xblademojo (MOBAFire, S16)",
+    "url": "https://www.mobafire.com/league-of-legends/build/610365"
+   },
+   {
+    "ad": "Annie Mid by S4 Low Challenger (MOBAFire, 15.19)",
+    "url": "https://www.mobafire.com/league-of-legends/build/annie-mid-by-s4-low-challenger-15-19-649137"
+   },
+   {
+    "ad": "Mobalytics: Annie guide and matchups",
+    "url": "https://mobalytics.gg/lol/champions/annie/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides, and the wiki; written by Zeta Coach in their own words. The 📎 symbol next to combos and tips opens the supporting source. Numerical values may change with patches."
+ },
+ "kaynak": "2a62c08e25ab1879"
+}

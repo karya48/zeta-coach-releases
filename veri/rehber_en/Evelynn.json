@@ -1,0 +1,325 @@
+{
+ "id": "Evelynn",
+ "yama": "26.24",
+ "kit": "f613ff1215a265f1",
+ "kimlik": "A demon assassin who closes in while camouflaged, charms her target with Allure and melts them in seconds.",
+ "plan": [
+  "Passive: out of combat you enter Demon Shade; at low health it heals you, and from level 6 it also grants camouflage.",
+  "W marks a champion or monster. If you hit the target after the mark has been on it for at least 2.5 seconds, a champion is charmed and loses magic resist.",
+  "E normally strikes and grants move speed; entering Demon Shade refreshes and empowers it: the empowered E dashes you to the target and damages everyone along the way.",
+  "Q hits the first enemy it touches and makes your next attacks and abilities against that enemy deal bonus damage; it can be recast a few times.",
+  "R deals damage, makes you untargetable and blinks you backwards; it deals far more damage to enemies below 30% health."
+ ],
+ "kombolar": [
+  {
+   "ad": "Charming entry",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Mark with W, wait 2.5 seconds, dash in with empowered E (this triggers the charm) and start melting them with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Finisher",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Once the enemy drops below 30% health, finish with R and blink backwards to escape at the same time.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Shade reset",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "If you leave combat and re-enter Demon Shade, E is refreshed and empowered; use it to re-engage.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Wait time",
+   "aciklama": "If you pop the W mark before 2.5 seconds it only slows; wait for the charm."
+  },
+  {
+   "baslik": "Camouflage limits",
+   "aciklama": "Camouflage can be revealed by nearby enemies and Control Wards; be careful in areas with Control Wards."
+  },
+  {
+   "baslik": "R is also an escape",
+   "aciklama": "Because R blinks you backwards, it is both a finisher and an escape tool."
+  },
+  {
+   "baslik": "Q recasts",
+   "aciklama": "Q recasts fire spikes through the nearest enemy; they can hit multiple enemies too."
+  }
+ ],
+ "hatalar": [
+  "Popping the W mark before the 2.5 seconds are up.",
+  "Going for risky ganks before level 6.",
+  "Using R while the enemy is above 30% health."
+ ],
+ "guc": [
+  "Level 6: camouflage marks the real start of your power.",
+  "One-combo kills with your first ability power item.",
+  "Mid game: unseen picks."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Evelynn is an ability power assassin jungler who roams invisibly with camouflage after level 6 and kills carries in a single combo. Her passive grants Demon Shade out of combat: you heal quickly at low health and become camouflaged from level 6. W (Allure) curses the target; if the curse is left long enough, your next attack or ability charms it and shreds its magic resist, while triggering it early only slows. E is empowered when cast from Shade and pulls you to the target, and R executes low-health enemies while blinking you backwards.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are farming safely until level 6, waiting for the W curse to fully charge, and using R at the execute threshold.",
+   "tavan": "A master Evelynn casts W while camouflaged (W does not break camouflage), enters with empowered E for a guaranteed charm once the curse is ready, aims R backwards to blink into E range, roams while accounting for enemy Control Wards and towers, and combines R with Smite to steal Dragon and Baron.",
+   "guclu": [
+    "Invisible ganks with camouflage after level 6",
+    "Area execute and escape with R",
+    "Charm and magic resist shred with W",
+    "Can gank the same lane over and over"
+   ],
+   "zayif": [
+    "Very weak until level 6; exposed to early invades",
+    "W needs time to reach full effect",
+    "Control Wards and true sight reveal her camouflage",
+    "Ineffective on the front line in teamfights"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Level 1-5",
+    "durum": "zayıf",
+    "not": "Avoid strong early junglers (Lee Sin, Xin Zhao) and focus on farming; only gank with allies who have strong crowd control."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Camouflage and R turn you into a real assassin."
+   },
+   {
+    "evre": "First items",
+    "durum": "çok güçlü",
+    "not": "You kill squishy targets in one combo."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Enemies group up and pick opportunities shrink. R's area damage and objective steals become valuable."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1-5",
+    "yap": [
+     "Start with Q and clear camps quickly; while Q is on cooldown, charm the camp with W - Q to speed it up.",
+     "If an ally has strong crowd control, charm the enemy with W and force them to burn Flash."
+    ]
+   },
+   {
+    "evre": "Level 6 gank",
+    "yap": [
+     "Approach in camouflage, cast W and wait for the curse to charge.",
+     "Once it is charged, go in with empowered E from Shade to charm, deal damage with Q and finish with R."
+    ]
+   },
+   {
+    "evre": "Escaping",
+    "yap": [
+     "R blinks you backwards while dealing damage; if you are in danger, use R to escape.",
+     "R's damage triggers the W curse; slow or charm the enemy while you get away."
+    ]
+   }
+  ],
+  "dalga": [
+   "Until level 6, farming and Scuttle Crab come first.",
+   "After level 6, roam the lanes constantly; don't hesitate to return to a lane you just ganked.",
+   "Track enemy Control Wards and towers; they reveal your camouflage.",
+   "Be ready to steal Dragon and Baron with R and Smite."
+  ],
+  "takas": [
+   {
+    "ad": "Curse timing",
+    "aciklama": "Wait about 2.5 seconds for the W curse to charge; trigger it early and it only slows, wait and it charms and shreds magic resist. Instead of chasing a cursed target, use empowered E."
+   },
+   {
+    "ad": "W doesn't break camouflage",
+    "aciklama": "Casting Allure doesn't break Demon Shade; throw W while you are hidden."
+   },
+   {
+    "ad": "Empowered E",
+    "aciklama": "Entering Demon Shade takes E off cooldown and empowers it: it deals bonus damage and pulls you to the target. Shade's detection range is slightly longer than E, so watch your timing."
+   },
+   {
+    "ad": "R direction",
+    "aciklama": "R deals damage towards your cursor and blinks you the opposite way; pick the direction deliberately for both executes and escapes."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic gank",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Once the curse is charged, go in with empowered E to charm, deal damage with Q and finish with R.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Backwards-R engage",
+    "tuslar": [
+     "W",
+     "R",
+     "E",
+     "Q"
+    ],
+    "aciklama": "While the curse charges, cast R towards the enemy to blink into E range; E triggers the curse and Q lands guaranteed.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Escape R",
+    "tuslar": [
+     "W",
+     "R"
+    ],
+    "aciklama": "Use R on a cursed enemy: R's damage triggers the curse, the enemy is slowed or charmed and you get away.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Shade after R",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "R shortens Demon Shade's cooldown; you go back into stealth about 0.75 seconds after R.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Magic resist shred",
+    "aciklama": "When the charm triggers, enemy champions lose most of their magic resist for 4 seconds; land your full combo in this window.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W mana refund",
+    "aciklama": "When a fully charged charm triggers, W's mana cost is refunded.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Early invades",
+    "aciklama": "There is no camouflage before level 6 and W needs setup; take W at level 3 knowing you are vulnerable to invades.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Objective steals",
+    "aciklama": "Using R and Smite together at the right moment lets you steal Dragon and Baron.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Repeat ganks",
+    "aciklama": "Punish overextended laners by visiting them again and again after a gank.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Lee Sin",
+     "plan": "He invades early; don't fight until level 6."
+    },
+    {
+     "sampiyon": "Xin Zhao",
+     "plan": "Very strong in early duels; protect your camps and ask your team for help."
+    },
+    {
+     "sampiyon": "Görüş ağırlıklı takımlar",
+     "plan": "Control Wards break your camouflage; path through areas without vision."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Çiftçi ormancılar",
+     "plan": "After level 6, gank lanes constantly to break the game open."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Don't go in on the front line in teamfights; approach from the flank in camouflage and target the carry.",
+   "Land R on several low-health enemies and blink out.",
+   "Wait for isolated targets while the enemy moves as a group.",
+   "Always leave an exit path for your escape R."
+  ],
+  "makro": [
+   "Focus on farming until level 6, then roam constantly.",
+   "Move unseen by tracking Control Wards and towers.",
+   "Look for steal opportunities with R and Smite at objectives."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Curse timing",
+    "hedef": "In Practice Tool, cast W, wait for the curse to charge and trigger it with E."
+   },
+   {
+    "adim": "2. Empowered E",
+    "hedef": "Enter Shade and learn the range of empowered E."
+   },
+   {
+    "adim": "3. R direction",
+    "hedef": "Cast R in different directions and learn where the blink sends you."
+   },
+   {
+    "adim": "4. Camp clearing",
+    "hedef": "Clear camps quickly in the order Q - E - W - Q."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on not fighting until level 6."
+   }
+  ],
+  "hatalar": [
+   "Fighting strong junglers before level 6.",
+   "Triggering the W curse early and getting a slow instead of a charm.",
+   "Walking after a cursed enemy.",
+   "Ignoring Control Wards and getting revealed.",
+   "Using R without leaving an escape route."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Evelynn",
+    "url": "https://wiki.leagueoflegends.com/en-us/Evelynn"
+   },
+   {
+    "ad": "League of Legends Wiki: Evelynn/Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Evelynn/Strategy"
+   },
+   {
+    "ad": "Colingogo's Challenger Evelynn Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s12-colingogos-challenger-evelynn-guide-581002"
+   },
+   {
+    "ad": "Stalk and Seduce by PsiGuard (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/stalk-and-seduce-515648"
+   },
+   {
+    "ad": "Mobalytics: Evelynn guide and combos",
+    "url": "https://mobalytics.gg/blog/evelynn-rework-guide-builds-combos-synergies/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "782e246d42a22274",
+ "cevirmen": "claude"
+}

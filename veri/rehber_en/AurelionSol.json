@@ -1,0 +1,366 @@
+{
+ "id": "AurelionSol",
+ "yama": "26.24",
+ "kit": "673a98831c93701d",
+ "kimlik": "A late-game monster mage who permanently empowers his abilities by gathering Stardust and enters fights by flying.",
+ "plan": [
+  "Passive: Your damaging abilities collect Stardust from enemies; Stardust permanently empowers your abilities.",
+  "Q (breath) deals bonus burst damage each full second it continuously hits the same enemy, and gathers Stardust if that enemy is a champion.",
+  "While flying with W, Q has no cooldown and no maximum duration. If a champion you damaged dies shortly after, W's cooldown is reduced.",
+  "E (black hole) pulls enemies toward the center; enemies inside the center whose health falls below a certain threshold are executed instantly."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic poke",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Hold Q on the same enemy for at least one full second to trigger the burst damage and collect Stardust.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Black hole",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Cast E on the enemy, damage them with Q while they get pulled to the center; if their health drops low enough, the black hole executes them.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flight engage",
+   "tuslar": [
+    "W",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Use Q indefinitely while flying with W, then follow up with R to stun.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Stardust sources",
+   "aciklama": "Holding Q on champions, hitting champions with R, and enemies dying inside your black hole grant Stardust."
+  },
+  {
+   "baslik": "R upgrade",
+   "aciklama": "Once you gather enough Stardust, R transforms into an upgraded version that knocks up across a much larger area and emits a shockwave."
+  },
+  {
+   "baslik": "Q during flight",
+   "aciklama": "Because Q loses its duration limit during flight, W+Q is your primary tool for closing gaps and chasing down targets."
+  },
+  {
+   "baslik": "Mana",
+   "aciklama": "Q drains mana while channeling; avoid holding it down unnecessarily long in lane."
+  }
+ ],
+ "hatalar": [
+  "Tapping Q briefly and missing out on the burst damage.",
+  "Losing trades in the early game: Asol spikes in the late game.",
+  "Flying in too deep alone with W."
+ ],
+ "guc": [
+  "Mid game: first major Stardust milestones.",
+  "Late game: teamfight dominance with fully empowered abilities.",
+  "The moment R transforms into its upgraded version."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Aurelion Sol is an infinitely scaling mage who grows progressively stronger as the match goes on. His abilities permanently collect Stardust upon damaging enemies; each stack increases Q's damage, W's flight range, E's (black hole) radius and execute threshold, and R's area of effect. He is fragile and slow in the early game, but in the late game he wipes enemy teams off the map with his massive black hole and colossal meteors.",
+   "zorluk": "Orta",
+   "ogrenme": "Learning to tap Q for last-hitting, landing abilities on enemies to gather Stardust, and channeling Q while flying with W are the essential fundamentals.",
+   "tavan": "A master Aurelion Sol safely stacks Stardust in the early game, pushes waves and roams, tracks targets with zero-cooldown Q during W flight, resets W on takedowns to fly to new targets, and executes entire teams with a massive late-game black hole.",
+   "guclu": [
+    "Infinite scaling (Stardust)",
+    "Zone control and execute with E",
+    "Chasing with cooldown-free Q during W flight",
+    "Massive AoE impact in objective fights with empowered R"
+   ],
+   "zayif": [
+    "Large hitbox and short early-game range make him fragile",
+    "Very weak against assassins (Zed, Yone, Naafiri)",
+    "Immobile when E is on cooldown",
+    "Can easily get caught if he flies too far forward"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Seviye 1-5",
+    "durum": "zayıf",
+    "not": "Tap Q briefly to secure last hits, stay back; do not trade with assassins unless your jungler is nearby. Push at least two waves before level 5."
+   },
+   {
+    "evre": "Seviye 6",
+    "durum": "orta",
+    "not": "Knock up enemies with Q + R for skirmishes in the jungle; push the wave and roam top or bot."
+   },
+   {
+    "evre": "Orta oyun",
+    "durum": "güçlü",
+    "not": "Stardust accumulates, abilities expand; control space around objective choke points using E and Q."
+   },
+   {
+    "evre": "Geç oyun",
+    "durum": "çok güçlü",
+    "not": "Win teamfights through sheer area denial with a colossal E and empowered R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Seviye 1-5",
+    "yap": [
+     "Use brief taps of Q to last hit minions, do not overextend.",
+     "Avoid trading against assassins unless your jungler is right next to you.",
+     "Push at least two waves before level 5 and get ready for early roams."
+    ]
+   },
+   {
+    "evre": "Seviye 6",
+    "yap": [
+     "Join jungle skirmishes by knocking enemies up with Q + R.",
+     "Push the wave, then roam bot or top lane."
+    ]
+   },
+   {
+    "evre": "Seviye 7 sonrası",
+    "yap": [
+     "Clear waves with Q, roam to create numbers advantages.",
+     "Fight at objective choke points: drop E into the river, follow up with Q, and drop R once enemies cluster together."
+    ]
+   }
+  ],
+  "dalga": [
+   "Do not constantly shove the wave against assassins; keep it frozen close to your tower.",
+   "Do not take poke trades against long-range poke mages (Xerath, Vel'Koz, Lux): shove the wave fast and roam.",
+   "Minions and monsters that die inside E also grant Stardust; clear waves with E to farm extra Stardust.",
+   "Stand back during tower sieges; end the game by dropping empowered R under enemy towers or at the base entrance."
+  ],
+  "takas": [
+   {
+    "ad": "Q burst",
+    "aciklama": "Q deals bonus burst damage and grants Stardust each full second it hits the same target; holding Q continuously on an enemy is your highest-value trade."
+   },
+   {
+    "ad": "Trap with E, burn with Q",
+    "aciklama": "First pull and slow the enemy with E (black hole), then melt them down with Q."
+   },
+   {
+    "ad": "Q while flying",
+    "aciklama": "While flying with W, Q has no cooldown, no channel cap, and deals increased flat damage; however, channeling Q reduces your flight speed."
+   },
+   {
+    "ad": "Careful against Yone",
+    "aciklama": "Do not fully channel Q against Yone if his E is off cooldown."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "E - R",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "Drop the black hole and immediately follow up with empowered R.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "E - R - Q",
+    "tuslar": [
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Pull with E, knock up or stun with R, and finish with Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flight engage",
+    "tuslar": [
+     "W",
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Fly in with W, drop E and R, and finish with Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flight Q",
+    "tuslar": [
+     "W",
+     "Q",
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Fly with W and track the target with Q during flight; then cast E, R, and channel Q again.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Reposition with Flash",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Start with E and R, fly in with W, readjust your positioning with Flash, and finish with Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [],
+  "otp": [
+   {
+    "baslik": "Takedowns reset W",
+    "aciklama": "If a champion you damaged dies within 3 seconds, W's remaining cooldown is reduced by 90% of its total cooldown; fly to the next target after securing a takedown in a teamfight.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Execute threshold scales with Stardust",
+    "aciklama": "Enemies inside the center of E are executed below a specific health percentage; this threshold grows as you gather Stardust (does not apply to epic monsters).",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E Stardust yield",
+    "aciklama": "E yields 1 Stardust per second for every champion trapped inside when it expires, 2 for champions or epic monsters that die inside, and also grants Stardust for large minions and large monsters.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R upgrade",
+    "aciklama": "R grants Stardust for every champion hit; once enough Stardust is collected, your next R is upgraded: it lands slower but deals more damage, knocks up, and unleashes a slowing shockwave.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Flash cancels flight and Q",
+    "aciklama": "Flashing interrupts W's flight and cancels Q's channel; only use Flash when you are immediately ready to restart Q.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E leaves you vulnerable",
+    "aciklama": "When E is on cooldown, you are an immobile target; do not waste E carelessly, hold onto it to survive enemy ganks.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Overcommitting with flight",
+    "aciklama": "Flying too deep into enemy territory with W can get you killed; always plan your landing spot before taking off.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Yone",
+     "plan": "One of the toughest matchups. Rush Zhonya's Hourglass or Seeker's Armguard early, stay close to your turret, and save R for self-defense."
+    },
+    {
+     "sampiyon": "Zed",
+     "plan": "Negate his R with Zhonya's; freeze and keep the wave close to your turret."
+    },
+    {
+     "sampiyon": "Naafiri",
+     "plan": "Her packmates and dash will lock you down; stay glued to your turret and stall until your jungler arrives."
+    },
+    {
+     "sampiyon": "Vex",
+     "plan": "Her passive punishes dashes; never fly with W while her Fear is up, and last hit from maximum Q range."
+    },
+    {
+     "sampiyon": "Zoe",
+     "plan": "Pokes from afar and catches you with Sleepy Trouble Bubble; Banshee's Veil is very effective here."
+    },
+    {
+     "sampiyon": "Akshan",
+     "plan": "Wins short trades against you; stay at the outer tip of your Q range."
+    },
+    {
+     "sampiyon": "Xerath",
+     "plan": "Do not enter poke trades: start Doran's Shield and Second Wind, shove the wave fast, and roam."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Statistically comfortable; Wind Wall does not block your Q, catch him with E and melt him with Q."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "Punish her engage attempts with E (black hole) and Q; make sure she gets caught when trying to escape with E."
+    },
+    {
+     "sampiyon": "Ahri",
+     "plan": "You heavily outscale her; stay behind minions early to block her Charm."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Zone out enemy carries with E and slow items, melt them down with Q.",
+   "Use R either to peel for your ADC or to engage when your team is in position to follow up.",
+   "Pre-cast E in objective choke points where enemies are forced to pass through.",
+   "Utilize W resets upon takedowns to fly to your next target, but avoid diving too deep."
+  ],
+  "makro": [
+   "Focus on farming Stardust and playing safe during the early game; time works entirely in your favor.",
+   "Shove the lane and roam to create numerical advantages.",
+   "Siege from long range in the late game; close out the match with an empowered R under turrets or at the enemy base gates."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q last hitting",
+    "hedef": "Practice tapping Q briefly on minions in Practice Tool."
+   },
+   {
+    "adim": "2. Q during flight",
+    "hedef": "Fly with W and track a target dummy with Q while in the air; observe how channeling Q slows your flight speed."
+   },
+   {
+    "adim": "3. E - R",
+    "hedef": "Drop the black hole and immediately hit targets caught inside with R."
+   },
+   {
+    "adim": "4. Stardust tracking",
+    "hedef": "Monitor your Stardust counter to observe how much Stardust each ability generates."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "In your first 10 matches, focus on holding E as a peel tool against assassins and pushing at least two waves before level 5."
+   }
+  ],
+  "hatalar": [
+   "Leaving E on cooldown and exposing yourself to ganks.",
+   "Taking 1v1 duels against assassins.",
+   "Constantly shoving the wave into assassins.",
+   "Entering poke wars against long-range artillery mages.",
+   "Flying too deep into enemy lines with W."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Aurelion Sol (ability interactions)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aurelion_Sol"
+   },
+   {
+    "ad": "Aurelion Sol Guide (MOBAFire, 25.17)",
+    "url": "https://www.mobafire.com/league-of-legends/build/patch-25-17-aurelion-sol-guide-649295"
+   },
+   {
+    "ad": "Mobalytics: Aurelion Sol combos",
+    "url": "https://mobalytics.gg/lol/champions/aurelionsol/combos"
+   },
+   {
+    "ad": "Aurelion Sol matchup statistics (u.gg)",
+    "url": "https://u.gg/lol/champions/aurelionsol/build/mid"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides, and the wiki; written in Zeta Coach's own words. The 📎 icon next to combos and tips opens the respective source. Numerical values are subject to change across patches."
+ },
+ "kaynak": "41385adee17e0aed"
+}
