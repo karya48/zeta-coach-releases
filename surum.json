@@ -1,6 +1,6 @@
 {
-  "version": "2.2.89",
+  "version": "2.2.90",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "0e9613ab32195cf2446cd7044fb5bde8597d5eed709496b869337f081851c1c9",
-  "notes": "Rakip takıma göre item verisinin eşikleri ilk gerçek verilere göre ayarlandı."
+  "sha256": "8f8ef06a2a30d1136f71edf06d3cbe27511e1dd82e9622657d7a8d4822d17853",
+  "notes": "Yeni: Koça sor. Koçum sayfasından maç dışında istediğin soruyu sorabilirsin; cevaplar son maçlarına, Riot'un güncel verisine ve yüksek lig istatistiklerine dayanır. Şampiyon seçiminde de 'Maç planı' düğmesi eklendi: koridor, güç zirveleri, takım planı ve 3 hedef. İkisi de yapay zekâ anahtarı ister ve maç sürerken kapalıdır."
 }
