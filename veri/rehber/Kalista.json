@@ -8,7 +8,7 @@
   "E pasif olarak mızraklarını hedefte 4 saniye bırakır ve sınırsız birikir. Aktif E mızrakları koparır; ilk mızraktan sonra her mızrak ek hasar verir ve yavaşlatır. En az bir hedefi öldürürse E yenilenir ve mana iade eder.",
   "Q bir mızrak atar; hedefi öldürürse mızrak devam eder ve mızrak yüklerini sonraki hedefe taşır.",
   "W pasif olarak sen ve Yeminli müttefiğin aynı hedefe saldırınca azami cana göre ek hasar verir. Aktif W bir ruhu devriyeye gönderip görüş sağlar.",
-  "R Yeminli müttefiğini durağanlığa alıp yanına çeker; müttefik tıklayarak fırlar, ilk şampiyonda durur ve etrafı geri iter."
+  "R Yeminli müttefiğini durağanlığa alıp yanına çeker; müttefik tıklayarak fırlar, ilk şampiyonda durur ve etrafı geri savurur."
  ],
  "kombolar": [
   {
@@ -45,7 +45,7 @@
    "tuslar": [
     "R"
    ],
-   "aciklama": "R ile destek oyuncunu çek ve rakip kalabalığa fırlat; inişte rakipler geri itilir.",
+   "aciklama": "R ile destek oyuncunu çek ve rakip kalabalığa fırlat; inişte rakipler geri savrulur.",
    "seviye": "ileri"
   }
  ],
@@ -88,7 +88,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Kalista, her saldırıdan sonra küçük bir sıçrayış yapan, rakiplere mızrak saplayıp E ile hepsini birden çekerek hasar veren ve desteğiyle ruh bağı kuran bir nişancıdır. Pasifi saldırı ya da Q sırasında hareket komutu verirsen saldırı çıkınca o yöne sıçramanı sağlar; saldırıları iptal edilemez. Oyunun başında bir müttefiki Yeminli (Oathsworn) yaparsın. Q uzun menzilli bir mızrak atar; hedefi öldürürse mızrak yükleri bir sonraki hedefe aktarılır. W ile Yeminli'n aynı rakibe vurursanız ek hasar verirsiniz; aktif olarak bir hayalet gözcü gönderir. E saplanan tüm mızrakları çeker; hedef ölürse E sıfırlanır ve mana iade edilir. R Yeminli'ni yanına çeker, hedeflenemez yapar ve istediği yöne fırlatıp rakipleri havaya kaldırmasını sağlar.",
+   "ozet": "Kalista, her saldırıdan sonra küçük bir sıçrayış yapan, rakiplere mızrak saplayıp E ile hepsini birden çekerek hasar veren ve desteğiyle ruh bağı kuran bir nişancıdır. Pasifi saldırı ya da Q sırasında hareket komutu verirsen saldırı çıkınca o yöne sıçramanı sağlar; saldırıları iptal edilemez. Oyunun başında bir müttefiki Yeminli (Oathsworn) yaparsın. Q uzun menzilli bir mızrak atar; hedefi öldürürse mızrak yükleri bir sonraki hedefe aktarılır. W ile Yeminli'n aynı rakibe vurursanız ek hasar verirsiniz; aktif olarak bir hayalet gözcü gönderir. E saplanan tüm mızrakları çeker; hedef ölürse E sıfırlanır ve mana iade edilir. R Yeminli'ni yanına çeker, hedeflenemez yapar ve istediği yöne fırlatıp rakipleri havaya savurmasını sağlar.",
    "zorluk": "Zor",
    "ogrenme": "Saldırı - hareket ritmiyle sıçramak, birkaç mızrak saplayıp E ile çekmek ve E'yi minyon öldürüp sıfırlamak için kullanmak ilk adımlardır.",
    "tavan": "Usta bir Kalista bir minyona öldürecek kadar mızrak saplayıp Q ile minyonu öldürerek tüm yükleri rakibe aktarır, saldırı ve Q arasına sıçramalar ekleyerek hiç durmadan kaçar, bir minyonu E ile öldürecek kadar mızrak saplayıp rakibe saldırırken E'yi havada basarak hem yavaşlatır hem sıfırlar, duvarları sıçrayışlarla aşar ve R ile desteğini kurtarır ya da rakibe fırlatır. E ile Ejderha ve Baron'u Çarp'tan daha kolay güvenceye alır.",

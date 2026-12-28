@@ -5,10 +5,10 @@
  "kimlik": "Hortumu, rüzgarı ve kalkanıyla taşıyıcısını hem koruyan hem de uzaklaştıran rüzgar ruhu bir destek.",
  "plan": [
   "Pasif: Sana doğru hareket eden müttefikler hız kazanır; bonus hareket hızının bir kısmı saldırılarına ve W'ye ek büyü hasarı olarak eklenir.",
-  "Q bir hortum çağırır; ne kadar büyürse o kadar uzağa gider, daha çok hasar verir ve daha uzun havaya kaldırır. Yeniden kullanarak erken gönderebilirsin.",
+  "Q bir hortum çağırır; ne kadar büyürse o kadar uzağa gider, daha çok hasar verir ve daha uzun havaya savurur. Yeniden kullanarak erken gönderebilirsin.",
   "W pasif olarak hız ve hayalet etkisi verir; aktif olarak rakibi vurup yavaşlatır.",
   "E bir müttefik şampiyona veya kuleye kalkan ve saldırı gücü verir; bir rakibin hareketini yeteneğinle engellediğinde E'nin bekleme süresinin bir kısmı iade edilir.",
-  "R yakındaki rakipleri geri iter, ardından müttefikleri birkaç saniye iyileştirir; hareket etmek veya yetenek kullanmak R'yi bitirir."
+  "R yakındaki rakipleri geri savurur, ardından müttefikleri birkaç saniye iyileştirir; hareket etmek veya yetenek kullanmak R'yi bitirir."
  ],
  "kombolar": [
   {
@@ -33,7 +33,7 @@
    "tuslar": [
     "R"
    ],
-   "aciklama": "Rakipler taşıyıcının üstüne atladığında R ile hepsini geri it; ardından durup müttefiklerini iyileştir.",
+   "aciklama": "Rakipler taşıyıcının üstüne atladığında R ile hepsini geri savur; ardından durup müttefiklerini iyileştir.",
    "seviye": "orta"
   },
   {
@@ -76,14 +76,14 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Janna, oyunun en güçlü koruyucu (peel) desteklerinden biridir: dalış yapan her rakibi havaya kaldırır, iter ve takımını kalkanla korur. Pasifi kendisine doğru gelen müttefiklere hareket hızı verir ve ek hareket hızının bir kısmını saldırılarına hasar olarak ekler. Q bir kasırga hazırlar; bekledikçe menzili ve havaya kaldırma süresi artar, yeniden basınca ya da süre bitince fırlatılır. W hedefe hasar verip yavaşlatır ve pasif olarak hareket hızı verir. E bir müttefike ya da kuleye kalkan ve ek saldırı gücü verir. R çevresindeki rakipleri geri iter ve ardından müttefikleri iyileştirir.",
+   "ozet": "Janna, oyunun en güçlü koruyucu (peel) desteklerinden biridir: dalış yapan her rakibi havaya savurur, iter ve takımını kalkanla korur. Pasifi kendisine doğru gelen müttefiklere hareket hızı verir ve ek hareket hızının bir kısmını saldırılarına hasar olarak ekler. Q bir kasırga hazırlar; bekledikçe menzili ve havaya savurma süresi artar, yeniden basınca ya da süre bitince fırlatılır. W hedefe hasar verip yavaşlatır ve pasif olarak hareket hızı verir. E bir müttefike ya da kuleye kalkan ve ek saldırı gücü verir. R çevresindeki rakipleri geri savurur ve ardından müttefikleri iyileştirir.",
    "zorluk": "Orta",
    "ogrenme": "E kalkanını rakibin takasına zamanlamak, Q'yu dalışlara karşı hemen fırlatmak ve R'yi dalışları kırmak için saklamak ilk adımlardır.",
-   "tavan": "Usta bir Janna Q'yu sisten hazırlayıp beklenmedik açılardan atar, Sıçra ile rakibin arkasına geçip R ile takımına doğru iter, Q ile kanallı yetenekleri ve bastırmaları keser, Q'yu çalılıkları güvenle kontrol etmek için kullanır ve E'yi kulelere de vererek kule dalışlarında altın ve öldürme kazanır.",
+   "tavan": "Usta bir Janna Q'yu sisten hazırlayıp beklenmedik açılardan atar, Sıçra ile rakibin arkasına geçip R ile takımına doğru iter, Q ile kanallı yetenekleri ve sindirmeleri keser, Q'yu çalılıkları güvenle kontrol etmek için kullanır ve E'yi kulelere de vererek kule dalışlarında altın ve öldürme kazanır.",
    "guclu": [
     "Oyunun en güçlü koruma araçları: Q, R ve E",
     "Hareket hızı ile takımını konumlandırma",
-    "Kanallı yetenekleri ve bastırmaları kesme",
+    "Kanallı yetenekleri ve sindirmeleri kesme",
     "Seviye 6'dan sonra takım çapında iyileşme"
    ],
    "zayif": [
@@ -151,11 +151,11 @@
    },
    {
     "ad": "Q hemen ya da bekleterek",
-    "aciklama": "Dalışlara karşı Q'yu iki kez bas ve hemen fırlat; bekletirsen menzil ve havaya kaldırma süresi artar ama rakip görüp kaçar."
+    "aciklama": "Dalışlara karşı Q'yu iki kez bas ve hemen fırlat; bekletirsen menzil ve havaya savurma süresi artar ama rakip görüp kaçar."
    },
    {
     "ad": "Kesme",
-    "aciklama": "Q kanallı yetenekleri ve bastırmaları keser."
+    "aciklama": "Q kanallı yetenekleri ve sindirmeleri keser."
    },
    {
     "ad": "W hız",
@@ -248,7 +248,7 @@
    },
    {
     "baslik": "Q ile göz",
-    "aciklama": "Q'yu çalılığa hazırla; havaya kaldırma süresi güvenle göz koymana ya da çalılığı kontrol etmene zaman kazandırır.",
+    "aciklama": "Q'yu çalılığa hazırla; havaya savurma süresi güvenle göz koymana ya da çalılığı kontrol etmene zaman kazandırır.",
     "kaynak": 1
    },
    {
@@ -276,7 +276,7 @@
     },
     {
      "sampiyon": "Leona",
-     "plan": "Girişini Q ile keser, R ile geri itersin."
+     "plan": "Girişini Q ile keser, R ile geri savurursun."
     },
     {
      "sampiyon": "Neeko",

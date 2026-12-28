@@ -7,7 +7,7 @@
   "Pasif: Yakınında bir rakip birim ölünce onun azami canının bir kısmı kadar iyileşirsin.",
   "Q sonraki saldırını güçlendirir: hasar verir, kısa süre yavaşlatır; sen saldırı gücü kazanırsın, rakip saldırı gücü kaybeder.",
   "W bir alanı dondurur; içindeyken hareket hızı, saldırı hızı ve artırılmış iyileşme kazanırsın.",
-  "E bir buz sütunu oluşturur; tam üstündeki rakipleri geri iter, etraftakileri yavaşlatır.",
+  "E bir buz sütunu oluşturur; tam üstündeki rakipleri geri savurur, etraftakileri yavaşlatır.",
   "R bir rakip şampiyonun yaşam gücünü emer: azami cana göre hasar verir ve zırhının ve büyü direncinin bir kısmını çalarsın."
  ],
  "kombolar": [
@@ -97,7 +97,7 @@
    ],
    "zayif": [
     "Kitelenebilir; tek uzun menzilli kontrolü sütun",
-    "Ağır Yaralar ve Tutuştur'a karşı zayıf",
+    "Ağır Yara ve Tutuştur'a karşı zayıf",
     "Geç oyunda etkisi düşebilir",
     "Sütunu yanlış koymak rakibi kurtarabilir"
    ]
@@ -151,7 +151,7 @@
    "Yan koridorda itiş yap ve Q ile kuleleri yık.",
    "Nesnelerde W bölgesinde savaş.",
    "E sütunuyla dar geçitleri kapat.",
-   "Ağır Yaralar etkisine karşı dikkatli ol."
+   "Ağır Yara etkisine karşı dikkatli ol."
   ],
   "takas": [
    {
@@ -267,7 +267,7 @@
      "plan": "Sütunu tutturmadan saldırma."
     },
     {
-     "sampiyon": "Ağır Yaralar ve Tutuştur",
+     "sampiyon": "Ağır Yara ve Tutuştur",
      "plan": "İyileşmen azalır; uzun takaslardan kaçın."
     }
    ],
@@ -314,7 +314,7 @@
   "hatalar": [
    "Sütunu rakibin önüne koyup onu kaçırmak.",
    "R'yi kırılgan hedeflere harcamak.",
-   "Ağır Yaralar karşısında uzun takaslara girmek.",
+   "Ağır Yara karşısında uzun takaslara girmek.",
    "Kiting yapan rakiplere sütunsuz koşmak."
   ],
   "kaynaklar": [

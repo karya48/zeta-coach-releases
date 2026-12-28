@@ -5,7 +5,7 @@
  "kimlik": "Çekiç ve top formu arasında geçiş yapan, kapıdan geçirdiği şok dalgasıyla uzaktan büyük hasar veren bir mucit.",
  "plan": [
   "Pasif: Silah değiştirdiğinde kısa süreli hareket hızı kazanırsın.",
-  "Çekiç formu: Q rakibe sıçrayıp etrafı yavaşlatır, W etrafına elektrik alanı oluşturur (çekiç saldırıları pasif olarak mana verir), E rakibi geri iter ve azami cana göre hasar verir.",
+  "Çekiç formu: Q rakibe sıçrayıp etrafı yavaşlatır, W etrafına elektrik alanı oluşturur (çekiç saldırıları pasif olarak mana verir), E rakibi geri savurur ve azami cana göre hasar verir.",
   "Top formu: Q şok dalgası, W saldırı hızı patlaması, E hızlandırma kapısı. Kapıdan geçen şok dalgası hızlanır ve daha çok hasar verir.",
   "R formlar arasında geçiş yapar; topa geçince sonraki saldırın zırh ve büyü direncini düşürür."
  ],
@@ -26,7 +26,7 @@
     "W",
     "E"
    ],
-   "aciklama": "Çekiç formunda Q ile sıçra, W ile alan hasarı ver, E ile rakibi geri it.",
+   "aciklama": "Çekiç formunda Q ile sıçra, W ile alan hasarı ver, E ile rakibi geri savur.",
    "seviye": "orta"
   },
   {
@@ -85,7 +85,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Jayce, çekiç (yakın) ve top (menzilli) formları arasında geçiş yapan, uzaktan güçlü dürtmesi ve yakın dövüşte patlama hasarı olan bir koridor şampiyonudur. Pasifi her form değişiminde kısa süre hareket hızı ve birimlerin içinden geçme verir. Top formunda Q bir enerji topu atar; E ile oluşturduğun hızlandırma kapısından geçerse hızı, menzili, alanı ve hasarı artar (E - Q). W kısa süre saldırı hızını maksimuma çıkarır. Çekiç formunda Q hedefe atlayıp yavaşlatır, W çevreye hasar verir ve saldırılar mana verir, E hedefin maksimum canına göre hasar verip geri iter. R formlar arasında geçiş yapar.",
+   "ozet": "Jayce, çekiç (yakın) ve top (menzilli) formları arasında geçiş yapan, uzaktan güçlü dürtmesi ve yakın dövüşte patlama hasarı olan bir koridor şampiyonudur. Pasifi her form değişiminde kısa süre hareket hızı ve birimlerin içinden geçme verir. Top formunda Q bir enerji topu atar; E ile oluşturduğun hızlandırma kapısından geçerse hızı, menzili, alanı ve hasarı artar (E - Q). W kısa süre saldırı hızını maksimuma çıkarır. Çekiç formunda Q hedefe atlayıp yavaşlatır, W çevreye hasar verir ve saldırılar mana verir, E hedefin maksimum canına göre hasar verip geri savurur. R formlar arasında geçiş yapar.",
    "zorluk": "Zor",
    "ogrenme": "Top formunda E - Q ile dürtmek, çekiç formunda Q - saldırı - E ile kısa takas yapmak ve form değiştirdikten sonraki ilk saldırının bonuslarını kullanmak ilk adımlardır.",
    "tavan": "Usta bir Jayce E - Q açılarını birden fazla rakibe isabet ettirecek şekilde ayarlar, çekiç formuna yalnızca net avantajı varken geçer, rakip girişine çekiç E ile itme cevabı verir, formlar arasında bekleme sürelerini birbirine göre yönetir ve dalışa karşı çekiç formunun ek direncini kullanır.",
@@ -160,7 +160,7 @@
    },
    {
     "ad": "Çekiç E itme",
-    "aciklama": "Çekiç E hedefin maksimum canına göre büyü hasarı verir ve geri iter; giren rakiplere karşı savunma için sakla. Çekiç E'den sonra kısa süre Q kullanılamaz."
+    "aciklama": "Çekiç E hedefin maksimum canına göre büyü hasarı verir ve geri savurur; giren rakiplere karşı savunma için sakla. Çekiç E'den sonra kısa süre Q kullanılamaz."
    },
    {
     "ad": "Form ilk saldırısı",

@@ -8,7 +8,7 @@
   "Q bir ses dalgası atar ve ilk vurulanı görünür kılar; yeniden kullanınca vurulan rakibe atılıp eksik cana göre hasar verirsin.",
   "W bir müttefiğe veya toteme atılır (şampiyonsa ikinize kalkan); yeniden kullanınca can çalma kazanırsın.",
   "E bir şok dalgasıyla hasar verip görünür kılar; yeniden kullanınca vurulanları yavaşlatır.",
-  "R rakibi tekme ile geri iter; tekmelenen rakibin çarptığı rakipler havalanır ve tekmelenenin bonus canına göre hasar alır."
+  "R rakibi tekme ile geri savurur; tekmelenen rakibin çarptığı rakipler havalanır ve tekmelenenin bonus canına göre hasar alır."
  ],
  "kombolar": [
   {
@@ -63,7 +63,7 @@
   },
   {
    "baslik": "Tekme çarpışması",
-   "aciklama": "R'de tekmelenen rakip çarptığı diğer rakipleri havaya kaldırır; kalabalığa doğru tekmelemek çoklu kontrol sağlar."
+   "aciklama": "R'de tekmelenen rakip çarptığı diğer rakipleri havaya savurur; kalabalığa doğru tekmelemek çoklu kontrol sağlar."
   },
   {
    "baslik": "Q2 eksik can",
@@ -82,7 +82,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Lee Sin, erken oyunda baskın yapan ve R'si (tekme) ile rakip taşıyıcıyı kendi takımına yollayabilen mekanik olarak zor bir orman oyuncusudur. Enerji kullanır. Pasifi Kasırga: bir yetenek kullandıktan sonraki iki saldırın saldırı hızı kazanır ve enerji geri verir; yetenekler arasında iki saldırı vurmak hem hasarı hem enerjiyi artırır. Q bir ses dalgası atar; isabet ederse yeniden basıp hedefe atılır ve eksik cana göre hasar verirsin. W bir müttefike (minyon, totem veya şampiyon) atılıp kalkan verir, ardından ikinci kullanımı can çalma sağlar. E yere vurup hasar verir ve görünürlük sağlar, ikinci kullanımı yavaşlatır. R hedefi geriye fırlatır; fırlatılan hedef çarptığı diğer rakiplere hasar verir ve onları havaya kaldırır.",
+   "ozet": "Lee Sin, erken oyunda baskın yapan ve R'si (tekme) ile rakip taşıyıcıyı kendi takımına yollayabilen mekanik olarak zor bir orman oyuncusudur. Enerji kullanır. Pasifi Kasırga: bir yetenek kullandıktan sonraki iki saldırın saldırı hızı kazanır ve enerji geri verir; yetenekler arasında iki saldırı vurmak hem hasarı hem enerjiyi artırır. Q bir ses dalgası atar; isabet ederse yeniden basıp hedefe atılır ve eksik cana göre hasar verirsin. W bir müttefike (minyon, totem veya şampiyon) atılıp kalkan verir, ardından ikinci kullanımı can çalma sağlar. E yere vurup hasar verir ve görünürlük sağlar, ikinci kullanımı yavaşlatır. R hedefi geriye fırlatır; fırlatılan hedef çarptığı diğer rakiplere hasar verir ve onları havaya savurur.",
    "zorluk": "Çok zor",
    "ogrenme": "Yetenekler arasında iki saldırı vurmak, totem atıp W ile atlamak (totem zıplaması) ve Q - Q ile baskına girmek ilk adımlardır.",
    "tavan": "Usta bir Lee Sin Q ile işaretleyip ikinci Q ile atılır, totem zıplamasıyla rakibin arkasına geçip R ile onu takımına yollar (Insec), R sırasında Sıçra ile konum değiştirerek tekmenin yönünü çevirir (tekme-Sıçra) ve enerjiyi kritik anlar için saklar.",

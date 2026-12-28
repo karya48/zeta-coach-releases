@@ -83,7 +83,7 @@
    ],
    "zayif": [
     "Hareketsiz",
-    "Ağır Yaralar etkisine karşı zayıf",
+    "Ağır Yara etkisine karşı zayıf",
     "Erken baskınlara açık",
     "Uzun menzilli dürtücülere karşı zorlanır"
    ]
@@ -229,8 +229,8 @@
     "kaynak": 4
    },
    {
-    "baslik": "Ağır Yaralar",
-    "aciklama": "Rakipler Ağır Yaralar ile R'nin iyileşmesini azaltır; Zhonya's Hourglass ile hayatta kal.",
+    "baslik": "Ağır Yara",
+    "aciklama": "Rakipler Ağır Yara ile R'nin iyileşmesini azaltır; Zhonya's Hourglass ile hayatta kal.",
     "kaynak": 5
    }
   ],

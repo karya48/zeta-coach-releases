@@ -116,19 +116,19 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Aatrox, uzun takaslarda iyileşerek savaşan, Q'sunun uç noktalarını (tatlı nokta) isabet ettirdikçe korkunç hasar veren bir dövüşçüdür. Q'yu tutturan bir Aatrox rakibini sürekli havaya kaldırıp ezer; Q'yu kaçıran Aatrox ise yavaş ve kolay hedef olur. Orta oyunda kenar koridorda ve takım savaşında ön hatta en güçlü dönemini yaşar.",
+   "ozet": "Aatrox, uzun takaslarda iyileşerek savaşan, Q'sunun uç noktalarını (tatlı nokta) isabet ettirdikçe korkunç hasar veren bir dövüşçüdür. Q'yu tutturan bir Aatrox rakibini sürekli havaya savurup ezer; Q'yu kaçıran Aatrox ise yavaş ve kolay hedef olur. Orta oyunda kenar koridorda ve takım savaşında ön hatta en güçlü dönemini yaşar.",
    "zorluk": "Zor",
    "ogrenme": "Asıl beceri Q'nun üç vuruşunda tatlı noktayı tutturmaktır: birinci vuruşun ucu, ikinci vuruşun en uzaktaki çizgisi, üçüncü vuruşun dairesinin ortası. E'yi Q sırasında hizalama için kullanmayı öğrenmek ilk 20-30 maçı alır.",
    "tavan": "Usta bir Aatrox, W ile rakibi sabitler, E ile her Q'nun tatlı noktasını hizalar, pasifini rakibin göremeyeceği anda kullanır ve R'yi doğru anda açıp öldürmelerle uzatarak takım savaşlarında ölümsüz gibi savaşır.",
    "guclu": [
     "Uzun takaslarda yüksek iyileşme (E pasifi, R)",
-    "Q tatlı noktalarıyla zincir havaya kaldırma",
+    "Q tatlı noktalarıyla zincir havaya savurma",
     "Orta oyunda kenar koridor ve kule baskısı",
     "Takım savaşında ön hatta bölge kontrolü"
    ],
    "zayif": [
     "Q'yu kaçırınca hasarı ve kontrolü çok düşer",
-    "İyileşme azaltıcı eşyalar (ağır yaralar) onu ciddi zayıflatır",
+    "İyileşme azaltıcı eşyalar (ağır yara) onu ciddi zayıflatır",
     "Hareketli ve menzilli rakipler (Vayne, Kennen, Irelia) onu kolayca oyalar",
     "R olmadan geç oyun savaşlarını kaybeder"
    ]
@@ -194,7 +194,7 @@
   "takas": [
    {
     "ad": "Tatlı nokta takası",
-    "aciklama": "Q'nun iç kısmı az hasar verir. Her vuruşta rakibi uca (1. ve 2. vuruş) ya da dairenin ortasına (3. vuruş) denk getir; bu hem fazladan hasar hem kısa havaya kaldırma verir."
+    "aciklama": "Q'nun iç kısmı az hasar verir. Her vuruşta rakibi uca (1. ve 2. vuruş) ya da dairenin ortasına (3. vuruş) denk getir; bu hem fazladan hasar hem kısa havaya savurma verir."
    },
    {
     "ad": "W ile kurulum",
@@ -417,7 +417,7 @@
    ]
   },
   "takim_savasi": [
-   "Q'nun havaya kaldırmalarıyla rakip ön hattı ve dalışları durdur; tatlı noktalar takım savaşında da kontroldür.",
+   "Q'nun havaya savurmalarıyla rakip ön hattı ve dalışları durdur; tatlı noktalar takım savaşında da kontroldür.",
    "R'yi savaşın ortasında aç ki öldürmelerle süresini uzatabilesin; R olmadan geç oyun savaşına girme.",
    "Geç oyunda tek başına kenar koridorda kalmak yerine Baron ve Yaşlı Ejder etrafında taşıyıcılarını koru.",
    "Geç oyunda ölmek takımını yaklaşık bir dakika eksik bırakır; ön hatta savaş ama gereksiz yere ölme."

@@ -5,7 +5,7 @@
  "kimlik": "Yakın dövüşçü müttefiklerinin saldırılarıyla yük biriktirip E ile sersemleten, R ile takım savaşı başlatan bir buz ormancısı.",
  "plan": [
   "Pasif: Savaş dışındayken zırh, büyü direnci ve yavaşlatma bağışıklığı veren Buz Zırhı kazanırsın. Sersemlemiş bir rakibe hasar verirsen onu parçalayıp büyük büyü hasarı verirsin.",
-  "Q ileri hücum eder ve yoldaki rakipleri havaya kaldırır; bir rakip şampiyona çarpınca durur.",
+  "Q ileri hücum eder ve yoldaki rakipleri havaya savurur; bir rakip şampiyona çarpınca durur.",
   "W iki kez savurur; ikisi de Kalıcı Buz yükü koyar.",
   "E pasif olarak yakındaki yakın dövüşçü müttefiklerinin saldırıları şampiyon ve canavarlara yük koyar. Aktif olarak 4 yüklü rakibe hasar verip sersemletirsin.",
   "R bir buz bolası atar; ilk vurduğu şampiyonu sersemletir. Menzilinin belirli bir kısmını geçerse daha uzun sersemletir ve etrafını yavaşlatan bir buz fırtınası oluşturur."
@@ -83,7 +83,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Sejuani, yakın dövüş dostlarıyla birlikte üst üste kontrol zincirleyen bir tank ormancıdır. Pasifi Kuzeyin Öfkesi iki parçadan oluşur: Ayaz Zırhı – bir süre savaşa girmezsen zırh, büyü direnci ve yavaşlatmalara bağışıklık kazanırsın; hasar aldıktan sonra kısa süre daha devam eder. Buzkıran – sersemlemiş bir rakibe hasar verdiğinde onu parçalayıp maksimum canına bağlı büyü hasarı verirsin. Sen ve yakın dövüşçü dostların temel saldırılarla rakiplere Ayaz yükü uygular (en fazla 4). Q (Kutup Hücumu) ileri atılır, yolundaki rakipleri havaya kaldırır ve ilk şampiyona çarptığında durur. W (Kış Gazabı) topuzunu iki kez savurur, hasar verir, yavaşlatır ve Ayaz yükü uygular. E (Kalıcı Don) 4 Ayaz yükü olan bir rakip şampiyonu dondurup sersemletir. R (Buzul Hapsi) bir buz bolası fırlatır; ilk vurduğu şampiyonu sersemletir ve etrafında rakipleri yavaşlatan bir buz fırtınası oluşturur.",
+   "ozet": "Sejuani, yakın dövüş dostlarıyla birlikte üst üste kontrol zincirleyen bir tank ormancıdır. Pasifi Kuzeyin Öfkesi iki parçadan oluşur: Ayaz Zırhı – bir süre savaşa girmezsen zırh, büyü direnci ve yavaşlatmalara bağışıklık kazanırsın; hasar aldıktan sonra kısa süre daha devam eder. Buzkıran – sersemlemiş bir rakibe hasar verdiğinde onu parçalayıp maksimum canına bağlı büyü hasarı verirsin. Sen ve yakın dövüşçü dostların temel saldırılarla rakiplere Ayaz yükü uygular (en fazla 4). Q (Kutup Hücumu) ileri atılır, yolundaki rakipleri havaya savurur ve ilk şampiyona çarptığında durur. W (Kış Gazabı) topuzunu iki kez savurur, hasar verir, yavaşlatır ve Ayaz yükü uygular. E (Kalıcı Don) 4 Ayaz yükü olan bir rakip şampiyonu dondurup sersemletir. R (Buzul Hapsi) bir buz bolası fırlatır; ilk vurduğu şampiyonu sersemletir ve etrafında rakipleri yavaşlatan bir buz fırtınası oluşturur.",
    "zorluk": "Orta",
    "ogrenme": "Önce 4 Ayaz yükü biriktirip E ile sersemletmeyi, sonra sersemleyen hedefe vurarak Buzkıran hasarını almayı öğren. Yakın dövüşçü dostlarla birlikte baskın yapmak işini kolaylaştırır.",
    "tavan": "Usta bir Sejuani Q atılımı sırasında R kullanarak R'nin animasyonunu gizler, R - Sıçra - Q - W ile tepki süresi bırakmaz, Q ve R'yi havadayken Sıçra ile uzatır ve kontrolünü takımının kontrolüyle zincirler.",
@@ -293,7 +293,7 @@
   },
   "takim_savasi": [
    "R ile kilit hedefi sersemlet ve fırtınayla yavaşlat.",
-   "Q ile birden fazla rakibi havaya kaldır.",
+   "Q ile birden fazla rakibi havaya savur.",
    "E ile kontrolü zincirle.",
    "Taşıyıcılarını koru."
   ],

@@ -19,7 +19,7 @@
     "W",
     "AA"
    ],
-   "aciklama": "Yer altında yaklaş, tünel ile gir, rakibin altında W ile çıkarak onu havaya kaldır, saldırılara başla.",
+   "aciklama": "Yer altında yaklaş, tünel ile gir, rakibin altında W ile çıkarak onu havaya savur, saldırılara başla.",
    "seviye": "temel"
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "baslik": "Çıkış havalandırması",
-   "aciklama": "Yer altından rakibin altında çıkmak onu havaya kaldırır; gank'lerde kesin başlangıç."
+   "aciklama": "Yer altından rakibin altında çıkmak onu havaya savurur; gank'lerde kesin başlangıç."
   },
   {
    "baslik": "R koşulu",
@@ -87,10 +87,10 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Rek'Sai, yer altında tünel kazarak hareket eden ve düşman hareketlerini 'Titreşim Algısı' ile hisseden bir ormancıdır. Pasifi Xer'Sai'nin Öfkesi: saldırıların ve isabet eden temel yeteneklerin Öfke biriktirir; yer altındayken bu Öfkeyi harcayarak can yenilersin. Yer üstünde Q sonraki üç saldırına çevreye ek fiziksel hasar ekler; yer altında Q uzun menzilli bir mermi atar, isabet ettiği rakipleri açığa çıkarır. W yer üstündeyken seni yer altına sokar: hız kazanır, birimlerin içinden geçer (hayalet) ve Titreşim Algısı kazanırsın, ama görüşün kısalır ve saldıramazsın. Yer altındayken W ile çıkarsan çevredeki rakipleri havaya kaldırırsın; bir rakibe saldırı komutu vermek de bunu tetikler. Yer üstünde E hedefi ısırır; Öfke tamken daha fazla ve gerçek hasar verir. Yer altında E, duvarların içinden geçebilen, tekrar kullanılabilir bir tünel açar; rakipler girişin üzerinde durarak tüneli yok edebilir. R (Hiçlik Hücumu): saldırıların ve yeteneklerin rakip şampiyonları 'Av' olarak işaretler; R ile işaretli hedefe hedeflenemez hâlde atılıp eksik canına bağlı hasar verirsin.",
+   "ozet": "Rek'Sai, yer altında tünel kazarak hareket eden ve düşman hareketlerini 'Titreşim Algısı' ile hisseden bir ormancıdır. Pasifi Xer'Sai'nin Öfkesi: saldırıların ve isabet eden temel yeteneklerin Öfke biriktirir; yer altındayken bu Öfkeyi harcayarak can yenilersin. Yer üstünde Q sonraki üç saldırına çevreye ek fiziksel hasar ekler; yer altında Q uzun menzilli bir mermi atar, isabet ettiği rakipleri açığa çıkarır. W yer üstündeyken seni yer altına sokar: hız kazanır, birimlerin içinden geçer (hayalet) ve Titreşim Algısı kazanırsın, ama görüşün kısalır ve saldıramazsın. Yer altındayken W ile çıkarsan çevredeki rakipleri havaya savurursun; bir rakibe saldırı komutu vermek de bunu tetikler. Yer üstünde E hedefi ısırır; Öfke tamken daha fazla ve gerçek hasar verir. Yer altında E, duvarların içinden geçebilen, tekrar kullanılabilir bir tünel açar; rakipler girişin üzerinde durarak tüneli yok edebilir. R (Hiçlik Hücumu): saldırıların ve yeteneklerin rakip şampiyonları 'Av' olarak işaretler; R ile işaretli hedefe hedeflenemez hâlde atılıp eksik canına bağlı hasar verirsin.",
    "zorluk": "Orta",
    "ogrenme": "Yer altı - yer üstü geçişini (W), W - saldırı - Q takasını ve tünelleri baskın açıları için kullanmayı öğren; Titreşim Algısı'nı okumak sonraki adımdır.",
-   "tavan": "Usta bir Rek'Sai haritaya tünel ağı kurar, Titreşim Algısı ile rakip ormancıyı takip edip kamplarını çalar, tünele girdikten hemen sonra W basarak hem kaçıp hem rakibi havaya kaldırır, R'yi uzaktaki hedeflere atılım ve bitirici olarak kullanır.",
+   "tavan": "Usta bir Rek'Sai haritaya tünel ağı kurar, Titreşim Algısı ile rakip ormancıyı takip edip kamplarını çalar, tünele girdikten hemen sonra W basarak hem kaçıp hem rakibi havaya savurur, R'yi uzaktaki hedeflere atılım ve bitirici olarak kullanır.",
    "guclu": [
     "Titreşim Algısı ile bilgi ve karşı orman",
     "Tünellerle beklenmedik baskın açıları",
@@ -98,7 +98,7 @@
     "R ile bitirme ve uzun menzilli atılım"
    ],
    "zayif": [
-    "Tek kontrolü havaya kaldırma",
+    "Tek kontrolü havaya savurma",
     "Hedeflere yapışması zor",
     "Geç oyunda etkisi azalır",
     "Ağır kontrollü takımlara karşı kırılgan"
@@ -137,7 +137,7 @@
    {
     "evre": "Seviye 3-5",
     "yap": [
-     "Tünel ile beklenmedik açıdan gir, W ile havaya kaldır, saldırı - Q - saldırı - E.",
+     "Tünel ile beklenmedik açıdan gir, W ile havaya savur, saldırı - Q - saldırı - E.",
      "Rakip ormancının kamplarını çal."
     ]
    },
@@ -158,14 +158,14 @@
   "takas": [
    {
     "ad": "W - saldırı - Q",
-    "aciklama": "Havaya kaldır, saldır ve Q ile hemen ani hasar ver."
+    "aciklama": "Havaya savur, saldır ve Q ile hemen ani hasar ver."
    },
    {
     "ad": "Öfke",
     "aciklama": "Öfke tamken E gerçek hasar verir; yer altına girince Öfke can yenilemeye harcanır."
    },
    {
-    "ad": "Havaya kaldırma bağışıklığı",
+    "ad": "Havaya savurma bağışıklığı",
     "aciklama": "Aynı ana hedef kısa süre W'den tekrar havaya kalkmaz."
    },
    {
@@ -181,7 +181,7 @@
      "AA",
      "Q"
     ],
-    "aciklama": "Yer altından W ile çıkıp havaya kaldır, saldır ve Q.",
+    "aciklama": "Yer altından W ile çıkıp havaya savur, saldır ve Q.",
     "seviye": "temel",
     "kaynak": 4
    },
@@ -242,14 +242,14 @@
      "E",
      "W"
     ],
-    "aciklama": "Yer altındayken bir tünele girdikten hemen sonra W basarsan hem kaçar hem çevredekileri havaya kaldırırsın; zamanlaması zordur.",
+    "aciklama": "Yer altındayken bir tünele girdikten hemen sonra W basarsan hem kaçar hem çevredekileri havaya savurursun; zamanlaması zordur.",
     "kaynak": 5
    }
   ],
   "otp": [
    {
     "baslik": "Saldırı komutuyla çıkış",
-    "aciklama": "Yer altındayken bir rakibe saldırı komutu vermek de W çıkışını tetikler ve hedefe tam havaya kaldırma uygular.",
+    "aciklama": "Yer altındayken bir rakibe saldırı komutu vermek de W çıkışını tetikler ve hedefe tam havaya savurma uygular.",
     "kaynak": 6
    },
    {
@@ -272,7 +272,7 @@
    "zor": [
     {
      "sampiyon": "Ağır kontrollü ormancılar",
-     "plan": "Tek kontrolün havaya kaldırma; bilgi avantajını kullanıp savaşlardan kaçın."
+     "plan": "Tek kontrolün havaya savurma; bilgi avantajını kullanıp savaşlardan kaçın."
     },
     {
      "sampiyon": "Uzun menzilli kaçış yetenekli hedefler",
@@ -322,7 +322,7 @@
   "hatalar": [
    "Yer altında Öfkeyi yenilenme için kullanmayı unutmak.",
    "Tünelleri rakiplerin yok edebileceği yerlerde bırakmak.",
-   "Tek havaya kaldırmayla uzun kovalamalara girmek.",
+   "Tek havaya savurmayla uzun kovalamalara girmek.",
    "Durağan rakipleri hesaba katmamak."
   ],
   "kaynaklar": [

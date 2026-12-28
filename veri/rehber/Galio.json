@@ -7,8 +7,8 @@
   "Pasif: Birkaç saniyede bir sonraki saldırın alana ek büyü hasarı verir.",
   "Q iki rüzgar patlaması atar; buluştukları yerde azami cana göre hasar veren bir hortum oluşur.",
   "W pasif olarak bir süre hasar almazsan büyü kalkanı verir. Şarj ederken hasar azaltırsın; bırakınca rakip şampiyonları alay ettirirsin. Şarj süresi arttıkça alay süresi, hasar ve menzil artar.",
-  "E ileri atılır ve ilk değdiği şampiyonu havaya kaldırır; araziye çarparsa durur.",
-  "R bir müttefikin konumunu iniş noktası seçer, oradaki müttefiklere kalkan verir; Galio uçup iner ve rakipleri havaya kaldırır."
+  "E ileri atılır ve ilk değdiği şampiyonu havaya savurur; araziye çarparsa durur.",
+  "R bir müttefikin konumunu iniş noktası seçer, oradaki müttefiklere kalkan verir; Galio uçup iner ve rakipleri havaya savurur."
  ],
  "kombolar": [
   {
@@ -17,7 +17,7 @@
     "E",
     "W"
    ],
-   "aciklama": "E ile havaya kaldır, inerken W'yi şarj edip bırak ve alay ettir.",
+   "aciklama": "E ile havaya savur, inerken W'yi şarj edip bırak ve alay ettir.",
    "seviye": "temel"
   },
   {
@@ -35,7 +35,7 @@
     "W",
     "Q"
    ],
-   "aciklama": "R ile savaşa giren müttefiğine uç; iniş havaya kaldırır, sonra W ile alay ettir ve Q ile hasar ver.",
+   "aciklama": "R ile savaşa giren müttefiğine uç; iniş havaya savurur, sonra W ile alay ettir ve Q ile hasar ver.",
    "seviye": "orta"
   }
  ],
@@ -69,7 +69,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Galio, büyü hasarına karşı çok dayanıklı, alan kontrolü güçlü ve haritanın büyük kısmına R ile uçup takım arkadaşlarını kurtaran bir tank-büyücüdür. Pasifi birkaç saniyede bir bir sonraki saldırısını alan hasarına çevirir; yetenekleri her yeni şampiyona isabet ettiğinde pasifin bekleme süresi kısalır. Q iki rüzgar atar ve birleştikleri yerde bir kasırga oluşur, W şarj edildikçe büyüyen bir alay (taunt) yapar ve pasif olarak büyü hasarı kalkanı verir, E geri adım atıp ileri yumruk atar ve ilk şampiyonu havaya kaldırır, R ise bir müttefikin konumuna inip çevredeki rakipleri havaya kaldırır ve müttefiklere büyü kalkanı verir.",
+   "ozet": "Galio, büyü hasarına karşı çok dayanıklı, alan kontrolü güçlü ve haritanın büyük kısmına R ile uçup takım arkadaşlarını kurtaran bir tank-büyücüdür. Pasifi birkaç saniyede bir bir sonraki saldırısını alan hasarına çevirir; yetenekleri her yeni şampiyona isabet ettiğinde pasifin bekleme süresi kısalır. Q iki rüzgar atar ve birleştikleri yerde bir kasırga oluşur, W şarj edildikçe büyüyen bir alay (taunt) yapar ve pasif olarak büyü hasarı kalkanı verir, E geri adım atıp ileri yumruk atar ve ilk şampiyonu havaya savurur, R ise bir müttefikin konumuna inip çevredeki rakipleri havaya savurur ve müttefiklere büyü kalkanı verir.",
    "zorluk": "Orta",
    "ogrenme": "E - W ile garantili alay, Q ile dalga temizleyip dolaşma ve R'yi müttefiklerin savaşlarına zamanlamak ilk adımlardır.",
    "tavan": "Usta bir Galio E'yi sırtını duvara vererek geriye doğru kullanıp rakibe tepki süresi bırakmaz, W'yi rakip havadan inmeden hemen önce bırakarak kontrolü zincirler, Sıçra - W ile beklenmedik alaylar yapar, R'yi savaş başlamadan değil rakip girdiği anda kullanır ve R inişinde Zhonya ile savaşı uzatır.",
@@ -119,7 +119,7 @@
    {
     "evre": "Seviye 3-5",
     "yap": [
-     "Kısa takas: E ile havaya kaldır, W'yi şarj et ve bırak, Q ve saldırı.",
+     "Kısa takas: E ile havaya savur, W'yi şarj et ve bırak, Q ve saldırı.",
      "Ormancın baskın yaparsa W'yi şarj et ve Sıçra sonrası bırak; Galio W'yi şarj ederken Sıçra kullanamaz."
     ]
    },
@@ -140,7 +140,7 @@
   "takas": [
    {
     "ad": "E - W",
-    "aciklama": "E ile havaya kaldırdıktan sonra W'yi şarj et ve rakip yere inmeden hemen önce bırak; alay garantili isabet eder."
+    "aciklama": "E ile havaya savurduktan sonra W'yi şarj et ve rakip yere inmeden hemen önce bırak; alay garantili isabet eder."
    },
    {
     "ad": "W şarj süresi",
@@ -164,7 +164,7 @@
      "Q",
      "AA"
     ],
-    "aciklama": "E ile havaya kaldır, W'yi şarj edip bırak, Q ve güçlendirilmiş saldırı.",
+    "aciklama": "E ile havaya savur, W'yi şarj edip bırak, Q ve güçlendirilmiş saldırı.",
     "seviye": "temel",
     "kaynak": 3
    },
@@ -293,7 +293,7 @@
   "alistirma": [
    {
     "adim": "1. E - W",
-    "hedef": "Antrenman Modu'nda E ile havaya kaldırıp W'yi tam inişte bırakmayı alıştır."
+    "hedef": "Antrenman Modu'nda E ile havaya savurup W'yi tam inişte bırakmayı alıştır."
    },
    {
     "adim": "2. Duvar E",

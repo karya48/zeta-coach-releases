@@ -2,13 +2,13 @@
  "id": "Zac",
  "yama": "26.24",
  "kit": "c39e68e4153a422c",
- "kimlik": "Uzaktan sıçrayıp havaya kaldıran, yere düşen parçalarını toplayıp iyileşen, öldüğünde dört parçaya ayrılıp yeniden birleşebilen jöle tank.",
+ "kimlik": "Uzaktan sıçrayıp havaya savuran, yere düşen parçalarını toplayıp iyileşen, öldüğünde dört parçaya ayrılıp yeniden birleşebilen jöle tank.",
  "plan": [
   "Pasif: Bir rakibe yetenekle vurdukça kendinden bir parça düşer; parçayı toplarsan iyileşirsin. Ölümcül hasar alırsan dört parçaya ayrılırsın; parçalar hayatta kalırsa yeniden birleşip dirilirsin.",
   "Q kolunu uzatıp ilk rakibe yapışır ve yavaşlatır; sonraki saldırın uzun menzilli olur. Bu saldırıyla farklı bir rakibe vurursan ikisini birbirine fırlatırsın.",
   "W etrafına azami cana göre hasar veren bir patlama yapar; parça toplamak W'nin bekleme süresini kısaltır.",
-  "E kendini gerersin (şarj); bırakınca fırlayıp indiğin yerdeki rakipleri şarj süresine göre havaya kaldırırsın. Vurduğun her şampiyon ek parça düşürür.",
-  "R birkaç kez zıplarsın; her rakibe ilk temasta onu geri iter, sonraki temaslarda yavaşlatırsın. Zıplarken W kullanabilirsin."
+  "E kendini gerersin (şarj); bırakınca fırlayıp indiğin yerdeki rakipleri şarj süresine göre havaya savurursun. Vurduğun her şampiyon ek parça düşürür.",
+  "R birkaç kez zıplarsın; her rakibe ilk temasta onu geri savurur, sonraki temaslarda yavaşlatırsın. Zıplarken W kullanabilirsin."
  ],
  "kombolar": [
   {
@@ -84,7 +84,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Zac, lastik gibi esneyen bedeniyle uzaklardan atlayıp toplu kontrol yapan bir tank ormancıdır. Pasifi Hücre Bölünmesi: bir rakibe yeteneğinle vurduğunda yere bedeninden parçalar düşer, bunları toplayarak can yenilersin. Öldüğünde birkaç küçük parçaya bölünürsün; rakipler hepsini öldürmezse yeniden birleşip dirilirsin. Bu etkinin uzun bir bekleme süresi vardır. Q (Esneyen Darbeler) kolunu uzatıp ilk vurduğun rakibe yapışırsın; ardından başka bir hedefe saldırırsan ikisini birbirine çarpıp havaya kaldırırsın. W (Kararsız Madde) çevrene rakiplerin azami canına bağlı hasar veren bir patlama yaparsın; yerden parça toplamak W'nin bekleme süresini azaltır. E (Esnek Sapan) basılı tutarak şarj edersin, menzil zamanla artar; bıraktığında hedef noktaya atlayıp indiğin yerdeki rakiplere hasar verip havaya kaldırırsın. R (Hadi Zıplayalım!) dört kez zıplarsın; her inişte vurduğun rakipleri havaya kaldırıp geri itersin ve bu sırada hız kazanırsın.",
+   "ozet": "Zac, lastik gibi esneyen bedeniyle uzaklardan atlayıp toplu kontrol yapan bir tank ormancıdır. Pasifi Hücre Bölünmesi: bir rakibe yeteneğinle vurduğunda yere bedeninden parçalar düşer, bunları toplayarak can yenilersin. Öldüğünde birkaç küçük parçaya bölünürsün; rakipler hepsini öldürmezse yeniden birleşip dirilirsin. Bu etkinin uzun bir bekleme süresi vardır. Q (Esneyen Darbeler) kolunu uzatıp ilk vurduğun rakibe yapışırsın; ardından başka bir hedefe saldırırsan ikisini birbirine çarpıp havaya savurursun. W (Kararsız Madde) çevrene rakiplerin azami canına bağlı hasar veren bir patlama yaparsın; yerden parça toplamak W'nin bekleme süresini azaltır. E (Esnek Sapan) basılı tutarak şarj edersin, menzil zamanla artar; bıraktığında hedef noktaya atlayıp indiğin yerdeki rakiplere hasar verip havaya savurursun. R (Hadi Zıplayalım!) dört kez zıplarsın; her inişte vurduğun rakipleri havaya savurup geri savurursun ve bu sırada hız kazanırsın.",
    "zorluk": "Orta",
    "ogrenme": "Önce E ile hedefe atlayıp inişte Q ve W yapmayı, sonra Q ile yapıştıktan sonra yakındaki başka bir hedefe saldırarak çarpıştırmayı öğren. Parçaları toplayarak W'yi yenilemeyi alış.",
    "tavan": "Usta bir Zac görüş dışından duvarların arkasından beklenmedik açılarla E atar, E indiği anda R kullanıp hemen Sıçra ile hedefin arkasına geçerek onu kendi takımına doğru iter, savaş sonrasında parçaları toplayarak W'yi sürekli yeniler ve pasif hazır değilken risk almaz.",
@@ -159,7 +159,7 @@
    },
    {
     "ad": "Q çarpıştırma",
-    "aciklama": "Q ile yapıştıktan sonra başka bir hedefe saldırırsan ikisini çarpıştırıp havaya kaldırırsın."
+    "aciklama": "Q ile yapıştıktan sonra başka bir hedefe saldırırsan ikisini çarpıştırıp havaya savurursun."
    },
    {
     "ad": "W yenileme",
@@ -277,7 +277,7 @@
      "plan": "E'yi doğru açıdan kullan."
     },
     {
-     "sampiyon": "Ağır Yaralar",
+     "sampiyon": "Ağır Yara",
      "plan": "Parça iyileşmesine güvenme."
     }
    ],

@@ -5,10 +5,10 @@
  "kimlik": "Şarjlı yumrukla atılan, üçüncü vuruşta zırh kıran, R ile hedefi durdurulamaz şekilde yakalayan Piltover kolluk kuvveti.",
  "plan": [
   "Pasif: Zamanla bir kalkan şarj edersin; bir rakibe yetenekle vurunca kalkan etkinleşir.",
-  "Q yumruğu şarj edersin (yavaşlarsın); bırakınca şarja göre artan mesafede atılıp hasar verirsin. Bir rakip şampiyona çarparsan durur ve onu geri itersin.",
+  "Q yumruğu şarj edersin (yavaşlarsın); bırakınca şarja göre artan mesafede atılıp hasar verirsin. Bir rakip şampiyona çarparsan durur ve onu geri savurursun.",
   "W pasif olarak aynı hedefe her üçüncü saldırın azami cana göre ek hasar verir, zırhını düşürür, sana saldırı hızı verir ve pasif kalkanın bekleme süresini kısaltır.",
   "E sonraki saldırın hedefe ve arkasındaki rakiplere hasar verir; 2 yükü vardır.",
-  "R bir rakip şampiyonu seçip görünür kılar ve ona durdurulamaz şekilde atılırsın; varınca havaya kaldırıp hasar verirsin. Yoldaki diğer rakipler savrulup sersemler."
+  "R bir rakip şampiyonu seçip görünür kılar ve ona durdurulamaz şekilde atılırsın; varınca havaya savurup hasar verirsin. Yoldaki diğer rakipler savrulup sersemler."
  ],
  "kombolar": [
   {
@@ -87,7 +87,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Vi, kilit hedefi R ile yakalayıp kendisine bağlayan bir ormancı dövüşçüdür. Pasifi Patlama Kalkanı: belirli aralıklarla bir rakibe yeteneğinle vurunca kendine kalkan kazanırsın. Q (Kasa Kırıcı) basılı tutarak şarj edersin; bıraktığında ileri atılır, ilk vurduğun rakip şampiyonu ve yolundakileri hasar vererek geri itersin. Şarj sırasında yavaşlarsın. W (Göçük Darbeler) pasif olarak aynı hedefe üçüncü saldırın maksimum cana bağlı ek hasar verir, zırhını azaltır ve sana saldırı hızı verir. E (Amansız Güç) saldırı zamanlayıcını sıfırlar; sonraki saldırın hedefin arkasındaki koniye de hasar verir. R (Dur ve Vazgeç) bir rakip şampiyonu hedef alıp ona doğru durdurulamaz biçimde koşarsın; yolundakileri kenara itersin ve hedefi havaya kaldırıp bastırırsın.",
+   "ozet": "Vi, kilit hedefi R ile yakalayıp kendisine bağlayan bir ormancı dövüşçüdür. Pasifi Patlama Kalkanı: belirli aralıklarla bir rakibe yeteneğinle vurunca kendine kalkan kazanırsın. Q (Kasa Kırıcı) basılı tutarak şarj edersin; bıraktığında ileri atılır, ilk vurduğun rakip şampiyonu ve yolundakileri hasar vererek geri savurursun. Şarj sırasında yavaşlarsın. W (Göçük Darbeler) pasif olarak aynı hedefe üçüncü saldırın maksimum cana bağlı ek hasar verir, zırhını azaltır ve sana saldırı hızı verir. E (Amansız Güç) saldırı zamanlayıcını sıfırlar; sonraki saldırın hedefin arkasındaki koniye de hasar verir. R (Dur ve Vazgeç) bir rakip şampiyonu hedef alıp ona doğru durdurulamaz biçimde koşarsın; yolundakileri kenara itersin ve hedefi havaya savurursun.",
    "zorluk": "Düşük",
    "ogrenme": "Önce saldırı - E - saldırı (saldırı sıfırlaması) ritmini, sonra Q'yu şarj edip isabet ettirmeyi öğren. R'yi kilit taşıyıcıyı yakalamak için kullan.",
    "tavan": "Usta bir Vi Q'yu şarj ederken Sıçra kullanarak menzilini ve açısını değiştirir, Q > saldırı > E > saldırı > E ile Fatih yüklerini hızla doldurur, sonra R > saldırı > Q > saldırı ile bitirir, R sonrası hedefin arkasına indiği için Q ile onu takımına doğru iter ve Q'yu yalnızca isabet edeceğinden emin olduğunda kullanır.",

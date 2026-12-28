@@ -2,13 +2,13 @@
  "id": "Malphite",
  "yama": "26.24",
  "kit": "8da5cda3613fba7a",
- "kimlik": "Kaya kalkanıyla korunan, R ile durdurulamaz şekilde kalabalığa çarpıp hepsini havaya kaldıran kaya golem.",
+ "kimlik": "Kaya kalkanıyla korunan, R ile durdurulamaz şekilde kalabalığa çarpıp hepsini havaya savuran kaya golem.",
  "plan": [
   "Pasif: Azami canının bir kısmı kadar kaya kalkanın vardır; birkaç saniye hasar almazsan yenilenir.",
   "Q bir kaya parçası atar; hasar verip yavaşlatır ve yavaşlattığın miktar kadar hız çalarsın.",
   "W pasif olarak zırh verir (kalkan aktifken daha çok); aktif olarak saldırılarına ek hasar ve artçı şok ekler.",
   "E yere vurur, hasar verir ve rakiplerin saldırı hızını düşürür.",
-  "R durdurulamaz şekilde atılır; varışta rakipleri havaya kaldırıp hasar verir."
+  "R durdurulamaz şekilde atılır; varışta rakipleri havaya savurup hasar verir."
  ],
  "kombolar": [
   {
@@ -65,7 +65,7 @@
  "guc": [
   "Seviye 6: R ile takım savaşı başlatma.",
   "Zırh eşyalarıyla nişancılara karşı aşılmaz ön hat.",
-  "Takım savaşında çoklu havaya kaldırma."
+  "Takım savaşında çoklu havaya savurma."
  ],
  "iptaller": [
   {
@@ -81,7 +81,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Malphite, zırhıyla ölçeklenen ve R'si ile takım savaşlarını tek başına başlatabilen bir tanktır; özellikle fiziksel hasar ağırlıklı takımlara karşı çok güçlüdür. Pasifi Granit Kalkanı: maksimum canının %10'u kadar bir kalkan verir; birkaç saniye hasar almazsan yenilenir. Q hedefe bir kaya parçası gönderip hasar verir ve hareket hızını çalar. W pasif olarak zırh verir (kalkan açıkken üç katı); aktif olarak bir sonraki saldırını güçlendirir, saldırı zamanlayıcısını sıfırlar ve hedefin arkasına koni şeklinde hasar verir. E yere vurup zırhına bağlı hasar verir ve rakiplerin saldırı hızını düşürür. R bir konuma durdurulamaz şekilde hücum edip rakipleri havaya kaldırır.",
+   "ozet": "Malphite, zırhıyla ölçeklenen ve R'si ile takım savaşlarını tek başına başlatabilen bir tanktır; özellikle fiziksel hasar ağırlıklı takımlara karşı çok güçlüdür. Pasifi Granit Kalkanı: maksimum canının %10'u kadar bir kalkan verir; birkaç saniye hasar almazsan yenilenir. Q hedefe bir kaya parçası gönderip hasar verir ve hareket hızını çalar. W pasif olarak zırh verir (kalkan açıkken üç katı); aktif olarak bir sonraki saldırını güçlendirir, saldırı zamanlayıcısını sıfırlar ve hedefin arkasına koni şeklinde hasar verir. E yere vurup zırhına bağlı hasar verir ve rakiplerin saldırı hızını düşürür. R bir konuma durdurulamaz şekilde hücum edip rakipleri havaya savurur.",
    "zorluk": "Kolay",
    "ogrenme": "Q ile menzilli rakipleri dürtmek, E ile saldırı ağırlıklı rakiplerin hasarını düşürmek ve R'yi birden fazla rakibe isabet ettirmek ilk adımlardır.",
    "tavan": "Usta bir Malphite Sıçra ile hemen R kullanıp rakiplerin tepki vermesini engeller, rakiplerin atılım ve Sıçra'larını harcamasını bekleyip R'yi zamanlar, kalkanını yenileyerek kısa takaslar yapar ve R'yi rakip taşıyıcıya giriş açacak şekilde kullanır.",
@@ -290,7 +290,7 @@
    ]
   },
   "takim_savasi": [
-   "R ile birden fazla rakibi havaya kaldır.",
+   "R ile birden fazla rakibi havaya savur.",
    "E ile saldırı ağırlıklı rakiplerin hasarını düşür.",
    "Rakiplerin Sıçra'larını harcamalarını bekle.",
    "Taşıyıcılarını koru."

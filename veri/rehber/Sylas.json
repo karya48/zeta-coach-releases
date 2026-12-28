@@ -7,7 +7,7 @@
   "Pasif: Her yetenek kullanımından sonra bir yük kazanırsın; temel saldırın yükü harcayıp zincirlerini savurarak etrafa ek büyü hasarı verir. Yük varken saldırı hızı kazanırsın.",
   "Q zincirleri çaprazlama savurur; hasar verip yavaşlatır, zincirlerin kesiştiği nokta patlayıp ek hasar verir.",
   "W bir rakibe atılıp hasar verir; şampiyonlara karşı eksik canına göre artan miktarda iyileşirsin.",
-  "E önce kısa bir atılma yapar; yeniden kullanınca zincir atıp ilk değdiğin rakibe kendini çeker, hasar verip havaya kaldırırsın.",
+  "E önce kısa bir atılma yapar; yeniden kullanınca zincir atıp ilk değdiğin rakibe kendini çeker, hasar verip havaya savurursun.",
   "R bir rakip şampiyonun R'sini çalıp kendi istatistiklerinle bir kopyasını kullanmanı sağlar; aynı rakipten tekrar çalmak için bekleme süresi vardır."
  ],
  "kombolar": [
@@ -73,7 +73,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Sylas, rakiplerin R'lerini çalıp kullanan bir savaş büyücüsüdür; orta koridorda, ormanda ve bazen üstte oynanır. Pasifi Petrisit Patlaması: her yetenek kullandığında bir yük kazanırsın; sonraki saldırın zincirlerini savurarak çevredeki rakiplere ek büyü hasarı verir. Yük taşırken saldırı hızı da kazanırsın. Q (Zincir Kırbacı) iki zincirini çapraz şekilde vurur; kesişim noktası kısa süre sonra patlayarak ek hasar verir ve yavaşlatır. W (Kral Katili) bir rakibe atılıp hasar verir ve seni iyileştirir; canın azaldıkça iyileşme artar. E (Kaçış / Kaçırma) ilk kullanımda bir yöne atılırsın; ikinci kullanımda zincirini fırlatır, isabet edersen kendini hedefe çekip onu havaya kaldırırsın. R (Ele Geçirme) bir rakip şampiyonun R'sini çalarsın ve onu kendi yeteneğin gibi kullanabilirsin.",
+   "ozet": "Sylas, rakiplerin R'lerini çalıp kullanan bir savaş büyücüsüdür; orta koridorda, ormanda ve bazen üstte oynanır. Pasifi Petrisit Patlaması: her yetenek kullandığında bir yük kazanırsın; sonraki saldırın zincirlerini savurarak çevredeki rakiplere ek büyü hasarı verir. Yük taşırken saldırı hızı da kazanırsın. Q (Zincir Kırbacı) iki zincirini çapraz şekilde vurur; kesişim noktası kısa süre sonra patlayarak ek hasar verir ve yavaşlatır. W (Kral Katili) bir rakibe atılıp hasar verir ve seni iyileştirir; canın azaldıkça iyileşme artar. E (Kaçış / Kaçırma) ilk kullanımda bir yöne atılırsın; ikinci kullanımda zincirini fırlatır, isabet edersen kendini hedefe çekip onu havaya savurursun. R (Ele Geçirme) bir rakip şampiyonun R'sini çalarsın ve onu kendi yeteneğin gibi kullanabilirsin.",
    "zorluk": "Yüksek",
    "ogrenme": "Önce her yetenek arasına bir saldırı sıkıştırarak pasifi kullanmayı öğren; sonra E zincirini isabet ettirmeyi ve R ile en etkili rakip R'sini seçmeyi çalış.",
    "tavan": "Usta bir Sylas E zinciri hedefe giderken Q ya da çalınan R'yi kullanarak animasyonu gizler, Sıçra ile E'yi hızlandırır, R'yi kullanıp hemen Q ya da E ile animasyonunu iptal eder ve geç oyun takım savaşları için en etkili R'yi seçer.",
@@ -240,7 +240,7 @@
      "E",
      "F"
     ],
-    "aciklama": "Zincir isabet ettikten sonra Sıçra ile hedefe ulaşıp anında havaya kaldırabilirsin.",
+    "aciklama": "Zincir isabet ettikten sonra Sıçra ile hedefe ulaşıp anında havaya savurabilirsin.",
     "kaynak": 3
    }
   ],

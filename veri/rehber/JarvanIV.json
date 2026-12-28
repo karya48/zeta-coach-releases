@@ -2,10 +2,10 @@
  "id": "JarvanIV",
  "yama": "26.24",
  "kit": "e2efb7d5ebeda8a2",
- "kimlik": "Sancağına atılarak rakipleri havaya kaldıran, R ile rakibi arenaya hapseden Demacia prensi.",
+ "kimlik": "Sancağına atılarak rakipleri havaya savuran, R ile rakibi arenaya hapseden Demacia prensi.",
  "plan": [
   "Pasif: Bir rakibe ilk saldırın mevcut cana göre ek fiziksel hasar verir; aynı rakipte birkaç saniye tekrar edemez.",
-  "Q mızrağını uzatıp zırhı düşürür; Demacia Sancağı'na (E) değerse sancağa çekilir ve yoldakileri havaya kaldırır.",
+  "Q mızrağını uzatıp zırhı düşürür; Demacia Sancağı'na (E) değerse sancağa çekilir ve yoldakileri havaya savurur.",
   "W yakındaki rakipleri yavaşlatır ve vurulan şampiyon sayısıyla büyüyen bir kalkan verir.",
   "E pasif olarak saldırı hızı verir; aktif olarak sancağı yere saplar ve yakındaki müttefiklere saldırı hızı verir.",
   "R bir şampiyona atlar ve etrafında geçilemez bir arena oluşturur; yeniden kullanarak arenayı yıkabilirsin."
@@ -27,7 +27,7 @@
     "Q",
     "F"
    ],
-   "aciklama": "EQ'nun çekilme anında Sıçra kullanmak, topluluğun bilinen ileri tekniğidir: havaya kaldırma alanı yeni konuma kayar. Önce Antrenman Modu'nda dene.",
+   "aciklama": "EQ'nun çekilme anında Sıçra kullanmak, topluluğun bilinen ileri tekniğidir: havaya savurma alanı yeni konuma kayar. Önce Antrenman Modu'nda dene.",
    "seviye": "ileri"
   },
   {
@@ -38,7 +38,7 @@
     "R",
     "W"
    ],
-   "aciklama": "EQ ile havaya kaldır, R ile rakibi arenaya hapset, W ile yavaşlat; takımın içeri girsin.",
+   "aciklama": "EQ ile havaya savur, R ile rakibi arenaya hapset, W ile yavaşlat; takımın içeri girsin.",
    "seviye": "orta"
   }
  ],
@@ -72,7 +72,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Jarvan IV, bayrak ve mızrak kombosuyla (E - Q) rakipleri havaya kaldırıp R ile arenaya hapseden, erken baskınları çok güçlü bir ormancı dövüşçüdür. Pasifi her hedefe ilk saldırısında mevcut canına göre ek hasar verir (aynı hedefe kısa süre tekrar tetiklenmez). Q mızrağını uzatıp hasar verir ve zırhı azaltır; yoluna bayrak denk gelirse Jarvan'ı bayrağa çeker ve yoldaki rakipleri havaya kaldırır. W kalkan verir ve çevredekileri yavaşlatır. E bayrağı atar; bayrak müttefiklere saldırı hızı verir. R bir rakibe atlar ve etrafında geçilemez bir arazi halkası oluşturur.",
+   "ozet": "Jarvan IV, bayrak ve mızrak kombosuyla (E - Q) rakipleri havaya savurup R ile arenaya hapseden, erken baskınları çok güçlü bir ormancı dövüşçüdür. Pasifi her hedefe ilk saldırısında mevcut canına göre ek hasar verir (aynı hedefe kısa süre tekrar tetiklenmez). Q mızrağını uzatıp hasar verir ve zırhı azaltır; yoluna bayrak denk gelirse Jarvan'ı bayrağa çeker ve yoldaki rakipleri havaya savurur. W kalkan verir ve çevredekileri yavaşlatır. E bayrağı atar; bayrak müttefiklere saldırı hızı verir. R bir rakibe atlar ve etrafında geçilemez bir arazi halkası oluşturur.",
    "zorluk": "Orta",
    "ogrenme": "E - Q kombosunu hızla yapmak, rakibin Sıçra'sını harcattıktan sonra R kullanmak ve aynı koridora tekrar baskın kurmak ilk adımlardır.",
    "tavan": "Usta bir Jarvan bayrağı görüş dışından atarak tepki süresini kısaltır, E - Q sırasında bayrağa ulaşmadan hemen önce Sıçra ve R kullanır, Sıçra - R ile açıyı tersine çevirir, R'yi düşük canda rakibi hapsedip kendisi E - Q ile çıkacak şekilde kullanır ve takımı R'nin içinde kalırsa Q ile duvarı kırar.",
@@ -144,7 +144,7 @@
   "takas": [
    {
     "ad": "E - Q",
-    "aciklama": "Bayrağı at, Q ile bayrağa çekil ve yoldaki rakipleri havaya kaldır. Q birden fazla bayrağa isabet ederse en uzaktakine çekilirsin. Köklüyken ya da yere çakılmışken bile Q seni bayrağa çeker."
+    "aciklama": "Bayrağı at, Q ile bayrağa çekil ve yoldaki rakipleri havaya savur. Q birden fazla bayrağa isabet ederse en uzaktakine çekilirsin. Köklüyken ya da yere çakılmışken bile Q seni bayrağa çeker."
    },
    {
     "ad": "Pasif",
@@ -169,7 +169,7 @@
      "R",
      "AA"
     ],
-    "aciklama": "E - Q ile havaya kaldır, saldır, R ile hapset ve saldır.",
+    "aciklama": "E - Q ile havaya savur, saldır, R ile hapset ve saldır.",
     "seviye": "temel",
     "kaynak": 2
    },
@@ -282,7 +282,7 @@
   },
   "takim_savasi": [
    "R ile rakip taşıyıcıyı ya da birden fazla rakibi hapset.",
-   "E - Q ile birden fazla rakibi havaya kaldır.",
+   "E - Q ile birden fazla rakibi havaya savur.",
    "Girişin işe yaramazsa takımının arka hattını korumaya geç.",
    "R'yi takımını dışarıda bırakacak şekilde kullanma."
   ],

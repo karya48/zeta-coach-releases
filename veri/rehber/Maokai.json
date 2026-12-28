@@ -5,7 +5,7 @@
  "kimlik": "Fidanlarıyla bölge kontrol eden, W ile hedeflenemez şekilde atılıp köke bağlayan, R ile uzak mesafeden kilitleyen bir ağaç tank.",
  "plan": [
   "Pasif: Belirli aralıklarla temel saldırın ek hasar verir ve seni iyileştirir; yetenek kullandıkça veya rakip yeteneğiyle vuruldukça bu bekleme süresi kısalır.",
-  "Q yere vurur; azami cana göre hasar verip yavaşlatır, yakındaki rakipleri geri iter.",
+  "Q yere vurur; azami cana göre hasar verip yavaşlatır, yakındaki rakipleri geri savurur.",
   "W kök kütlesine dönüşüp hedeflenemez halde bir rakibe atılırsın; varışta onu köke bağlarsın.",
   "E bir fidan atar; fidan yakındaki rakipleri kovalayıp patlar ve yavaşlatır. Çalılığa atılırsa daha uzun kalır ve daha büyük patlar.",
   "R dev bir diken dalgası gönderir; değdiği rakipleri, katettiği mesafeye göre artan sürede köke bağlar."
@@ -44,7 +44,7 @@
  "incelikler": [
   {
    "baslik": "Q ile itme yönü",
-   "aciklama": "Q yakındaki rakipleri geri iter; W ile rakibin arkasına geçip Q kullanırsan rakip takımına doğru itilir."
+   "aciklama": "Q yakındaki rakipleri geri savurur; W ile rakibin arkasına geçip Q kullanırsan rakip takımına doğru itilir."
   },
   {
    "baslik": "Çalılık fidanı",
@@ -71,7 +71,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Maokai, art arda kontrol yetenekleri ve çok uzun menzilli R'siyle takım savaşlarını başlatan bir tanktır; destek, orman ve üst koridorda oynanır. Pasifi Öz Büyüsü: belirli aralıklarla bir sonraki saldırın ek hasar verir ve seni iyileştirir; her yetenek kullanımında ya da bir rakip yeteneğiyle vurulduğunda bekleme süresi kısalır. Q önündeki rakipleri geri iter, hasar verir ve yavaşlatır; arkanda da küçük bir etki alanı vardır. W hedeflenemez bir kök kütlesine dönüşüp hedef rakibe atılır ve onu kökler. E bir fidan fırlatır; fidan bekler, yaklaşan rakiplere doğru koşup patlar ve yavaşlatır. Çalıya atılan fidanlar daha güçlüdür ve daha uzun sürer. R çok uzun menzilli, yavaşça ilerleyen bir diken duvarı gönderir; çarptığı rakipleri kökler, ne kadar uzağa gittiyse kök süresi o kadar uzun olur.",
+   "ozet": "Maokai, art arda kontrol yetenekleri ve çok uzun menzilli R'siyle takım savaşlarını başlatan bir tanktır; destek, orman ve üst koridorda oynanır. Pasifi Öz Büyüsü: belirli aralıklarla bir sonraki saldırın ek hasar verir ve seni iyileştirir; her yetenek kullanımında ya da bir rakip yeteneğiyle vurulduğunda bekleme süresi kısalır. Q önündeki rakipleri geri savurur, hasar verir ve yavaşlatır; arkanda da küçük bir etki alanı vardır. W hedeflenemez bir kök kütlesine dönüşüp hedef rakibe atılır ve onu kökler. E bir fidan fırlatır; fidan bekler, yaklaşan rakiplere doğru koşup patlar ve yavaşlatır. Çalıya atılan fidanlar daha güçlüdür ve daha uzun sürer. R çok uzun menzilli, yavaşça ilerleyen bir diken duvarı gönderir; çarptığı rakipleri kökler, ne kadar uzağa gittiyse kök süresi o kadar uzun olur.",
    "zorluk": "Orta",
    "ogrenme": "W ile hedefi seçip köklemek, E fidanlarını çalılara atarak görüş ve hasar sağlamak ve R'yi uzaktan birden fazla rakibe göndermek ilk adımlardır.",
    "tavan": "Usta bir Maokai W ile hedefe varınca bir adım ileri atıp Q'yu arkasına kullanarak rakibi takımına doğru iter, R'yi önce gönderip Sıçra - W ile kök süresini uzatır, Q ile rakip atılımlarını keser ve fidanları rakip ormana koyarak ormancının yolunu izler.",
@@ -145,8 +145,8 @@
     "aciklama": "Çalıya atılan fidanlar daha güçlüdür ve daha uzun sürer; rakip yaklaştığında patlar."
    },
    {
-    "ad": "Q geri itme",
-    "aciklama": "Q rakipleri geri iter ve atılımlarını keser; Maokai'nin arkasında da etki alanı vardır."
+    "ad": "Q geri savurma",
+    "aciklama": "Q rakipleri geri savurur ve atılımlarını keser; Maokai'nin arkasında da etki alanı vardır."
    },
    {
     "ad": "Pasif",
@@ -283,7 +283,7 @@
   "takim_savasi": [
    "R ile uzaktan toplu kök.",
    "W ile öncelikli hedefi kökle.",
-   "Q ile dalışçıları geri it.",
+   "Q ile dalışçıları geri savur.",
    "Fidanlarla alanı kontrol et."
   ],
   "makro": [

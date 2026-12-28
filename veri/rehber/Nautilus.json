@@ -8,7 +8,7 @@
   "Q çapasını atar; bir rakibe değerse ikinizi birbirine çeker ve rakibi kısa süre sersemletir. Araziye değerse kendini araziye çekersin.",
   "W kalkan verir; kalkan sürerken saldırıların hedefe ve etrafına ek büyü hasarı verir.",
   "E etrafında üç dalga patlatır; hasar verip yavaşlatır.",
-  "R bir rakip şampiyonu kovalayan bir şok dalgası gönderir; onu ve yoldaki diğer rakipleri havaya kaldırıp sersemletir."
+  "R bir rakip şampiyonu kovalayan bir şok dalgası gönderir; onu ve yoldaki diğer rakipleri havaya savurup sersemletir."
  ],
  "kombolar": [
   {
@@ -82,7 +82,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Nautilus, çapası ve art arda kontrol yetenekleriyle rakipleri kilitleyen bir tanktır; çoğunlukla destek olarak, bazen orman ve üst koridorda oynanır. Pasifi Sendeletici Darbe: bir hedefe yaptığın ilk saldırı ek hasar verir ve onu kısa süre kökler; aynı hedefe birkaç saniye içinde tekrar uygulanmaz, ama farklı hedeflere bekleme süresi yoktur. Q çapasını fırlatır; bir rakibe isabet ederse ikinizi birbirinize çeker, bir duvara isabet ederse seni duvara çeker ve bekleme süresinin ve manasının yarısı geri gelir. W kalkan verir, saldırını sıfırlar ve kalkan sürerken saldırıların hedefin çevresine ek hasar verir. E etrafında üç dalga patlatır; her biri hasar verip yavaşlatır. R hedef bir rakip şampiyona doğru ilerleyen bir dalga gönderir; yolundakileri havaya kaldırır ve hedefe ulaşınca onu havaya kaldırıp sersemletir.",
+   "ozet": "Nautilus, çapası ve art arda kontrol yetenekleriyle rakipleri kilitleyen bir tanktır; çoğunlukla destek olarak, bazen orman ve üst koridorda oynanır. Pasifi Sendeletici Darbe: bir hedefe yaptığın ilk saldırı ek hasar verir ve onu kısa süre kökler; aynı hedefe birkaç saniye içinde tekrar uygulanmaz, ama farklı hedeflere bekleme süresi yoktur. Q çapasını fırlatır; bir rakibe isabet ederse ikinizi birbirinize çeker, bir duvara isabet ederse seni duvara çeker ve bekleme süresinin ve manasının yarısı geri gelir. W kalkan verir, saldırını sıfırlar ve kalkan sürerken saldırıların hedefin çevresine ek hasar verir. E etrafında üç dalga patlatır; her biri hasar verip yavaşlatır. R hedef bir rakip şampiyona doğru ilerleyen bir dalga gönderir; yolundakileri havaya savurur ve hedefe ulaşınca onu havaya savurup sersemletir.",
    "zorluk": "Kolay",
    "ogrenme": "Q ile çekip pasifle köklemek, kontrollerini birbirine zincirlemek ve takım savaşında pasifi farklı hedeflere uygulamak ilk adımlardır.",
    "tavan": "Usta bir Nautilus R'yi hedefe atıp hemen Sıçra ile yön değiştirerek dalgayı diğer rakiplerden geçirir, rakip Blitzcrank ya da Pyke kancası gelmeden duvara Q atıp kendini kurtarır, Q'yu rakibin arkasına geçmek için kullanır ve kontrollerini aynı anda değil sırayla uygular.",
@@ -269,7 +269,7 @@
    },
    {
     "baslik": "Q ile arkaya geç",
-    "aciklama": "Q ile rakibin arkasına geçerek onu takımına doğru itebilirsin; Alistar gibi geri itenlere karşı özellikle işe yarar.",
+    "aciklama": "Q ile rakibin arkasına geçerek onu takımına doğru itebilirsin; Alistar gibi geri savuranlara karşı özellikle işe yarar.",
     "kaynak": 6
    }
   ],

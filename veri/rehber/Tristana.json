@@ -8,7 +8,7 @@
   "Q birkaç saniye saldırı hızı verir.",
   "W roketle zıplarsın; indiğin yere hasar verip yavaşlatırsın. Şampiyon öldürmelerine katılmak ve şampiyonlarda tam yüklü bombayı patlatmak W'yi yeniler.",
   "E pasif olarak saldırıyla öldürdüğün birimler etrafa hasar verir. Aktif olarak bir rakibe veya kuleye bomba yapıştırırsın; birkaç saniye sonra patlar. Her saldırı ve yetenek isabeti hasarı artırır; 4 yükte bomba hemen patlar.",
-  "R dev bir gülle atar; hedefe hasar verir, hedefi ve etrafındakileri geri iterek sersemletir."
+  "R dev bir gülle atar; hedefe hasar verir, hedefi ve etrafındakileri geri savurarak sersemletir."
  ],
  "kombolar": [
   {
@@ -48,7 +48,7 @@
  "incelikler": [
   {
    "baslik": "R ile kendini koru",
-   "aciklama": "R rakibi geri ittiği için üstüne atlayan suikastçıları uzaklaştırmanın en iyi yoludur."
+   "aciklama": "R rakibi geri savurduğu için üstüne atlayan suikastçıları uzaklaştırmanın en iyi yoludur."
   },
   {
    "baslik": "Bitirici R",
@@ -75,7 +75,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Tristana, seviye atladıkça menzili artan ve roket atlayışıyla zincir öldürmeler yapabilen bir nişancıdır; çoğunlukla alt koridorda, bazen ortada oynanır. Pasifi Nişan Al: seviye atladıkça saldırı, E ve R menzilin artar. Q (Seri Ateş) kısa süre saldırı hızını büyük ölçüde artırır; bombalı hedefe vurdukça bekleme süresi kısalır. W (Roket Atlayışı) bir noktaya sıçrar, inişte hasar verip yavaşlatırsın; şampiyon öldürmesi ya da asisti ile ve azami yüklü bombayı patlatarak bekleme süresi sıfırlanır. Atlarken kontrol yersen atlayış kesilir. E (Patlayıcı Yük) pasif olarak bir birimi öldürdüğünde çevreye şarapnel hasarı verir; aktif olarak bir rakibe ya da kuleye bomba koyarsın. Bomba kısa süre sonra patlar; saldırıların ve yeteneklerin her vuruşta onu güçlendirir. R (Yok Edici Atış) bir rakibe dev bir gülle atarak hasar verir ve onu geri iter.",
+   "ozet": "Tristana, seviye atladıkça menzili artan ve roket atlayışıyla zincir öldürmeler yapabilen bir nişancıdır; çoğunlukla alt koridorda, bazen ortada oynanır. Pasifi Nişan Al: seviye atladıkça saldırı, E ve R menzilin artar. Q (Seri Ateş) kısa süre saldırı hızını büyük ölçüde artırır; bombalı hedefe vurdukça bekleme süresi kısalır. W (Roket Atlayışı) bir noktaya sıçrar, inişte hasar verip yavaşlatırsın; şampiyon öldürmesi ya da asisti ile ve azami yüklü bombayı patlatarak bekleme süresi sıfırlanır. Atlarken kontrol yersen atlayış kesilir. E (Patlayıcı Yük) pasif olarak bir birimi öldürdüğünde çevreye şarapnel hasarı verir; aktif olarak bir rakibe ya da kuleye bomba koyarsın. Bomba kısa süre sonra patlar; saldırıların ve yeteneklerin her vuruşta onu güçlendirir. R (Yok Edici Atış) bir rakibe dev bir gülle atarak hasar verir ve onu geri savurur.",
    "zorluk": "Orta",
    "ogrenme": "Önce E'yi koyup Q ile hızla yükleyerek patlatmayı öğren; W'yi bir kaçış için sakla ve yalnızca sıfırlama garantiliyse saldırı için kullan.",
    "tavan": "Usta bir Tristana W ile atlarken havada E koyar, bombayı azami yüke getirip W sıfırlamasıyla zincir öldürme yapar, W - E - R - Sıçra ile rakibi kendi takımına iter (insec), R'yi rakip dalışçıyı uzaklaştırmak için savunmada kullanır ve E ile kuleleri hızla yıkar.",
@@ -237,7 +237,7 @@
    },
    {
     "baslik": "Savunma R",
-    "aciklama": "Rakip dalışçı üzerine atladığında R ile onu geri it.",
+    "aciklama": "Rakip dalışçı üzerine atladığında R ile onu geri savur.",
     "kaynak": 7
    }
   ],

@@ -17,7 +17,7 @@
     "E",
     "AA"
    ],
-   "aciklama": "Kanca tutunca hemen E'ye bas; rakip yanına geldiği anda saldırınla havaya kaldır.",
+   "aciklama": "Kanca tutunca hemen E'ye bas; rakip yanına geldiği anda saldırınla havaya savur.",
    "seviye": "temel"
   },
   {
@@ -37,7 +37,7 @@
     "E",
     "AA"
    ],
-   "aciklama": "W'nin hızıyla rakibe yetiş ve E'li saldırıyla havaya kaldır. W bitince bir süre yavaşlayacağını unutma.",
+   "aciklama": "W'nin hızıyla rakibe yetiş ve E'li saldırıyla havaya savur. W bitince bir süre yavaşlayacağını unutma.",
    "seviye": "orta"
   }
  ],
@@ -83,7 +83,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Blitzcrank, tek bir isabetle maçı değiştirebilen kanca desteğidir. Q (Roket Kancası) isabet ettiği ilk rakibi sersemletip yanına çeker, E ile havaya kaldırır, R ile etrafındaki kalkanları yok edip susturur. Her an bir kanca tehdidi olduğu için rakip koridor ve orman boyunca yürürken bile ondan korkar. İyi açı bulan bir Blitzcrank seçmelerle oyunu kazanır; kancası kaçınca baskısı bir süre düşer.",
+   "ozet": "Blitzcrank, tek bir isabetle maçı değiştirebilen kanca desteğidir. Q (Roket Kancası) isabet ettiği ilk rakibi sersemletip yanına çeker, E ile havaya savurur, R ile etrafındaki kalkanları yok edip susturur. Her an bir kanca tehdidi olduğu için rakip koridor ve orman boyunca yürürken bile ondan korkar. İyi açı bulan bir Blitzcrank seçmelerle oyunu kazanır; kancası kaçınca baskısı bir süre düşer.",
    "zorluk": "Orta",
    "ogrenme": "Q'nun isabeti ve hangi hedefe atılacağı (tanka ya da giriş yapan desteğe değil) en önemli konudur. Kancanın arkasından E ve R'yi doğru sırada kullanmak ve görüş açılarını değerlendirmek ikinci adımdır.",
    "tavan": "Usta bir Blitzcrank kancayı rakibin atılımından sonra ya da sisin içinden atar, kanca isabet edince E ile kaldırıp R ile Sıçra'sını ve kalkanını boşa çıkarır, ormanda ve nehirde görüş açılarıyla rakip taşıyıcıyı takımına çeker ve hiçbir zaman rakip tankı takımının ortasına çekmez.",
@@ -155,7 +155,7 @@
   "takas": [
    {
     "ad": "Kanca - E",
-    "aciklama": "Kanca rakibi 0,65 saniye sersemletip yanına çeker; vardığı anda E'li saldırıyla 1 saniye havaya kaldır. Kontrol zinciri nişancına bol vuruş zamanı verir."
+    "aciklama": "Kanca rakibi 0,65 saniye sersemletip yanına çeker; vardığı anda E'li saldırıyla 1 saniye havaya savur. Kontrol zinciri nişancına bol vuruş zamanı verir."
    },
    {
     "ad": "Kanca hedefi",
@@ -179,7 +179,7 @@
      "AA",
      "R"
     ],
-    "aciklama": "Kanca ile çek, E'li saldırıyla havaya kaldır, R ile kalkanları kır ve sustur.",
+    "aciklama": "Kanca ile çek, E'li saldırıyla havaya savur, R ile kalkanları kır ve sustur.",
     "seviye": "temel",
     "kaynak": 3
    },

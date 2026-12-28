@@ -84,10 +84,10 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Graves, iki fişekli pompalı tüfeğiyle yakın mesafeden büyük hasar veren, saldırılarıyla E'sini sürekli yenileyen bir nişancı ormancıdır. Pasifi tüfeğine iki fişek verir; her saldırı bir koni içinde birden fazla saçma atar, saçmalar birimlerin içinden geçmez ve şampiyon olmayan birimleri geri iter. İki saldırıdan sonra uzun bir yeniden doldurma gerekir. Q bir mermi atar; mermi süre sonunda ya da duvara çarptığında hemen geri patlayarak ikinci hasar verir. W duman bulutuyla yavaşlatır ve içindekilerin dışarıyı görmesini engeller. E atılıp bir fişek doldurur ve zırh yükü verir; saldırıdaki her saçma isabeti E'yi hızlandırır. R büyük bir mermi atıp seni geri iter.",
+   "ozet": "Graves, iki fişekli pompalı tüfeğiyle yakın mesafeden büyük hasar veren, saldırılarıyla E'sini sürekli yenileyen bir nişancı ormancıdır. Pasifi tüfeğine iki fişek verir; her saldırı bir koni içinde birden fazla saçma atar, saçmalar birimlerin içinden geçmez ve şampiyon olmayan birimleri geri savurur. İki saldırıdan sonra uzun bir yeniden doldurma gerekir. Q bir mermi atar; mermi süre sonunda ya da duvara çarptığında hemen geri patlayarak ikinci hasar verir. W duman bulutuyla yavaşlatır ve içindekilerin dışarıyı görmesini engeller. E atılıp bir fişek doldurur ve zırh yükü verir; saldırıdaki her saçma isabeti E'yi hızlandırır. R büyük bir mermi atıp seni geri savurur.",
    "zorluk": "Orta-zor",
    "ogrenme": "Saldırı - E - saldırı ritmini (E bir fişek doldurur ve saldırıyı sıfırlar) ve Q'yu duvara doğru atıp hızlı patlatmayı öğrenmek ilk adımlardır.",
-   "tavan": "Usta bir Graves her saldırı arasında yetenek kullanarak animasyonları iptal eder, iki fişek doluyken E kullanmaz (bir saldırıyı boşa harcar), Q'yu dar alanlarda duvara atıp çift hasarı garantiler, R'nin geri itmesiyle E'yi birleştirip duvarları aşar ve kampları itip yürüyerek kayıpsız temizler.",
+   "tavan": "Usta bir Graves her saldırı arasında yetenek kullanarak animasyonları iptal eder, iki fişek doluyken E kullanmaz (bir saldırıyı boşa harcar), Q'yu dar alanlarda duvara atıp çift hasarı garantiler, R'nin geri savurmasıyla E'yi birleştirip duvarları aşar ve kampları itip yürüyerek kayıpsız temizler.",
    "guclu": [
     "Hızlı ve sağlıklı orman temizliği",
     "Yakın mesafede yüksek patlama hasarı",
@@ -127,7 +127,7 @@
    {
     "evre": "Kamp temizliği",
     "yap": [
-     "Kampları saldırılarınla geri iterek yürürken saldır; canın yüksek kalır.",
+     "Kampları saldırılarınla geri savurarak yürürken saldır; canın yüksek kalır.",
      "Q'yu kampın arkasındaki duvara at; hızlı patlar.",
      "Zırh yüklerini (E) kamplarda tazelemeye devam et."
     ]
@@ -149,7 +149,7 @@
   ],
   "dalga": [
    "Hızlı temizliğinle rakip ormancıyı istila et ve kamplarını çal.",
-   "Kampları geri iterek yürürken temizle; böylece daha az hasar alırsın.",
+   "Kampları geri savurarak yürürken temizle; böylece daha az hasar alırsın.",
    "Kontrol gözü ve Oracle Lens ile rakip görüşünü temizle.",
    "Hedeflerden önce görüş kur ve çatışmaya hazır ol."
   ],
@@ -235,7 +235,7 @@
      "R",
      "F"
     ],
-    "aciklama": "W ve Q at, uzağa E kullan; E bitmek üzereyken R ile geri itil ve R animasyonu sırasında Sıçra ile mesafeyi aç.",
+    "aciklama": "W ve Q at, uzağa E kullan; E bitmek üzereyken R ile geri savrul ve R animasyonu sırasında Sıçra ile mesafeyi aç.",
     "seviye": "ileri",
     "kaynak": 1
    }
@@ -276,7 +276,7 @@
    },
    {
     "baslik": "R ile duvar aşma",
-    "aciklama": "R'nin geri itmesi ve E birlikte duvarları aşmak için kullanılabilir.",
+    "aciklama": "R'nin geri savurması ve E birlikte duvarları aşmak için kullanılabilir.",
     "kaynak": 1
    },
    {
@@ -335,7 +335,7 @@
    },
    {
     "adim": "3. Kamp temizliği",
-    "hedef": "Kampları geri iterek temizlemeyi alıştır."
+    "hedef": "Kampları geri savurarak temizlemeyi alıştır."
    },
    {
     "adim": "4. R - E",

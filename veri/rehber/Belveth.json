@@ -86,7 +86,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Bel'Veth, saldırı hızına sınır olmayan, öldürmelerle ve hedeflerle büyüyen bir ormancı-dövüşçüdür. Q ile dört yöne ayrı ayrı atılır, W ile çizgi boyunca havaya kaldırır, E ile yerinde dönerek hasar azaltır ve can çalar. Ejder, Herald, Baron ya da şampiyon öldürünce çıkan mercanı R ile yiyerek Gerçek Formu'na geçer: daha fazla can, menzil ve saldırı hızı kazanır. Doğru hedef kontrolüyle maçı tek başına taşır; sert kontrole karşı ise çok savunmasızdır.",
+   "ozet": "Bel'Veth, saldırı hızına sınır olmayan, öldürmelerle ve hedeflerle büyüyen bir ormancı-dövüşçüdür. Q ile dört yöne ayrı ayrı atılır, W ile çizgi boyunca havaya savurur, E ile yerinde dönerek hasar azaltır ve can çalar. Ejder, Herald, Baron ya da şampiyon öldürünce çıkan mercanı R ile yiyerek Gerçek Formu'na geçer: daha fazla can, menzil ve saldırı hızı kazanır. Doğru hedef kontrolüyle maçı tek başına taşır; sert kontrole karşı ise çok savunmasızdır.",
    "zorluk": "Zor",
    "ogrenme": "Q'nun her yönünün ayrı bekleme süresine sahip olduğunu kullanarak orman temizlemek ve savaşmak, E'yi doğru anda açıp kapatmak ve mercanları kaçırmadan R ile almak ilk öğrenilecek şeylerdir.",
    "tavan": "Usta bir Bel'Veth saldırı - Q - saldırı ritmiyle ormanı çok hızlı temizler, W ile isabet ettiği yönde Q'yu sıfırlar, hedeflerin mercanını güvenle yer, Gerçek Formu'nu yeni mercanlarla uzatır ve Baron'un güçlendirilmiş mercanıyla Boşluk Remora'larını kenar koridorlara salar.",
@@ -97,7 +97,7 @@
     "Güçlendirilmiş mercanla kenar koridor baskısı"
    ],
    "zayif": [
-    "Sert kontrol (sersemletme, bastırma) onu durdurur",
+    "Sert kontrol (sersemletme, sindirme) onu durdurur",
     "Erken oyunda birçok ormancıdan zayıf",
     "Q'lar araziden geçemez (Gerçek Form hariç)",
     "Takım savaşında öldürme alamazsa Gerçek Form'a geçemez"
@@ -183,7 +183,7 @@
      "W",
      "Q"
     ],
-    "aciklama": "Saldır, Q ile yaklaş, saldır, W ile havaya kaldır ve sıfırlanan yönde tekrar Q.",
+    "aciklama": "Saldır, Q ile yaklaş, saldır, W ile havaya savur ve sıfırlanan yönde tekrar Q.",
     "seviye": "temel",
     "kaynak": 2
    },
@@ -192,7 +192,7 @@
     "tuslar": [
      "W"
     ],
-    "aciklama": "W'nin havaya kaldırması Katarina R ya da Nunu R gibi kanalize edilen yetenekleri keser.",
+    "aciklama": "W'nin havaya savurması Katarina R ya da Nunu R gibi kanalize edilen yetenekleri keser.",
     "seviye": "orta",
     "kaynak": 1
    },
@@ -282,7 +282,7 @@
     },
     {
      "sampiyon": "Jarvan IV",
-     "plan": "E-Q havaya kaldırması ve R'si seni hapseder; Q'larını R'sinin içinde değil dışında harca."
+     "plan": "E-Q havaya savurması ve R'si seni hapseder; Q'larını R'sinin içinde değil dışında harca."
     },
     {
      "sampiyon": "Poppy",
@@ -290,7 +290,7 @@
     },
     {
      "sampiyon": "Warwick",
-     "plan": "R'si bastırır ve can çalmasıyla erken düelloları kazanır; erken çatışmalardan kaçın."
+     "plan": "R'si sindirir ve can çalmasıyla erken düelloları kazanır; erken çatışmalardan kaçın."
     },
     {
      "sampiyon": "Volibear",

@@ -8,7 +8,7 @@
   "Q iki aşamalıdır: Süpürme (kenara denk gelen rakip daha çok hasar alır), ardından Çakma (ilk değdiği rakibe güçlü hasar).",
   "W kalkan verir ve kısa süre hazırlanırsın; bu sürede bir şampiyondan, büyük canavardan veya kuleden hasar alırsan yere vuruşun güçlenir.",
   "E'den sonra pasif atılmasını tetiklersen ek bir vuruş daha yaparsın.",
-  "R: Durdurulamaz olursun ve çizgideki en uzak rakip şampiyona ışınlanıp onu bastırır, sonra yere çakıp sersemletirsin."
+  "R: Durdurulamaz olursun ve çizgideki en uzak rakip şampiyona ışınlanıp onu sindirir, sonra yere çakıp sersemletirsin."
  ],
  "kombolar": [
   {
@@ -89,14 +89,14 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Ambessa, enerjiyle oynanan, her yetenekten sonra kısa bir atılım (pasif) yapabilen ve bu atılımlarla saldırılarını güçlendiren bir dövüşçü-suikastçıdır. Yetenek - atılım - güçlendirilmiş saldırı ritmini doğru kuran Ambessa uzun dövüşlerde çok güçlüdür ve R'siyle hattın en uzağındaki rakibi yakalayıp bastırır. Ritim bozulduğunda (enerji biterse, kontrol yerse) hasarı ve hareketliliği bir anda düşer.",
+   "ozet": "Ambessa, enerjiyle oynanan, her yetenekten sonra kısa bir atılım (pasif) yapabilen ve bu atılımlarla saldırılarını güçlendiren bir dövüşçü-suikastçıdır. Yetenek - atılım - güçlendirilmiş saldırı ritmini doğru kuran Ambessa uzun dövüşlerde çok güçlüdür ve R'siyle hattın en uzağındaki rakibi yakalayıp sindirir. Ritim bozulduğunda (enerji biterse, kontrol yerse) hasarı ve hareketliliği bir anda düşer.",
    "zorluk": "Zor",
    "ogrenme": "Asıl beceri her yetenekten sonra hareket ya da saldırı komutu vererek pasif atılımını yönlendirmek ve atılımlar arasında güçlendirilmiş saldırıları kaçırmamaktır. Enerji yönetimi ve Q'nun iki aşaması ikinci adımdır.",
    "tavan": "Usta bir Ambessa, her yetenek sonrası atılımı rakibin yeteneklerinden kaçmak ya da açı değiştirmek için kullanır, W'nin kalkanını tam rakibin hasarına denk getirerek güçlü yer sarsıntısı yapar, Q'nun dış kenarıyla çift hasar verir ve R'yi arka hattaki taşıyıcıya atarak takım savaşını açar.",
    "guclu": [
     "Her yetenek sonrası atılımla çok yüksek hareketlilik",
     "Uzun takaslarda güçlü (pasif saldırılar, R'nin pasif iyileşmesi)",
-    "R ile hattın en uzağındaki hedefi yakalayıp bastırma",
+    "R ile hattın en uzağındaki hedefi yakalayıp sindirme",
     "Tanklara ve yavaş dövüşçülere karşı baskın"
    ],
    "zayif": [
@@ -151,7 +151,7 @@
    {
     "evre": "Seviye 6 sonrası",
     "yap": [
-     "R'yi rakip kalkan ya da kontrol bağışıklığı yokken kullan; aksi halde ona ışınlanırsın ama bastırma uygulanmaz.",
+     "R'yi rakip kalkan ya da kontrol bağışıklığı yokken kullan; aksi halde ona ışınlanırsın ama sindirme uygulanmaz.",
      "R kule menziline düşecek gibiyse oyun seni menzilin dışına yerleştirir; kule altı rakibe R atabilirsin ama sonrasını planla."
     ]
    }
@@ -240,7 +240,7 @@
      "Atılım",
      "AA"
     ],
-    "aciklama": "R'nin sonunda pasif atılımı önceden basılabilir; bastırma biter bitmez atılıp güçlendirilmiş saldırı yaparsın.",
+    "aciklama": "R'nin sonunda pasif atılımı önceden basılabilir; sindirme biter bitmez atılıp güçlendirilmiş saldırı yaparsın.",
     "seviye": "ileri",
     "kaynak": 2
    }
@@ -283,12 +283,12 @@
    },
    {
     "baslik": "R en uzaktakini yakalar",
-    "aciklama": "R, çizgideki en uzak rakip şampiyonun arkasına ışınlanır ve onu bastırır. Önde tank varsa bile arkadaki taşıyıcıyı hedefleyebilirsin.",
+    "aciklama": "R, çizgideki en uzak rakip şampiyonun arkasına ışınlanır ve onu sindirir. Önde tank varsa bile arkadaki taşıyıcıyı hedefleyebilirsin.",
     "kaynak": 1
    },
    {
     "baslik": "R kalkan ve bağışıklığa çarpınca",
-    "aciklama": "Hedefte büyü kalkanı, kontrol ya da itme bağışıklığı varsa R yine ışınlar ama bastırma, hasar ve sersemletme uygulanmaz. Bu durumlarda R'yi bekle.",
+    "aciklama": "Hedefte büyü kalkanı, kontrol ya da itme bağışıklığı varsa R yine ışınlar ama sindirme, hasar ve sersemletme uygulanmaz. Bu durumlarda R'yi bekle.",
     "kaynak": 1
    },
    {
@@ -298,7 +298,7 @@
    },
    {
     "baslik": "R sırasında Sıçra yok",
-    "aciklama": "R hazırlanırken ve bastırma sırasında Sıçra, Işınlan ve eşyalar kullanılamaz; R'den önce konumunu ayarla.",
+    "aciklama": "R hazırlanırken ve sindirme sırasında Sıçra, Işınlan ve eşyalar kullanılamaz; R'den önce konumunu ayarla.",
     "kaynak": 1
    },
    {
@@ -323,7 +323,7 @@
     },
     {
      "sampiyon": "Warwick",
-     "plan": "Can çalması ve R'si (bastırma) uzun takasta seni yener. Canını yüksek tut, R'sini harcatmadan derin girme."
+     "plan": "Can çalması ve R'si (sindirme) uzun takasta seni yener. Canını yüksek tut, R'sini harcatmadan derin girme."
     },
     {
      "sampiyon": "Poppy",

@@ -43,7 +43,7 @@
  ],
  "incelikler": [
   {
-   "baslik": "E seni geri iter",
+   "baslik": "E seni geri savurur",
    "aciklama": "E kullanınca Aurora kısa bir mesafe geriye zıplar; kaçarken E'yi rakibe doğru kullan."
   },
   {
@@ -71,7 +71,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Aurora, orta ve üst koridorda oynanan hareketli bir büyücüdür. Q ile işaretleyip geri çağırarak eksik cana göre artan hasar verir, W ile zıplayıp kısa süre görünmez olur, E ile rakibi yavaşlatıp kendini geri iter ve R ile kenarlarından diğer tarafa atlayabildiği bir alan yaratır. Pasifi rakiplerden kopardığı ruhlarla onu iyileştirir. Rakibin bekleme sürelerini harcatıp doğru anda giren bir Aurora, hem koridoru hem dolaşmaları domine eder.",
+   "ozet": "Aurora, orta ve üst koridorda oynanan hareketli bir büyücüdür. Q ile işaretleyip geri çağırarak eksik cana göre artan hasar verir, W ile zıplayıp kısa süre görünmez olur, E ile rakibi yavaşlatıp kendini geri savurur ve R ile kenarlarından diğer tarafa atlayabildiği bir alan yaratır. Pasifi rakiplerden kopardığı ruhlarla onu iyileştirir. Rakibin bekleme sürelerini harcatıp doğru anda giren bir Aurora, hem koridoru hem dolaşmaları domine eder.",
    "zorluk": "Zor",
    "ogrenme": "Q'nun ikinci aşamasını hemen değil, rakibin canı düştükten sonra ya da en çok hedefe isabet edeceği anda kullanmak ve W'yi yalnızca net bir giriş ya da kaçış için harcamak ilk öğrenilecek şeylerdir.",
    "tavan": "Usta bir Aurora Q ile minyonları ve rakibi aynı anda işaretleyip rakip dikkatsizken önüne geçerek geri çağırır, sert kontrolleri E ile tamponlar, R'nin kenarlarından atlayarak rakibin arkasına geçer ve öldürmelerle W'yi sıfırlayıp art arda giriş yapar.",
@@ -157,7 +157,7 @@
    },
    {
     "ad": "E tamponu",
-    "aciklama": "Kanca, Sion Q, Azir R ya da itme gibi sert kontrollere yakalandığın an E kullan; E geri itilmeni ve rakibi yavaşlatmanı sağlar."
+    "aciklama": "Kanca, Sion Q, Azir R ya da itme gibi sert kontrollere yakalandığın an E kullan; E geri savrulmanı ve rakibi yavaşlatmanı sağlar."
    },
    {
     "ad": "W'yi net girişe sakla",

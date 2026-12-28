@@ -7,7 +7,7 @@
   "Pasif: Şampiyon veya canavarlara 3 saldırı/yetenek isabet ettirince güçlü bir hasar aurası ve hız kazanırsın.",
   "Q yere vurur; yalnızca tek bir rakibe değerse çok daha fazla hasar verir.",
   "W pasif olarak verdiğin ve aldığın hasarın bir kısmını biriktirir; aktif olarak biriken miktarı kalkan olarak alırsın, yeniden kullanınca kalan kalkanın bir kısmını cana çevirirsin.",
-  "E pasif olarak büyü delme verir; aktif olarak rakipleri kendine doğru çeker.",
+  "E pasif olarak büyü nüfuzu verir; aktif olarak rakipleri kendine doğru çeker.",
   "R bir şampiyonu Ölüm Diyarı'na çeker ve temel istatistiklerinin bir kısmını çalarsın; orada öldürürsen çaldığın istatistikler rakip yeniden doğana kadar sende kalır."
  ],
  "kombolar": [
@@ -76,7 +76,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Mordekaiser, R'si ile tek bir rakibi Ölüm Diyarı'na götürüp yalnız düelloya zorlayan bir büyü gücü dövüşçüsüdür; genellikle üst koridorda oynanır. Pasifi Karanlık Yükseliyor: saldırıların büyü gücüne bağlı ek büyü hasarı verir; şampiyonlara ya da büyük canavarlara üç saldırı veya yetenek isabet ettirdikten sonra çevrendekilere sürekli hasar veren bir alan ve hareket hızı kazanırsın. Q önüne topuzunu indirip hasar verir; tek bir rakibe vurursa daha fazla hasar verir. W, verdiğin ve aldığın hasarın bir kısmını potansiyel kalkan olarak biriktirir; kullanınca kalkan olur, yeniden basınca kalkanın bir kısmını cana çevirir. E pasif olarak büyü delme verir; aktif olarak bir alandaki rakipleri kendine çeker. R bir rakip şampiyonla birlikte Ölüm Diyarı'na geçersin; orada yalnızca ikiniz kalırsınız ve rakibin istatistiklerinin bir kısmını çalarsın. Rakibi orada öldürürsen istatistikleri o yeniden doğana kadar sende kalır.",
+   "ozet": "Mordekaiser, R'si ile tek bir rakibi Ölüm Diyarı'na götürüp yalnız düelloya zorlayan bir büyü gücü dövüşçüsüdür; genellikle üst koridorda oynanır. Pasifi Karanlık Yükseliyor: saldırıların büyü gücüne bağlı ek büyü hasarı verir; şampiyonlara ya da büyük canavarlara üç saldırı veya yetenek isabet ettirdikten sonra çevrendekilere sürekli hasar veren bir alan ve hareket hızı kazanırsın. Q önüne topuzunu indirip hasar verir; tek bir rakibe vurursa daha fazla hasar verir. W, verdiğin ve aldığın hasarın bir kısmını potansiyel kalkan olarak biriktirir; kullanınca kalkan olur, yeniden basınca kalkanın bir kısmını cana çevirir. E pasif olarak büyü nüfuzu verir; aktif olarak bir alandaki rakipleri kendine çeker. R bir rakip şampiyonla birlikte Ölüm Diyarı'na geçersin; orada yalnızca ikiniz kalırsınız ve rakibin istatistiklerinin bir kısmını çalarsın. Rakibi orada öldürürsen istatistikleri o yeniden doğana kadar sende kalır.",
    "zorluk": "Kolay",
    "ogrenme": "Q'yu yalnız rakibe isabet ettirmek, takastan önce W kalkanını biriktirmek ve R'yi rakibin en tehlikeli taşıyıcısına kullanmak ilk adımlardır.",
    "tavan": "Usta bir Mordekaiser E ile çekip hemen R kullanarak hareketli rakipleri yakalar, Q'yu minyonlara değmeyecek açıyla atarak yalnız hedef hasarını alır, W'yi rakibin tam saldırısına ya da R'sine saklar, R'yi rakip R'sini kullandıktan sonra kullanarak daha fazla istatistik çalar ve R ile rakip ormancıyı nesneden uzaklaştırıp Çarpma'sını alır.",
@@ -225,7 +225,7 @@
   "otp": [
    {
     "baslik": "R temizleme",
-    "aciklama": "R, bastırma olarak sayılır; süresi kısaltılamaz ama QSS gibi eşyalarla temizlenebilir.",
+    "aciklama": "R, sindirme olarak sayılır; süresi kısaltılamaz ama QSS gibi eşyalarla temizlenebilir.",
     "kaynak": 4
    },
    {

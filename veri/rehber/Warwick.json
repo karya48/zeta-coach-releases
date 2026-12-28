@@ -2,13 +2,13 @@
  "id": "Warwick",
  "yama": "26.24",
  "kit": "0068d6e25e7aa356",
- "kimlik": "Canı düşük rakipleri haritada hisseden, ısırarak iyileşen, R ile uzun mesafeden atlayıp bastıran kurt adam.",
+ "kimlik": "Canı düşük rakipleri haritada hisseden, ısırarak iyileşen, R ile uzun mesafeden atlayıp sindiren kurt adam.",
  "plan": [
   "Pasif: Saldırıların ek büyü hasarı verir; canın %50'nin altındaysa aynı miktarda iyileşirsin, %25'in altındaysa iyileşme üç katına çıkar.",
   "Q kısa basılırsa atılıp ısırır, azami cana göre hasar verip iyileşirsin. Basılı tutarsan hedefe kilitlenip arkasına atlarsın ve bıraktığında aynı hasarı verirsin; kilitliyken hedefin bütün hareketlerini takip edersin.",
   "W pasif olarak canı %50'nin altındaki şampiyonları hissedip onlara doğru hız ve saldırı hızı kazanırsın (%25'in altında daha güçlü). Aktif olarak kısa süre tüm rakipleri hisseder ve en yakın şampiyona karşı can şartı olmadan bu etkiyi alırsın.",
   "E bir süre hasar azaltma kazanırsın; bitince etrafındaki rakipleri korkutursun. Erken bitirmek için yeniden kullanılabilir.",
-  "R hareket hızınla ölçeklenen uzun bir mesafeye atlarsın; çarptığın ilk şampiyonu kanallayarak bastırırsın, üç kez saldırırsın ve verdiğin tüm hasar kadar iyileşirsin."
+  "R hareket hızınla ölçeklenen uzun bir mesafeye atlarsın; çarptığın ilk şampiyonu kanallayarak sindirirsin, üç kez saldırırsın ve verdiğin tüm hasar kadar iyileşirsin."
  ],
  "kombolar": [
   {
@@ -37,7 +37,7 @@
     "R",
     "Q"
    ],
-   "aciklama": "W hızıyla menzilini artırıp R ile uzaktan atla, bastırdığın rakibe sonra Q ile devam et.",
+   "aciklama": "W hızıyla menzilini artırıp R ile uzaktan atla, sindirdiğin rakibe sonra Q ile devam et.",
    "seviye": "orta"
   }
  ],
@@ -71,7 +71,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Warwick, kan kokusunu takip eden ve canı azalan rakipleri avlayan bir orman dövüşçüsüdür; üst koridorda da oynanabilir. Pasifi Ebedi Açlık: saldırıların ek büyü hasarı verir; canın yarının altındayken saldırıların seni iyileştirir, çok düşük candayken iyileşme artar. Q (Canavarın Çeneleri) rakibe atılıp ısırırsın, verdiğin hasarın bir kısmı kadar iyileşirsin. Tuşa kısa basarsan ısırır ve saldırı menziline gelirsin; basılı tutarsan hedefe tutunup arkasına atlarsın, hedef atılma yaparsa onu takip edersin. W (Kan Avı) canı yarının altına düşen rakiplere karşı saldırı hızı kazanırsın ve onların kan izini görüp onlara doğru hızlanırsın; savaş dışında bu hız çok daha yüksektir. Aktif kullanımda en yakın rakip şampiyonu bir süre işaretleyip ona doğru koşabilirsin. E (İlkel Uluma) kısa süre aldığın hasarı azaltır; süre bitince ya da tekrar basınca ulur ve yakındaki rakipleri kısa süre korkutursun. R (Sonsuz Baskı) hareket hızına bağlı mesafede ileri atılırsın; ilk vurduğun şampiyonu bastırır, hasar verirsin ve iyileşirsin.",
+   "ozet": "Warwick, kan kokusunu takip eden ve canı azalan rakipleri avlayan bir orman dövüşçüsüdür; üst koridorda da oynanabilir. Pasifi Ebedi Açlık: saldırıların ek büyü hasarı verir; canın yarının altındayken saldırıların seni iyileştirir, çok düşük candayken iyileşme artar. Q (Canavarın Çeneleri) rakibe atılıp ısırırsın, verdiğin hasarın bir kısmı kadar iyileşirsin. Tuşa kısa basarsan ısırır ve saldırı menziline gelirsin; basılı tutarsan hedefe tutunup arkasına atlarsın, hedef atılma yaparsa onu takip edersin. W (Kan Avı) canı yarının altına düşen rakiplere karşı saldırı hızı kazanırsın ve onların kan izini görüp onlara doğru hızlanırsın; savaş dışında bu hız çok daha yüksektir. Aktif kullanımda en yakın rakip şampiyonu bir süre işaretleyip ona doğru koşabilirsin. E (İlkel Uluma) kısa süre aldığın hasarı azaltır; süre bitince ya da tekrar basınca ulur ve yakındaki rakipleri kısa süre korkutursun. R (Sonsuz Baskı) hareket hızına bağlı mesafede ileri atılırsın; ilk vurduğun şampiyonu sindirir, hasar verirsin ve iyileşirsin.",
    "zorluk": "Düşük",
    "ogrenme": "Önce Q'ya kısa basma ile basılı tutma farkını, sonra E - saldırı - Q - saldırı - E (tekrar) ritmini öğren. R'nin menzilinin hareket hızına bağlı olduğunu unutma.",
    "tavan": "Usta bir Warwick Q'yu basılı tutup rakibin arkasına geçer ve E ile rakibi kendi takımına doğru korkutur, Q'yu basılı tutarak rakibin Sıçra ya da atılmasını takip eder, W hızıyla R menzilini uzatır ve E korkusu bitmeden R ile kontrolü zincirler.",
@@ -259,7 +259,7 @@
      "plan": "Q'yu kule altında kullanmaktan kaçın."
     },
     {
-     "sampiyon": "Ağır Yaralar",
+     "sampiyon": "Ağır Yara",
      "plan": "İyileşmeye güvenme."
     }
    ],
@@ -271,7 +271,7 @@
    ]
   },
   "takim_savasi": [
-   "R ile kilit hedefi bastır.",
+   "R ile kilit hedefi sindir.",
    "E ile hasar azalt ve korkut.",
    "Canı azalan rakipleri takip et.",
    "Önce kilit yeteneklerin harcanmasını bekle."

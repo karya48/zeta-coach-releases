@@ -38,7 +38,7 @@
     "Q",
     "AA"
    ],
-   "aciklama": "R ile birden fazla rakibi havaya kaldır, Q ve saldırılarla pasif yüklerini hızla doldur.",
+   "aciklama": "R ile birden fazla rakibi havaya savur, Q ve saldırılarla pasif yüklerini hızla doldur.",
    "seviye": "orta"
   }
  ],
@@ -72,7 +72,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Braum, takımını koruyan bir destek tankıdır. Pasifi saldırılarıyla rakipte yük biriktirir; ilk yükten sonra takım arkadaşlarının saldırıları da yük ekler ve dört yükte rakip sersemler. W ile takım arkadaşına ya da minyona atılıp ikisine de direnç verir, E kalkanıyla bir yönden gelen mermileri yakalar ve hasarı azaltır, R ile bir çizgi boyunca havaya kaldırır. Giriş yapan ve suikastçı rakiplere karşı nişancısının en iyi bodyguard'ıdır.",
+   "ozet": "Braum, takımını koruyan bir destek tankıdır. Pasifi saldırılarıyla rakipte yük biriktirir; ilk yükten sonra takım arkadaşlarının saldırıları da yük ekler ve dört yükte rakip sersemler. W ile takım arkadaşına ya da minyona atılıp ikisine de direnç verir, E kalkanıyla bir yönden gelen mermileri yakalar ve hasarı azaltır, R ile bir çizgi boyunca havaya savurur. Giriş yapan ve suikastçı rakiplere karşı nişancısının en iyi bodyguard'ıdır.",
    "zorluk": "Kolay",
    "ogrenme": "Q isabeti ve pasif yüklerini nişancınla birlikte doldurmak ilk adımdır. E'yi doğru anda ve doğru yöne kaldırmak, W ile minyona atılarak takas başlatmak ikinci adımdır.",
    "tavan": "Usta bir Braum W ile rakibe yakın bir minyona atılıp hemen yük biriktirmeye başlar, E'yi tam rakibin kritik mermisine (Ashe R, Jinx R, Caitlyn R) kaldırır, R'nin ilk hedefinin daha uzun havada kaldığını kullanarak taşıyıcıyı hedefler ve nişancının saldırılarıyla sersemletmeyi zamanlar.",
@@ -103,7 +103,7 @@
    {
     "evre": "Seviye 6",
     "durum": "güçlü",
-    "not": "R ile koruma ve giriş: dalıcıları ya da toplu rakipleri havaya kaldır."
+    "not": "R ile koruma ve giriş: dalıcıları ya da toplu rakipleri havaya savur."
    },
    {
     "evre": "Orta ve geç oyun",
@@ -200,7 +200,7 @@
      "Q",
      "AA"
     ],
-    "aciklama": "R ile havaya kaldır, düşerken Q ile yavaşlat ve saldırılarla sersemletmeyi tamamla.",
+    "aciklama": "R ile havaya savur, düşerken Q ile yavaşlat ve saldırılarla sersemletmeyi tamamla.",
     "seviye": "orta",
     "kaynak": 1
    }
@@ -305,7 +305,7 @@
   "takim_savasi": [
    "Ön hatta taşıyıcılarının önünde dur ve E ile gelen yetenekleri karşıla.",
    "Dalış yapan rakiplere Q ve pasifle hemen karşılık ver; takım arkadaşlarının saldırıları sersemletmeyi tamamlar.",
-   "R'yi ya dalıcıları ya da toplu rakipleri havaya kaldırmak için kullan.",
+   "R'yi ya dalıcıları ya da toplu rakipleri havaya savurmak için kullan.",
    "Takımından ayrılma: korumazsan rakip sen yokken savaşı başlatır."
   ],
   "makro": [

@@ -5,10 +5,10 @@
  "kimlik": "Rüzgar duvarıyla mermileri durduran, E ile birimlerin üzerinden kayan, havadaki rakiplere R ile ışınlanan kılıç ustası.",
  "plan": [
   "Pasif: Kritik şansın artırılmıştır. Hareket ettikçe bir kalkan dolar; bir şampiyon veya canavardan hasar alınca kalkan açılır.",
-  "Q ileri saplar; isabet ederse yük kazanırsın. 2 yükte sonraki Q menzilli bir hortum gönderip havaya kaldırır. Atılma sırasında kullanırsan saplama yerine daire şeklinde vurur.",
+  "Q ileri saplar; isabet ederse yük kazanırsın. 2 yükte sonraki Q menzilli bir hortum gönderip havaya savurur. Atılma sırasında kullanırsan saplama yerine daire şeklinde vurur.",
   "W 4 saniye boyunca tüm rakip mermilerini durduran bir rüzgar duvarı kurar.",
   "E bir hedefin içinden atılır; her kullanım sonraki E'lerin hasarını artırır. Aynı hedefe kısa süre tekrar atılamazsın.",
-  "R havaya kaldırılmış bir rakip şampiyona ışınlanır, hasar verir ve yakındaki havadaki rakipleri biraz daha havada tutarsın. Kısa süre kritik vuruşların bonus zırhın bir kısmını yok sayar."
+  "R havaya savrulmuş bir rakip şampiyona ışınlanır, hasar verir ve yakındaki havadaki rakipleri biraz daha havada tutarsın. Kısa süre kritik vuruşların bonus zırhın bir kısmını yok sayar."
  ],
  "kombolar": [
   {
@@ -28,7 +28,7 @@
     "Q",
     "R"
    ],
-   "aciklama": "Q yüklerini biriktir, hortumla havaya kaldır ve R ile havadaki rakibe ışınlan.",
+   "aciklama": "Q yüklerini biriktir, hortumla havaya savur ve R ile havadaki rakibe ışınlan.",
    "seviye": "orta"
   },
   {
@@ -37,7 +37,7 @@
     "E",
     "Q"
    ],
-   "aciklama": "2 yük varken E ile atılırken Q kullanırsan hortum yerine çevrendeki herkesi havaya kaldıran bir dairesel hortum çıkar.",
+   "aciklama": "2 yük varken E ile atılırken Q kullanırsan hortum yerine çevrendeki herkesi havaya savuran bir dairesel hortum çıkar.",
    "seviye": "orta"
   },
   {
@@ -47,7 +47,7 @@
     "Q",
     "F"
    ],
-   "aciklama": "Rakibe yetişemiyorsan ve düz hortum isabet etmiyorsa: 2 Q yükün varken minyonlara E atarak yaklaş, son E sırasında Q bas ve animasyon bitmeden Sıçra kullan; dairesel hortum Sıçra'nın indiği yerde çıkar ve rakibi havaya kaldırır, ardından R ile devam et. Topluluğun bilinen ileri tekniğidir, önce Antrenman Modu'nda dene.",
+   "aciklama": "Rakibe yetişemiyorsan ve düz hortum isabet etmiyorsa: 2 Q yükün varken minyonlara E atarak yaklaş, son E sırasında Q bas ve animasyon bitmeden Sıçra kullan; dairesel hortum Sıçra'nın indiği yerde çıkar ve rakibi havaya savurur, ardından R ile devam et. Topluluğun bilinen ileri tekniğidir, önce Antrenman Modu'nda dene.",
    "seviye": "ileri"
   }
  ],
@@ -62,7 +62,7 @@
   },
   {
    "baslik": "Takım havalandırması",
-   "aciklama": "R kendi takımının havaya kaldırdığı rakiplere de kullanılır; havaya kaldıran takım arkadaşlarıyla uyumludur."
+   "aciklama": "R kendi takımının havaya savurduğu rakiplere de kullanılır; havaya savuran takım arkadaşlarıyla uyumludur."
   },
   {
    "baslik": "Kalkanı doldur",
@@ -77,20 +77,20 @@
  "guc": [
   "İki kritik eşya sonrası güç sıçraması.",
   "Seviye 6: R ile takım savaşı.",
-  "Havaya kaldıran takım arkadaşlarıyla takım savaşı."
+  "Havaya savuran takım arkadaşlarıyla takım savaşı."
  ],
  "derin": {
   "surum": 2,
   "guncelleme": "2026-12-12",
   "potansiyel": {
-   "ozet": "Yasuo, rakibin hatasını cezalandıran ve takım savaşını tek başına çevirebilen, mana kullanmayan bir dövüşçü-suikastçıdır. Gücü üç şeyden gelir: minyon dalgasını yol olarak kullanan hareketliliği (E), mermileri silen savunması (W) ve havaya kaldırılan herkese ulaşan R'si. Kötü oynandığında çok kırılgandır; iyi oynandığında rakibin her yanlış adımı ölümle biter.",
+   "ozet": "Yasuo, rakibin hatasını cezalandıran ve takım savaşını tek başına çevirebilen, mana kullanmayan bir dövüşçü-suikastçıdır. Gücü üç şeyden gelir: minyon dalgasını yol olarak kullanan hareketliliği (E), mermileri silen savunması (W) ve havaya savrulan herkese ulaşan R'si. Kötü oynandığında çok kırılgandır; iyi oynandığında rakibin her yanlış adımı ölümle biter.",
    "zorluk": "Çok zor",
    "ogrenme": "İlk 20-30 maç yalnızca dalga üzerinde E ile gezinmeyi, Q yüklerini saymayı ve W'yi doğru büyüye harcamayı öğrenmekle geçer. Sonra kombolar (Beyblade, Airblade) ve eşleşme bilgisi gelir.",
-   "tavan": "Üst seviyede Yasuo; rakibin kritik büyüsünü W ile siler, minyonlar üzerinden açı değiştirerek hiç hasar almadan takas yapar, kombolarla rakibin tepki veremeyeceği anda R'ye girer ve geç oyunda iki üç kişiyi aynı anda havaya kaldırıp savaşı bitirir.",
+   "tavan": "Üst seviyede Yasuo; rakibin kritik büyüsünü W ile siler, minyonlar üzerinden açı değiştirerek hiç hasar almadan takas yapar, kombolarla rakibin tepki veremeyeceği anda R'ye girer ve geç oyunda iki üç kişiyi aynı anda havaya savurup savaşı bitirir.",
    "guclu": [
     "Sınırsız denebilecek hareketlilik (dalga varsa)",
     "Mermi kullanan rakiplere karşı W",
-    "Takım arkadaşlarının havaya kaldırmalarıyla devasa takım savaşı",
+    "Takım arkadaşlarının havaya savurmalarıyla devasa takım savaşı",
     "Mana yok: koridorda uzun kalabilir"
    ],
    "zayif": [
@@ -114,7 +114,7 @@
    {
     "evre": "Seviye 6",
     "durum": "çok güçlü",
-    "not": "R ile her havaya kaldırma öldürme tehdidine dönüşür. Ormancın havaya kaldırıyorsa 6'da baskın kur."
+    "not": "R ile her havaya savurma öldürme tehdidine dönüşür. Ormancın havaya savuruyorsa 6'da baskın kur."
    },
    {
     "evre": "1-2 eşya",
@@ -124,7 +124,7 @@
    {
     "evre": "Geç oyun",
     "durum": "çok güçlü",
-    "not": "Tam kritik ve saldırı hızıyla Q neredeyse durmadan atılır; çoklu havaya kaldırmayla takım savaşını tek başına bitirebilir. Ama kontrol büyüsüne yakalanınca anında ölür."
+    "not": "Tam kritik ve saldırı hızıyla Q neredeyse durmadan atılır; çoklu havaya savurmayla takım savaşını tek başına bitirebilir. Ama kontrol büyüsüne yakalanınca anında ölür."
    }
   ],
   "koridor": [
@@ -189,7 +189,7 @@
      "E",
      "Q"
     ],
-    "aciklama": "E ile atılırken Q bas: Q, E bittiği yerde çevrendeki herkese vurur. 2 yükün varsa dairesel hortum çıkar ve etraftakileri havaya kaldırır.",
+    "aciklama": "E ile atılırken Q bas: Q, E bittiği yerde çevrendeki herkese vurur. 2 yükün varsa dairesel hortum çıkar ve etraftakileri havaya savurur.",
     "seviye": "temel",
     "kaynak": 4
    },
@@ -210,7 +210,7 @@
      "Q",
      "F"
     ],
-    "aciklama": "2 Q yükü varken bir minyona ya da canavara E at, E sırasında Q bas ve E bitmeden Sıçra kullan. Dairesel hortum Sıçra'nın indiği yerde çıkar; uzaktaki rakibi beklemediği anda havaya kaldırırsın. Ardından R.",
+    "aciklama": "2 Q yükü varken bir minyona ya da canavara E at, E sırasında Q bas ve E bitmeden Sıçra kullan. Dairesel hortum Sıçra'nın indiği yerde çıkar; uzaktaki rakibi beklemediği anda havaya savurursun. Ardından R.",
     "seviye": "ileri",
     "kaynak": 6
    },
@@ -238,7 +238,7 @@
      "Q",
      "R"
     ],
-    "aciklama": "Beyblade ile rakibi havaya kaldır, ardından E-Q yapıp Q çıkmadan R'ye bas. Q bekleme süresinin kısalması için saldırı hızı ya da E ile Q sıfırlama (aşağıda) gerekir; en zor Yasuo kombosudur.",
+    "aciklama": "Beyblade ile rakibi havaya savur, ardından E-Q yapıp Q çıkmadan R'ye bas. Q bekleme süresinin kısalması için saldırı hızı ya da E ile Q sıfırlama (aşağıda) gerekir; en zor Yasuo kombosudur.",
     "seviye": "uzman",
     "kaynak": 5
    },
@@ -250,7 +250,7 @@
      "AA",
      "R"
     ],
-    "aciklama": "Havaya kaldırma 0,9 saniye sürer. Hemen R'ye basmak yerine önce bir saldırı ve Q sığdır, havaya kaldırma bitmek üzereyken R kullan. R zaten havadaki süreyi uzatır; arada verdiğin hasar bedavadır.",
+    "aciklama": "Havaya savurma 0,9 saniye sürer. Hemen R'ye basmak yerine önce bir saldırı ve Q sığdır, havaya savurma bitmek üzereyken R kullan. R zaten havadaki süreyi uzatır; arada verdiğin hasar bedavadır.",
     "seviye": "orta",
     "kaynak": 3
    },
@@ -316,8 +316,8 @@
     "kaynak": 2
    },
    {
-    "baslik": "Takım arkadaşının havaya kaldırması da R'yi açar",
-    "aciklama": "R için havaya kaldırmanın senden gelmesi gerekmez: Malphite, Gragas, Alistar, Diana, Wukong, Jarvan, Nautilus gibi takım arkadaşlarının kaldırmaları, hatta arazi itmeleri (Taliyah, Trundle sütunu gibi) ve Ejder'in ilk itmesi de R'yi açar.",
+    "baslik": "Takım arkadaşının havaya savurması da R'yi açar",
+    "aciklama": "R için havaya savurmanın senden gelmesi gerekmez: Malphite, Gragas, Alistar, Diana, Wukong, Jarvan, Nautilus gibi takım arkadaşlarının kaldırmaları, hatta arazi itmeleri (Taliyah, Trundle sütunu gibi) ve Ejder'in ilk itmesi de R'yi açar.",
     "kaynak": 3
    },
    {
@@ -410,7 +410,7 @@
     },
     {
      "sampiyon": "Aurelion Sol",
-     "plan": "Q'sunun içinde durma; E ile uçarak kaçarken havaya kaldır."
+     "plan": "Q'sunun içinde durma; E ile uçarak kaçarken havaya savur."
     },
     {
      "sampiyon": "Diana",
@@ -427,8 +427,8 @@
    ]
   },
   "takim_savasi": [
-   "İlk girişi sen yapma: takım arkadaşının havaya kaldırmasını ya da rakibin ana kontrol büyüsünün harcanmasını bekle, sonra R ile gir.",
-   "Takımında havaya kaldıran yoksa iki üç kişiye isabet edecek bir hortum ya da Beyblade ile arka hatta kendin girmen gerekir.",
+   "İlk girişi sen yapma: takım arkadaşının havaya savurmasını ya da rakibin ana kontrol büyüsünün harcanmasını bekle, sonra R ile gir.",
+   "Takımında havaya savuran yoksa iki üç kişiye isabet edecek bir hortum ya da Beyblade ile arka hatta kendin girmen gerekir.",
    "W'yi kendi arka hattını rakip nişancıdan korumak için kullanmak çoğu zaman en değerli kullanımdır.",
    "R'yi ilk havaya kalkan hedefe panikle basma; mümkünse öncelikli hedefi (taşıyıcı) bekle.",
    "Yandan (kanattan) gir: rakibin önündeki tanka değil, arkadaki taşıyıcıya ulaşacak bir açı bul."

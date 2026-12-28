@@ -5,10 +5,10 @@
  "kimlik": "Ruh formunda dolaşıp bedenine geri dönerken hasarını tekrarlayan, R ile bir hat boyunca rakipleri kendine çeken unutulmuş kardeş.",
  "plan": [
   "Pasif: Her ikinci saldırın büyü hasarı verir; kritik şansın artırılmıştır.",
-  "Q ileri saplar; isabet ederse yük kazanırsın. 2 yükte rüzgar dalgasıyla ileri atılıp havaya kaldırırsın.",
+  "Q ileri saplar; isabet ederse yük kazanırsın. 2 yükte rüzgar dalgasıyla ileri atılıp havaya savurursun.",
   "W ileri savurur; azami cana göre fiziksel ve büyü hasarı verir. İsabet ederse kalkan kazanırsın; vurduğun her şampiyonla kalkan büyür.",
   "E ruh formuna girersin: bedenin yerinde kalır, artan hız kazanırsın. Ruh formu bitince bedenine döner ve şampiyonlara verdiğin hasarın bir kısmını tekrarlarsın. Erken bitirmek için yeniden kullanılabilir.",
-  "R bir hat boyunca tüm rakiplere vurur, son vurduğun şampiyonun arkasına ışınlanır ve vurduklarını sana doğru havaya kaldırırsın."
+  "R bir hat boyunca tüm rakiplere vurur, son vurduğun şampiyonun arkasına ışınlanır ve vurduklarını sana doğru havaya savurursun."
  ],
  "kombolar": [
   {
@@ -31,7 +31,7 @@
     "W",
     "E"
    ],
-   "aciklama": "E ile ruh formuna gir, Q'ların ikincisiyle havaya kaldır, hasarı ver ve bedenine dön; hasar tekrarlanır.",
+   "aciklama": "E ile ruh formuna gir, Q'ların ikincisiyle havaya savur, hasarı ver ve bedenine dön; hasar tekrarlanır.",
    "seviye": "orta"
   },
   {
@@ -66,7 +66,7 @@
  "hatalar": [
   "Bedenini tehlikeli bir yerde bırakıp E kullanmak.",
   "R'yi tek rakibe ve kaçış yolu olmadan kullanmak.",
-  "Q yüklerini kaybedip havaya kaldırmayı kaçırmak."
+  "Q yüklerini kaybedip havaya savurmayı kaçırmak."
  ],
  "guc": [
   "İki kritik eşya sonrası güç sıçraması.",
@@ -75,7 +75,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Yone, ruhunu bedeninden ayırarak savaşan ve iki kılıç kullanan bir kritik vuruş dövüşçüsüdür; orta ve üst koridorda oynanır. Pasifi Avcının Yolu: her ikinci saldırın büyü hasarı verir ve kritik vuruş şansın artar. Q (Ölümlü Çelik) ileri saplama yaparsın; rakibe vurursan bir yük kazanırsın, iki yükten sonraki Q (Q3) ileri atılıp vurduğu rakipleri havaya kaldırır. W (Ruh Yarığı) önünde bir koni alanına rakiplerin azami canına bağlı hasar verirsin ve vurduğun şampiyon sayısına göre kalkan kazanırsın. E (Serbest Ruh) ruh formuna girersin; bedenin yerinde kalır ve zamanla hızın artar. Süre bitince ya da tekrar basınca bedenine dönersin ve ruh formundayken verdiğin hasarın bir kısmı rakiplere tekrar vurulur. R (Mühürlü Kader) bir hat boyunca tüm rakiplere vurur, vurduğun son şampiyonun arkasına ışınlanır ve rakipleri kendine doğru çekip havaya kaldırırsın.",
+   "ozet": "Yone, ruhunu bedeninden ayırarak savaşan ve iki kılıç kullanan bir kritik vuruş dövüşçüsüdür; orta ve üst koridorda oynanır. Pasifi Avcının Yolu: her ikinci saldırın büyü hasarı verir ve kritik vuruş şansın artar. Q (Ölümlü Çelik) ileri saplama yaparsın; rakibe vurursan bir yük kazanırsın, iki yükten sonraki Q (Q3) ileri atılıp vurduğu rakipleri havaya savurur. W (Ruh Yarığı) önünde bir koni alanına rakiplerin azami canına bağlı hasar verirsin ve vurduğun şampiyon sayısına göre kalkan kazanırsın. E (Serbest Ruh) ruh formuna girersin; bedenin yerinde kalır ve zamanla hızın artar. Süre bitince ya da tekrar basınca bedenine dönersin ve ruh formundayken verdiğin hasarın bir kısmı rakiplere tekrar vurulur. R (Mühürlü Kader) bir hat boyunca tüm rakiplere vurur, vurduğun son şampiyonun arkasına ışınlanır ve rakipleri kendine doğru çekip havaya savurursun.",
    "zorluk": "Yüksek",
    "ogrenme": "Önce Q - saldırı - Q - saldırı - Q3 - W takasını, sonra E ile dalıp kombo yapıp güvenle bedene dönmeyi öğren. R'yi birden fazla rakibi hizalayacak açıdan kullanmayı alıştır.",
    "tavan": "Usta bir Yone Q3'ü rakibin görmediği yerde hazırlar, E hızıyla R için iyi açı bulur, Q3 animasyonu sırasında Sıçra ile yönünü değiştirerek rakibi şaşırtır, E dönüş hasarının öldürme işaretini (kırık kalp simgesi) görüp tam o anda bedenine döner ve Yasuo'nun aksine savaşın sonunda E dönüşünü kaçış olarak saklar.",
@@ -173,7 +173,7 @@
      "W",
      "AA"
     ],
-    "aciklama": "Q yükleri, Q3 ile havaya kaldır, W ve saldırı.",
+    "aciklama": "Q yükleri, Q3 ile havaya savur, W ve saldırı.",
     "seviye": "temel",
     "kaynak": 7
    },

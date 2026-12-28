@@ -88,7 +88,7 @@
    "ozet": "Quinn, kartalı Valor ile birlikte savaşan menzilli bir nişancı / suikastçıdır; çoğunlukla üst koridorda yakın dövüşçülere karşı seçilir. Pasifi Avcı Kuş: Valor belirli aralıklarla yakındaki bir rakibi 'Savunmasız' olarak işaretler; Quinn'in işaretli hedefe ilk saldırısı ek fiziksel hasar verir. Q'nun ana hedefi, E ve R'nin bitiriş vuruşu da işaret koyar. Q ile Valor ileri uçar, ilk vurduğu rakibe ve çevresine hasar verir; şampiyonların görüşünü kısar, şampiyon olmayan hedefleri silahsızlandırır. W pasif olarak Savunmasız hedefe saldırdığında saldırı ve hareket hızı verir; aktif olarak Valor geniş bir alanı görünür kılar. E ile rakibe atılır, hasar verir, işaretler ve ondan geri sıçrarsın; rakip hafifçe itilir ve yavaşlar. R'yi 2 saniye kanalize ettikten sonra Valor ile birlikte çok hızlı uçarsın; yeniden basınca ya da saldırınca Gökten Vuruş ile çevreye hasar verip rakipleri işaretlersin.",
    "zorluk": "Orta",
    "ogrenme": "İşaretleri hızla tüketmek (işaret tükenince pasif daha çabuk yenilenir), E - saldırı - Q - saldırı takasını ve R ile harita dolaşımını öğrenmek ilk adımlardır.",
-   "tavan": "Usta bir Quinn yakın dövüşçülerin atılımlarını E ile keser, E'nin geri itmesi bağlandığı anda Sıçra ile hedefin üzerinde kalarak animasyonu iptal eder, R ile koridorlar arası gezintilerle erken avantaj kurar ve W aktifiyle orman ve çalıları kontrol eder.",
+   "tavan": "Usta bir Quinn yakın dövüşçülerin atılımlarını E ile keser, E'nin geri savurması bağlandığı anda Sıçra ile hedefin üzerinde kalarak animasyonu iptal eder, R ile koridorlar arası gezintilerle erken avantaj kurar ve W aktifiyle orman ve çalıları kontrol eder.",
    "guclu": [
     "Yakın dövüşçülere karşı erken baskı",
     "R ile çok hızlı harita dolaşımı",
@@ -195,7 +195,7 @@
      "F",
      "AA"
     ],
-    "aciklama": "R ile uç, saldırı, Q, saldırı, E; E'nin geri itmesi bağlandığı anda Sıçra ile hedefin üzerine geç ve saldırmaya devam et.",
+    "aciklama": "R ile uç, saldırı, Q, saldırı, E; E'nin geri savurması bağlandığı anda Sıçra ile hedefin üzerine geç ve saldırmaya devam et.",
     "seviye": "ileri",
     "kaynak": 3
    },
@@ -219,7 +219,7 @@
      "E",
      "F"
     ],
-    "aciklama": "E'nin geri itmesi bağlandığı anda Sıçra kullanmak geri sıçrama animasyonunu iptal eder ve hedefin yakınında kalmanı sağlar.",
+    "aciklama": "E'nin geri savurması bağlandığı anda Sıçra kullanmak geri sıçrama animasyonunu iptal eder ve hedefin yakınında kalmanı sağlar.",
     "kaynak": 3
    }
   ],

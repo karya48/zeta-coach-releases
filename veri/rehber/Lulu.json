@@ -26,7 +26,7 @@
     "W",
     "R"
    ],
-   "aciklama": "Taşıyıcına dalan rakibi W ile hayvana çevir, R ile taşıyıcını devleştirip etrafındakileri havaya kaldır.",
+   "aciklama": "Taşıyıcına dalan rakibi W ile hayvana çevir, R ile taşıyıcını devleştirip etrafındakileri havaya savur.",
    "seviye": "temel"
   },
   {
@@ -50,7 +50,7 @@
   },
   {
    "baslik": "R zamanlaması",
-   "aciklama": "R'yi müttefiğin canı bitmeden kullan; ek can ve havaya kaldırma birlikte hayat kurtarır."
+   "aciklama": "R'yi müttefiğin canı bitmeden kullan; ek can ve havaya savurma birlikte hayat kurtarır."
   },
   {
    "baslik": "Pix mermileri",
@@ -69,7 +69,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Lulu, takım arkadaşlarını güçlendirip rakipleri etkisiz hale getiren bir büyücü destekçidir. Pasifi: peri arkadaşı Pix, takip ettiği şampiyon bir rakibe saldırdığında hedefe takip eden büyü mermileri atar; bu mermiler başka birimlere takılabilir. Q, Lulu ve Pix'in her biri birer mermi atar; rakipleri yavaşlatır ama bir rakip yalnızca bir mermiden hasar alır. W müttefike kullanılırsa hareket ve saldırı hızı verir, rakibe kullanılırsa onu saldıramayan ve yetenek kullanamayan zararsız bir yaratığa dönüştürür (polimorf). E müttefike kullanılırsa kalkan verir ve Pix onunla gider; rakibe kullanılırsa hasar verir, Pix rakibi takip eder ve onu görünür kılar. R bir müttefiki büyütür: ek can verir ve çevresindeki rakipleri havaya kaldırır.",
+   "ozet": "Lulu, takım arkadaşlarını güçlendirip rakipleri etkisiz hale getiren bir büyücü destekçidir. Pasifi: peri arkadaşı Pix, takip ettiği şampiyon bir rakibe saldırdığında hedefe takip eden büyü mermileri atar; bu mermiler başka birimlere takılabilir. Q, Lulu ve Pix'in her biri birer mermi atar; rakipleri yavaşlatır ama bir rakip yalnızca bir mermiden hasar alır. W müttefike kullanılırsa hareket ve saldırı hızı verir, rakibe kullanılırsa onu saldıramayan ve yetenek kullanamayan zararsız bir yaratığa dönüştürür (polimorf). E müttefike kullanılırsa kalkan verir ve Pix onunla gider; rakibe kullanılırsa hasar verir, Pix rakibi takip eder ve onu görünür kılar. R bir müttefiki büyütür: ek can verir ve çevresindeki rakipleri havaya savurur.",
    "zorluk": "Orta",
    "ogrenme": "E ile müttefikine kalkan verip W ile hızlandırmak, W polimorfunu tehlikeli rakiplere saklamak ve R'yi saldırı altındaki müttefiki kurtarmak için kullanmak ilk adımlardır.",
    "tavan": "Usta bir Lulu E'yi bir minyona ya da rakibe atıp Q'yu Pix'in konumundan çok uzak bir menzile kadar atar, R ile E'yi birlikte kullanarak odaklanan müttefiki kurtarır, W polimorfunu dalış yapan suikastçılara karşı zamanlar ve saldırı hızı nişancılarını W ve E ile güçlendirir.",
@@ -95,7 +95,7 @@
    {
     "evre": "Seviye 6",
     "durum": "güçlü",
-    "not": "R ile müttefiklerini kurtarma ve havaya kaldırma."
+    "not": "R ile müttefiklerini kurtarma ve havaya savurma."
    },
    {
     "evre": "Orta oyun",
@@ -274,7 +274,7 @@
   "takim_savasi": [
    "Taşıyıcının yanında kal ve onu koru.",
    "Dalış yapan suikastçıya W polimorf.",
-   "R ile odaklanan müttefiki kurtar ve rakipleri havaya kaldır.",
+   "R ile odaklanan müttefiki kurtar ve rakipleri havaya savur.",
    "E ve W ile taşıyıcını güçlendir."
   ],
   "makro": [

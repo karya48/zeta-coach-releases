@@ -84,7 +84,7 @@
    "zayif": [
     "Erken oyunda zayıf",
     "W kullanınca kaçış kalmaz",
-    "Ağır Yaralar etkisine karşı zayıf",
+    "Ağır Yara etkisine karşı zayıf",
     "Uzun menzilli dürtmeye karşı zorlanır"
    ]
   },
@@ -137,7 +137,7 @@
    "Q ile minyon keserek can yenile.",
    "Güçlendirilmiş Q gelmeden hemen önce E ile can harca; Q ile geri al.",
    "Takım savaşlarında Sıçra ile R açısı ara.",
-   "Ağır Yaralar etkisine karşı dikkatli ol."
+   "Ağır Yara etkisine karşı dikkatli ol."
   ],
   "takas": [
    {
@@ -258,7 +258,7 @@
      "plan": "Q ile can yenile ve seviye bekle."
     },
     {
-     "sampiyon": "Ağır Yaralar etkili rakipler",
+     "sampiyon": "Ağır Yara etkili rakipler",
      "plan": "Uzun takaslardan kaçın."
     }
    ],

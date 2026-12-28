@@ -67,7 +67,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Singed, arkasında zehir bırakarak koşan, rakiplerin peşinden koşmasını isteyen bir tank / rahatsız edicidir; çoğunlukla üst koridorda oynanır. Pasifi Zehirli Hava Akımı: yakındaki şampiyonların yanından geçerken kısa bir hız patlaması kazanırsın. Q (Zehir İzi) aç-kapa bir yetenektir: açıkken arkanda zamanla hasar veren zehirli bir iz bırakırsın; manan yetmezse otomatik kapanır. W (Süper Yapıştırıcı) yere bir yapıştırıcı şişesi atar; üstüne basan rakipler yavaşlar ve yere çakılır (atılım kullanamaz). E (Fırlatma) bir rakibe hasar verip onu omzunun üzerinden arkana atar; rakip W'nin içine düşerse köke de alınır. R (Delilik İksiri) bir süre tüm savaş değerlerini artırır ve Q'nun zehrinin iyileştirmeyi azaltmasını (Ağır Yaralar) sağlar.",
+   "ozet": "Singed, arkasında zehir bırakarak koşan, rakiplerin peşinden koşmasını isteyen bir tank / rahatsız edicidir; çoğunlukla üst koridorda oynanır. Pasifi Zehirli Hava Akımı: yakındaki şampiyonların yanından geçerken kısa bir hız patlaması kazanırsın. Q (Zehir İzi) aç-kapa bir yetenektir: açıkken arkanda zamanla hasar veren zehirli bir iz bırakırsın; manan yetmezse otomatik kapanır. W (Süper Yapıştırıcı) yere bir yapıştırıcı şişesi atar; üstüne basan rakipler yavaşlar ve yere çakılır (atılım kullanamaz). E (Fırlatma) bir rakibe hasar verip onu omzunun üzerinden arkana atar; rakip W'nin içine düşerse köke de alınır. R (Delilik İksiri) bir süre tüm savaş değerlerini artırır ve Q'nun zehrinin iyileştirmeyi azaltmasını (Ağır Yara) sağlar.",
    "zorluk": "Orta",
    "ogrenme": "Önce Q'yu açıp rakibin peşinden koşmasını sağlamayı, sonra W'yi arkana atıp E ile rakibi içine fırlatmayı öğren. Erken oyunun zayıf; ölmeden çiftçilik yap.",
    "tavan": "Usta bir Singed rakip kulenin arkasında minyon keserek (proxy) rakip koridorcuyu ve ormancıyı yorar, Hayalet ile kovalamaları uzatır, W ile Caitlyn'in E'si gibi atılımları keser ve R - Q - W - Sıçra - E ile rakibi kendi takımına fırlatır.",
@@ -223,7 +223,7 @@
     "kaynak": 3
    },
    {
-    "baslik": "R ve Ağır Yaralar",
+    "baslik": "R ve Ağır Yara",
     "aciklama": "R sırasında Q zehri iyileştirmeyi azaltır.",
     "kaynak": 4
    }

@@ -2,11 +2,11 @@
  "id": "Rell",
  "yama": "26.24",
  "kit": "6362a084d982eabd",
- "kimlik": "Kalkanları kıran, bineğinden atlayıp rakipleri havaya kaldıran, R ile herkesi kendine çeken demir hanım destek.",
+ "kimlik": "Kalkanları kıran, bineğinden atlayıp rakipleri havaya savuran, R ile herkesi kendine çeken demir hanım destek.",
  "plan": [
   "Pasif: Saldırı ve yeteneklerin ek büyü hasarı verir ve rakiplerin zırhını ve büyü direncini çalar.",
   "Q mızrağını saplar; vurulanları sersemletir, tüm kalkanlarını yok eder.",
-  "W binikken hız verir; aktif olarak bineğinden atlayıp rakipleri havaya kaldırırsın ve bineğine yeniden binene kadar süren bir kalkan kazanırsın. Zırhlı formda zırh, büyü direnci, saldırı hızı ve menzil artar.",
+  "W binikken hız verir; aktif olarak bineğinden atlayıp rakipleri havaya savurursun ve bineğine yeniden binene kadar süren bir kalkan kazanırsın. Zırhlı formda zırh, büyü direnci, saldırı hızı ve menzil artar.",
   "E sen ve bir müttefik hücuma geçersiniz; rakiplere veya birbirinize doğru giderken daha çok hız kazanırsınız. Sonraki saldırın veya Q'n alanda azami cana göre patlar.",
   "R manyetik bir öfkeyle patlar: yakındaki rakipleri kendine sertçe çeker ve birkaç saniye sürekli çekerek hasar verirsin."
  ],
@@ -18,7 +18,7 @@
     "W",
     "Q"
    ],
-   "aciklama": "E ile hızlan, W ile atlayıp havaya kaldır, Q ile sersemlet.",
+   "aciklama": "E ile hızlan, W ile atlayıp havaya savur, Q ile sersemlet.",
    "seviye": "temel"
   },
   {
@@ -84,7 +84,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Rell, güçlü takım savaşı başlatan bir tank destektir. Pasifi Kalıbı Kır: saldırıların ve yeteneklerin ek büyü hasarı verir ve vurduğun rakiplerden zırh ile büyü direnci çalar. Q bir çizgideki rakiplere büyü hasarı verir, kalkanlarını kırar ve onları sersemletir. W'nin iki hâli vardır: bineğindeyken (Çöküş) havaya zıplar, bineğini zırha dönüştürüp büyük bir kalkan kazanır ve indiğinde çevredeki rakipleri havaya kaldırırsın; bu atılım sırasında R kullanabilirsin. Bineğinden indiğinde daha yavaş ama daha dayanıklısın; bu hâlde W (Bineğe Bin) bineğini yeniden oluşturur, sana hız patlaması verir ve saldırdığın sonraki rakibi havaya kaldırır. E (Tam Hız) pasif olarak savaş dışında hız verir, aktif olarak hızlanmanı sağlar. R (Manyetik Fırtına) 2 saniye boyunca çevredeki rakipleri sürekli kendine çeker ve hasar verir.",
+   "ozet": "Rell, güçlü takım savaşı başlatan bir tank destektir. Pasifi Kalıbı Kır: saldırıların ve yeteneklerin ek büyü hasarı verir ve vurduğun rakiplerden zırh ile büyü direnci çalar. Q bir çizgideki rakiplere büyü hasarı verir, kalkanlarını kırar ve onları sersemletir. W'nin iki hâli vardır: bineğindeyken (Çöküş) havaya zıplar, bineğini zırha dönüştürüp büyük bir kalkan kazanır ve indiğinde çevredeki rakipleri havaya savurursun; bu atılım sırasında R kullanabilirsin. Bineğinden indiğinde daha yavaş ama daha dayanıklısın; bu hâlde W (Bineğe Bin) bineğini yeniden oluşturur, sana hız patlaması verir ve saldırdığın sonraki rakibi havaya savurur. E (Tam Hız) pasif olarak savaş dışında hız verir, aktif olarak hızlanmanı sağlar. R (Manyetik Fırtına) 2 saniye boyunca çevredeki rakipleri sürekli kendine çeker ve hasar verir.",
    "zorluk": "Orta",
    "ogrenme": "Önce W ile gir - saldırı - Q ile sersemlet temel girişini, sonra Sıçra - W - R girişini öğren; W'yi yanlış kullanmanın seni bineksiz ve yavaş bırakacağını unutma.",
    "tavan": "Usta bir Rell Sıçra ile W ve R'yi neredeyse aynı anda basıp tüm rakip takımı yakalar, Q ile kalkanları kırar, bineksizken W ile rakibi kendi üzerinden atıp takımına doğru gönderir, R'yi gerektiğinde savunma için kullanır ve R'nin hız sınırını bilerek Sıçra mesafesini ayarlar.",
@@ -134,7 +134,7 @@
    {
     "evre": "Seviye 3-5",
     "yap": [
-     "E - Q ile hemen sersemlet, ardından W ile garantili havaya kaldır.",
+     "E - Q ile hemen sersemlet, ardından W ile garantili havaya savur.",
      "Q - Sıçra ile beklenmedik sersemletme."
     ]
    },
@@ -159,7 +159,7 @@
    },
    {
     "ad": "W hâlleri",
-    "aciklama": "Bineğindeyken W zıplayıp havaya kaldırır; bineksizken W hızlanıp saldırdığın rakibi havaya kaldırır."
+    "aciklama": "Bineğindeyken W zıplayıp havaya savurur; bineksizken W hızlanıp saldırdığın rakibi havaya savurur."
    },
    {
     "ad": "R hız sınırı",
@@ -191,7 +191,7 @@
      "Q",
      "W"
     ],
-    "aciklama": "E ve hemen Q ile sersemlet; ardından bineksiz W ile garantili havaya kaldırma.",
+    "aciklama": "E ve hemen Q ile sersemlet; ardından bineksiz W ile garantili havaya savurma.",
     "seviye": "orta",
     "kaynak": 5
    },
@@ -236,14 +236,14 @@
      "W",
      "AA"
     ],
-    "aciklama": "Bineksizken W saldırı zamanlayıcını sıfırlar; hemen saldırarak havaya kaldırmayı uygula.",
+    "aciklama": "Bineksizken W saldırı zamanlayıcını sıfırlar; hemen saldırarak havaya savurmayı uygula.",
     "kaynak": 6
    }
   ],
   "otp": [
    {
     "baslik": "Rakibi takıma at",
-    "aciklama": "Bineksizken W ile rakibin üzerinden atılıp havaya kaldırarak onu kendi arkana, takımına doğru gönderebilirsin.",
+    "aciklama": "Bineksizken W ile rakibin üzerinden atılıp havaya savurarak onu kendi arkana, takımına doğru gönderebilirsin.",
     "kaynak": 9
    },
    {

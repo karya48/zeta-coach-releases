@@ -8,7 +8,7 @@
   "Q pasif olarak saldırılarına mevcut cana göre ek hasar ekler; yakın zamanda yetenekle vurduğun rakibe ilk saldırın iki kez vurur ve seni iyileştirir. Aktif Q ileri saplar.",
   "W sis toplarsın (yavaşlarsın), bırakınca ileri atılıp sisi fırlatırsın; ilk vurduğun rakibi şarja göre sersemletirsin.",
   "E duvara bir hayalet gönderir ve etrafı sisle kaplanır; sisin içindeyken kamuflaj, hız ve saldırı hızı kazanırsın.",
-  "R tuttuğun bedeni bırakıp ışınlanırsın; varınca en düşük can yüzdesine sahip şampiyona saldırırsın, eksik cana göre hasar verip diğerlerini geri itersin."
+  "R tuttuğun bedeni bırakıp ışınlanırsın; varınca en düşük can yüzdesine sahip şampiyona saldırırsın, eksik cana göre hasar verip diğerlerini geri savurursun."
  ],
  "kombolar": [
   {
@@ -97,7 +97,7 @@
     "Ani hasar ve ağır kontrollere karşı zayıf",
     "Erken istilalara açık",
     "Mekanik ve karar olarak zor",
-    "Ağır Yaralar etkisi iyileşmesini azaltır"
+    "Ağır Yara etkisi iyileşmesini azaltır"
    ]
   },
   "guc_egrisi": [

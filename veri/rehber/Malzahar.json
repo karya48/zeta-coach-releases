@@ -2,13 +2,13 @@
  "id": "Malzahar",
  "yama": "26.24",
  "kit": "c5d64673ebda97de",
- "kimlik": "R ile rakibi bastıran, Boşluk yaratıklarıyla dalgayı temizleyen, pasif kalkanıyla güvenli bir büyücü.",
+ "kimlik": "R ile rakibi sindiren, Boşluk yaratıklarıyla dalgayı temizleyen, pasif kalkanıyla güvenli bir büyücü.",
  "plan": [
   "Pasif: Bir süre hasar almaz veya kontrol edilmezsen büyük hasar azaltma ve kontrol bağışıklığı kazanırsın; hasar alınca kısa süre daha kalır.",
   "Q iki Boşluk portalı açar; içe doğru atılan mermiler hasar verip susturur.",
   "W pasif olarak diğer yeteneklerini kullandıkça yük biriktirir; aktif olarak yük başına ek Boşluk yaratığı çağırır.",
   "E rakibe zamanla hasar veren kabuslar gönderir; Q veya R uygulamak kabusları yeniler. Hedef ölürse mana kazanırsın ve kabus en yakın rakibe yayılır.",
-  "R bir rakip şampiyonu bastırır ve hasar verir; etrafında azami cana göre hasar veren bir alan oluşur."
+  "R bir rakip şampiyonu sindirir ve hasar verir; etrafında azami cana göre hasar veren bir alan oluşur."
  ],
  "kombolar": [
   {
@@ -22,14 +22,14 @@
    "seviye": "temel"
   },
   {
-   "ad": "Bastırma kombosu",
+   "ad": "Sindirme kombosu",
    "tuslar": [
     "E",
     "Q",
     "W",
     "R"
    ],
-   "aciklama": "E ve Q ile hasar ver ve W için yük biriktir, W'yi çağır ve R ile bastır; yaratıklar bastırılan rakibe saldırır.",
+   "aciklama": "E ve Q ile hasar ver ve W için yük biriktir, W'yi çağır ve R ile sindir; yaratıklar sindirilen rakibe saldırır.",
    "seviye": "orta"
   },
   {
@@ -38,7 +38,7 @@
     "F",
     "R"
    ],
-   "aciklama": "Sıçra ile yaklaşıp R ile taşıyıcıyı bastır; takımın gelene kadar rakip hiçbir şey yapamaz.",
+   "aciklama": "Sıçra ile yaklaşıp R ile taşıyıcıyı sindir; takımın gelene kadar rakip hiçbir şey yapamaz.",
    "seviye": "ileri"
   }
  ],
@@ -68,16 +68,16 @@
  "guc": [
   "Seviye 6: R ile kesin yakalama.",
   "İlk eşya sonrası hızlı dalga temizliği ve dolaşma.",
-  "Takım savaşında taşıyıcı bastırma."
+  "Takım savaşında taşıyıcı sindirme."
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Malzahar, zamanla hasar veren yetenekleri, Hiçlik yaratıkları ve R'sinin tek hedef bastırmasıyla öne çıkan bir orta koridor büyücüsüdür. Pasifi Hiçlik Kayması: bir süre rakip şampiyonlardan doğrudan hasar almazsan aktifleşir; bu sırada aldığın hasar büyük ölçüde azalır ve kontrol etkilerine karşı bağışık olursun. Minyon hasarı pasifi bozmaz. Q iki portal açar; kısa bir gecikmeden sonra hasar verip rakip şampiyonları susturur. W pasif olarak her yetenek kullanımında yük biriktirir (en fazla 2); aktif olarak yük sayısına göre birden fazla Hiçlik yaratığı çağırır. E hedefe zamanla hasar verir; hedef ölürse etki yakındaki bir rakibe geçer ve mana kazanırsın. Q ve R hedefteki E'nin süresini yeniler. R bir rakip şampiyonu birkaç saniye bastırır, sürekli hasar verir ve çevresinde bir hasar alanı oluşturur.",
+   "ozet": "Malzahar, zamanla hasar veren yetenekleri, Hiçlik yaratıkları ve R'sinin tek hedef sindirmesiyle öne çıkan bir orta koridor büyücüsüdür. Pasifi Hiçlik Kayması: bir süre rakip şampiyonlardan doğrudan hasar almazsan aktifleşir; bu sırada aldığın hasar büyük ölçüde azalır ve kontrol etkilerine karşı bağışık olursun. Minyon hasarı pasifi bozmaz. Q iki portal açar; kısa bir gecikmeden sonra hasar verip rakip şampiyonları susturur. W pasif olarak her yetenek kullanımında yük biriktirir (en fazla 2); aktif olarak yük sayısına göre birden fazla Hiçlik yaratığı çağırır. E hedefe zamanla hasar verir; hedef ölürse etki yakındaki bir rakibe geçer ve mana kazanırsın. Q ve R hedefteki E'nin süresini yeniler. R bir rakip şampiyonu birkaç saniye sindirir, sürekli hasar verir ve çevresinde bir hasar alanı oluşturur.",
    "zorluk": "Kolay",
    "ogrenme": "E ile minyon dalgasını temizlemek, kombodan önce W yüklerini doldurmak ve R'yi rakip Sıçra'sını harcadığında ya da ormancınla birlikte kullanmak ilk adımlardır.",
    "tavan": "Usta bir Malzahar R'den önce Q ile susturarak rakibin Sıçra kullanmasını engeller, iki W yüküyle maksimum yaratık sayısını çağırır, pasif kalkanını korumak için minyonların arkasında kalır ve takım savaşında R'yi rakibin en tehlikeli dalışçısına ya da taşıyıcısına zamanlar.",
    "guclu": [
-    "R ile güvenilir tek hedef bastırma",
+    "R ile güvenilir tek hedef sindirme",
     "Pasifle kontrol bağışıklığı",
     "Güçlü dalga temizliği",
     "Yaratıklarla kule baskısı"

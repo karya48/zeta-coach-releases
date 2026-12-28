@@ -2,13 +2,13 @@
  "id": "Skarner",
  "yama": "26.24",
  "kit": "72fb95ccf6829a2c",
- "kimlik": "Kaya taşıyıp fırlatan, E ile duvarları yok sayarak rakibi taşıyan, R ile üç şampiyonu birden bastıran kadim kristal akrep.",
+ "kimlik": "Kaya taşıyıp fırlatan, E ile duvarları yok sayarak rakibi taşıyan, R ile üç şampiyonu birden sindiren kadim kristal akrep.",
  "plan": [
   "Pasif: Saldırıların ve Q ile R isabetlerin Sarsıntı yükü uygular; azami yükte rakip zamanla azami canına göre büyü hasarı alır.",
   "Q yerden bir kaya söker: sonraki 3 saldırın saldırı hızı kazanır ve etrafa hasar verir, son saldırı azami cana göre ek hasar verip yavaşlatır. Yeniden kullanınca kayayı fırlatırsın.",
   "W kalkan verir ve etrafta rakipleri yavaşlatan bir deprem oluşturur.",
   "E ileri hücum eder, arazileri yok sayarsın; bir şampiyona veya büyük canavara çarparsan onu sürüklersin. Sürüklediğin rakiple bir duvara çarparsan hasar verip sersemletirsin.",
-  "R kuyruklarıyla vurup ilk 3 şampiyonu bastırır ve süre boyunca seninle sürüklenmelerini sağlarsın; bir şampiyon vurursan hız kazanırsın."
+  "R kuyruklarıyla vurup ilk 3 şampiyonu sindirir ve süre boyunca seninle sürüklenmelerini sağlarsın; bir şampiyon vurursan hız kazanırsın."
  ],
  "kombolar": [
   {
@@ -27,7 +27,7 @@
     "E",
     "R"
    ],
-   "aciklama": "E ile rakibi yakala, duvarlardan geçerek takımına doğru sürükle ve R ile bastırıp takımının içine götür.",
+   "aciklama": "E ile rakibi yakala, duvarlardan geçerek takımına doğru sürükle ve R ile sindirip takımının içine götür.",
    "seviye": "ileri"
   },
   {
@@ -47,7 +47,7 @@
   },
   {
    "baslik": "R üç kişi",
-   "aciklama": "R ilk üç şampiyonu bastırır; takım savaşında kalabalığa kullan ve rakipleri takımına doğru sürükle."
+   "aciklama": "R ilk üç şampiyonu sindirir; takım savaşında kalabalığa kullan ve rakipleri takımına doğru sürükle."
   },
   {
    "baslik": "Sarsıntı yükü",
@@ -82,12 +82,12 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Skarner (2024'te yenilendi), rakipleri duvarlara çarpan ve kuyruğuyla sürükleyen bir tank ormancıdır. Pasifi Sarsıntı: saldırıların, Q ve R rakiplere Sarsıntı yükü uygular; azami yükte rakip, süre boyunca maksimum canına bağlı büyü hasarı alır. Q (Parçalanmış Toprak / Yükseliş) yerden bir kaya koparır; kaya sonraki üç saldırını güçlendirir. Yeniden basarak kayayı bir yöne fırlatabilir, hedefe hasar verip yavaşlatabilirsin. W (Sismik Kale) kendine kalkan verir ve çevrene hasar verip yavaşlatan bir sarsıntı yaratır. E (Ixtal'ın Darbesi) hayaletleşip araziyi yok sayarak bir yöne koşarsın; çarptığın şampiyon ya da canavarı önüne alıp taşırsın ve bir duvara çarparsan onlara ek hasar verip sersemletirsin. Yeniden basarak erken bitirebilirsin; susturma, sabitleme ve yere çakılma koşuyu keser. R (Saplama) önündeki üçgen alanda kısa süre şarj olur ve sonunda en fazla üç rakip şampiyonu saplayarak bastırır; kısa süre hız kazanır ve onları duvarların üzerinden bile seninle birlikte sürüklersin.",
+   "ozet": "Skarner (2024'te yenilendi), rakipleri duvarlara çarpan ve kuyruğuyla sürükleyen bir tank ormancıdır. Pasifi Sarsıntı: saldırıların, Q ve R rakiplere Sarsıntı yükü uygular; azami yükte rakip, süre boyunca maksimum canına bağlı büyü hasarı alır. Q (Parçalanmış Toprak / Yükseliş) yerden bir kaya koparır; kaya sonraki üç saldırını güçlendirir. Yeniden basarak kayayı bir yöne fırlatabilir, hedefe hasar verip yavaşlatabilirsin. W (Sismik Kale) kendine kalkan verir ve çevrene hasar verip yavaşlatan bir sarsıntı yaratır. E (Ixtal'ın Darbesi) hayaletleşip araziyi yok sayarak bir yöne koşarsın; çarptığın şampiyon ya da canavarı önüne alıp taşırsın ve bir duvara çarparsan onlara ek hasar verip sersemletirsin. Yeniden basarak erken bitirebilirsin; susturma, sabitleme ve yere çakılma koşuyu keser. R (Saplama) önündeki üçgen alanda kısa süre şarj olur ve sonunda en fazla üç rakip şampiyonu saplayarak sindirir; kısa süre hız kazanır ve onları duvarların üzerinden bile seninle birlikte sürüklersin.",
    "zorluk": "Orta",
    "ogrenme": "Önce E ile rakibi duvara çarpmayı ve ardından R ile onu takımına sürüklemeyi öğren; ormanda W'yi kamp ortasına kullanıp güçlendirilmiş saldırılara öncelik ver.",
-   "tavan": "Usta bir Skarner E'yi duvar arkasından başlatıp rakibi beklenmedik açıdan duvara çarpar, Sıçra - R ile üç rakibe kadar bastırır, R ile hedefi duvarın üzerinden kendi takımına taşır ve Lissandra gibi kontrol zincirleyen dostlarla bastırmayı uzatır.",
+   "tavan": "Usta bir Skarner E'yi duvar arkasından başlatıp rakibi beklenmedik açıdan duvara çarpar, Sıçra - R ile üç rakibe kadar sindirir, R ile hedefi duvarın üzerinden kendi takımına taşır ve Lissandra gibi kontrol zincirleyen dostlarla sindirmeyi uzatır.",
    "guclu": [
-    "R ile en fazla üç şampiyonu bastırma",
+    "R ile en fazla üç şampiyonu sindirme",
     "E ile arazi içinden geçip duvara çarpma",
     "Güçlü nesne kontrolü ve baskınlar",
     "Dayanıklı"
@@ -108,7 +108,7 @@
    {
     "evre": "Seviye 6",
     "durum": "çok güçlü",
-    "not": "R ile bastırarak takıma sürükleme."
+    "not": "R ile sindirerek takıma sürükleme."
    },
    {
     "evre": "Orta oyun",
@@ -140,7 +140,7 @@
     "evre": "Seviye 6 sonrası",
     "yap": [
      "Sıçra - R ile hedefi kulene ya da takımına sürükle.",
-     "E - R ile duvar sersemletmesini bastırmaya bağla."
+     "E - R ile duvar sersemletmesini sindirmeye bağla."
     ]
    }
   ],
@@ -176,7 +176,7 @@
      "R",
      "W"
     ],
-    "aciklama": "Sıçra ile gir, R ile bastır ve W.",
+    "aciklama": "Sıçra ile gir, R ile sindir ve W.",
     "seviye": "orta",
     "kaynak": 2
    },
@@ -262,7 +262,7 @@
    ]
   },
   "takim_savasi": [
-   "R ile en fazla üç rakibi bastır ve takımına sürükle.",
+   "R ile en fazla üç rakibi sindir ve takımına sürükle.",
    "E ile kilit hedefi duvara çarp.",
    "W ile takımını koru ve rakipleri yavaşlat.",
    "Kontrol zincirleyen dostlarla birlikte gir."

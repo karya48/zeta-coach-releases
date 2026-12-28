@@ -25,7 +25,7 @@
     "F",
     "Q"
    ],
-   "aciklama": "Rakibin yanına Sıçra ile gel ve hemen Q ile birden fazla kişiyi havaya kaldır.",
+   "aciklama": "Rakibin yanına Sıçra ile gel ve hemen Q ile birden fazla kişiyi havaya savur.",
    "seviye": "orta"
   },
   {
@@ -79,12 +79,12 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Alistar, en güvenilir giriş kombosuna sahip destek tanklarından biridir: W (Toslama) ile hedefe atılır, Q (Ezme) ile etraftaki herkesi havaya kaldırır ve sersemletir. R'si tüm kontrolü temizleyip gelen hasarı büyük oranda azaltır, böylece rakip takımın ortasında hayatta kalır. Doğru açıyla girdiğinde takım savaşını tek başına açar; aynı kombo tersine çevrilince taşıyıcısını korumanın da en iyi aracıdır.",
+   "ozet": "Alistar, en güvenilir giriş kombosuna sahip destek tanklarından biridir: W (Toslama) ile hedefe atılır, Q (Ezme) ile etraftaki herkesi havaya savurur ve sersemletir. R'si tüm kontrolü temizleyip gelen hasarı büyük oranda azaltır, böylece rakip takımın ortasında hayatta kalır. Doğru açıyla girdiğinde takım savaşını tek başına açar; aynı kombo tersine çevrilince taşıyıcısını korumanın da en iyi aracıdır.",
    "zorluk": "Orta",
-   "ogrenme": "W-Q kombosunun zamanlamasını (Q'yu W atılımının ortasında basmak), Q-Sıçra ve hedefi takıma geri itme (insec) hareketini öğrenmek ilk maçların işidir. Asıl ustalık hangi anda girip hangi anda taşıyıcıyı koruyacağını bilmektir.",
+   "ogrenme": "W-Q kombosunun zamanlamasını (Q'yu W atılımının ortasında basmak), Q-Sıçra ve hedefi takıma geri savurma (insec) hareketini öğrenmek ilk maçların işidir. Asıl ustalık hangi anda girip hangi anda taşıyıcıyı koruyacağını bilmektir.",
    "tavan": "Usta bir Alistar, çalılıklarda pusu kurup W-Q ile seçme yapar, rakibi duvara toslayarak kontrol zincirini uzatır, Q-Sıçra ile kimsenin beklemediği yerden girer, rakip taşıyıcıyı arkasına geçip kendi takımına toslar ve R ile rakibin bütün kontrolünü üzerine çeker.",
    "guclu": [
-    "W-Q ile güvenilir çoklu havaya kaldırma",
+    "W-Q ile güvenilir çoklu havaya savurma",
     "R ile kontrol temizleme ve yüksek hasar azaltma",
     "Hem giriş hem koruma yapabilme",
     "Pasifiyle koridorda ve savaşta iyileştirme"
@@ -120,7 +120,7 @@
    {
     "evre": "Orta ve geç oyun",
     "durum": "güçlü",
-    "not": "Takımlar gruplaştıkça W-Q ile çoklu havaya kaldırma ve ön hat rolü öne çıkar."
+    "not": "Takımlar gruplaştıkça W-Q ile çoklu havaya savurma ve ön hat rolü öne çıkar."
    }
   ],
   "koridor": [
@@ -164,7 +164,7 @@
    },
    {
     "ad": "Taşıyıcıyı koruma",
-    "aciklama": "Rakip suikastçı ya da dalıcı taşıyıcına atladığında Q ile etrafı havaya kaldır, W ile onu takımından uzağa toslat."
+    "aciklama": "Rakip suikastçı ya da dalıcı taşıyıcına atladığında Q ile etrafı havaya savur, W ile onu takımından uzağa toslat."
    },
    {
     "ad": "Rakibin kontrolünü bekle",
@@ -194,7 +194,7 @@
     "kaynak": 2
    },
    {
-    "ad": "Takıma geri itme (insec)",
+    "ad": "Takıma geri savurma (insec)",
     "tuslar": [
      "Q",
      "F",
@@ -221,7 +221,7 @@
      "F",
      "Q"
     ],
-    "aciklama": "Bir rakibi gruba doğru toslat, Sıçra ile mesafeyi kapat ve Q ile birden fazla rakibi havaya kaldır. Takımının çok önüne geçebileceğin için yandan ya da arkadan yap.",
+    "aciklama": "Bir rakibi gruba doğru toslat, Sıçra ile mesafeyi kapat ve Q ile birden fazla rakibi havaya savur. Takımının çok önüne geçebileceğin için yandan ya da arkadan yap.",
     "seviye": "ileri",
     "kaynak": 2
    },
@@ -238,7 +238,7 @@
     "kaynak": 2
    },
    {
-    "ad": "Çift havaya kaldırma",
+    "ad": "Çift havaya savurma",
     "tuslar": [
      "W",
      "F",
@@ -376,7 +376,7 @@
    ]
   },
   "takim_savasi": [
-   "Takımın hazırsa girişi sen yap: yandan ya da arkadan W-Q ile birden fazla rakibi havaya kaldır.",
+   "Takımın hazırsa girişi sen yap: yandan ya da arkadan W-Q ile birden fazla rakibi havaya savur.",
    "Takımın girişe hazır değilse ya da rakipte dalıcı varsa taşıyıcını koru: Q ile etrafı kaldır, W ile dalıcıyı uzaklaştır.",
    "R'yi rakip takımın ortasında hayatta kalmak için kullan; rakipler sana yeteneklerini harcadıkça takımın kazanır.",
    "Girişten önce Sıçra'nın hazır olduğundan emin ol; Sıçra'sız giriş açıları tahmin edilebilir."
@@ -393,7 +393,7 @@
    },
    {
     "adim": "2. Q-Sıçra",
-    "hedef": "Q'ya bastıktan hemen sonra Sıçra kullanarak kuklayı uzaktan havaya kaldır."
+    "hedef": "Q'ya bastıktan hemen sonra Sıçra kullanarak kuklayı uzaktan havaya savur."
    },
    {
     "adim": "3. Insec",

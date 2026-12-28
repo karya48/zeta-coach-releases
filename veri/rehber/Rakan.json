@@ -2,11 +2,11 @@
  "id": "Rakan",
  "yama": "26.24",
  "kit": "17ddf7d76fb17da7",
- "kimlik": "Müttefiklerine atılıp kalkan veren, büyük girişlerle rakipleri havaya kaldıran, R ile dokunduğu herkesi büyüleyen gösterişli destek.",
+ "kimlik": "Müttefiklerine atılıp kalkan veren, büyük girişlerle rakipleri havaya savuran, R ile dokunduğu herkesi büyüleyen gösterişli destek.",
  "plan": [
   "Pasif: Belirli aralıklarla kalkan kazanırsın.",
   "Q ilk değdiği rakibe hasar veren bir tüy atar; şampiyon veya destansı canavara değerse kısa süre sonra ya da bir müttefik şampiyona dokununca sen ve yakındaki müttefikler iyileşirsiniz.",
-  "W atılıp havada döner ve indiğin yerdeki rakipleri havaya kaldırırsın.",
+  "W atılıp havada döner ve indiğin yerdeki rakipleri havaya savurursun.",
   "E bir müttefik şampiyona atılıp ona kalkan verirsin; kısa süre içinde bir kez daha kullanabilirsin.",
   "R hız kazanırsın; dokunduğun her rakibe ilk temasta hasar verip büyülersin."
  ],
@@ -17,7 +17,7 @@
     "W",
     "R"
    ],
-   "aciklama": "W ile atılıp havaya kaldır, R ile hızlanıp etraftaki rakiplere dokunarak büyüle.",
+   "aciklama": "W ile atılıp havaya savur, R ile hızlanıp etraftaki rakiplere dokunarak büyüle.",
    "seviye": "temel"
   },
   {
@@ -73,12 +73,12 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Rakan, hareketli ve takım savaşı başlatan bir destektir. Pasifi Peri Tüyleri: belirli aralıklarla kendine kalkan kazanırsın; saldırıların ve yeteneklerin rakip şampiyonlara isabet ettikçe bu bekleme süresi kısalır. İkinci pasifi Âşığın Sıçrayışı: Rakan ya da Xayah eve dönerken diğeri yanına gelip kendi eve dönüşünü başlatırsa ikisi birlikte, başlatanın dönüşü bittiğinde üsse varır. Q bir tüy fırlatıp büyü hasarı verir; bir şampiyona ya da destansı canavara isabet ederse kısa süre sonra (ya da bir dosta dokunursan hemen) sen ve çevrendeki dostlar iyileşir. W ile bir noktaya atılır, inişte çevredeki rakipleri havaya kaldırırsın. E ile bir dost şampiyona atılıp ona kalkan verirsin ve kısa süre içinde bir kez daha kullanabilirsin; Xayah'a karşı menzili daha uzundur. R ile hızlanır, dokunduğun ilk rakiplere hasar verip onları büyülersin (charm).",
+   "ozet": "Rakan, hareketli ve takım savaşı başlatan bir destektir. Pasifi Peri Tüyleri: belirli aralıklarla kendine kalkan kazanırsın; saldırıların ve yeteneklerin rakip şampiyonlara isabet ettikçe bu bekleme süresi kısalır. İkinci pasifi Âşığın Sıçrayışı: Rakan ya da Xayah eve dönerken diğeri yanına gelip kendi eve dönüşünü başlatırsa ikisi birlikte, başlatanın dönüşü bittiğinde üsse varır. Q bir tüy fırlatıp büyü hasarı verir; bir şampiyona ya da destansı canavara isabet ederse kısa süre sonra (ya da bir dosta dokunursan hemen) sen ve çevrendeki dostlar iyileşir. W ile bir noktaya atılır, inişte çevredeki rakipleri havaya savurursun. E ile bir dost şampiyona atılıp ona kalkan verirsin ve kısa süre içinde bir kez daha kullanabilirsin; Xayah'a karşı menzili daha uzundur. R ile hızlanır, dokunduğun ilk rakiplere hasar verip onları büyülersin (charm).",
    "zorluk": "Orta",
    "ogrenme": "W - saldırı - Q - E ile girip çıkma kalıbını, sonra R'yi uzun mesafeli giriş için W ve E ile birleştirmeyi öğren.",
    "tavan": "Usta bir Rakan R ile koşarken E ile rakiplerin arasından dostuna atılıp yolundakileri büyüler, W'yi büyü bitmek üzereyken kullanarak kontrolü uzatır, W animasyonunun yarısında sonraki komutu sıraya koyarak hemen saldırır ve Sıçra ile R ya da W menzilini beklenmedik biçimde uzatır.",
    "guclu": [
-    "Çoklu rakibe havaya kaldırma ve büyüleme",
+    "Çoklu rakibe havaya savurma ve büyüleme",
     "Çok hareketli: W ve E ile girip çıkma",
     "Dostlara kalkan ve iyileştirme",
     "Xayah ile güçlü sinerji"
@@ -219,7 +219,7 @@
      "Q",
      "E"
     ],
-    "aciklama": "R ile hedefe dokun; büyü bitmek üzereyken W ile havaya kaldırarak kontrolü uzat, sonra Q ve E.",
+    "aciklama": "R ile hedefe dokun; büyü bitmek üzereyken W ile havaya savurarak kontrolü uzat, sonra Q ve E.",
     "seviye": "orta",
     "kaynak": 3
    }
@@ -271,13 +271,13 @@
    "kolay": [
     {
      "sampiyon": "Hareketsiz nişancılar",
-     "plan": "W ile havaya kaldırıp R ile büyüle."
+     "plan": "W ile havaya savurup R ile büyüle."
     }
    ]
   },
   "takim_savasi": [
    "R ile birden fazla rakibi büyüle.",
-   "W ile birden fazla rakibi havaya kaldır.",
+   "W ile birden fazla rakibi havaya savur.",
    "E ile dostlarına kalkan ver ve kaç.",
    "Q ile takımını iyileştir."
   ],

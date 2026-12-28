@@ -6,7 +6,7 @@
  "plan": [
   "Pasif: Saldırıların toplam canına göre ek hasar verir. Rakip şampiyonlara hasar verdikçe Edinilmiş Tat yükü biriktirirsin; 3 yükte rakip şampiyonu R ile yutabilirsin.",
   "Q dilini fırlatır: ilk vurulana hasar verip yavaşlatır. Şampiyona değerse eksik canına göre iyileşir ve bir yük eklersin; rakipte zaten 3 yük varsa sersemletir. Dil havadayken R'ye basarsan 3 yüklü rakibi uzaktan yutarsın.",
-  "W dalıp hedef noktada yeniden ortaya çıkarsın; alandaki rakipleri havaya kaldırırsın. En az bir şampiyon vurursan bekleme süresi ve mananın bir kısmı iade edilir. Yuttuğun müttefiği de götürebilirsin.",
+  "W dalıp hedef noktada yeniden ortaya çıkarsın; alandaki rakipleri havaya savurursun. En az bir şampiyon vurursan bekleme süresi ve mananın bir kısmı iade edilir. Yuttuğun müttefiği de götürebilirsin.",
   "E pasif olarak aldığın hasarın bir kısmını biriktirir; bir süre hasar almazsan biriken değer hızla seni iyileştirir. Aktif olarak biriken tüm değeri kalkana çevirirsin.",
   "R bir şampiyonu birkaç saniye yutar. Rakipse 3 yük gerekir ve azami cana göre hasar alır (sen yavaşlar ve yere bağlanırsın). Müttefikse ona kalkan verirsin ve istediğinde çıkabilir."
  ],
@@ -227,7 +227,7 @@
      "plan": "E'nin gri canıyla dürtmeyi karşıla ve Q ile yakala."
     },
     {
-     "sampiyon": "Ağır Yaralar ve yüzde can hasarı",
+     "sampiyon": "Ağır Yara ve yüzde can hasarı",
      "plan": "Gri can ve iyileşme etkin olmaz; R'yi koruma için sakla."
     }
    ],

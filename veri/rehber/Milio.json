@@ -5,7 +5,7 @@
  "kimlik": "Taşıyıcısına menzil, kalkan ve hız veren, R ile müttefiklerinin üzerindeki kontrolü temizleyen ateş çocuk destek.",
  "plan": [
   "Pasif: Yeteneklerin müttefiklere dokununca onları güçlendirir; sonraki hasarları ek patlama hasarı verip hedefi yakar.",
-  "Q bir ateş topu tekmeler; ilk değdiği rakibi geri iter, top arkasına seker ve patlayıp etrafı yavaşlatır. En az bir şampiyona değerse mananın bir kısmı iade edilir.",
+  "Q bir ateş topu tekmeler; ilk değdiği rakibi geri savurur, top arkasına seker ve patlayıp etrafı yavaşlatır. En az bir şampiyona değerse mananın bir kısmı iade edilir.",
   "W müttefik şampiyonları takip eden bir ocak kurar; yakındaki müttefikler ek saldırı menzili ve zamanla can kazanır. Yeniden kullanarak ocağın takip ettiği müttefiği değiştirebilirsin.",
   "E bir müttefiğe kalkan ve hız verir; 2 yükü vardır ve aynı hedefte etkiler birikir.",
   "R yakındaki müttefiklerin üzerindeki etkisizleştirme ve hareketsiz bırakma etkilerini temizler, onları iyileştirir ve inat verir."
@@ -16,7 +16,7 @@
    "tuslar": [
     "Q"
    ],
-   "aciklama": "Taşıyıcına atlayan rakibi Q ile geri it.",
+   "aciklama": "Taşıyıcına atlayan rakibi Q ile geri savur.",
    "seviye": "temel"
   },
   {
@@ -68,7 +68,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Milio, takım arkadaşlarına menzil, kalkan ve iyileşme veren, R'siyle kontrol etkilerini temizleyen bir büyücü destekçidir. Pasifi Ateşli!: yetenekleri dokunduğu müttefikleri ateşler; o müttefikin sonraki hasarı ek hasar verip hedefi yakar. Q bir ateş topu tekmeler; ilk vurduğu rakibi geri itip kısa süre sersemletir, sonra top sekip patlayarak çevresini yavaşlatır. Top bir minyona çarparsa daha uzağa iter ve daha büyük patlar; şampiyona isabet ederse manasının bir kısmı geri gelir. W bir müttefike ya da kendine bir kamp ateşi alanı oluşturur; alan o müttefiki takip eder, iyileştirir ve içindekilere saldırı menzili verir. E iki yükü olan bir kalkan ve hız verir. R çevrendeki müttefikleri iyileştirir, kontrol etkilerinin çoğunu temizler ve onlara kontrol direnci verir.",
+   "ozet": "Milio, takım arkadaşlarına menzil, kalkan ve iyileşme veren, R'siyle kontrol etkilerini temizleyen bir büyücü destekçidir. Pasifi Ateşli!: yetenekleri dokunduğu müttefikleri ateşler; o müttefikin sonraki hasarı ek hasar verip hedefi yakar. Q bir ateş topu tekmeler; ilk vurduğu rakibi geri savurup kısa süre sersemletir, sonra top sekip patlayarak çevresini yavaşlatır. Top bir minyona çarparsa daha uzağa iter ve daha büyük patlar; şampiyona isabet ederse manasının bir kısmı geri gelir. W bir müttefike ya da kendine bir kamp ateşi alanı oluşturur; alan o müttefiki takip eder, iyileştirir ve içindekilere saldırı menzili verir. E iki yükü olan bir kalkan ve hız verir. R çevrendeki müttefikleri iyileştirir, kontrol etkilerinin çoğunu temizler ve onlara kontrol direnci verir.",
    "zorluk": "Kolay",
    "ogrenme": "Q'yu rakip girişlerini engellemek için saklamak, W ile nişancına menzil vermek ve R'yi müttefikin kontrol altındayken kullanmak ilk adımlardır.",
    "tavan": "Usta bir Milio Q'yu Rengar R'si, Kha'Zix zıplaması, Zac E'si ya da Amumu Q'su gibi girişleri tam zamanında keserek boşa çıkarır, Q'yu minyonların içinden rakibe atar, E'nin bir yükünü her zaman yedekte tutar ve Sıçra - R ile uzaktaki müttefiklerini kurtarır.",
@@ -269,7 +269,7 @@
   "takim_savasi": [
    "Taşıyıcının yanında kal.",
    "R ile kontrolleri temizle.",
-   "Q ile dalışçıları geri it.",
+   "Q ile dalışçıları geri savur.",
    "W ile taşıyıcının menzilini artır."
   ],
   "makro": [

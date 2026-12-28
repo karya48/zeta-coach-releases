@@ -8,7 +8,7 @@
   "Q dikenleri patlatır; tohumun yakınında kullanırsan tohum menzilli bir Diken Tüküren'e dönüşür.",
   "W bir tohum eker (2 yük); üstüne basan rakip şampiyonları kısa süre görünür kılar ama yok olur. Minyon/canavar öldürmek ve öldürmeler yük süresini kısaltır.",
   "E sarmaşıklar gönderip köke bağlar; tohumun yakınından geçerse tohum yavaşlatan bir Sarmaşık Kırbacı'na dönüşür.",
-  "R bir çalılık büyütür; hasar verir, 2 saniye sonra sarmaşıklar yukarı fırlayıp havaya kaldırır. Alandaki bitkilerin öfkelenir: süreleri yenilenir, can ve hasar kazanırlar."
+  "R bir çalılık büyütür; hasar verir, 2 saniye sonra sarmaşıklar yukarı fırlayıp havaya savurur. Alandaki bitkilerin öfkelenir: süreleri yenilenir, can ve hasar kazanırlar."
  ],
  "kombolar": [
   {
@@ -38,7 +38,7 @@
     "Q",
     "W"
    ],
-   "aciklama": "E ile köke bağla, R ile havaya kaldır ve bitkilerini öfkelendir, Q-W ile yeni bitkiler ekle.",
+   "aciklama": "E ile köke bağla, R ile havaya savur ve bitkilerini öfkelendir, Q-W ile yeni bitkiler ekle.",
    "seviye": "ileri"
   }
  ],
@@ -53,7 +53,7 @@
   },
   {
    "baslik": "R zamanlaması",
-   "aciklama": "R'nin havaya kaldırması 2 saniye sonra gelir; rakipler köke bağlıyken kullan."
+   "aciklama": "R'nin havaya savurması 2 saniye sonra gelir; rakipler köke bağlıyken kullan."
   },
   {
    "baslik": "Objektif kontrolü",
@@ -72,7 +72,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Zyra, çevresine tohumlar ekip onları savaşan bitkilere dönüştüren bir dikenler büyücüsüdür; destek ve orta koridorda oynanır. Pasifi Diken Bahçesi: zamanla çevrende tohumlar belirir ve kısa süre görüş verir; seviye arttıkça sıklaşır. Rakip şampiyon bir tohuma basarsa tohum yok olur. Q ya da E'yi bir tohumun yakınında kullanırsan tohum bitkiye dönüşür. Q (Ölümcül Dikenler) bir alanda dikenler patlatırsın; tohumdan uzaktan saldıran bir Diken Tükürücü bitkisi çıkar. W (Gür Büyüme) bir noktaya tohum ekersin; birden fazla yükü vardır. E (Kavrayan Kökler) düz bir hat boyunca kökler gönderip vurduğun rakiplere hasar verir ve onları köklersin; tohumdan yakın dövüşen ve yavaşlatan bir Sarmaşık Kırbaçlayıcı bitkisi çıkar. R (Boğan Dikenler) bir alana dev bir diken çalılığı çağırırsın; genişlerken hasar verir, sonunda rakipleri havaya kaldırır. İçindeki bitkiler öfkelenip güçlenir.",
+   "ozet": "Zyra, çevresine tohumlar ekip onları savaşan bitkilere dönüştüren bir dikenler büyücüsüdür; destek ve orta koridorda oynanır. Pasifi Diken Bahçesi: zamanla çevrende tohumlar belirir ve kısa süre görüş verir; seviye arttıkça sıklaşır. Rakip şampiyon bir tohuma basarsa tohum yok olur. Q ya da E'yi bir tohumun yakınında kullanırsan tohum bitkiye dönüşür. Q (Ölümcül Dikenler) bir alanda dikenler patlatırsın; tohumdan uzaktan saldıran bir Diken Tükürücü bitkisi çıkar. W (Gür Büyüme) bir noktaya tohum ekersin; birden fazla yükü vardır. E (Kavrayan Kökler) düz bir hat boyunca kökler gönderip vurduğun rakiplere hasar verir ve onları köklersin; tohumdan yakın dövüşen ve yavaşlatan bir Sarmaşık Kırbaçlayıcı bitkisi çıkar. R (Boğan Dikenler) bir alana dev bir diken çalılığı çağırırsın; genişlerken hasar verir, sonunda rakipleri havaya savurur. İçindeki bitkiler öfkelenip güçlenir.",
    "zorluk": "Orta",
    "ogrenme": "Önce E - W (E isabet etmeden) - W - Q kombosunu, sonra R'yi bitkiler sahadayken kullanmayı öğren. Tohumları yeteneklerden sonra ekmeyi alış.",
    "tavan": "Usta bir Zyra E'yi atar, E isabet etmeden hemen önce tohumu rakibin yanına eker, ardından Q ile uzaktan saldıran bitki çıkarır, iki yakın dövüş bitkisi yerine bir uzak bir yakın bitki dengesini korur, R'yi bitkiler sahadayken ve birden çok rakibe kullanır, R ile Sıçra'yı birleştirerek sürpriz giriş yapar ve bitkileri orman canavarlarına tank olarak kullanır.",
@@ -278,7 +278,7 @@
    ]
   },
   "takim_savasi": [
-   "R ile birden çok rakibi havaya kaldır.",
+   "R ile birden çok rakibi havaya savur.",
    "E ile köklemeye çalış.",
    "Bitkilerle sürekli hasar.",
    "Arka hatta kal."

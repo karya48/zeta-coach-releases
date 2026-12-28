@@ -2,12 +2,12 @@
  "id": "Sion",
  "yama": "26.24",
  "kit": "7abe54ea598de2d6",
- "kimlik": "Öldükten sonra kısa süre dirilen, şarjlı Q ile havaya kaldıran, R ile durdurulamaz şekilde koşan ölümsüz bir tank.",
+ "kimlik": "Öldükten sonra kısa süre dirilen, şarjlı Q ile havaya savuran, R ile durdurulamaz şekilde koşan ölümsüz bir tank.",
  "plan": [
   "Pasif: Öldükten sonra hızla azalan canla kısa süre dirilirsin; saldırıların çok hızlanır, seni iyileştirir ve azami cana göre ek hasar verir.",
-  "Q baltayı şarj eder; bırakınca şarj süresine göre artan hasar verir. En az 1 saniye şarj edersen rakipleri havaya kaldırıp sersemletir.",
+  "Q baltayı şarj eder; bırakınca şarj süresine göre artan hasar verir. En az 1 saniye şarj edersen rakipleri havaya savurup sersemletir.",
   "W pasif olarak birim öldürünce kalıcı azami can kazandırır (şampiyon ve büyük hedeflerde daha çok). Aktif W kalkan verir; birkaç saniye sonra kalkan hâlâ duruyorsa patlatıp azami cana göre hasar verebilirsin.",
-  "E bir şok dalgası atar; hasar verir, yavaşlatır ve zırhı düşürür. Şampiyon olmayan birimleri geri iter; itilen birimin çarptığı rakipler de aynı etkileri alır.",
+  "E bir şok dalgası atar; hasar verir, yavaşlatır ve zırhı düşürür. Şampiyon olmayan birimleri geri savurur; itilen birimin çarptığı rakipler de aynı etkileri alır.",
   "R durdurulamaz şekilde imlecine doğru koşarsın; bir rakip şampiyona veya duvara çarpınca durur, mesafeye göre artan hasar verip yakındakileri sersemletirsin."
  ],
  "kombolar": [
@@ -17,7 +17,7 @@
     "E",
     "Q"
    ],
-   "aciklama": "E ile yavaşlat ve zırhı düşür, Q'yu tam şarj edip havaya kaldır.",
+   "aciklama": "E ile yavaşlat ve zırhı düşür, Q'yu tam şarj edip havaya savur.",
    "seviye": "temel"
   },
   {
@@ -25,7 +25,7 @@
    "tuslar": [
     "E"
    ],
-   "aciklama": "E'yi bir minyona at; minyon geri itilip arkasındaki rakibe çarparsa rakip de hasar alır ve yavaşlar.",
+   "aciklama": "E'yi bir minyona at; minyon geri savrulup arkasındaki rakibe çarparsa rakip de hasar alır ve yavaşlar.",
    "seviye": "orta"
   },
   {
@@ -68,7 +68,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Sion, öldükten sonra bile savaşmaya devam eden ve sınırsız can biriktiren bir tanktır; üst koridorda, bazen ormanda ve destekte oynanır. Pasifi Ölümdeki Şan: öldüğünde kısa süre hızla azalan bir canla yeniden canlanırsın; bu sırada saldırıların çok hızlanır, seni iyileştirir ve hedefin maksimum canına göre ek hasar verir. Q (Kasap Darbesi) şarj edilir; bırakınca önündeki alana vurur. Ne kadar uzun şarj edersen o kadar çok hasar verir ve tam şarjda rakipleri havaya kaldırıp sersemletir. Şarj sırasında hareket edemez ve Sıçra gibi hareket büyülerini kullanamazsın. W (Ruh Ocağı) pasif olarak minyon ve canavar öldürdükçe kalıcı can kazandırır (büyük hedefler ve şampiyonlar daha fazla verir); aktif olarak kalkan kazanırsın ve kısa süre sonra yeniden basarak kalkanı patlatıp çevreye hasar verebilirsin. E (Gürleyiş) bir şok dalgası fırlatır, hasar verir, yavaşlatır ve zırh azaltır; bir minyon ya da canavara çarparsa onu geri iter ve itilen birim çarptığı rakiplere de etki eder. R (Durdurulamaz Saldırı) bir yöne hızlanarak koşarsın, durdurulamazsın; bir şampiyona ya da duvara çarptığında çevredeki rakipleri havaya kaldırır ve yavaşlatırsın.",
+   "ozet": "Sion, öldükten sonra bile savaşmaya devam eden ve sınırsız can biriktiren bir tanktır; üst koridorda, bazen ormanda ve destekte oynanır. Pasifi Ölümdeki Şan: öldüğünde kısa süre hızla azalan bir canla yeniden canlanırsın; bu sırada saldırıların çok hızlanır, seni iyileştirir ve hedefin maksimum canına göre ek hasar verir. Q (Kasap Darbesi) şarj edilir; bırakınca önündeki alana vurur. Ne kadar uzun şarj edersen o kadar çok hasar verir ve tam şarjda rakipleri havaya savurup sersemletir. Şarj sırasında hareket edemez ve Sıçra gibi hareket büyülerini kullanamazsın. W (Ruh Ocağı) pasif olarak minyon ve canavar öldürdükçe kalıcı can kazandırır (büyük hedefler ve şampiyonlar daha fazla verir); aktif olarak kalkan kazanırsın ve kısa süre sonra yeniden basarak kalkanı patlatıp çevreye hasar verebilirsin. E (Gürleyiş) bir şok dalgası fırlatır, hasar verir, yavaşlatır ve zırh azaltır; bir minyon ya da canavara çarparsa onu geri savurur ve itilen birim çarptığı rakiplere de etki eder. R (Durdurulamaz Saldırı) bir yöne hızlanarak koşarsın, durdurulamazsın; bir şampiyona ya da duvara çarptığında çevredeki rakipleri havaya savurur ve yavaşlatırsın.",
    "zorluk": "Orta",
    "ogrenme": "Önce W ile minyon keserek can biriktirmeyi ve E ile yavaşlatıp Q'yu tam şarjla isabet ettirmeyi öğren. W kalkanını doğru zamanda açıp patlatmak sonraki adımdır.",
    "tavan": "Usta bir Sion Q'yu çalıdan ya da sisten şarj ederek rakibin alan göstergesini görmesini engeller, R ile görüş dışından uzun mesafe giriş yapıp hemen Q - W - E ile devam eder, E'yi uzun menzilli bir minyona çarptırarak menzilini uzatır ve pasifinde bile kilit hedefin peşinden gider.",

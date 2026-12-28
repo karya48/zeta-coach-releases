@@ -36,7 +36,7 @@
    "tuslar": [
     "E"
    ],
-   "aciklama": "E tam şarj edilirse rakipleri geri iter; duvara çarpan rakipler sersemler ve ek hasar alır. Rakibin arkasında duvar varken kullan.",
+   "aciklama": "E tam şarj edilirse rakipleri geri savurur; duvara çarpan rakipler sersemler ve ek hasar alır. Rakibin arkasında duvar varken kullan.",
    "seviye": "orta"
   },
   {
@@ -96,7 +96,7 @@
    "ozet": "Briar, her yeteneği can harcayan ama vurdukça iyileşen, kontrolü zor bir ormancı-dalıcıdır. W ile çılgınlığa girer: en yakın rakibe (önce şampiyonlara) kendiliğinden saldırır, saldırı ve hız kazanır. Q ile atlayıp sersemletir, E ile çığlık atıp iter (duvara çarpanı sersemletir) ve R ile haritanın öbür ucuna kafatası tekmeleyip isabet ettiği rakibe uçar. Doğru hedefe girdiğinde durdurulamaz; çılgınlıkta yanlış hedefe kilitlenirse kendini ölüme sürükler.",
    "zorluk": "Zor",
    "ogrenme": "W çılgınlığının en yakın hedefe saldırdığını ve E ile kesilebildiğini öğrenmek en önemli adımdır. Q ile doğru hedefe girmek ve R'yi yalnızca kazanılacak savaşlarda kullanmak ikinci adımdır.",
-   "tavan": "Usta bir Briar W'yi tam olarak hedefin yanında açar ki çılgınlık doğru rakibe kilitlensin, E'yi rakibin havaya kaldırması sırasında doldurup onu duvara iter, R'yi kaçan rakibin varacağı yere atar ve kötü bir girişten E ile çılgınlığı kesip iyileşerek çıkar.",
+   "tavan": "Usta bir Briar W'yi tam olarak hedefin yanında açar ki çılgınlık doğru rakibe kilitlensin, E'yi rakibin havaya savurması sırasında doldurup onu duvara iter, R'yi kaçan rakibin varacağı yere atar ve kötü bir girişten E ile çılgınlığı kesip iyileşerek çıkar.",
    "guclu": [
     "Çok yüksek iyileşme ve sürekli hasar",
     "R ile harita genelinde giriş",
@@ -232,11 +232,11 @@
     "kaynak": 2
    },
    {
-    "ad": "Havaya kaldırma sırasında E",
+    "ad": "Havaya savurma sırasında E",
     "tuslar": [
      "E"
     ],
-    "aciklama": "Rakip seni havaya kaldırırken E'yi doldur; inince onu duvara iterek sersemlet ve güvenle iyileş.",
+    "aciklama": "Rakip seni havaya savururken E'yi doldur; inince onu duvara iterek sersemlet ve güvenle iyileş.",
     "seviye": "ileri",
     "kaynak": 1
    }
@@ -297,7 +297,7 @@
    "zor": [
     {
      "sampiyon": "Rek'Sai",
-     "plan": "Toprağa girip havaya kaldırması girişini keser, R'si iyileşmeni bitirir. Takımına girdiğinde hemen W ile gir; seviye 6 sonrası W'yi müttefik ya da canavar yanında aç."
+     "plan": "Toprağa girip havaya savurması girişini keser, R'si iyileşmeni bitirir. Takımına girdiğinde hemen W ile gir; seviye 6 sonrası W'yi müttefik ya da canavar yanında aç."
     },
     {
      "sampiyon": "Karthus",

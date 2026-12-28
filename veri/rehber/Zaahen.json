@@ -2,10 +2,10 @@
  "id": "Zaahen",
  "yama": "26.24",
  "kit": "643487d5e80d6ae8",
- "kimlik": "Kararlılık yükleri biriktirip dolunca canlanabilen, Q ile iyileşip havaya kaldıran, W ile rakipleri kendine çeken Darkin savaşçısı.",
+ "kimlik": "Kararlılık yükleri biriktirip dolunca canlanabilen, Q ile iyileşip havaya savuran, W ile rakipleri kendine çeken Darkin savaşçısı.",
  "plan": [
   "Pasif: Rakip şampiyonlara saldırı ve yeteneklerle vurdukça Kararlılık yükü kazanırsın; her yük saldırı gücü verir. Kararlılık dolunca daha çok saldırı gücü kazanır ve canlanabilirsin.",
-  "Q sonraki saldırını iki kesiğe çevirir: ek hasar verir ve azami canının bir kısmını iyileştirir. Yeniden kullanınca sonraki saldırın ek hasar verip hedefi havaya kaldırır.",
+  "Q sonraki saldırını iki kesiğe çevirir: ek hasar verir ve azami canının bir kısmını iyileştirir. Yeniden kullanınca sonraki saldırın ek hasar verip hedefi havaya savurur.",
   "W bir yöne saplar; vurduğu rakiplere hasar verip onları kendine çeker ve ek hasar verirsin.",
   "E bir noktaya atılıp etrafını kesersin; kesiğin kenarındaki rakipler daha çok fiziksel hasar ve azami canlarına göre büyü hasarı alır.",
   "R pasif olarak zırh delme verir. Aktif olarak yükselirsin (kullanırken hasar azaltma), sonra aşağı saplayıp hasar verirsin; şampiyonlara verdiğin hasarın bir kısmı kadar iyileşirsin."
@@ -19,7 +19,7 @@
     "Q",
     "AA"
    ],
-   "aciklama": "Q ile iki kesik at ve iyileş, yeniden kullanıp ikinci saldırıyla havaya kaldır.",
+   "aciklama": "Q ile iki kesik at ve iyileş, yeniden kullanıp ikinci saldırıyla havaya savur.",
    "seviye": "temel"
   },
   {
@@ -31,7 +31,7 @@
     "Q",
     "AA"
    ],
-   "aciklama": "W ile rakibi kendine çek, Q'nun iki aşamasıyla vurup havaya kaldır.",
+   "aciklama": "W ile rakibi kendine çek, Q'nun iki aşamasıyla vurup havaya savur.",
    "seviye": "orta"
   },
   {
@@ -43,7 +43,7 @@
     "AA",
     "R"
    ],
-   "aciklama": "E ile atılıp kenar vuruşunu rakibe denk getir, W ile çek, Q ile havaya kaldır ve R ile iyileşerek bitir.",
+   "aciklama": "E ile atılıp kenar vuruşunu rakibe denk getir, W ile çek, Q ile havaya savur ve R ile iyileşerek bitir.",
    "seviye": "ileri"
   }
  ],
@@ -89,9 +89,9 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Zaahen, uzun savaşlarda güçlenen ve ölümden dönebilen bir Darkin dövüşçüsüdür; esas olarak üst koridorda, ayrıca orta koridor ve ormanda oynanır. Pasifi Savaşın Yetiştirilmesi: rakip şampiyonlara yaptığın saldırılar ve yeteneklerin sana Kararlılık yükü verir, her yük saldırı gücünü artırır. Yükler dolunca bonus ikiye katlanır ve ölümcül hasar aldığında belirli aralıklarla diriltme durumuna girip savaşa geri dönersin. Q (Darkin Kılıcı) sonraki saldırın iki kez keser, ek hasar verir ve seni iyileştirir; kısa süre içinde tekrar kullanırsan sonraki saldırın daha fazla hasar verip hedefi havaya kaldırır. Saldırı zamanlayıcısını sıfırladığı için önce saldırı sonra Q kullan. W (Korkunç Dönüş) bir yöne saplama yaparsın; vurduğun rakiplere hasar verip onları kendine çekersin. E (Altın Hücum) bir noktaya atılır ve etrafını biçersin. R (Acı Kurtuluş) havalanıp yere çakılırsın; vurduğun rakiplere hasar verir, iyileşir ve vurduğun her şampiyon için Kararlılık kazanırsın.",
+   "ozet": "Zaahen, uzun savaşlarda güçlenen ve ölümden dönebilen bir Darkin dövüşçüsüdür; esas olarak üst koridorda, ayrıca orta koridor ve ormanda oynanır. Pasifi Savaşın Yetiştirilmesi: rakip şampiyonlara yaptığın saldırılar ve yeteneklerin sana Kararlılık yükü verir, her yük saldırı gücünü artırır. Yükler dolunca bonus ikiye katlanır ve ölümcül hasar aldığında belirli aralıklarla diriltme durumuna girip savaşa geri dönersin. Q (Darkin Kılıcı) sonraki saldırın iki kez keser, ek hasar verir ve seni iyileştirir; kısa süre içinde tekrar kullanırsan sonraki saldırın daha fazla hasar verip hedefi havaya savurur. Saldırı zamanlayıcısını sıfırladığı için önce saldırı sonra Q kullan. W (Korkunç Dönüş) bir yöne saplama yaparsın; vurduğun rakiplere hasar verip onları kendine çekersin. E (Altın Hücum) bir noktaya atılır ve etrafını biçersin. R (Acı Kurtuluş) havalanıp yere çakılırsın; vurduğun rakiplere hasar verir, iyileşir ve vurduğun her şampiyon için Kararlılık kazanırsın.",
    "zorluk": "Orta",
-   "ogrenme": "Önce saldırı - Q - saldırı ritmini ve Q'nun ikinci kullanımıyla havaya kaldırmayı öğren, sonra W ile rakibi çekip E ile yapışmayı öğren. Kararlılık dolmadan tam savaşa girmemeyi alış.",
+   "ogrenme": "Önce saldırı - Q - saldırı ritmini ve Q'nun ikinci kullanımıyla havaya savurmayı öğren, sonra W ile rakibi çekip E ile yapışmayı öğren. Kararlılık dolmadan tam savaşa girmemeyi alış.",
    "tavan": "Usta bir Zaahen W, E ve R'yi birden fazla şampiyona vurarak Kararlılık'ı çok hızlı doldurur, diriltme hazırken agresif savaşlara girer, W ile rakip taşıyıcıyı takımına doğru çeker ve diriltmenin olumsuz etkileri temizleyip yükleri koruduğunu bilerek ikinci yaşamında savaşı çevirir.",
    "guclu": [
     "Diriltme ile ikinci şans",
@@ -139,7 +139,7 @@
    {
     "evre": "Seviye 3-5",
     "yap": [
-     "W ile çek, E ile yapış, Q ile havaya kaldır.",
+     "W ile çek, E ile yapış, Q ile havaya savur.",
      "Rakip yüklerin düşmesini beklerse geri çekil."
     ]
    },
@@ -164,7 +164,7 @@
    },
    {
     "ad": "Q ikinci kullanım",
-    "aciklama": "Q'yu kısa süre içinde tekrar kullanırsan sonraki saldırın havaya kaldırır."
+    "aciklama": "Q'yu kısa süre içinde tekrar kullanırsan sonraki saldırın havaya savurur."
    },
    {
     "ad": "Çoklu yük",
@@ -188,7 +188,7 @@
     "kaynak": 4
    },
    {
-    "ad": "Havaya kaldırma",
+    "ad": "Havaya savurma",
     "tuslar": [
      "AA",
      "Q",
@@ -196,7 +196,7 @@
      "Q",
      "AA"
     ],
-    "aciklama": "Saldırı, Q, saldırı ve tekrar Q ile havaya kaldır.",
+    "aciklama": "Saldırı, Q, saldırı ve tekrar Q ile havaya savur.",
     "seviye": "orta",
     "kaynak": 3
    },
@@ -277,7 +277,7 @@
      "plan": "W ile çek ve E ile yapış."
     },
     {
-     "sampiyon": "Ağır Yaralar",
+     "sampiyon": "Ağır Yara",
      "plan": "Q iyileşmesine güvenme."
     }
    ],
@@ -306,7 +306,7 @@
    },
    {
     "adim": "2. Q ikinci",
-    "hedef": "Q ikinci kullanımla havaya kaldırmayı alıştır."
+    "hedef": "Q ikinci kullanımla havaya savurmayı alıştır."
    },
    {
     "adim": "3. W - E",

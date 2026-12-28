@@ -8,7 +8,7 @@
   "Q yere vurur, azami cana göre hasar verir; yer kısa süre sonra tekrar patlar ve yavaşlatır.",
   "W pasif olarak zırh ve büyü direnci verir (canın düşükken iki kat). Aktif olarak hız kazanır ve etrafında rakip atılmalarını durduran bir alan oluşturursun; durdurulan rakipler yere bağlanır ve yavaşlar.",
   "E bir rakibe hücum edip onu ileri taşırsın; araziye çarparsa sersemler.",
-  "R çekici şarj eder; bırakınca ilk vurulan şampiyonu ve etrafındakileri kendi üslerine doğru fırlatırsın (havadayken hedeflenemezler). Şarjsız vuruş sadece havaya kaldırır."
+  "R çekici şarj eder; bırakınca ilk vurulan şampiyonu ve etrafındakileri kendi üslerine doğru fırlatırsın (havadayken hedeflenemezler). Şarjsız vuruş sadece havaya savurur."
  ],
  "kombolar": [
   {
@@ -34,7 +34,7 @@
    "tuslar": [
     "R"
    ],
-   "aciklama": "Rakip takımın tehlikeli dalıcısını şarjlı R ile üssüne fırlat; savaştan çıkarırsın. Kısa vuruş havaya kaldırma için.",
+   "aciklama": "Rakip takımın tehlikeli dalıcısını şarjlı R ile üssüne fırlat; savaştan çıkarırsın. Kısa vuruş havaya savurma için.",
    "seviye": "ileri"
   }
  ],
@@ -49,7 +49,7 @@
   },
   {
    "baslik": "R iki kullanım",
-   "aciklama": "Şarjlı R rakibi savaştan çıkarır; kısa R ise anında havaya kaldırır. Rakibi öldürmek istiyorsan uzağa fırlatma."
+   "aciklama": "Şarjlı R rakibi savaştan çıkarır; kısa R ise anında havaya savurur. Rakibi öldürmek istiyorsan uzağa fırlatma."
   },
   {
    "baslik": "Kalkanı al",
@@ -68,7 +68,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Poppy, rakiplerin atılımlarını durduran ve onları duvarlara çarpıp sersemleten bir tank dövüşçüdür; üst koridor, orman ve destek rollerinde oynanır. Pasifi Demir Elçi: belirli aralıklarla bir sonraki saldırın kalkanını fırlatır; kalkan hedeften sekip yere düşer ve onu alırsan geçici bir kalkan kazanırsın. Rakip şampiyonlar kalkanın üzerinden geçerek onu yok edebilir. Q çekicini yere vurup hasar verir ve bir alan oluşturur; alan rakipleri yavaşlatır ve kısa süre sonra patlar. W pasif olarak zırh ve büyü direnci verir (canın azken daha fazla); aktif olarak hız kazanır ve çevrendeki rakip atılımlarını durdurursun; durdurulan rakip yavaşlar ve yere çakılır. E hedefe atılıp onu geri iter; bir duvara çarparsa sersemletir. R'ye kısa basarsan önündeki rakipleri kısa mesafeye fırlatırsın; basılı tutup doldurursan rakipleri çok uzağa, takımlarına doğru fırlatırsın.",
+   "ozet": "Poppy, rakiplerin atılımlarını durduran ve onları duvarlara çarpıp sersemleten bir tank dövüşçüdür; üst koridor, orman ve destek rollerinde oynanır. Pasifi Demir Elçi: belirli aralıklarla bir sonraki saldırın kalkanını fırlatır; kalkan hedeften sekip yere düşer ve onu alırsan geçici bir kalkan kazanırsın. Rakip şampiyonlar kalkanın üzerinden geçerek onu yok edebilir. Q çekicini yere vurup hasar verir ve bir alan oluşturur; alan rakipleri yavaşlatır ve kısa süre sonra patlar. W pasif olarak zırh ve büyü direnci verir (canın azken daha fazla); aktif olarak hız kazanır ve çevrendeki rakip atılımlarını durdurursun; durdurulan rakip yavaşlar ve yere çakılır. E hedefe atılıp onu geri savurur; bir duvara çarparsa sersemletir. R'ye kısa basarsan önündeki rakipleri kısa mesafeye fırlatırsın; basılı tutup doldurursan rakipleri çok uzağa, takımlarına doğru fırlatırsın.",
    "zorluk": "Orta",
    "ogrenme": "E'yi rakip duvara yakınken kullanmak, W'yi rakip atılımlarına karşı saklamak ve pasif kalkanını her fırsatta almak ilk adımlardır.",
    "tavan": "Usta bir Poppy R'yi doldurup Sıçra - E ile öncelikli hedefi duvara çarpar, W'yi Irelia, Lee Sin ya da Fiora'nın atılımı sırasında açarak onları yere çakar, pasif kalkanının genellikle duvar yakınına düştüğünü bilip E ile birleştirir ve R'yi nesne savaşlarında rakip ormancıyı uzaklaştırmak için kullanır.",
@@ -94,7 +94,7 @@
    {
     "evre": "Seviye 6",
     "durum": "güçlü",
-    "not": "R ile rakibi uzaklaştırma ya da havaya kaldırma."
+    "not": "R ile rakibi uzaklaştırma ya da havaya savurma."
    },
    {
     "evre": "Orta oyun",
@@ -143,7 +143,7 @@
    },
    {
     "ad": "E duvarı",
-    "aciklama": "E duvara çarptığında sersemletir; açık alanda yalnızca geri iter."
+    "aciklama": "E duvara çarptığında sersemletir; açık alanda yalnızca geri savurur."
    },
    {
     "ad": "Pasif kalkan",

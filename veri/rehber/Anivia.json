@@ -74,7 +74,7 @@
    "ozet": "Anivia, haritanın en güçlü bölge kontrolcülerinden biri olan bir büyücüdür. Q ile uzaktan sersemletir, W ile geçilmez buz duvarı kurar, E ile donmuş rakibe iki kat hasar verir ve R'nin büyüyen fırtınasıyla dalgaları ve rakipleri eritir. Pasifi (yumurta) ona bir ölümü affettirir. Doğru elde, rakip takımın nereye gidebileceğine o karar verir; hareketliliği olmadığı için ise konumu her şeydir.",
    "zorluk": "Zor",
    "ogrenme": "Q'yu doğru anda patlatmak ve Q-E zamanlamasıyla çift hasar vermek ilk adımdır. Duvarı (W) yerinde kullanmak, özellikle atılımları kesmek için kullanmak şampiyonun en zor becerisidir.",
-   "tavan": "Usta bir Anivia rakibin kaçış yolunu duvarla kapatıp Q'ya yürütür, atılımları havada keser, R ve W ile rakibi fırtınasının içine geri iter, iki çift hasarlı E'yi tek bir rotasyona sığdırır ve hedef savaşlarında duvarla rakip takımı ikiye böler.",
+   "tavan": "Usta bir Anivia rakibin kaçış yolunu duvarla kapatıp Q'ya yürütür, atılımları havada keser, R ve W ile rakibi fırtınasının içine geri savurur, iki çift hasarlı E'yi tek bir rotasyona sığdırır ve hedef savaşlarında duvarla rakip takımı ikiye böler.",
    "guclu": [
     "Duvar (W) ile benzersiz bölge kontrolü ve atılım kesme",
     "R ile çok hızlı dalga temizliği ve alan hasarı",
@@ -130,7 +130,7 @@
     "evre": "Seviye 6 sonrası",
     "yap": [
      "R ile dalgayı hızla temizle; manayı izle, manasız Anivia tehdit değildir.",
-     "R + W ile rakibi fırtınaya geri it, ardından çift hasarlı E ve Q."
+     "R + W ile rakibi fırtınaya geri savur, ardından çift hasarlı E ve Q."
     ]
    }
   ],
@@ -192,7 +192,7 @@
      "E",
      "Q"
     ],
-    "aciklama": "R'yi rakibin üzerine bırak, W ile kaçış yolunu kapatıp onu fırtınaya geri it; fırtına tam boyutta dondurur, E çift hasar verir, Q ile sersemlet.",
+    "aciklama": "R'yi rakibin üzerine bırak, W ile kaçış yolunu kapatıp onu fırtınaya geri savur; fırtına tam boyutta dondurur, E çift hasar verir, Q ile sersemlet.",
     "seviye": "ileri",
     "kaynak": 2
    },

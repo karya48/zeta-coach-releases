@@ -7,8 +7,8 @@
   "Pasif: Tüm kaynaklardan ek zırh ve büyü direnci alırsın. Altın harcayarak her yerde eşya üretebilir, kendin ve müttefiklerin için usta işi eşyalar yapabilirsin.",
   "Q yerde bir yarık açar; hasar verip yavaşlatır, ucunda kısa süreli bir kaya sütunu oluşur.",
   "W ileri adım atarken (durdurulamaz) ateş püskürtür; son alevlere yakalanan rakipler Kırılgan olur. Kırılgan rakiplere uygulanan kontrol daha uzun sürer ve ek hasar verir; Ornn'un saldırıları da onları iter.",
-  "E ileri hücum eder; bir araziye çarparsa etraftaki rakipleri havaya kaldıran bir şok dalgası oluşur. Ornn'un sütunlarını ve rakiplerin oluşturduğu araziyi yıkar.",
-  "R sana doğru koşan dev bir lav elementali çağırır; yeniden kullanıp elementale kafa atarsan onu yönlendirip güçlendirirsin ve rakipleri havaya kaldırır."
+  "E ileri hücum eder; bir araziye çarparsa etraftaki rakipleri havaya savuran bir şok dalgası oluşur. Ornn'un sütunlarını ve rakiplerin oluşturduğu araziyi yıkar.",
+  "R sana doğru koşan dev bir lav elementali çağırır; yeniden kullanıp elementale kafa atarsan onu yönlendirip güçlendirirsin ve rakipleri havaya savurur."
  ],
  "kombolar": [
   {
@@ -17,7 +17,7 @@
     "Q",
     "E"
    ],
-   "aciklama": "Q ile sütun oluştur ve E ile sütuna çarp: şok dalgası rakipleri havaya kaldırır.",
+   "aciklama": "Q ile sütun oluştur ve E ile sütuna çarp: şok dalgası rakipleri havaya savurur.",
    "seviye": "temel"
   },
   {
@@ -42,7 +42,7 @@
  "incelikler": [
   {
    "baslik": "Arazi her yerde",
-   "aciklama": "E sadece duvarlara değil Q sütunlarına da çarpar; açık alanda bile Q-E ile havaya kaldırabilirsin."
+   "aciklama": "E sadece duvarlara değil Q sütunlarına da çarpar; açık alanda bile Q-E ile havaya savurabilirsin."
   },
   {
    "baslik": "Kırılgan değeri",
@@ -58,7 +58,7 @@
   }
  ],
  "hatalar": [
-  "E'yi duvarsız ve sütunsuz yerde kullanıp havaya kaldıramamak.",
+  "E'yi duvarsız ve sütunsuz yerde kullanıp havaya savuramamak.",
   "R'yi yönlendirmeyi unutup sadece yavaşlatmak.",
   "Kırılgan etkisini takım kontrolüyle birleştirmemek."
  ],
@@ -69,12 +69,12 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Ornn, kendi duvarlarını yaratıp rakipleri onlara çarparak havaya kaldıran ve eşyalarını her yerde üretebilen bir tanktır; üst koridorda oynanır. Pasifi Yaşayan Demirhane: dükkândan uzaktayken bile eşya üretebilirsin (birkaç saniyelik kanallama ile) ve tüm kaynaklardan ek zırh ve büyü direnci kazanırsın; ayrıca müttefikleri için usta işi eşyalar yapabilirsin. Kırılgan etkisi: W'nin son nefesi ve R rakipleri Kırılgan yapar; Kırılgan rakiplere yapılan kontrol daha uzun sürer ve Ornn'un saldırısı Kırılganı patlatarak maksimum cana bağlı ek hasar verip geri iter. Q bir yarık açar; hasar verip yavaşlatır ve sonunda kısa süreli bir magma sütunu oluşturur. W ileri yürüyerek ateş püskürür; sonunda rakipleri Kırılgan yapar. E ileri atılır; bir duvara (Q sütunu ya da şampiyonların yarattığı arazi dahil) çarparsa çevresindeki rakipleri havaya kaldırır. R uzaktan sana doğru gelen dev bir elemental çağırır; yeniden basıp ona toslayarak yönlendirirsin, vurduğu rakipleri havaya kaldırır ve Kırılgan yapar.",
+   "ozet": "Ornn, kendi duvarlarını yaratıp rakipleri onlara çarparak havaya savuran ve eşyalarını her yerde üretebilen bir tanktır; üst koridorda oynanır. Pasifi Yaşayan Demirhane: dükkândan uzaktayken bile eşya üretebilirsin (birkaç saniyelik kanallama ile) ve tüm kaynaklardan ek zırh ve büyü direnci kazanırsın; ayrıca müttefikleri için usta işi eşyalar yapabilirsin. Kırılgan etkisi: W'nin son nefesi ve R rakipleri Kırılgan yapar; Kırılgan rakiplere yapılan kontrol daha uzun sürer ve Ornn'un saldırısı Kırılganı patlatarak maksimum cana bağlı ek hasar verip geri savurur. Q bir yarık açar; hasar verip yavaşlatır ve sonunda kısa süreli bir magma sütunu oluşturur. W ileri yürüyerek ateş püskürür; sonunda rakipleri Kırılgan yapar. E ileri atılır; bir duvara (Q sütunu ya da şampiyonların yarattığı arazi dahil) çarparsa çevresindeki rakipleri havaya savurur. R uzaktan sana doğru gelen dev bir elemental çağırır; yeniden basıp ona toslayarak yönlendirirsin, vurduğu rakipleri havaya savurur ve Kırılgan yapar.",
    "zorluk": "Orta",
-   "ogrenme": "Q sütununu rakibin arkasına koyup E ile çarptırmak, W ile Kırılgan yapıp saldırıyla patlatmak ve R'yi iki kez kullanarak birden fazla rakibi havaya kaldırmak ilk adımlardır.",
+   "ogrenme": "Q sütununu rakibin arkasına koyup E ile çarptırmak, W ile Kırılgan yapıp saldırıyla patlatmak ve R'yi iki kez kullanarak birden fazla rakibi havaya savurmak ilk adımlardır.",
    "tavan": "Usta bir Ornn R'yi rastgele bir açıdan çağırıp rakipleri şaşırtır, Q - Sıçra - E ile görünmeyen taşıyıcıyı yakalar, W sırasında gelen kontrolleri yok sayar, rakip arazilerini (Anivia duvarı, Jarvan IV arenası) E ile yıkar ve takım arkadaşlarına usta işi eşyalar üretir.",
    "guclu": [
-    "Q - E ile kendi duvarına çarptırarak havaya kaldırma",
+    "Q - E ile kendi duvarına çarptırarak havaya savurma",
     "Kırılgan ile güçlü saldırılar",
     "R ile uzun menzilli toplu kontrol",
     "Eşyaları her yerden üretme"
@@ -144,7 +144,7 @@
    },
    {
     "ad": "Kırılgan",
-    "aciklama": "Kırılgan rakibe saldırın ek hasar verip onu geri iter; kontroller daha uzun sürer."
+    "aciklama": "Kırılgan rakibe saldırın ek hasar verip onu geri savurur; kontroller daha uzun sürer."
    },
    {
     "ad": "E araziler",
@@ -220,7 +220,7 @@
   "otp": [
    {
     "baslik": "Arazi sinerjisi",
-    "aciklama": "Trundle ve Azir gibi arazi yaratan müttefiklerin yapılarına da E ile çarparak havaya kaldırabilirsin.",
+    "aciklama": "Trundle ve Azir gibi arazi yaratan müttefiklerin yapılarına da E ile çarparak havaya savurabilirsin.",
     "kaynak": 2
    },
    {
@@ -235,7 +235,7 @@
    },
    {
     "baslik": "Hasar ayrımı",
-    "aciklama": "E'nin atılımı ve havaya kaldırması hasar verir ama bir rakip yalnızca birinden etkilenir.",
+    "aciklama": "E'nin atılımı ve havaya savurması hasar verir ama bir rakip yalnızca birinden etkilenir.",
     "kaynak": 5
    }
   ],
@@ -257,13 +257,13 @@
    "kolay": [
     {
      "sampiyon": "Hareketsiz tanklar",
-     "plan": "Q - E ile kolayca havaya kaldır."
+     "plan": "Q - E ile kolayca havaya savur."
     }
    ]
   },
   "takim_savasi": [
    "R ile en az iki rakibi hizala.",
-   "Q - E ile taşıyıcıyı havaya kaldır.",
+   "Q - E ile taşıyıcıyı havaya savur.",
    "Kırılganı saldırıyla patlat.",
    "Takımının takip edebileceğinden emin ol."
   ],

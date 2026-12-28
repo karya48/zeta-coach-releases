@@ -7,7 +7,7 @@
   "W ile kum askeri çağırırsın (yükleri vardır). Bir askerin yakınındaki rakibe saldırınca saldırıyı asker yapar.",
   "Q tüm askerlerini hedef noktaya yürütür; geçtikleri rakiplere hasar verip yavaşlatırlar.",
   "E sana kalkan verir ve seni askerlerinden birine atar; yol üstünde bir rakip şampiyona çarparsan durur ve bir asker yükü kazanırsın.",
-  "R ileri hücum eden bir asker duvarı çağırır, rakipleri geri iter ve bir süre yollarını kapatır."
+  "R ileri hücum eden bir asker duvarı çağırır, rakipleri geri savurur ve bir süre yollarını kapatır."
  ],
  "kombolar": [
   {
@@ -329,7 +329,7 @@
    "Önden arkaya savaşta: önünde bir takım arkadaşı tut ve geri adım atarak askerlerle vur.",
    "Giriş rolündeyken kanat açılarını ve görüşü takip et; görüşle rakip arka hattı takımına shuffle'la.",
    "Düellocu rolündeyken kenarda dur ve yalnız kalan rakip nişancıyı hedefle.",
-   "R'yi koruma için de kullan: takımına dalan rakipleri duvarla geri it."
+   "R'yi koruma için de kullan: takımına dalan rakipleri duvarla geri savur."
   ],
   "makro": [
    "Erken oyunda sabırlı ol; Azir'in gücü ilk eşyalar ve seviye 6 ile gelir.",

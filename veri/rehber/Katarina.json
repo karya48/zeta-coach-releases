@@ -168,7 +168,7 @@
    },
    {
     "ad": "R iptali",
-    "aciklama": "R her türlü sert kontrolle (sersemletme, havaya kaldırma, susturma, bastırma) kesilir; rakip kontrolleri harcanmadan R kullanma."
+    "aciklama": "R her türlü sert kontrolle (sersemletme, havaya savurma, susturma, sindirme) kesilir; rakip kontrolleri harcanmadan R kullanma."
    }
   ],
   "kombolar": [
@@ -282,7 +282,7 @@
    "zor": [
     {
      "sampiyon": "Malzahar",
-     "plan": "R'si seni bastırır ve R'ni keser; R'si harcandıktan sonra gir."
+     "plan": "R'si seni sindirir ve R'ni keser; R'si harcandıktan sonra gir."
     },
     {
      "sampiyon": "Lissandra",

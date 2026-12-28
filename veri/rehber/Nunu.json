@@ -6,7 +6,7 @@
  "plan": [
   "Pasif: Willump'ın ve yakındaki bir müttefiğin saldırı ve hareket hızını artırırsın; Willump'ın saldırıları hedefin etrafına hasar verir.",
   "Q Willump'a ısırttırır: minyon ve canavarlara gerçek hasar verip seni iyileştirir; şampiyonlara büyü hasarı verip daha az iyileştirir. Canın azken iyileşme artar.",
-  "W bir kar topu yuvarlarsın; yuvarladıkça büyür ve hızlanır. Şampiyona, büyük canavara veya duvara çarpınca hasar verip havaya kaldırır; mesafeyle artar.",
+  "W bir kar topu yuvarlarsın; yuvarladıkça büyür ve hızlanır. Şampiyona, büyük canavara veya duvara çarpınca hasar verip havaya savurur; mesafeyle artar.",
   "E üç kar topu atar (iki kez daha kullanılabilir); üç topun da değdiği rakipler yavaşlar. Bir süre sonra yavaşlamış yakındaki rakipleri köke bağlarsın.",
   "R birkaç saniye kar fırtınası kanallarsın; içerideki rakipler giderek artan şekilde yavaşlar, sen kalkan kazanırsın. Bitince kanal süresine göre artan hasarla patlar."
  ],
@@ -36,7 +36,7 @@
     "E",
     "R"
    ],
-   "aciklama": "Kar topuyla rakipleri havaya kaldır, E ile köke bağla ve R'yi kanalla; köke bağlı rakipler fırtınadan çıkamaz.",
+   "aciklama": "Kar topuyla rakipleri havaya savur, E ile köke bağla ve R'yi kanalla; köke bağlı rakipler fırtınadan çıkamaz.",
    "seviye": "ileri"
   }
  ],
@@ -70,7 +70,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Nunu ve Willump, dev kartopuyla haritanın her yerinden baskın yapan ve Q'su ile nesneleri garanti altına alan bir orman tankıdır. Pasif Freljord'un Çağrısı: bir rakip şampiyona, büyük canavara ya da yapıya verdiğin ilk hasar sana ve en yüksek saldırı hızına sahip yakın müttefiğe hız ve saldırı hızı verir; etki aktifken Willump'ın saldırıları çevresine de vurur. Q bir birimi ısırır; canavarlara ve minyonlara gerçek hasar, şampiyonlara büyü hasarı verir ve seni iyileştirir (canın azken daha çok). W yuvarladıkça büyüyen ve hızlanan bir kartopu oluşturur; çarptığı rakibe hasar verip onu havaya kaldırır ve sersemletir. Oyunun ilk 15 saniyesinde kullanılamaz. E üç kez kullanılabilen kartopu yağmuru atar; isabet edilen rakipler yavaşlar ve yetenek bittiğinde yakındakiler köklenir. R kanallanan bir alan oluşturur; içindekileri yavaşlatır, sana kalkan verir ve kanallama ne kadar uzun sürerse sonunda o kadar büyük hasar verir. Erken iptal edilebilir ve çalıdan ya da sisten kullanıldığında seni göstermez.",
+   "ozet": "Nunu ve Willump, dev kartopuyla haritanın her yerinden baskın yapan ve Q'su ile nesneleri garanti altına alan bir orman tankıdır. Pasif Freljord'un Çağrısı: bir rakip şampiyona, büyük canavara ya da yapıya verdiğin ilk hasar sana ve en yüksek saldırı hızına sahip yakın müttefiğe hız ve saldırı hızı verir; etki aktifken Willump'ın saldırıları çevresine de vurur. Q bir birimi ısırır; canavarlara ve minyonlara gerçek hasar, şampiyonlara büyü hasarı verir ve seni iyileştirir (canın azken daha çok). W yuvarladıkça büyüyen ve hızlanan bir kartopu oluşturur; çarptığı rakibe hasar verip onu havaya savurur ve sersemletir. Oyunun ilk 15 saniyesinde kullanılamaz. E üç kez kullanılabilen kartopu yağmuru atar; isabet edilen rakipler yavaşlar ve yetenek bittiğinde yakındakiler köklenir. R kanallanan bir alan oluşturur; içindekileri yavaşlatır, sana kalkan verir ve kanallama ne kadar uzun sürerse sonunda o kadar büyük hasar verir. Erken iptal edilebilir ve çalıdan ya da sisten kullanıldığında seni göstermez.",
    "zorluk": "Kolay",
    "ogrenme": "W ile beklenmedik açılardan baskın yapmak, Q ile nesneleri Çarpma ile birlikte almak ve R'yi rakipler köklenmişken kanallamak ilk adımlardır.",
    "tavan": "Usta bir Nunu kartopunu duvarlardan uzak tutup çalılardan ve açılı yollardan rakibin üzerine sürer, kartopu çarparken Sıçra ile açıyı genişletir, E köklemesiyle R kanallamasını uzatır ve Q ile Çarpma'yı birleştirerek nesne çalınmasını imkansız hale getirir.",

@@ -98,7 +98,7 @@
    "zayif": [
     "Seviye 1 zayıf (W ve Doran's Blade hariç)",
     "Kitelenmeye açık",
-    "Ağır Yaralar etkisi W iyileşmesini azaltır",
+    "Ağır Yara etkisi W iyileşmesini azaltır",
     "Geç oyunda ani hasara açık"
    ]
   },
@@ -151,7 +151,7 @@
    "Erken avantajı kartopuna çevir.",
    "R ile kule dalışlarını kolaylaştır.",
    "Yan koridorda 2'ye 1 ve 3'e 1 riskini hesapla.",
-   "Ağır Yaralar karşısında dikkatli ol."
+   "Ağır Yara karşısında dikkatli ol."
   ],
   "takas": [
    {
@@ -264,7 +264,7 @@
      "plan": "E ile yavaşlat ve Q ile yakala."
     },
     {
-     "sampiyon": "Ağır Yaralar kullanan rakipler",
+     "sampiyon": "Ağır Yara kullanan rakipler",
      "plan": "W iyileşmesine güvenme."
     }
    ],

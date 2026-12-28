@@ -5,7 +5,7 @@
  "kimlik": "Üç aşamalı Q atılmaları, sersemleten W'si ve kalkanlı E'siyle akıcı kombolar yapan sürgün kılıç ustası.",
  "plan": [
   "Pasif: Yeteneklerin kılıcını yükler; temel saldırıların bu yükleri harcayarak ek hasar verir. Yetenekler arasına saldırı sıkıştırmak hasarının temelidir.",
-  "Q üç kez kullanılabilir: ilk iki kullanım ileri atılıp hasar verir, üçüncüsü sıçrayıp yere vurarak etraftakileri havaya kaldırır.",
+  "Q üç kez kullanılabilir: ilk iki kullanım ileri atılıp hasar verir, üçüncüsü sıçrayıp yere vurarak etraftakileri havaya savurur.",
   "W etrafına bir enerji patlaması yayıp sersemletir.",
   "E hızla atılıp kısa süreli kalkan kazanırsın.",
   "R kılıcını güçlendirir: saldırı gücü ve yetenek/saldırı menzili kazanırsın. Süre içinde yeniden kullanınca eksik cana göre artan hasarlı bir rüzgar kesiği atarsın."
@@ -21,7 +21,7 @@
     "Q",
     "AA"
    ],
-   "aciklama": "Her Q'dan sonra bir saldırı yap; üçüncü Q ile havaya kaldırıp son saldırıyla bitir.",
+   "aciklama": "Her Q'dan sonra bir saldırı yap; üçüncü Q ile havaya savurup son saldırıyla bitir.",
    "seviye": "temel"
   },
   {
@@ -118,7 +118,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Riven, animasyon iptalleriyle ünlü, hareketli bir üst koridor dövüşçüsüdür. Pasifi Runik Kılıç: yeteneklerin kılıcını yükler; temel saldırıların bu yükleri harcayarak ek hasar verir. Bu yüzden her yetenek arasına bir saldırı sıkıştırmak ana fikirdir. Q (Kırık Kanatlar) kısa sürede üç kez kullanılabilen ileri atılımlı vuruşlardır; üçüncü vuruş çevredeki rakipleri hafifçe havaya kaldırıp iter. W (Ki Patlaması) çevrendeki rakiplere hasar verir ve onları kısa süre sersemletir. E (Cesaret) imleç yönüne kısa bir atılım yapar ve sana kalkan verir; atılım sırasında tüm yeteneklerini kullanabilirsin. R1 (Sürgünün Kılıcı) kılıcını 15 saniyeliğine yeniden birleştirir: saldırı gücü, saldırı menzili ve Q ile W'nin menzili artar. R aktifken bir kez R2 (Rüzgar Kesiği) kullanabilirsin: koni şeklinde, hedefin eksik canına göre artan hasar veren bir mermi.",
+   "ozet": "Riven, animasyon iptalleriyle ünlü, hareketli bir üst koridor dövüşçüsüdür. Pasifi Runik Kılıç: yeteneklerin kılıcını yükler; temel saldırıların bu yükleri harcayarak ek hasar verir. Bu yüzden her yetenek arasına bir saldırı sıkıştırmak ana fikirdir. Q (Kırık Kanatlar) kısa sürede üç kez kullanılabilen ileri atılımlı vuruşlardır; üçüncü vuruş çevredeki rakipleri hafifçe havaya savurup iter. W (Ki Patlaması) çevrendeki rakiplere hasar verir ve onları kısa süre sersemletir. E (Cesaret) imleç yönüne kısa bir atılım yapar ve sana kalkan verir; atılım sırasında tüm yeteneklerini kullanabilirsin. R1 (Sürgünün Kılıcı) kılıcını 15 saniyeliğine yeniden birleştirir: saldırı gücü, saldırı menzili ve Q ile W'nin menzili artar. R aktifken bir kez R2 (Rüzgar Kesiği) kullanabilirsin: koni şeklinde, hedefin eksik canına göre artan hasar veren bir mermi.",
    "zorluk": "Yüksek",
    "ogrenme": "Önce 'Hızlı Q'yu öğren: saldırı - Q - yere tıkla (hareket) - saldırı - Q ... Bu, hem Q hem saldırı animasyonlarını keser. Sonra E ile diğer yeteneklerin animasyonlarını gizlemeyi öğren.",
    "tavan": "Usta bir Riven neredeyse her yeteneği bir diğerinin animasyonunu iptal etmek için kullanır: E - R1 ile R'nin animasyonunu gizler, R2'yi Q3 ile aynı anda kullanır, Hydra'yı saldırı ile Q arasına sıkıştırır ve Q - Q - E - R1 - Sıçra - Q3 gibi uzun mesafeli girişlerle takım savaşlarını başlatır.",
@@ -193,7 +193,7 @@
    },
    {
     "ad": "Q3 ile giriş",
-    "aciklama": "Q3'ün atılımı ve havaya kaldırmasıyla girmek güçlüdür ama Darius gibi rakipler E'leriyle Q3'ü kesebilir."
+    "aciklama": "Q3'ün atılımı ve havaya savurmasıyla girmek güçlüdür ama Darius gibi rakipler E'leriyle Q3'ü kesebilir."
    },
    {
     "ad": "R2 güvencesi",
@@ -281,7 +281,7 @@
      "F",
      "Q3"
     ],
-    "aciklama": "İki Q ile yaklaş, E - R1, Sıçra ve Q3 ile birden fazla rakibi havaya kaldır.",
+    "aciklama": "İki Q ile yaklaş, E - R1, Sıçra ve Q3 ile birden fazla rakibi havaya savur.",
     "seviye": "ileri",
     "kaynak": 4
    }

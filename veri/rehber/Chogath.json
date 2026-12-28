@@ -82,7 +82,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Cho'Gath, her yediği hedefle büyüyen ve kalıcı can kazanan bir tank-büyücüdür. Q ile uzaktan havaya kaldırır, W ile susturur, E ile saldırılarını minyonların arasından geçen dikenlere çevirir ve R (Ziyafet) ile gerçek hasarla rakibi infaz eder. Pasifi her öldürmede can ve mana verdiği için koridorda çok dayanıklıdır. Oyun uzadıkça Ziyafet yükleriyle büyür ve geç oyunda devasa bir ön hat olur.",
+   "ozet": "Cho'Gath, her yediği hedefle büyüyen ve kalıcı can kazanan bir tank-büyücüdür. Q ile uzaktan havaya savurur, W ile susturur, E ile saldırılarını minyonların arasından geçen dikenlere çevirir ve R (Ziyafet) ile gerçek hasarla rakibi infaz eder. Pasifi her öldürmede can ve mana verdiği için koridorda çok dayanıklıdır. Oyun uzadıkça Ziyafet yükleriyle büyür ve geç oyunda devasa bir ön hat olur.",
    "zorluk": "Kolay-Orta",
    "ogrenme": "Q'yu rakibin yürüyeceği yere tahminle atmak, son vuruşları pasif için kendin almak ve R'yi infaz göstergesi göründüğünde kullanmak ilk adımlardır.",
    "tavan": "Usta bir Cho'Gath Q'yu rakip son vuruş yaparken atar, W ile rakibin atılımını ya da kaçışını keser, W - Sıçra ile yakınındaki taşıyıcıyı susturur, R'yi Ejderha ve Baron'u çalmak ya da rakibi infaz etmek için saklar ve Ziyafet yüklerini canavarlardan güvenle toplar.",
@@ -180,7 +180,7 @@
      "AA",
      "R"
     ],
-    "aciklama": "Q ile havaya kaldır, E menziline yürü, saldır, W ile sustur, saldır ve R ile infaz et.",
+    "aciklama": "Q ile havaya savur, E menziline yürü, saldır, W ile sustur, saldır ve R ile infaz et.",
     "seviye": "temel",
     "kaynak": 2
    },
@@ -231,7 +231,7 @@
    },
    {
     "baslik": "Q yavaşlatması kalır",
-    "aciklama": "Rakip havaya kaldırmayı temizlese bile Q'nun yavaşlatması devam eder.",
+    "aciklama": "Rakip havaya savurmayı temizlese bile Q'nun yavaşlatması devam eder.",
     "kaynak": 1
    },
    {

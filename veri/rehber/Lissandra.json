@@ -8,7 +8,7 @@
   "Q ilk değdiği rakipte parçalanır; o rakibe ve arkasındakilere hasar verip yavaşlatır.",
   "W etrafındaki rakipleri köke bağlar.",
   "E bir buz pençesi gönderir; pençe ilerlerken yeniden kullanırsan onun konumuna ışınlanırsın.",
-  "R bir rakip şampiyonu dondurup sersemletir ya da kendine kullanırsan durağanlığa girip eksik canına göre iyileşirsin. Her iki durumda da etrafa hasar veren ve yavaşlatan buz yayılır."
+  "R bir rakip şampiyonu dondurup sersemletir ya da kendine kullanırsan zamanı durdurup eksik canına göre iyileşirsin. Her iki durumda da etrafa hasar veren ve yavaşlatan buz yayılır."
  ],
  "kombolar": [
   {
@@ -39,7 +39,7 @@
    "tuslar": [
     "R"
    ],
-   "aciklama": "Rakipler sana dalınca R'yi kendine kullan: durağanlıkta hasar almazsın, iyileşirsin ve etrafındaki buz rakipleri yavaşlatır.",
+   "aciklama": "Rakipler sana dalınca R'yi kendine kullan: zaman dururken hasar almazsın, iyileşirsin ve etrafındaki buz rakipleri yavaşlatır.",
    "seviye": "orta"
   }
  ],

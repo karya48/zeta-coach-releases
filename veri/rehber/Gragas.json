@@ -7,7 +7,7 @@
   "Pasif: Yetenek kullandığında belirli aralıklarla iyileşirsin.",
   "Q fıçıyı yuvarlar; patlamadan önce ne kadar beklerse hasar ve yavaşlatma o kadar artar. Yeniden kullanarak erken patlatabilirsin.",
   "W gelen hasarı azaltır ve sonraki saldırını azami cana göre alan hasarlı yapar.",
-  "E ileri koşup ilk rakibe çarpar ve yakındakileri havaya kaldırır; bir rakibe çarparsan bekleme süresi kısalır.",
+  "E ileri koşup ilk rakibe çarpar ve yakındakileri havaya savurur; bir rakibe çarparsan bekleme süresi kısalır.",
   "R fıçıyı fırlatır ve patlama alanındaki rakipleri merkezden dışarı savurur."
  ],
  "kombolar": [
@@ -19,7 +19,7 @@
     "W",
     "AA"
    ],
-   "aciklama": "E ile havaya kaldır, Q'yu üstüne at, W'li saldırıyla vur.",
+   "aciklama": "E ile havaya savur, Q'yu üstüne at, W'li saldırıyla vur.",
    "seviye": "temel"
   },
   {

@@ -39,7 +39,7 @@
     "AA",
     "R"
    ],
-   "aciklama": "Darkin formunda W ile havaya kaldır, Q ile azami cana göre hasar ver ve R ile iyileş.",
+   "aciklama": "Darkin formunda W ile havaya savur, Q ile azami cana göre hasar ver ve R ile iyileş.",
    "seviye": "orta"
   }
  ],
@@ -73,7 +73,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Kayn, iki farklı forma dönüşebilen bir orman oyuncusudur. Pasifi ikinci bir deneyim çubuğu gibi çalışır: yakın dövüş şampiyonlara vurdukça kırmızı (Rhaast/Darkin), menzilli şampiyonlara vurdukça mavi (Gölge Suikastçı) küre toplarsın ve hangisinden %50'den fazla toplarsan o forma geçebilirsin. Darkin formu büyü hasarından iyileşir ve Q ile R'si maksimum cana göre hasar verir, W'si havaya kaldırır; uzun savaşlar için bir dövüşçüdür. Gölge Suikastçı formu savaşın ilk saniyelerinde ek hasar verir, E'si hız ve yavaşlatma bağışıklığı sağlar, W'si hareket ederken kullanılır ve R'si daha uzaktan kullanılır; arka hattı öldürmek için bir suikastçıdır. Q bir atılım ve savurma, W bir çizgide hasar ve yavaşlatma, E duvarların içinden yürüme, R ise hasar verdiğin bir rakibin bedenine girip içinden patlamadır.",
+   "ozet": "Kayn, iki farklı forma dönüşebilen bir orman oyuncusudur. Pasifi ikinci bir deneyim çubuğu gibi çalışır: yakın dövüş şampiyonlara vurdukça kırmızı (Rhaast/Darkin), menzilli şampiyonlara vurdukça mavi (Gölge Suikastçı) küre toplarsın ve hangisinden %50'den fazla toplarsan o forma geçebilirsin. Darkin formu büyü hasarından iyileşir ve Q ile R'si maksimum cana göre hasar verir, W'si havaya savurur; uzun savaşlar için bir dövüşçüdür. Gölge Suikastçı formu savaşın ilk saniyelerinde ek hasar verir, E'si hız ve yavaşlatma bağışıklığı sağlar, W'si hareket ederken kullanılır ve R'si daha uzaktan kullanılır; arka hattı öldürmek için bir suikastçıdır. Q bir atılım ve savurma, W bir çizgide hasar ve yavaşlatma, E duvarların içinden yürüme, R ise hasar verdiğin bir rakibin bedenine girip içinden patlamadır.",
    "zorluk": "Orta",
    "ogrenme": "Form seçimini rakip takıma göre yapmak, E ile duvarlardan beklenmedik açılarla baskın yapmak ve R ile hem hasar hem de tehlikeli yeteneklerden kaçmak ilk adımlardır.",
    "tavan": "Usta bir Kayn Q'yu duvara doğru kullanarak atılım animasyonunu kısaltıp hasarını hızlandırır, E içindeyken Sıçra ile duvara girer, kombo yeteneklerini R içinde bekleyip çıkar çıkmaz yeniden kullanır ve formunu rakip takımın yapısına göre seçerek oyunun kalanını şekillendirir.",

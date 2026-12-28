@@ -94,7 +94,7 @@
    {
     "evre": "Seviye 6",
     "durum": "orta",
-    "not": "Q + R ile ormanda çatışmalar için havaya kaldırma; dalgayı ittirip alt ya da üst koridora dolaş."
+    "not": "Q + R ile ormanda çatışmalar için havaya savurma; dalgayı ittirip alt ya da üst koridora dolaş."
    },
    {
     "evre": "Orta oyun",
@@ -119,7 +119,7 @@
    {
     "evre": "Seviye 6",
     "yap": [
-     "Q + R ile havaya kaldırarak ormanda çatışmalara katıl.",
+     "Q + R ile havaya savurarak ormanda çatışmalara katıl.",
      "Dalgayı ittir, sonra alt ya da üst koridora dolaş."
     ]
    },
@@ -235,7 +235,7 @@
    },
    {
     "baslik": "R'nin güçlenmesi",
-    "aciklama": "R her isabet eden şampiyon için toz verir; yeterli toz biriktiğinde bir sonraki R güçlenir: daha geç iner ama daha çok hasar verir, havaya kaldırır ve yavaşlatan bir şok dalgası yayar.",
+    "aciklama": "R her isabet eden şampiyon için toz verir; yeterli toz biriktiğinde bir sonraki R güçlenir: daha geç iner ama daha çok hasar verir, havaya savurur ve yavaşlatan bir şok dalgası yayar.",
     "kaynak": 2
    },
    {

@@ -7,7 +7,7 @@
   "Pasif: Yeteneklerin rakiplere Organik Ayrıştırma yükü koyar; 3 yükte rakip ani gerçek hasar alır.",
   "Q bir plazma oku atar; menzil sonunda, bir hedefe değince veya yeniden kullanınca 90 derece açıyla ikiye bölünür. Bir birimi öldürürse mana iade edilir.",
   "W bir yarık açar; önce hasar verir, sonra patlayıp tekrar hasar verir. 2 yükü vardır.",
-  "E bir alanı patlatır; rakipleri havaya kaldırır, sana çok yakın olanları geri iter.",
+  "E bir alanı patlatır; rakipleri havaya savurur, sana çok yakın olanları geri savurur.",
   "R imleci takip eden bir ışın kanallar; hasar verip yavaşlatır. Yakın zamanda Organik Ayrıştırma hasarı almış rakiplere gerçek hasar verir."
  ],
  "kombolar": [
@@ -37,7 +37,7 @@
     "W",
     "R"
    ],
-   "aciklama": "E ile havaya kaldır, W ile pasif yükü koy ve R'yi kanalla; ışın gerçek hasara döner.",
+   "aciklama": "E ile havaya savur, W ile pasif yükü koy ve R'yi kanalla; ışın gerçek hasara döner.",
    "seviye": "ileri"
   }
  ],
@@ -56,7 +56,7 @@
   },
   {
    "baslik": "E iki etki",
-   "aciklama": "E yakındaki rakipleri iter, uzaktakileri havaya kaldırır; kaçarken üstüne gelen rakibe kullan."
+   "aciklama": "E yakındaki rakipleri iter, uzaktakileri havaya savurur; kaçarken üstüne gelen rakibe kullan."
   }
  ],
  "hatalar": [
@@ -71,7 +71,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Vel'Koz, uzun menzilli beceri atışlarıyla dürten ve gerçek hasar veren bir büyücüdür; orta koridorda ve destekte oynanır. Pasifi Organik Ayrıştırma: yeteneklerin rakiplere yük koyar; üç yükte hedef patlar ve gerçek hasar alır. Q (Plazma Bölünmesi) düz bir ışın atar; azami menzilde ya da bir rakibe çarptığında (ya da tekrar basarsan) dik açıyla iki parçaya ayrılır. İsabet eden rakipler hasar alır ve yavaşlar; Q ile birim öldürürsen mana yenilersin. W (Boşluk Yarığı) bir çizgide yarık açar; önce, sonra kısa gecikmeyle ikinci kez hasar verir ve iki yük uygulayabilir. E (Tektonik Bozulma) kısa gecikmeden sonra bir alanı patlatır; rakipleri havaya kaldırır, sana yakınsa onları geri iter. R (Yaşam Formu Parçalama Işını) yönlendirebildiğin uzun bir ışın kanalize eder; sürekli hasar verir ve yük uygular. Pasifle 'Araştırılmış' rakipler R'den gerçek hasar alır.",
+   "ozet": "Vel'Koz, uzun menzilli beceri atışlarıyla dürten ve gerçek hasar veren bir büyücüdür; orta koridorda ve destekte oynanır. Pasifi Organik Ayrıştırma: yeteneklerin rakiplere yük koyar; üç yükte hedef patlar ve gerçek hasar alır. Q (Plazma Bölünmesi) düz bir ışın atar; azami menzilde ya da bir rakibe çarptığında (ya da tekrar basarsan) dik açıyla iki parçaya ayrılır. İsabet eden rakipler hasar alır ve yavaşlar; Q ile birim öldürürsen mana yenilersin. W (Boşluk Yarığı) bir çizgide yarık açar; önce, sonra kısa gecikmeyle ikinci kez hasar verir ve iki yük uygulayabilir. E (Tektonik Bozulma) kısa gecikmeden sonra bir alanı patlatır; rakipleri havaya savurur, sana yakınsa onları geri savurur. R (Yaşam Formu Parçalama Işını) yönlendirebildiğin uzun bir ışın kanalize eder; sürekli hasar verir ve yük uygular. Pasifle 'Araştırılmış' rakipler R'den gerçek hasar alır.",
    "zorluk": "Orta",
    "ogrenme": "Önce Q'yu düz değil açılı atarak bölünen parçalarla vurmayı, sonra E > W > Q ile pasifi tetiklemeyi öğren. R'yi kullanırken hareketsiz kaldığını unutma.",
    "tavan": "Usta bir Vel'Koz Q'yu açılı atarak azami menzilin ötesine ulaşır, Q'yu rakip menzil dışına çıktığını düşündüğü anda bölerek vurur, E > W > Q > R ile tam saldırıda pasifi birkaç kez tetikler, R'yi bitirici ve tank eritici olarak kullanır ve E'yi kendi yakınına atarak dalışçıları uzaklaştırır.",
@@ -79,7 +79,7 @@
     "Çok uzun menzilli dürtme",
     "Pasifle gerçek hasar (tanklara karşı iyi)",
     "R ile yüksek alan hasarı",
-    "E ile havaya kaldırma"
+    "E ile havaya savurma"
    ],
    "zayif": [
     "Hareketsiz",
@@ -150,7 +150,7 @@
    },
    {
     "ad": "E yakında",
-    "aciklama": "Kendine yakın atılan E rakipleri geri iter."
+    "aciklama": "Kendine yakın atılan E rakipleri geri savurur."
    },
    {
     "ad": "R sırasında",
@@ -190,7 +190,7 @@
      "W",
      "AA"
     ],
-    "aciklama": "E ile havaya kaldır, hemen W, Q ve R; R bitince W ve saldırı.",
+    "aciklama": "E ile havaya savur, hemen W, Q ve R; R bitince W ve saldırı.",
     "seviye": "orta",
     "kaynak": 3
    },
@@ -258,7 +258,7 @@
   },
   "takim_savasi": [
    "Uzaktan Q ve W ile dürt.",
-   "E ile birden fazla rakibi havaya kaldır.",
+   "E ile birden fazla rakibi havaya savur.",
    "R'yi toplu rakiplere güvenli konumdan kullan.",
    "Dalışçılara karşı E'yi sakla."
   ],

@@ -7,7 +7,7 @@
   "Pasif: Yakındaki rakip şampiyonlara doğru hareket ederken hız kazanırsın.",
   "Q kısa bir takla atarsın; sonraki saldırın ek hasar verir.",
   "W pasif olarak aynı rakibe ardışık her üçüncü saldırı veya yeteneğin azami cana göre gerçek hasar verir.",
-  "E bir ok atar; rakibi geri itip hasar verir. Rakip bir araziye çarparsa ek hasar alır ve sersemler.",
+  "E bir ok atar; rakibi geri savurup hasar verir. Rakip bir araziye çarparsa ek hasar alır ve sersemler.",
   "R saldırı gücü kazanırsın; hasar verdiğin bir şampiyon ölürse süre uzar. Süre boyunca pasif hızın artar, Q'nun bekleme süresi kısalır ve takla kısa süre görünmezlik verir."
  ],
  "kombolar": [
@@ -86,7 +86,7 @@
  ],
  "derin": {
   "potansiyel": {
-   "ozet": "Vayne, gerçek hasarla tankları eriten ve yuvarlanarak görünmez olan bir avcı nişancıdır; alt ve üst koridorda oynanır. Pasifi Gece Avcısı: yakındaki rakip şampiyonlara doğru giderken hız kazanırsın. Q (Yuvarlanma) kısa bir mesafe yuvarlanır; sonraki saldırın ek hasar verir ve saldırı zamanlayıcın sıfırlanır. W (Gümüş Oklar) aynı hedefe art arda üçüncü saldırın ya da yeteneğin maksimum cana bağlı ek gerçek hasar verir. E (Kınama) hedefi geri iten bir ok atar; hedef bir duvara ya da yapıya çarparsa sersemler. E de bir Gümüş Ok yükü uygular. R (Son Saat) bir süre ek saldırı gücü kazanır, pasifinin hızı katlanır, Q'nun bekleme süresi kısalır ve her Q seni kısa süre görünmez yapar.",
+   "ozet": "Vayne, gerçek hasarla tankları eriten ve yuvarlanarak görünmez olan bir avcı nişancıdır; alt ve üst koridorda oynanır. Pasifi Gece Avcısı: yakındaki rakip şampiyonlara doğru giderken hız kazanırsın. Q (Yuvarlanma) kısa bir mesafe yuvarlanır; sonraki saldırın ek hasar verir ve saldırı zamanlayıcın sıfırlanır. W (Gümüş Oklar) aynı hedefe art arda üçüncü saldırın ya da yeteneğin maksimum cana bağlı ek gerçek hasar verir. E (Kınama) hedefi geri savuran bir ok atar; hedef bir duvara ya da yapıya çarparsa sersemler. E de bir Gümüş Ok yükü uygular. R (Son Saat) bir süre ek saldırı gücü kazanır, pasifinin hızı katlanır, Q'nun bekleme süresi kısalır ve her Q seni kısa süre görünmez yapar.",
    "zorluk": "Yüksek",
    "ogrenme": "Önce saldırı - Q - saldırı ile saldırı sıfırlamasını ve üç vuruşluk Gümüş Ok ritmini öğren. E'yi duvara itme ya da tehlikeden kaçma için sakla.",
    "tavan": "Usta bir Vayne Q'yu duvara doğru kullanarak yuvarlanma animasyonunu kısaltır, saldırı merminin çıktığı anda Q basarak saldırıyı keser, saldırı - Q - saldırı - E ile anında gerçek hasar tetikler, E'den hemen sonra Sıçra ile hedefin arkasına geçip onu duvara iter ve R + Q görünmezliğiyle rakip taşıyıcının arkasına geçer.",
