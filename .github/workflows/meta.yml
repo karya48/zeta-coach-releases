@@ -1,10 +1,5 @@
 name: Meta topla
 
-# Her 3 saatte bir birden çok sunucunun (EUW, KR, NA, EUNE, TR) dereceli maçlarını toplayıp veri/ klasörüne kaydeder.
-# Lig grupları sırayla toplanır (tek Riot anahtarının limiti bölünmesin diye): dört turun ikisi üst lig
-# (Master, Grandmaster, Challenger), biri normal lig (Altın–Elmas), biri alt lig (Demir–Gümüş).
-# Riot anahtarı depo ayarlarındaki gizli değişkenden (RIOT_API_KEY) gelir; hiçbir dosyaya yazılmaz.
-# Toplayıcı (arac/zc-toplayici) kaynak depodan derlenip buraya otomatik kopyalanır.
 on:
   schedule:
     - cron: "17 */3 * * *"
@@ -16,8 +11,6 @@ on:
       lig:
         description: "Lig grubu (boşsa saate göre sıradaki): ust / normal / alt"
         default: ""
-  # Not: her sürümde toplayıcı yeniden derlendiği için "push" tetiklemesi kaldırıldı; aksi halde her yayın
-  # Riot anahtarını uzun süre meşgul edip Topluluk doğrulamasında "Riot API 429" hatasına yol açıyordu.
 
 permissions:
   contents: write
@@ -66,7 +59,7 @@ jobs:
           git commit -m "Meta güncellendi (${{ steps.lig.outputs.lig }})" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
       - name: Sonraki turu başlat (zincir)
-        if: success() && github.event_name != 'schedule' # iptal edilen ya da hata veren tur zinciri sürdürmez
+        if: success() && github.event_name != 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
           ZINCIR: ${{ inputs.zincir || '0' }}
