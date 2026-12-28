@@ -1,6 +1,6 @@
 {
-  "version": "2.2.86",
+  "version": "2.2.87",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6586a026cdc02943401877cd5d156be109e5bf34e3f54562a3d616c4fdcc8321",
-  "notes": "Yapay zekâ cevaplarının ve canlı item önerilerinin altına 👍/👎 eklendi. 👎 dediğinde nedenini seçebilirsin; bu geri bildirimler ortak havuzda toplanır ve yanlış önerileri hızla düzeltmemizi sağlar. Ortak havuzu Ayarlar'dan istediğin zaman kapatabilirsin."
+  "sha256": "a659366c38c359517ecc905a95443f67dd73e32586421a09f536a8695bf6a67b",
+  "notes": "Durumsal item önerileri artık yüksek lig maçlarının gerçek sonuçlarını da kullanıyor: rakip takım büyü hasarı ağırlıklıyken, çok iyileşirken ya da iki tank varken hangi itemin gerçekten daha çok kazandırdığına bakılıyor. Veri her yamada kendiliğinden yenilenir; birkaç gün içinde doldukça öneriler buna göre şekillenecek."
 }
