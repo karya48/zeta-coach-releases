@@ -2,5 +2,5 @@
   "version": "2.2.84",
   "exe": "yayin/ZetaCoach.exe",
   "sha256": "c89e58e5be325eb46b719e6725b917c54f633635b365d627c4c4c4703cabd121",
-  "notes": "Item Setleri sekmesinde Zeta Coach seti artık başka uygulamaların (Buildzcrank, iTero vb.) setlerinin önünde, listenin en başında durur. Mağaza da yine en son kullandığın sekmeyle açılır."
+  "notes": "Item Setleri sekmesinde Zeta Coach seti artık listenin en başında durur."
 }
