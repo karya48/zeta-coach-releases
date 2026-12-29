@@ -1,0 +1,338 @@
+{
+ "id": "Lux",
+ "yama": "26.24",
+ "kit": "e605e463508518ca",
+ "kimlik": "A light mage who roots two enemies with her light binding and bursts from range with her R laser.",
+ "plan": [
+  "Passive: Your damaging abilities charge the target with energy for a few seconds; your next attack detonates this energy for bonus magic damage.",
+  "Q roots and damages the first two enemies hit.",
+  "W throws her wand; it shields allies it passes through on the way out and on the way back.",
+  "E creates a field of light; it slows and reveals. It detonates when it expires or when recast.",
+  "R fires a long-range beam along a line."
+ ],
+ "kombolar": [
+  {
+   "ad": "Classic combo",
+   "tuslar": [
+    "Q",
+    "E",
+    "R",
+    "AA"
+   ],
+   "aciklama": "Root with Q, throw E on top and detonate it, finish with R, detonate the passive with an attack.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Poke",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "Hit from range with E and detonate the passive with an attack if you can get in range.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long-range finish",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Send R at a low-health enemy fleeing across the map; it has long range and charges fast.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q two targets",
+   "aciklama": "Q roots the first two enemies; if a minion gets in the way the enemy can still be rooted, but the minion is the first target."
+  },
+  {
+   "baslik": "Passive detonation",
+   "aciklama": "Attacking after every ability gets you the passive damage; detonate it if your range allows."
+  },
+  {
+   "baslik": "Passive with R",
+   "aciklama": "R also applies and consumes the passive; deal full damage to a rooted enemy with E, R and an attack."
+  },
+  {
+   "baslik": "Shield on return",
+   "aciklama": "W also shields on its way back; throw the wand so it passes over your allies."
+  }
+ ],
+ "hatalar": [
+  "Missing Q and losing your position.",
+  "Firing R before the enemy is rooted and missing.",
+  "Forgetting to detonate the passive."
+ ],
+ "guc": [
+  "Level 6: long-range kills with Q-E-R.",
+  "Burst with the first ability power item.",
+  "Mid game: poke and picks."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lux is an artillery mage who deals burst damage from long range with a root, a slow and a very long-range R laser; she is played in the mid lane and as a support. Her passive is Illumination: her damaging abilities place a mark on the enemy; your attack or R detonates this mark for bonus magic damage. Q fires a ball of light that roots up to two enemies; its effect on the second target is weaker. W throws her wand; it shields allies (and herself) it touches on the way out and back. E throws a ball of light to an area, slowing and revealing around it; you detonate it by pressing it again or when it expires. R fires a very long beam after a short wind-up; it detonates and refreshes the marks on the enemies it hits.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are rooting with Q to guarantee E and R, detonating the passive with an attack after every ability, and playing from range.",
+   "tavan": "A master Lux casts R after slowing with E and detonates E before the R beam hits to trigger her passive twice, repositions with Flash during R, throws W in her escape direction so the shield returns faster, and controls brushes with E.",
+   "guclu": [
+    "Very long-range burst damage",
+    "Root and two targets with Q",
+    "Team shield with W",
+    "Vision and zone control with E"
+   ],
+   "zayif": [
+    "No mobility",
+    "Defenseless if she misses her abilities",
+    "Very weak against ambushes",
+    "High mana cost"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Poke with E and Q."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "One-combo kills with Q - E - R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Long-range kills and picks with R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Long-range poke and zone control at objectives."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke with E and attacks; control brushes with E.",
+     "Throw Q so it cuts off the enemy's escape route."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade with Q - attack - E - attack; detonate E before the second attack hits.",
+     "Play at long range; watch out for ambushes."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Root with Q, full combo with E and R.",
+     "Use R to finish distant low-health enemies."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear waves with E but watch your mana.",
+   "Finish low-health enemies in the side lanes with R.",
+   "Provide vision by controlling brushes with E.",
+   "Poke from range at objectives."
+  ],
+  "takas": [
+   {
+    "ad": "Passive detonation",
+    "aciklama": "Detonate the mark by landing an attack after every ability; R also detonates and refreshes the mark."
+   },
+   {
+    "ad": "E - R",
+    "aciklama": "Slow with E, fire R right away and detonate E after R hits to trigger the passive twice."
+   },
+   {
+    "ad": "W direction",
+    "aciklama": "When escaping, throw W in your escape direction; the returning shield reaches you faster."
+   },
+   {
+    "ad": "Q two targets",
+    "aciklama": "Q roots at most two enemies; its effect on the second target is weaker."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q, attack and E right away; attack, and detonate E before the attack hits.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Maximum damage",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "R",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q - attack, E - R right away, two attacks, and detonate E before the second attack hits.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Closing distance with Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "R",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, close in with Flash right away, E - R; detonate E during R and attack.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "In danger",
+    "tuslar": [
+     "Q",
+     "E",
+     "R",
+     "F",
+     "E"
+    ],
+    "aciklama": "Q - E - R right away, escape with Flash during the R animation and detonate E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Flash during R",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "You can use Flash while R is charging.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R mark refresh",
+    "aciklama": "When R is used, the mark duration on nearby marked enemies is refreshed.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Spell shields",
+    "aciklama": "A spell shield prevents R from detonating the mark but doesn't block the passive damage detonated by an attack.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E vision",
+    "aciklama": "E reveals the area it's in while flying and while sitting; you can check two brushes at once.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R warning",
+    "aciklama": "A red targeting beam appears before R; enemies can sidestep it.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Assassins",
+     "plan": "You have no mobility; save Q to protect yourself."
+    },
+    {
+     "sampiyon": "Mobile opponents",
+     "plan": "They dodge your abilities; throw Q after their dashes."
+    },
+    {
+     "sampiyon": "Hard-engage supports",
+     "plan": "Play at range and protect yourself with W."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile mages",
+     "plan": "Poke them with your long range."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay in the backline and poke from range.",
+   "Root priority targets with Q.",
+   "Shield your team with W.",
+   "Hit several enemies with R."
+  ],
+  "makro": [
+   "Finish low-health enemies across the map with R.",
+   "Provide vision with E.",
+   "Control zones from range at objectives."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Passive",
+    "hedef": "Practice detonating the passive with an attack after every ability in the Practice Tool."
+   },
+   {
+    "adim": "2. E - R",
+    "hedef": "Practice the E - R - E timing."
+   },
+   {
+    "adim": "3. Q",
+    "hedef": "Practice throwing Q into the enemy's escape route."
+   },
+   {
+    "adim": "4. R - Flash",
+    "hedef": "Practice repositioning with Flash during R."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on playing at range and managing mana."
+   }
+  ],
+  "hatalar": [
+   "Missing Q and being left defenseless.",
+   "Forgetting to detonate the passive.",
+   "Getting caught in ambushes.",
+   "Spending mana on waveclear."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lux",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lux"
+   },
+   {
+    "ad": "League of Legends Wiki: Lux Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lux/Strategy"
+   },
+   {
+    "ad": "Mobalytics: Lux combos",
+    "url": "https://mobalytics.gg/lol/champions/lux/combos"
+   },
+   {
+    "ad": "MGG: Lux",
+    "url": "https://us.millenium.gg/games/game-18/entity-2715"
+   },
+   {
+    "ad": "Lighting Your Way to Challenger: Lux Guide (EarlyGame)",
+    "url": "https://earlygame.com/lol/lol-lux-guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "75098bd472c40f38",
+ "cevirmen": "claude"
+}

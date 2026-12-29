@@ -1,0 +1,341 @@
+{
+ "id": "Lulu",
+ "yama": "26.24",
+ "kit": "0ad9d17088baf6c8",
+ "kimlik": "A support who empowers her carry with her fairy companion Pix, turns enemies into critters and makes an ally giant with R.",
+ "plan": [
+  "Passive: When the champion Pix follows attacks, Pix fires extra energy bolts; the bolts can be blocked by other units.",
+  "Q throws a piercing lance separately from Lulu and from Pix; it deals damage and slows.",
+  "W used on an ally gives speed and attack speed; used on an enemy it briefly turns them into a harmless critter.",
+  "E used on an ally sends Pix to them and, if it's a champion, gives a shield; used on an enemy, Pix sticks to them, deals damage and reveals them.",
+  "R makes an ally giant: enemies around them are knocked up, the ally gains bonus health and slows those around them."
+ ],
+ "kombolar": [
+  {
+   "ad": "Long-range Q",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Stick Pix to the enemy with E, then throw Q: Pix's lance comes out from next to the enemy and is sure to hit.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Breaking a dive",
+   "tuslar": [
+    "W",
+    "R"
+   ],
+   "aciklama": "Turn the enemy diving your carry into a critter with W, make your carry giant with R and knock up those around them.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Empowering the carry",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Give your attacking carry a shield and Pix with E, and increase their attack speed with W.",
+   "seviye": "temel"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "W's two sides",
+   "aciklama": "Whether to use W to empower your carry or to neutralize an enemy is your most important decision; save it for the enemy against diving assassins."
+  },
+  {
+   "baslik": "Q from Pix",
+   "aciklama": "When Pix sticks to an enemy, Q's second lance comes out from there; guaranteed damage from long range."
+  },
+  {
+   "baslik": "R timing",
+   "aciklama": "Use R before your ally's health runs out; the bonus health and knock-up together save lives."
+  },
+  {
+   "baslik": "Pix bolts",
+   "aciklama": "Pix's bolts can be blocked; giving Pix to your carry among minions can lower the damage."
+  }
+ ],
+ "hatalar": [
+  "Spending W on the carry and failing to stop the diving assassin.",
+  "Using R after the ally has died.",
+  "Wasting E when there's no enemy."
+ ],
+ "guc": [
+  "Early game: poke with Q and E.",
+  "Level 6: protecting the carry with R.",
+  "Synergy with a hypercarry in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lulu is a mage support who empowers her teammates and neutralizes enemies. Passive: her fairy companion Pix fires homing magic bolts at the target when the champion it follows attacks an enemy; these bolts can be blocked by other units. Q fires one bolt each from Lulu and from Pix; it slows enemies, but an enemy takes damage from only one bolt. W used on an ally gives movement and attack speed; used on an enemy it turns them into a harmless critter that can't attack or use abilities (polymorph). E used on an ally gives a shield and Pix goes with them; used on an enemy it deals damage, Pix follows the enemy and reveals them. R enlarges an ally: it gives bonus health and knocks up enemies around them.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are shielding your ally with E and speeding them up with W, saving the W polymorph for dangerous enemies, and using R to save an ally under attack.",
+   "tavan": "A master Lulu throws E at a minion or enemy to cast Q from Pix's position out to a very long range, saves a focused ally by using R and E together, times the W polymorph against diving assassins and empowers attack speed marksmen with W and E.",
+   "guclu": [
+    "Strong protection (E shield, R health, W speed)",
+    "Neutralizing dangerous enemies with the W polymorph",
+    "Poke with Q and Pix",
+    "Strong synergy with attack speed marksmen"
+   ],
+   "zayif": [
+    "Squishy",
+    "Limited kill power on her own",
+    "Can struggle against heavy poke",
+    "Her impact drops if she doesn't save her abilities for the right target"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Poke with Q and Pix."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Saving allies and knock-ups with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Empower and protect your carry."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "Win teamfights by protecting hypercarries."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke the enemy with Q and attacks.",
+     "If the enemy steps up, shield with E or polymorph with W."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Throw E at a minion and poke from long range with Q.",
+     "Save the E shield on yourself for danger."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Save your ally under attack with R.",
+     "Save the W polymorph for assassins."
+    ]
+   }
+  ],
+  "dalga": [
+   "Provide vision and clear the enemy's vision.",
+   "Stay next to your carry and protect them.",
+   "Poke from long range by sending Pix to a minion.",
+   "Stay in the backline in teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "Pix position",
+    "aciklama": "Q is also cast from where Pix is; you can extend Q's range by sending Pix to an ally or an enemy with E."
+   },
+   {
+    "ad": "W choice",
+    "aciklama": "W gives speed to an ally and polymorphs an enemy; save it to neutralize dangerous enemies."
+   },
+   {
+    "ad": "Using E",
+    "aciklama": "Spending E on offense can make you lose an important protection tool."
+   },
+   {
+    "ad": "Pix bolts",
+    "aciklama": "Pix's bolts can be blocked by other units; watch out against enemies behind minions."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Quick trade",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q and E on the enemy right away, attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Aggressive trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E on the enemy and Q right away, attack, polymorph with W and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Protection",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "R and E together to save an ally, Q and W on the enemies.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Engage",
+    "tuslar": [
+     "W",
+     "F",
+     "R",
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Speed yourself up with W, get close with Flash and R on yourself right away; attack, E and Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long poke",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Throw E at a ranged minion and poke from long range with Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q position",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q's angle changes with the cursor position; keeping the cursor close to Lulu and Pix changes the area it covers.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q damages once",
+    "aciklama": "Q's two bolts damage the same enemy only once.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W speed",
+    "aciklama": "W's slow isn't affected by slow resist.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R target",
+    "aciklama": "Use R to strengthen tanks' or fighters' engages, and E to give Pix support to ranged attackers.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Behind minions",
+    "aciklama": "Against an enemy Lulu you can dodge Pix's bolts by hiding behind minions.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Heavy poke supports",
+     "plan": "Position carefully and keep your shield."
+    },
+    {
+     "sampiyon": "Hard engagers",
+     "plan": "Negate their engages with W and R."
+    },
+    {
+     "sampiyon": "Long-range mages",
+     "plan": "Q's range is limited; extend it with Pix."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Assassins",
+     "plan": "Neutralize their engages with the W polymorph and R."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay next to your carry and protect them.",
+   "W polymorph on the diving assassin.",
+   "Save the focused ally with R and knock up the enemies.",
+   "Empower your carry with E and W."
+  ],
+  "makro": [
+   "Stay next to your carry.",
+   "Provide vision control.",
+   "Protect hypercarries in the late game."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Practice sending Pix with E and poking from long range with Q in the Practice Tool."
+   },
+   {
+    "adim": "2. W polymorph",
+    "hedef": "Practice using W at the right time."
+   },
+   {
+    "adim": "3. R rescue",
+    "hedef": "Practice using R and E together."
+   },
+   {
+    "adim": "4. Engage",
+    "hedef": "Practice the W - Flash - R combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on saving your abilities for the right target."
+   }
+  ],
+  "hatalar": [
+   "Spending E on poke and being unable to protect.",
+   "Using the W polymorph on the wrong target.",
+   "Using R too late.",
+   "Staying far from your carry."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lulu Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lulu/Strategy"
+   },
+   {
+    "ad": "An In-Depth Support Guide to Mastering Lulu (Dignitas)",
+    "url": "https://dignitas.gg/articles/guide-to-mastering-lulu"
+   },
+   {
+    "ad": "Mobalytics: Lulu combos",
+    "url": "https://mobalytics.gg/lol/champions/lulu/combos"
+   },
+   {
+    "ad": "Dust em, Pix! In-Depth Lulu guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/577970"
+   },
+   {
+    "ad": "League of Legends Wiki: Lulu",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lulu"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "51c93d5475001d3d",
+ "cevirmen": "claude"
+}
