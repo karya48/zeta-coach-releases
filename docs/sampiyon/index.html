@@ -26,10 +26,12 @@ const T={};
 const set=v=>{document.documentElement.dataset.l=v;document.documentElement.lang=v;document.querySelectorAll('#dil button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)));try{localStorage.setItem('zcDil',v)}catch(e){}};
 let ilk='tr';try{ilk=localStorage.getItem('zcDil')||((navigator.language||'').toLowerCase().startsWith('tr')?'tr':'en')}catch(e){}set(ilk);
 document.getElementById('dil').onclick=e=>{const b=e.target.closest('button[data-v]');if(b)set(b.dataset.v)};
-let pop=null;const kapat=()=>{if(pop){pop.remove();pop=null}};
-document.addEventListener('click',e=>{const b=e.target.closest('.t');kapat();if(!b||!T[b.dataset.t])return;const t=T[b.dataset.t],en=document.documentElement.dataset.l==='en';
-pop=document.createElement('div');pop.id='pop';pop.innerHTML='<b></b><span></span>';pop.querySelector('b').textContent=en?t.en:t.tr;pop.querySelector('span').textContent=t.a[en?1:0];document.body.appendChild(pop);
-const r=b.getBoundingClientRect();pop.style.left=Math.max(8,Math.min(innerWidth-pop.offsetWidth-8,r.left))+'px';pop.style.top=(r.bottom+8+pop.offsetHeight>innerHeight?r.top-pop.offsetHeight-8:r.bottom+8)+'px';e.stopPropagation()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')kapat()});addEventListener('scroll',kapat,{passive:true});
+let pop=null,hedef=null;const kapat=()=>{if(pop){pop.remove();pop=null;hedef=null}};
+const yerlestir=()=>{if(!pop)return;const r=hedef.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight){kapat();return}
+pop.style.left=Math.max(8,Math.min(innerWidth-pop.offsetWidth-8,r.left))+'px';pop.style.top=(r.bottom+8+pop.offsetHeight>innerHeight?r.top-pop.offsetHeight-8:r.bottom+8)+'px'};
+document.addEventListener('click',e=>{const b=e.target.closest('.t');if(pop&&pop.contains(e.target))return;kapat();if(!b||!T[b.dataset.t])return;const t=T[b.dataset.t],en=document.documentElement.dataset.l==='en';
+pop=document.createElement('div');pop.id='pop';pop.setAttribute('role','tooltip');pop.innerHTML='<b></b><span></span>';pop.querySelector('b').textContent=en?t.en:t.tr;pop.querySelector('span').textContent=t.a[en?1:0];document.body.appendChild(pop);
+hedef=b;yerlestir();e.stopPropagation()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')kapat()});addEventListener('scroll',yerlestir,{passive:true});addEventListener('resize',yerlestir);
 const ara=document.getElementById('ara');if(ara)ara.oninput=()=>{const q=ara.value.toLocaleLowerCase('tr');document.querySelectorAll('.izgara a').forEach(a=>a.hidden=!a.dataset.ad.includes(q))};
 </script></body></html>
