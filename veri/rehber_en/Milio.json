@@ -1,0 +1,336 @@
+{
+ "id": "Milio",
+ "yama": "26.24",
+ "kit": "74408d4654a9313a",
+ "kimlik": "A fire boy support who gives his carry range, shields and speed, and cleanses crowd control from his allies with R.",
+ "plan": [
+  "Passive: When your abilities touch allies, they empower them; their next damage deals bonus burst damage and burns the target.",
+  "Q kicks a fireball; it knocks back the first enemy hit, the ball bounces behind them and explodes, slowing the area. If it hits at least one champion, part of the mana is refunded.",
+  "W creates a hearth that follows allied champions; nearby allies gain bonus attack range and health over time. Recast it to change which ally the hearth follows.",
+  "E gives an ally a shield and speed; it has 2 charges and the effects stack on the same target.",
+  "R cleanses disabling and immobilizing effects from nearby allies, heals them and gives tenacity."
+ ],
+ "kombolar": [
+  {
+   "ad": "Breaking a dive",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Knock back the enemy jumping on your carry with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Empowering the carry",
+   "tuslar": [
+    "W",
+    "E",
+    "E"
+   ],
+   "aciklama": "Put the W hearth on your carry (range and healing) and stack both E charges on them.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Crowd control cleanse",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "When the enemy team's big crowd control combo hits your allies, cleanse them all with R.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R timing",
+   "aciklama": "Use R after effects like stuns and roots are applied to your allies; if you press it early, it won't cleanse the next crowd control."
+  },
+  {
+   "baslik": "Range advantage",
+   "aciklama": "The bonus range W gives lets your carry hit safely in lane and during tower sieges."
+  },
+  {
+   "baslik": "Double E",
+   "aciklama": "E's two charges stack on the same target; give both to the ally in danger."
+  },
+  {
+   "baslik": "Q angle",
+   "aciklama": "Q knocks back the first enemy it touches; throwing it at an enemy behind minions doesn't work."
+  }
+ ],
+ "hatalar": [
+  "Using R before the crowd control lands.",
+  "Hitting minions with Q.",
+  "Leaving the W hearth on an ally who is out of the fight."
+ ],
+ "guc": [
+  "Early game: lane sustain with E and W.",
+  "Level 6: crowd control cleanse with R.",
+  "Protecting a hypercarry in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Milio is a mage support who gives his teammates range, shields and healing, and cleanses crowd control effects with his R. His passive is Fired Up!: his abilities fire up the allies they touch; that ally's next damage deals bonus damage and burns the target. Q kicks a fireball; it knocks back and briefly stuns the first enemy hit, then the ball bounces and explodes, slowing the area. If the ball hits a minion it knocks it further and explodes bigger; if it hits a champion part of his mana comes back. W creates a campfire area on an ally or himself; the area follows that ally, heals them and gives attack range to those inside. E gives a shield and speed with two charges. R heals nearby allies, cleanses most crowd control effects and gives them tenacity.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are saving Q to block enemy engages, giving your marksman range with W, and using R while an ally is under crowd control.",
+   "tavan": "A master Milio negates engages like Rengar's R, Kha'Zix's leap, Zac's E or Amumu's Q by interrupting them at exactly the right time, throws Q through minions at the enemy, always keeps one E charge in reserve and saves distant allies with Flash - R.",
+   "guclu": [
+    "Group crowd control cleanse with R",
+    "Range for the marksman with W",
+    "Interrupting engages with Q",
+    "E's two charges"
+   ],
+   "zayif": [
+    "Short range",
+    "Squishy",
+    "Struggles against multi-person dives",
+    "No self-protection tool apart from Q"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Poke with Q but save it for defense."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Crowd control cleanse with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Empower your carry with W and E."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "Win teamfights with R against crowd-control-heavy teams."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Don't waste Q on random poke; keep it ready for enemy engages.",
+     "Stay behind your marksman."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade: E, Q, attack, W, attack, E and attacks.",
+     "Give your marksman range with W so they can hit the tower from afar."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Use R while your marksman is under crowd control.",
+     "Keep one E charge in reserve."
+    ]
+   }
+  ],
+  "dalga": [
+   "Increase your marksman's range with W so they can hit the tower from afar.",
+   "Provide vision.",
+   "Stay next to your carry.",
+   "Stay in the backline in teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "Q defense",
+    "aciklama": "Q is your only real defensive tool; keep it for enemy engages."
+   },
+   {
+    "ad": "W range",
+    "aciklama": "The range W gives is often more valuable than the healing; turn it on when your carry can use the range advantage."
+   },
+   {
+    "ad": "E charges",
+    "aciklama": "Don't waste both charges for no reason; keep one in reserve. The speed is as important as the shield."
+   },
+   {
+    "ad": "R timing",
+    "aciklama": "R's cleanse is applied instantly; use it the moment the enemy crowd control lands."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E, Q, attack, W, attack, E and attacks.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Empower yourself",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E on yourself, R, W and Q.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash rescue",
+    "tuslar": [
+     "F",
+     "R",
+     "Q",
+     "E",
+     "W",
+     "E"
+    ],
+    "aciklama": "R on allies with Flash, then Q, E, W and E.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash Q rescue",
+    "tuslar": [
+     "F",
+     "Q",
+     "R",
+     "E",
+     "E",
+     "W"
+    ],
+    "aciklama": "Save the team with Flash Q, R, two Es and W.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q delay",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "You can't use other abilities during Q's delay; adjust your timing accordingly.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Interrupting engages",
+    "aciklama": "Q can fully block predictable engages like Rengar's R, Kha'Zix's leap, Zac's E or Amumu's Q.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q through minions",
+    "aciklama": "If Q hits a minion it knocks it further and explodes bigger; throwing Q through minions makes it harder for the enemy to escape.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W range persists",
+    "aciklama": "W's range increase lasts its full duration even if the ally leaves the area.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R under crowd control",
+    "aciklama": "R can't be used while you're under crowd control that prevents casting; use it before the crowd control.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Pyke",
+     "plan": "Watch out for his Q; you can interrupt his E with Q but you have to be fast."
+    },
+    {
+     "sampiyon": "Leona",
+     "plan": "Answer her E with Q and her R with R."
+    },
+    {
+     "sampiyon": "Multi-person dives",
+     "plan": "Q stops only one enemy; watch your positioning."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Crowd-control-heavy teams",
+     "plan": "Cleanse the crowd control with R."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay next to your carry.",
+   "Cleanse the crowd control with R.",
+   "Knock back divers with Q.",
+   "Increase your carry's range with W."
+  ],
+  "makro": [
+   "Stay next to your carry.",
+   "Provide vision control.",
+   "Pick him against crowd-control-heavy teams."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q",
+    "hedef": "Practice throwing Q through minions in the Practice Tool."
+   },
+   {
+    "adim": "2. W",
+    "hedef": "Practice attaching W to the carry."
+   },
+   {
+    "adim": "3. R timing",
+    "hedef": "Practice using R the moment crowd control lands."
+   },
+   {
+    "adim": "4. Flash - R",
+    "hedef": "Practice the Flash - R combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on saving Q to interrupt engages."
+   }
+  ],
+  "hatalar": [
+   "Spending Q on poke and being open to engages.",
+   "Wasting both E charges at once.",
+   "Using R before the crowd control or too late.",
+   "Staying far from your carry."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Milio",
+    "url": "https://wiki.leagueoflegends.com/en-us/Milio"
+   },
+   {
+    "ad": "Milio Support In-Depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-milio-support-in-depth-guide-653599"
+   },
+   {
+    "ad": "Mobalytics: Milio combos",
+    "url": "https://mobalytics.gg/lol/champions/milio/combos"
+   },
+   {
+    "ad": "Designing Milio: Friends and Flames (Riot)",
+    "url": "https://www.leagueoflegends.com/en-us/news/dev/designing-milio-friends-and-flames/"
+   },
+   {
+    "ad": "Milio Compendium (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/milio-compendium-wip-638705"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "330b57d01ba2bc69",
+ "cevirmen": "claude"
+}

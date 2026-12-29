@@ -1,0 +1,338 @@
+{
+ "id": "Mel",
+ "yama": "26.24",
+ "kit": "22566aa9dfa671d0",
+ "kimlik": "A mage who fires multiple missiles after her abilities, builds Overwhelm stacks to execute, and destroys projectiles with W to strike back.",
+ "plan": [
+  "Passive: Each ability use gives your next attack three extra missiles (up to nine). The damage you deal with abilities and attacks applies Overwhelm, which stacks without limit; an enemy who reaches enough Overwhelm damage is executed.",
+  "Q fires a barrage of missiles that explode at the target point; the first hit deals the most damage. If it hits an enemy champion at least once, its cooldown is reduced.",
+  "W releases a wave of refraction: it destroys enemy projectiles it touches and sends retaliating damage back to their owners. The wave also gives you and your allies a shield and speed.",
+  "E throws an orb; enemies in the center are rooted for a duration that grows with the distance the orb traveled, and an area that slows and deals damage forms around the orb.",
+  "R passively increases Overwhelm damage. Active R deals damage that grows per stack to all enemies carrying Overwhelm regardless of distance; it can only be used while an enemy champion has Overwhelm."
+ ],
+ "kombolar": [
+  {
+   "ad": "Stack building",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Hit with Q, build Overwhelm with the extra missiles of your next attack.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Root combo",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Send the E orb from range (longer root), build stacks on the rooted enemy with Q and a multi-missile attack.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-range execute",
+   "tuslar": [
+    "Q",
+    "E",
+    "R"
+   ],
+   "aciklama": "Build stacks on several enemies and damage them all at once with R; enemies with enough stacks are executed.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Projectile defense",
+   "aciklama": "W destroys enemy projectiles and strikes back; wait for the most important attack of marksmen and poke mages."
+  },
+  {
+   "baslik": "Don't neglect attacks",
+   "aciklama": "The extra missiles that come after abilities are the main source of Overwhelm; attack after every ability."
+  },
+  {
+   "baslik": "R condition",
+   "aciklama": "For R, at least one enemy champion must have Overwhelm; build stacks at the start of the fight."
+  },
+  {
+   "baslik": "Q reduction",
+   "aciklama": "Landing Q on champions shortens its cooldown; it increases your poke frequency in lane."
+  }
+ ],
+ "hatalar": [
+  "Wasting W before an enemy projectile arrives.",
+  "Not attacking after abilities and missing the extra missiles.",
+  "Throwing E from short range and giving a short root."
+ ],
+ "guc": [
+  "Level 6: long-range executes with R.",
+  "Stack building with ability power items.",
+  "Late game: mass executes in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Mel is a mage who wears enemies down from range and kills them by dropping them below an execute threshold, and reflects projectiles with her W; she is played in the mid lane and as a support. Her passive is Searing Brilliance: each ability use gives your next attack extra missiles (up to 9); your attacks and abilities put Overwhelm stacks on the enemy. If the enemy's health falls below the threshold these stacks create, Mel's next hit executes them; the threshold is shown on the enemy's health bar and above their head. Q fires missiles that explode one after another in an area. W briefly creates a barrier around her; you take no damage, gain speed and reflect enemy projectiles that hit it back to their owner. E throws an orb; it roots enemies in the center, slows the area around it and deals damage over time. R hits all enemies carrying Overwhelm stacks regardless of distance; the damage increases as the stack count grows. In patch 26.3 W and E were weakened.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are building stacks by using Q constantly, weaving attacks between abilities, saving W for the enemy's strongest projectile, and watching the execute threshold to use R at the right time.",
+   "tavan": "A master Mel reflects the enemy's strong projectile (e.g. a marksman's R) with W and immediately counterattacks, lands all of Q's missiles during the E root, gets multiple executes by using R when enemies are about to drop below the threshold, and builds stacks on many enemies in teamfights.",
+   "guclu": [
+    "Long-range poke",
+    "Reflecting projectiles and taking no damage with W",
+    "Execute mechanic",
+    "Team damage regardless of distance with R"
+   ],
+   "zayif": [
+    "No mobility",
+    "No natural sustain",
+    "Very vulnerable if W is used at the wrong time",
+    "W and E were weakened in patch 26.3"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Poke with Q and build stacks."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Execute threat with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Build stacks on many enemies in teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Long-range poke and group damage with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Use Q whenever its cooldown is up; a few missile hits are enough.",
+     "Hit the extra missiles with attacks between abilities."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Root with E, land all of Q's missiles and attack.",
+     "Save W for the enemy's strongest projectile."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Use R when enemies are about to drop below the threshold.",
+     "Execute low-health enemies from range."
+    ]
+   }
+  ],
+  "dalga": [
+   "Push the wave quickly with Q and E.",
+   "Force the enemy to back off by poking from range.",
+   "Build stacks on several enemies in teamfights.",
+   "Check brushes with abilities."
+  ],
+  "takas": [
+   {
+    "ad": "Stacks and execute",
+    "aciklama": "Every hit applies Overwhelm stacks; if the enemy's health falls below the threshold, your next hit executes them."
+   },
+   {
+    "ad": "W reflection",
+    "aciklama": "W reflects abilities fired as projectiles; general rule: anything Yasuo's Wind Wall can block, Mel can also reflect. Non-projectile abilities aren't reflected."
+   },
+   {
+    "ad": "Attack weaving",
+    "aciklama": "Attack after every ability; the extra missiles build more stacks."
+   },
+   {
+    "ad": "R timing",
+    "aciklama": "Use R when enemies are close to the execute threshold; you can execute several enemies at once."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Poke",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Slow or root with E, damage and stacks with Q, add stacks with an attack.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Attack between every ability; R once the enemy drops below the threshold.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Reflection counterattack",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Reflect the enemy's ability and strike back right away with attack - Q - E.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Long burst",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "Q",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Keep building stacks and don't rush R.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack weaving",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Use your passive missiles by attacking after every ability.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Threshold indicator",
+    "aciklama": "If R's damage will drop the enemy below the execute threshold, the mark darkens and glows.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q hits",
+    "aciklama": "Don't try to land all of Q's missiles; one or two hits are enough for stacks. Combine it with E or a teammate's crowd control.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Against her",
+    "aciklama": "When playing against Mel, save your strong projectiles until W is used; don't stay in lane on low health.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "The 26.3 change",
+    "aciklama": "In patch 26.3 W's duration was shortened, its mana cost increased and E's root duration was reduced; time W more carefully.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Assassins",
+     "plan": "You have no mobility; save W for their dives."
+    },
+    {
+     "sampiyon": "Opponents with non-projectile abilities",
+     "plan": "W can't reflect them; be careful."
+    },
+    {
+     "sampiyon": "Irelia and melee divers",
+     "plan": "They don't use projectiles, so W doesn't reflect anything; use it only for the damage immunity and speed."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Mages based on big projectiles",
+     "plan": "Reflect their strong abilities with W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay in the backline and build stacks on many enemies.",
+   "Save W for the most dangerous projectile.",
+   "Execute enemies below the threshold with R.",
+   "Root divers with E."
+  ],
+  "makro": [
+   "Apply pressure by poking from range.",
+   "Build stacks in teamfights.",
+   "Execute low-health enemies."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Attack weaving",
+    "hedef": "Practice attacking after every ability in the Practice Tool."
+   },
+   {
+    "adim": "2. E - Q",
+    "hedef": "Practice landing Q during the E root."
+   },
+   {
+    "adim": "3. W timing",
+    "hedef": "Practice timing W on an incoming projectile."
+   },
+   {
+    "adim": "4. R threshold",
+    "hedef": "Practice timing R by watching the execute threshold."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on saving W for the right ability."
+   }
+  ],
+  "hatalar": [
+   "Wasting W on unimportant abilities.",
+   "Using abilities without weaving attacks.",
+   "Using R without checking the threshold.",
+   "Standing forward against assassins."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Mel",
+    "url": "https://wiki.leagueoflegends.com/Mel"
+   },
+   {
+    "ad": "Mel Mid Lane Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/mel-mid-lane-build-guides-runes-items-and-abilities-2acc16db"
+   },
+   {
+    "ad": "Evandabank's Grandmaster Mel Midlane Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/evandabanks-grandmaster-mel-midlane-guide-648010"
+   },
+   {
+    "ad": "Mel Tips (MetaBot)",
+    "url": "https://metabot.gg/en/league/champion/Mel/tips"
+   },
+   {
+    "ad": "League of Legends Wiki: Mel",
+    "url": "https://wiki.leagueoflegends.com/en-us/Mel"
+   },
+   {
+    "ad": "26.3 Mel changes (U.GG)",
+    "url": "https://u.gg/lol/news/lol-26-3-mel-nerfs-buffs"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "7d8d3cb82638bfef",
+ "cevirmen": "claude"
+}
