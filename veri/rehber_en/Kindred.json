@@ -1,0 +1,354 @@
+{
+ "id": "Kindred",
+ "yama": "26.24",
+ "kit": "a327f69e27c612a6",
+ "kimlik": "The Lamb and Wolf duo who grow stronger by collecting hunt marks and create an area where no one can die with R.",
+ "plan": [
+  "Passive: You can mark targets to hunt. Completing a hunt permanently empowers your basic abilities; every 4 hunts your attack range also increases.",
+  "Q leaps and fires arrows at up to 3 enemies and you gain attack speed; while inside Wolf's zone (W) its cooldown becomes very short.",
+  "W passively builds stacks by moving and attacking; at 100 stacks your next attack heals based on missing health. Active W opens a zone and Wolf bites the enemy you last attacked.",
+  "E slows the enemy; your third attack on them within a set time triggers Wolf's pounce and deals bonus damage based on missing health.",
+  "R blesses an area: for its duration no unit in the area (ally, enemy or neutral) can die. When it ends everyone inside heals."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Slow with E, leap with Q and complete the third hit with attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Wolf zone",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Open the W zone and fight with your attack speed while using Q very often inside it.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Delaying death",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "When your team is about to die, set up the area where no one can die with R; don't forget that enemies don't die either.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hunt route",
+   "aciklama": "Taking marked camps and champions is how Kindred scales; plan the map around the marks."
+  },
+  {
+   "baslik": "R works both ways",
+   "aciklama": "R also protects enemies; don't use R if you're about to kill an enemy."
+  },
+  {
+   "baslik": "Walls with Q",
+   "aciklama": "Q's leap can cross short walls; use it to escape."
+  },
+  {
+   "baslik": "W zone",
+   "aciklama": "Keep the fight inside the W zone to take advantage of Q's short cooldown."
+  }
+ ],
+ "hatalar": [
+  "Using R in a way that also saves the enemy.",
+  "Neglecting hunt marks and not scaling.",
+  "Fighting outside the W zone."
+ ],
+ "guc": [
+  "First hunts: your abilities get stronger.",
+  "A range increase every 4 hunts.",
+  "Late game: long-range carry."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Dance of Arrows"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kindred is a ranged jungle marksman who scales by collecting marks. Passive: Lamb marks an enemy champion and Wolf marks a monster in the enemy jungle as prey; if you kill the marked target or help kill it, you gain a permanent mark. Marks empower your abilities, and your attack range increases at 4 marks and then every 3 marks. The monsters Wolf marks grow with your mark count: Scuttle Crab at first, and big objectives like Dragon and Baron after 8 marks. Q makes a small dash, fires arrows at the three nearest targets and gives attack speed. W leaves Wolf in an area; Q's cooldown is greatly reduced while in this area. E slows, and on your third attack Wolf attacks the target and deals big damage based on missing health. R creates an area in which no unit dies for its duration; at the end it heals.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are collecting marks safely, using Q often by casting it inside the W area, and saving your team by using R at the right time.",
+   "tavan": "A master Kindred places W where enemies will move to use Q more often, lands two attacks with E inside R and kills with the third attack when R ends, uses R during Baron/Dragon steal attempts to make the enemy jungler waste Smite, and plans the mark hunt by predicting the enemy jungler's path.",
+   "guclu": [
+    "Range and damage that scale with marks",
+    "Saving her team from death with R",
+    "Mobility and crossing small walls with Q",
+    "Pressure through objective control"
+   ],
+   "zayif": [
+    "Very hard to play from behind",
+    "Squishy in the early game",
+    "R protects both sides; bad timing saves the enemy",
+    "Can be forced into risky engages for marks"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Level 3 ganks are strong; collect marks safely together with allies."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Turning fights around with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Range and damage grow with marks; control objectives."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "With enough marks you become a long-range carry."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Start of the game",
+    "yap": [
+     "Mark the enemy jungler until you find another target.",
+     "Plan your path into the enemy jungle based on the monster Wolf marks."
+    ]
+   },
+   {
+    "evre": "Early ganks",
+    "yap": [
+     "Level 3 ganks are strong; gank the marked enemy together with allies.",
+     "Don't die for a mark; avoid risky engages."
+    ]
+   },
+   {
+    "evre": "Mid game",
+    "yap": [
+     "Control objectives and marked monsters.",
+     "At 4 marks you get a range increase and grow stronger."
+    ]
+   }
+  ],
+  "dalga": [
+   "Take the marked monsters in the enemy jungle safely.",
+   "After 8+ marks, marks only appear on big objectives like Dragon and Baron.",
+   "W slows camps; kite camps easily.",
+   "Jump small walls with Q."
+  ],
+  "takas": [
+   {
+    "ad": "Q - W",
+    "aciklama": "Inside the W area Q's cooldown is greatly reduced; keep the fight going inside this area."
+   },
+   {
+    "ad": "E third attack",
+    "aciklama": "Slow with E and land two more attacks; on the third attack Wolf deals big damage based on missing health. Use it on low-health enemies."
+   },
+   {
+    "ad": "R timing",
+    "aciklama": "No unit inside R dies; don't forget that enemies may be inside too."
+   },
+   {
+    "ad": "Q resets the attack",
+    "aciklama": "Q resets the attack timer; use it right after an attack."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Close-range gank",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W, attack, Q, attack, E; two attacks and Q - attack right away to execute.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Mid-range gank",
+    "tuslar": [
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Quickly use W - Q - E - attack and keep attacking until Q is ready.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R execute",
+    "tuslar": [
+     "R",
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "After R, attack and E, exactly two attacks; when R ends execute with Q - attack.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long-range rescue",
+    "tuslar": [
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "To save a distant ally, Q, Flash at the end of the dash and R right away.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q attack reset",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q resets the attack timer; increase your damage by using it right after an attack.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Objective steal",
+    "aciklama": "Use R at the Smite threshold to force the enemy jungler to waste Smite; steal the objective when R ends.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W placement",
+    "aciklama": "Place W where enemies will move to get more Wolf bites and Q uses.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Marks are visible",
+    "aciklama": "All champions see marked targets; the enemy will play carefully.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E and critical strikes",
+    "aciklama": "The third attack's damage can be increased by critical strike chance.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Zed",
+     "plan": "He can kill you with his dives; position carefully."
+    },
+    {
+     "sampiyon": "Rengar",
+     "plan": "He leaps from brushes; stay in a safe position."
+    },
+    {
+     "sampiyon": "Early invaders",
+     "plan": "You're squishy in the early game; be careful."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Slow-scaling junglers",
+     "plan": "Apply early pressure with marks."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind the frontline and use your range.",
+   "Use R to save your team; don't forget it can also protect enemies.",
+   "Place W where the fight will go on.",
+   "Position with Q and escape danger."
+  ],
+  "makro": [
+   "Plan the mark hunt by predicting the enemy jungler's path.",
+   "Control objectives.",
+   "Don't die for a mark."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - W",
+    "hedef": "Practice using Q inside W in the Practice Tool."
+   },
+   {
+    "adim": "2. E execute",
+    "hedef": "Practice the E - attack - attack - attack combo."
+   },
+   {
+    "adim": "3. R execute",
+    "hedef": "Practice setting up E with two attacks inside R and executing when R ends."
+   },
+   {
+    "adim": "4. Wall hopping",
+    "hedef": "Learn which walls can be jumped with Q."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on collecting marks safely."
+   }
+  ],
+  "hatalar": [
+   "Taking risky engages for marks and dying.",
+   "Protecting enemies too with R and losing the fight.",
+   "Fighting outside the W area and slowing down Q.",
+   "Forcing fights from behind."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mark of the Kindred (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/ability/mark-of-the-kindred-729"
+   },
+   {
+    "ad": "Jungle Challenger Kindred OTP S15 Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-kindred-otp-s15-guide-645951"
+   },
+   {
+    "ad": "Mobalytics: Kindred combos",
+    "url": "https://mobalytics.gg/lol/champions/Kindred/combos"
+   },
+   {
+    "ad": "The Eternal Hunters - A Kindred Guide (Dignitas)",
+    "url": "https://dignitas.gg/articles/blogs/Unknown/11907/the-eternal-hunters-a-kindred-guide"
+   },
+   {
+    "ad": "Kindred Guide (Strafe)",
+    "url": "https://www.strafe.com/articles/read/kindred-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "a338ab1211057e32",
+ "cevirmen": "claude"
+}

@@ -1,0 +1,359 @@
+{
+ "id": "Kled",
+ "yama": "26.24",
+ "kit": "199668252f61eaae",
+ "kimlik": "A crazy yordle who fights on top of his cowardly lizard Skaarl, ends up on foot when he goes down and remounts by gathering courage.",
+ "plan": [
+  "Passive: Skaarl takes damage for you; when his health runs out you're on foot. While on foot your abilities change and you deal less damage to champions. You gather courage by fighting; when courage is full you remount.",
+  "Q (mounted) throws a bear trap that hooks onto the first champion hit; if you stay next to them for a set time, you yank the trap, pulling the enemy and slowing them.",
+  "W passively gives attack speed to your next four attacks; the fourth hit deals bonus damage based on max health.",
+  "E dashes; if it hits a champion you gain speed and can dash back through the same target within a short time.",
+  "R charges toward an area, leaves a trail that gives allies speed, and you gain a shield; you crash into the first champion you meet with damage that grows with distance."
+ ],
+ "kombolar": [
+  {
+   "ad": "Trap pull",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Hook the trap, stay next to the enemy and wait for the pull, dash with E and hit with W attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Double dash",
+   "tuslar": [
+    "E",
+    "E",
+    "AA"
+   ],
+   "aciklama": "If E hits a champion, pass back through the same target with the second E; leave the trade safely.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long charge",
+   "tuslar": [
+    "R",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Charge from far away with R carrying your team, and pile onto the enemy you crash into with Q and E.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Remounting",
+   "aciklama": "When you're on foot, gather courage by damaging enemies; when it's full you remount with part of Skaarl's health."
+  },
+  {
+   "baslik": "Fourth hit",
+   "aciklama": "W's fourth hit deals damage based on max health; set up the trade so you complete four attacks."
+  },
+  {
+   "baslik": "Carrying the team with R",
+   "aciklama": "The trail R leaves gives allies increasing speed; use it from long range to carry your team into the fight."
+  },
+  {
+   "baslik": "Stay next to the trap",
+   "aciklama": "You must stay next to the enemy before the trap is pulled; if the enemy moves away, the tether breaks."
+  }
+ ],
+ "hatalar": [
+  "Leaving the fight while on foot and not gathering courage.",
+  "Moving away from the enemy while the trap is hooked.",
+  "Using R from short range and lowering its damage."
+ ],
+ "guc": [
+  "Levels 2-3: hard trades in lane.",
+  "Level 6: carrying the team with R.",
+  "Side lane pressure after the first item."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kled is an aggressive fighter who fights on top of his mount, the lizard Skaarl, and plays as if he had two health bars. Passive: while mounted Skaarl takes all the damage you take; if Skaarl's health runs out he flees and you're on foot. While on foot your health and speed drop, your range increases, Pocket Pistol replaces Q, and E and R can't be used. You gather courage by hitting enemies, killing minions and hitting towers; when courage is full Skaarl returns with part of his health. Q (mounted) throws a bear trap that hooks onto the first champion; if you stay near them, it pulls and slows the enemy. Pocket Pistol fires a cone of shotgun pellets, knocks you back and gives courage. W gives big attack speed for four attacks; the fourth attack deals bonus damage based on max health. E makes a dash; if it hits a champion you gain speed and can dash back through them within a short time. R starts a long charge and leaves a trail behind that gives allies speed.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are not trading before W is ready, using Q and E together on the same target, and watching your courage bar to bait the enemy when you're close to remounting.",
+   "tavan": "A master Kled gathers the most courage right away when he's on foot with attacks and Pocket Pistol and remounts in the middle of the fight, saves the second E to wait for the enemy's dash, cancels attacks with E and uses R to carry his team into the fight.",
+   "guclu": [
+    "Very long fights with two health bars",
+    "Strong trades and high damage with W",
+    "Sticking with Q - E",
+    "A long charge with R that gives the team speed"
+   ],
+   "zayif": [
+    "Very vulnerable when on foot",
+    "Weak against kiting and crowd control",
+    "Execute ultimates (Garen, Urgot) are strong against Skaarl",
+    "A wrong R can lose the game for the team"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Very strong trades with W."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Ganks and charges into lanes with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Go into skirmishes with R and turn fights around by remounting."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "You're open to being kited; side lane and pick fights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Don't trade when W isn't ready.",
+     "Start with Q; if it hits, pull the enemy and attack."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Using E and Q together on the same target extends Q's range.",
+     "Against mobile opponents don't use the second E right away; wait for their dash."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Gank mid or bot lane with R.",
+     "If you end up on foot, gather courage right away with attacks and Pocket Pistol."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kill minions and hit the tower to gather courage.",
+   "Use Pocket Pistol wisely when on foot; it's both an escape and a source of courage.",
+   "Carry your team into the fight with R.",
+   "Don't stay in the frontline unless you're building heavy tank."
+  ],
+  "takas": [
+   {
+    "ad": "Trading without W",
+    "aciklama": "W is your main damage source; if you trade while W isn't ready, you'll very likely lose."
+   },
+   {
+    "ad": "Remounting",
+    "aciklama": "When courage is full Skaarl returns with part of his health; when you end up on foot, crowd control effects on you are cleansed."
+   },
+   {
+    "ad": "Second E",
+    "aciklama": "The first E can't cross walls; the second E can cross walls by passing through the marked enemy."
+   },
+   {
+    "ad": "Q pull",
+    "aciklama": "If you stay near the enemy after Q hooks them, you pull and slow them."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E, Q, and four attacks to trigger W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Q, attack, animation cancel with E, attack, second E and attacks.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "R combo",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Go in with R, E and Q, attack, second E and three attacks.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash combo",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "AA",
+     "AA",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "E and Q, close in with Flash, three attacks, second E and attack.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - E",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "Speed up the trade by canceling the animation with E right after an attack.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Pocket Pistol on foot",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "When you end up on foot, gather the most courage right away with attacks and Pocket Pistol; if aimed away from a wall, the pistol can carry you through it.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q when dismounted",
+    "aciklama": "If you land Q and end up on foot, the rope stays on the enemy; you can complete the second part with your increased speed.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "E vision",
+    "aciklama": "Hitting a champion with E reveals them briefly; useful against invisible enemies.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Remount time",
+    "aciklama": "Remounting takes about a second; you can still be killed during it.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q range with E",
+    "aciklama": "Using E and Q together on the same target nearly doubles Q's range.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Garen",
+     "plan": "His R is very effective against Skaarl; watch your health."
+    },
+    {
+     "sampiyon": "Urgot",
+     "plan": "His R execute is dangerous; don't fight on low health."
+    },
+    {
+     "sampiyon": "Kiting opponents",
+     "plan": "You're defenseless on foot; be careful."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile opponents",
+     "plan": "Stick to them with Q - E and deal big damage with W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Carry your team into the fight with R.",
+   "Stick to the backline with Q - E.",
+   "When you end up on foot, gather courage and remount.",
+   "Don't stay in the frontline if you're not a heavy tank."
+  ],
+  "makro": [
+   "Gank lanes with R.",
+   "Force fights in the early and mid game.",
+   "Don't drag your team into a losing fight with a wrong R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W trade",
+    "hedef": "Practice W's four attacks in the Practice Tool."
+   },
+   {
+    "adim": "2. Q - E",
+    "hedef": "Practice using E and Q together."
+   },
+   {
+    "adim": "3. On foot",
+    "hedef": "Practice quickly gathering courage with attack - Pocket Pistol when on foot."
+   },
+   {
+    "adim": "4. R charge",
+    "hedef": "Learn R's targets and path."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on not trading without W."
+   }
+  ],
+  "hatalar": [
+   "Trading without W.",
+   "Wasting Pocket Pistol while on foot.",
+   "Dragging the team into a bad fight with a wrong R.",
+   "Going in on low health against opponents with execute ultimates."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kled",
+    "url": "https://wiki.leagueoflegends.com/Kled"
+   },
+   {
+    "ad": "TGP's Guide to Mastering Kled (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/tgps-guide-to-mastering-kled-s7-493944"
+   },
+   {
+    "ad": "Mobalytics: Kled combos",
+    "url": "https://app.mobalytics.gg/lol/champions/Kled/combos"
+   },
+   {
+    "ad": "Kled Jungle 11.11 In-depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kled-jungle-11-11-in-depth-guide-597759"
+   },
+   {
+    "ad": "The Unkillable Kled & his buddy Skaarl (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-7-top-the-unkillable-kled-amp-his-buddy-skaarl-496417"
+   },
+   {
+    "ad": "Extended Kled & Skaarl guide (Inven Global)",
+    "url": "https://www.invenglobal.com/lol/guide/Kled/93/extended-kled-skaarl-guide-damage-and-tankiness-reunited"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "c21f08355baa7a29",
+ "cevirmen": "claude"
+}

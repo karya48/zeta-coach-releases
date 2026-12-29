@@ -1,0 +1,319 @@
+{
+ "id": "KogMaw",
+ "yama": "26.24",
+ "kit": "eadee61079657197",
+ "kimlik": "A Void artillery who extends his range with W and deals max-health damage, melting teamfights when protected.",
+ "plan": [
+  "Passive: 4 seconds after dying you explode and deal true damage to nearby enemies.",
+  "Q passively gives attack speed; actively it damages the first enemy hit and lowers their armor and magic resist.",
+  "W gives attack range for a few seconds and adds bonus magic damage based on max health to your attacks.",
+  "E fires bile and leaves a slowing trail.",
+  "R lobs acid at an area; it deals damage that grows with missing health and reveals those hit. If fired back to back within a short time, its mana cost increases."
+ ],
+ "kombolar": [
+  {
+   "ad": "Long range",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "With W on your range becomes very long; attack safely from behind the frontline.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Lower resists with Q, open up range with W and melt them with attacks.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Finishing",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Fire R at low-health enemies; its damage grows with missing health. Watch your mana on back-to-back shots.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Protection",
+   "aciklama": "Kog'Maw has no escape ability; stay close to your support and tanks."
+  },
+  {
+   "baslik": "W duration",
+   "aciklama": "Turn on W as the fight starts; when it ends your range goes back to normal."
+  },
+  {
+   "baslik": "Death explosion",
+   "aciklama": "Because you explode after dying, dying next to enemies at the last moment deals extra damage."
+  },
+  {
+   "baslik": "R mana",
+   "aciklama": "Firing R back to back multiplies its mana cost; don't spam R outside of fights."
+  }
+ ],
+ "hatalar": [
+  "Stepping forward unprotected.",
+  "Wasting W before the fight starts.",
+  "Running out of mana by spamming R."
+ ],
+ "guc": [
+  "Very high damage with W after two items.",
+  "Late game: melts teamfights when protected.",
+  "Poke with R after level 6."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kog'Maw is a late-game hypercarry who melts even tanks with his attack range and max-health damage while his W is on. Passive: when he dies he speeds up and after a few seconds explodes, dealing true damage around him. Q passively gives attack speed; actively it fires spit that lowers the target's armor and magic resist. W increases attack range for a few seconds and adds magic damage based on the target's max health to his attacks. E deals damage in a line and leaves a slowing trail on the ground. R fires a projectile that damages a very distant area and reveals the targets; its mana cost increases as it's used back to back within a short time.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are staying behind your team, constantly attacking and moving while W is on (kiting) and poking safely with R.",
+   "tavan": "A master Kog'Maw always hits from maximum range by walking between attacks while W is on, prefers long trades over short ones, manages R stacks based on his mana, keeps his position against assassins, and even when he dies uses his passive explosion among the enemies.",
+   "guclu": [
+    "High sustained damage and range with W",
+    "Melts tanks with max-health damage",
+    "Long-range poke with R",
+    "Passive damage even after death"
+   ],
+   "zayif": [
+    "No mobility",
+    "Very fragile against assassins",
+    "Weak in the early game",
+    "Dependent on teammates protecting him"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "You can take long trades with W; avoid short trades."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta",
+    "not": "Safe poke with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "W damage grows with attack speed items."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "One of the strongest sources of sustained damage with full items."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Farm safely; trade with your range advantage while W is on.",
+     "Take long trades instead of short ones."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "The enemy backs off during W; be careful while W is on cooldown.",
+     "Slow enemy dives with E."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Poke isolated or low-health enemies with R.",
+     "Watch your mana; R stacks increase its cost."
+    ]
+   }
+  ],
+  "dalga": [
+   "Poke waves and enemies from afar with R.",
+   "Stay behind your team and deal damage while protected.",
+   "Pressure from afar with R during sieges.",
+   "Surviving matters more than greed."
+  ],
+  "takas": [
+   {
+    "ad": "W windows",
+    "aciklama": "While W is on your range increases and your damage scales with max health; trade during this window."
+   },
+   {
+    "ad": "Q resist reduction",
+    "aciklama": "Q lowers the target's armor and magic resist; use it before W attacks."
+   },
+   {
+    "ad": "R stacks",
+    "aciklama": "R's mana cost increases as you use it back to back; save mana for fights."
+   },
+   {
+    "ad": "Passive",
+    "aciklama": "When you die you speed up and explode; walk among the enemies to deal true damage."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Turn on W, lower resists with Q and keep the trade going with attacks.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Fight order",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Sustained damage with W, finish low-health targets with Q, zone control with E and finish or poke with R.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Escape",
+    "tuslar": [
+     "E",
+     "AA"
+    ],
+    "aciklama": "Slow the approaching enemy with E and attack while backing off.",
+    "seviye": "temel",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack-move",
+    "tuslar": [
+     "AA",
+     "Hareket"
+    ],
+    "aciklama": "Keep your range by constantly moving between attacks; never stand still.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q timing",
+    "aciklama": "Q's cast time equals the attack wind-up time.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R vision",
+    "aciklama": "R reveals the targets it hits; use it to check brushes and fog of war.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "After death",
+    "aciklama": "The passive explosion works as a last bit of damage during dives and tower dives.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Tank melter",
+    "aciklama": "With Q's resist reduction and W's max-health damage you're very effective against tank-heavy teams.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Zed",
+     "plan": "You have no mobility; you need protection against an assassin."
+    },
+    {
+     "sampiyon": "LeBlanc",
+     "plan": "Burst damage can kill you instantly."
+    },
+    {
+     "sampiyon": "Rengar",
+     "plan": "He leaps from brushes; stay in a safe position."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tank-heavy teams",
+     "plan": "Melt tanks with Q and W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind your team and hit the closest target.",
+   "Use W on priority targets.",
+   "Slow approaching enemies with E.",
+   "Finish escaping enemies with R."
+  ],
+  "makro": [
+   "Surviving matters above all; a single death can cost a Baron.",
+   "Pressure from afar with R during sieges.",
+   "Play with protective teammates."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Attack-move",
+    "hedef": "Practice attacking and moving while W is on in the Practice Tool."
+   },
+   {
+    "adim": "2. Q - W",
+    "hedef": "Practice using Q and W together."
+   },
+   {
+    "adim": "3. R management",
+    "hedef": "Learn to manage R stacks and their mana cost."
+   },
+   {
+    "adim": "4. Positioning",
+    "hedef": "Practice staying behind your team."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on positioning against assassins."
+   }
+  ],
+  "hatalar": [
+   "Chasing low-health targets and dying.",
+   "Draining your mana with R.",
+   "Wasting W in short trades.",
+   "Staying in the frontline."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kog'Maw",
+    "url": "https://wiki.leagueoflegends.com/Kog'Maw"
+   },
+   {
+    "ad": "1v9 Koggy Guide by natok (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-18-1v9-koggy-guide-645230"
+   },
+   {
+    "ad": "Kog'Maw: Feeding Time (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kogmaw-feeding-time-627522"
+   },
+   {
+    "ad": "Kog'Maw Tips (MetaBot)",
+    "url": "https://metabot.gg/league/champion/KogMaw/tips"
+   },
+   {
+    "ad": "Mobalytics: Kog'Maw Bot Guide",
+    "url": "https://mobalytics.gg/lol/champions/KogMaw/guide"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "8ba8e49e8454a9d0",
+ "cevirmen": "claude"
+}
