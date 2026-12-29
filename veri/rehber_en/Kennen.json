@@ -1,0 +1,352 @@
+{
+ "id": "Kennen",
+ "yama": "26.24",
+ "kit": "fc23dbd4fe2a263f",
+ "kimlik": "A yordle ninja who stuns on three ability hits and locks down several people in teamfights with his R.",
+ "plan": [
+  "Passive: If you hit an enemy three times with your abilities, they are stunned.",
+  "Q throws a shuriken that damages the first enemy hit.",
+  "W passively adds bonus damage to every fifth attack; actively it damages nearby enemies carrying Mark of the Storm.",
+  "E turns you into a ball of lightning: you gain speed and ghosting and damage enemies you pass through; you gain energy if you damage an enemy. When it ends you get attack speed.",
+  "R starts a storm around you; it repeatedly damages enemies inside, and you gain armor and magic resist. Consecutive hits on the same enemy deal increasing damage."
+ ],
+ "kombolar": [
+  {
+   "ad": "Quick stun",
+   "tuslar": [
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Place two marks with Q and W, complete the third with one more ability (or E).",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "E",
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Run into the middle of the crowd with E, turn on R, complete the marks with W and Q and stun several enemies.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flash-R",
+   "tuslar": [
+    "F",
+    "R",
+    "W"
+   ],
+   "aciklama": "Go into the crowd with Flash and start marking them all with R; speed up the stun with W.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Mark count",
+   "aciklama": "Watch the number of marks on the enemy; at two, one more hit stuns."
+  },
+  {
+   "baslik": "E energy",
+   "aciklama": "E refunds energy if it hits an enemy; E can also be used on the wave."
+  },
+  {
+   "baslik": "Stay inside R",
+   "aciklama": "Because R's damage grows with consecutive hits, staying in the middle of the enemies matters."
+  },
+  {
+   "baslik": "Long-range poke",
+   "aciklama": "Q has long range; poke with Q in lane and build marks."
+  }
+ ],
+ "hatalar": [
+  "Wasting R on a single enemy.",
+  "Going into a crowd with E and being left without R.",
+  "Counting marks and missing the third one."
+ ],
+ "guc": [
+  "Level 6: teamfights with R.",
+  "Poke power with the first item.",
+  "Flash-R engages in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kennen is a ranged energy mage who stuns enemies he hits three times with abilities; he is usually played in the top lane against melee fighters. His passive is Mark of the Storm: your abilities mark the enemy and on the third mark the enemy is stunned and you gain energy; a second stun within a short time lasts much shorter. Q throws a star and marks the first target. W passively gives an empowered attack and a mark every few attacks; actively it sends electricity to nearby marked enemies and adds another mark. E switches to lightning form and marks while passing through units; you gain speed on entering and attack speed and resists on exiting, and you can exit early by pressing it again. R constantly hits enemy champions around you, marking them, and provides group stuns in teamfights.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are poking the enemy with ranged attacks and Q, keeping W's empowered attack ready for the stun, and landing group stuns in teamfights with E - R - Flash.",
+   "tavan": "A master Kennen keeps the W empowerment ready and stuns instantly from range together with Q, presses E again to exit early and attack right away, goes into teamfights from the flanks with E - R - Flash to stun several enemies, and times his combo knowing the second stun is short.",
+   "guclu": [
+    "Lane pressure as a ranged champion against melee fighters",
+    "Group stuns with R",
+    "Mobility with E",
+    "Uses energy; no mana problems"
+   ],
+   "zayif": [
+    "Defenseless when E is used",
+    "Hard to start hard crowd control on his own (needs three marks)",
+    "Very low base attack damage; last hitting is hard",
+    "Some tank matchups (like Malphite) are hard"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Poke melee fighters with ranged attacks and Q."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "All-in and group stuns with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Group stuns with R in teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "High ability power ratios; you get stronger as the game goes on."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Start with W and attack while the enemy is farming.",
+     "When the empowered attack hits, use W for bonus damage."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Basic trade: empowered attack - Q - W for an instant stun from range and a few attacks.",
+     "Against ranged opponents use E to dodge their abilities."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Close in with E, R and W right away; when E ends, Q and attack.",
+     "If you spend E on waveclear you're defenseless; be careful."
+    ]
+   }
+  ],
+  "dalga": [
+   "Your base attack damage is low, so last hitting is hard; use the W empowerment wisely.",
+   "Clearing waves with E leaves you defenseless.",
+   "In teamfights go in from the flanks with E - R - Flash.",
+   "Pressure the side lane and poke the enemy."
+  ],
+  "takas": [
+   {
+    "ad": "Three marks",
+    "aciklama": "When the enemy has two marks, place the third with any ability to stun. A second stun within a short time lasts much shorter."
+   },
+   {
+    "ad": "W empowerment",
+    "aciklama": "W's passive gives an empowered attack and a mark every few attacks; keep it ready and start your combo with it."
+   },
+   {
+    "ad": "E exit",
+    "aciklama": "You can't attack during E; press it again to exit early and attack right away. You gain attack speed and resists on exit."
+   },
+   {
+    "ad": "R positioning",
+    "aciklama": "R hits around you; position with Flash to reach the most enemies."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Ranged stun",
+    "tuslar": [
+     "AA",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Empowered attack, Q and W: a quick stun from range followed by a few attacks.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "One stack short",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "When W is one stack short, attack - Q, then the empowered attack and W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Trade between minions",
+    "tuslar": [
+     "E",
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "When the W passive is ready, go in with E, press it again on contact, attack and W, then Q and attacks while they're stunned.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Move forward with E, R and W right away once in range; press E again on contact, Q and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Teamfight engage",
+    "tuslar": [
+     "E",
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Go in with E, R and an instant Flash, W; then Q, and keep attacking by pressing E again.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E early exit",
+    "tuslar": [
+     "E",
+     "E"
+    ],
+    "aciklama": "You can exit lightning form early by pressing E again and start attacking right away.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q starting point",
+    "aciklama": "Q is always thrown from the position where it was first cast.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W while blinded",
+    "aciklama": "While blinded, the empowered attack is consumed and no bonus damage is applied.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R stack limit",
+    "aciklama": "R places at most three marks on a target; after the third mark the target is briefly immune to R's marks.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Guaranteeing Electrocute",
+    "aciklama": "Keep the empowered W attack ready; get in range with E and do attack - W - attack.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Malphite",
+     "plan": "He gives you trouble with his tankiness and magic resist; farm carefully."
+    },
+    {
+     "sampiyon": "Nasus",
+     "plan": "He gets stronger in the late game; pressure him early but watch out for his scaling."
+    },
+    {
+     "sampiyon": "Mages in the mid lane",
+     "plan": "You have no range advantage; play more carefully and wait for level 5."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Melee top laners",
+     "plan": "Poke with ranged attacks and Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Go in from the flanks with E - R - Flash and stun several enemies.",
+   "Add extra marks with W during R.",
+   "Escape and reposition with E.",
+   "Use group stuns to break up the enemy team."
+  ],
+  "makro": [
+   "Pressure the side lane.",
+   "Keep R and Flash ready for teamfights.",
+   "You scale with ability power as the game goes on."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Three marks",
+    "hedef": "Practice stunning with three marks in the Practice Tool."
+   },
+   {
+    "adim": "2. Ranged stun",
+    "hedef": "Practice the empowered attack - Q - W combo."
+   },
+   {
+    "adim": "3. E exit",
+    "hedef": "Practice pressing E again and attacking right away."
+   },
+   {
+    "adim": "4. Teamfight engage",
+    "hedef": "Practice the E - R - Flash combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on keeping the W empowerment ready."
+   }
+  ],
+  "hatalar": [
+   "Spending E on waveclear and being left defenseless.",
+   "Wasting the empowered W attack randomly.",
+   "Using R so it hits few enemies.",
+   "Playing too aggressively in tank matchups."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kennen",
+    "url": "https://wiki.leagueoflegends.com/Kennen"
+   },
+   {
+    "ad": "Kennen Top Lane Build Guides (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/kennen-top-lane-build-guides-runes-items-and-abilities-cec7b00f"
+   },
+   {
+    "ad": "Mobalytics: Kennen combos",
+    "url": "https://mobalytics.gg/lol/champions/kennen/combos"
+   },
+   {
+    "ad": "A Swamp Master's Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-swamp-masters-guide-520916"
+   },
+   {
+    "ad": "Skill Capped: Kennen Top Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kennen"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "aa801355213e0d57",
+ "cevirmen": "claude"
+}

@@ -1,0 +1,368 @@
+{
+ "id": "Khazix",
+ "yama": "26.24",
+ "kit": "4c867796f02de789",
+ "kimlik": "A Void hunter who hunts isolated enemies and evolves his abilities.",
+ "plan": [
+  "Passive: Nearby enemies who are isolated from their allies are marked. While the enemy team can't see you, your next attack deals bonus damage to a champion and slows.",
+  "Q slashes a nearby enemy; it deals much more damage to isolated enemies.",
+  "W fires a spike; you heal if you're inside the explosion area.",
+  "E leaps and deals damage where you land.",
+  "R makes you invisible and gives you speed, and you can recast it once. As you rank up R you evolve one of your abilities."
+ ],
+ "kombolar": [
+  {
+   "ad": "Isolated target",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA",
+    "W"
+   ],
+   "aciklama": "Leap onto an isolated enemy with E, slash with Q, attack and finish with W.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Invisible engage",
+   "tuslar": [
+    "R",
+    "AA",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Approach invisibly with R, deal bonus damage with the unseen attack, and continue with Q and E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Reset chain",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "E"
+   ],
+   "aciklama": "When you get a kill with evolved E, E is refreshed; leap to the next isolated target.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Evolution order",
+   "aciklama": "You pick an evolution as you rank up R: Q evolution gives range and cooldown reduction on isolated targets, W evolution gives three spikes and a slow, E evolution gives a longer leap and a refresh on kills, R evolution gives longer invisibility."
+  },
+  {
+   "baslik": "Isolation mark",
+   "aciklama": "Use Q on an isolated (marked) enemy; Q is much weaker on an unmarked enemy."
+  },
+  {
+   "baslik": "Heal with W",
+   "aciklama": "Throw W so it lands next to you, putting you in the explosion area so you heal."
+  },
+  {
+   "baslik": "Unseen attack",
+   "aciklama": "Your passive's unseen attack becomes ready when the enemy can't see you; attacking from a brush also works."
+  }
+ ],
+ "hatalar": [
+  "Diving an enemy who isn't isolated and dying.",
+  "Not picking evolutions based on the state of the game.",
+  "Not saving E to escape."
+ ],
+ "guc": [
+  "Level 3: ganks on isolated targets.",
+  "First evolution (usually Q or E).",
+  "Mid game: hunting with resets."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kha'Zix is a jungle assassin who hunts isolated enemies and evolves his abilities during the game. His passive is Unseen Threat: when enemies can't see you (fog of war, distant brushes or invisibility with R), your next attack deals bonus damage and slows. Enemies without a teammate or tower nearby are marked as 'isolated' and your Q deals much more damage to them. Q hits a single target, W fires exploding spikes and heals you (if you're in the explosion area), E leaps to an area, and R briefly makes you invisible, gives speed and can be used a second time. Each rank of R (6, 11, 16) lets you evolve an ability: Q gets range and a cooldown refund on isolated targets, W gets three spikes and a slow, E gets a longer leap and a reset on kills/assists, and R gets an extra use and longer invisibility.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are hunting isolated enemies, refreshing your passive with brushes and fog of war, and picking evolutions based on the game.",
+   "tavan": "A master Kha'Zix throws Q mid-air while leaping with E to get the kill and leaps again before touching the ground (double jump), goes invisible with R to refresh his passive several times, cancels the animation with W after landing with E, and adjusts his evolution order to the enemy team's makeup.",
+   "guclu": [
+    "Very high damage against isolated targets",
+    "Flexibility through evolutions",
+    "Cleaning up teamfights with E resets",
+    "Invisibility and escape with R"
+   ],
+   "zayif": [
+    "His damage drops when enemies group up",
+    "Squishy in the early game",
+    "Vulnerable to hard crowd control",
+    "His impact drops when he's behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Gank isolated enemies and use your passive."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "A big damage increase with the first evolution (usually Q)."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Hunt isolated targets and punish the side lanes."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Enemies group up; focus on pick-off kills and E resets."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Refresh your passive with brushes and fog of war.",
+     "Track isolated enemies for ganks."
+    ]
+   },
+   {
+    "evre": "Level 6 evolution",
+    "yap": [
+     "In most games the Q evolution gives the biggest damage spike.",
+     "At high levels the R evolution gives more invisibility and passive uses."
+    ]
+   },
+   {
+    "evre": "Levels 11-16",
+    "yap": [
+     "W evolution gives a slow and poke, E evolution gives resets and mobility.",
+     "Adjust your evolution order to the enemy team."
+    ]
+   }
+  ],
+  "dalga": [
+   "Hunt the enemy jungler and isolated laners.",
+   "Punish enemies left alone in the side lane.",
+   "Don't go in at the start of teamfights; wait for the clean-up.",
+   "Use brushes and fog of war to refresh your passive."
+  ],
+  "takas": [
+   {
+    "ad": "Isolation",
+    "aciklama": "Enemies with no teammate or tower next to them count as isolated; your Q deals much more damage to them."
+   },
+   {
+    "ad": "Passive refresh",
+    "aciklama": "Your passive is refreshed when visual contact is broken (brush, fog of war, R); increase your damage in fights by moving in and out of brushes."
+   },
+   {
+    "ad": "E reset",
+    "aciklama": "Evolved E resets on a kill or assist; kill someone and leap right away to the next one, or escape."
+   },
+   {
+    "ad": "W healing",
+    "aciklama": "W heals you if you're in the explosion area; use it at close range."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Gank",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Leap with E, Q mid-air, attack on landing for the passive slow, and W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Double jump",
+    "tuslar": [
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Leap onto a low-health target with evolved E, kill them with Q mid-air and leap again before touching the ground.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in with R",
+    "tuslar": [
+     "R",
+     "AA",
+     "Q",
+     "W",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Approach invisibly with R, attack - Q - W; pretend to walk away, R again and turn back to finish with attack - Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full all-in",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "R, E from invisibility and Q mid-air; land, attack - W - attack, then reposition with R and attack - Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "W - Flash",
+    "tuslar": [
+     "W",
+     "F",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "W and Flash right away to reach the target, attack - Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "Cancel the animation with W after landing with E.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Items mid-air",
+    "tuslar": [
+     "E",
+     "Tiamat"
+    ],
+    "aciklama": "You can use items like Tiamat, Youmuu's or QSS mid-air while leaping.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Brush passive refresh",
+    "aciklama": "Entering a brush the enemy has no vision of refreshes your passive.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Q queue",
+    "aciklama": "If you press Q before leaping while the target is out of range, it's cast automatically when the leap ends.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Real guarantee",
+    "aciklama": "Unless it's a guaranteed kill, engage with R instead of E; save E to escape.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Brush control",
+    "aciklama": "If someone comes to check a brush, punish them with W and Q - attack right away.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Grouped teams",
+     "plan": "Without the isolation bonus your damage drops; wait and look for an opening."
+    },
+    {
+     "sampiyon": "Opponents with hard crowd control",
+     "plan": "Wait for them to use their crowd control abilities."
+    },
+    {
+     "sampiyon": "Early invaders",
+     "plan": "Be careful in early skirmishes."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Squishy opponents who play alone",
+     "plan": "Gank them when they're isolated."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Don't go in at the start; hunt isolated targets once the enemies scatter.",
+   "Chain kills with evolved E.",
+   "Approach and escape invisibly with R.",
+   "Target the backline from the flanks."
+  ],
+  "makro": [
+   "Hunt isolated laners and the enemy jungler.",
+   "Control vision; your passive depends on it.",
+   "Pick evolutions based on the state of the game."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q mid-air",
+    "hedef": "In the Practice Tool, practice using Q mid-air while leaping with E."
+   },
+   {
+    "adim": "2. Double jump",
+    "hedef": "Practice the E - Q - E combo with evolved E."
+   },
+   {
+    "adim": "3. Passive refresh",
+    "hedef": "Practice refreshing your passive by moving in and out of brushes."
+   },
+   {
+    "adim": "4. R combo",
+    "hedef": "Practice the R - attack - Q - W - R combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on picking isolated targets."
+   }
+  ],
+  "hatalar": [
+   "Going into grouped enemies and dying.",
+   "Spending E on the engage and leaving no escape route.",
+   "Not picking evolutions based on the state of the game.",
+   "Neglecting vision control."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kha'Zix",
+    "url": "https://wiki.leagueoflegends.com/Kha'Zix"
+   },
+   {
+    "ad": "Kha'Zix Season 11 Jungler Build (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kha-season-11-jungler-build-584247"
+   },
+   {
+    "ad": "Mobalytics: Kha'Zix combos",
+    "url": "https://app.mobalytics.gg/lol/champions/khazix/combos"
+   },
+   {
+    "ad": "1v9 Kha'Zix Jungle, Kha OTP Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/1v9-kha-zix-jungle-dia-3-kha-otp-guide-528476"
+   },
+   {
+    "ad": "r/KhaZixMains wiki: Mechanics",
+    "url": "https://www.reddit.com/r/KhaZixMains/wiki/index/guide/mechanics"
+   },
+   {
+    "ad": "Kha'Zix Beginner Guide (Tapin)",
+    "url": "https://tapin.gg/blogs/khazix-beginner-guide-league-of-legends"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "8f1966ad3710567c",
+ "cevirmen": "claude"
+}

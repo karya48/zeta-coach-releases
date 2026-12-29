@@ -1,0 +1,363 @@
+{
+ "id": "Kayn",
+ "yama": "26.24",
+ "kit": "92a323c2930834cf",
+ "kimlik": "A scythe master who walks through walls and, by struggling with Rhaast, turns into either the Darkin Slayer or the Shadow Assassin form.",
+ "plan": [
+  "Passive: Over the course of the game you unlock either the Darkin form (by damaging melee champions) or the Shadow Assassin form (by damaging ranged champions). The Darkin heals from ability damage; the Shadow Assassin deals bonus damage in the first seconds of a fight.",
+  "Q dashes and spins the scythe; in Darkin form it deals damage based on max health.",
+  "W swings upward and slows; in Shadow form it's cast while moving and its range increases, in Darkin form it also knocks up.",
+  "E gives speed and ghosting and lets you pass through walls; you gain health the first time you enter terrain. It ends if you're immobilized or stay out of terrain for a while.",
+  "R enters a champion you damaged and makes you untargetable; then you burst out."
+ ],
+ "kombolar": [
+  {
+   "ad": "Wall gank",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Come from an unexpected angle through walls with E, slow with W and deal damage with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Safe R",
+   "tuslar": [
+    "W",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Damage the enemy (they get marked); when danger comes, enter them with R to become untargetable and burst out.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Darkin fight",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "In Darkin form knock up with W, deal max-health damage with Q and heal with R.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Form choice",
+   "aciklama": "Choose a form based on the enemy team: if there are many ranged champions, Shadow Assassin; if there are many melee fighters, Darkin. Start dealing damage for the form early."
+  },
+  {
+   "baslik": "Escaping with R",
+   "aciklama": "You're untargetable during R; take shelter inside an enemy when tower shots or burst come in."
+  },
+  {
+   "baslik": "E duration",
+   "aciklama": "E ends early if you stay out of terrain for long; cross from wall to wall with a plan."
+  },
+  {
+   "baslik": "Shadow R",
+   "aciklama": "In Shadow Assassin form, your passive is refreshed when you come out of R; the bonus damage window opens again."
+  }
+ ],
+ "hatalar": [
+  "Avoiding fights for a long time before the form unlocks.",
+  "Wasting E in an area with no walls.",
+  "Spending R on offense when you need it to escape."
+ ],
+ "guc": [
+  "Power spike when the form unlocks.",
+  "Level 6: safe dives with R.",
+  "Mid game: wall ganks."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kayn is a jungler who can transform into two different forms. His passive works like a second experience bar: hitting melee champions collects red (Rhaast/Darkin) orbs and hitting ranged champions collects blue (Shadow Assassin) orbs, and you can switch to whichever form you collect more than 50% of. The Darkin form heals from ability damage, its Q and R deal damage based on max health and its W knocks up; it's a fighter for long fights. The Shadow Assassin form deals bonus damage in the first seconds of a fight, its E gives speed and slow immunity, its W is cast while moving and its R is cast from further away; it's an assassin for killing the backline. Q is a dash and swing, W deals damage and slows in a line, E is walking through walls, and R is entering the body of an enemy you damaged and bursting out of them.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are choosing the form based on the enemy team, ganking from unexpected angles through walls with E, and using R both for damage and to dodge dangerous abilities.",
+   "tavan": "A master Kayn uses Q toward walls to shorten the dash animation and speed up its damage, enters walls with Flash while in E, holds combo abilities inside R to use them again as soon as he comes out, and shapes the rest of the game by choosing his form based on the enemy team's makeup.",
+   "guclu": [
+    "Flexible play with two forms",
+    "Unique gank angles by passing through walls with E",
+    "Damage and dodging with R",
+    "High healing in Darkin form"
+   ],
+   "zayif": [
+    "Weak in the early game before the form",
+    "Vulnerable to invades and early skirmishes",
+    "Darkin form is easily kited by ranged opponents",
+    "Shadow Assassin falls off in the late game"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "zayıf",
+    "not": "Farm and collect orbs for the form."
+   },
+   {
+    "evre": "Before the form",
+    "durum": "orta",
+    "not": "Wall ganks with E; avoid dangerous skirmishes."
+   },
+   {
+    "evre": "After the form",
+    "durum": "güçlü",
+    "not": "Dominate the game with the power of the form you chose."
+   },
+   {
+    "evre": "Late game",
+    "durum": "Darkin güçlü, Suikastçı orta",
+    "not": "The Darkin is strong in long fights; the Assassin focuses on pick-off kills."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "If you plan a full clear, put the second point in Q instead of W; if you plan an early gank, take W.",
+     "Clear faster at single-monster camps (Gromp and the buffs) by using Q toward walls."
+    ]
+   },
+   {
+    "evre": "Pre-form ganks",
+    "yap": [
+     "Gank from unexpected angles through walls with E.",
+     "Hit enemies based on the form you want: hitting ranged champions gives blue orbs, hitting melee fighters gives red orbs."
+    ]
+   },
+   {
+    "evre": "After the form",
+    "yap": [
+     "If the enemy team has 2-3 squishy targets choose the blue form; if it's tank-heavy choose the red form.",
+     "Follow up right away when you get the form and use your power spike."
+    ]
+   }
+  ],
+  "dalga": [
+   "Orbs fill faster as the game goes on; it speeds up after the 10th minute.",
+   "Blue form orbs build up faster than red ones.",
+   "Damage over time and First Strike don't give orbs.",
+   "Reach lanes faster by walking through the map's outer walls."
+  ],
+  "takas": [
+   {
+    "ad": "Dodging with R",
+    "aciklama": "R enters the body of an enemy you damaged; during this you're untargetable and can dodge dangerous abilities."
+   },
+   {
+    "ad": "Q wall cancel",
+    "aciklama": "Using Q toward a wall shortens the dash animation but still deals the damage."
+   },
+   {
+    "ad": "E healing",
+    "aciklama": "You heal while in a wall with E; in Shadow Assassin form you also get speed and slow immunity."
+   },
+   {
+    "ad": "Attack - Q",
+    "aciklama": "Cancel the attack animation by using Q as soon as the attack hits."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Darkin all-in",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Knock up with W, attack, Q, attack; when needed enter with R and on exit W - attack - Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Assassin all-in",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Close in with E, W and Q, attack; if you can't kill, R, and on exit Q - attack - W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Assassin dive",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "R",
+     "Q"
+    ],
+    "aciklama": "After getting the form, W - Q - attack - R - Q to dive the backline.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Poke and run",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "In blue form, Q backward right as you cast W: you both deal damage and dodge incoming abilities.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q wall cancel",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "If you use Q toward a wall, the dash animation is shorter and the damage comes faster; useful in fights and at camps.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Attack - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Cancel the attack animation by using Q as soon as the attack hits.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "Increase your chance to escape by entering a wall with Flash while in E.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q and spell shields",
+    "aciklama": "Because Q deals damage twice, a spell shield blocks only one of them.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "W inside walls",
+    "aciklama": "You can use W while inside a wall.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Smite inside R",
+    "aciklama": "You can use Smite while inside R.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Q stretches with speed",
+    "aciklama": "Q's dash speed and range increase with your movement speed; E's speed can extend Q's range for a last-second kill.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Red buff trick",
+    "aciklama": "A risky strategy: while the enemy takes their red buff, start at their raptors, turn on E and steal the red buff with Smite.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Early invading junglers",
+     "plan": "You're weak before the form; be careful against invades and move in coordination with your team."
+    },
+    {
+     "sampiyon": "Kiting ranged champions (Darkin)",
+     "plan": "The Darkin form is easily kited; stay in the frontline."
+    },
+    {
+     "sampiyon": "Hard crowd control",
+     "plan": "Hard crowd control ends E's duration; use it carefully."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Squishy backlines",
+     "plan": "Dive from the flanks and kill them with the blue form."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "In blue form dive from the flanks and kill the backline.",
+   "In Darkin form stay in the frontline and heal over a long fight.",
+   "Use R both for damage and to dodge dangerous abilities.",
+   "Go in from unexpected angles through walls with E."
+  ],
+  "makro": [
+   "Watch which enemies you hit for the form.",
+   "Create unique gank angles with E.",
+   "Choose the form based on the enemy team's makeup."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q wall",
+    "hedef": "In the Practice Tool, practice shortening the animation by using Q toward walls."
+   },
+   {
+    "adim": "2. Clearing",
+    "hedef": "Practice fast jungle clears with the Q wall cancel."
+   },
+   {
+    "adim": "3. E routes",
+    "hedef": "Learn gank routes through walls."
+   },
+   {
+    "adim": "4. R dodging",
+    "hedef": "Practice dodging dangerous abilities with R."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on form choice and collecting orbs."
+   }
+  ],
+  "hatalar": [
+   "Choosing a form that doesn't fit the enemy team.",
+   "Taking risky skirmishes before the form.",
+   "Getting caught by hard crowd control while in E.",
+   "Using R early and being exposed to dangerous abilities."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kayn",
+    "url": "https://wiki.leagueoflegends.com/Kayn"
+   },
+   {
+    "ad": "League of Legends Wiki: Kayn Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kayn/Strategy"
+   },
+   {
+    "ad": "r/KaynMains: All the Kayn small tricks I know",
+    "url": "https://www.reddit.com/r/KaynMains/comments/10pe3vr/all_the_kayn_small_tricks_i_know/"
+   },
+   {
+    "ad": "Simple efficient Kayn guide by Ractick (Tacter)",
+    "url": "https://tacter.com/lol/guides/simple-efficient-kayn-guide-from-master-1m-mastery-ractick-c9c212f4"
+   },
+   {
+    "ad": "Skill Capped: Kayn Jungle Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kayn/jungle"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "28f52e692ef833ce",
+ "cevirmen": "claude"
+}

@@ -1,0 +1,330 @@
+{
+ "id": "Kayle",
+ "yama": "26.24",
+ "kit": "7d1caf3440c5bc1b",
+ "kimlik": "An angel who is weak early but gains range, speed and fire waves as she levels up, and wins teamfights on her own in the late game.",
+ "plan": [
+  "Passive: As you level up and spend skill points, your attacks get stronger: attack speed, movement speed, attack range and fire waves are added to your attacks.",
+  "Q stops at the first enemy hit and slows; it lowers the armor and magic resist of the target and those behind it.",
+  "W heals and speeds up you and an ally.",
+  "E passively adds bonus magic damage to your attacks; actively your next attack becomes ranged and deals bonus damage based on missing health. At a certain level this attack explodes and also damages around it.",
+  "R makes an ally unable to take damage for a short time, then damages enemies around them."
+ ],
+ "kombolar": [
+  {
+   "ad": "Safe last hitting",
+   "tuslar": [
+    "E",
+    "AA"
+   ],
+   "aciklama": "In the early game last hit from range with the ranged E attack; don't trade with the enemy.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Slow and lower resists with Q, hit with the E attack.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Rescue",
+   "tuslar": [
+    "R",
+    "W"
+   ],
+   "aciklama": "Give R to your focused ally (or yourself), heal and speed them up with W.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Patience",
+   "aciklama": "Kayle's power comes with levels; in the early game farm and gather experience without taking risks."
+  },
+  {
+   "baslik": "R timing",
+   "aciklama": "Use R not when an ally is about to die, but when lethal damage is about to land; the invulnerability is short."
+  },
+  {
+   "baslik": "Q lowers resists",
+   "aciklama": "Q's resist reduction also applies to enemies behind the target; in teamfights aim behind the frontline."
+  },
+  {
+   "baslik": "R on yourself",
+   "aciklama": "You can also use R on yourself; save it to save your own life against dives."
+  }
+ ],
+ "hatalar": [
+  "Trading against a strong lane opponent in the early game.",
+  "Using R early and being exposed to lethal damage.",
+  "Entering fights before closing the level gap."
+ ],
+ "guc": [
+  "Mid levels: your attacks become ranged.",
+  "High levels: area damage with fire waves.",
+  "Late game: one of the strongest in teamfights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Starfire Spellblade"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kayle is a fighter-mage who goes through four forms as she levels up and becomes one of the strongest late-game carries in the game at level 16. Her passive moves her to a new form when she spends a skill point at levels 1, 6, 11 and 16: her attacks give attack speed stacks and at full stacks you become Exalted; at level 6 you become ranged (525), at level 11 your attacks fire waves while Exalted, and at level 16 you are permanently Exalted and your range rises to 625. Q throws a sword that slows and lowers resists. W heals and speeds up you and the most wounded ally. E passively deals bonus magic damage; actively it adds damage based on missing health to your next attack. R makes an ally invulnerable for a short time and damages the area around them.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are surviving and farming in the early game, reaching the level 11 and 16 power spikes, and using R to save yourself or an ally.",
+   "tavan": "A master Kayle keeps the wave close to her tower in hard matchups and scales without missing experience, wins trades with Q - E at level 2, uses E right away in long fights so it comes off cooldown for a second use, gives R to her carry or herself at the moment of lethal damage, and melts entire teams with ranged wave damage after level 16.",
+   "guclu": [
+    "One of the strongest carries in the game at level 16",
+    "Making herself or an ally invulnerable with R",
+    "Area damage with level 11 fire waves",
+    "Lowering resists and slowing with Q"
+   ],
+   "zayif": [
+    "Very weak in the early game; melee and short range",
+    "No escape ability (apart from W's speed)",
+    "Dependent on farm and experience",
+    "Can get crushed in hard matchups until level 6"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "zayıf",
+    "not": "Survive and farm; at level 2 you can take a short trade with Q - E."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta",
+    "not": "You become ranged; farming gets easier."
+   },
+   {
+    "evre": "Level 11",
+    "durum": "güçlü",
+    "not": "Waveclear and damage increase with fire waves; your dueling power rises with core items."
+   },
+   {
+    "evre": "Level 16",
+    "durum": "çok güçlü",
+    "not": "Permanent Exalted form and 625 range; you can win teamfights on your own."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Farm safely; the enemy is expected to be aggressive.",
+     "If you reach level 2 before the enemy you can win the trade with Q - E."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "The longest trade is usually Q, two attacks and E; then back off.",
+     "Keep the wave close to your own tower and don't lose experience."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Farm safely with ranged attacks.",
+     "If the enemy goes all-in, save yourself with R and fight back."
+    ]
+   }
+  ],
+  "dalga": [
+   "Farm alone to get experience; don't share other people's experience.",
+   "When there are no important objectives, focus on farming to reach levels 11 and 16.",
+   "After level 11 clear waves quickly with fire waves.",
+   "After level 16 force teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "Short trade",
+    "aciklama": "In the early game build stacks with Q, two attacks and E, then back off."
+   },
+   {
+    "ad": "Using E",
+    "aciklama": "E deals damage based on missing health and resets the attack. In long fights use E right away so it's ready for a second use; in short fights save it to finish."
+   },
+   {
+    "ad": "R timing",
+    "aciklama": "R makes an ally invulnerable for a short time; use it as lethal damage comes in. If you're ahead save R for yourself, if the marksman is ahead save it for them."
+   },
+   {
+    "ad": "Chasing with W",
+    "aciklama": "W heals and speeds up you and the most wounded ally; use it to chase or escape."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Level 2 trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Slow and lower resists with Q, two attacks and E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Defense",
+    "tuslar": [
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "When the enemy goes all-in, become invulnerable with R, attack and finish with E.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Chase",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Speed up with W, slow with Q, attack and E.",
+    "seviye": "temel",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E resets the attack",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E resets the attack timer; use it right after an attack.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Form transitions",
+    "aciklama": "Forms unlock when you reach the relevant level and spend a skill point.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R cast time",
+    "aciklama": "R's cast time doesn't stop your movement and completes even if Kayle dies.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Rune interaction",
+    "aciklama": "After level 6 all your attacks count as ranged for runes.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hard matchups",
+    "aciklama": "Opponents like Anivia and Azir crush you in the early game; reach level 6 with picks like Doran's Shield and Second Wind.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Early aggressive top laners",
+     "plan": "Against opponents like Darius and Renekton keep the wave close to your tower and reach level 6. The matchup turns at levels 11 and 16."
+    },
+    {
+     "sampiyon": "Anivia",
+     "plan": "She crushes you in the early game; escape her combo with Barrier and reach level 6."
+    },
+    {
+     "sampiyon": "Ahri",
+     "plan": "She chases you with her R; don't take long trades early."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Darius",
+     "plan": "If you survive the early game you win easily in the late game; statistics usually favor Kayle in this matchup."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Be careful before level 16; after that dominate teamfights.",
+   "Use R to save yourself or your carry.",
+   "Stay behind the frontline and hit the whole team with ranged wave damage.",
+   "Increase your team's damage by lowering resists with Q."
+  ],
+  "makro": [
+   "Focus on scaling in the early game.",
+   "When there are no important objectives, farm and reach levels 11 and 16.",
+   "After level 16 you will carry the game; force teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "Practice the Q - attack - E combo in the Practice Tool."
+   },
+   {
+    "adim": "2. R timing",
+    "hedef": "Practice using R at the moment of lethal damage."
+   },
+   {
+    "adim": "3. Last hitting",
+    "hedef": "In the early game last hit with melee attacks."
+   },
+   {
+    "adim": "4. Form differences",
+    "hedef": "Observe the differences between the level 6, 11 and 16 forms."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on not dying in the early game and on farming."
+   }
+  ],
+  "hatalar": [
+   "Taking needless fights in the early game and falling behind.",
+   "Sharing experience with others and delaying your power spikes.",
+   "Using R early and not having it ready at the critical moment.",
+   "Taking risky teamfights before level 16."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kayle",
+    "url": "https://wiki.leagueoflegends.com/Kayle"
+   },
+   {
+    "ad": "Complete Kayle Guide by Dixon (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/complete-kayle-guide-by-dixon-576852"
+   },
+   {
+    "ad": "From Mortal to Angel: GM Kayle Scaling Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/from-mortal-to-angel-grand-master-kayle-scaling-guide-649528"
+   },
+   {
+    "ad": "UJard Rank 1 Kayle OTP Matchup Spreadsheet",
+    "url": "https://docs.google.com/spreadsheets/d/1xxu7pVNnshjdwiSmwZrs9K4rEwfhIQL3"
+   },
+   {
+    "ad": "Skill Capped: Kayle Top Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kayle/top"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "c99362474463cacc",
+ "cevirmen": "claude"
+}
