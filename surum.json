@@ -1,6 +1,6 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "561cd5b15726e49d25b89576ab386aedcf570567334a7e748a13baa8931f6b61",
-  "notes": "Arayüz metinleri sadeleştirildi: daha anlaşılır açıklamalar, İngilizcede eksik kalan çeviriler tamamlandı, hata mesajları daha anlaşılır. Ayarlar'da model seçimi 'Gelişmiş' bölümüne alındı."
+  "sha256": "1e3fc2bf7d5d39ceca4b7240a9ea861d6740a4110673590d3bda8902f4afe8d5",
+  "notes": "Koça sor artık son maçını her zaman doğru rolle ve maç sonu itemlerinle değerlendiriyor; Tam Gaz gibi modlarda ormancı doğru tanınıyor. Zeta Coach zaten açıkken yeniden açarsan ikinci bir pencere açılmaz, açık olan pencere öne gelir."
 }
