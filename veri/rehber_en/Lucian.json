@@ -1,0 +1,383 @@
+{
+ "id": "Lucian",
+ "yama": "26.24",
+ "kit": "a3fd05552760f62c",
+ "kimlik": "A fast-paced marksman who fires a double shot after every ability and dashes constantly with E.",
+ "plan": [
+  "Passive: After every ability you use, your next attack is a double shot. If an ally heals or shields you, or a nearby enemy is immobilized, your next two attacks deal bonus magic damage.",
+  "Q fires a piercing beam; it also hits enemies behind the target.",
+  "W fires a shot; it marks the enemies where it explodes. When you or an ally damage a marked enemy, you gain speed.",
+  "E dashes; its cooldown shortens as your passive's double shots hit (more on champions).",
+  "R fires rapidly in one direction for a few seconds; you can use E while firing."
+ ],
+ "kombolar": [
+  {
+   "ad": "Double shot trade",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Dash with E and land the double shot, use Q and land the second double shot too.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Full trade",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Weave a double shot in after every ability; E's cooldown shortens with double shots.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Q extension",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Aim Q at a minion; the beam also hits the enemy behind the minion and gives you long-range poke.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Ability-attack rhythm",
+   "aciklama": "Using abilities back to back wastes double shots; attack after every ability."
+  },
+  {
+   "baslik": "Support synergy",
+   "aciklama": "With supports who give shields or heals, your passive's bonus damage triggers often."
+  },
+  {
+   "baslik": "E with R",
+   "aciklama": "During R you can reposition with E to keep the shots on the target."
+  },
+  {
+   "baslik": "Short range",
+   "aciklama": "Lucian's range is short; consider saving E for escaping."
+  }
+ ],
+ "hatalar": [
+  "Using abilities back to back and missing double shots.",
+  "Spending E on the engage and losing your escape route.",
+  "Using R from an angle where it can't stay on the target."
+ ],
+ "guc": [
+  "Levels 2-3: hard trades in lane.",
+  "Early game pressure with the first item.",
+  "Mid game: tower pressure and skirmishes."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Relentless Pursuit"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lucian is a short-range but very mobile marksman who deals burst damage with double shots between abilities. His passive is Lightslinger: after every ability use your next attack fires twice; the second shot deals less damage. If an ally heals or shields you, or a nearby enemy champion is immobilized (Vigilance), your next two attacks deal bonus magic damage. Q fires a beam that passes through a target; you can aim it at a minion and hit the enemy behind it. W fires a bullet that explodes in a star shape and marks enemies; you gain speed when you damage marked enemies. E is a short dash; double shots reduce E's cooldown (twice as much on champions). R fires rapidly in one direction for a long time; during it you can move and use E.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are landing the double shot after every ability, throwing Q at the enemy over minions, and using E correctly for both offense and escape.",
+   "tavan": "A master Lucian uses each ability right after the first bullet of the double shot to cancel the second shot's animation, uses a short E to dash to the same spot for a faster double shot, constantly refreshes E with double shots, and adjusts his position with E during R.",
+   "guclu": [
+    "High burst damage and early game power",
+    "Very mobile thanks to E",
+    "Constantly refreshing E with double shots",
+    "Strong synergy with protective supports"
+   ],
+   "zayif": [
+    "Short range",
+    "Falls off compared to other marksmen in the late game",
+    "Mana problems",
+    "Low impact against tanks"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Strong trades with attack - Q - attack."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Extra damage and chasing with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Win skirmishes with mobility and burst damage."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Position carefully because of your short range."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "In most games start with Q; the level 1 combo is attack - Q - attack.",
+     "If a level 1 fight is expected, starting with W works."
+    ]
+   },
+   {
+    "evre": "Levels 2-5",
+    "yap": [
+     "Level 2 combo: E - attack - Q, or attack-move, short E, attack - Q.",
+     "Throw Q at the enemy over minions."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "All-in with E - attack, W - Q, attack, R and attack.",
+     "Watch your mana; Q's cost increases."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kill several minions with Q and push the wave.",
+   "Escape jungler ganks with E.",
+   "Take towers down quickly.",
+   "Take strong trades with protective supports."
+  ],
+  "takas": [
+   {
+    "ad": "Double shot cancel",
+    "aciklama": "Cancel the second shot's animation by using each ability right after the first bullet of the double shot."
+   },
+   {
+    "ad": "E refresh",
+    "aciklama": "Double shots reduce E's cooldown; twice as much against champions."
+   },
+   {
+    "ad": "Q through minions",
+    "aciklama": "You can throw Q at a minion and hit the enemy behind it."
+   },
+   {
+    "ad": "Vigilance",
+    "aciklama": "An ally's heal or shield, or an immobilized enemy nearby, gives your next two attacks bonus damage."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Level 1",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Attack, Q and double shot.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Level 2",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Close in with E, attack, Q and double shot.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Go in with E, a double shot after every ability.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Level 6 all-in",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "E - attack, W - Q, attack, R and attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash surprise",
+    "tuslar": [
+     "W",
+     "F",
+     "AA",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W and Flash right away to attack; after the first shot E, attack, Q and attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Double shot cancel",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "Use the ability right after the first bullet of the double shot to cancel the second shot's animation.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Short E",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "Use a short E to dash to the same spot and fire the double shot faster.",
+    "kaynak": 3
+   },
+   {
+    "ad": "E during R",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "R's direction can't be changed, but you can adjust your position with E during R.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q early finish",
+    "aciklama": "If the first target dies, Q's cast time ends early and you can attack right away or use W/R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E and walls",
+    "aciklama": "E can pass through walls, but it isn't extended if the target point is inside a wall.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W mark",
+    "aciklama": "Spell shields don't block W's mark.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Using E",
+    "aciklama": "Bait the jungler with normal movement instead of escaping with E, and save E for escaping.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Long-range marksmen",
+     "plan": "Your short range is a disadvantage; look for a chance to go in with your support."
+    },
+    {
+     "sampiyon": "Tank-heavy teams",
+     "plan": "Your damage is low against tanks; focus on the backline."
+    },
+    {
+     "sampiyon": "Hard crowd control",
+     "plan": "Save E to dodge crowd control abilities."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Heavy-engage teams",
+     "plan": "You dodge engages with your mobility."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Position with E and dodge crowd control abilities.",
+   "Hit the closest target and refresh E with double shots.",
+   "Chase escaping enemies with R.",
+   "Stay safe in the backline."
+  ],
+  "makro": [
+   "Apply pressure in the early and mid game.",
+   "Take towers down quickly.",
+   "Play with protective supports."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Double shot cancel",
+    "hedef": "Practice landing the double shot after every ability in the Practice Tool."
+   },
+   {
+    "adim": "2. Q through minions",
+    "hedef": "Practice throwing Q at the enemy over a minion."
+   },
+   {
+    "adim": "3. Short E",
+    "hedef": "Practice fast double shots with a short E."
+   },
+   {
+    "adim": "4. R - E",
+    "hedef": "Practice positioning with E during R."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on not missing double shots."
+   }
+  ],
+  "hatalar": [
+   "Missing the double shot and using abilities back to back.",
+   "Using E early and leaving no escape route.",
+   "Running out of mana early.",
+   "Trying to deal damage to tanks."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lucian",
+    "url": "https://wiki.leagueoflegends.com/Lucian"
+   },
+   {
+    "ad": "Mobalytics: Lucian combos",
+    "url": "https://mobalytics.gg/lol/champions/lucian/combos"
+   },
+   {
+    "ad": "Challenger Comprehensive Lucian Guide by llTrigger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-12-challenger-comprehensive-lucian-guide-by-lltrigger-620216"
+   },
+   {
+    "ad": "How to make Lucian your own pocket pick (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/9-14-how-to-make-lucian-your-own-pocket-pick-554848"
+   },
+   {
+    "ad": "Lucian Guide (MobaChampion)",
+    "url": "https://www.mobachampion.com/blog/lucian-guide/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "1c954b8f70da67dd",
+ "cevirmen": "claude"
+}
