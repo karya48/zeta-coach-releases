@@ -1,0 +1,345 @@
+{
+ "id": "MissFortune",
+ "yama": "26.24",
+ "kit": "00e7531715c4a110",
+ "kimlik": "A marksman who deals huge area damage in teamfights with her ricochet shot and her R bullet storm.",
+ "plan": [
+  "Passive: Every basic attack on a new target deals bonus physical damage; attack by switching between targets.",
+  "Q is a shot that bounces to an enemy and the one behind them; the second shot can crit, and if the first shot kills its target, it always crits.",
+  "W passively gives speed if you take no damage for a while; actively it gives full speed and attack speed. Your passive hits shorten W's cooldown.",
+  "E rains bullets on an area; it reveals, slows and deals damage.",
+  "R channels to fire several waves of bullets; each wave can crit."
+ ],
+ "kombolar": [
+  {
+   "ad": "Bounce trick",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Throw Q at a low-health minion: if the minion dies, the second shot is sure to crit and goes to the enemy behind.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Trigger your passive by attacking different targets, bounce Q to the enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Bullet storm",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Slow enemies with E to keep them in place and channel R; if enemies stay in the area, they take huge damage.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Switch targets",
+   "aciklama": "The passive works when you hit a new target; spread your attacks between minions and champions."
+  },
+  {
+   "baslik": "R safety",
+   "aciklama": "R can be interrupted while channeling; use it once the enemies' crowd control is spent or from a safe position."
+  },
+  {
+   "baslik": "Vision with E",
+   "aciklama": "Because E reveals the area, it's useful for checking brushes and at the start of objectives."
+  },
+  {
+   "baslik": "W speed",
+   "aciklama": "The speed you get when you take no damage gives you a positioning advantage in lane."
+  }
+ ],
+ "hatalar": [
+  "Using R while the enemies' crowd control abilities are ready and getting interrupted.",
+  "Throwing Q directly without thinking about the bounce.",
+  "Always attacking the same target and missing the passive."
+ ],
+ "guc": [
+  "Early game: strong poke with the Q bounce.",
+  "Level 6: teamfights with R.",
+  "R getting stronger with crit items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Miss Fortune is a marksman who deals bonus damage by switching targets and does big area damage in teamfights with her R. Her passive is Love Tap: when you attack a new target you deal bonus physical damage (half damage on minions); switching targets both increases your damage and shortens W's cooldown by 2 seconds. Q fires at a target and the bullet bounces to a target behind it; if the first target dies, the bouncing bullet crits. W passively gives movement speed when you take no damage, and actively gives attack speed. E rains bullets on an area and slows. R channels to fire many waves of bullets in a cone.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are using Q to kill a low-health minion and crit the enemy behind it, triggering your passive by switching between targets, and slowing with E then using R.",
+   "tavan": "A master Miss Fortune triggers her passive twice with attack - Q - attack, keeps W up almost constantly by attacking between two targets, first brings a minion into Q's kill range with an attack, and uses R when an ally's crowd control lands.",
+   "guclu": [
+    "Strong lane pressure",
+    "Crit poke with the Q bounce",
+    "Big area damage in teamfights with R",
+    "Easy to learn"
+   ],
+   "zayif": [
+    "No mobility",
+    "R can be interrupted",
+    "Mana-hungry",
+    "Fragile against assassins"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Dominate the lane with the Q bounce and your passive."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Big area damage with E - R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Group damage with R in teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Effective when R is combined with team crowd control."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "If the enemy is behind a low-health minion, kill the minion with Q and crit with the bounce.",
+     "Trigger the passive twice with attack - Q - attack."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade: E, W, attack - Q - attack.",
+     "Keep W up constantly by switching between targets."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Slow with E and use R right away.",
+     "R when your support's crowd control lands."
+    ]
+   }
+  ],
+  "dalga": [
+   "Kill minions with Q and hit the enemy with the bounce.",
+   "Watch your mana; Q and E cost a lot of mana.",
+   "Find a good angle for R in teamfights.",
+   "Take towers down quickly with W's attack speed."
+  ],
+  "takas": [
+   {
+    "ad": "Passive rhythm",
+    "aciklama": "Switching targets means passive damage and W refreshes; don't fixate on a single target."
+   },
+   {
+    "ad": "Q bounce",
+    "aciklama": "If the first target dies the bouncing bullet crits; first bring the minion into Q range with an attack."
+   },
+   {
+    "ad": "W movement speed",
+    "aciklama": "Any enemy attack removes W's passive speed."
+   },
+   {
+    "ad": "R timing",
+    "aciklama": "R is most effective when enemies can't move; use it when an ally's crowd control lands."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Trigger the passive twice with attack, Q and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Slow with E, W and attack, Q right away and attack.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "R maximum",
+    "tuslar": [
+     "E",
+     "R"
+    ],
+    "aciklama": "Slow with E and R right away.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Level 6 all-in",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "R"
+    ],
+    "aciklama": "W, attack - Q - attack and E - R together.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Duel",
+    "tuslar": [
+     "W",
+     "AA",
+     "AA",
+     "E",
+     "Q",
+     "F",
+     "R"
+    ],
+    "aciklama": "W, two attacks, E - Q; get away with Flash at the start of the Q animation and R safely.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R cancel",
+    "tuslar": [
+     "R",
+     "Hareket"
+    ],
+    "aciklama": "As the enemy leaves range, you can cancel R by moving and land one last attack.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Minion execute",
+    "aciklama": "First bring a minion that Q can't kill into kill range with an attack, then Q.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Bounce crit",
+    "aciklama": "Q's bouncing bullet can crit; if the first target dies, the bounce always crits.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E can't be cleansed",
+    "aciklama": "E's slow can't be cleansed by Gangplank's W.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R calculation",
+    "aciklama": "The damage of each R wave is calculated when the wave reaches the target.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Assassins",
+     "plan": "You have no mobility; watch your positioning."
+    },
+    {
+     "sampiyon": "Opponents who interrupt R",
+     "plan": "Don't use R before their crowd control abilities are spent."
+    },
+    {
+     "sampiyon": "Long-range marksmen",
+     "plan": "Answer them with the Q bounce."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Opponents who stand behind minions",
+     "plan": "Punish them with the Q bounce."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Use R when an ally's crowd control lands.",
+   "Slow enemies with E.",
+   "Trigger the passive by switching between targets.",
+   "Stay safe in the backline."
+  ],
+  "makro": [
+   "Build pressure in lane.",
+   "Find a good angle for R in teamfights.",
+   "Play with crowd-control-heavy teams."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q bounce",
+    "hedef": "Practice killing a minion with Q and hitting with the bounce in the Practice Tool."
+   },
+   {
+    "adim": "2. Passive",
+    "hedef": "Practice the attack - Q - attack combo."
+   },
+   {
+    "adim": "3. Target switching",
+    "hedef": "Practice refreshing W by attacking between two targets."
+   },
+   {
+    "adim": "4. E - R",
+    "hedef": "Practice the E - R combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on the Q bounce and the passive rhythm."
+   }
+  ],
+  "hatalar": [
+   "Fixating on a single target and losing the passive.",
+   "Using R before crowd control is spent.",
+   "Draining your mana.",
+   "Using Q before an attack."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Miss Fortune",
+    "url": "https://wiki.leagueoflegends.com/en-us/Miss_Fortune"
+   },
+   {
+    "ad": "MF Beginners Guide: Combos & Mechanics",
+    "url": "https://acuria.github.io/docs/mf-beginners-guide/combos--mechanics"
+   },
+   {
+    "ad": "Mobalytics: Miss Fortune combos",
+    "url": "https://mobalytics.gg/lol/champions/MissFortune/combos"
+   },
+   {
+    "ad": "Miss Fortune ADC Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/miss-fortune-adc-build-guides-runes-items-and-abilities-8e97c6dc"
+   },
+   {
+    "ad": "The Bounty Hunter Queen: Miss Fortune (Strafe)",
+    "url": "https://www.strafe.com/news/read/the-bounty-hunter-queen-miss-fortune-in-league-of-legends/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "d8ae34d4e4dba464",
+ "cevirmen": "claude"
+}
