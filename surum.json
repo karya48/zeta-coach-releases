@@ -1,6 +1,6 @@
 {
-  "version": "2.2.96",
+  "version": "2.2.97",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6fb4f890e20fe3875043a21e65e389c927d8fb15aea6705295f1f0c5a2e68679",
-  "notes": "Yapay zekâ sınırına takılınca program artık günlük mü dakikalık mı olduğunu söylüyor."
+  "sha256": "a6a8239a0283677dc0a3909e1b978b3cb6e43cd6020da57994633f7ce986e9f4",
+  "notes": "Koça sor'a yanlışlıkla yazılan e-posta, telefon gibi kişisel bilgiler artık gönderilmeden gizleniyor."
 }
