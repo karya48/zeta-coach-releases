@@ -1,6 +1,6 @@
 {
-  "version": "2.2.91",
+  "version": "2.2.92",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "7539b1dcb7697a4d7a1a99cecd5e3a65bef05768016b29370bc0dabee316504a",
-  "notes": "Koça sor sohbetin artık program kapanınca kaybolmuyor (yalnız bilgisayarında saklanır, 'Sohbeti temizle' ile silebilirsin). Yeni kullanıcılar için ilk açılışta 4 adımlık kısa bir tanıtım turu eklendi."
+  "sha256": "8fb1f6dae5e4d155df77052db7986b93e949d98205cf5f22e1655989b3dd74da",
+  "notes": "Ortak havuz açıksa Koça sor'daki sorular da cevaplarla birlikte, kişisel bilgiler (Riot ID, adlar, dosya yolları, anahtarlar) silinerek gönderilir; böylece kötü cevapları neden kötü olduklarıyla birlikte görüp düzeltebiliyoruz. Ayarlar'dan kapatabilirsin."
 }
