@@ -1,0 +1,370 @@
+{
+ "id": "Lissandra",
+ "yama": "26.24",
+ "kit": "b3ba74ac408648d2",
+ "kimlik": "An ice witch who teleports with her ice claw, roots enemies and starts teamfights by freezing them with R.",
+ "plan": [
+  "Passive: Enemy champions who die near you become Frozen Thralls; the thralls slow those around them, then shatter and deal damage.",
+  "Q shatters on the first enemy hit; it damages and slows that enemy and those behind them.",
+  "W roots enemies around you.",
+  "E sends out an ice claw; if you recast it while the claw is traveling, you teleport to its position.",
+  "R freezes and stuns an enemy champion, or if you use it on yourself, you stop time and heal based on your missing health. In both cases ice spreads around that damages and slows."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic crowd control",
+   "tuslar": [
+    "E",
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Teleport in with E, root with W, deal damage with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Fight engage",
+   "tuslar": [
+    "E",
+    "E",
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Teleport next to the enemy carry with E, freeze them with R, then root those around them with W too.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "R on yourself",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "When enemies dive you, use R on yourself: while time is stopped you take no damage, you heal and the ice around you slows enemies.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E both ways",
+   "aciklama": "You can use E both to engage and to escape; check the destination before teleporting."
+  },
+  {
+   "baslik": "Q extension",
+   "aciklama": "Q shatters on the first enemy hit and also damages behind it; throw it at a minion to reach the enemy behind it."
+  },
+  {
+   "baslik": "W has short range",
+   "aciklama": "W only roots enemies near you; close the distance with E or Flash first."
+  },
+  {
+   "baslik": "R choice",
+   "aciklama": "Using R on an enemy gives lockdown, using it on yourself gives survival; decide based on the situation."
+  }
+ ],
+ "hatalar": [
+  "Teleporting into a dangerous area with E and not getting out.",
+  "Using W on an enemy out of range.",
+  "Spending R on an enemy when you should have used it on yourself."
+ ],
+ "guc": [
+  "Level 6: lockdown and engages with R.",
+  "Burst after the first ability power item.",
+  "Mid game as a teamfight starter."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lissandra is a mid lane mage who locks down enemies with short-range but very strong crowd control abilities. Passive: when an enemy champion dies near her, a Frozen Thrall rises from the corpse; the thrall chases and slows enemies and after a while explodes and deals damage. Q throws an ice spear; it shatters when it hits the first enemy, slows them and also damages enemies behind them. W roots nearby enemies. E sends out an ice claw; press it again to teleport to where the claw is. R used on an enemy stuns them; used on herself, it makes her briefly untargetable and immune to damage and heals her. In both uses a slowing ice field forms around her.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are going in with E and rooting with W, using R correctly for both offense and defense, and setting up the Alt+R shortcut to cast R on yourself instantly.",
+   "tavan": "A master Lissandra throws E, fakes with Flash, teleports while the claw is on top of the enemy and roots with W, pokes from long range by passing Q through minions, casts W before using R on herself and locks down several enemies in teamfights with E - Flash - W - R.",
+   "guclu": [
+    "Strong and reliable crowd control chain",
+    "Self-protection with R",
+    "Starting teamfights",
+    "Roaming power"
+   ],
+   "zayif": [
+    "Short range",
+    "Struggles against poke-heavy mages",
+    "E's endpoint is visible to enemies",
+    "Her damage drops in the late game"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Poke with Q; set up ganks with your jungler."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Single-target kills and self-protection with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Roam and start teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "An engager and protector role."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke from long range by passing Q through minions.",
+     "Against melee fighters save W for protection."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Take a quick trade with W, then E - Q and an attack.",
+     "During your jungler's ganks lock down the enemy with the E - W - R chain."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Close in with E, teleport when you're in R range, R - Q and W before the stun ends.",
+     "Gank the side lanes by roaming."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave and roam.",
+   "Thralls help clear waves; they speed up your comeback after deaths.",
+   "Start teamfights.",
+   "Protect your carries from dives."
+  ],
+  "takas": [
+   {
+    "ad": "W timing",
+    "aciklama": "W has no cast time and doesn't stop your movement; starting combos with W is best."
+   },
+   {
+    "ad": "E visibility",
+    "aciklama": "E's endpoint is visible to nearby enemies; move the opposite way to make it harder to predict."
+   },
+   {
+    "ad": "R choice",
+    "aciklama": "Using R on an enemy stuns them, using it on yourself protects you; choose based on your situation."
+   },
+   {
+    "ad": "Thralls",
+    "aciklama": "Root enemies with W and walk next to them to force your thralls to explode on them."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Quick trade",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W, E - Q right away and an attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long-range combo",
+    "tuslar": [
+     "E",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Reach the target with E, teleport when it's on top of them, W - attack and Q - attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Get into R range with E, teleport, R - Q, attack and W when the stun ends.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Fake-out",
+    "tuslar": [
+     "E",
+     "Q",
+     "F",
+     "E",
+     "W",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E - Q, Flash sideways; teleport while the claw is on top of the enemy, W - attack and R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Teamfight engage",
+    "tuslar": [
+     "E",
+     "E",
+     "F",
+     "W",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Teleport at max range with E, go in with Flash, W and R on yourself; Q once you're free.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Instant R",
+    "tuslar": [
+     "Alt",
+     "R"
+    ],
+    "aciklama": "Use R on yourself instantly with the self-cast shortcut (Alt+R); set it up to avoid casting it on an enemy by mistake.",
+    "kaynak": 1
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "E"
+    ],
+    "aciklama": "Throw E, escape with Flash and press it again for a safe teleport.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q minion range",
+    "aciklama": "When Q hits a minion it shatters and continues behind it, extending its range.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Q only slows the first target",
+    "aciklama": "Q only slows the first unit it hits.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W and walls",
+    "aciklama": "W isn't affected by Yasuo's Wind Wall or Braum's shield; it doesn't interrupt dashes.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "W before self-R",
+    "aciklama": "Always cast W before using R on yourself.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "E and walls",
+    "aciklama": "If the claw has passed at least halfway through a wall, E lets you teleport into any wall; it can't be recast while rooted or grounded.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Poke-heavy mages",
+     "plan": "Your short range wears you down; farm carefully."
+    },
+    {
+     "sampiyon": "Long-range mages",
+     "plan": "Set up ganks with your jungler."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "He keeps going in; prioritize W."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Melee assassins",
+     "plan": "Punish their engages with W and R."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Lock down several enemies with E - Flash - W - R.",
+   "Dodge damage with R on yourself.",
+   "Protect your carries from dives.",
+   "Steer your thralls toward enemies."
+  ],
+  "makro": [
+   "Gank lanes by roaming.",
+   "Start teamfights.",
+   "Set up ambushes with vision control."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E teleport",
+    "hedef": "Practice recasting E at the right time in the Practice Tool."
+   },
+   {
+    "adim": "2. Alt+R",
+    "hedef": "Practice casting R on yourself instantly."
+   },
+   {
+    "adim": "3. Q minion",
+    "hedef": "Practice poking from long range by passing Q through minions."
+   },
+   {
+    "adim": "4. Fake-out",
+    "hedef": "Practice the E - Flash - E combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on roaming and starting teamfights."
+   }
+  ],
+  "hatalar": [
+   "Using R on an enemy by mistake and dying.",
+   "Using E in a predictable way.",
+   "Playing too aggressively against poke mages.",
+   "Forgetting W before self-R."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lissandra",
+    "url": "https://wiki.leagueoflegends.com/Lissandra"
+   },
+   {
+    "ad": "League of Legends Wiki: Lissandra Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lissandra/Strategy"
+   },
+   {
+    "ad": "Mobalytics: Lissandra combos",
+    "url": "https://mobalytics.gg/lol/champions/lissandra/combos"
+   },
+   {
+    "ad": "League of Legends Champion Guide: Lissandra (GameSkinny)",
+    "url": "https://www.gameskinny.com/tips/league-of-legends-champion-guide-lissandra/"
+   },
+   {
+    "ad": "A Lissandra Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-lissandra-guide-patch-10-6-old-design-566127"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "fd6b74254f9f0481",
+ "cevirmen": "claude"
+}

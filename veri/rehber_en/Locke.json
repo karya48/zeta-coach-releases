@@ -1,0 +1,339 @@
+{
+ "id": "Locke",
+ "yama": "26.24",
+ "kit": "20b81024a3ed9b31",
+ "kimlik": "A Demacian demon hunter (mid lane mage-assassin) who marks enemies with soul nails and detonates them with his attacks, resets E with kills and executes with R.",
+ "plan": [
+  "Passive: Your attacks deal bonus magic damage that grows with the enemy's missing health.",
+  "Q throws soul nails; enemies hit are marked and slowed based on the number of nails that hit. Attacking a marked enemy consumes the nails and deals bonus damage per nail (the damage increases at two and three nails).",
+  "W ignites your soul: you gain attack and movement speed; for the duration you lose part of your current health as true damage, but at the end you regain part of the damage you last took plus bonus health. It can be recast to end it early.",
+  "E teleports to a spot and deals damage around you on arrival; on your next attack you dash to the target and damage everyone along the way. The hits consume nails; if you take part in a kill, E is reset.",
+  "R throws a relic: it deals damage, slows and marks enemies. If marked champions fall below the execute threshold, they are sealed. If at least one champion was sealed, the relic drops to the ground; if you pick it up, your execute threshold permanently increases and part of R's cooldown is refunded."
+ ],
+ "kombolar": [
+  {
+   "ad": "Nail detonation",
+   "tuslar": [
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Land several nails on the enemy with Q, then consume them all with an attack.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Teleport burst",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Mark with Q, teleport next to them with E, consume the nails with the dashing attack.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Execute chain",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Mark and slow several enemies with R, deal damage with Q and E; a kill resets E, move on to the next target.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Nail count",
+   "aciklama": "Landing more nails on the same enemy means both a stronger slow and a bigger burst; using Q at close range increases the number of hits."
+  },
+  {
+   "baslik": "The cost of W",
+   "aciklama": "W costs health; the health you regain at the end partly makes up for it. Turning on W when you're already low is risky."
+  },
+  {
+   "baslik": "E reset",
+   "aciklama": "E resets on kills; in teamfights prioritize low-health targets."
+  },
+  {
+   "baslik": "Pick up the relic",
+   "aciklama": "Picking up the relic that drops after sealing with R both permanently increases the execute threshold and speeds up R."
+  }
+ ],
+ "hatalar": [
+  "Turning on W on low health and killing yourself.",
+  "Leaving the trade without consuming the nails.",
+  "Forgetting to pick up the relic after R."
+ ],
+ "guc": [
+  "Level 6: execute power with R.",
+  "One-combo kills after the first ability power item.",
+  "An execute threshold that grows with collected relics."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Locke is a melee ability power assassin built on marking and executing who arrived in patch 26.13 (June 2026); he is usually played in the mid lane. His passive is Silver Stake: his attacks deal bonus magic damage, and this damage rises as the target's missing health increases. Q throws Soul Nails in front of him, marks the enemies it hits and slows them based on the stack count; when you damage the marked target with an attack or E, all the nails are consumed and deal bonus damage per stack. W gives movement speed but makes you lose part of your current health for its duration; you can end it early by pressing it again, and when it ends you regain part of the health you lost. W can also be recast while under crowd control. E teleports to a location and damages around it; your next attack dashes you to the target. E's cooldown resets on kills and assists. R throws a totem; it marks the enemy champions it hits and executes those who fall below a certain health threshold. If you collect the totem, R's cooldown is reduced for each champion you sealed and your execute threshold permanently increases.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are marking with Q and consuming with an attack or E, using W with its health cost in mind, and collecting the R totem every time.",
+   "tavan": "A master Locke stacks Q nails and detonates them with a single attack, chains kills between targets in teamfights with E resets, recasts W while under crowd control to time the heal, collects the R totem without putting himself in danger, and after W survives with Zhonya's while waiting for his cooldowns to come back.",
+   "guclu": [
+    "High burst damage with Q and his passive",
+    "Chain kills in teamfights with E resets",
+    "A scaling threshold with the R execute",
+    "Very strong against immobile mages"
+   ],
+   "zayif": [
+    "Melee; worn down by long-range opponents",
+    "W's health cost; hard to be aggressive on low health",
+    "Weak against tanks and opponents with hard crowd control",
+    "A new champion; balance changes may be frequent"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Poke with Q; be careful against long-range opponents."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Execute threat with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Roams and kills after the first core item (usually Lich Bane)."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "More successful in short games; group up and take objectives."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Mark the enemy with Q and consume it with an attack.",
+     "Farm safely against long-range opponents."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade with Q - E - attack.",
+     "Be careful on low health because of W's health cost."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Finish enemies below the execute threshold with R.",
+     "Collect the totem; it gives a permanent execute threshold increase."
+    ]
+   }
+  ],
+  "dalga": [
+   "Push the wave and roam.",
+   "Help at Dragon and Rift Herald.",
+   "Target immobile mages.",
+   "You're stronger in short games; group up and take objectives."
+  ],
+  "takas": [
+   {
+    "ad": "Nail consumption",
+    "aciklama": "When you damage a Q-marked target with an attack or E, all stacks are consumed and deal bonus damage per stack."
+   },
+   {
+    "ad": "W health cost",
+    "aciklama": "W gives speed but eats your health; when you end it early or it expires, you regain part of the health you lost."
+   },
+   {
+    "ad": "E reset",
+    "aciklama": "E resets on kills and assists; chain it between targets in teamfights."
+   },
+   {
+    "ad": "R totem",
+    "aciklama": "Collecting the totem reduces R's cooldown and permanently increases the execute threshold."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Mark with Q and consume it with an attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Mark with Q, teleport with E and dash to the target with an attack to consume the nails.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R",
+     "W"
+    ],
+    "aciklama": "Deal damage with Q - E - attack, execute with R and escape with W.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Survival",
+    "tuslar": [
+     "W",
+     "W",
+     "Zhonya"
+    ],
+    "aciklama": "Recast W to heal, then go into stasis with Zhonya's while your abilities come back.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W under crowd control",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "You can also recast W while under crowd control to end it and trigger the heal.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Totem duration",
+    "aciklama": "The totem stays on the ground and can be collected even if you die; when you collect it, R's cooldown is reduced for each champion you sealed.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Assist execute",
+    "aciklama": "If an ally drops an enemy below the execute threshold, the kill is given to Locke.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Spell shields",
+    "aciklama": "A spell shield blocks the totem's nail but not the execute.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Blocking the totem",
+    "aciklama": "The totem projectile can be destroyed by projectile-blocking effects; the nails coming out of the totem, however, can't be blocked.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hard lanes",
+    "aciklama": "According to statistics he falls furthest behind at 15 minutes against Irelia, Diana and Mel; play safe in these lanes.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Irelia",
+     "plan": "You fall behind in the early game; farm safely."
+    },
+    {
+     "sampiyon": "Diana",
+     "plan": "Play safe and scale."
+    },
+    {
+     "sampiyon": "Mel",
+     "plan": "A long-range mage; be careful."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile mages",
+     "plan": "They have no escape abilities, so kill them easily with Q - E."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Target the squishy backline.",
+   "Chain between targets with E resets.",
+   "Mark and execute several enemies with R.",
+   "Collect the totem."
+  ],
+  "makro": [
+   "You're stronger in short games; group up and take objectives.",
+   "Gank lanes by roaming.",
+   "Collect the totem safely."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - attack",
+    "hedef": "Practice marking with Q and consuming with an attack in the Practice Tool."
+   },
+   {
+    "adim": "2. E",
+    "hedef": "Practice teleporting with E and dashing to the target with an attack."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "Learn to time W with its health cost in mind."
+   },
+   {
+    "adim": "4. R totem",
+    "hedef": "Practice collecting the totem after R."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on picking immobile targets."
+   }
+  ],
+  "hatalar": [
+   "Using W on low health and dying.",
+   "Forgetting to collect the totem.",
+   "Going in on tanks and opponents with crowd control.",
+   "Playing too aggressively against long-range opponents."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Locke",
+    "url": "https://wiki.leagueoflegends.com/en-us/Locke"
+   },
+   {
+    "ad": "How to Play as Locke in Season 26 (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/guides/how-to-play-locke"
+   },
+   {
+    "ad": "All Locke Abilities explained (Sheep Esports)",
+    "url": "https://www.sheepesports.com/us/articles/all-locke-abilities-explained/en"
+   },
+   {
+    "ad": "Locke League of Legends Build, Tips, and Counters (Insider Gaming)",
+    "url": "https://insider-gaming.com/locke-league-of-legends-build-tips-and-counters/"
+   },
+   {
+    "ad": "Locke Tips (MetaBot)",
+    "url": "https://metabot.gg/en/league/champion/Locke/tips?role=MIDDLE"
+   },
+   {
+    "ad": "The only Locke guide you'll ever need (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/only-locke-guide-youll-ever-need-lt-3-652592"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "0053dd119281338f",
+ "cevirmen": "claude"
+}
