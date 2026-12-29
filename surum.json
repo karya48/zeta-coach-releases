@@ -1,6 +1,6 @@
 {
-  "version": "2.2.99",
+  "version": "2.3.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "156eed2c3fbb0d2e53080bcf713c1a13f90870d2ba5ec9e0325142408d96c75f",
-  "notes": "Yapay zekâ bağlantısı daha kararlı."
+  "sha256": "561cd5b15726e49d25b89576ab386aedcf570567334a7e748a13baa8931f6b61",
+  "notes": "Arayüz metinleri sadeleştirildi: daha anlaşılır açıklamalar, İngilizcede eksik kalan çeviriler tamamlandı, hata mesajları daha anlaşılır. Ayarlar'da model seçimi 'Gelişmiş' bölümüne alındı."
 }
