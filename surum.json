@@ -1,6 +1,6 @@
 {
-  "version": "2.2.93",
+  "version": "2.2.94",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "8bcae4ed94d934f315deb868b1d7a2fc5275a69dd1c64f8c728a817e40898a26",
-  "notes": "Item önerileri artık oyuncu geri bildirimlerinden kendiliğinden öğreniyor: bir şampiyonda bir item önerisi farklı oyunculardan sürekli 👎 alırsa geri plana alınır."
+  "sha256": "d098f08f239843b5bdede09fca8954927bf95bb31001e867be6b8e13adc36692",
+  "notes": "Item önerilerinde bir gerekçe cümlesi tamamlandı (büyü direnci ve Sıvışma)."
 }
