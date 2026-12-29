@@ -1,0 +1,332 @@
+{
+ "id": "Lillia",
+ "yama": "26.24",
+ "kit": "fafaab71353a5789",
+ "kimlik": "A jungler who speeds up with ability hits and puts enemies to sleep.",
+ "plan": [
+  "Passive: Hitting a champion or monster with an ability applies Dream Dust, which deals damage over time based on max health.",
+  "Q passively gives speed on ability hits (builds stacks); actively it deals damage around her, with bonus true damage on the outer edge.",
+  "W winds up a big strike; enemies in the center take much more damage.",
+  "E launches a seed; it damages and slows where it lands and reveals. If it hits no one, it rolls until it hits an enemy or terrain.",
+  "R first makes all enemy champions carrying Dream Dust drowsy, then puts them to sleep; those woken by damage take bonus damage."
+ ],
+ "kombolar": [
+  {
+   "ad": "Speed stacking",
+   "tuslar": [
+    "Q",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Land Q's outer edge on waves and camps; you speed up with the stacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Slow and reveal with E, land Q's outer edge, line up W's center on the enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Mass sleep",
+   "tuslar": [
+    "E",
+    "Q",
+    "R",
+    "W"
+   ],
+   "aciklama": "In teamfights hit as many enemies as possible with abilities to apply Dream Dust, put them all to sleep with R and burst the one waking up with W.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Outer edge",
+   "aciklama": "Q's outer edge deals true damage; adjust your distance to the outer edge."
+  },
+  {
+   "baslik": "Rolling seed",
+   "aciklama": "If E hits no one it rolls; use it to catch distant enemies or get vision."
+  },
+  {
+   "baslik": "R condition",
+   "aciklama": "R only puts champions with Dream Dust to sleep; mark them with abilities first."
+  },
+  {
+   "baslik": "Wake-up damage",
+   "aciklama": "If you hit a sleeping enemy with the first big damage (W center), they take bonus damage."
+  }
+ ],
+ "hatalar": [
+  "Using R counting on enemies without Dream Dust.",
+  "Missing W's center.",
+  "Losing your Q stacks and staying slow."
+ ],
+ "guc": [
+  "Level 3: fast jungle clear and ganks.",
+  "Level 6: mass sleep with R.",
+  "Teamfights with ability power items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lillia is a jungle mage who deals damage while constantly moving and can put several enemies to sleep with her R. Passive: your abilities infect the enemy with Dream Dust, dealing magic damage based on their max health over a few seconds; it heals you against champions and large monsters. Q passively gives speed stacks as your abilities hit; actively it deals damage in a circle and deals the same amount again as bonus true damage to enemies on the circle's outer edge. W makes a powerful strike forward; enemies in the center of the area take much more damage. E launches a seed; if it hits it slows, and if it misses it rolls until it hits an enemy or a wall. R first slows and then puts to sleep all enemy champions carrying Dream Dust; if a sleeping enemy is woken by damage, they take bonus damage.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are hitting with Q's outer edge, moving constantly while keeping your speed stacks, and marking with E then putting them to sleep with R.",
+   "tavan": "A master Lillia melts enemies by circling them with Qs without ever losing her speed stacks, throws E over walls to mark enemies from afar and puts them to sleep with R, hits sleeping enemies with W's center and dodges damage with Zhonya's.",
+   "guclu": [
+    "True damage on Q's outer edge",
+    "High mobility with speed stacks",
+    "Mass sleep with R",
+    "Fast jungle clear"
+   ],
+   "zayif": [
+    "Fragile against hard engages",
+    "Q's range is short; positioning is hard",
+    "Landing W's center is hard",
+    "Vulnerable to hard crowd control"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Fast clears and ganks with speed stacks."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Long-range sleep with E - R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Mass sleep in teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Dominate teamfights with sustained damage and kiting."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Follow the full clear route; don't deviate unless you're an expert.",
+     "Clear camps by kiting them with speed stacks."
+    ]
+   },
+   {
+    "evre": "Early ganks",
+    "yap": [
+     "Finish a camp with four speed stacks and run straight to the lane, arriving at full speed.",
+     "Slow with E, hit with Q's outer edge."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Mark with E, put them to sleep with R, then finish with W - Q.",
+     "Mark distant enemies by throwing E over walls."
+    ]
+   }
+  ],
+  "dalga": [
+   "Move between the jungle and lanes while keeping your speed stacks.",
+   "Secure Dragon and Rift Herald.",
+   "Track the enemy jungler's movements.",
+   "Target the backline in teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "Q outer edge",
+    "aciklama": "Enemies on Q's outer edge take bonus true damage; position so you keep enemies on the edge, not in the center."
+   },
+   {
+    "ad": "Speed stacks",
+    "aciklama": "You gain speed stacks as your abilities hit; keep moving constantly while keeping the stacks."
+   },
+   {
+    "ad": "W center",
+    "aciklama": "W's center deals much more damage; use it on sleeping or slowed enemies."
+   },
+   {
+    "ad": "R wake-up",
+    "aciklama": "A sleeping enemy who is woken by damage takes bonus damage; wake them with big damage."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Slow with E and hit with Q's outer edge.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Mark with E, put them to sleep with R, W center on the sleeping enemy and Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Duel",
+    "tuslar": [
+     "E",
+     "Q",
+     "R",
+     "W",
+     "Zhonya",
+     "Q"
+    ],
+    "aciklama": "E - Q, R, W; dodge damage with Zhonya's and finish with Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Group engage",
+    "tuslar": [
+     "Q",
+     "F",
+     "R",
+     "Zhonya",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "When the enemies are grouped, Q, go in with Flash, R, Zhonya's, W - E - Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q on the move",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "You can move during Q's cast time; adjust the outer edge to the enemy while keeping your speed stacks.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E over walls",
+    "aciklama": "E can be thrown over walls and marks distant enemies, enabling a long-range R.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dream Dust",
+    "aciklama": "Dream Dust is applied even if the target takes no damage (shielded or no damage); a spell shield, however, blocks it.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R on the move",
+    "aciklama": "You can move during R's cast time.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Full clear",
+    "aciklama": "Finish a full clear in about 3 minutes by kiting camps with speed stacks.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Hard engagers",
+     "plan": "You're fragile against hard crowd control; keep your distance."
+    },
+    {
+     "sampiyon": "Early invaders",
+     "plan": "Be careful in early skirmishes."
+    },
+    {
+     "sampiyon": "High burst assassins",
+     "plan": "Dodge damage with Zhonya's."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Slow tanks",
+     "plan": "Kite them with speed stacks and melt them with Q's outer edge."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Mark several enemies with E and put them to sleep with R.",
+   "Deal sustained damage with Q's outer edge.",
+   "Kite while keeping your speed stacks.",
+   "Dodge damage with Zhonya's."
+  ],
+  "makro": [
+   "Keep moving around the map.",
+   "Secure objectives.",
+   "Track the enemy jungler's movements."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q outer edge",
+    "hedef": "Practice hitting with Q's outer edge in the Practice Tool."
+   },
+   {
+    "adim": "2. Speed stacks",
+    "hedef": "Kite camps while keeping your speed stacks."
+   },
+   {
+    "adim": "3. E - R",
+    "hedef": "Practice marking with E and putting them to sleep with R."
+   },
+   {
+    "adim": "4. W center",
+    "hedef": "Practice landing W's center on sleeping targets."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on full clears and keeping your speed stacks."
+   }
+  ],
+  "hatalar": [
+   "Keeping enemies in the center of Q.",
+   "Dropping your speed stacks.",
+   "Walking into hard crowd control range.",
+   "Using R on few enemies."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lillia",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lillia"
+   },
+   {
+    "ad": "The Fundamental Lillia Guide from the Best Lillia in NA (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-fundamental-lillia-guide-from-the-best-lillia-in-na-646286"
+   },
+   {
+    "ad": "Lillia Guide 14.9 The Deer Jungle (MOBAFire)",
+    "url": "https://Mobafire.Com/league-of-legends/build/lillia-guide-14-9-the-deer-jungle-623045"
+   },
+   {
+    "ad": "Lillia Jungle Domination Guide (ExitLag)",
+    "url": "https://www.exitlag.com/blog/lillia-league-of-legends/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "7364c527db278fec",
+ "cevirmen": "claude"
+}

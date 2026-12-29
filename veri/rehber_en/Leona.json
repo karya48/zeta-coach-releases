@@ -1,0 +1,365 @@
+{
+ "id": "Leona",
+ "yama": "26.24",
+ "kit": "54513bfc12dcb01b",
+ "kimlik": "A sun warrior support who dashes with her blade, stuns with her shield and locks down several enemies with R.",
+ "plan": [
+  "Passive: Your damaging abilities apply Sunlight to enemies; when allied champions damage that target, bonus magic damage bursts.",
+  "Q makes your next attack stun.",
+  "W reduces damage and gives armor and magic resist; then it explodes, and if it hits an enemy the resists last a while longer.",
+  "E fires a blade of light; the last champion hit is rooted and Leona dashes to them.",
+  "R calls down a solar ray; those hit are slowed and those in the center are stunned."
+ ],
+ "kombolar": [
+  {
+   "ad": "Classic engage",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Dash to the enemy with E and stun with the Q attack as soon as you arrive.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Durable engage",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Turn on W and go in with E; you reduce the damage coming in during the engage, then stun with Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-range lockdown",
+   "tuslar": [
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Land R with the center (it stuns), dash with E and extend the stun with Q.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E to the last champion",
+   "aciklama": "E roots the last champion in its line; adjust the angle to target the carry in the backline."
+  },
+  {
+   "baslik": "Land the W explosion",
+   "aciklama": "For W to extend the resists, the explosion must hit an enemy; stay next to the enemy after the engage."
+  },
+  {
+   "baslik": "Sunlight",
+   "aciklama": "Your carry deals bonus damage when hitting an enemy you marked with your ability; focus the same target as your team."
+  },
+  {
+   "baslik": "R center",
+   "aciklama": "R's stun is only in the center; throw it in front of a moving enemy."
+  }
+ ],
+ "hatalar": [
+  "Going in with E when your team isn't behind you.",
+  "Missing R's center and only slowing.",
+  "Using W long before the engage."
+ ],
+ "guc": [
+  "Level 2: first engage with E-Q.",
+  "Level 6: group crowd control with R.",
+  "Starting teamfights with tank items."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Shield of Daybreak"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Leona is a tank support who locks down enemies with chained crowd control abilities. Her passive is Sunlight: her damaging abilities mark the enemy for a while; when allied champions damage that enemy, the mark bursts and deals bonus magic damage. Q adds bonus range and damage to your next attack and stuns the target. W gives damage reduction, armor and magic resist for a short time; when it ends, if an enemy is nearby it explodes, deals damage and extends the effect. E fires an image of a sword; it briefly roots the last enemy champion it hits and Leona dashes to them. R calls down a delayed solar ray; enemies in the center are stunned and those on the edges are slowed.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are going in with E - Q at level 2, turning on W before the engage and landing group crowd control with R in teamfights.",
+   "tavan": "A master Leona chains crowd control by casting R right after a long-range E, turns on W mid-air, makes unexpected engages with Flash - Q and times her crowd control so her jungler's abilities land.",
+   "guclu": [
+    "Very strong level 2 power",
+    "Crowd control chained back to back",
+    "Very durable thanks to W",
+    "Group crowd control with R"
+   ],
+   "zayif": [
+    "No healing in lane",
+    "Struggles against poke-heavy supports",
+    "Engage timing leaves no room for error",
+    "Morgana's shield negates her combo"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Engage with E - Q at level 2."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Long-range engage and group crowd control with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Roam and start teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "The team's main engager and protector."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Start with Q against melee supports, and with E against ranged supports when you have a strong marksman.",
+     "Use Q on the first wave to reach level 2 before the enemy."
+    ]
+   },
+   {
+    "evre": "Levels 2-5",
+    "yap": [
+     "Standard level 2 engage: E and attack - Q the moment you land.",
+     "At level 3 turn on W, go in with E - Q and burst your passive several times."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Go in from range with R and follow up with E.",
+     "Roam and gank mid lane."
+    ]
+   }
+  ],
+  "dalga": [
+   "Provide vision and clear the enemy's vision.",
+   "Help mid lane and the jungle by roaming.",
+   "Start teamfights.",
+   "Protect your carries."
+  ],
+  "takas": [
+   {
+    "ad": "Sunlight",
+    "aciklama": "Your abilities mark the enemy; the mark bursts when your allies deal damage. Attack together with your marksman."
+   },
+   {
+    "ad": "W timing",
+    "aciklama": "Turn on W before the engage so you're durable and damage the enemy when it ends."
+   },
+   {
+    "ad": "Q timing",
+    "aciklama": "Time the Q stun so your jungler's or marksman's abilities land."
+   },
+   {
+    "ad": "Engage timing",
+    "aciklama": "Wait for the right moment; forced engages end badly."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Level 2 engage",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Dash with E and attack - Q the moment you land.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Long crowd control chain",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E from max range and R right away, W mid-air, attack - Q - attack when you land.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Level 6 all-in",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "R, and when the stun lands E, W mid-air, attack - Q on arrival.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash engage",
+    "tuslar": [
+     "F",
+     "Q",
+     "E",
+     "R"
+    ],
+    "aciklama": "Go in unexpectedly with Flash - Q, then E - R for more than 3 seconds of crowd control.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Two targets",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "Stun the main target with R, stun the second target with Flash - Q, return to the main target with W and E.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W mid-air",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "You can use W mid-air while dashing with E.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Ward clearing",
+    "aciklama": "Quickly break a freshly placed enemy ward with attack - Q - attack.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Spell shields",
+    "aciklama": "According to the patch history on the wiki, E is no longer blocked by spell shields (V11.23). Still, remember that a shield can block the Q stun and other effects.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R visibility",
+    "aciklama": "R's visual effect is visible only to enemies who can see the area.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Level 2 race",
+    "aciklama": "Use Q on the first wave to reach level 2 before the enemy.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Morgana",
+     "plan": "Her E shield completely negates your combo; go in while the shield is on cooldown."
+    },
+    {
+     "sampiyon": "Poke supports",
+     "plan": "Zyra, Karma and Lux wear you down before you can go in; wait in the brushes."
+    },
+    {
+     "sampiyon": "Ranged supports",
+     "plan": "Start with E and wait in the brushes."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Marksmen without escape abilities",
+     "plan": "Lock them down easily with E - Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Land group crowd control with R and start the fight.",
+   "Lock down the enemy carry with E - Q.",
+   "Be durable with W.",
+   "Protect your carries with Q."
+  ],
+  "makro": [
+   "Help the lanes by roaming.",
+   "Provide vision control.",
+   "Start teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Practice the E - attack - Q combo in the Practice Tool."
+   },
+   {
+    "adim": "2. E - R",
+    "hedef": "Practice using R right after E."
+   },
+   {
+    "adim": "3. Flash - Q",
+    "hedef": "Practice the Flash - Q combo."
+   },
+   {
+    "adim": "4. Crowd control chain",
+    "hedef": "Learn to chain the durations of your crowd control."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on the level 2 engage."
+   }
+  ],
+  "hatalar": [
+   "Forcing an engage and dying.",
+   "Throwing E into Morgana's shield.",
+   "Turning on W after the engage.",
+   "Neglecting to provide vision."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Leona",
+    "url": "https://wiki.leagueoflegends.com/en-us/Leona"
+   },
+   {
+    "ad": "Mobalytics: Leona combos",
+    "url": "https://mobalytics.gg/lol/champions/Leona/combos"
+   },
+   {
+    "ad": "Leona Guide by Pro Player IgNar (Dignitas)",
+    "url": "https://dignitas.gg/articles/leona-guide-by-pro-player-ignar-league-of-legends"
+   },
+   {
+    "ad": "In-depth guide to Bulldozer Leona (Inven Global)",
+    "url": "https://invenglobal.com/lol/guide/Leona/78/in-depth-guide-to-bulldozer-leona"
+   },
+   {
+    "ad": "Skill Capped: Leona Support Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/leona/support"
+   },
+   {
+    "ad": "Top 5 Leona Support Counters (Skillgap)",
+    "url": "https://skillgap.pro/blogs/news/top-5-leona-support-counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "f6a93242961023d6",
+ "cevirmen": "claude"
+}
