@@ -1,6 +1,6 @@
 {
-  "version": "2.2.97",
+  "version": "2.2.98",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a6a8239a0283677dc0a3909e1b978b3cb6e43cd6020da57994633f7ce986e9f4",
-  "notes": "Koça sor'a yanlışlıkla yazılan e-posta, telefon gibi kişisel bilgiler artık gönderilmeden gizleniyor."
+  "sha256": "d94311dc3d2c492b0889a18e05db1589d03e94dfdc518a2b0f4f1f7c869de199",
+  "notes": "Koça sor daha temkinli: bilmediği şeyi tahmin etmiyor, koridoru hesaba katıyor."
 }
