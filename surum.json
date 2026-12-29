@@ -1,6 +1,6 @@
 {
-  "version": "2.3.1",
+  "version": "2.3.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "1e3fc2bf7d5d39ceca4b7240a9ea861d6740a4110673590d3bda8902f4afe8d5",
-  "notes": "Koça sor artık son maçını her zaman doğru rolle ve maç sonu itemlerinle değerlendiriyor; Tam Gaz gibi modlarda ormancı doğru tanınıyor. Zeta Coach zaten açıkken yeniden açarsan ikinci bir pencere açılmaz, açık olan pencere öne gelir."
+  "sha256": "2db28f7329ffac997bf433eac55929a503eff277956b4c695df96d464db2d663",
+  "notes": "Ormancı artık yalnız Çarp büyüsüne göre belirleniyor: Çarp alan oyuncu ormancı sayılıyor, ormanda çok canavar kesmek tek başına ormancı yapmıyor. Daha önce kaydedilmiş maçlar da açılırken buna göre düzeltiliyor."
 }
