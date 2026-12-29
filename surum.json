@@ -1,6 +1,6 @@
 {
-  "version": "2.2.95",
+  "version": "2.2.96",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5f9ccf4840a7c9df37cd2a6a4a266ec88560d816327087403f09b7d5b0cd2519",
-  "notes": "Koça sor artık soruda geçen koridoru (orta, üst, orman…) dikkate alıyor."
+  "sha256": "6fb4f890e20fe3875043a21e65e389c927d8fb15aea6705295f1f0c5a2e68679",
+  "notes": "Yapay zekâ sınırına takılınca program artık günlük mü dakikalık mı olduğunu söylüyor."
 }
