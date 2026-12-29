@@ -1,0 +1,363 @@
+{
+ "id": "MasterYi",
+ "yama": "26.24",
+ "kit": "73c4aec422072785",
+ "kimlik": "A swordmaster who becomes untargetable with Q to mow down a crowd, shortens his cooldowns with kills and can't be stopped with R.",
+ "plan": [
+  "Passive: After a certain number of consecutive attacks, one of your attacks strikes twice.",
+  "Q makes you untargetable and you strike by blinking between enemies near your target; if there's no other target, it hits the same enemy again (with reduced damage).",
+  "W channels to heal you (more with missing health) and you take less damage during and after the channel.",
+  "E adds true damage to your attacks for a few seconds.",
+  "R passively reduces the remaining cooldown of your basic abilities on champion kills. Active R gives speed, attack speed and slow immunity; kills extend its duration."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic fight",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Blink to the target with Q, turn on the true damage with E and finish with attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dodge Q",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "You're untargetable during Q; dodge the enemy's key ability by using Q as it comes in.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Clean-up",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Speed up with R and go in; kills shorten Q's cooldown, keep the chain going by using Q on the next target.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Save Q for crowd control",
+   "aciklama": "Yi's biggest enemy is crowd control; use Q not on the engage but when a stun is coming."
+  },
+  {
+   "baslik": "Damage reduction with W",
+   "aciklama": "If you briefly channel W as burst damage comes in, you reduce the damage; a full channel isn't required."
+  },
+  {
+   "baslik": "Chain kills",
+   "aciklama": "Kills extend your cooldowns and R's duration, so start with low-health targets."
+  },
+  {
+   "baslik": "Camp clearing",
+   "aciklama": "Q hits several monsters in a camp; it speeds up jungle clearing."
+  }
+ ],
+ "hatalar": [
+  "Spending Q on the engage and getting caught by crowd control.",
+  "Diving in relying on R while the enemies' crowd control is ready.",
+  "Starting on a full-health target and failing to build the chain."
+ ],
+ "guc": [
+  "Jungle and gank power with the first item.",
+  "Clean-up potential after two items.",
+  "Late game: very dangerous in scattered teamfights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. If you channel W very briefly and cancel it right away, your attack timer is also reset. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Meditate"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Master Yi is a jungler-carry who quickly melts enemies with attack speed and true damage, and whose cooldowns drop with kills and assists. His passive is Double Strike: consecutive attacks build stacks; at full stacks your next attack strikes twice (the second hit deals less damage). Q becomes untargetable and strikes several enemies by blinking; each attack reduces Q's cooldown. W channels to heal you and reduce the damage you take; during it E's and R's durations pause and you gain Double Strike stacks. W also resets the attack timer. E adds true damage to your attacks for a few seconds. R gives attack and movement speed and makes you immune to slows; kills and assists greatly reduce your other abilities' cooldowns and extend R's duration.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are using Q to dodge dangerous abilities, entering teamfights after crowd control abilities are spent, and resetting attacks with attack - W - attack.",
+   "tavan": "A master Master Yi uses Q the moment the enemy's most dangerous ability (like Yasuo's Q or Jax's E) comes in to both escape and deal damage, uses Q as late as possible to shorten crowd control durations, turns on E after the attack animation starts to deal more true damage, and chains kills in teamfights with R resets.",
+   "guclu": [
+    "High sustained damage and true damage",
+    "Cleaning up teamfights with R resets",
+    "Dodging abilities with Q",
+    "Easy to learn"
+   ],
+   "zayif": [
+    "Very vulnerable to hard crowd control",
+    "Squishy",
+    "Weak in early ganks",
+    "Dependent on his team engaging"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Farm; early ganks are weak."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Chasing and resets with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Dominate skirmishes after two items."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Clean up teamfights after crowd control abilities are spent; try to end the game quickly."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Attack camps first, then Q; otherwise monsters can regenerate their health on the first hits.",
+     "Don't waste W in the jungle."
+    ]
+   },
+   {
+    "evre": "Early ganks",
+    "yap": [
+     "Don't waste Q in ganks; save it to dodge dangerous abilities.",
+     "Prioritize farming and scale."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Get slow immunity with R and chase.",
+     "Join skirmishes after crowd control abilities are spent."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the jungle quickly and scale.",
+   "Split push in the side lanes.",
+   "Join teamfights after your team has engaged.",
+   "Try to end the game quickly; mistakes aren't forgiven in the late game."
+  ],
+  "takas": [
+   {
+    "ad": "Q timing",
+    "aciklama": "Use Q to dodge the enemy's most dangerous ability; damage-over-time effects can kill you during Q."
+   },
+   {
+    "ad": "W attack reset",
+    "aciklama": "Reset the attack with attack - W - attack; W also gives Double Strike stacks."
+   },
+   {
+    "ad": "E timing",
+    "aciklama": "Turn on E after the attack animation starts; you deal more true damage."
+   },
+   {
+    "ad": "R reset",
+    "aciklama": "Kills and assists greatly reduce your other abilities' cooldowns."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Attack reset",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Attack, reset right away with W and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Normal fight",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E before the first attack, two more attacks, Q and attack.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "One-shot",
+    "tuslar": [
+     "R",
+     "F",
+     "AA",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Charge the passive once, R and Flash to the target, E during the attack, reset with W and attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Fast burst",
+    "tuslar": [
+     "R",
+     "F",
+     "AA",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "R - Flash, attack - E, W, attack, Q and attack.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W reset",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "Reset the attack by tapping W right after an attack.",
+    "kaynak": 2
+   },
+   {
+    "ad": "R and E inside Q",
+    "tuslar": [
+     "Q",
+     "R",
+     "E"
+    ],
+    "aciklama": "You can use E and R during Q; each time Q hits, E's and R's durations are refreshed.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Using Q late",
+    "aciklama": "Use Q as late as possible to shorten the crowd control duration.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q and shields",
+    "aciklama": "Q's on-attack effect can be blocked or dodged; Q's main damage is applied after Master Yi reappears.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Tower damage",
+    "aciklama": "You can reduce tower damage by pressing W before the tower shot lands.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Camp reset",
+    "aciklama": "Attack camps first, then Q; otherwise monsters can regenerate their health.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Teams with hard crowd control",
+     "plan": "Wait until the crowd control is spent."
+    },
+    {
+     "sampiyon": "Early invaders",
+     "plan": "You're weak in the early game; be careful."
+    },
+    {
+     "sampiyon": "Jax",
+     "plan": "His E dodges your attacks; dodge his E with Q."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Teams without crowd control",
+     "plan": "The enemies can't stop you; chain your kills."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Go in after your team has engaged.",
+   "Target squishy carries.",
+   "Dodge dangerous abilities with Q.",
+   "Chain kills with R resets."
+  ],
+  "makro": [
+   "Scale and split push.",
+   "Try to end the game quickly.",
+   "Keep track of which crowd control abilities have been spent."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W reset",
+    "hedef": "Practice the attack - W - attack combo in the Practice Tool."
+   },
+   {
+    "adim": "2. E timing",
+    "hedef": "Practice turning on E after the attack animation starts."
+   },
+   {
+    "adim": "3. Q timing",
+    "hedef": "Practice dodging abilities with Q."
+   },
+   {
+    "adim": "4. One-shot",
+    "hedef": "Practice the R - Flash - attack - E - W combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on entering teamfights late."
+   }
+  ],
+  "hatalar": [
+   "Being the first to enter a teamfight.",
+   "Wasting Q in ganks.",
+   "Getting caught by crowd control abilities.",
+   "Dragging the game out."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Master Yi",
+    "url": "https://wiki.leagueoflegends.com/en-us/Master_Yi"
+   },
+   {
+    "ad": "S15 Master Yi Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s15-7-master-yi-guide-646405"
+   },
+   {
+    "ad": "The Best Master Yi Guide by Suseri (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s15-the-best-master-yi-guide-520380"
+   },
+   {
+    "ad": "Master Yi Jungle Build Guides (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/master-yi-jungle-build-guides-runes-items-and-abilities-bd205fb3"
+   },
+   {
+    "ad": "A five minute guide to Master Yi (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/a-five-minute-guide-to-master-yi-569664"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "58f1edd6585ca5bb",
+ "cevirmen": "claude"
+}

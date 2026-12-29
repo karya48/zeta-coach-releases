@@ -1,0 +1,350 @@
+{
+ "id": "Maokai",
+ "yama": "26.24",
+ "kit": "408217571605ad45",
+ "kimlik": "A tree tank who controls zones with his saplings, dashes untargetably and roots with W, and locks down from long range with R.",
+ "plan": [
+  "Passive: At set intervals your basic attack deals bonus damage and heals you; this cooldown shortens as you use abilities or are hit by enemy abilities.",
+  "Q slams the ground; it deals damage based on max health, slows and knocks back nearby enemies.",
+  "W turns you into a mass of roots and dashes you untargetably to an enemy; on arrival you root them.",
+  "E throws a sapling; the sapling chases nearby enemies, explodes and slows. If thrown into a brush it lasts longer and explodes bigger.",
+  "R sends a giant wave of thorns; it roots the enemies it touches for a duration that grows with the distance traveled."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic gank",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Dash to the enemy with W and root them, push the enemy toward your team with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Sapling zone",
+   "tuslar": [
+    "E",
+    "E"
+   ],
+   "aciklama": "Throw saplings into brushes; when the enemy approaches they slow with a big explosion and give vision.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long R",
+   "tuslar": [
+    "R",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Send R from far away (longer root), then extend the lockdown with W and Q.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Push direction with Q",
+   "aciklama": "Q knocks back nearby enemies; if you get behind the enemy with W and use Q, the enemy is pushed toward your team."
+  },
+  {
+   "baslik": "Brush sapling",
+   "aciklama": "Saplings are much stronger in brushes; leave saplings in brushes before objectives."
+  },
+  {
+   "baslik": "R distance",
+   "aciklama": "R's root duration grows with the distance it travels; start the fight from far away."
+  },
+  {
+   "baslik": "W is untargetable",
+   "aciklama": "You're untargetable during W; you can also use it to dash to an enemy while dodging incoming abilities."
+  }
+ ],
+ "hatalar": [
+  "Using R from short range and giving a short root.",
+  "Pushing the enemy away from your team with Q.",
+  "Throwing saplings into the open and leaving them weak."
+ ],
+ "guc": [
+  "Level 3: W-Q ganks.",
+  "Level 6: starting teamfights with R.",
+  "Zone control with tank items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Maokai is a tank who starts teamfights with chained crowd control abilities and his very long-range R; he is played as support, in the jungle and in the top lane. His passive is Sap Magic: at set intervals your next attack deals bonus damage and heals you; its cooldown shortens with each ability you use or when you're hit by an enemy ability. Q knocks back the enemies in front of him, deals damage and slows; there's also a small area of effect behind him. W turns into an untargetable mass of roots, dashes to the target enemy and roots them. E throws a sapling; the sapling waits, runs toward approaching enemies, explodes and slows. Saplings thrown into brushes are stronger and last longer. R sends a slowly advancing wall of thorns with very long range; it roots the enemies it hits, and the further it has traveled, the longer the root lasts.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are picking a target and rooting it with W, getting vision and damage by throwing E saplings into brushes, and sending R from range at several enemies.",
+   "tavan": "A master Maokai steps forward after arriving on the target with W and uses Q behind them to push the enemy toward his team, sends R first and extends the root duration with Flash - W, interrupts enemy dashes with Q, and tracks the jungler's path by placing saplings in the enemy jungle.",
+   "guclu": [
+    "Chained crowd control abilities",
+    "A targeted root with W",
+    "Vision and poke with saplings",
+    "Long-range group root with R"
+   ],
+   "zayif": [
+    "Low damage in the early game",
+    "High mana cost",
+    "Dependent on his team's damage",
+    "Hard to play from behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "All-in with W - Q at level 2; poke with saplings."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Long-range group root with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Vision and picks with saplings."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Start teamfights with R and your crowd control chain."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Throw E into a brush, dash to the enemy with W, attack and push the enemy toward the sapling with Q.",
+     "Poke with saplings; the more they hit, the more successful the engage."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Quick trade: W and Q right away, attack.",
+     "Interrupt enemy dashes with Q."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Send R from range, E and W right away; Q when the root ends.",
+     "As support, roam and help the jungler."
+    ]
+   }
+  ],
+  "dalga": [
+   "With E and Q you can push the wave slowly or quickly.",
+   "Provide vision by placing saplings in jungle brushes.",
+   "Roam early with boots.",
+   "Start teamfights with R."
+  ],
+  "takas": [
+   {
+    "ad": "Sapling in a brush",
+    "aciklama": "Saplings thrown into brushes are stronger and last longer; they explode when an enemy approaches."
+   },
+   {
+    "ad": "Q knockback",
+    "aciklama": "Q knocks enemies back and interrupts their dashes; there's also an area of effect behind Maokai."
+   },
+   {
+    "ad": "Passive",
+    "aciklama": "Every ability you use and every enemy ability you take shortens your passive's cooldown."
+   },
+   {
+    "ad": "R distance",
+    "aciklama": "The further R travels, the longer the root lasts."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Quick trade",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "W and Q right away on arrival, attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Sapling trade",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Throw E into a brush, dash to the enemy with W, attack and push the enemy toward the sapling with Q.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long-range engage",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Send R, E just before W; attack until the root ends, then Q.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Maximum root",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Send R, get in range with Flash, W; on arrival E and push the enemy toward R with Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Insec Q",
+    "tuslar": [
+     "W",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Step forward after arriving with W, use Q away from the main target and R on the enemies in front of you.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Flash during the Q animation, W right away and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Interrupting with Q",
+    "aciklama": "Q interrupts many champions' dashes; for example you can stop Jarvan IV's E - Q combo.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Sapling vision",
+    "aciklama": "When you throw a sapling, you see the target location even while it's flying.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Sapling speed",
+    "aciklama": "Saplings' movement speed increases with Maokai's boots.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Passive and saplings",
+    "aciklama": "If a sapling hits an enemy champion or a large monster, your passive's cooldown is reduced further.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Gangplank",
+     "plan": "Dodge his barrels; his W cleanses your crowd control, so layer your abilities."
+    },
+    {
+     "sampiyon": "Camille",
+     "plan": "Her dashes and R trap you; be careful."
+    },
+    {
+     "sampiyon": "Long-range pokers",
+     "plan": "Your mana cost is high; trade carefully."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Dash-dependent opponents",
+     "plan": "Interrupt their dashes with Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Long-range group root with R.",
+   "Root the priority target with W.",
+   "Knock divers back with Q.",
+   "Control the area with saplings."
+  ],
+  "makro": [
+   "Provide vision with saplings.",
+   "Focus on picks.",
+   "Go in together with your team."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W - Q",
+    "hedef": "Practice the W - Q combo in the Practice Tool."
+   },
+   {
+    "adim": "2. Sapling",
+    "hedef": "Practice throwing saplings into brushes."
+   },
+   {
+    "adim": "3. Insec Q",
+    "hedef": "Practice stepping after W and pushing the enemy toward your team with Q."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Practice sending R from range at several enemies."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on vision and your crowd control chain."
+   }
+  ],
+  "hatalar": [
+   "Wasting saplings by throwing them into the open.",
+   "Pushing the enemy away from your own team with Q.",
+   "Using R from short range and getting a short root.",
+   "Wasting mana."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Maokai Patch history",
+    "url": "https://wiki.leagueoflegends.com/en-us/Maokai/LoL/Patch_history"
+   },
+   {
+    "ad": "Maokai Support Guide (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/champions/maokai/guide/support"
+   },
+   {
+    "ad": "Mobalytics: Maokai combos",
+    "url": "https://mobalytics.gg/lol/champions/maokai/combos"
+   },
+   {
+    "ad": "Nature's Finest Toplaner (Inven Global)",
+    "url": "https://invenglobal.com/lol/guide/Maokai/63/natures-finest-toplaner"
+   },
+   {
+    "ad": "Maokai LoL Skills (MetaSRC)",
+    "url": "https://www.metasrc.com/lol/mayhem/champions/maokai/info"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "82d909201b80b31d",
+ "cevirmen": "claude"
+}
