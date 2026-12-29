@@ -1,0 +1,367 @@
+{
+ "id": "LeeSin",
+ "yama": "26.24",
+ "kit": "291b30a3006c525d",
+ "kimlik": "One of the most mechanically practiced junglers, who jumps to wards and kicks enemies into his team.",
+ "plan": [
+  "Passive: After using an ability, your next 2 attacks gain attack speed and refund energy.",
+  "Q fires a sonic wave and reveals the first enemy hit; recast it to dash to the enemy hit and deal damage based on missing health.",
+  "W dashes to an ally or a ward (if it's a champion, both of you get a shield); recast it to gain life steal.",
+  "E deals damage with a shockwave and reveals; recast it to slow those hit.",
+  "R kicks the enemy back; enemies the kicked target crashes into are knocked up and take damage based on the kicked target's bonus health."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic gank",
+   "tuslar": [
+    "Q",
+    "Q",
+    "E",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Hit with Q and dash, deal damage with E, recast E after an attack to slow.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ward kick (Insec)",
+   "tuslar": [
+    "Q",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "Dash to the enemy with Q, place a ward behind them, jump to it with W and kick the enemy toward your own team with R.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Flash kick",
+   "tuslar": [
+    "R",
+    "F"
+   ],
+   "aciklama": "Press R and use Flash during the kick animation; the kick fires from the new position and the enemy flies in an unexpected direction. This is a well-known advanced technique in the community.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Ward escape",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "While escaping, place a ward in front of you and jump to it with W; you can go over walls.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Energy management",
+   "aciklama": "Abilities cost energy; your passive's two attacks refund energy. Weave attacks between abilities."
+  },
+  {
+   "baslik": "Q reveals",
+   "aciklama": "Q's mark also reveals invisible enemies; follow a fleeing enemy with the second Q."
+  },
+  {
+   "baslik": "Kick collision",
+   "aciklama": "The enemy kicked by R knocks up the other enemies it crashes into; kicking toward a crowd gives multi-target crowd control."
+  },
+  {
+   "baslik": "Q2 missing health",
+   "aciklama": "The second Q grows with missing health; use it as a finisher."
+  }
+ ],
+ "hatalar": [
+  "Trying Insec in a game before practicing it in the Practice Tool.",
+  "Running out of energy and being defenseless.",
+  "Using R at an angle that kicks the enemy away from your team."
+ ],
+ "guc": [
+  "Levels 2-3: one of the strongest gankers of the early game.",
+  "Level 6: game-changing plays with the kick.",
+  "The early-mid game window is his strongest period."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Lee Sin is a mechanically hard jungler who ganks in the early game and can send the enemy carry into his own team with his R (the kick). He uses energy. His passive is Flurry: the two attacks after using an ability gain attack speed and refund energy; landing two attacks between abilities increases both damage and energy. Q fires a sonic wave; if it hits, press it again to dash to the target and deal damage based on missing health. W dashes to an ally (minion, ward or champion) and gives a shield, then its second cast gives life steal. E strikes the ground, deals damage and gives vision, and its second cast slows. R launches the target backward; the launched target damages the other enemies it crashes into and knocks them up.",
+   "zorluk": "Very hard",
+   "ogrenme": "The first steps are landing two attacks between abilities, placing a ward and jumping to it with W (ward hop), and ganking with Q - Q.",
+   "tavan": "A master Lee Sin marks with Q and dashes with the second Q, gets behind the enemy with a ward hop and sends them into his team with R (Insec), changes the kick's direction by repositioning with Flash during R (Flash kick) and saves energy for critical moments.",
+   "guclu": [
+    "Very strong ganks in the early game",
+    "Very high mobility with ward hops",
+    "A game-changing kick with R",
+    "Constant ability use with energy"
+   ],
+   "zayif": [
+    "His damage drops in the late game",
+    "Very high mechanical difficulty",
+    "Energy is limited; fast casting drains it",
+    "His impact drops sharply when he falls behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Early ganks and invades."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Kicks and Insec plays with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Control objectives and tempo."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Focus on kick plays; your damage drops."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Use your passive to land two attacks between abilities; your energy comes back.",
+     "Look for early gank and invade opportunities."
+    ]
+   },
+   {
+    "evre": "Early ganks",
+    "yap": [
+     "Don't use Q too early; if the laner is pushed up, go in by walking or with a ward hop.",
+     "Q - Q, attacks and slow with E."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Kick the enemy toward your team or your tower with R.",
+     "Change the kick's direction with a Flash kick."
+    ]
+   }
+  ],
+  "dalga": [
+   "Control the tempo in the early game.",
+   "Prioritize ganks and invades.",
+   "Secure objectives.",
+   "Focus on kick plays in the late game."
+  ],
+  "takas": [
+   {
+    "ad": "Passive",
+    "aciklama": "Land two attacks after every ability; you gain attack speed and energy. Save E's second cast until the passive ends."
+   },
+   {
+    "ad": "Ward hop",
+    "aciklama": "Place a ward and jump to it with W; it's your basic engage and escape tool."
+   },
+   {
+    "ad": "Q timing",
+    "aciklama": "If the first Q hits, you dash to the target with the second Q; using Q too early is the biggest mistake."
+   },
+   {
+    "ad": "Energy",
+    "aciklama": "Energy refills quickly, but using abilities too fast can leave you without energy at the critical moment."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Ward hop",
+    "tuslar": [
+     "Totem",
+     "W"
+    ],
+    "aciklama": "Place a ward and jump to it with W.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Gank",
+    "tuslar": [
+     "Q",
+     "Q",
+     "AA",
+     "AA",
+     "E",
+     "E"
+    ],
+    "aciklama": "Go in with Q - Q, two attacks, hit with E and slow with the second E.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash kick",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "Kick with R and change the direction by repositioning with Flash while the animation plays.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Ward Insec",
+    "tuslar": [
+     "Q",
+     "Q",
+     "Totem",
+     "W",
+     "R"
+    ],
+    "aciklama": "Dash to the target with Q - Q, get behind them with a ward hop and kick them into your team with R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Special K",
+    "tuslar": [
+     "Q",
+     "Totem",
+     "W",
+     "R",
+     "F",
+     "Q"
+    ],
+    "aciklama": "Mark with Q, close in with a ward hop, Flash kick and follow up with the second Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Ward during the second Q",
+    "tuslar": [
+     "Q",
+     "Totem",
+     "W"
+    ],
+    "aciklama": "You can ward hop during the second Q, but you lose the Q damage.",
+    "kaynak": 3
+   },
+   {
+    "ad": "During the dash",
+    "tuslar": [
+     "Q",
+     "W",
+     "E"
+    ],
+    "aciklama": "You can use W's second cast and E's second cast during the second Q dash.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q tracking",
+    "aciklama": "The second Q follows the target even if they move, but if the target teleports the damage may be wasted.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Shield with W",
+    "aciklama": "When you use W on a minion or your ward, you shield only yourself; you can also use it on yourself.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E vision",
+    "aciklama": "E's vision isn't removed when the second E is used.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Practice",
+    "aciklama": "Practicing ward hops and Insec in the Practice Tool is very important.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Late-game scalers",
+     "plan": "Apply pressure in the early game and try to end the game quickly."
+    },
+    {
+     "sampiyon": "Junglers strong in the early game",
+     "plan": "Be careful in early skirmishes."
+    },
+    {
+     "sampiyon": "Laners without crowd control",
+     "plan": "Ganking these laners costs them Flash at most."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Junglers weak in the early game",
+     "plan": "Invade and control the tempo."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Kick the enemy carry into your team with R.",
+   "Protect your allies with W.",
+   "Slow and give vision with E.",
+   "Reposition with ward hops."
+  ],
+  "makro": [
+   "Control the tempo and gank in the early game.",
+   "Secure objectives.",
+   "Focus on kick plays in the late game."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Passive",
+    "hedef": "Practice landing two attacks between abilities in the Practice Tool."
+   },
+   {
+    "adim": "2. Ward hop",
+    "hedef": "Speed up the ward - W combo."
+   },
+   {
+    "adim": "3. Insec",
+    "hedef": "Practice the Q - Q - ward - W - R combo."
+   },
+   {
+    "adim": "4. Flash kick",
+    "hedef": "Practice the R - Flash combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on early ganks and energy management."
+   }
+  ],
+  "hatalar": [
+   "Using Q too early.",
+   "Wasting energy.",
+   "Skipping passive attacks.",
+   "Going into late-game fights without the kick."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Lee Sin",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lee_Sin/LoL"
+   },
+   {
+    "ad": "BeepBoopSon's Kick Butt Jungle Lee Sin Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/8-7-beepboopsons-kick-butt-jungle-lee-sin-guide-521842"
+   },
+   {
+    "ad": "Lee Sin In-depth Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/lee-sin-in-depth-guide-504828"
+   },
+   {
+    "ad": "Mobalytics: Lee Sin combos",
+    "url": "https://mobalytics.gg/lol/champions/leesin/combos"
+   },
+   {
+    "ad": "Lee Sin / The Playmaker (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/lee-sin-the-playmaker-652247"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "2dc2c595bdace45d",
+ "cevirmen": "claude"
+}
