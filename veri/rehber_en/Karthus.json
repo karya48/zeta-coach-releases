@@ -1,0 +1,335 @@
+{
+ "id": "Karthus",
+ "yama": "26.24",
+ "kit": "4aefc0f0a47fdacf",
+ "kimlik": "A death mage who keeps casting even after dying and damages enemies across the whole map with R.",
+ "plan": [
+  "Passive: When you die you stay in a spirit form for a short time and can keep using abilities.",
+  "Q creates a blast; it deals much more damage if it hits only a single enemy.",
+  "W creates a wall; enemies passing through it lose magic resist and are slowed.",
+  "E passively gives mana when you kill a unit; when toggled on, it creates an aura that constantly damages around you.",
+  "R channels for 3 seconds and damages enemy champions anywhere on the map."
+ ],
+ "kombolar": [
+  {
+   "ad": "Single-target Q",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Throw Q where the enemy is alone; the single-target bonus doubles the damage.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Wall chase",
+   "tuslar": [
+    "W",
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Slow and reduce magic resist with W, throw Qs back to back and turn on your aura with E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Map-wide R",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Finish with R when several enemies are low; it's ideal for cleaning up those escaping a fight.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "After death",
+   "tuslar": [
+    "Q",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Use your Qs in spirit form and channel R; you can get kills even when you're dead.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R timing",
+   "aciklama": "R's channel is 3 seconds; watch your teammates' fight and start it when enemies are low."
+  },
+  {
+   "baslik": "Q single target",
+   "aciklama": "Throwing Q at an enemy next to minions lowers the damage; throw it when the enemy moves away from minions."
+  },
+  {
+   "baslik": "Don't leave E on",
+   "aciklama": "E costs mana; turn it off when the fight is over."
+  },
+  {
+   "baslik": "Spirit form",
+   "aciklama": "If you're about to die, die in the middle of the crowd; you still deal damage in spirit form."
+  }
+ ],
+ "hatalar": [
+  "Wasting R when it won't kill anyone.",
+  "Leaving E on and running out of mana.",
+  "Throwing Q at an enemy inside the minions."
+ ],
+ "guc": [
+  "Level 6: map-wide kills with R.",
+  "Qs getting stronger with ability power items.",
+  "Late game: spirit form damage in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Karthus is a mage who keeps using abilities for a few seconds even after dying and damages all enemy champions on the map at once with R; he is mostly played in the jungle. His passive puts him into a spirit form when he dies; during this time you use your abilities for free. Q makes a delayed explosion; if it hits only one target it deals much more damage, and its cooldown is very short. W creates a wall; those passing through are slowed and lose magic resist. E is an area damage effect that can be toggled on and off; it costs mana and refunds mana from units it kills. R damages all enemy champions on the map after a 3-second channel.",
+   "zorluk": "Medium-hard",
+   "ogrenme": "The first steps are clearing camps quickly with Q and E, landing Q on isolated targets and using R to finish low-health enemies.",
+   "tavan": "A master Karthus clears camps so that only Q hits the last monster, alternates hits between the big and small rocks at Krugs, enters fights with E on to damage everyone with burn items, executes the W - Q - Q - Q - R sequence when he dies, and in every fight deals damage while surviving like a real carry instead of forcing himself to die.",
+   "guclu": [
+    "One of the fastest clearers in the jungle",
+    "Kills from anywhere on the map with R",
+    "Keeps dealing damage even after death",
+    "High area damage in teamfights with Q and E"
+   ],
+   "zayif": [
+    "Landing Q is hard against mobile opponents",
+    "Vulnerable to heavy crowd control",
+    "Weak against early invades",
+    "No escape ability"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Power up quickly with full clears; join fights only for guaranteed kills."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Finish low-health enemies from anywhere on the map with R."
+   },
+   {
+    "evre": "Level 9",
+    "durum": "güçlü",
+    "not": "Q reaches max rank; isolated enemies take huge damage."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "Very high area damage in teamfights with Q and E."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Camp clearing",
+    "yap": [
+     "Keep E on and turn it off when only the last monster is left so Q gets the isolated bonus.",
+     "At Krugs throw Q so it hits only the big one; alternate isolated and group Qs to bring the big rocks down at the same time.",
+     "Starting on the blue side gives a stronger leash."
+    ]
+   },
+   {
+    "evre": "Until level 6",
+    "yap": [
+     "Keep the rhythm of full clear, back to base, full clear again.",
+     "Gank if enemies in lane are low or your teammate has crowd control."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Watch the map and finish low-health enemies with R.",
+     "Take objectives quickly with Q as soon as they spawn."
+    ]
+   }
+  ],
+  "dalga": [
+   "Scale with full clears.",
+   "Take objectives as soon as they spawn; you clear them quickly with Q.",
+   "In teamfights damage the whole enemy team with R.",
+   "Use W and Q correctly against invades."
+  ],
+  "takas": [
+   {
+    "ad": "Isolated Q",
+    "aciklama": "Q deals much more damage if it hits only one target; catch the enemy away from minions."
+   },
+   {
+    "ad": "Q buffer",
+    "aciklama": "A Q you press while Q is exploding is cast automatically when its cooldown ends."
+   },
+   {
+    "ad": "E management",
+    "aciklama": "E costs mana, but it refunds mana from units it kills. Enter fights with E on."
+   },
+   {
+    "ad": "Slowing with W",
+    "aciklama": "W slows enemies passing through it and lowers their magic resist; it makes Q easier to land."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Engage",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "F",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Use Q, W and E quickly, then dash in with Flash and throw as many Qs as possible.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Mid range",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "Q"
+    ],
+    "aciklama": "Use Q and W right away, turn on E, attack and add two Qs after every attack.",
+    "seviye": "temel",
+    "kaynak": 1
+   },
+   {
+    "ad": "After death",
+    "tuslar": [
+     "W",
+     "Q",
+     "Q",
+     "Q",
+     "R"
+    ],
+    "aciklama": "When you die, slow with W, throw Qs back to back and finish with R.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q buffer",
+    "tuslar": [
+     "Q",
+     "Q"
+    ],
+    "aciklama": "If you give a new Q command while Q is exploding, it comes out automatically when the cooldown ends.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R after death",
+    "aciklama": "You can't start R if less than 3 seconds of spirit form remain; start R early.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E in spirit form",
+    "aciklama": "In spirit form E turns on automatically and can't be turned off; abilities are free.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q animation",
+    "aciklama": "Q's animation can be seen by both teams through fog of war and reveals the target area until it explodes.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Dying in every fight",
+    "aciklama": "You don't have to run into the middle of all five enemies and die in every fight; playing like a carry who survives is usually better.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Blue buff on death",
+    "aciklama": "You keep the blue buff when you die.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Invading junglers",
+     "plan": "Against opponents like Hecarim and Lee Sin, finish your first clear safely; answer with W and Q."
+    },
+    {
+     "sampiyon": "Mobile divers",
+     "plan": "Landing Q gets harder; slow with W."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Sylas",
+     "plan": "Struggles in early jungle clearing; create a level advantage."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Enter fights with E on and focus Q on the most isolated target.",
+   "Slow divers with W.",
+   "Keep dealing damage when you die and finish with R.",
+   "Watch your positioning against crowd control abilities."
+  ],
+  "makro": [
+   "Scale with full clears and affect the whole map with R.",
+   "Take objectives as soon as they spawn.",
+   "Watch the map to finish low-health enemies with R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Camp clearing",
+    "hedef": "In the Practice Tool, practice the clearing rhythm with Q and E."
+   },
+   {
+    "adim": "2. Isolated Q",
+    "hedef": "Land isolated Qs on a moving target dummy."
+   },
+   {
+    "adim": "3. W - Q",
+    "hedef": "Slow with W to make Q easier to land."
+   },
+   {
+    "adim": "4. Death sequence",
+    "hedef": "Practice the W - Q - Q - Q - R sequence in spirit form."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on full clears and objective control."
+   }
+  ],
+  "hatalar": [
+   "Throwing Q at an enemy inside a minion group and missing the isolated bonus.",
+   "Being defenseless against early invades.",
+   "Rushing to die needlessly in every fight.",
+   "Starting R too late in spirit form."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Karthus (Classic)",
+    "url": "https://wiki.leagueoflegends.com/en-us/League_Classic/Karthus"
+   },
+   {
+    "ad": "Skill Capped: Karthus Jungle Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/karthus/jungle"
+   },
+   {
+    "ad": "Challenger Karthus Jungle Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-13-challenger-karthus-jgl-guide-560458"
+   },
+   {
+    "ad": "The Karthus Community Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-karthus-community-guide-500770"
+   },
+   {
+    "ad": "Mobalytics: Karthus combos",
+    "url": "https://mobalytics.gg/lol/champions/karthus/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "1f23b33f97d919e4",
+ "cevirmen": "claude"
+}

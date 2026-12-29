@@ -1,0 +1,356 @@
+{
+ "id": "Kassadin",
+ "yama": "26.24",
+ "kit": "bb36fed122b7e6bf",
+ "kimlik": "A Void assassin who struggles early but teleports endlessly with R and is resistant to mages.",
+ "plan": [
+  "Passive: You take less magic damage and pass through units.",
+  "Q interrupts channeled abilities, deals damage and gives you a short magic shield.",
+  "W passively adds bonus magic damage to your attacks; actively your next attack deals more damage and restores part of your missing mana.",
+  "E's cooldown shortens whenever any ability is used near you; actively it deals damage and slows.",
+  "R teleports a short distance and deals damage; if you use it again within a short time, its mana cost and damage increase."
+ ],
+ "kombolar": [
+  {
+   "ad": "Lane survival",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "In the early game deal damage and get a shield with Q, restore mana with the W attack.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "R engage",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Teleport in with R, slow with E, burst with Q and the W attack.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Stacked R",
+   "tuslar": [
+    "R",
+    "R",
+    "R"
+   ],
+   "aciklama": "R's damage grows as you use it back to back; chain it to chase or escape, but watch the mana cost.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q interrupts channels",
+   "aciklama": "Q interrupts the enemy's channeled abilities (for example long-channel ultimates)."
+  },
+  {
+   "baslik": "Mana management",
+   "aciklama": "Using R back to back multiplies its mana cost; restore mana with W attacks."
+  },
+  {
+   "baslik": "Patience in the early game",
+   "aciklama": "Kassadin's early game is weak; farm safely until level 6 and your first item."
+  },
+  {
+   "baslik": "Against mages",
+   "aciklama": "Your passive reduces magic damage, so you're more comfortable in lane against mages."
+  }
+ ],
+ "hatalar": [
+  "Taking aggressive trades in the early game.",
+  "Using R back to back and running out of mana.",
+  "Not saving Q to interrupt channels."
+ ],
+ "guc": [
+  "Level 6: mobility with R.",
+  "First big ability power item.",
+  "Late game: one of the most dangerous assassins."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Nether Blade"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Kassadin is a mage-assassin who is weak in the early game but becomes nearly unstoppable at level 16, constantly teleporting with a short-cooldown R. His passive reduces magic damage and lets him pass through units. Q damages the target, interrupts channels and gives you a shield against magic damage. W passively adds magic damage to attacks; actively it gives your next attack big damage and restores missing mana. E is a wave whose cooldown shortens with nearby ability casts and that damages and slows in a cone in front of him. R teleports a short distance and deals damage; used back to back, its mana cost and damage increase.",
+   "zorluk": "Hard",
+   "ogrenme": "The first steps are surviving and farming in the early game, restoring mana by attacking minions with W, and using R for trades and escapes after level 6.",
+   "tavan": "A master Kassadin wins trades against mages with the Q shield, combines R with Flash during the animation to teleport further, balances R stacks with mana management, carries the game safely to level 16 and in the late game hunts carries by teleporting with R back to back.",
+   "guclu": [
+    "One of the strongest late-game scalers",
+    "Constant teleporting and mobility with R",
+    "Resistant to mages thanks to the Q shield and passive",
+    "Interrupting channeled abilities with Q"
+   ],
+   "zayif": [
+    "Very weak before level 6",
+    "Struggles against attack damage opponents",
+    "Weak early waveclear",
+    "Hard to come back if he falls far behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "zayıf",
+    "not": "Survive and farm; get through hard matchups with picks like Doran's Shield and Second Wind."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta",
+    "not": "Trades and escapes with R; you can play more aggressively."
+   },
+   {
+    "evre": "Level 11",
+    "durum": "güçlü",
+    "not": "With R's second rank its cooldown shortens and your roaming power grows."
+   },
+   {
+    "evre": "Level 16",
+    "durum": "çok güçlü",
+    "not": "With R's third rank you're almost unstoppable."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-5",
+    "yap": [
+     "Focus on surviving; you can't apply early pressure.",
+     "Restore mana by attacking minions with W and last hit under tower.",
+     "Poke mages with Q and win the trade with your shield."
+    ]
+   },
+   {
+    "evre": "Levels 6-10",
+    "yap": [
+     "Trade with R: close in with R, slow with E and Q, then back off.",
+     "Use Q and E under tower and get out right away with R."
+    ]
+   },
+   {
+    "evre": "After level 11",
+    "yap": [
+     "Roam with R and help the side lanes.",
+     "Avoid risky fights until you reach level 16."
+    ]
+   }
+  ],
+  "dalga": [
+   "Your early waveclear is weak; last hit with W and stay safe under tower.",
+   "Your waveclear improves as E gets maxed.",
+   "Roam with R after level 11.",
+   "After level 16 apply pressure in side lanes and teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "Q shield",
+    "aciklama": "Q damages the target and gives you a shield against magic damage; use it against mages' poke."
+   },
+   {
+    "ad": "E charge",
+    "aciklama": "E's cooldown shortens whenever you or nearby champions use abilities; it's used often in fights."
+   },
+   {
+    "ad": "R stacks",
+    "aciklama": "R's damage and mana cost grow as you use it back to back; in fights several Rs give a huge burst, but manage your mana."
+   },
+   {
+    "ad": "W mana",
+    "aciklama": "W's active restores missing mana; it restores more against champions."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Slow with E and Q right away.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Trade with R",
+    "tuslar": [
+     "R",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Teleport into E range with R, E and Q right away, then back off.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "R",
+     "AA",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Teleport close with R, attack - W, E and Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Assassination",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Use Q and E right away, turn on W just before R and land the empowered attack on arrival.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Teleport further with Flash during the R animation, W and attack, E and Q.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Flash during R",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "You can teleport further by using Flash during R's cast time.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "E charge and invisibility",
+    "aciklama": "Ability casts by untargetable champions don't shorten E's cooldown.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R stack duration",
+    "aciklama": "You can ping R to show your team how much time is left on your stacks.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Skilling at level 1",
+    "aciklama": "Some masters take no ability at level 1 and decide based on the first trade.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Under tower",
+    "aciklama": "Deal damage with Q and E under tower and get out right away with R.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Attack damage mid laners",
+     "plan": "Against opponents like Talon, Zed and Pantheon your passive is useless; buy armor and survive."
+    },
+    {
+     "sampiyon": "Early pressure opponents",
+     "plan": "Farm safely under tower until level 6."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Mages",
+     "plan": "You win your trades with your passive and the Q shield."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Be careful before level 16; after that jump on carries with R.",
+   "Teleport with R back to back to both deal damage and escape.",
+   "Interrupt channeled abilities with Q.",
+   "Reposition with R against crowd control abilities."
+  ],
+  "makro": [
+   "Survive and farm in the early game.",
+   "Roam from level 11 on.",
+   "After level 16 apply pressure in the side lane and in teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Practice the E and Q combo in the Practice Tool."
+   },
+   {
+    "adim": "2. R stacks",
+    "hedef": "Use R back to back and watch the damage and mana increase."
+   },
+   {
+    "adim": "3. R - Flash",
+    "hedef": "Practice using Flash during the R animation."
+   },
+   {
+    "adim": "4. W mana",
+    "hedef": "Practice restoring mana by attacking minions with W."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on surviving the early game."
+   }
+  ],
+  "hatalar": [
+   "Playing aggressively before level 6.",
+   "Using R back to back and running out of mana.",
+   "Not buying armor against attack damage opponents.",
+   "Taking risky fights before level 16."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Kassadin",
+    "url": "https://wiki.leagueoflegends.com/Kassadin"
+   },
+   {
+    "ad": "Rank 1 Kassadin Complete Guide by xblademojo (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/602685"
+   },
+   {
+    "ad": "Kassadin by Awcys, Challenger (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/kassadin-by-awcys-560263"
+   },
+   {
+    "ad": "Skill Capped: Kassadin Mid Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/kassadin/mid/build-1"
+   },
+   {
+    "ad": "Tacter: Kassadin Mid guide",
+    "url": "https://www.tacter.com/lol/guides/kassadin-mid-lane-build-guides-runes-items-and-abilities-616a2bc2"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "2bb67222900469e0",
+ "cevirmen": "claude"
+}

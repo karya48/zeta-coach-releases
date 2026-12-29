@@ -265,7 +265,7 @@
   "eslesmeler": {
    "zor": [
     {
-     "sampiyon": "Hareketli ormancılar",
+     "sampiyon": "Mobile junglers",
      "plan": "They escape E - Q and R with Flash or dashes; make them use their dashes first."
     },
     {
@@ -275,7 +275,7 @@
    ],
    "kolay": [
     {
-     "sampiyon": "Hareketsiz koridorcular",
+     "sampiyon": "Immobile laners",
      "plan": "Gank targets without Flash over and over."
     }
    ]

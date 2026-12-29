@@ -260,17 +260,17 @@
   "eslesmeler": {
    "zor": [
     {
-     "sampiyon": "Güçlü erken düellocular",
+     "sampiyon": "Strong early duelists",
      "plan": "Don't duel opponents like Lee Sin or Xin Zhao; win through ganks."
     },
     {
-     "sampiyon": "Tanklı takımlar",
+     "sampiyon": "Tank-heavy teams",
      "plan": "Shred tanks with human Q; try to end the game before it goes late."
     }
    ],
    "kolay": [
     {
-     "sampiyon": "Çiftçi ormancılar",
+     "sampiyon": "Farming junglers",
      "plan": "Steal their camps and leave them behind with early ganks."
     }
    ]

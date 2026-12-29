@@ -261,17 +261,17 @@
   "eslesmeler": {
    "zor": [
     {
-     "sampiyon": "Yüzdesel can ve gerçek hasar verenler",
+     "sampiyon": "Champions with percent health and true damage",
      "plan": "Against opponents like Vayne, Fiora and Gwen, resistances don't help; settle for short trades."
     },
     {
-     "sampiyon": "Kaçışlı menzilliler",
+     "sampiyon": "Ranged champions with escapes",
      "plan": "Landing W gets harder; play together with your jungler."
     }
    ],
    "kolay": [
     {
-     "sampiyon": "Saldırı ağırlıklı yakın dövüşçüler",
+     "sampiyon": "Attack-heavy melee fighters",
      "plan": "You nullify their trades with your resistances and W."
     }
    ]

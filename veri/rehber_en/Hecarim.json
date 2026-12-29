@@ -264,7 +264,7 @@
   "eslesmeler": {
    "zor": [
     {
-     "sampiyon": "Kontrol ağırlıklı ormancılar",
+     "sampiyon": "Crowd-control-heavy junglers",
      "plan": "Slows and roots cut your speed; go in after they have used their crowd control."
     },
     {
@@ -274,7 +274,7 @@
    ],
    "kolay": [
     {
-     "sampiyon": "Zayıf erken ormancılar",
+     "sampiyon": "Weak early junglers",
      "plan": "Invade them and push them out of their camps."
     }
    ]

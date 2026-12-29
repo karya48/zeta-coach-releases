@@ -1,0 +1,331 @@
+{
+ "id": "Karma",
+ "yama": "26.24",
+ "kit": "3bcdd7ece2b94d75",
+ "kimlik": "A mage-support who empowers her abilities with Mantra (R), pokes in lane and hands out shields to her team.",
+ "plan": [
+  "Passive: Your damaging abilities reduce Mantra's cooldown.",
+  "Q fires a burst of energy; it damages and slows the first target hit and those around it.",
+  "W tethers to a champion or monster; if the tether isn't broken, it deals damage again and roots.",
+  "E gives an ally a shield and speed.",
+  "R (Mantra) empowers your next ability: Q leaves a burning zone, W heals you and roots for longer, and E's shield also spreads to nearby allies."
+ ],
+ "kombolar": [
+  {
+   "ad": "Mantra poke",
+   "tuslar": [
+    "R",
+    "Q"
+   ],
+   "aciklama": "Empower Q with Mantra; the burning zone deals extra damage and slows.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Tether root",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Tether with W; stay close to the enemy so the tether doesn't break and slow them with Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Team shield",
+   "tuslar": [
+    "R",
+    "E"
+   ],
+   "aciklama": "In teamfights use E with Mantra; the shield and speed spread to all nearby allies.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Mantra uptime",
+   "aciklama": "Keep reducing Mantra's cooldown with damaging abilities; Karma's power comes from using Mantra often."
+  },
+  {
+   "baslik": "Healing with W",
+   "aciklama": "Mantra W both roots and heals you; use it when getting out of a bad trade."
+  },
+  {
+   "baslik": "Escaping with E",
+   "aciklama": "E's speed is used to get an ally or yourself out."
+  },
+  {
+   "baslik": "Q is blocked by minions",
+   "aciklama": "Q explodes on the first target it hits; aim the explosion next to minions to hit the enemy behind them with the area damage."
+  }
+ ],
+ "hatalar": [
+  "Holding Mantra and wasting it.",
+  "Breaking W's tether by not staying close to the enemy.",
+  "Wasting E when there's no trade."
+ ],
+ "guc": [
+  "Levels 1-3: strong poke with Mantra Q.",
+  "Constant poke after a mana item.",
+  "Group shield and speed in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Karma is a flexible mage-support who empowers her next ability with R (Mantra), with a strong early lane and team-wide shields. Her passive reduces Mantra's cooldown whenever her abilities hit enemy champions. Q fires a slowing ball of energy; empowered by Mantra, it causes a delayed second explosion where it lands (RQ). W tethers to an enemy; if the tether isn't broken, the enemy is rooted; empowered by Mantra, you also heal (RW). E gives an ally a shield and movement speed; empowered by Mantra, it gives a shield and speed to all nearby allies (RE). R empowers one of her abilities and can be used even while silenced.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are poking with Q to refresh Mantra quickly, timing the E shield on your marksman and picking the right Mantra ability (RQ for poke, RE for saving).",
+   "tavan": "A master Karma uses Mantra often instead of waiting for the perfect moment, so her passive keeps giving her empowered abilities again and again; she slows with Q to hold the W tether, speeds up the whole team with RE for both engages and escapes, pokes from angles that also push the wave, and positions her team with RE before objectives.",
+   "guclu": [
+    "One of the strongest early lanes among supports",
+    "Flexible empowerments with Mantra",
+    "Team-wide shield and speed with RE",
+    "Constant poke with Q"
+   ],
+   "zayif": [
+    "Struggles against hard-engage and burst opponents",
+    "Her shields aren't as strong as Janna's or Lulu's",
+    "High mana needs",
+    "Her own kill pressure drops in the late game"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-3",
+    "durum": "çok güçlü",
+    "not": "Mantra is available from level 1; strong poke with RQ."
+   },
+   {
+    "evre": "Levels 4-6",
+    "durum": "güçlü",
+    "not": "As Q levels up, RQ becomes a serious threat."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Speeding up the team with RE and objective fights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta-güçlü",
+    "not": "Switch to a protective role with shields and speed."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke the enemy with RQ; also keep an eye on how it pushes the wave.",
+     "Use Mantra often without waiting for the perfect moment; the passive refreshes it quickly."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade: shield yourself with E and walk forward, attack, Q and attack.",
+     "If the enemy steps up, slow them with Q and root them with W."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Speed up your team with RE in roams and objective fights.",
+     "In a tough spot use RW to both root and heal."
+    ]
+   }
+  ],
+  "dalga": [
+   "Poke in a way that changes the state of the wave; it can also hit minions.",
+   "Ward that side deep before Dragon and Baron.",
+   "Speed up with E and reach objective areas first.",
+   "Watch your mana."
+  ],
+  "takas": [
+   {
+    "ad": "Using Mantra",
+    "aciklama": "Use Mantra often instead of waiting for the perfect moment; Q hits and W reduce its cooldown."
+   },
+   {
+    "ad": "The right empowerment",
+    "aciklama": "RQ for poke and kills, RE to save and speed up the team, RW to survive one-on-one."
+   },
+   {
+    "ad": "W tether",
+    "aciklama": "If W's tether isn't broken, the enemy is rooted; slow with Q first, then tether with W and speed up with E to stay in range."
+   },
+   {
+    "ad": "Against silences",
+    "aciklama": "Mantra can be used even while silenced."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Shield yourself with E and walk forward, attack, Q and attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Survival",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R and W right away to root and heal, then back off with E and Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "R",
+     "Q",
+     "F",
+     "W",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Throw RQ, close in with Flash, W, attack, E and attack.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "Team speed-up",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "F",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Speed up your whole team with RE, tether with W, stay in range with Flash, attack and Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q before W",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Slow with Q and then tether with W to guarantee the root.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Passive values",
+    "aciklama": "Q reduces Mantra's cooldown for each damage instance that hits; W reduces it twice, on cast and when the tether ends.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "RE and items",
+    "aciklama": "Because RE shields your whole team, support items that boost shields and heals apply their effect to your whole team.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Poke marksmen",
+    "aciklama": "You can dominate the lane together with poke marksmen like Caitlyn and Ashe.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "W vision",
+    "aciklama": "W grants true sight of the rooted target.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Hard-engage supports",
+     "plan": "Save RE or RW for the engage of opponents like Nautilus and Leona."
+    },
+    {
+     "sampiyon": "Burst damage assassins",
+     "plan": "Watch your positioning and vision."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Simple mage supports",
+     "plan": "You stay ahead in lane by poking with RQ."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Engage or escape by speeding up your team with RE.",
+   "Poke with Q to refresh Mantra quickly.",
+   "Root divers with W.",
+   "Stay next to your carry and give them the E shield."
+  ],
+  "makro": [
+   "Turn your early lane lead into roams and vision control.",
+   "Position your team with RE before objectives.",
+   "Don't neglect mana management."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. RQ",
+    "hedef": "In the Practice Tool, practice landing RQ's delayed explosion."
+   },
+   {
+    "adim": "2. Q - W",
+    "hedef": "Practice slowing with Q and then tethering with W."
+   },
+   {
+    "adim": "3. RE",
+    "hedef": "Learn RE's area and speed effect."
+   },
+   {
+    "adim": "4. Mantra refresh",
+    "hedef": "Watch how fast Mantra refreshes with Q hits."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on using Mantra often."
+   }
+  ],
+  "hatalar": [
+   "Never using Mantra while waiting for the perfect moment.",
+   "Picking the wrong empowerment.",
+   "Casting the W tether as the enemy leaves range and missing the root.",
+   "Neglecting mana management."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Karma",
+    "url": "https://wiki.leagueoflegends.com/Karma"
+   },
+   {
+    "ad": "Managing Your Karma: A Guide to Karma Support (Dignitas)",
+    "url": "https://dignitas.gg/articles/blogs/Unknown/13920/managing-your-karma-a-guide-to-karma-support"
+   },
+   {
+    "ad": "Mantra Maniac (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/mantra-maniac-581512"
+   },
+   {
+    "ad": "Karma Guide: Best Build, Runes, Counters, Tips (Strafe)",
+    "url": "https://www.strafe.com/news/read/winning-tips-and-strategies-league-of-legends-karma-guide/"
+   },
+   {
+    "ad": "Mobalytics: Karma combos",
+    "url": "https://mobalytics.gg/lol/champions/karma/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "3ec177a6a462008f",
+ "cevirmen": "claude"
+}

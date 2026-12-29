@@ -247,7 +247,7 @@
   "eslesmeler": {
    "zor": [
     {
-     "sampiyon": "Saldırgan dalıcılar",
+     "sampiyon": "Aggressive divers",
      "plan": "They jump on you while you reload; save the fourth bullet and W for defence."
     },
     {
@@ -257,7 +257,7 @@
    ],
    "kolay": [
     {
-     "sampiyon": "Kırılgan nişancılar",
+     "sampiyon": "Fragile marksmen",
      "plan": "Poke them in lane with the fourth bullet and Q."
     }
    ]

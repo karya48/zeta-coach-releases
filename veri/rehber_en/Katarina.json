@@ -1,0 +1,370 @@
+{
+ "id": "Katarina",
+ "yama": "26.24",
+ "kit": "de5ee80133a02383",
+ "kimlik": "An assassin who spins by picking up daggers that fall to the ground and resets her cooldowns with kills.",
+ "plan": [
+  "Passive: If a champion you damaged recently dies, your remaining cooldowns are greatly reduced. If you pick up a dagger on the ground, you slash all enemies around you for damage.",
+  "Q bounces a dagger to the target and nearby enemies; the dagger lands behind the target.",
+  "W tosses a dagger into the air and you gain speed.",
+  "E blinks to an ally, enemy or dagger; you can land anywhere you want near the target. Picking up a dagger shortens E's cooldown.",
+  "R rapidly throws knives at the three nearest enemy champions; it applies an effect that reduces healing."
+ ],
+ "kombolar": [
+  {
+   "ad": "Dagger pickup",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Drop the dagger behind the enemy with Q, blink to the dagger with E and pick it up: you slash everything around you.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "W-E",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Toss a dagger into the air with W, blink to the enemy with E, drop the second dagger with Q and pick up the airborne dagger when it lands.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Reset chain",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R",
+    "E"
+   ],
+   "aciklama": "Deal damage with daggers, finish with R; a kill reduces your cooldowns, jump to the next target with E.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E landing freedom",
+   "aciklama": "With E you can land anywhere you want around the target; pick your spot based on where the dagger falls."
+  },
+  {
+   "baslik": "R can be interrupted",
+   "aciklama": "R can be interrupted by crowd control while channeling; use it once the enemies' crowd control is spent."
+  },
+  {
+   "baslik": "Dagger landing spot",
+   "aciklama": "Q's dagger lands behind the target; pick your target thinking about which way the enemy will flee."
+  },
+  {
+   "baslik": "Escaping with allies",
+   "aciklama": "E also blinks to allied champions and minions; use it as an escape route."
+  }
+ ],
+ "hatalar": [
+  "Using R while the enemies' crowd control abilities are ready.",
+  "Fighting without picking up daggers.",
+  "Wasting E on the engage without thinking about needing an escape."
+ ],
+ "guc": [
+  "Level 6: cleaning up teamfights with R.",
+  "Reset chains after the first item.",
+  "Mid game: multi-kills in scattered fights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Shunpo"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Katarina is an assassin whose basic abilities all have their cooldowns reset by kills and assists, blinking in chains with daggers. Her passive resets Q, W and E and reduces R's cooldown when an enemy champion she damaged recently dies; when she picks up a dagger on the ground, she deals area damage around her. Q throws a dagger at a target, bounces to nearby enemies and lands 350 units behind the first target. W gives speed and tosses a dagger above her. E blinks to a unit or a dagger and strikes the nearest enemy; picking up a dagger greatly reduces E's cooldown. R channels in place and throws many daggers at the three nearest enemy champions around her, applying healing reduction.",
+   "zorluk": "Very hard",
+   "ogrenme": "The first steps are knowing where Q's dagger will land (behind the first target), blinking onto the dagger with E to pick it up, and staying until the end of teamfights to reset with kills.",
+   "tavan": "A master Katarina casts E on a target about 1.25 seconds after pressing W to pick up the dagger exactly as it lands, memorizes dagger timings to blink onto them the moment they land, uses R after crowd control abilities are spent, cancels R when needed to switch to a dagger with E, and chains kills with resets at the end of teamfights.",
+   "guclu": [
+    "The strongest reset mechanic in the game",
+    "High mobility with E",
+    "High damage and healing reduction on multiple enemies with R",
+    "Power to clean up teamfights"
+   ],
+   "zayif": [
+    "R is interrupted by any hard crowd control",
+    "Targeted crowd control abilities give her trouble",
+    "Mechanically very hard",
+    "Weak in some matchups in the early game"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Poke with Q, look for favorable trades with dagger placements."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "All-in with R; a single kill can start a reset chain."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Kills and resets by roaming."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Clean-up power at the end of teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke with Q; the dagger lands behind the first target.",
+     "Trade based on dagger placements: if the enemy is close to a dagger, blink to the dagger with E and pick it up."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Go in with Q - E, W as soon as you land, attacks, and pick up the dagger with E when you get close to it.",
+     "Don't go in while the enemy's targeted crowd control is ready."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Q - E, W as soon as you land and R; after R switch to the Q dagger with E and finish.",
+     "Roam to the side lanes; a single kill resets you."
+    ]
+   }
+  ],
+  "dalga": [
+   "Your waveclear is moderate; clear minions with Q and W.",
+   "After level 6 roam and look for kills and resets in the side lanes.",
+   "Don't go in at the start of teamfights; go in after the enemies' crowd control is spent.",
+   "Avoid R under tower; the tower and crowd control interrupt you."
+  ],
+  "takas": [
+   {
+    "ad": "Dagger spot",
+    "aciklama": "Q's dagger bounces and always lands 350 units behind the first target. An area indicator appears before the dagger lands and it can be targeted with E."
+   },
+   {
+    "ad": "Dagger pickup",
+    "aciklama": "Picking up a dagger deals area damage around you and greatly reduces E's cooldown. Casting E on the enemy first and then picking up the dagger deals more damage."
+   },
+   {
+    "ad": "Reset",
+    "aciklama": "If an enemy you damaged recently dies, Q, W and E fully reset and R's cooldown is reduced; the reset happens even if Katarina dies."
+   },
+   {
+    "ad": "R cancel",
+    "aciklama": "R is interrupted by any hard crowd control (stun, knock-up, silence, suppression); don't use R before the enemies' crowd control is spent."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Before level 6",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q and E right away, W as soon as you land, attacks, and switch to the dagger with E when the enemy gets close to it.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R",
+     "E"
+    ],
+    "aciklama": "Go in with Q - E, W as soon as you land and R; after R ends switch to the Q dagger with E.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Kat Life combo",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q - E, W as soon as you land, pick up the first dagger, blink to the enemy with E while picking up the second dagger, and R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Fake-out",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "F",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q - E, W and get away with Flash; when the W dagger is ready, return to the dagger with E and R.",
+    "seviye": "ileri",
+    "kaynak": 1
+   },
+   {
+    "ad": "W - E reset",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "Press W, wait about 1.25 seconds and cast E on a target: you are on top of the dagger the moment it lands and pick it up right away.",
+    "seviye": "ileri",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R cancel",
+    "tuslar": [
+     "R",
+     "E"
+    ],
+    "aciklama": "When needed you can cancel R with E and switch to a dagger.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Rocketbelt cancel",
+    "tuslar": [
+     "E",
+     "Rocketbelt"
+    ],
+    "aciklama": "If you use Hextech Rocketbelt almost at the same time as E or W, you can cancel its dash.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "On-attack effects",
+    "aciklama": "When a dagger is picked up, one-time on-attack effects (e.g. Spellblade) are applied to the target nearest to Katarina.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q even if the target dies",
+    "aciklama": "Even if Q's target dies, the dagger doesn't disappear mid-air.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R and spell shields",
+    "aciklama": "A spell shield blocks only one of R's daggers.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Crowd control threats",
+    "aciklama": "Targeted crowd control abilities like Malzahar's and Lissandra's break the reset chain; be careful in these matchups.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Malzahar",
+     "plan": "His R suppresses you and interrupts your R; go in after his R is spent."
+    },
+    {
+     "sampiyon": "Lissandra",
+     "plan": "Her targeted crowd control breaks the reset chain."
+    },
+    {
+     "sampiyon": "Akali",
+     "plan": "Her R can interrupt your R; take short trades while her W is on cooldown."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile mages",
+     "plan": "Poke with daggers and go all-in at level 6."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Don't go in at the start of teamfights; go in once the crowd control abilities are spent.",
+   "Focus low-health enemies and reset with kills.",
+   "Use R so it hits at least two enemies.",
+   "Use daggers to escape and re-engage."
+  ],
+  "makro": [
+   "After level 6 roam and look for kills in the side lanes.",
+   "Turn a single kill into chain kills.",
+   "At objectives go in at the end of the teamfight."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Dagger spot",
+    "hedef": "In the Practice Tool, learn where Q's dagger lands."
+   },
+   {
+    "adim": "2. E - dagger",
+    "hedef": "Practice blinking onto the dagger with E the moment it lands."
+   },
+   {
+    "adim": "3. W - E",
+    "hedef": "Practice casting E about 1.25 seconds after W to pick up the dagger."
+   },
+   {
+    "adim": "4. Kat Life",
+    "hedef": "Speed up the Q - E - W - E - R combo little by little."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on entering teamfights after the crowd control is spent."
+   }
+  ],
+  "hatalar": [
+   "Using R while the enemies' crowd control is ready.",
+   "Going in at the start of a teamfight and dying.",
+   "Neglecting to pick up daggers.",
+   "Playing too aggressively against an opponent with targeted crowd control."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Katarina",
+    "url": "https://wiki.leagueoflegends.com/en-us/Katarina"
+   },
+   {
+    "ad": "Acee1's Katarina Guide, All Matchups (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-12-acee1s-katarina-guide-649538"
+   },
+   {
+    "ad": "Katarina Guide (Agata Smurf)",
+    "url": "https://agatasmurf.com/lol-guides/katarina/"
+   },
+   {
+    "ad": "In-depth Katarina guide by Yeokaejanginim (Inven Global)",
+    "url": "https://www.invenglobal.com/articles/1352/chapter-2-counter-picks-tips-in-depth-katarina-guide-by-%EC%97%AC%EC%BA%90%EC%9E%A5%EC%9D%B8%EC%9E%84yeokaejanginim"
+   },
+   {
+    "ad": "Mobalytics: Katarina combos",
+    "url": "https://mobalytics.gg/lol/champions/katarina/combos"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "8f6c58d87c4d6fab",
+ "cevirmen": "claude"
+}

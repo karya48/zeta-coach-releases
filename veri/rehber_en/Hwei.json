@@ -280,17 +280,17 @@
   "eslesmeler": {
    "zor": [
     {
-     "sampiyon": "Atılımlı suikastçılar",
+     "sampiyon": "Assassins with dashes",
      "plan": "You have no mobility, so save EQ or EW for their dashes."
     },
     {
-     "sampiyon": "Uzun menzilli dürtücüler",
+     "sampiyon": "Long-range pokers",
      "plan": "Clear the wave with WE and QE and focus on teamfights."
     }
    ],
    "kolay": [
     {
-     "sampiyon": "Hareketsiz büyücüler",
+     "sampiyon": "Immobile mages",
      "plan": "Poke them from range with QW and QQ."
     }
    ]
