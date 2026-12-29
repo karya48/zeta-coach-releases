@@ -1,6 +1,6 @@
 {
-  "version": "2.2.98",
+  "version": "2.2.99",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d94311dc3d2c492b0889a18e05db1589d03e94dfdc518a2b0f4f1f7c869de199",
-  "notes": "Koça sor daha temkinli: bilmediği şeyi tahmin etmiyor, koridoru hesaba katıyor."
+  "sha256": "156eed2c3fbb0d2e53080bcf713c1a13f90870d2ba5ec9e0325142408d96c75f",
+  "notes": "Yapay zekâ bağlantısı daha kararlı."
 }
