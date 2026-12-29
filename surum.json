@@ -1,6 +1,6 @@
 {
-  "version": "2.2.92",
+  "version": "2.2.93",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "8fb1f6dae5e4d155df77052db7986b93e949d98205cf5f22e1655989b3dd74da",
-  "notes": "Ortak havuz açıksa Koça sor'daki sorular da cevaplarla birlikte, kişisel bilgiler (Riot ID, adlar, dosya yolları, anahtarlar) silinerek gönderilir; böylece kötü cevapları neden kötü olduklarıyla birlikte görüp düzeltebiliyoruz. Ayarlar'dan kapatabilirsin."
+  "sha256": "8bcae4ed94d934f315deb868b1d7a2fc5275a69dd1c64f8c728a817e40898a26",
+  "notes": "Item önerileri artık oyuncu geri bildirimlerinden kendiliğinden öğreniyor: bir şampiyonda bir item önerisi farklı oyunculardan sürekli 👎 alırsa geri plana alınır."
 }
