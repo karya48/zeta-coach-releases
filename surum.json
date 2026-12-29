@@ -1,6 +1,6 @@
 {
-  "version": "2.2.94",
+  "version": "2.2.95",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d098f08f239843b5bdede09fca8954927bf95bb31001e867be6b8e13adc36692",
-  "notes": "Item önerilerinde bir gerekçe cümlesi tamamlandı (büyü direnci ve Sıvışma)."
+  "sha256": "5f9ccf4840a7c9df37cd2a6a4a266ec88560d816327087403f09b7d5b0cd2519",
+  "notes": "Koça sor artık soruda geçen koridoru (orta, üst, orman…) dikkate alıyor."
 }
