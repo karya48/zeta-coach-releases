@@ -1,0 +1,359 @@
+{
+ "id": "Malphite",
+ "yama": "26.24",
+ "kit": "8da5cda3613fba7a",
+ "kimlik": "A rock golem protected by his rock shield, who crashes unstoppably into a crowd with R and knocks them all up.",
+ "plan": [
+  "Passive: You have a rock shield worth part of your max health; it regenerates if you take no damage for a few seconds.",
+  "Q throws a shard of rock; it deals damage and slows, and you steal as much speed as you slowed.",
+  "W passively gives armor (more while the shield is up); actively it adds bonus damage and an aftershock to your attacks.",
+  "E slams the ground, deals damage and lowers enemies' attack speed.",
+  "R charges unstoppably; on arrival it knocks up enemies and deals damage."
+ ],
+ "kombolar": [
+  {
+   "ad": "Poke",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Slow the enemy with Q and steal their speed; back off in lane so your shield regenerates.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "R",
+    "E",
+    "W"
+   ],
+   "aciklama": "Crash into the middle of the crowd with R, lower their attack speed with E, deal damage with W.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Flash-R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Fix your angle with Flash and press R right away; the unstoppable charge leaves enemies no time to react.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Against marksmen",
+   "aciklama": "E's attack speed reduction and W's armor are very strong against marksmen."
+  },
+  {
+   "baslik": "Regenerate the shield",
+   "aciklama": "If you go a short time without taking damage, the shield regenerates; back off between trades."
+  },
+  {
+   "baslik": "R angle",
+   "aciklama": "Throw R where it hits the most enemies; since it's unstoppable, crowd control abilities can't stop you."
+  },
+  {
+   "baslik": "Speed steal",
+   "aciklama": "The speed Q steals is useful for chasing and escaping."
+  }
+ ],
+ "hatalar": [
+  "Wasting R on a single enemy.",
+  "Trading constantly without regenerating the shield.",
+  "Using E when you're not next to the marksmen."
+ ],
+ "guc": [
+  "Level 6: starting teamfights with R.",
+  "An impassable frontline against marksmen with armor items.",
+  "Multiple knock-ups in teamfights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W as soon as your basic attack hits: this ability resets your attack timer, so your next attack comes without delay. Do not wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Thunderclap"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Malphite is a tank who scales with armor and can start teamfights on his own with his R; he is especially strong against physical-damage-heavy teams. His passive is Granite Shield: it gives a shield worth 10% of his max health; it regenerates if you take no damage for a few seconds. Q sends a shard of rock at the target, dealing damage and stealing movement speed. W passively gives armor (three times as much while the shield is up); actively it empowers your next attack, resets the attack timer and deals damage in a cone behind the target. E slams the ground, deals damage based on armor and lowers enemies' attack speed. R charges unstoppably to a location and knocks up enemies.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are poking ranged enemies with Q, lowering the damage of attack-heavy enemies with E, and landing R on several enemies.",
+   "tavan": "A master Malphite uses R right after Flash so enemies can't react, times R by waiting for enemies to spend their dashes and Flashes, takes short trades by regenerating his shield, and uses R to open up access to the enemy carry.",
+   "guclu": [
+    "Strong teamfight engage with R",
+    "Very durable against physical damage",
+    "Lowering attack speed with E",
+    "Poke and speed steal with Q"
+   ],
+   "zayif": [
+    "Weak against magic-damage-heavy teams",
+    "No hard crowd control apart from R",
+    "R can be dodged with Flash or a dash",
+    "No escape ability"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Poke with Q and take short trades with your shield."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Ganks and teamfight engages with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Start teamfights with R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "Very durable with armor and can change the game with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Throw Q when you reach lane; it's your main trading tool against ranged enemies.",
+     "Take short trades while your shield is up."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Against ability-heavy enemies: Q, walk up, attack, W right away, E and attack.",
+     "Against attack-heavy enemies: attack, E - Q, attack - W - attack."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "If the enemy is overly aggressive, all-in with Q - Flash - W - E.",
+     "Gank bot or mid lane with R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Poke with Q but watch your mana.",
+   "Keep R ready for teamfights.",
+   "Buy armor items against physical-damage-heavy teams.",
+   "Apply map pressure with Teleport."
+  ],
+  "takas": [
+   {
+    "ad": "Shield",
+    "aciklama": "While Granite Shield is up, W's armor bonus triples; trade while the shield is up."
+   },
+   {
+    "ad": "Q speed steal",
+    "aciklama": "Q's speed gain depends on the target's speed; targets that are already slowed give less speed."
+   },
+   {
+    "ad": "W attack reset",
+    "aciklama": "W resets the attack timer; use it right after an attack."
+   },
+   {
+    "ad": "E attack speed",
+    "aciklama": "E lowers enemies' attack speed; it's very effective against attack-heavy enemies."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Against ability-heavy enemies",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, walk up and attack, reset right away with W, E and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Against attack-heavy enemies",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Attack, E and Q right away, attack - W - attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "E",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Go in with R, E - Q on landing, attack - W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash - R",
+    "tuslar": [
+     "F",
+     "R",
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "A surprise engage with Flash and R right away; Q - E - W as fast as possible.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Pre-6 all-in",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "E"
+    ],
+    "aciklama": "If the enemy underestimates you, Q - Flash - W - E.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W attack reset",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "Reset the attack with W as soon as the attack completes.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W wind-up",
+    "aciklama": "You can't use Q and E during W's wind-up.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "R interruption",
+    "aciklama": "If R is interrupted without dying (e.g. a revive), Malphite stops and the effect happens at that point.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Shield regeneration",
+    "aciklama": "Damage blocked by other shields doesn't reset Granite Shield's regeneration timer.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q every 15 seconds",
+    "aciklama": "Win the lane against ranged enemies by using Q constantly.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Magic-damage-heavy opponents",
+     "plan": "Your armor is useless; buy magic resist."
+    },
+    {
+     "sampiyon": "Mobile opponents",
+     "plan": "They can dodge R; wait for them to spend their dashes."
+    },
+    {
+     "sampiyon": "Long trades",
+     "plan": "Don't take long trades when your shield is down."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Tryndamere",
+     "plan": "You're very effective against attack-heavy opponents with E and armor."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Knock up several enemies with R.",
+   "Lower the damage of attack-heavy enemies with E.",
+   "Wait for enemies to spend their Flashes.",
+   "Protect your carries."
+  ],
+  "makro": [
+   "Gank with R.",
+   "Join teamfights with Teleport.",
+   "Buy armor against physical-damage-heavy teams."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q",
+    "hedef": "Practice the Q - attack - W combo in the Practice Tool."
+   },
+   {
+    "adim": "2. Flash - R",
+    "hedef": "Practice the Flash and instant R combo."
+   },
+   {
+    "adim": "3. R target",
+    "hedef": "Practice landing R on several enemies."
+   },
+   {
+    "adim": "4. Shield",
+    "hedef": "Practice trading while your shield is up."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on R timing."
+   }
+  ],
+  "hatalar": [
+   "Using R before enemies have spent their Flashes.",
+   "Buying only armor against magic-damage-heavy teams.",
+   "Taking long trades while the shield is down.",
+   "Draining your mana with Q."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Malphite",
+    "url": "https://wiki.leagueoflegends.com/en-us/Malphite"
+   },
+   {
+    "ad": "Malphite Top Lane Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/malphite-top-lane-build-guides-runes-items-and-abilities-3dd02242"
+   },
+   {
+    "ad": "Mobalytics: Malphite combos",
+    "url": "https://mobalytics.gg/lol/champions/malphite/combos"
+   },
+   {
+    "ad": "Raen's Malphite Tips & Build (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-4-raens-malphite-tips-amp-build-569913"
+   },
+   {
+    "ad": "Skill Capped: Malphite Top Build Guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/malphite/top"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "723f383610531b8c",
+ "cevirmen": "claude"
+}

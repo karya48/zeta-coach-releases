@@ -1,0 +1,358 @@
+{
+ "id": "Malzahar",
+ "yama": "26.24",
+ "kit": "c5d64673ebda97de",
+ "kimlik": "A safe mage who suppresses enemies with R, clears waves with Voidlings and is protected by his passive shield.",
+ "plan": [
+  "Passive: If you take no damage and aren't crowd controlled for a while, you gain big damage reduction and crowd control immunity; after taking damage it lasts a short time longer.",
+  "Q opens two Void portals; the projectiles fired inward deal damage and silence.",
+  "W passively builds stacks as you use your other abilities; actively it summons an extra Voidling per stack.",
+  "E sends nightmares that damage the enemy over time; applying Q or R refreshes the nightmares. If the target dies you gain mana and the nightmare spreads to the nearest enemy.",
+  "R suppresses and damages an enemy champion; a zone forms around them that deals damage based on max health."
+ ],
+ "kombolar": [
+  {
+   "ad": "Waveclear",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Throw E at a minion (it spreads when it dies), summon Voidlings with W, finish with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Suppression combo",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "R"
+   ],
+   "aciklama": "Deal damage with E and Q and build stacks for W, summon W and suppress with R; the Voidlings attack the suppressed enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flash-R",
+   "tuslar": [
+    "F",
+    "R"
+   ],
+   "aciklama": "Close in with Flash and suppress the carry with R; the enemy can't do anything until your team arrives.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Protect the passive",
+   "aciklama": "The passive shield keeps you alive against assassins; stand in lane without eating poke."
+  },
+  {
+   "baslik": "W stacks",
+   "aciklama": "Using your other abilities before W summons more Voidlings."
+  },
+  {
+   "baslik": "R can be interrupted",
+   "aciklama": "If you're stunned while channeling R, it ends; watch the enemy's crowd control abilities."
+  },
+  {
+   "baslik": "E spread",
+   "aciklama": "If an enemy with E dies, the nightmare spreads; when clearing waves, throw E at a minion that's about to die."
+  }
+ ],
+ "hatalar": [
+  "Using R while the enemy's crowd control abilities are ready and getting interrupted.",
+  "Summoning W without building stacks.",
+  "Losing the passive by constantly eating poke."
+ ],
+ "guc": [
+  "Level 6: guaranteed picks with R.",
+  "Fast waveclear and roaming after the first item.",
+  "Suppressing the carry in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Malzahar is a mid lane mage who stands out with damage-over-time abilities, Voidlings and the single-target suppression of his R. His passive is Void Shift: it activates if you take no direct damage from enemy champions for a while; during this time the damage you take is greatly reduced and you're immune to crowd control effects. Minion damage doesn't break the passive. Q opens two portals; after a short delay it deals damage and silences enemy champions. W passively builds a stack on every ability use (up to 2); actively it summons several Voidlings based on the number of stacks. E deals damage over time to the target; if the target dies, the effect passes to a nearby enemy and you gain mana. Q and R refresh the duration of E on the target. R suppresses an enemy champion for a few seconds, deals constant damage and creates a damage zone around them.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are clearing the minion wave with E, filling W stacks before the combo, and using R when the enemy has spent Flash or together with your jungler.",
+   "tavan": "A master Malzahar silences with Q before R so the enemy can't use Flash, summons the maximum number of Voidlings with two W stacks, stays behind minions to protect his passive shield, and times R in teamfights on the enemy's most dangerous diver or carry.",
+   "guclu": [
+    "Reliable single-target suppression with R",
+    "Crowd control immunity with the passive",
+    "Strong waveclear",
+    "Tower pressure with Voidlings"
+   ],
+   "zayif": [
+    "No mobility",
+    "Defenseless while channeling R",
+    "Voidlings die easily to area damage",
+    "Squishy when the passive is down"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Clear waves, protect your passive."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Ganks with your jungler and one-combo kills with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Waveclear and pick-off kills with R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Use R to neutralize the dangerous enemy."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Stay behind minions to protect your passive.",
+     "Your passive has a long cooldown in the early game; play more carefully when it's broken."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Throw E at the ranged minions; when they die it passes to nearby minions.",
+     "Trade: E, Q - W right away and an attack."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Coordinate with your jungler; enemies without Flash hardly survive the full combo.",
+     "Always use W before R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave quickly with E and Q.",
+   "Pressure towers with your Voidlings.",
+   "Push the wave and roam.",
+   "In teamfights save R for the most dangerous enemy."
+  ],
+  "takas": [
+   {
+    "ad": "Passive",
+    "aciklama": "While the passive is up, it negates enemy engages and crowd control; minion damage doesn't break it."
+   },
+   {
+    "ad": "W stacks",
+    "aciklama": "Every ability use gives W a stack; with two stacks you summon more Voidlings."
+   },
+   {
+    "ad": "E refresh",
+    "aciklama": "Q and R refresh the duration of E on the target; Voidlings prioritize targets with E."
+   },
+   {
+    "ad": "R channel",
+    "aciklama": "Using another ability during R interrupts the channel."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E, Q - W right away and an attack.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Full R combo",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q, W and E - R right away.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Long fight",
+    "tuslar": [
+     "AA",
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Attack, E - W, attack, Q - attack and R.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash lockdown",
+    "tuslar": [
+     "Q",
+     "W",
+     "F",
+     "E",
+     "R"
+    ],
+    "aciklama": "Q - W, Flash right away and E - R.",
+    "seviye": "ileri",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash - R",
+    "tuslar": [
+     "F",
+     "E",
+     "R",
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "E - R right away with Flash; when R ends, Q - W and attack.",
+    "seviye": "orta",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Silence with Q",
+    "tuslar": [
+     "Q",
+     "E",
+     "W",
+     "R"
+    ],
+    "aciklama": "If you start your combo with Q, the enemy is silenced and can't use Flash.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Minion execute",
+    "aciklama": "E executes minions whose health falls below a certain threshold.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Voidlings and towers",
+    "aciklama": "Although towers prioritize Voidlings, you can take down towers with the Voidlings' high damage.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Ignite",
+    "aciklama": "In a one-on-one fight the Q - E - W - Ignite - R combo kills most enemies.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Mana",
+    "aciklama": "Malzahar's combo costs a lot of mana; watch your mana management in the early game.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Long-range pokers",
+     "plan": "They break your passive and wear you down; stay behind minions."
+    },
+    {
+     "sampiyon": "Mages with area damage",
+     "plan": "They easily kill your Voidlings."
+    },
+    {
+     "sampiyon": "Hard-engage teams",
+     "plan": "You're open to attack while channeling R."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Assassins",
+     "plan": "You punish their engages with your passive and R."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Use R on the most dangerous diver or the enemy carry.",
+   "Stay in the backline to protect your passive.",
+   "Deal constant damage with E and the Voidlings.",
+   "Silence several enemies with Q."
+  ],
+  "makro": [
+   "Push the wave and coordinate with your jungler.",
+   "Apply tower pressure with Voidlings.",
+   "Catch pick-off kills with R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Waveclear",
+    "hedef": "Practice clearing waves with E and Q in the Practice Tool."
+   },
+   {
+    "adim": "2. W stacks",
+    "hedef": "Practice using W with two stacks."
+   },
+   {
+    "adim": "3. Full combo",
+    "hedef": "Practice the Q - W - E - R combo."
+   },
+   {
+    "adim": "4. Flash - R",
+    "hedef": "Practice the Flash - E - R combo."
+   },
+   {
+    "adim": "5. Real match",
+    "hedef": "For your first 10 matches, focus on protecting your passive and R timing."
+   }
+  ],
+  "hatalar": [
+   "Losing the passive needlessly.",
+   "Forgetting to use W before R.",
+   "Using R without a silence while the enemy's Flash is ready.",
+   "Draining your mana."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Malzahar",
+    "url": "https://wiki.leagueoflegends.com/Malzahar"
+   },
+   {
+    "ad": "Mobalytics: Malzahar combos",
+    "url": "https://mobalytics.gg/lol/champions/malzahar/combos"
+   },
+   {
+    "ad": "Malzahar Strategy Guide (MobaChampion)",
+    "url": "https://www.mobachampion.com/blog/malzahar-strategy-guide/"
+   },
+   {
+    "ad": "How to Melt Everything with Malzahar (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/how-to-melt-everything-with-malzahar-131139"
+   },
+   {
+    "ad": "It is in motion - Beginner in-depth Malzahar guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/it-is-in-motion-beginner-in-depth-malzahar-guide-11-1-587751"
+   },
+   {
+    "ad": "Malzahar DoTs 4 Days, Beginner tips (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/malzahar-dots-4-days-beginner-tips-playstyle-guide-590967"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in its own words by Zeta Coach. The 📎 mark next to combos and tips opens the source it is based on. Numbers can change with patches."
+ },
+ "kaynak": "645ce21b3b765f5a",
+ "cevirmen": "claude"
+}
