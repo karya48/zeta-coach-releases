@@ -1,7 +1,6 @@
 {
-  "version": "2.5.4",
+  "version": "2.5.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9029ccee22f0325225773b5ea937168f3d68c2692f00d6f88686f26df2d97dc4",
-  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
-  "gizli": true
+  "sha256": "3be9ccdad6f3eb126f912e50642ec44e4ec092085f29d6e82b555ceffd69170d",
+  "notes": "Paylaşım paketi artık tek kullanımlık: başkasına aktarılırsa program bunu fark edip yalnızca zetacoach.app'ten indirmeyi hatırlatıyor.\nProgram klasörü başka bir bilgisayara kopyalanırsa yeni ve boş bir kurulum olarak başlıyor.\nProgram ve sitedeki yazılarda League yerine League of Legends ya da LoL yazıyor."
 }
