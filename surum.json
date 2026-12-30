@@ -1,6 +1,6 @@
 {
-  "version": "2.6.5",
+  "version": "2.6.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "1d06e3b630262ff23b7af795014d0a65caf8a1dc5ec589587576d8117339df86",
-  "notes": "Müzik panelindeki çalma listeleri artık anında açılıyor."
+  "sha256": "ceb0425215308c197048fc8ae96f889286c83e0db9d82f9a17ac53a2deaab0ad",
+  "notes": "Ana sayfa sadeleşti.\nAçık ve koyu tema arasında seçim yapabilirsin: sol alttaki dil düğmelerinin yanındaki ☀️ / 🌙 düğmesine bas.\nYeni sürümler artık çok daha hızlı iniyor."
 }
