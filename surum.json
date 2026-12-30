@@ -1,6 +1,6 @@
 {
-  "version": "2.7.5",
+  "version": "2.7.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e264c4716b263fe6099c9466bd189a5951b4dd581fb8d8267ff3d60380c69569",
-  "notes": "Müzik panelinde çalma listesi açma düzeltmeleri."
+  "sha256": "64106a712bd9dc759a0a42bcedb619672f24cb43515d75726711661a7fa9a193",
+  "notes": "Müzik panelinde çalma listelerinin şarkıları artık görünüyor."
 }
