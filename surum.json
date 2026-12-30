@@ -1,6 +1,6 @@
 {
-  "version": "2.7.1",
+  "version": "2.7.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "46275b85af2e651cbaef22854a6f62b2de08bf01f7b79ab90effa0ff2278f580",
-  "notes": "Küçük iyileştirmeler."
+  "sha256": "e003cdf91c5c51a4a6861b8bd8a0cf6f7f0ab505fd71e41f514504193441e44f",
+  "notes": "Müzik panelinde ses ayarı, çalma listesi ve şarkı seçimi artık Spotify'ı öne getirmiyor; oyundan çıkmadan kullanılıyor."
 }
