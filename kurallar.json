@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "guncellemeSaniye": 90,
   "dragonFirstSpawn": 300,
   "dragonRespawn": 300,
   "elderRespawn": 360,

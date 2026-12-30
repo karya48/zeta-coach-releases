@@ -1,6 +1,6 @@
 {
-  "version": "2.6.7",
+  "version": "2.6.8",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9c60db706865216fa49d3bc34bb076be0e3866afe6a05378196c8375220e9161",
+  "sha256": "6012f6ef60ea60edd9f0bab5d2bb92f17b6938d2f80b60f845b60d77660bc1ee",
   "notes": "Küçük iyileştirmeler."
 }
