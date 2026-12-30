@@ -71,7 +71,7 @@
    "ozet": "Neeko, kılık değiştirme ve klonlarla rakipleri yanıltan, R'siyle toplu sersemletme yapan bir büyücüdür; orta koridorda ve destek rolünde oynanır. Pasifi Doğuştan Büyü: müttefik bir şampiyon kılığına girebilirsin; güncel kitte minyonlar, destansı olmayan canavarlar, totemler, tuzaklar, evcil hayvanlar ve bitkiler de kılık seçeneklerindendir. Hareketsiz bırakan kontrol, hasar veren yetenek kullanımı ya da kılığın can çubuğu kadar hasar alması kılığı bozar. Q bir tohum atar; bir birimi öldürür ya da bir şampiyona veya büyük canavara isabet ederse en fazla iki kez daha patlar. W pasif olarak her üçüncü saldırına ek hasar ve kısa hız verir; aktif olarak kısa süre görünmez olup bir yöne klon gönderirsin. E içinden geçtiği her şeye hasar veren ve kökleyen bir sarmaşık fırlatır; bir rakibe isabet ettikten sonra büyür, hızlanır ve sonraki hedefleri daha uzun kökler. R kısa bir hazırlıktan sonra havaya sıçrayıp kalkan kazanır ve inişte çevredeki rakiplere büyük hasar verip onları sersemletir; kılık sırasında hazırlık aşaması rakiplere görünmez.",
    "zorluk": "Orta",
    "ogrenme": "E'yi minyonların içinden geçirerek uzun kök almak, E - Q ile patlama hasarı vermek ve R'yi kılık değiştirmişken başlatmak ilk adımlardır.",
-   "tavan": "Usta bir Neeko E'yi Sıçra'dan hemen önce basıp sıraya koyarak indiği anda atar, R hazırlığını başlatıp W ile görünmezlik ve klonla gizler, ardından Sıçra ve Hextech Rocketbelt ile rakip grubunun içine iner; klonunu bir çalıda 'geri dönüş' yaptırarak rakipleri yemler.",
+   "tavan": "Usta bir Neeko E'yi Sıçra'dan hemen önce basıp sıraya koyarak indiği anda atar, R hazırlığını başlatıp W ile görünmezlik ve klonla gizler, ardından Sıçra ve Hextech Füzekemer ile rakip grubunun içine iner; klonunu bir çalıda 'geri dönüş' yaptırarak rakipleri yemler.",
    "guclu": [
     "Kılık ve klonla yanıltma",
     "E ile minyonlar üzerinden uzun kök",
@@ -99,7 +99,7 @@
    {
     "evre": "Orta oyun",
     "durum": "güçlü",
-    "not": "Hextech Rocketbelt ile sürpriz girişler."
+    "not": "Hextech Füzekemer ile sürpriz girişler."
    },
    {
     "evre": "Geç oyun",
@@ -193,11 +193,11 @@
      "R",
      "E",
      "F",
-     "Rocketbelt",
+     "Füzekemer",
      "Q",
      "Zhonya"
     ],
-    "aciklama": "W, R hazırlığını başlat, E, Sıçra, sıçramadan hemen önce Rocketbelt, Q ve Zhonya.",
+    "aciklama": "W, R hazırlığını başlat, E, Sıçra, sıçramadan hemen önce Füzekemer, Q ve Zhonya.",
     "seviye": "ileri",
     "kaynak": 7
    }
@@ -282,8 +282,8 @@
     "hedef": "Kılıkla R hazırlığını başlatmayı alıştır."
    },
    {
-    "adim": "4. Rocketbelt girişi",
-    "hedef": "R - Sıçra - Rocketbelt kombosunu alıştır."
+    "adim": "4. Füzekemer girişi",
+    "hedef": "R - Sıçra - Füzekemer kombosunu alıştır."
    },
    {
     "adim": "5. Gerçek maç",

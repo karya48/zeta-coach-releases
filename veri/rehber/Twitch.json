@@ -141,7 +141,7 @@
    "Q ile görünmez gezinti ve baskın yap.",
    "Eve dönerken Q ve hemen eve dön ile görünmez geri dön.",
    "Takım savaşlarında yandan ya da arkadan gir.",
-   "Toplayıcı (The Collector) zehir hasarıyla infaz sağlar."
+   "Tahsildar zehir hasarıyla infaz sağlar."
   ],
   "takas": [
    {
@@ -239,7 +239,7 @@
    },
    {
     "baslik": "Toplayıcı",
-    "aciklama": "Pasif tek başına çok hasar vermez ama The Collector ile ölümcül bir infaz aracına dönüşür.",
+    "aciklama": "Pasif tek başına çok hasar vermez ama Tahsildar ile ölümcül bir infaz aracına dönüşür.",
     "kaynak": 3
    },
    {

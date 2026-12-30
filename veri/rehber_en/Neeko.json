@@ -1,0 +1,339 @@
+{
+ "id": "Neeko",
+ "yama": "26.24",
+ "kit": "c345b861810f5cd7",
+ "kimlik": "A chameleon mage who disguises herself as allied champions or units and surprises enemies by preparing her R in disguise.",
+ "plan": [
+  "Passive: you can disguise yourself as an allied champion or other units on the map. Taking immobilising crowd control, using a damaging ability, hitting a tower while disguised as a unit or taking damage equal to your disguise's health bar breaks the disguise.",
+  "Q throws a seed; if it kills a unit or hits a champion/large monster it blooms again (up to two extra bursts).",
+  "W passively adds bonus damage and speed to every third attack; when activated you turn invisible and send out a clone. The clone mimics your abilities, emotes and recall.",
+  "E throws a tangle that damages and roots. After hitting an enemy it grows, speeds up and roots for longer.",
+  "R leaps into the air after a delay, knocking up those around you, and deals damage and stuns on landing. It can be prepared secretly while disguised."
+ ],
+ "kombolar": [
+  {
+   "ad": "Long root",
+   "tuslar": [
+    "E",
+    "Q"
+   ],
+   "aciklama": "Send E through a minion into an enemy: after touching the minion it gets stronger and roots for longer. Then throw Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Hidden R",
+   "tuslar": [
+    "R",
+    "F"
+   ],
+   "aciklama": "Prepare R secretly while disguised and Flash into the enemies; the disguise breaks a few seconds later.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Clone trick",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Turn invisible with W and send the clone in a different direction; escape while the enemy chases the clone.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Choosing a disguise",
+   "aciklama": "Disguising as a teammate misleads the enemy; move like that champion so you don't give away who you really are."
+  },
+  {
+   "baslik": "Empowered E",
+   "aciklama": "E gets stronger after hitting an enemy; passing it through a minion to reach a champion gives the longest root."
+  },
+  {
+   "baslik": "R delay",
+   "aciklama": "R has a short delay before the leap; thanks to the disguise the enemy doesn't notice it."
+  },
+  {
+   "baslik": "Q rebloom",
+   "aciklama": "Q blooms again if it hits a champion; throwing it at minions close to dying in the wave also triggers the rebloom."
+  }
+ ],
+ "hatalar": [
+  "Preparing R openly outside a disguise and warning the enemy.",
+  "Breaking the disguise with unnecessary abilities.",
+  "Letting E go without a minion and getting a short root."
+ ],
+ "guc": [
+  "Level 6: hidden R with a disguise.",
+  "Burst after the first ability power item.",
+  "Surprise group crowd control in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Neeko is a mage who misleads enemies with disguises and clones and stuns groups with her R; she is played in the mid lane and as a support. Her passive is Inherent Glamour: you can disguise yourself as an allied champion; in her current kit minions, non-epic monsters, wards, traps, pets and plants are also disguise options. Immobilising crowd control, using a damaging ability or taking damage equal to the disguise's health bar breaks it. Q throws a seed; if it kills a unit or hits a champion or large monster it bursts up to two more times. W passively gives bonus damage and brief speed to every third attack; when activated you turn invisible briefly and send a clone in a direction. E throws a tangle that damages and roots everything it passes through; after hitting an enemy it grows, speeds up and roots later targets for longer. R, after a short wind-up, leaps into the air, gaining a shield, and on landing deals big damage to nearby enemies and stuns them; while disguised, the wind-up is invisible to enemies.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are getting a long root by passing E through minions, dealing burst damage with E - Q and starting R while disguised.",
+   "tavan": "A skilled Neeko queues E right before Flash so it fires the moment she lands, starts the R wind-up and hides it with W's invisibility and clone, then drops into the enemy group with Flash and Hextech Rocketbelt; she baits enemies by making her clone 'recall' in a bush.",
+   "guclu": [
+    "Misleading with disguises and clones",
+    "Long root through minions with E",
+    "Group stun with R",
+    "Burst damage with E - Q"
+   ],
+   "zayif": [
+    "Squishy",
+    "R's wind-up is predictable (without a disguise)",
+    "Enemies who see her disguise can see through the trick",
+    "A missed E can mess up the wave"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Poke with E - Q."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "R engage with a disguise."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Surprise engages with Hextech Rocketbelt."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Group stuns in teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Get a long root by passing E through minions.",
+     "Poke using the third attack of W's passive."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Deal burst damage with the E - Q combo.",
+     "Don't disguise yourself if the enemy can see you; the trick is wasted."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Disguise yourself, start the R wind-up and land among the enemies.",
+     "Roam around the sides with W's speed."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave with Q.",
+   "Don't mess up the wave by using E at the wrong time.",
+   "Bait enemies by making your clone recall in a bush.",
+   "Engage from the sides in teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "E through minions",
+    "aciklama": "Pass E through minions; it roots later targets for longer and travels faster."
+   },
+   {
+    "ad": "Disguise",
+    "aciklama": "Don't disguise yourself while the enemy is watching; use the disguise before R."
+   },
+   {
+    "ad": "W clone",
+    "aciklama": "With W you turn invisible briefly and send a clone; use it to dodge abilities or to bait."
+   },
+   {
+    "ad": "Hiding R",
+    "aciklama": "While disguised, R's wind-up is invisible to enemies."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "Root with E and deal burst damage with Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Flash E",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "Press E right before Flash; it fires the moment you land.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Root with E, R and Q (Ignite if needed).",
+    "seviye": "orta",
+    "kaynak": 6
+   },
+   {
+    "ad": "Teamfight engage",
+    "tuslar": [
+     "W",
+     "R",
+     "E",
+     "F",
+     "Rocketbelt",
+     "Q",
+     "Zhonya"
+    ],
+    "aciklama": "W, start the R wind-up, E, Flash, Rocketbelt right before the leap, Q and Zhonya's.",
+    "seviye": "ileri",
+    "kaynak": 7
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E cast time",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "Cancel E's cast time by pressing it right before Flash; it fires the moment you land.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Clone recall",
+    "aciklama": "Make the clone recall in a bush; while the enemies go to it, you back off safely.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Minion disguise",
+    "aciklama": "While disguised as a minion, the enemy struggles to target Neeko with E.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "Tower damage",
+    "aciklama": "Tower damage breaks the disguise; don't tower dive in disguise.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Hotkeys",
+    "aciklama": "You can change the passive's hotkeys in the settings; the default is Shift+F1-F5.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Mobile enemies who don't need cleanses",
+     "plan": "They dodge E; wait for their dashes."
+    },
+    {
+     "sampiyon": "Hard engagers",
+     "plan": "Escape with W and counterattack with E."
+    },
+    {
+     "sampiyon": "Lulu",
+     "plan": "Her polymorph can neutralise your R."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile mages",
+     "plan": "Poke them easily with E - Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Hide R with a disguise and land in the middle of the enemy group.",
+   "Root several enemies with E.",
+   "Escape and bait with W.",
+   "Survive after R with Zhonya's."
+  ],
+  "makro": [
+   "Mislead vision with disguises and clones.",
+   "Roam around the sides.",
+   "Make surprise engages in teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E through minions",
+    "hedef": "Practice passing E through minions in Practice Tool."
+   },
+   {
+    "adim": "2. E - Flash",
+    "hedef": "Practice the E - Flash order."
+   },
+   {
+    "adim": "3. Disguise - R",
+    "hedef": "Practice starting the R wind-up while disguised."
+   },
+   {
+    "adim": "4. Rocketbelt engage",
+    "hedef": "Practice the R - Flash - Rocketbelt combo."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on using the disguise at the right time in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Disguising while the enemy is watching.",
+   "Starting R openly without a disguise.",
+   "Throwing E directly and getting a short root.",
+   "Tower diving in disguise."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Neeko Patch history",
+    "url": "https://wiki.leagueoflegends.com/en-us/Neeko/Patch_history"
+   },
+   {
+    "ad": "OP.GG: Neeko",
+    "url": "https://www.op.gg/champions/neeko/build"
+   },
+   {
+    "ad": "Everything You Need to Know About Neeko (The Spike)",
+    "url": "https://thespike.gg/league-of-legends/champions/neeko"
+   },
+   {
+    "ad": "Neeko Guide (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/guides/neeko-guide"
+   },
+   {
+    "ad": "Big Numbers Neeko (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/big-numbers-neeko-594273"
+   },
+   {
+    "ad": "Neeko Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/neeko-support-guide-575312"
+   },
+   {
+    "ad": "Btang's Hyper Aggressive Challenger Neeko Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/btangs-hyper-aggressive-challenger-neeko-support-596214"
+   },
+   {
+    "ad": "S9 Master Neeko Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s9-master-neeko-support-guide-561241"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "505f6ef3518db6a5",
+ "cevirmen": "claude"
+}

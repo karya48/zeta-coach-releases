@@ -107,7 +107,7 @@
    {
     "evre": "İlk eşya",
     "durum": "güçlü",
-    "not": "Kayıp Bölüm (Lost Chapter) mana sorununu çözer; ilk eşyadan sonra çok daha agresif oynarsın."
+    "not": "Kayıp Cilt mana sorununu çözer; ilk eşyadan sonra çok daha agresif oynarsın."
    },
    {
     "evre": "Geç oyun",
@@ -143,7 +143,7 @@
   "dalga": [
    "Erken oyunda dalgaya saldırılarla vur; öncelik ve dalga kontrolü sende olsun.",
    "Seviye 7'de Q, Q geri çağırma ve E ile menzilli minyonları tek seferde öldürebilirsin.",
-   "Orta koridor önceliği sürekli sendeyse göz yerine Kahin Merceği'ne (Oracle Lens) geç.",
+   "Orta koridor önceliği sürekli sendeyse göz yerine Kâhin Merceği'ne geç.",
    "Xerath ve Zoe gibi uzun menzilli rakiplere karşı koridorda bir göz tut."
   ],
   "takas": [

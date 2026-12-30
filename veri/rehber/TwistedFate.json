@@ -89,7 +89,7 @@
    "ozet": "Twisted Fate, haritanın her yerine ışınlanabilen ve altın kartla sersemleten bir büyücüdür; orta koridorda oynanır. Pasifi Şanslı Zarlar: bir birimi öldürdüğünde zar atar ve 1 ile 6 arasında ek altın kazanırsın. Q (Vahşi Kartlar) üç kartı yelpaze şeklinde fırlatır; geçtikleri rakiplere hasar verir. W (Kart Seç) kartları sırayla döndürür; tekrar basarak birini seçersin ve sonraki saldırın onu kullanır: Mavi Kart ek hasar verir ve mana yeniler, Kırmızı Kart alana hasar verip yavaşlatır, Altın Kart hedefi sersemletir. E (Hileli Deste) pasif olarak saldırı hızı verir ve her dördüncü saldırın ek hasar verir. R (Kader) tüm rakip şampiyonları görünür kılar; ikinci kullanımda (Kapı) kısa kanalizasyonla haritada seçtiğin bir yere ışınlanırsın.",
    "zorluk": "Orta",
    "ogrenme": "Önce W ile Altın Kart'ı hızlı ve doğru seçmeyi, sonra Altın Kart - saldırı - Q kombosunu öğren. Dalgayı Kırmızı Kart ve Q ile temizleyip R ile gezintiye çıkmayı çalış.",
-   "tavan": "Usta bir Twisted Fate kart döngüsünü R'den önce başlatıp Kapı sırasında Altın Kart'ı seçer, iner inmez sersemletir, rakibin kalkanını önce kartla kaldırıp sonra Altın Kart vurur, Zhonya's Hourglass ile Kapı'yı iptal etmenin farkındadır, Sıçra ile Altın Kart menzilini uzatır ve dalgayı itip R ile diğer koridorlara baskı kurar.",
+   "tavan": "Usta bir Twisted Fate kart döngüsünü R'den önce başlatıp Kapı sırasında Altın Kart'ı seçer, iner inmez sersemletir, rakibin kalkanını önce kartla kaldırıp sonra Altın Kart vurur, Zhonya'nın Kumsaati ile Kapı'yı iptal etmenin farkındadır, Sıçra ile Altın Kart menzilini uzatır ve dalgayı itip R ile diğer koridorlara baskı kurar.",
    "guclu": [
     "R ile harita çapında gezinti",
     "Altın Kart ile hedefli sersemletme",
@@ -168,8 +168,8 @@
     "aciklama": "Kart seçimi sabit bir sırayla döner; seçilen kart sınırlı süre tutulabilir."
    },
    {
-    "ad": "Lich Bane",
-    "aciklama": "Saldırı - Q - saldırı ile Lich Bane hasarını iki kez tetikle."
+    "ad": "Lich Boğan",
+    "aciklama": "Saldırı - Q - saldırı ile Lich Boğan hasarını iki kez tetikle."
    }
   ],
   "kombolar": [
@@ -247,7 +247,7 @@
    },
    {
     "baslik": "Zhonya ve Kapı",
-    "aciklama": "Zhonya's Hourglass ya da Kronometre kullanmak Kapı'yı iptal eder.",
+    "aciklama": "Zhonya'nın Kumsaati ya da Kronometre kullanmak Kapı'yı iptal eder.",
     "kaynak": 4
    },
    {
@@ -278,7 +278,7 @@
    "Altın Kart ile kilit hedefi sersemlet.",
    "Q ile toplu rakiplere hasar ver.",
    "R ile yan taraftan katıl.",
-   "Zhonya's Hourglass ile hayatta kal."
+   "Zhonya'nın Kumsaati ile hayatta kal."
   ],
   "makro": [
    "R ile harita çapında baskı kur.",

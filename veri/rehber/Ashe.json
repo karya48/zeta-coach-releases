@@ -111,7 +111,7 @@
    {
     "evre": "İlk geri dönüş",
     "durum": "güçlü",
-    "not": "Yaklaşık 1100 altınla Berserker Ayakkabıları + Noonquiver önemli bir güç sıçramasıdır; ilk dönüşünü buna göre ayarla."
+    "not": "Yaklaşık 1100 altınla Berserker Ayakkabıları + Doruk Sadağı önemli bir güç sıçramasıdır; ilk dönüşünü buna göre ayarla."
    },
    {
     "evre": "Seviye 6",
@@ -149,7 +149,7 @@
    }
   ],
   "dalga": [
-   "Güç sıçramana (Berserker + Noonquiver) göre ilk dönüşünü ayarla.",
+   "Güç sıçramana (Berserker + Doruk Sadağı) göre ilk dönüşünü ayarla.",
    "Sıçramadan sonra dalgayı kulene yakın dondur; rakip yaklaşmak zorunda kalır ve yavaşlatmanla onu cezalandırırsın.",
    "W ile dalgayı ve rakibi aynı anda vur; ama manayı sadece minyonlara harcama.",
    "Hedeflerden önce dalgayı ittir ve Şahin ile hedef çevresini kontrol et."

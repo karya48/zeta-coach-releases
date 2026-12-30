@@ -96,7 +96,7 @@
     "W ile iyileşme"
    ],
    "zayif": [
-    "Seviye 1 zayıf (W ve Doran's Blade hariç)",
+    "Seviye 1 zayıf (W ve Doran'ın Kılıcı hariç)",
     "Kitelenmeye açık",
     "Ağır Yara etkisi W iyileşmesini azaltır",
     "Geç oyunda ani hasara açık"
@@ -248,7 +248,7 @@
    },
    {
     "baslik": "Seviye 1",
-    "aciklama": "Volibear'ın seviye 1'i zayıftır; W başlangıcı ve Doran's Blade ile güçlenir.",
+    "aciklama": "Volibear'ın seviye 1'i zayıftır; W başlangıcı ve Doran'ın Kılıcı ile güçlenir.",
     "kaynak": 3
    },
    {
