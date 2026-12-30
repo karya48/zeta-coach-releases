@@ -1,6 +1,6 @@
 {
-  "version": "2.4.0",
+  "version": "2.4.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "578930bfd3f2a7861250c2bbf460331c842818244c58e901691a352aea9f5f66",
-  "notes": "Yeni: Oyun içi müzik paneli. Bilgisayarında çalan Spotify'ı, YouTube'u ya da YouTube Music'i oyundan çıkmadan yönet; hesap bağlamak gerekmez. Panel solda küçük bir kart olarak durur; Tab'a basılı tutunca büyür ve fareyle durdurup başlatabilir, şarkı geçebilir, şarkıda sarabilir, karıştırma ve tekrarı açıp kapatabilir, o uygulamanın sesini ayarlayabilirsin. Boş yerinden sürükleyerek taşınır, sağ üstteki çizgiyle logoya küçülür. Ayarlar'dan kapatılabilir."
+  "sha256": "cef732d25a2703fd5c5602697ee9cb05decc3d3e0dac1b614504ed4a716bf8bd",
+  "notes": "Müzik paneli: Spotify'da karıştır ve tekrar düğmeleri artık uygulama desteklemese de çalışıyor. Tarayıcıda YouTube ve YouTube Music'in ses ayarı artık yalnız oynatıcının sesini değiştiriyor, diğer sekmeler etkilenmiyor. Bu ayarlar yalnız panel açıkken ve bastığında çalışır; bilgisayarı yormaz."
 }
