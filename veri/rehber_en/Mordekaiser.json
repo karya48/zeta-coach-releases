@@ -225,7 +225,7 @@
   "otp": [
    {
     "baslik": "Removing R",
-    "aciklama": "R's duration can't be shortened, but it can be removed with items like Quicksilver Sash.",
+    "aciklama": "R can't be cleansed: effects like Quicksilver Sash don't take the enemy out of the Death Realm; the duel inside has to be won.",
     "kaynak": 4
    },
    {

@@ -225,7 +225,7 @@
   "otp": [
    {
     "baslik": "R temizleme",
-    "aciklama": "R, sindirme olarak sayılır; süresi kısaltılamaz ama QSS gibi eşyalarla temizlenebilir.",
+    "aciklama": "R temizlenemez: Cıva Kuşağı gibi temizleme etkileri rakibi Ölüm Diyarı'ndan çıkarmaz; diyardaki dövüşü kazanmak gerekir.",
     "kaynak": 4
    },
    {

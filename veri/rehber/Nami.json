@@ -2,10 +2,10 @@
  "id": "Nami",
  "yama": "26.24",
  "kit": "c93e44ad1a3c8baf",
- "kimlik": "Baloncuğuyla sersemleten, sekerek iyileştiren ve dalga ile takım savaşını açan bir deniz kızı destek.",
+ "kimlik": "Baloncuğuyla rakipleri havada asılı bırakan, sekerek iyileştiren ve dalga ile takım savaşını açan bir deniz kızı destek.",
  "plan": [
   "Pasif: Yeteneklerin müttefik şampiyonlara değince kısa süreli hız kazanırlar.",
-  "Q bir baloncuk atar; düştüğü yerdeki rakipleri sersemletir.",
+  "Q bir baloncuk atar; düştüğü yerdeki rakipleri hasar verip kısa süre havada asılı bırakır.",
   "W müttefik ve rakip şampiyonlar arasında seken bir su akıntısıdır; müttefikleri iyileştirir, rakiplere hasar verir. Her şampiyona bir kez değer.",
   "E bir müttefiğin sonraki birkaç saldırı veya yeteneğini güçlendirir: ek hasar verir ve hedefi yavaşlatır.",
   "R bir dalga gönderir; rakipleri havaya savurup yavaşlatır, katettiği mesafeyle yavaşlatma süresi artar. Dalgaya değen müttefikler iki kat hız kazanır."
@@ -21,12 +21,12 @@
    "seviye": "temel"
   },
   {
-   "ad": "Sersemletme",
+   "ad": "Baloncuk",
    "tuslar": [
     "Q",
     "E"
    ],
-   "aciklama": "Q'yu rakibin varacağı yere tahmin ederek at; sersemleyen rakibe E'li taşıyıcın saldırsın.",
+   "aciklama": "Q'yu rakibin varacağı yere tahmin ederek at; havada kalan rakibe E'li taşıyıcın saldırsın.",
    "seviye": "orta"
   },
   {

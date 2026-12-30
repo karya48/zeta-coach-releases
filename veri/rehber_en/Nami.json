@@ -2,10 +2,10 @@
  "id": "Nami",
  "yama": "26.24",
  "kit": "c93e44ad1a3c8baf",
- "kimlik": "A mermaid support who stuns with her bubble, heals with a bouncing stream and opens teamfights with her wave.",
+ "kimlik": "A mermaid support who suspends enemies with her bubble, heals with a bouncing stream and opens teamfights with her wave.",
  "plan": [
   "Passive: when your abilities touch allied champions, they gain brief speed.",
-  "Q throws a bubble; it stuns enemies where it lands.",
+  "Q throws a bubble; it damages enemies where it lands and briefly suspends them in the air.",
   "W is a stream of water that bounces between allied and enemy champions; it heals allies and damages enemies. It touches each champion once.",
   "E empowers an ally's next few attacks or abilities: they deal bonus damage and slow the target.",
   "R sends a wave; it knocks up and slows enemies, and the slow lasts longer the farther it travels. Allies touched by the wave gain double speed."
@@ -21,12 +21,12 @@
    "seviye": "temel"
   },
   {
-   "ad": "Stun",
+   "ad": "Bubble",
    "tuslar": [
     "Q",
     "E"
    ],
-   "aciklama": "Throw Q where you predict the enemy will be; let your E-empowered carry attack the stunned enemy.",
+   "aciklama": "Throw Q where you predict the enemy will be; let your E-empowered carry attack the suspended enemy.",
    "seviye": "orta"
   },
   {
