@@ -1,6 +1,6 @@
 {
-  "version": "2.6.8",
+  "version": "2.6.9",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6012f6ef60ea60edd9f0bab5d2bb92f17b6938d2f80b60f845b60d77660bc1ee",
-  "notes": "Küçük iyileştirmeler."
+  "sha256": "c594700f7b9d57625af04edb848ef9efa5fcda536488fb263d26a63f749a3e49",
+  "notes": "Müzik paneli düzeltmeleri: şarkının kendi kendine değişmesi ve durması giderildi, ses seviyesi artık Spotify'daki ile aynı görünüyor.\nMüzik panelinde bir çalma listesine tıklayınca içindeki şarkılar açılıyor; istediğin şarkıyı seçebilir ya da ▶ ile listeyi baştan çalabilirsin.\nOyun içinde müzik paneline fareyle tıklamak artık isteğe bağlı ve başlangıçta kapalı: Ayarlar > Müzik paneli'nden açabilirsin."
 }
