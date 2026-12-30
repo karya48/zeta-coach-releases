@@ -1,6 +1,6 @@
 {
-  "version": "2.8.4",
+  "version": "2.8.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "2f7bc739a216740b086dcd5a49a109e440e089c10b9a0439e89d514ab507917c",
-  "notes": "Müzik panelinde çalma listelerinin bütün şarkıları görünüyor.\nMüzik panelinin üzerinde fare tekerleğiyle sesi açıp kısabilirsin."
+  "sha256": "a8b4687da43057a5584c02f74dff2778ca9b106a6bd9ba73c4662bfd8abba795",
+  "notes": "Müzik panelinde uzun çalma listelerinin bütün şarkıları görünüyor."
 }
