@@ -1,6 +1,7 @@
 {
-  "version": "2.4.3",
+  "version": "2.4.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c6ada5ee0f7eaa632320be4212be12cb34ec1aa8bcf0f3f00e8e4cf53fc827e6",
-  "notes": "Şampiyon seçiminde rakip takımın hepsi seçtiğinde koridor rakibin artık her zaman gösteriliyor; rolü dışında oynanan şampiyonlar da doğru koridora yerleşiyor.\nKarşı şampiyon önerileri artık yalnızca seçebileceğin şampiyonlardan oluşuyor: banlananlar, başkasının aldıkları ve sende olmayanlar listeye girmiyor.\nÖneriler hesaplanırken ya da uygun öneri yokken bunu açıkça yazıyor."
+  "sha256": "b07f5ebb7c53c00007a1550136bdcc98b0d565522e41fd1eaed3e1fbb07da968",
+  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
+  "gizli": true
 }
