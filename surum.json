@@ -1,6 +1,6 @@
 {
-  "version": "2.8.2",
+  "version": "2.8.3",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ff83e9ed0121c10b3c18f1498f88516e705b79124c8497d73cb1181acc608080",
-  "notes": "Müzik panelinde istediğin çalma listesine girip şarkılarını görebilirsin."
+  "sha256": "5c0beca84c5eb363dc83df80130dd5544591aad78900adb5c0b6e009b5faf681",
+  "notes": "Müzik paneli düzeltmesi."
 }
