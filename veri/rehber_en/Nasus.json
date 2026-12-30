@@ -1,0 +1,357 @@
+{
+ "id": "Nasus",
+ "yama": "26.24",
+ "kit": "0cc40d986519481e",
+ "kimlik": "The desert hound who builds permanent stacks by killing minions with Q and topples enemies with a single strike in the late game.",
+ "plan": [
+  "Passive: you gain bonus life steal.",
+  "Q empowers your next attack; if that attack kills a unit, Q's damage increases permanently (more on champions, large minions and large monsters).",
+  "W withers a champion: a slow and attack speed reduction that grow over time.",
+  "E burns an area; enemies inside lose armor and take damage over time.",
+  "R empowers you in a sandstorm: you gain health, armor and magic resist; nearby enemies take damage every second based on their maximum health and Q's cooldown is shortened."
+ ],
+ "kombolar": [
+  {
+   "ad": "Stacking",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Last hit with Q every wave; Nasus's game is built on accumulated stacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "W",
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Slow with W, hit with a stacked Q, lower armor with E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Storm",
+   "tuslar": [
+    "R",
+    "W",
+    "Q",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Power up with R and slow the enemy with W; during R, Q is ready very often.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Losing stacks",
+   "aciklama": "Missing a last hit with Q is a lost stack; if the enemy pressures you in lane, safety first, stacks second."
+  },
+  {
+   "baslik": "Big targets",
+   "aciklama": "Killing large minions and champions with Q gives more stacks."
+  },
+  {
+   "baslik": "W against marksmen",
+   "aciklama": "Since W also lowers attack speed, it is very strong against marksmen and attack-speed fighters."
+  },
+  {
+   "baslik": "Sieging towers",
+   "aciklama": "A stacked Q also hits towers; you can take towers quickly in a side lane."
+  }
+ ],
+ "hatalar": [
+  "Missing stacks in the early game and taking bad trades.",
+  "Using W on a tank instead of the carry.",
+  "Activating R outside a fight and wasting it."
+ ],
+ "guc": [
+  "Mid game: strong trades with enough Q stacks.",
+  "Durability with R after level 6.",
+  "Late game: one-shots with a big Q stack."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q as soon as your basic attack lands: this ability resets your attack timer so your next attack comes without waiting. Don't wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Siphoning Strike"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nasus is a fighter who builds permanent damage stacks by last hitting with Q and becomes very strong as the game goes on; he is usually played in the top lane. His passive is Soul Eater: it gives life steal that scales with level. Q empowers your next attack and resets your attack timer; if that attack kills a unit, Q permanently gains stacks. By current values it gives 4 stacks on regular units and 10 on champions, large minions and large monsters. W is a targeted ability; it lowers the enemy's movement and attack speed, increasingly over time. E lights spirit fire in an area; it deals damage and lowers the armor of enemies inside. R makes you grow for a while; you gain bonus health and resistances, deal damage around you based on maximum health, and Q's cooldown is shortened while R lasts.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are last hitting as much as possible with Q to build stacks, farming under tower in hard matchups and using W on the most dangerous enemy.",
+   "tavan": "A skilled Nasus chains animations with E - W - Q, resets his attack with attack - Q, places E under the enemy so Q hits harder thanks to the armor reduction, takes last hits on large monsters and minions with Q, and pulls the map with split pushing in a side lane from the mid game on.",
+   "guclu": [
+    "Unlimited scaling with Q stacks",
+    "Strong targeted slow with W",
+    "Strong side lane push",
+    "Durability with R"
+   ],
+   "zayif": [
+    "Very weak in the early game",
+    "No escape ability",
+    "Open to being kited",
+    "Many bad matchups"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "zayıf",
+    "not": "Stack with Q; farm under tower in hard matchups."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "orta",
+    "not": "Be durable with R; you get stronger as your stack count grows."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Pressure the side lane with stacks and items."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "With enough stacks you topple towers and enemies in a single hit."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Max Q first and get as many last hits as possible.",
+     "In hard matchups keep the wave close to your tower and stack under it."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade: attack, Q immediately, E - W and attack.",
+     "Punish the enemy with W if they come too far forward."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "If the enemy makes a mistake, chase them with W and R.",
+     "Be careful of jungler ganks; you have no escape."
+    ]
+   }
+  ],
+  "dalga": [
+   "Last-hitting discipline with Q is very important; every missed minion is a permanent loss of power.",
+   "Split push in a side lane from the mid game on.",
+   "Take towers quickly with Q.",
+   "Group if your team needs you."
+  ],
+  "takas": [
+   {
+    "ad": "Q stacks",
+    "aciklama": "Every unit you kill with Q gives permanent stacks; large monsters and large minions give more."
+   },
+   {
+    "ad": "W target",
+    "aciklama": "Use W on a carry trying to escape or on an attack-heavy enemy."
+   },
+   {
+    "ad": "E armor reduction",
+    "aciklama": "Place E under the enemy; the armor reduction makes Q hit much harder."
+   },
+   {
+    "ad": "R",
+    "aciklama": "Use R when going into a fight or a dive; don't waste it on wave clear."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Normal trade",
+    "tuslar": [
+     "AA",
+     "Q",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Attack, Q immediately, E - W and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Animation chain",
+    "tuslar": [
+     "E",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E and W immediately, then Q and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Place E beforehand, activate R early, then chase with W, attack and Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   },
+   {
+    "ad": "Flash chase",
+    "tuslar": [
+     "F",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Surprise the enemy with Flash before Wither and stop their dash.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q resets your attack; use it right after an attack.",
+    "kaynak": 4
+   },
+   {
+    "ad": "E - attack",
+    "tuslar": [
+     "E",
+     "AA"
+    ],
+    "aciklama": "Cancel E's animation immediately with an attack, then W - Q.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Critical strikes",
+    "aciklama": "Critical strike modifiers affect Q's flat bonus damage.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Attack - Q on minions",
+    "aciklama": "As the minion's health drops, attack first and then finish it with Q.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Large monsters",
+    "aciklama": "In the jungle always take the last hit on large monsters with Q.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Early 1v1",
+    "aciklama": "At minutes 6-8, with around 90 stacks, you beat most top laners one-on-one.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ranged top laners",
+     "plan": "They kite you; stack under tower."
+    },
+    {
+     "sampiyon": "Aggressive early fighters",
+     "plan": "Don't take long trades; throw a Q and back off."
+    },
+    {
+     "sampiyon": "Anivia (mid)",
+     "plan": "A hard matchup at every stage."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Attack-heavy melee fighters",
+     "plan": "Greatly reduce their damage with W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Use W on the most dangerous source of damage.",
+   "Place E under the enemy front line.",
+   "Be durable with R and deal area damage.",
+   "Melt enemies one by one with Q."
+  ],
+  "makro": [
+   "Focus on last-hitting discipline with Q.",
+   "Split push in a side lane.",
+   "Join when your team groups."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q last hits",
+    "hedef": "Practice last hitting with Q in Practice Tool."
+   },
+   {
+    "adim": "2. Attack - Q",
+    "hedef": "Practice the attack - Q combo."
+   },
+   {
+    "adim": "3. E - W - Q",
+    "hedef": "Practice the animation chain."
+   },
+   {
+    "adim": "4. Under tower",
+    "hedef": "Practice last hitting with Q under tower."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on your stack count at 10 minutes in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Missing last hits with Q.",
+   "Taking long trades in the early game.",
+   "Wasting R on wave clear.",
+   "Chasing into areas without vision."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nasus",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nasus"
+   },
+   {
+    "ad": "Psychopathic Top Nasus Guide (Google Docs)",
+    "url": "https://docs.google.com/document/d/1yv18YO9STQb1kgFhqn83Fku0x84ZTpXXItQCZ-CvQlk/mobilebasic"
+   },
+   {
+    "ad": "Nasus Top Lane Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/nasus-top-lane-build-guides-runes-items-and-abilities-20023035"
+   },
+   {
+    "ad": "Nasus Jungle Guide In-Depth (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-nasus-jungle-guide-in-depth-651620"
+   },
+   {
+    "ad": "Nasus: Carrying by Stacking (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/nasus-carrying-by-stacking-409744"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "f08d770fa89d72bc",
+ "cevirmen": "claude"
+}

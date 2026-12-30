@@ -1,0 +1,369 @@
+{
+ "id": "Nautilus",
+ "yama": "26.24",
+ "kit": "33739a23b96ba4b5",
+ "kimlik": "The deep-sea tank who latches onto enemies with his anchor, roots them with his first attack and sends a guaranteed stun with R.",
+ "plan": [
+  "Passive: your first attack on a target deals bonus damage and roots it briefly (on the same target only every few seconds).",
+  "Q throws his anchor; if it hits an enemy it pulls you both together and stuns the enemy briefly. If it hits terrain you pull yourself to it.",
+  "W gives a shield; while the shield lasts your attacks deal bonus magic damage to the target and around it.",
+  "E erupts three waves around you, dealing damage and slowing.",
+  "R sends a shockwave that chases an enemy champion; it knocks up and stuns them and the other enemies in its path."
+ ],
+ "kombolar": [
+  {
+   "ad": "Anchor engage",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Pull with the anchor, root with your first passive attack and slow with E.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long lockdown",
+   "tuslar": [
+    "Q",
+    "AA",
+    "R"
+   ],
+   "aciklama": "After the anchor and passive root, send a stun with R; the lockdown lasts a very long time.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Wall escape",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Throw the anchor at a wall; you can pull yourself to it to escape or cross the wall.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Passive on every target",
+   "aciklama": "The passive root works separately for each enemy; in teamfights attack different enemies to apply many roots."
+  },
+  {
+   "baslik": "R always lands",
+   "aciklama": "R chases its target and doesn't miss, but it also hits other enemies in its path; cast it at an angle that passes through the crowd."
+  },
+  {
+   "baslik": "Front line with W",
+   "aciklama": "The W shield makes you deal area damage; it is also useful when clearing a minion wave."
+  },
+  {
+   "baslik": "Anchor angle",
+   "aciklama": "The anchor stops at the first unit it touches; don't throw it at an enemy behind minions."
+  }
+ ],
+ "hatalar": [
+  "Wasting the anchor on a minion.",
+  "Engaging with the anchor when your team isn't behind you.",
+  "Using R after the fight is over."
+ ],
+ "guc": [
+  "Level 2: first engage with Q and passive.",
+  "Level 6: long lockdown with R.",
+  "Multiple roots in teamfights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W as soon as your basic attack lands: this ability resets your attack timer so your next attack comes without waiting. Don't wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Titan's Wrath"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nautilus is a tank who locks enemies down with his anchor and back-to-back crowd control; he is mostly played as a support, sometimes in the jungle and top lane. His passive is Staggering Blow: your first attack on a target deals bonus damage and roots it briefly; it doesn't apply to the same target again for a few seconds, but there is no cooldown between different targets. Q throws his anchor; if it hits an enemy it pulls you toward each other, and if it hits a wall it pulls you to the wall and half its cooldown and mana are refunded. W gives a shield, resets your attack, and while the shield lasts your attacks deal bonus damage around the target. E erupts three waves around you; each deals damage and slows. R sends a wave toward a target enemy champion; it knocks up those in its path, and when it reaches the target it knocks them up and stuns them.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are pulling with Q and rooting with the passive, chaining your crowd control and applying the passive to different targets in teamfights.",
+   "tavan": "A skilled Nautilus casts R on a target and immediately changes direction with Flash so the wave passes through other enemies, saves himself by throwing Q at a wall before an enemy Blitzcrank or Pyke hook lands, uses Q to get behind the enemy, and applies his crowd control one after another rather than all at once.",
+   "guclu": [
+    "Lots of crowd control (passive, Q, E, R)",
+    "Strong lane and roaming",
+    "Starting teamfights",
+    "Peeling with the passive"
+   ],
+   "zayif": [
+    "Long cooldowns",
+    "No escape ability (except the wall Q)",
+    "Vulnerable if Q misses",
+    "Can be squishy in lane"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Engages with Q - passive - E."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Guaranteed crowd control with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Roam and start teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Crowd control chain on the front line as a tank."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "At close range attack and E immediately; as the root is ending, Q and attack - W.",
+     "When you pull with Q, the auto attack triggers your passive."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Q, attack (passive root), W, E and attack.",
+     "If you miss Q, back off; its cooldown is long."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Cast R, close in with Q once they're airborne, attack - W and E.",
+     "If the enemy has no Flash, R is a guaranteed engage."
+    ]
+   }
+  ],
+  "dalga": [
+   "Roam to help the mid lane and jungle.",
+   "Provide vision.",
+   "Start teamfights.",
+   "Protect your carries with the passive."
+  ],
+  "takas": [
+   {
+    "ad": "Switching passive targets",
+    "aciklama": "The passive doesn't apply to the same target again for a few seconds; in teamfights hit different targets to root everyone."
+   },
+   {
+    "ad": "Wall Q",
+    "aciklama": "If Q hits a wall you pull yourself to it and half its cooldown comes back; use it to escape."
+   },
+   {
+    "ad": "Crowd control chain",
+    "aciklama": "Apply crowd control one after another, not all at once; use the next one as the previous one is ending."
+   },
+   {
+    "ad": "W reset",
+    "aciklama": "W resets your attack; increase your damage with attack - W - attack."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, attack for the passive root, W, E and attack.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Close trade",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Attack and E immediately; as the root is ending, Q, attack and W.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "R and wait for the knock-up, dash in with Q, attack - W, E and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - Flash redirect",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "AA",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Cast R on the main target, immediately Flash so the wave passes over other enemies, Q while they're airborne, then attack - E - W - attack.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q and E in the air, on arrival attack - R, and attack - W during the knock-up.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - W",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Reset your attack with W.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Countering hooks",
+    "aciklama": "If you throw Q at a wall or an enemy before displacements like Blitzcrank's or Pyke's hook or Gragas's R land, you are pulled there.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Spell shields",
+    "aciklama": "A spell shield blocks the passive's root but not its bonus damage.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Q kills",
+    "aciklama": "If Q kills its target or the target resists displacement, Nautilus is pulled all the way to the target's position.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Getting behind with Q",
+    "aciklama": "You can get behind an enemy with Q and push them toward your team; this is especially useful against knock-back champions like Alistar.",
+    "kaynak": 6
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Morgana",
+     "plan": "Their E shield negates your crowd control; engage while the shield is on cooldown."
+    },
+    {
+     "sampiyon": "Long-range pokers",
+     "plan": "You are squishy; time Q well."
+    },
+    {
+     "sampiyon": "Mobile marksmen",
+     "plan": "Wait for them to spend their dashes."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile marksmen",
+     "plan": "Lock them down easily with Q - passive."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Root the first target with Q and an attack, then cast R on the carry in the back.",
+   "Apply the passive to different targets.",
+   "Chain your crowd control one after another.",
+   "Protect your carries with the passive and E."
+  ],
+  "makro": [
+   "Roam to help the lanes.",
+   "Provide vision.",
+   "Start teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - passive",
+    "hedef": "Practice the Q - attack combo in Practice Tool."
+   },
+   {
+    "adim": "2. Wall Q",
+    "hedef": "Practice escaping by throwing Q at a wall."
+   },
+   {
+    "adim": "3. R - Flash",
+    "hedef": "Practice changing direction with Flash after R."
+   },
+   {
+    "adim": "4. Crowd control chain",
+    "hedef": "Practice applying crowd control one after another."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on landing Q and applying the passive to different targets in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Missing Q and being left vulnerable.",
+   "Using all your crowd control at once.",
+   "Trying to apply the passive to the same target again.",
+   "Using R on targets who have Flash up."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nautilus",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nautilus/LoL"
+   },
+   {
+    "ad": "League of Legends Wiki: Nautilus Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nautilus/Strategy"
+   },
+   {
+    "ad": "Mobalytics: Nautilus combos",
+    "url": "https://mobalytics.gg/lol/champions/nautilus/combos"
+   },
+   {
+    "ad": "Juggernaut Jungle Nautilus (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/juggernaut-jungle-623049"
+   },
+   {
+    "ad": "Nautilus Support Guide by PykEugeo (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/639082"
+   },
+   {
+    "ad": "Masters Nautilus Guide to Climb (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/masters-nautilus-guide-to-climb-in-s12-611907"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "7c2570ad26a67440",
+ "cevirmen": "claude"
+}

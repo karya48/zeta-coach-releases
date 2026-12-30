@@ -1,0 +1,337 @@
+{
+ "id": "Morgana",
+ "yama": "26.24",
+ "kit": "f049474d70c38614",
+ "kimlik": "A mage-support who catches enemies with her long root and protects allies from crowd control with her black shield.",
+ "plan": [
+  "Passive: you heal as you damage champions, large minions and medium-to-large jungle monsters.",
+  "Q roots the first enemy it touches for a long time.",
+  "W burns an area; its damage rises with missing health. As you heal with your passive, W's cooldown gets shorter.",
+  "E gives an ally a spell shield; until it breaks it blocks disables and immobilizing effects.",
+  "R chains nearby enemy champions, damaging and slowing them; those who can't break the chain take extra damage and are stunned after a few seconds."
+ ],
+ "kombolar": [
+  {
+   "ad": "Root combo",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Root with Q and place W under the enemy.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Protection",
+   "tuslar": [
+    "E"
+   ],
+   "aciklama": "Give E to your ally when the enemy's crowd control is about to hit them; crowd control doesn't work until the shield breaks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Give yourself E, walk into the middle of the crowd and chain them with R; the shield protects you from crowd control while the chains complete.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Shield timing",
+   "aciklama": "Use E right before the enemy's crowd control lands; it also absorbs magic damage."
+  },
+  {
+   "baslik": "R speed",
+   "aciklama": "You gain movement speed while casting R; follow the enemies to stay within chain range."
+  },
+  {
+   "baslik": "Q range",
+   "aciklama": "Since Q's root lasts long, landing it while you're with your team practically guarantees a kill."
+  },
+  {
+   "baslik": "Waving with W",
+   "aciklama": "Since W gets stronger against missing health, it is effective at clearing low-health minions and enemies."
+  }
+ ],
+ "hatalar": [
+  "Wasting E long before the crowd control comes.",
+  "Throwing Q so it gets caught on minions.",
+  "Not staying within chain range after R."
+ ],
+ "guc": [
+  "Early game: lane picks with Q.",
+  "Level 6: teamfights with R.",
+  "E's value rises if the enemy has a lot of crowd control."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Morgana is a mage who locks enemies down with her long root, her shield that grants crowd control immunity and her R; she is played as support, in mid lane and in the jungle. Her passive is Soul Siphon: you heal for part of the magic damage you deal to champions, large minions and medium and large monsters. Q throws a dark sphere; it damages the first enemy hit and roots them for a long time. W corrupts an area for a few seconds; enemies inside take damage over time, and the damage rises as the enemy's missing health grows. Each time the passive triggers, W's cooldown is reduced. E gives an ally or yourself a shield that absorbs magic damage; until it breaks, the target is immune to crowd control effects. R chains nearby enemy champions, damaging and slowing them; those who can't break free of the chains within a few seconds take damage and are stunned.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are landing Q and throwing W on top of it, saving E to protect your ally from dangerous crowd control and using R together with Zhonya's.",
+   "tavan": "A skilled Morgana throws Q to cut off the enemy's escape route, places W slightly behind the rooted enemy, times E against the enemy support's key crowd control such as a hook or stun, and flashes into the enemy group for a group stun with R, protecting the chains with Zhonya's.",
+   "guclu": [
+    "Very long root with Q",
+    "Crowd control immunity with E",
+    "Group stun with R",
+    "High damage to low-health enemies with W"
+   ],
+   "zayif": [
+    "No mobility",
+    "Long cooldowns",
+    "Dependent on Q",
+    "Squishy"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Root with Q and deal damage with W."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Group stun with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "R combined with Zhonya's."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Protect the carry with E and start teamfights with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Start with E against strong level 1 supports like Alistar, Blitzcrank, Leona or Nautilus.",
+     "Otherwise start with Q."
+    ]
+   },
+   {
+    "evre": "Levels 2-5",
+    "yap": [
+     "When Q lands, throw W slightly behind the enemy.",
+     "Save E for the enemy support's key crowd control; against Thresh think about whether his Q or his E is coming."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Flash in, R and Zhonya's.",
+     "You can also use R against lone carries."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave with W and check bushes.",
+   "Provide vision.",
+   "Group stun with R in teamfights.",
+   "Protect your carries with E."
+  ],
+  "takas": [
+   {
+    "ad": "Q - W",
+    "aciklama": "Throw W under the enemy during the Q root; W deals more damage based on missing health."
+   },
+   {
+    "ad": "E timing",
+    "aciklama": "Save E for the enemy's key crowd control; on abilities with two crowd control effects, if the first breaks the shield the second can still apply."
+   },
+   {
+    "ad": "R and Zhonya's",
+    "aciklama": "Becoming untargetable doesn't break R's chains; the second stage still stuns during Zhonya's."
+   },
+   {
+    "ad": "Passive and W",
+    "aciklama": "Each passive trigger lowers W's cooldown; W can also lower its own cooldown."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Root with Q and throw W under the enemy.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Flash Q",
+    "tuslar": [
+     "F",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Flash and Q immediately; W once you see Q is going to land.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long-range engage",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "F",
+     "R",
+     "AA",
+     "AA",
+     "W"
+    ],
+    "aciklama": "Q - W, E on yourself, immediately Flash and R; attack and W while protecting the chain.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Teamfight",
+    "tuslar": [
+     "F",
+     "Q",
+     "W",
+     "R",
+     "Zhonya"
+    ],
+    "aciklama": "Flash into the enemy group, Q - W, R and Zhonya's.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W"
+    ],
+    "aciklama": "R while in range, immediately Flash - Q - W and attacks.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q starting point",
+    "aciklama": "Q is always thrown from the position where it was first cast.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E and your own crowd control",
+    "aciklama": "E doesn't protect against your own or allied crowd control, or against close vision.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Checking bushes with W",
+    "aciklama": "You can check bushes from a safe distance with W.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Zoe's sleep",
+    "aciklama": "Use E against key crowd control such as Zoe's sleep.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Long-range pokers",
+     "plan": "You have no mobility; throw Q at the right time."
+    },
+    {
+     "sampiyon": "Mobile enemies without crowd control",
+     "plan": "E loses value; throw Q after their dashes."
+    },
+    {
+     "sampiyon": "Thresh",
+     "plan": "Think about whether to save E for her Q or her E."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Crowd-control-heavy engagers",
+     "plan": "Neutralise their engages with E."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Protect the carry from enemy crowd control with E.",
+   "Root the priority target with Q.",
+   "Group stun with R and Zhonya's.",
+   "Finish low-health enemies with W."
+  ],
+  "makro": [
+   "Provide vision.",
+   "Look for picks with Q.",
+   "Use E at the right time in teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - W",
+    "hedef": "Practice the Q - W combo in Practice Tool."
+   },
+   {
+    "adim": "2. E timing",
+    "hedef": "Practice timing E against incoming crowd control."
+   },
+   {
+    "adim": "3. Flash - R",
+    "hedef": "Practice the Flash - R - Zhonya's combo."
+   },
+   {
+    "adim": "4. Q angle",
+    "hedef": "Practice throwing Q into the enemy's escape route."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on saving E for key crowd control in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Using E randomly and not being ready for key crowd control.",
+   "Throwing Q randomly.",
+   "Using R on risky engages without Zhonya's.",
+   "Losing your positioning."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Morgana",
+    "url": "https://wiki.leagueoflegends.com/en-us/Morgana"
+   },
+   {
+    "ad": "OP.GG: Morgana Support",
+    "url": "https://www.op.gg/champions/morgana/build/support"
+   },
+   {
+    "ad": "Mobalytics: Morgana combos",
+    "url": "https://mobalytics.gg/lol/champions/morgana/combos"
+   },
+   {
+    "ad": "Actioner's Morgana Support Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-actioners-morgana-support-guide-589276"
+   },
+   {
+    "ad": "Morgana Support Build Guides (Tacter)",
+    "url": "https://tacter.com/lol/guides/morgana-support-build-guides-runes-items-abilities-and-more-patch-1420-434b3716"
+   },
+   {
+    "ad": "The Fallen: Morgana Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/11-8-the-fallen-morgana-support-492777"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "4940b6cd8a3d9f12",
+ "cevirmen": "claude"
+}

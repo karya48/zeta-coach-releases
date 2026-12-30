@@ -1,0 +1,343 @@
+{
+ "id": "Nami",
+ "yama": "26.24",
+ "kit": "c93e44ad1a3c8baf",
+ "kimlik": "A mermaid support who stuns with her bubble, heals with a bouncing stream and opens teamfights with her wave.",
+ "plan": [
+  "Passive: when your abilities touch allied champions, they gain brief speed.",
+  "Q throws a bubble; it stuns enemies where it lands.",
+  "W is a stream of water that bounces between allied and enemy champions; it heals allies and damages enemies. It touches each champion once.",
+  "E empowers an ally's next few attacks or abilities: they deal bonus damage and slow the target.",
+  "R sends a wave; it knocks up and slows enemies, and the slow lasts longer the farther it travels. Allies touched by the wave gain double speed."
+ ],
+ "kombolar": [
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Give your carry E and use W so it touches the enemy and bounces to your carry (damage and healing).",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Stun",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Throw Q where you predict the enemy will be; let your E-empowered carry attack the stunned enemy.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight opener",
+   "tuslar": [
+    "R",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Send R from a distance, throw Q among the airborne enemies and bounce W to heal.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Predicting Q",
+   "aciklama": "The bubble lands after a short delay; throw it where the enemy is going, not where they are."
+  },
+  {
+   "baslik": "W bounce order",
+   "aciklama": "If W touches an enemy first, it then bounces to an ally; use it when an enemy and an ally are side by side for both damage and healing."
+  },
+  {
+   "baslik": "Who gets E",
+   "aciklama": "Give E to the ally who will attack the most; it is stronger with multi-hit carries."
+  },
+  {
+   "baslik": "Long-range wave",
+   "aciklama": "Since R's slow grows with distance, sending it from far away is stronger."
+  }
+ ],
+ "hatalar": [
+  "Throwing Q at the enemy's current position and missing.",
+  "Using W without thinking about the bounce order.",
+  "Casting R from short range."
+ ],
+ "guc": [
+  "Early game: strong trades with W.",
+  "Level 6: opening fights with R.",
+  "Healing and speed in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nami is a mage support who combines healing, damage and crowd control. Her passive is Surging Tides: when your abilities hit allied champions they gain brief movement speed; allies hit by R get double the speed. Q throws a water bubble at a target area; it knocks enemies hit into the air and deals damage. W sends a wave of water that bounces between allied and enemy champions: it heals allies and damages enemies; its effect drops a little with each bounce. E empowers an ally; their attacks and abilities deal bonus magic damage and slow the target. R sends a huge wave that travels very far from your position; it knocks enemies up, slows them and deals damage.",
+   "zorluk": "Medium",
+   "ogrenme": "The first steps are poking in lane with attack - W - attack, giving E to your marksman and throwing Q at slowed enemies.",
+   "tavan": "A skilled Nami uses W on herself so it bounces to a nearby enemy (Alt+W), knocks enemies up with R and throws Q right away to extend the crowd control, gives herself E while an attack is in the air to add bonus damage, and uses Q after waiting for the enemy to spend their dash.",
+   "guclu": [
+    "Healing and damage with W",
+    "Strong lane pressure",
+    "Crowd control with Q and R",
+    "Empowering the marksman with E"
+   ],
+   "zayif": [
+    "Squishy",
+    "Q is hard to land",
+    "Mana-dependent",
+    "Vulnerable to dives"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Dominate the lane with attack - W - attack."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "R - Q crowd control chain."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Carry your team with W and E in long fights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Strong in long fights; stay behind your team."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Level 1",
+    "yap": [
+     "Start with W; then Q and E.",
+     "Poke with attack - W - attack while staying close to a bush."
+    ]
+   },
+   {
+    "evre": "Levels 2-5",
+    "yap": [
+     "Give E to your marksman; the slow makes W's bounce easier.",
+     "Use Q after the enemy spends their dashes."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Knock up with R and throw Q right away.",
+     "If the enemy marksman has no Cleanse or Flash, turn every E slow into a Q threat."
+    ]
+   }
+  ],
+  "dalga": [
+   "Poke with attacks and W; mind minion aggro.",
+   "Provide vision.",
+   "Look for picks from range with R.",
+   "Stay behind your team in teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "W bounce",
+    "aciklama": "Even if W is cast on an ally, the next bounce goes to an enemy champion; use this in trades."
+   },
+   {
+    "ad": "E timing",
+    "aciklama": "Give E before your ally engages; the slow makes W and Q easier."
+   },
+   {
+    "ad": "Q timing",
+    "aciklama": "Use Q after the enemy spends their dash or Flash."
+   },
+   {
+    "ad": "R - Q",
+    "aciklama": "Extend the crowd control by throwing Q right away at enemies knocked up by R."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Quick burst",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, W on the target, E on yourself and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Reliable all-in",
+    "tuslar": [
+     "W",
+     "E",
+     "AA",
+     "Q",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "W and E on yourself, attack - Q, attack - R - attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long-range engage",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "W",
+     "AA"
+    ],
+    "aciklama": "R from the fog of war, extend the crowd control with Q, E on yourself while an attack is in the air, and W - attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Aggressive Flash",
+    "tuslar": [
+     "F",
+     "Q",
+     "W",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Flash and immediately Q - W - E, attack - R - attack.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W on yourself",
+    "tuslar": [
+     "Alt",
+     "W"
+    ],
+    "aciklama": "Use W on yourself while within the enemy's range; you heal and it bounces to the enemy.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "R position",
+    "aciklama": "R is cast from where you stand at the end of its cast time and immediately gives you your passive speed.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Peeling with Q",
+    "aciklama": "You can peel by throwing Q on an assassin diving your ally.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "E and area abilities",
+    "aciklama": "Area abilities empowered by E deal less damage to non-champion units.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Ardent Censer",
+    "aciklama": "By giving E to one ally first and then W to another, you can apply the item's effect to two allies.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Hard-engage supports",
+     "plan": "Wait for them to spend key abilities like hooks and roots."
+    },
+    {
+     "sampiyon": "Rengar and Nocturne",
+     "plan": "If they target you, consider Zhonya's or a Stopwatch."
+    },
+    {
+     "sampiyon": "Long-range pokers",
+     "plan": "Heal with W and position carefully."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Short-range supports",
+     "plan": "Poke with attack - W - attack."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stay behind your team.",
+   "Group knock-up with R and extend the crowd control with Q.",
+   "Heal and deal damage with W.",
+   "Empower your carry with E."
+  ],
+  "makro": [
+   "Build pressure in lane.",
+   "Provide vision.",
+   "Carry your team in long fights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Attack - W",
+    "hedef": "Practice the attack - W - attack combo in Practice Tool."
+   },
+   {
+    "adim": "2. Q",
+    "hedef": "Practice landing Q on slowed targets."
+   },
+   {
+    "adim": "3. R - Q",
+    "hedef": "Practice using Q right after R."
+   },
+   {
+    "adim": "4. W on yourself",
+    "hedef": "Practice using W on yourself with Alt+W."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on throwing Q after dashes in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Throwing Q while enemy dashes are up.",
+   "Standing in front of your team.",
+   "Wasting mana.",
+   "Giving E after the engage."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nami",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nami"
+   },
+   {
+    "ad": "Ride The Tides With Nami (Dignitas)",
+    "url": "https://dignitas.gg/articles/ride-the-tides-with-nami-a-support-guide"
+   },
+   {
+    "ad": "Mobalytics: Nami combos",
+    "url": "https://mobalytics.gg/lol/champions/Nami/combos"
+   },
+   {
+    "ad": "League of Legends Wiki: Nami Strategy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nami/Strategy"
+   },
+   {
+    "ad": "PROGRAM: Bubble Pop - Nami Support (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/program-bubble-pop-nami-support-337794"
+   },
+   {
+    "ad": "MGG: Nami",
+    "url": "https://us.millenium.gg/games/game-18/entity-2739"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "1e213b4d2b65e778",
+ "cevirmen": "claude"
+}

@@ -1,0 +1,348 @@
+{
+ "id": "Naafiri",
+ "yama": "26.24",
+ "kit": "b6311ba8f25a3957",
+ "kimlik": "A Darkin assassin who attacks with her pack of dogs, shreds bleeding targets with Q's second cast and chains dashes with R.",
+ "plan": [
+  "Passive: you summon pack dogs that attack the targets of your attacks and abilities.",
+  "Q throws blades that deal damage and apply bleed; recasting it on targets that are already bleeding deals the remaining bleed damage plus bonus damage that rises with missing health. You heal if the target is a champion or a large monster.",
+  "W makes you untargetable briefly and summons extra dogs, granting attack damage and speed; the dogs are called to your side.",
+  "E dashes forward and then deals damage with a burst of blades; the dogs are called to your side and their health is restored.",
+  "R dashes to an enemy champion; the dogs dash with you. If you take part in a kill shortly after, you reveal nearby enemies and can dash once more (the second dash grants a shield)."
+ ],
+ "kombolar": [
+  {
+   "ad": "Bleed burst",
+   "tuslar": [
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Apply bleed with the first Q, and while it lasts deal damage that rises with missing health with the second Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Engage",
+   "tuslar": [
+    "W",
+    "E",
+    "Q",
+    "Q"
+   ],
+   "aciklama": "Become untargetable and summon dogs with W, dash in with E and finish with two Qs.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Chain hunt",
+   "tuslar": [
+    "R",
+    "Q",
+    "E",
+    "Q",
+    "R"
+   ],
+   "aciklama": "Dash to the target with R, get the kill and dash to the next enemy with the recastable R.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Protect the dogs",
+   "aciklama": "Since E calls the dogs and restores their health, in long fights also use E to save the dogs."
+  },
+  {
+   "baslik": "Q order",
+   "aciklama": "The second Q only deals bonus damage to targets that are already bleeding; don't throw the second before landing the first."
+  },
+  {
+   "baslik": "Vision with R",
+   "aciklama": "If you get a kill after R, nearby enemies become visible; chase the ones running away."
+  },
+  {
+   "baslik": "Dodging with W",
+   "aciklama": "W's untargetability is short but can neutralise an incoming ability."
+  }
+ ],
+ "hatalar": [
+  "Going into a long fight while your dogs are dead.",
+  "Missing the first Q and wasting the second.",
+  "Spending R on offence when you need it to escape."
+ ],
+ "guc": [
+  "Level 3: lane pressure with Q.",
+  "Level 6: roaming and kills with R.",
+  "One-combo kills after the first lethality item."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Naafiri is an assassin who attacks with the dog pack at her side; she is played in the mid lane. In her current kit W and R have swapped places: W is now The Call of the Pack and R is Hounds' Pursuit. Her passive is We Are More: you regularly summon pack dogs; the dogs attack targets you attack or hit with your abilities. Q throws daggers that can be cast twice: the first hit applies bleed, and a second hit on a bleeding target bursts the bleed and deals bonus damage based on missing health; hitting champions heals you and the dogs leap to the target. W makes you untargetable briefly, summons extra dogs and grants attack damage and movement speed for a few seconds. E dashes forward, damaging enemies you pass through and then bursting around you; it calls the dogs to your side and fully restores their health. R, after a short wind-up, dashes untargetably with the pack to an enemy champion; on a kill or assist it reveals nearby enemies and can be cast once more, and the second cast grants a shield.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are casting Q twice to burst the bleed, healing and repositioning the dogs with E and engaging with W - R.",
+   "tavan": "A skilled Naafiri becomes untargetable with W and summons extra dogs, dashes to the target with R and bursts the bleed with Q - E - Q, moves to another target or to safety with the shielded second R after a kill, and protects the pack by using E when the dogs are about to die.",
+   "guclu": [
+    "High burst damage with the pack",
+    "Untargetable engage with R",
+    "Healing and poke with Q",
+    "Chaining with the second R after kills"
+   ],
+   "zayif": [
+    "Short attack range",
+    "Limited escape after a failed dive",
+    "Crowd control cuts off the pack's follow-up",
+    "Area damage easily kills the dogs"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Poke and heal with Q."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Roams and kills with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Hunt squishy targets."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Focus on pick kills when enemies group up."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Apply and burst the bleed with Q - Q; hitting a champion heals you.",
+     "Heal the dogs with E when they are about to die."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade with Q, W, Q, Flash or E, and attack.",
+     "You can use W to dodge the enemy's targeted abilities."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Full combo with W, Q, R, Q, E and attacks.",
+     "Roam to the side lanes with R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave with Q but protect your dogs.",
+   "Roam to the side lanes with R.",
+   "Hunt squishy targets.",
+   "Target the backline in teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "Q bleed",
+    "aciklama": "The first Q applies bleed, the second bursts it; after W or E go back to Q to reapply the bleed."
+   },
+   {
+    "ad": "E pack refresh",
+    "aciklama": "E calls the dogs to your side and fully restores their health; complete your pack before diving."
+   },
+   {
+    "ad": "W untargetability",
+    "aciklama": "W makes you untargetable briefly; use it both to gain power and to dodge abilities."
+   },
+   {
+    "ad": "Second R cast",
+    "aciklama": "After a kill or assist, R can be cast once more and grants a shield."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Q and E, attack, burst the bleed with the second Q and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash engage",
+    "tuslar": [
+     "Q",
+     "W",
+     "Q",
+     "F",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Q, W, Q, Flash - E and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full combo",
+    "tuslar": [
+     "W",
+     "Q",
+     "R",
+     "Q",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "Power up with W, Q, dash to the target with R, Q, E and attacks.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "Q",
+     "AA",
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Dash with R, Q, attack, E, Q, attack, W and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Dodging with W",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "You can neutralise incoming targeted abilities with W's untargetability.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q and passive",
+    "aciklama": "Only Q's first hit reduces your passive's cooldown; the bleed damage doesn't.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Bleed and invisibility",
+    "aciklama": "Bleed damage can briefly reveal invisible enemies (e.g. Akali's shroud).",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Pack order",
+    "aciklama": "W and E make the dogs untargetable and call them to your side; use them wisely so you don't lose your dogs.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Q healing",
+    "aciklama": "You heal if Q's second hit lands on a champion or a large monster.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Mages with area damage",
+     "plan": "They easily kill your dogs; protect them with E."
+    },
+    {
+     "sampiyon": "Hard crowd control users",
+     "plan": "Crowd control cuts off the pack's follow-up; dodge with W."
+    },
+    {
+     "sampiyon": "Tanks",
+     "plan": "Focus on squishy targets."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Squishy mages",
+     "plan": "Dive with R and melt them with the pack."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Target the squishy backline with R.",
+   "After a kill, move to another target with the second R.",
+   "Power up and become untargetable with W.",
+   "Protect your pack with E."
+  ],
+  "makro": [
+   "Roam with R and pressure the side lanes.",
+   "Create a snowball in the early and mid game.",
+   "Be careful of grouped enemies."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - Q",
+    "hedef": "Practice applying and bursting the bleed in Practice Tool."
+   },
+   {
+    "adim": "2. E",
+    "hedef": "Practice healing the dogs with E."
+   },
+   {
+    "adim": "3. W - R",
+    "hedef": "Practice the W - Q - R - Q - E combo."
+   },
+   {
+    "adim": "4. Second R",
+    "hedef": "Practice using the second R after a kill."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on picking squishy targets in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Failing to protect the dogs.",
+   "Forgetting Q's second cast.",
+   "Going into grouped enemies.",
+   "Using R without thinking about an escape route."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Naafiri",
+    "url": "https://wiki.leagueoflegends.com/en-us/Naafiri/LoL"
+   },
+   {
+    "ad": "Best Naafiri Build & Guide 2026 (dodge.gg)",
+    "url": "https://www.dodge.gg/lol/news/naafiri-build-2026"
+   },
+   {
+    "ad": "Mobalytics: Naafiri combos",
+    "url": "https://mobalytics.gg/lol/champions/naafiri/combos"
+   },
+   {
+    "ad": "Naafiri LoL Skills (MetaSRC)",
+    "url": "https://www.metasrc.com/lol/jp/champions/naafiri/info"
+   },
+   {
+    "ad": "Naafiri Matchup Spreadsheet (Peachwolf)",
+    "url": "https://docs.google.com/spreadsheets/d/1da68vhVi-narz6gp0We7jqm9ke-pNtWCs1w-JiOU6Qo"
+   },
+   {
+    "ad": "Naafiri (VPEsports)",
+    "url": "https://vpesports.com/lol/champions/naafiri/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "d32a02bd551c7d8b",
+ "cevirmen": "claude"
+}

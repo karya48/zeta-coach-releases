@@ -1,0 +1,373 @@
+{
+ "id": "MonkeyKing",
+ "yama": "26.24",
+ "kit": "64b0dbfa7ea87e12",
+ "kimlik": "Wukong confuses enemies with his clone, dashes to several targets with E and spins twice with R to knock up the whole team.",
+ "plan": [
+  "Passive: while fighting champions and monsters you build up armor and gain health regeneration based on your maximum health.",
+  "Q gives your next attack (yours and your clone's) extra range and damage and lowers armor; each hit from you or your clone shortens Q's cooldown.",
+  "W dashes and makes you invisible briefly, leaving a clone in your place; the clone attacks enemies you recently damaged and mimics your R.",
+  "E dashes to an enemy; clones also dash to extra nearby enemies. You and your clone gain attack speed.",
+  "R spins, gaining speed, knocking up everyone around you and dealing damage based on maximum health; it can be cast a second time shortly after."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Dash in with E, hit with the attack speed and finish with Q to lower armor.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Double knock-up",
+   "tuslar": [
+    "E",
+    "R",
+    "R"
+   ],
+   "aciklama": "Go into the crowd with E, cast R, and when the first spin ends knock them up again with the second R.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Clone trick",
+   "tuslar": [
+    "W",
+    "R"
+   ],
+   "aciklama": "Turn invisible with W and leave a clone behind; since the clone mimics R too, it gives you a double R effect in teamfights.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Clone and R",
+   "aciklama": "W's clone also mimics R; use W during a fight and then cast R and you both spin."
+  },
+  {
+   "baslik": "Dodging with W",
+   "aciklama": "W's invisibility breaks targeted abilities; use it when the enemy is targeting you."
+  },
+  {
+   "baslik": "Q cooldown reduction",
+   "aciklama": "Since Q's cooldown drops with every hit, it is used very often in long fights."
+  },
+  {
+   "baslik": "Timing the second R",
+   "aciklama": "Cast the second R once the first knock-up ends to extend the crowd control."
+  }
+ ],
+ "hatalar": [
+  "Casting both Rs at once and shortening the crowd control duration.",
+  "Spending W on the engage and being unable to escape.",
+  "Using E on a single enemy and missing the clones' effect."
+ ],
+ "guc": [
+  "Level 3: strong trade with E-Q.",
+  "Level 6: teamfight with double R.",
+  "Dives after the first item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q as soon as your basic attack lands: this ability resets your attack timer so your next attack comes without waiting. Don't wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Crushing Blow"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Wukong is a fighter who misleads enemies with his clone and uses his R twice for a group knock-up; he is played in the jungle and top lane. His passive is Stone Skin: while fighting champions and monsters you build stacks and gain armor and health regeneration based on maximum health. Q adds range and bonus damage to your next attack, lowers armor and resets your attack timer; its cooldown drops by 0.5 seconds whenever you or your clone deal damage. W makes you invisible and dashes you in a direction, leaving behind a clone that attacks enemies and deals less damage; the clone mimics the Q, E and R you use. E dashes to a target, clones next to you also hit nearby enemies, and you gain attack speed. R spins briefly and knocks up enemies around you; it can be cast a second time shortly after.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are trading with E - attack - W - attack - Q, using R twice for a long knock-up and misleading enemies with the W clone.",
+   "tavan": "A skilled Wukong deals more damage by animation-cancelling Q with E or W, uses W while spinning with R so his clone keeps spinning while he repositions, makes his clone eat projectiles like Morgana's Q or Blitzcrank's hook with W, and times R by waiting for the enemy to spend their dash.",
+   "guclu": [
+    "Group knock-up twice with R",
+    "Misleading with the W clone",
+    "Durable against physical-damage-heavy enemies",
+    "Strong in long fights thanks to the Q reset"
+   ],
+   "zayif": [
+    "Weaker against magic-damage-heavy enemies",
+    "R is short-ranged; needs an engage",
+    "Vulnerable to being pushed away",
+    "R loses impact without team follow-up"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Trade with E - attack."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Ganks and teamfights with two Rs."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Group knock-ups in teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Engage and crowd control."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "You can make attack trades with E.",
+     "At levels 2-3 look for an E - attack - W - attack - Q trade."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Hit a few more attacks while the enemy is hitting your clone.",
+     "Use Q by animation-cancelling it with E or W."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Full combo: E - attack - W - attack - Q - R - attack - R - attack - Q.",
+     "Time R by waiting for the enemy to spend their dash."
+    ]
+   }
+  ],
+  "dalga": [
+   "Bait the tower with your clone; you can make it take tower shots.",
+   "In the jungle, attack the raptors and go over the wall with W: the clone hits them and Q's cooldown drops.",
+   "Group knock-up with R in teamfights.",
+   "Apply side lane pressure."
+  ],
+  "takas": [
+   {
+    "ad": "Clone mimicry",
+    "aciklama": "The clone mimics Q, E's attack speed and R; the clone's R knocks up too."
+   },
+   {
+    "ad": "Q reset",
+    "aciklama": "Q resets your attack and you can use your other abilities during its animation."
+   },
+   {
+    "ad": "R recast",
+    "aciklama": "R can be cast a second time shortly after; but it doesn't knock up enemies already hit by the same cast again."
+   },
+   {
+    "ad": "Passive stacks",
+    "aciklama": "To fill your passive stacks quickly, go in with E, attack and reset with Q."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Simple trade",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Dash to the target with E, attack, Q and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Clone trade",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E, attack, W, attack and Q.",
+    "seviye": "temel",
+    "kaynak": 2
+   },
+   {
+    "ad": "Full combo",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "R",
+     "AA",
+     "R",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "E, attack, W, attack, Q, R, attack, second R, attack and Q.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Flash engage",
+    "tuslar": [
+     "F",
+     "E",
+     "Q",
+     "R",
+     "AA",
+     "W",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Flash into E, Q, R, attack, W, Q and second R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q animation cancel",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Cancel Q with E or W to deal more damage.",
+    "kaynak": 4
+   },
+   {
+    "ad": "W during R",
+    "tuslar": [
+     "R",
+     "W"
+    ],
+    "aciklama": "If you use W while spinning with R, your clone keeps spinning and you reposition.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Abilities during the dash",
+    "tuslar": [
+     "W",
+     "Q"
+    ],
+    "aciklama": "You can use all your abilities during W's dash.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Blocking projectiles",
+    "aciklama": "With the W clone you can make it eat projectiles like Morgana's Q, Blitzcrank's hook and Maokai's R.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Raptor trick",
+    "aciklama": "If you attack the raptors and go over the wall with W, the clone attacks them and Q's cooldown drops on your way to a gank.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Invisibility",
+    "aciklama": "Attacking after W breaks the invisibility at the end of the attack wind-up.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Clone and allies",
+    "aciklama": "The clone can be affected by allies' auto-targeted effects (e.g. Heal).",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Magic-damage-heavy enemies",
+     "plan": "Your passive gives armor; you may need magic resist items."
+    },
+    {
+     "sampiyon": "Enemies who push you away",
+     "plan": "Your R range is short; close in with E."
+    },
+    {
+     "sampiyon": "Ekko",
+     "plan": "Dodge their abilities by moving in and out of his W and with your clone."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Physical-damage-heavy fighters",
+     "plan": "Your passive makes you durable; you win long fights."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Go in with E and group knock-up with two Rs.",
+   "Mislead enemies with your clone.",
+   "Target the carries.",
+   "Wait for your team's follow-up."
+  ],
+  "makro": [
+   "Gank with R.",
+   "Start the teamfights.",
+   "Apply side lane pressure."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Practice the E - attack - Q combo in Practice Tool."
+   },
+   {
+    "adim": "2. Two Rs",
+    "hedef": "Practice casting R twice."
+   },
+   {
+    "adim": "3. Clone",
+    "hedef": "Practice misleading with the W clone."
+   },
+   {
+    "adim": "4. R - W",
+    "hedef": "Practice using W during R."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on R timing in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Using R while enemy dashes are up.",
+   "Wasting the clone.",
+   "Buying only armor against magic-damage-heavy teams.",
+   "Going in without team follow-up."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Wukong",
+    "url": "https://wiki.leagueoflegends.com/Wukong"
+   },
+   {
+    "ad": "New Reworked Wukong Guide (Mobalytics)",
+    "url": "https://mobalytics.gg/blog/lol-how-to-play-wukong-new-rework-guide/"
+   },
+   {
+    "ad": "Mobalytics: Wukong combos",
+    "url": "https://mobalytics.gg/lol/champions/monkeyking/combos"
+   },
+   {
+    "ad": "Wukong 101 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/wukong-101-598549"
+   },
+   {
+    "ad": "PerfectPowers' Jungle Wukong Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-3-perfectpowers-jungle-wukong-guide-622036"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "3781560418a21a7f",
+ "cevirmen": "claude"
+}

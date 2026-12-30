@@ -1,0 +1,336 @@
+{
+ "id": "Mordekaiser",
+ "yama": "26.24",
+ "kit": "26dda6f256671019",
+ "kimlik": "The iron revenant who drags his enemy into the Death Realm, forces a one-on-one fight and turns his damage into a shield.",
+ "plan": [
+  "Passive: after landing 3 attacks/abilities on champions or monsters you gain a strong damage aura and speed.",
+  "Q slams the ground; it deals much more damage if it hits only a single enemy.",
+  "W passively stores part of the damage you deal and take; when activated you gain the stored amount as a shield, and recasting turns part of the remaining shield into health.",
+  "E passively gives magic penetration; when activated it pulls enemies toward you.",
+  "R drags a champion into the Death Realm and you steal part of their base stats; if you kill them there, you keep the stolen stats until they respawn."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Pull with E, hit a single target with Q, activate your passive with attacks.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long fight",
+   "tuslar": [
+    "E",
+    "Q",
+    "W",
+    "AA",
+    "Q",
+    "W"
+   ],
+   "aciklama": "As the fight goes on, shield up with W, then recast it to turn it into health.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Realm duel",
+   "tuslar": [
+    "R",
+    "E",
+    "Q",
+    "W"
+   ],
+   "aciklama": "Drag the carry or the most dangerous enemy into the realm with R; cut them off from their team and win the one-on-one.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Single-target Q",
+   "aciklama": "Q's bonus damage only comes when it hits a single enemy; don't use it inside minions."
+  },
+  {
+   "baslik": "R target",
+   "aciklama": "Drag the enemy team's carry, or the enemy who would trouble you most, into the realm with R; teammates can't help inside the realm."
+  },
+  {
+   "baslik": "Turn W into health",
+   "aciklama": "Turning the shield into health as the fight is ending keeps you alive."
+  },
+  {
+   "baslik": "Combo with E",
+   "aciklama": "E's pull is the easiest way to get someone into Q's range."
+  }
+ ],
+ "hatalar": [
+  "Hitting Q on an enemy standing inside minions.",
+  "Using R on an enemy you can't beat.",
+  "Forgetting to turn the W shield into health."
+ ],
+ "guc": [
+  "Level 6: duel with R.",
+  "Side lane strength after the first item.",
+  "Dragging the carry into the realm in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Mordekaiser is an ability power fighter whose R takes a single enemy into the Death Realm and forces a duel; he is usually played in the top lane. His passive is Darkness Rise: your attacks deal bonus magic damage based on ability power; after landing three attacks or abilities on champions or large monsters you gain an area that constantly damages those around you, plus movement speed. Q brings his mace down in front of him and deals damage; it deals more damage if it hits a single enemy. W stores part of the damage you deal and take as a potential shield; activating it becomes a shield, and pressing it again turns part of the shield into health. E passively gives magic penetration; when activated it pulls enemies in an area toward you. R takes you and an enemy champion into the Death Realm; only the two of you remain there and you steal part of the enemy's stats. If you kill the enemy there, you keep the stats until they respawn.",
+   "zorluk": "Easy",
+   "ogrenme": "The first steps are hitting Q on an isolated enemy, building up the W shield before a trade and using R on the enemy's most dangerous carry.",
+   "tavan": "A skilled Mordekaiser catches mobile enemies by pulling with E and casting R right away, throws Q at an angle that avoids minions to get the isolated-target damage, saves W for the enemy's full combo or R, casts R after the enemy uses their own R to steal more stats, and uses R to take the enemy jungler away from an objective and secure the Smite.",
+   "guclu": [
+    "Separating a single target from the team with R",
+    "Very strong in long duels",
+    "Shield and healing with W",
+    "Pull with E"
+   ],
+   "zayif": [
+    "Easily kited by ranged enemies",
+    "No crowd control apart from E",
+    "Vulnerable to shield break and healing reduction",
+    "No mobility"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Poke with Q and trade with E."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Duels with E - R - Q."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Power spike at level 11; separate carries with R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Take the enemy carry out of the teamfight with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Throw Q at an angle that avoids minions to get the isolated-target damage.",
+     "Build up the W shield before a trade."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade with E - Q - attack.",
+     "Wait for ranged enemies to spend their dashes, then E."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Pull with E, cast R immediately and Q while they're in the air.",
+     "Watch out for enemies who can block or cancel R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Keep the wave on your side.",
+   "At level 5 call your jungler for a tower dive.",
+   "Take the enemy carry out of the teamfight with R.",
+   "Secure the objective by taking the enemy jungler away from it with R."
+  ],
+  "takas": [
+   {
+    "ad": "Isolated Q",
+    "aciklama": "Q deals more damage when it hits a single enemy; adjust the angle so it doesn't touch minions."
+   },
+   {
+    "ad": "Building W",
+    "aciklama": "Build up the W shield before a trade; the shield can be the difference between winning and losing the fight."
+   },
+   {
+    "ad": "R stats",
+    "aciklama": "If you cast R after the enemy uses their own R, you steal more stats."
+   },
+   {
+    "ad": "Passive",
+    "aciklama": "After three attacks or abilities you gain area damage and speed; combine attacks with abilities."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Pull with E, Q and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Level 6 all-in",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "E and R immediately, Q while they're in the air, then attacks.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Flash near the end of Q's animation to guarantee that Q hits.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Separating the carry",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "E - R, Q, attack, heal with W and Q.",
+    "seviye": "orta",
+    "kaynak": 1
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q position",
+    "tuslar": [
+     "Q"
+    ],
+    "aciklama": "Q is applied from where you stand at the end of its cast time; move during the animation to adjust the angle.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Removing R",
+    "aciklama": "R's duration can't be shortened, but it can be removed with items like Quicksilver Sash.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Shield break",
+    "aciklama": "In the late game, if the enemy team has shield break or shield reduction, W won't save you; consider Zhonya's.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R and Smite",
+    "aciklama": "Using R on the enemy jungler takes them away from the objective so they can't use Smite.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "E pull race",
+    "aciklama": "In some matchups (e.g. against champions with pulls) it is safer to use E for escaping instead of attacking.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ranged top laners",
+     "plan": "Wait for them to spend their dashes; poke with Q."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "They bully you with minion stacks; be careful until level 6."
+    },
+    {
+     "sampiyon": "Shield breakers",
+     "plan": "Your W is useless; consider healing reduction and Zhonya's."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile melee fighters",
+     "plan": "You beat them in the R duel."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Take the enemy carry out of the teamfight with R.",
+   "Pull several enemies with E.",
+   "Stay durable and heal with W.",
+   "Deal constant damage with your passive area."
+  ],
+  "makro": [
+   "Keep the wave on your side.",
+   "Secure objectives with R.",
+   "Apply side lane pressure."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Isolated Q",
+    "hedef": "Practice throwing Q at an angle that avoids minions in Practice Tool."
+   },
+   {
+    "adim": "2. E - R",
+    "hedef": "Practice the E - R - Q combo."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "Practice building up the W shield and timing the heal."
+   },
+   {
+    "adim": "4. Q - Flash",
+    "hedef": "Practice the Q - Flash combo."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on choosing your R target in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Using R on enemies who can cancel it.",
+   "Using E while enemy dashes are up.",
+   "Wasting W.",
+   "Being overly aggressive against ranged enemies."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Mordekaiser",
+    "url": "https://wiki.leagueoflegends.com/en-us/Mordekaiser"
+   },
+   {
+    "ad": "Mordekaiser Matchups (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/mordekaiser-matchups-638340"
+   },
+   {
+    "ad": "Mobalytics: Mordekaiser combos",
+    "url": "https://app.mobalytics.gg/lol/champions/mordekaiser/combos?role=top"
+   },
+   {
+    "ad": "Velstadt Mordekaiser Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/velstadt-mordekaiser-guide-13-10-625714"
+   },
+   {
+    "ad": "Challenger Mordekaiser Top Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-15-challenger-mordekaiser-top-guide-632378"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-level player guides and the wiki; written by Zeta Coach in its own words. The 📎 mark next to combos and tips opens the source it is based on. Numbers may change with patches."
+ },
+ "kaynak": "2076ee34a8cde682",
+ "cevirmen": "claude"
+}
