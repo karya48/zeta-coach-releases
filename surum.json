@@ -1,6 +1,6 @@
 {
-  "version": "2.6.4",
+  "version": "2.6.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "692b01a81316b93c976e3c064bc69eacff31d6fb5d55a8d4e48b5390948a652e",
-  "notes": "Küçük iyileştirmeler."
+  "sha256": "1d06e3b630262ff23b7af795014d0a65caf8a1dc5ec589587576d8117339df86",
+  "notes": "Müzik panelindeki çalma listeleri artık anında açılıyor."
 }
