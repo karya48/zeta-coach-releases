@@ -1,6 +1,6 @@
 {
-  "version": "2.6.6",
+  "version": "2.6.7",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ceb0425215308c197048fc8ae96f889286c83e0db9d82f9a17ac53a2deaab0ad",
-  "notes": "Ana sayfa sadeleşti.\nAçık ve koyu tema arasında seçim yapabilirsin: sol alttaki dil düğmelerinin yanındaki ☀️ / 🌙 düğmesine bas.\nYeni sürümler artık çok daha hızlı iniyor."
+  "sha256": "9c60db706865216fa49d3bc34bb076be0e3866afe6a05378196c8375220e9161",
+  "notes": "Küçük iyileştirmeler."
 }
