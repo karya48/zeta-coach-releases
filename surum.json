@@ -1,7 +1,6 @@
 {
-  "version": "2.5.0",
+  "version": "2.5.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9792c0abafb2a7f33034ffc8a2c1cd4d7de85a58f223ec046bcfcbbecddc58a8",
-  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
-  "gizli": true
+  "sha256": "910c1cc200bc82f684832a3d5f05965de061c20b621da2821268dd96f863f0df",
+  "notes": "Montaj özelliği kaldırıldı; klipler eskisi gibi izlenip paylaşılabiliyor.\nProgram günlüğünün gereksiz yere dolması önlendi."
 }
