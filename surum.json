@@ -1,6 +1,7 @@
 {
-  "version": "2.4.5",
+  "version": "2.5.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "cefdb22ccc55bc6c17cbb4933780fdb3aad9e91df4fbf7300ca1c482432723d6",
-  "notes": "Canlı item önerilerinde her item için artık önce tek cümlelik ana neden yazıyor, altında iki kısa destek gerekçesi var; ayrıntılar istersen açılıyor.\nUzun gerekçeler kısaltıldı, aynı neden birden fazla itemde uzun uzun tekrar edilmiyor.\nOyun içi kartlardaki gerekçeler de daha kısa ve okunaklı.\nİngilizce oyun içi kartta uygunluk yazısı düzeltildi."
+  "sha256": "9792c0abafb2a7f33034ffc8a2c1cd4d7de85a58f223ec046bcfcbbecddc58a8",
+  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
+  "gizli": true
 }
