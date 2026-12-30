@@ -1,6 +1,6 @@
 {
-  "version": "2.5.1",
+  "version": "2.5.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "910c1cc200bc82f684832a3d5f05965de061c20b621da2821268dd96f863f0df",
-  "notes": "Montaj özelliği kaldırıldı; klipler eskisi gibi izlenip paylaşılabiliyor.\nProgram günlüğünün gereksiz yere dolması önlendi."
+  "sha256": "efb9b9f13683178c1955b0826b68442e28010097309860a833ef9e4c691e5e52",
+  "notes": "Koçum sayfası, League istemcisi kapalıyken çok daha hızlı açılıyor."
 }
