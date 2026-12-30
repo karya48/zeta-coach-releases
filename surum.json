@@ -1,6 +1,6 @@
 {
-  "version": "2.6.3",
+  "version": "2.6.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6c3a76bfbc467c02f168f2d06732771669b8fbf518ac02c805a30787cd208f7a",
-  "notes": "Oyun içi müzik panelinden Spotify çalma listelerini seçip çalabilirsin: Tab'a basılıyken paneldeki liste simgesine tıkla, Spotify kitaplığındaki listelerinden birini seç."
+  "sha256": "692b01a81316b93c976e3c064bc69eacff31d6fb5d55a8d4e48b5390948a652e",
+  "notes": "Küçük iyileştirmeler."
 }
