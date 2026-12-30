@@ -1,6 +1,6 @@
 {
-  "version": "2.3.2",
+  "version": "2.3.3",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "2db28f7329ffac997bf433eac55929a503eff277956b4c695df96d464db2d663",
-  "notes": "Ormancı artık yalnız Çarp büyüsüne göre belirleniyor: Çarp alan oyuncu ormancı sayılıyor, ormanda çok canavar kesmek tek başına ormancı yapmıyor. Daha önce kaydedilmiş maçlar da açılırken buna göre düzeltiliyor."
+  "sha256": "0b57b28b8a1f6fdc261a7cd4edab842c02dc9b6657c76d09d4517414dfc1e2ef",
+  "notes": "Sözlükte Kontrol Totemi açıklaması düzeltildi: kamuflajlı rakipleri gösterir, görünmez şampiyonları göstermez."
 }
