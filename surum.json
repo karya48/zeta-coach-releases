@@ -1,6 +1,6 @@
 {
-  "version": "2.7.0",
+  "version": "2.7.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "963f6af876fc8f57066dc9a6940121630f1431a8512479ae48b9c415a5e70c4c",
-  "notes": "Müzik paneli artık hiçbir zaman pencere değiştirmene karışmıyor."
+  "sha256": "46275b85af2e651cbaef22854a6f62b2de08bf01f7b79ab90effa0ff2278f580",
+  "notes": "Küçük iyileştirmeler."
 }
