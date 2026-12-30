@@ -1,6 +1,6 @@
 {
-  "version": "2.7.3",
+  "version": "2.7.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "b703e581a9b46120e4cbaf19724fdcf14d6efbc6f99243e771f36eafa90a7b5e",
-  "notes": "Küçük iyileştirmeler."
+  "sha256": "27df427f21955c7b79a19fe8ebdfe09d6108e4ba9987cbbcedf503832641f774",
+  "notes": "Müzik panelinde bir çalma listesini açınca şarkıları çok daha hızlı görünüyor; daha önce açtığın listeler anında geliyor."
 }
