@@ -1,6 +1,6 @@
 {
-  "version": "2.5.9",
+  "version": "2.6.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "4f922f83036576f32acaf58df063fe226f044cbde763bb97203215594dc67caa",
-  "notes": "Küçük iyileştirmeler."
+  "sha256": "2c37e015e97cd62910ae991006cb87e1e0278707461bc26c817f0858eb807b67",
+  "notes": "Oyun içi müzik panelinde çalan şarkının kapak resmi artık daha güvenilir görünüyor."
 }
