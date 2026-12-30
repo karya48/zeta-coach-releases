@@ -1,6 +1,6 @@
 {
-  "version": "2.3.3",
+  "version": "2.4.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "0b57b28b8a1f6fdc261a7cd4edab842c02dc9b6657c76d09d4517414dfc1e2ef",
-  "notes": "Sözlükte Kontrol Totemi açıklaması düzeltildi: kamuflajlı rakipleri gösterir, görünmez şampiyonları göstermez."
+  "sha256": "578930bfd3f2a7861250c2bbf460331c842818244c58e901691a352aea9f5f66",
+  "notes": "Yeni: Oyun içi müzik paneli. Bilgisayarında çalan Spotify'ı, YouTube'u ya da YouTube Music'i oyundan çıkmadan yönet; hesap bağlamak gerekmez. Panel solda küçük bir kart olarak durur; Tab'a basılı tutunca büyür ve fareyle durdurup başlatabilir, şarkı geçebilir, şarkıda sarabilir, karıştırma ve tekrarı açıp kapatabilir, o uygulamanın sesini ayarlayabilirsin. Boş yerinden sürükleyerek taşınır, sağ üstteki çizgiyle logoya küçülür. Ayarlar'dan kapatılabilir."
 }
