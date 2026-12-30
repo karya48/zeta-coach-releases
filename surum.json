@@ -1,6 +1,7 @@
 {
-  "version": "2.5.2",
+  "version": "2.5.3",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "efb9b9f13683178c1955b0826b68442e28010097309860a833ef9e4c691e5e52",
-  "notes": "Koçum sayfası, League istemcisi kapalıyken çok daha hızlı açılıyor."
+  "sha256": "31c0a59848a682265b049dce2506ea550794344d733ea1a643f63b4a837717fc",
+  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
+  "gizli": true
 }
