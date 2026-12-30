@@ -1,6 +1,6 @@
 {
-  "version": "2.8.1",
+  "version": "2.8.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c632a100d3a948919da4d6f8af000f77afadf7b388161f892db2d3aac6448b81",
-  "notes": "Müzik panelinden çalma listesi ve şarkı seçerken Spotify'ın öne gelmesini engelleyen düzeltme."
+  "sha256": "ff83e9ed0121c10b3c18f1498f88516e705b79124c8497d73cb1181acc608080",
+  "notes": "Müzik panelinde istediğin çalma listesine girip şarkılarını görebilirsin."
 }
