@@ -1,7 +1,7 @@
 {
-  "version": "2.5.3",
+  "version": "2.5.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "31c0a59848a682265b049dce2506ea550794344d733ea1a643f63b4a837717fc",
+  "sha256": "9029ccee22f0325225773b5ea937168f3d68c2692f00d6f88686f26df2d97dc4",
   "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
   "gizli": true
 }
