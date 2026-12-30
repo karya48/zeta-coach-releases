@@ -1,6 +1,6 @@
 {
-  "version": "2.4.1",
+  "version": "2.4.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "cef732d25a2703fd5c5602697ee9cb05decc3d3e0dac1b614504ed4a716bf8bd",
-  "notes": "Müzik paneli: Spotify'da karıştır ve tekrar düğmeleri artık uygulama desteklemese de çalışıyor. Tarayıcıda YouTube ve YouTube Music'in ses ayarı artık yalnız oynatıcının sesini değiştiriyor, diğer sekmeler etkilenmiyor. Bu ayarlar yalnız panel açıkken ve bastığında çalışır; bilgisayarı yormaz."
+  "sha256": "d552993370cafddad60d415d5b6c45ca02c119d50de05bd46293fb728f1006d7",
+  "notes": "Koçum sayfasında artık sıradaki maçın için tek bir hedef var: son maçlarına göre en çok gelişebileceğin şeyi seçer, yükleme ekranında da hatırlatır. Üst üste 3 maç tutturunca yeni hedef gelir.\nŞampiyon havuzu önerisine 'Bırakmayı düşün' bölümü eklendi: bu rolde çok oynayıp az kazandığın şampiyonları gösterir.\nİngilizce rehberlere 7 yeni şampiyon eklendi."
 }
