@@ -1,6 +1,6 @@
 {
-  "version": "2.7.7",
+  "version": "2.7.8",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c6284d989362abab3d184adfe984bb6fffebe9955f507bb34f617b3ce65a83dd",
-  "notes": "Müzik paneli artık oyun sırasında Spotify'ı öne getirmiyor."
+  "sha256": "63229466cf0e7c87b530cf89b18012d9b01ec53f963447dd77e98c2321ad429d",
+  "notes": "Küçük iyileştirmeler."
 }
