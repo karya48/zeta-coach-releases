@@ -1,6 +1,6 @@
 {
-  "version": "2.8.5",
+  "version": "2.8.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a8b4687da43057a5584c02f74dff2778ca9b106a6bd9ba73c4662bfd8abba795",
-  "notes": "Müzik panelinde uzun çalma listelerinin bütün şarkıları görünüyor."
+  "sha256": "5828eb498e414d44a4cf13828d314913f69184104ef577ad3c5fafa3c2cf6b9b",
+  "notes": "Müzik panelinde uzun çalma listelerinin bütün şarkıları baştan sona görünüyor ve aşağıdaki şarkılar da seçilebiliyor."
 }
