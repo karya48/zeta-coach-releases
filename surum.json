@@ -1,6 +1,6 @@
 {
-  "version": "2.9.7",
+  "version": "2.9.8",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "444df0b5331e924a4d80538c66335e2071cd4fc263a1028e2c70e9ca913706b7",
-  "notes": "Şampiyon seçimi: yetenek sırası artık açık bir plan. İlk üç seviyede hangi yeteneği açacağın, sonra hangisini önce fulleyeceğin (hangi seviyede biteceğiyle) ve 18 seviyelik tablo gösteriliyor. Koridor rakibin belli olunca, yeterli veri varsa sıra o rakibe karşı üst lig oyuncularının gerçekten oynadığı sıraya göre değişiyor. Oyun içi kartta da aynı sıra yazıyor."
+  "sha256": "d0a1f1fde22b968d29ff1613f9e828ef3e5b2bdf9f90f91a51eeffe111286714",
+  "notes": "Müzik paneli: küçültülünce logo yerine çalan şarkının kapak fotoğrafı görünüyor. Şarkı çalarken köşede yeşil nokta duruyor; kapak yoksa logo görünmeye devam ediyor."
 }
