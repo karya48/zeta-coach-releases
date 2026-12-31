@@ -1,6 +1,6 @@
 {
-  "version": "2.9.4",
+  "version": "2.9.5",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "be46c9b9406b54a243744b84e3b8cc63212b4c32a1b5064fd39fbe95792d64a5",
-  "notes": "Klipler: oyun ve müzik, arkadaşlarının sesi ve kendi sesin artık ayrı ayrı kaydediliyor. Her klipte arkadaşlarının sesini ve kendi sesini ayrı ayrı açıp kapatabilirsin; oyun ve müzik sesi olduğu gibi kalıyor."
+  "sha256": "133e5edba17f2ddfae0ea8bbc3e4ca931f30535818e66443333820d093c5064a",
+  "notes": "Şampiyon seçimi: artık kullanılmayan eski otomatik ban ve otomatik seçim kalıntıları programdan tamamen çıkarıldı. Ban ve seçim kararları her zaman senin."
 }
