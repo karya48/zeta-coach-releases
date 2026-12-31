@@ -1,6 +1,6 @@
 {
-  "version": "2.9.5",
+  "version": "2.9.6",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "133e5edba17f2ddfae0ea8bbc3e4ca931f30535818e66443333820d093c5064a",
-  "notes": "Şampiyon seçimi: artık kullanılmayan eski otomatik ban ve otomatik seçim kalıntıları programdan tamamen çıkarıldı. Ban ve seçim kararları her zaman senin."
+  "sha256": "27a7291fa096f37e37df08eb8c924f60081a9cb3dbabd93dfafe62483a0c565f",
+  "notes": "Yeni: Telefondan kontrol. Bilgisayardan uzaktayken telefonundan maçı kabul et, banını ve şampiyonunu seç, rün sayfanı ve büyülerini değiştir. Ayarlar'da aç, QR kodu telefonunla okut; uygulama kurmana gerek yok. Maç bulununca telefonun titrer."
 }
