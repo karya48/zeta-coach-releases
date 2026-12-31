@@ -18,6 +18,7 @@
   button, a.dugme { display:block; width:100%; font:inherit; font-weight:700; border:0; border-radius:12px; padding:16px; background:var(--altin); color:#1a1408; text-align:center; text-decoration:none; margin-top:10px; }
   button.ikincil, a.ikincil { background:#1c2330; color:var(--yazi); }
   button:disabled { opacity:.5; }
+  input { display:block; width:100%; font:inherit; padding:14px; border-radius:12px; border:1px solid var(--cizgi); background:#0c1016; color:var(--yazi); margin-top:10px; }
   .cubuk { height:8px; background:#1c2330; border-radius:99px; overflow:hidden; margin:12px 0 4px; }
   .cubuk i { display:block; height:100%; width:0; background:var(--altin); transition:width .2s; }
   .hata { color:var(--kirmizi); } .ok { color:var(--yesil); }
@@ -32,6 +33,8 @@
 // Paket, programın içindeki "Paylaşım paketi" ile aynıdır: ZetaCoach/ZetaCoach.exe + zc.dat + BENI OKU.txt.
 // Sayfa yalnız bu telefonda bir kez açılan özel bağlantıyla çalışır (anahtarın yalnız özeti burada).
 const OZET = "6b3e885a00d645cc6e487756d1fbfb32f65701d9c71c4dabd9f4790d19ff93bb";
+// Kullanıcı adı + şifre: yalnız tuzlu özeti burada (PBKDF2-SHA256, 310 bin tur). Boşsa ilk kurulum ekranı açılır.
+const HESAP = "";
 const DEPO = "https://raw.githubusercontent.com/karya48/zeta-coach-releases/main/";
 const $ = s => document.querySelector(s);
 const ana = $("#ana");
@@ -85,6 +88,51 @@ async function indir(url, ilerle) {
 
 const NOT = "Zeta Coach\r\n\r\n1) Bu klasörü bilgisayarında bir yere koy (ör. Masaüstü).\r\n2) ZetaCoach.exe'ye çift tıkla. Kurulum yok; League of Legends'ı açınca kendisi bağlanır.\r\n3) Windows uyarı verirse \"Ek bilgi\" > \"Yine de çalıştır\".\r\n\r\nProgram güncellemelerini kendisi indirir. Bu paket yalnız sana özel; lütfen başkasıyla paylaşma. İsteyenler programı zetacoach.app'ten indirebilir.\r\n";
 
+// --- kullanıcı adı ve şifre ---
+const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+async function turet(ad, sifre, tuz) {
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(ad.trim().toLocaleLowerCase("tr") + "|" + sifre), "PBKDF2", false, ["deriveBits"]);
+  const tz = new Uint8Array(tuz.match(/../g).map(h => parseInt(h, 16)));
+  return hex(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: tz, iterations: 310000 }, k, 256));
+}
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function kilitKalan() { try { const t = +localStorage.getItem("zcPaketKilit") || 0; return Math.max(0, Math.ceil((t - Date.now()) / 1000)); } catch (e) { return 0; } }
+function cizGiris() {
+  ana.innerHTML = `<div class="kart"><h1>Giriş</h1><p class="soluk">Devam etmek için kullanıcı adını ve şifreni yaz.</p>
+    <form id="gf"><input id="ka" autocomplete="username" placeholder="Kullanıcı adı" required>
+    <input id="ks" type="password" autocomplete="current-password" placeholder="Şifre" required>
+    <button id="gb">Giriş yap</button></form><p id="gd" class="hata"></p></div>`;
+  $("#gf").onsubmit = async e => {
+    e.preventDefault();
+    const bek = kilitKalan(); if (bek) { $("#gd").textContent = `Çok fazla deneme. ${bek} sn sonra tekrar dene.`; return; }
+    $("#gb").disabled = true; $("#gd").textContent = "";
+    const [, tuz, ozet] = HESAP.split(":");
+    const ok = (await turet($("#ka").value, $("#ks").value, tuz)) === ozet;
+    $("#gb").disabled = false;
+    if (ok) { try { sessionStorage.setItem("zcPaketOturum", "1"); localStorage.removeItem("zcPaketHata"); } catch (e) { } cizHazir(); return; }
+    let n = 0; try { n = (+localStorage.getItem("zcPaketHata") || 0) + 1; localStorage.setItem("zcPaketHata", n); if (n >= 5) { localStorage.setItem("zcPaketKilit", Date.now() + 60000 * Math.min(30, 2 ** (n - 5))); } } catch (e) { }
+    $("#gd").textContent = "Kullanıcı adı ya da şifre yanlış.";
+  };
+}
+function cizKurulum() {
+  ana.innerHTML = `<div class="kart"><h1>Kullanıcı adı ve şifre belirle</h1><p class="soluk">Bu sayfaya bundan sonra yalnız bu bilgilerle girilecek. Şifreni kimseye (Claude dahil) yazma; aşağıdaki kodu oluştur ve yalnız <b>kodu</b> Claude'a gönder. Şifre en az 10 karakter olmalı.</p>
+    <form id="kf"><input id="ya" autocomplete="username" placeholder="Kullanıcı adı" required minlength="3">
+    <input id="ys" type="password" autocomplete="new-password" placeholder="Şifre (en az 10 karakter)" required minlength="10">
+    <input id="ys2" type="password" autocomplete="new-password" placeholder="Şifre (tekrar)" required minlength="10">
+    <button id="kb">Kodu oluştur</button></form><div id="kd"></div></div>`;
+  $("#kf").onsubmit = async e => {
+    e.preventDefault();
+    const d = $("#kd");
+    if ($("#ys").value !== $("#ys2").value) { d.innerHTML = `<p class="hata">Şifreler aynı değil.</p>`; return; }
+    $("#kb").disabled = true; d.innerHTML = `<p class="soluk">Hazırlanıyor…</p>`;
+    const tuz = hex(crypto.getRandomValues(new Uint8Array(16)));
+    const kod = "zc1:" + tuz + ":" + (await turet($("#ya").value, $("#ys").value, tuz));
+    $("#kb").disabled = false;
+    d.innerHTML = `<p class="ok">Kod hazır. Bunu Claude'a gönder (şifren bu kodda yok):</p><input id="kod" readonly value="${esc(kod)}" style="width:100%;font-size:13px"><button class="ikincil" id="kk">Kodu kopyala</button>`;
+    $("#kk").onclick = async () => { try { await navigator.clipboard.writeText(kod); $("#kk").textContent = "Kopyalandı ✓"; } catch (er) { $("#kod").select(); } };
+  };
+}
+
 let sonDosya = null;
 function cizHazir() {
   ana.innerHTML = `<div class="kart"><h1>Paylaşım paketi</h1><p class="soluk">Arkadaşına göndereceğin paketi buradan hazırla. Program bilgisayarındaki "Paylaşım paketi" ile aynıdır: en güncel sürüm, sadece o kişiye özel. Her arkadaşın için ayrı paket hazırla; paket 7 gün içinde açılmalı.</p>
@@ -122,7 +170,10 @@ async function olustur() {
 }
 
 yetkili().then(ok => {
-  if (ok) cizHazir();
+  let oturum = false; try { oturum = sessionStorage.getItem("zcPaketOturum") === "1"; } catch (e) { }
+  if (ok && !HESAP) cizKurulum();
+  else if (ok && !oturum) cizGiris();
+  else if (ok) cizHazir();
   else ana.innerHTML = `<div class="kart"><h1>Zeta Coach</h1><p class="soluk">Programı indirmek için <a href="/" style="color:var(--altin)">zetacoach.app</a> adresine git.</p></div>`;
 });
 }
