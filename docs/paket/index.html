@@ -18,6 +18,13 @@
   button, a.dugme { display:block; width:100%; font:inherit; font-weight:700; border:0; border-radius:12px; padding:16px; background:var(--altin); color:#1a1408; text-align:center; text-decoration:none; margin-top:10px; }
   button.ikincil, a.ikincil { background:#1c2330; color:var(--yazi); }
   button:disabled { opacity:.5; }
+  .sekme { display:flex; gap:8px; margin-bottom:12px; } .sekme button { margin:0; padding:12px; }
+  .ozet { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; text-align:center; } .ozet b { display:block; font-size:28px; color:var(--altin); } .ozet span { font-size:13px; color:var(--soluk); }
+  .iki { display:flex; gap:8px; } .iki button { flex:1; }
+  button.tehlike { background:#3a1f22; color:#f3b1b1; }
+  .satir { display:flex; justify-content:space-between; gap:10px; align-items:center; padding:10px 0; border-top:1px solid var(--cizgi); font-size:14px; }
+  .satir .kod { font-family:ui-monospace,Consolas,monospace; letter-spacing:1px; font-size:15px; }
+  .dugmeler { display:flex; gap:6px; flex-shrink:0; } .dugmeler button { width:auto; margin:0; padding:9px 14px; font-size:14px; }
   .giris { text-align:center; padding:28px 20px; margin-top:12vh; }
   .giris img { width:56px; height:56px; margin-bottom:8px; }
   .giris h1 { margin-bottom:14px; }
@@ -37,6 +44,7 @@
 // Sayfa yalnız bu telefonda bir kez açılan özel bağlantıyla çalışır (anahtarın yalnız özeti burada).
 const OZET = "6b3e885a00d645cc6e487756d1fbfb32f65701d9c71c4dabd9f4790d19ff93bb";
 // Kullanıcı adı + şifre: yalnız tuzlu özeti burada (PBKDF2-SHA256, 310 bin tur). Boşsa ilk kurulum ekranı açılır.
+const YTUZ = "8d757adccfff9bb753ce0c1daa447d75"; // yönetim anahtarı için ayrı tuz
 const HESAP = "zc1:abf12b16bfa7adb1ee709b2c943a1ca4:a094bb2803631c40fd9f99dcc2c95f614cb271515e6f622bfbdbb419ad0512fe";
 const DEPO = "https://raw.githubusercontent.com/karya48/zeta-coach-releases/main/";
 const $ = s => document.querySelector(s);
@@ -112,7 +120,11 @@ function cizGiris() {
     const [, tuz, ozet] = HESAP.split(":");
     const ok = (await turet($("#ka").value, $("#ks").value, tuz)) === ozet;
     $("#gb").disabled = false;
-    if (ok) { try { sessionStorage.setItem("zcPaketOturum", "1"); localStorage.removeItem("zcPaketHata"); } catch (e) { } cizHazir(); return; }
+    if (ok) {
+      const yk = await turet($("#ka").value, $("#ks").value, YTUZ); // sunucunun doğruladığı yönetim anahtarı (şifreden ayrı türetilir)
+      try { sessionStorage.setItem("zcPaketOturum", "1"); sessionStorage.setItem("zcYonetim", yk); localStorage.removeItem("zcPaketHata"); } catch (e) { }
+      cizHazir(); return;
+    }
     let n = 0; try { n = (+localStorage.getItem("zcPaketHata") || 0) + 1; localStorage.setItem("zcPaketHata", n); if (n >= 5) { localStorage.setItem("zcPaketKilit", Date.now() + 60000 * Math.min(30, 2 ** (n - 5))); } } catch (e) { }
     $("#gd").textContent = "Kullanıcı adı ya da şifre yanlış.";
   };
@@ -139,10 +151,73 @@ function cizKurulum() {
 }
 
 let sonDosya = null;
+function sekmeler(hangi) {
+  return `<div class="sekme"><button class="${hangi === "paket" ? "" : "ikincil"}" id="sPaket">Paylaşım paketi</button><button class="${hangi === "kilit" ? "" : "ikincil"}" id="sKilit">Kilit yönetimi</button></div>`;
+}
+function sekmeBagla() { $("#sPaket").onclick = cizHazir; $("#sKilit").onclick = cizKilit; }
 function cizHazir() {
-  ana.innerHTML = `<div class="kart"><h1>Paylaşım paketi</h1><p class="soluk">Arkadaşına göndereceğin paketi buradan hazırla. Program bilgisayarındaki "Paylaşım paketi" ile aynıdır: en güncel sürüm, sadece o kişiye özel. Her arkadaşın için ayrı paket hazırla; paket 7 gün içinde açılmalı.</p>
+  ana.innerHTML = sekmeler("paket") + `<div class="kart"><h1>Paylaşım paketi</h1><p class="soluk">Arkadaşına göndereceğin paketi buradan hazırla. Program bilgisayarındaki "Paylaşım paketi" ile aynıdır: en güncel sürüm, sadece o kişiye özel. Her arkadaşın için ayrı paket hazırla; paket 7 gün içinde açılmalı.</p>
     <button id="yap">Paketi hazırla</button><div id="durum"></div></div>`;
   $("#yap").onclick = olustur;
+  sekmeBagla();
+}
+
+// ---------- Kilit yönetimi (sunucu her istekte yönetim anahtarını doğrular) ----------
+let kural = null;
+async function yonetim(islem, cihaz) {
+  if (!kural) kural = await (await fetch(DEPO + "kurallar.json?t=" + Date.now(), { cache: "no-store" })).json();
+  let anahtar = ""; try { anahtar = sessionStorage.getItem("zcYonetim") || ""; } catch (e) { }
+  const r = await fetch(kural.sosyalUrl.replace(/\/$/, "") + "/rest/v1/rpc/yonetim", { method: "POST",
+    headers: { "Content-Type": "application/json", apikey: kural.sosyalAnon, Authorization: "Bearer " + kural.sosyalAnon },
+    body: JSON.stringify({ p_anahtar: anahtar, p_islem: islem, p_cihaz: cihaz || null }) });
+  if (!r.ok) throw new Error("sunucuya ulaşılamadı");
+  return r.json();
+}
+const tarihYaz = t => { try { return new Date(t).toLocaleString("tr-TR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (e) { return ""; } };
+const kodRe = /^ZC-[2-9A-Z]{4}-[2-9A-Z]{4}$/;
+async function cizKilit(not) {
+  let anahtar = ""; try { anahtar = sessionStorage.getItem("zcYonetim") || ""; } catch (e) { }
+  if (!anahtar) { try { sessionStorage.removeItem("zcPaketOturum"); } catch (e) { } cizGiris(); return; }
+  ana.innerHTML = sekmeler("kilit") + `<div class="kart"><p class="soluk">Yükleniyor…</p></div>`; sekmeBagla();
+  let d; try { d = await yonetim("liste"); } catch (e) { ana.innerHTML = sekmeler("kilit") + `<div class="kart"><p class="hata">Sunucuya ulaşılamadı; tekrar dene.</p><button id="yen">Yenile</button></div>`; sekmeBagla(); $("#yen").onclick = () => cizKilit(); return; }
+  if (d.hata === "kurulmadi") {
+    const ozet = await sha256(anahtar);
+    const satir = `select yonetim_kur('${ozet}');`;
+    ana.innerHTML = sekmeler("kilit") + `<div class="kart"><h2>İlk kurulum</h2><p class="soluk">Supabase SQL Editor'de yeni bir sekme aç, aşağıdaki satırı yapıştır ve Run'a bas. Sekmeyi kaydetmene gerek yok. Sonra buraya dönüp Yenile'ye bas.</p>
+      <input readonly id="kurS" value="${esc(satir)}" style="font-size:12px"><button id="kurK">Kopyala</button><button class="ikincil" id="yen">Yenile</button></div>`;
+    sekmeBagla();
+    $("#kurK").onclick = async () => { try { await navigator.clipboard.writeText(satir); $("#kurK").textContent = "Kopyalandı ✓"; } catch (e) { $("#kurS").select(); } };
+    $("#yen").onclick = () => cizKilit();
+    return;
+  }
+  if (d.hata) {
+    const m = { yetki: "Bu hesap sunucudaki yönetim hesabıyla eşleşmiyor.", cok_deneme: "Çok fazla hatalı deneme; bir saat sonra tekrar dene." }[d.hata] || "Bir hata oldu.";
+    ana.innerHTML = sekmeler("kilit") + `<div class="kart"><p class="hata">${esc(m)}</p></div>`; sekmeBagla(); return;
+  }
+  const kil = d.kilitli || [], tal = (d.talepler || []), bek = tal.filter(x => x.durum === "bekliyor"), acik = d.acik || [];
+  const durumAd = { paylasan: "paketi paylaşan", kopya: "paketi sonradan açan" };
+  ana.innerHTML = sekmeler("kilit") + `
+    <div class="kart"><div class="ozet"><div><b>${kil.length}</b><span>kilitli cihaz</span></div><div><b>${bek.length}</b><span>bekleyen talep</span></div><div><b>${acik.length}</b><span>açılmış cihaz</span></div></div>
+      ${not ? `<p class="${not.ok ? "ok" : "hata"}" style="margin-top:10px">${esc(not.m)}</p>` : ""}
+      <input id="kod" placeholder="ZC-XXXX-XXXX" maxlength="12" autocomplete="off" spellcheck="false" style="text-transform:uppercase;font-weight:700;letter-spacing:1px">
+      <div class="iki"><button id="ac">Kilidi aç</button><button class="tehlike" id="kapat">Kilitle</button></div>
+      <button class="ikincil" id="yen">Kilitlileri sorgula / yenile</button></div>
+    <div class="kart"><h2>Bekleyen talepler</h2>${bek.length ? bek.map(t => `<div class="satir"><div><b class="kod">${esc(t.cihaz)}</b><div class="soluk">${esc(tarihYaz(t.t))}${t.iletisim ? " · Discord: " + esc(t.iletisim) : ""}</div>${t.aciklama ? `<div>${esc(t.aciklama)}</div>` : ""}</div><div class="dugmeler"><button data-ac="${esc(t.cihaz)}">Aç</button><button class="ikincil" data-red="${esc(t.cihaz)}">Reddet</button></div></div>`).join("") : `<p class="soluk">Bekleyen talep yok.</p>`}</div>
+    <div class="kart"><h2>Kilitli cihazlar</h2>${kil.length ? kil.map(k => `<div class="satir"><div><b class="kod">${esc(k.cihaz)}</b><div class="soluk">${esc(durumAd[k.durum] || k.durum)} · son ${esc(tarihYaz(k.son))}</div></div><div class="dugmeler"><button data-ac="${esc(k.cihaz)}">Aç</button></div></div>`).join("") : `<p class="soluk">Kilitli cihaz yok.</p>`}</div>
+    <div class="kart"><h2>Açılmış cihazlar</h2>${acik.length ? acik.map(k => `<div class="satir"><div><b class="kod">${esc(k.cihaz)}</b><div class="soluk">${esc(tarihYaz(k.t))}</div></div><div class="dugmeler"><button class="tehlike" data-kap="${esc(k.cihaz)}">Kilitle</button></div></div>`).join("") : `<p class="soluk">Açılmış cihaz yok.</p>`}</div>`;
+  sekmeBagla();
+  const yap = async (islem, kod) => {
+    kod = String(kod || "").trim().toUpperCase();
+    if (!kodRe.test(kod)) { cizKilit({ ok: false, m: "Kod geçersiz; ZC-XXXX-XXXX biçiminde olmalı." }); return; }
+    try { const r = await yonetim(islem, kod); cizKilit(r.hata ? { ok: false, m: "Olmadı: " + r.hata } : { ok: true, m: (islem === "ac" ? "Açıldı: " : islem === "kapat" ? "Kilitlendi: " : "Reddedildi: ") + kod + (islem === "ac" ? " (program açıksa 10 dakika içinde açılır)" : "") }); }
+    catch (e) { cizKilit({ ok: false, m: "Sunucuya ulaşılamadı." }); }
+  };
+  $("#ac").onclick = () => yap("ac", $("#kod").value);
+  $("#kapat").onclick = () => yap("kapat", $("#kod").value);
+  $("#yen").onclick = () => cizKilit();
+  ana.querySelectorAll("[data-ac]").forEach(b => b.onclick = () => yap("ac", b.dataset.ac));
+  ana.querySelectorAll("[data-red]").forEach(b => b.onclick = () => yap("reddet", b.dataset.red));
+  ana.querySelectorAll("[data-kap]").forEach(b => b.onclick = () => yap("kapat", b.dataset.kap));
 }
 async function olustur() {
   const b = $("#yap"), dz = $("#durum");
