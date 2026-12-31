@@ -1,6 +1,6 @@
 {
-  "version": "2.9.3",
+  "version": "2.9.4",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "163650f994ef36f1c6111bf4f463c7c912020564732827b6e601a1d350dfc30c",
-  "notes": "Klipler: kendi sesin de konuşmalarla birlikte klibe kaydediliyor. Konuşma seslerini kapattığında hem arkadaşlarının hem senin sesin gidiyor; oyun ve müzik sesi olduğu gibi kalıyor."
+  "sha256": "be46c9b9406b54a243744b84e3b8cc63212b4c32a1b5064fd39fbe95792d64a5",
+  "notes": "Klipler: oyun ve müzik, arkadaşlarının sesi ve kendi sesin artık ayrı ayrı kaydediliyor. Her klipte arkadaşlarının sesini ve kendi sesini ayrı ayrı açıp kapatabilirsin; oyun ve müzik sesi olduğu gibi kalıyor."
 }
