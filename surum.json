@@ -1,6 +1,6 @@
 {
-  "version": "2.9.2",
+  "version": "2.9.3",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "733d0a1ec32f775d1fe0dfd048d62cb586bed227cc058ac5a7d658966fd4fa9e",
-  "notes": "Klipler: Discord konuşmaları artık ayrı kaydediliyor. Her klipte konuşma seslerini tek tuşla kapatıp açabilirsin; oyun ve müzik sesi olduğu gibi kalır. Paylaştığın klipte de seçtiğin ses gider. Yeni kliplerin konuşmasız başlaması için Klipler sayfasında ayar var. (Windows 11 gerekir.)"
+  "sha256": "163650f994ef36f1c6111bf4f463c7c912020564732827b6e601a1d350dfc30c",
+  "notes": "Klipler: kendi sesin de konuşmalarla birlikte klibe kaydediliyor. Konuşma seslerini kapattığında hem arkadaşlarının hem senin sesin gidiyor; oyun ve müzik sesi olduğu gibi kalıyor."
 }
