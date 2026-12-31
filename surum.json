@@ -1,6 +1,6 @@
 {
-  "version": "2.9.9",
+  "version": "2.9.10",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "2e6e7376c4eb5a918a93fd13ca1af9b801bdd31d49dfd6d04637a8df5a8fb403",
-  "notes": "Puanlar artık maçın kendi içinden ve rolüne göre hesaplanıyor: koridor rakibine göre altın, CS ve hasar farkın, takımındaki kill katılımı ve hasar payın, ön hatta üstüne aldığın hasar, destekte görüş ve kontrol, ormanda ejder ve baron, ölümlerin de takım ortalamasına göre. Böylece tanklar, destekler ve taşıyıcılar eşit şartlarda yarışıyor; maçın uzunluğu puanı şişirmiyor."
+  "sha256": "7def84591427afaf4cfbf5d2dbbe9ad220db1a76bfe3b05cf3d10a0154075bc2",
+  "notes": "Kullanılamayan kopyalarda artık bilgisayara özel bir cihaz kodu görünüyor. Bir hata olduğunu düşünüyorsan bu kodla sitemizden talep gönderebilirsin; talep onaylanınca program birkaç dakika içinde kendiliğinden açılır."
 }
