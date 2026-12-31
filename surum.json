@@ -1,6 +1,6 @@
 {
-  "version": "2.9.11",
+  "version": "2.9.12",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ad1c34b04fd7cf01e7302ab854097486d6344478662a574b79bd32d5d8ffc202",
-  "notes": "Telefondan kontrol: lobi kurabilir, çevrimiçi arkadaşlarını davet edebilir, rollerini seçip sıraya girebilir ve lobiden çıkabilirsin. Şampiyon listesinin telefonda boş kalması ve takım görünümünün bozulması düzeltildi."
+  "sha256": "9e642bf87f46fd91acf8d5011dd8b6734684ce087e1f73a67e142d59e92e13c9",
+  "notes": "Telefondan kontrol: lobi kurarken istemcide o an açık olan bütün modlar (ARAM, Şamata, Tam Gaz vb.) görünüyor; açık olmayan bir mod seçilemiyor. Sıra arama ekranı telefonda daha hızlı açılıyor ve geçen süre istemciyle aynı gösteriliyor."
 }
