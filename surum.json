@@ -1,6 +1,6 @@
 {
-  "version": "2.9.15",
+  "version": "2.9.16",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c7bfb5c03c311119afc6fc33856673deeb58126ee392da7cdd4b8044e47daffc",
-  "notes": "Oyun içi müzik paneli ve panele fareyle tıklama artık açık geliyor."
+  "sha256": "588f604dd014dfa5d9a3f51e8cc3d9bb7169bdd257e4ba8e4ffb0e7424d995de",
+  "notes": "Telefondan kontrol: şampiyon seçiminde arama, işaretleme, kilitleme, rün ve büyü seçimi daha düzgün çalışıyor; takım arkadaşların seçim yaparken ekran bozulmuyor."
 }

@@ -183,6 +183,7 @@ function ciz() {
   const d = durum, f = d.faz;
   if (f === "ReadyCheck" && d.rc) return cizKabul(ana, d);
   if (f === "ChampSelect" && d.cs) return cizSecim(ana, d);
+  if ($("#csUst")) { ana.innerHTML = ""; secili = 0; arama = ""; }
   let h = "";
   if (f === "Matchmaking") {
     const a = d.ara || {};
@@ -254,47 +255,70 @@ function cizSecim(ana, d) {
   const banlar = (cs.banlar || []).filter(Boolean).map(c => `<img src="${simge(c)}" alt="">`).join("");
   const benim = (cs.takim || []).find(p => p.ben) || {};
   const kilitli = !(cs.sira || []).some(x => x.tur === "pick");
-  let h = `<div class="kart"><div class="ust"><h2 style="margin:0">${esc(fazAd)}</h2><span class="rozet ${aktif ? "sen" : ""}" data-geri="${durumAn / 1000 + (cs.kalan || 0) / 1000}">${Math.ceil((cs.kalan || 0) / 1000)}</span></div>
+  // Ekran üç parça: üst (takımlar, süre), şampiyon listesi, rün ve büyüler. Her parça yalnız kendi bilgisi
+  // değişince yeniden çizilir: biri şampiyon ararken ya da rün seçerken takım arkadaşı bir şey yapınca
+  // arama kutusu, kaydırma ve açık seçim kutusu bozulmasın.
+  if (!$("#csUst")) { ana.innerHTML = `<div id="csUst"></div><div id="csSec"></div><div id="csRun"></div>`; ana._imza = {}; }
+  const parca = (id, imza, html, bagla) => { if (ana._imza[id] === imza) return; ana._imza[id] = imza; $("#" + id).innerHTML = html; if (bagla) bagla(); };
+  const dd = [DD.v, Object.keys(DD.sampiyon).length, Object.keys(DD.buyu).length];
+  parca("csUst", JSON.stringify([cs.faz, !!aktif, aktif && aktif.tur, cs.takim, cs.rakip, cs.banlar, Math.round((durumAn + (cs.kalan || 0)) / 1000), dd]),
+    `<div class="kart"><div class="ust"><h2 style="margin:0">${esc(fazAd)}</h2><span class="rozet ${aktif ? "sen" : ""}" data-geri="${durumAn / 1000 + (cs.kalan || 0) / 1000}">${Math.ceil((cs.kalan || 0) / 1000)}</span></div>
     <div class="takim">${takim}</div>${rakip.replace(/<div><span class="bos"><\/span><\/div>/g, "").length ? `<div class="kucuk soluk">${T("Rakipler", "Enemies")}</div><div class="takim">${rakip}</div>` : ""}
-    ${banlar ? `<div class="kucuk soluk" style="margin-top:6px">${T("Banlar", "Bans")}</div><div class="banlar">${banlar}</div>` : ""}</div>`;
+    ${banlar ? `<div class="kucuk soluk" style="margin-top:6px">${T("Banlar", "Bans")}</div><div class="banlar">${banlar}</div>` : ""}</div>`);
+  // şampiyon seçimi
+  let secH = "", liste = [], yok = new Set();
   if (tur && !(kilitli && tur === "pick")) {
-    const liste = tur === "ban" ? cs.banlanabilir : cs.secilebilir;
-    const yok = new Set([...(cs.banlar || []), ...(cs.rakip || []), ...(cs.takim || []).filter(p => !p.ben).map(p => p.c)].filter(Boolean));
+    liste = tur === "ban" ? cs.banlanabilir : cs.secilebilir;
+    yok = new Set([...(cs.banlar || []), ...(cs.rakip || []), ...(cs.takim || []).filter(p => !p.ben).map(p => p.c)].filter(Boolean));
+  }
+  const secAnahtar = JSON.stringify([tur, kilitli, !!aktif, aktif && aktif.id, liste, [...yok], benim.c, dd]);
+  if (ana._imza.csSec !== secAnahtar) { // bölüm yeniden kurulacaksa (tur değişti vb.) önceki seçim/arama yerinde kalır
+    if (ana._imza.csSecTur !== tur) { secili = 0; arama = ""; }
+    ana._imza.csSecTur = tur;
+  }
+  if (tur && !(kilitli && tur === "pick")) {
     const ids = (liste && liste.length ? liste : Object.keys(DD.sampiyon).map(Number)).filter(id => DD.sampiyon[id]).sort((a, b) => sAd(a).localeCompare(sAd(b), EN ? "en" : "tr"));
     const mevcut = (aktif || bekleyenSira || {}).c || 0;
     if (!secili && mevcut) secili = mevcut;
-    h += `<div class="kart"><div class="ust"><h2 style="margin:0">${tur === "ban" ? T("Ban seç", "Choose a ban") : T("Şampiyon seç", "Choose a champion")}</h2>${secili ? `<span class="rozet">${esc(sAd(secili))}</span>` : ""}</div>
-      <input type="search" id="ara" placeholder="${T("Ara…", "Search…")}" value="${esc(arama)}">
+    secH = `<div class="kart"><div class="ust"><h2 style="margin:0">${tur === "ban" ? T("Ban seç", "Choose a ban") : T("Şampiyon seç", "Choose a champion")}</h2><span class="rozet" id="seciliAd">${secili ? esc(sAd(secili)) : ""}</span></div>
+      <input type="search" id="sAra" placeholder="${T("Ara…", "Search…")}" value="${esc(arama)}" autocomplete="off">
       ${ids.length ? "" : `<p class="soluk kucuk">${T("Şampiyon listesi yükleniyor…", "Loading champions…")}</p>`}
       <div class="izgara" id="izgara">${ids.map(id => `<button data-c="${id}" class="${id === secili ? "sec" : ""} ${yok.has(id) ? "yok" : ""}"><img loading="lazy" src="${simge(id)}" alt=""><span>${esc(sAd(id))}</span></button>`).join("")}</div>
       <div class="alt"><div class="iki"><button id="isaret" ${secili ? "" : "disabled"}>${T("İşaretle", "Hover")}</button><button class="${tur === "ban" ? "kirmizi" : "altin"}" id="kilitle" ${secili && aktif ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button></div>
       ${!aktif ? `<p class="soluk kucuk" style="margin:8px 0 0;text-align:center">${T("Sıra gelince kilitleyebilirsin; şimdi işaretleyebilirsin.", "You can lock in on your turn; you can hover now.")}</p>` : ""}</div></div>`;
   } else if (kilitli && benim.c) {
-    h += `<div class="kart"><h2>✓ ${esc(sAd(benim.c))}</h2><p class="soluk kucuk">${T("Şampiyonun kilitlendi.", "Your champion is locked in.")}</p></div>`;
+    secH = `<div class="kart"><h2>✓ ${esc(sAd(benim.c))}</h2><p class="soluk kucuk">${T("Şampiyonun kilitlendi.", "Your champion is locked in.")}</p></div>`;
   }
-  // rün ve büyü
+  const kay = $("#izgara") ? $("#izgara").scrollTop : 0, odak = document.activeElement && document.activeElement.id === "sAra";
+  parca("csSec", secAnahtar, secH, () => {
+    const iz = $("#izgara");
+    if (!iz) return;
+    iz.scrollTop = kay;
+    const norm = t => t.toLocaleLowerCase(EN ? "en" : "tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s'.&]/g, "");
+    const suz = () => { const q = norm(arama); iz.querySelectorAll("button").forEach(b => { const c = +b.dataset.c, x = DD.sampiyon[c] || {}; b.style.display = !q || norm(x.ad || "").includes(q) || norm(x.id || "").includes(q) ? "" : "none"; }); };
+    suz();
+    const ar = $("#sAra"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
+    iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#isaret").disabled = false; $("#kilitle").disabled = !aktif; $("#seciliAd").textContent = sAd(secili); };
+    $("#isaret").onclick = async () => { if (!secili) return; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili }); if (s.ok) bildir(T("İşaretlendi: ", "Hovered: ") + sAd(secili)); };
+    $("#kilitle").onclick = async () => { if (!secili) return; const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; } else k.disabled = false; };
+  });
+  // rün ve büyü: biri seçim kutusunu kullanırken yeniden çizme
   const mod = cs.harita === 12 ? "ARAM" : "CLASSIC";
   const buyuler = Object.entries(DD.buyu).filter(([, b]) => b.mod.includes(mod)).sort((a, b) => a[1].ad.localeCompare(b[1].ad));
-  const bsec = (n, v) => `<select data-b="${n}">${buyuler.map(([k, b]) => `<option value="${k}" ${+k === v ? "selected" : ""}>${esc(b.ad)}</option>`).join("")}</select>`;
-  h += `<div class="kart"><h2>${T("Rün ve büyüler", "Runes & spells")}</h2>${(cs.runler || []).length ? `<select id="run">${cs.runler.map(r => `<option value="${r.id}" ${r.s ? "selected" : ""}>${esc(r.ad)}</option>`).join("")}</select>` : ""}
-    ${buyuler.length ? `<div class="buyuler">${bsec(1, cs.buyu[0])}${bsec(2, cs.buyu[1])}</div>` : ""}</div>`;
-  // yalnız değişince yeniden çiz: kaydırma ve arama kutusu yerinde kalsın
-  const imza = JSON.stringify([d, secili, DD.v, Object.keys(DD.sampiyon).length, Object.keys(DD.buyu).length]);
-  if (imza === sonCiz && $("#izgara")) return;
-  const kay = $("#izgara") ? $("#izgara").scrollTop : 0, odak = document.activeElement && document.activeElement.id === "ara";
-  sonCiz = imza; ana.innerHTML = h;
-  const iz = $("#izgara");
-  if (iz) {
-    iz.scrollTop = kay;
-    const suz = () => { const q = arama.toLocaleLowerCase(EN ? "en" : "tr").replace(/[\s'.]/g, ""); iz.querySelectorAll("button").forEach(b => { const ad = sAd(+b.dataset.c).toLocaleLowerCase(EN ? "en" : "tr").replace(/[\s'.]/g, ""); b.style.display = !q || ad.includes(q) ? "" : "none"; }); };
-    suz();
-    const ar = $("#ara"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
-    iz.onclick = async e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#isaret").disabled = false; const k = $("#kilitle"); if (aktif) k.disabled = false; const rz = $(".kart:nth-child(2) .rozet"); if (rz) rz.textContent = sAd(secili); };
-    $("#isaret").onclick = async () => { if (!secili) return; await komut(tur === "ban" ? "ban" : "sec", { c: secili }); };
-    $("#kilitle").onclick = async () => { if (!secili) return; const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { secili = 0; arama = ""; } else k.disabled = false; };
-  }
-  const run = $("#run"); if (run) run.onchange = () => komut("run", { sayfa: +run.value });
-  document.querySelectorAll("[data-b]").forEach(s => s.onchange = () => { const b1 = +document.querySelector('[data-b="1"]').value, b2 = +document.querySelector('[data-b="2"]').value; komut("buyu", { b1, b2 }); });
+  const bsec = (n, v) => `<select data-b="${n}">${v && !buyuler.some(([k]) => +k === v) ? `<option value="${v}" selected>${esc((DD.buyu[v] || {}).ad || "?")}</option>` : ""}${buyuler.map(([k, b]) => `<option value="${k}" ${+k === v ? "selected" : ""}>${esc(b.ad)}</option>`).join("")}</select>`;
+  const runOdak = document.activeElement && document.activeElement.closest && document.activeElement.closest("#csRun");
+  if (!runOdak) parca("csRun", JSON.stringify([cs.runler, cs.buyu, mod, dd]),
+    `<div class="kart"><h2>${T("Rün ve büyüler", "Runes & spells")}</h2>${(cs.runler || []).length ? `<select id="run">${cs.runler.map(r => `<option value="${r.id}" ${r.s ? "selected" : ""}>${esc(r.ad)}</option>`).join("")}</select>` : `<p class="soluk kucuk">${T("Rün sayfası bulunamadı.", "No rune pages found.")}</p>`}
+    ${buyuler.length ? `<div class="buyuler">${bsec(1, cs.buyu[0])}${bsec(2, cs.buyu[1])}</div>` : ""}</div>`, () => {
+      const run = $("#run"); if (run) run.onchange = async () => { const s = await komut("run", { sayfa: +run.value }); if (s.ok) bildir(T("Rün sayfası değişti.", "Rune page changed.")); run.blur(); };
+      document.querySelectorAll("[data-b]").forEach(x => x.onchange = async () => {
+        const s1 = document.querySelector('[data-b="1"]'), s2 = document.querySelector('[data-b="2"]');
+        let b1 = +s1.value, b2 = +s2.value;
+        if (b1 === b2) { b1 = x.dataset.b === "1" ? b1 : cs.buyu[1]; b2 = x.dataset.b === "1" ? cs.buyu[0] : b2; } // aynısı seçilince yer değiştir (istemcideki gibi)
+        s1.value = b1; s2.value = b2;
+        const s = await komut("buyu", { b1, b2 }); if (s.ok) bildir(T("Büyüler değişti.", "Spells changed.")); x.blur();
+      });
+    });
 }
 
 // geri sayımlar saniyede bir yerinde güncellenir (yeniden çizmeden)
