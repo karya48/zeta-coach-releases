@@ -1,6 +1,6 @@
 {
-  "version": "2.9.8",
+  "version": "2.9.9",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d0a1f1fde22b968d29ff1613f9e828ef3e5b2bdf9f90f91a51eeffe111286714",
-  "notes": "Müzik paneli: küçültülünce logo yerine çalan şarkının kapak fotoğrafı görünüyor. Şarkı çalarken köşede yeşil nokta duruyor; kapak yoksa logo görünmeye devam ediyor."
+  "sha256": "2e6e7376c4eb5a918a93fd13ca1af9b801bdd31d49dfd6d04637a8df5a8fb403",
+  "notes": "Puanlar artık maçın kendi içinden ve rolüne göre hesaplanıyor: koridor rakibine göre altın, CS ve hasar farkın, takımındaki kill katılımı ve hasar payın, ön hatta üstüne aldığın hasar, destekte görüş ve kontrol, ormanda ejder ve baron, ölümlerin de takım ortalamasına göre. Böylece tanklar, destekler ve taşıyıcılar eşit şartlarda yarışıyor; maçın uzunluğu puanı şişirmiyor."
 }
