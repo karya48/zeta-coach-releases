@@ -1,6 +1,6 @@
 {
-  "version": "2.9.13",
+  "version": "2.9.14",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "222252b1b23a64d8d196aa3236bef1f308f1d038101adbc418256cb5340c3944",
-  "notes": "Müzik paneli: çalma listesi açılırken Spotify'ın uzun süre öne geçip oyunun odağını alması düzeltildi; liste okunamazsa program boşuna beklemiyor."
+  "sha256": "445ff43a04a14f6929b0757d4cd17a43508aed479bcb61a91b5ae0b568fbf5e2",
+  "notes": "Müzik paneli: çalan şarkının kapağı artık boş görünmüyor; küçültülen kapak, panelin bulunduğu yerin ortasında duruyor."
 }
