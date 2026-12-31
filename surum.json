@@ -1,6 +1,6 @@
 {
-  "version": "2.9.1",
+  "version": "2.9.2",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "343d014ba3d95afd531a571c408c9b18c358c97fc0e11e240c25798b02fe9d60",
-  "notes": "Puanlar: tabloda dönemin en iyi maçların sayılıyor (günlük 5, haftalık 15, aylık 40); puan oynadığın hesabın ligine göre çarpılıyor; 30. seviyenin altındaki hesaplar sayılmıyor."
+  "sha256": "733d0a1ec32f775d1fe0dfd048d62cb586bed227cc058ac5a7d658966fd4fa9e",
+  "notes": "Klipler: Discord konuşmaları artık ayrı kaydediliyor. Her klipte konuşma seslerini tek tuşla kapatıp açabilirsin; oyun ve müzik sesi olduğu gibi kalır. Paylaştığın klipte de seçtiğin ses gider. Yeni kliplerin konuşmasız başlaması için Klipler sayfasında ayar var. (Windows 11 gerekir.)"
 }
