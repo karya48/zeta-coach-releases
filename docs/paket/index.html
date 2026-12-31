@@ -18,6 +18,9 @@
   button, a.dugme { display:block; width:100%; font:inherit; font-weight:700; border:0; border-radius:12px; padding:16px; background:var(--altin); color:#1a1408; text-align:center; text-decoration:none; margin-top:10px; }
   button.ikincil, a.ikincil { background:#1c2330; color:var(--yazi); }
   button:disabled { opacity:.5; }
+  .giris { text-align:center; padding:28px 20px; margin-top:12vh; }
+  .giris img { width:56px; height:56px; margin-bottom:8px; }
+  .giris h1 { margin-bottom:14px; }
   input { display:block; width:100%; font:inherit; padding:14px; border-radius:12px; border:1px solid var(--cizgi); background:#0c1016; color:var(--yazi); margin-top:10px; }
   .cubuk { height:8px; background:#1c2330; border-radius:99px; overflow:hidden; margin:12px 0 4px; }
   .cubuk i { display:block; height:100%; width:0; background:var(--altin); transition:width .2s; }
@@ -98,7 +101,7 @@ async function turet(ad, sifre, tuz) {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 function kilitKalan() { try { const t = +localStorage.getItem("zcPaketKilit") || 0; return Math.max(0, Math.ceil((t - Date.now()) / 1000)); } catch (e) { return 0; } }
 function cizGiris() {
-  ana.innerHTML = `<div class="kart"><h1>Giriş</h1><p class="soluk">Devam etmek için kullanıcı adını ve şifreni yaz.</p>
+  ana.innerHTML = `<div class="kart giris"><img src="/logo.png" alt=""><h1>Giriş</h1>
     <form id="gf"><input id="ka" autocomplete="username" placeholder="Kullanıcı adı" required>
     <input id="ks" type="password" autocomplete="current-password" placeholder="Şifre" required>
     <button id="gb">Giriş yap</button></form><p id="gd" class="hata"></p></div>`;
@@ -115,20 +118,22 @@ function cizGiris() {
   };
 }
 function cizKurulum() {
-  ana.innerHTML = `<div class="kart"><h1>Kullanıcı adı ve şifre belirle</h1><p class="soluk">Bu sayfaya bundan sonra yalnız bu bilgilerle girilecek. Şifreni kimseye (Claude dahil) yazma; aşağıdaki kodu oluştur ve yalnız <b>kodu</b> Claude'a gönder. Şifre en az 10 karakter olmalı.</p>
+  ana.innerHTML = `<div class="kart giris"><img src="/logo.png" alt=""><h1>Hesap oluştur</h1>
     <form id="kf"><input id="ya" autocomplete="username" placeholder="Kullanıcı adı" required minlength="3">
-    <input id="ys" type="password" autocomplete="new-password" placeholder="Şifre (en az 10 karakter)" required minlength="10">
+    <input id="ys" type="password" autocomplete="new-password" placeholder="Şifre" required minlength="10">
     <input id="ys2" type="password" autocomplete="new-password" placeholder="Şifre (tekrar)" required minlength="10">
-    <button id="kb">Kodu oluştur</button></form><div id="kd"></div></div>`;
+    <button id="kb">Oluştur</button></form><div id="kd"></div></div>`;
   $("#kf").onsubmit = async e => {
     e.preventDefault();
     const d = $("#kd");
     if ($("#ys").value !== $("#ys2").value) { d.innerHTML = `<p class="hata">Şifreler aynı değil.</p>`; return; }
-    $("#kb").disabled = true; d.innerHTML = `<p class="soluk">Hazırlanıyor…</p>`;
+    if ($("#ys").value.length < 10) { d.innerHTML = `<p class="hata">Şifre en az 10 karakter olmalı.</p>`; return; }
+    $("#kb").disabled = true; d.innerHTML = "";
     const tuz = hex(crypto.getRandomValues(new Uint8Array(16)));
     const kod = "zc1:" + tuz + ":" + (await turet($("#ya").value, $("#ys").value, tuz));
     $("#kb").disabled = false;
-    d.innerHTML = `<p class="ok">Kod hazır. Bunu Claude'a gönder (şifren bu kodda yok):</p><input id="kod" readonly value="${esc(kod)}" style="width:100%;font-size:13px"><button class="ikincil" id="kk">Kodu kopyala</button>`;
+    $("#kf").hidden = true;
+    d.innerHTML = `<input id="kod" readonly value="${esc(kod)}" style="font-size:13px"><button id="kk">Kopyala</button>`;
     $("#kk").onclick = async () => { try { await navigator.clipboard.writeText(kod); $("#kk").textContent = "Kopyalandı ✓"; } catch (er) { $("#kod").select(); } };
   };
 }
