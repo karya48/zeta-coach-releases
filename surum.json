@@ -1,6 +1,6 @@
 {
-  "version": "2.8.6",
+  "version": "2.9.0",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5828eb498e414d44a4cf13828d314913f69184104ef577ad3c5fafa3c2cf6b9b",
-  "notes": "Müzik panelinde uzun çalma listelerinin bütün şarkıları baştan sona görünüyor ve aşağıdaki şarkılar da seçilebiliyor."
+  "sha256": "6c5c336cf3d782f98ded75480c6e7d74d985e9b865cb0ca4acb6a531e1899f4d",
+  "notes": "Yeni: Puanlar! Her maçtan önce metaya uygun bir koridor ve şampiyon görevi gelir; normal ve dereceli maçlarda oynayışına göre puan toplarsın, görevi tamamlarsan bonus kazanırsın.\nGünlük, haftalık ve aylık liderlik tabloları Türkiye saatiyle gece 00:00'da sıfırlanır. Bütün LoL hesaplarının puanları tek kişide toplanır.\nGörevini Ana Sayfa'da ve Şampiyon Seçimi'nde görebilirsin."
 }
