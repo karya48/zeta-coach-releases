@@ -1,6 +1,6 @@
 {
-  "version": "2.9.0",
+  "version": "2.9.1",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6c5c336cf3d782f98ded75480c6e7d74d985e9b865cb0ca4acb6a531e1899f4d",
-  "notes": "Yeni: Puanlar! Her maçtan önce metaya uygun bir koridor ve şampiyon görevi gelir; normal ve dereceli maçlarda oynayışına göre puan toplarsın, görevi tamamlarsan bonus kazanırsın.\nGünlük, haftalık ve aylık liderlik tabloları Türkiye saatiyle gece 00:00'da sıfırlanır. Bütün LoL hesaplarının puanları tek kişide toplanır.\nGörevini Ana Sayfa'da ve Şampiyon Seçimi'nde görebilirsin."
+  "sha256": "343d014ba3d95afd531a571c408c9b18c358c97fc0e11e240c25798b02fe9d60",
+  "notes": "Puanlar: tabloda dönemin en iyi maçların sayılıyor (günlük 5, haftalık 15, aylık 40); puan oynadığın hesabın ligine göre çarpılıyor; 30. seviyenin altındaki hesaplar sayılmıyor."
 }
