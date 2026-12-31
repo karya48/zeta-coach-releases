@@ -1,6 +1,6 @@
 {
-  "version": "2.9.12",
+  "version": "2.9.13",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9e642bf87f46fd91acf8d5011dd8b6734684ce087e1f73a67e142d59e92e13c9",
-  "notes": "Telefondan kontrol: lobi kurarken istemcide o an açık olan bütün modlar (ARAM, Şamata, Tam Gaz vb.) görünüyor; açık olmayan bir mod seçilemiyor. Sıra arama ekranı telefonda daha hızlı açılıyor ve geçen süre istemciyle aynı gösteriliyor."
+  "sha256": "222252b1b23a64d8d196aa3236bef1f308f1d038101adbc418256cb5340c3944",
+  "notes": "Müzik paneli: çalma listesi açılırken Spotify'ın uzun süre öne geçip oyunun odağını alması düzeltildi; liste okunamazsa program boşuna beklemiyor."
 }
