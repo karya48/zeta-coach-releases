@@ -1,6 +1,6 @@
 {
-  "version": "2.9.16",
+  "version": "2.9.17",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "588f604dd014dfa5d9a3f51e8cc3d9bb7169bdd257e4ba8e4ffb0e7424d995de",
-  "notes": "Telefondan kontrol: şampiyon seçiminde arama, işaretleme, kilitleme, rün ve büyü seçimi daha düzgün çalışıyor; takım arkadaşların seçim yaparken ekran bozulmuyor."
+  "sha256": "429aa56c26bd21be1a24fe799035936fe248c7db881159b2b5a5df5b88cdd669",
+  "notes": "Telefondan kontrol: oyun modları kategorilere ayrıldı ve sayfanın tasarımı programla aynı görünüme kavuştu."
 }

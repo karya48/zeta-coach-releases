@@ -3,73 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#010a13">
+<meta name="theme-color" content="#0b0e14">
 <meta name="robots" content="noindex">
 <title>Zeta Coach · Telefon</title>
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-  /* Zeta Coach: koyu lacivert ve altın; kendi çizdiğimiz köşeli çerçeveler (LoL havası, Riot görseli yok) */
-  @font-face { font-family:"ZetaBaslik"; font-weight:700; font-display:swap; src:url(f/cinzel-latin-700-normal.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family:"ZetaBaslik"; font-weight:700; font-display:swap; src:url(f/cinzel-latin-ext-700-normal.woff2) format("woff2"); unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
-  :root { --bg:#010a13; --bg2:#091428; --kart:rgba(6,18,32,.92); --cizgi:#463714; --altin:#c8aa6e; --altin2:#f0e6d2; --altin3:#785a28; --yazi:#e6dcc8; --soluk:#8c8f98; --yesil:#0ac8b9; --kirmizi:#c24b4b; --kes:10px; }
+  /* Zeta Coach programıyla aynı renkler ve biçim: koyu paneller, ince çizgiler, altın vurgu */
+  :root { --bg:#07090d; --bg2:#0b0e14; --panel:#0f131b; --panel2:#141924; --line:#1d2431; --line2:#283143;
+    --yazi:#e8eaef; --soluk:#8a93a5; --dim:#5d6678; --altin:#c9a24b; --altin2:#f1d38c; --altin3:#8c6b25;
+    --yesil:#46d08a; --kirmizi:#ff6b6b; --r:14px; --ease:cubic-bezier(.2,.8,.2,1); }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-  body { margin:0; color:var(--yazi); font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 16px);
-    background:radial-gradient(120% 70% at 50% -10%, #12305a 0%, var(--bg2) 38%, var(--bg) 75%) fixed, var(--bg); min-height:100vh; }
-  h2, .baslik, header b { font-family:"ZetaBaslik",Georgia,serif; letter-spacing:.06em; }
+  body { margin:0; color:var(--yazi); font:15px/1.45 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif; -webkit-font-smoothing:antialiased;
+    padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 16px); min-height:100vh;
+    background:radial-gradient(110% 55% at 50% -12%, rgba(201,162,75,.10), transparent 60%) fixed, var(--bg); }
   header { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; position:sticky; top:0; z-index:5;
-    background:linear-gradient(#010a13f2,#010a13e0); border-bottom:1px solid transparent; border-image:linear-gradient(90deg,transparent,var(--altin3),var(--altin),var(--altin3),transparent) 1; }
-  header b { font-size:17px; color:var(--altin2); } header img { width:26px; height:26px; vertical-align:-7px; margin-right:8px; }
-  .nokta { display:inline-block; width:8px; height:8px; transform:rotate(45deg); background:var(--soluk); margin-right:7px; }
-  .nokta.ok { background:var(--yesil); box-shadow:0 0 8px var(--yesil); } .nokta.bekle { background:var(--altin); }
-  main { padding:14px 14px; }
-  .kart { position:relative; background:var(--kart); padding:16px; margin-bottom:12px;
-    clip-path:polygon(var(--kes) 0,calc(100% - var(--kes)) 0,100% var(--kes),100% calc(100% - var(--kes)),calc(100% - var(--kes)) 100%,var(--kes) 100%,0 calc(100% - var(--kes)),0 var(--kes));
-    box-shadow:inset 0 0 0 1px var(--cizgi), inset 0 1px 0 0 #c8aa6e55; }
-  .kart::before { content:""; position:absolute; left:18px; right:18px; top:0; height:2px; background:linear-gradient(90deg,transparent,var(--altin),transparent); }
-  h2 { margin:0 0 10px; font-size:17px; font-weight:700; text-transform:uppercase; color:var(--altin2); }
+    background:rgba(11,14,20,.92); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  header b { font-size:15px; font-weight:700; letter-spacing:3px; color:var(--altin2); display:flex; align-items:center; }
+  header img { width:28px; height:28px; margin-right:10px; filter:drop-shadow(0 2px 6px rgba(201,162,75,.3)); }
+  .nokta { display:inline-block; width:8px; height:8px; border-radius:50%; background:#2c3444; margin-right:7px; vertical-align:1px; }
+  .nokta.ok { background:var(--yesil); box-shadow:0 0 0 3px rgba(70,208,138,.18); } .nokta.bekle { background:var(--altin); box-shadow:0 0 0 3px rgba(201,162,75,.18); }
+  main { padding:14px; }
+  .kart { position:relative; background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:16px; margin-bottom:12px; }
+  h2 { margin:0 0 12px; font-size:16px; font-weight:650; color:#f3f4f7; letter-spacing:.1px; }
   .soluk { color:var(--soluk); } .kucuk { font-size:13px; }
-  button { font:inherit; font-weight:700; letter-spacing:.04em; border:0; padding:14px 16px; width:100%; color:var(--altin2); cursor:pointer;
-    background:linear-gradient(#1e2328,#141a20); box-shadow:inset 0 0 0 1px var(--altin3);
-    clip-path:polygon(8px 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,8px 100%,0 50%); }
-  button:active { filter:brightness(1.25); } button:disabled { opacity:.4; }
-  .kabul { font-family:"ZetaBaslik",Georgia,serif; font-size:24px; padding:22px; color:#04110f; text-transform:uppercase;
-    background:linear-gradient(#5ff2e6,#0ac8b9 55%,#078a80); box-shadow:inset 0 0 0 2px #cdfaf5, 0 0 24px #0ac8b966; animation:nabiz 1.4s ease-in-out infinite; }
-  @keyframes nabiz { 50% { filter:brightness(1.18); } }
-  .reddet { background:transparent; box-shadow:inset 0 0 0 1px #5b3a3a; color:#d9a3a3; margin-top:10px; font-weight:600; }
-  .altin { font-family:"ZetaBaslik",Georgia,serif; text-transform:uppercase; color:#1a1206; background:linear-gradient(#f0e6d2,#c8aa6e 55%,#785a28); box-shadow:inset 0 0 0 1px #fff3; }
-  .kirmizi { font-family:"ZetaBaslik",Georgia,serif; text-transform:uppercase; color:#fff; background:linear-gradient(#e06b6b,#a33a3a 60%,#6b2222); }
+  button { font:inherit; font-weight:600; border:1px solid var(--line2); border-radius:11px; padding:13px 16px; width:100%; color:var(--yazi); cursor:pointer;
+    background:var(--panel2); transition:border-color .15s, background-color .15s, transform .1s, filter .15s; }
+  button:active { transform:scale(.98); } button:disabled { opacity:.45; }
+  @media (hover:hover) { button:hover { border-color:var(--altin3); } }
+  .kabul { font-size:22px; font-weight:750; padding:20px; color:#06140c; letter-spacing:.5px; border:0;
+    background:linear-gradient(180deg,#6fe3a6,#2fb673); box-shadow:0 8px 28px rgba(70,208,138,.28), inset 0 1px 0 rgba(255,255,255,.35); animation:nabiz 1.4s ease-in-out infinite; }
+  @keyframes nabiz { 50% { filter:brightness(1.12); } }
+  .reddet { background:transparent; border-color:#3a2629; color:#f0a3a3; margin-top:10px; font-weight:600; }
+  .altin { color:#1b1305; border:1px solid #d4b25f; background:linear-gradient(180deg,#dcb865,#a8802f); font-weight:700; box-shadow:0 6px 20px rgba(201,162,75,.2); }
+  .kirmizi { color:#fff; border:1px solid #ff8d8d55; background:linear-gradient(180deg,#e86a6a,#b53c3c); font-weight:700; }
   .iki { display:flex; gap:8px; } .iki > * { flex:1; }
-  .sayac { font-family:"ZetaBaslik",Georgia,serif; font-size:52px; font-weight:700; text-align:center; margin:4px 0 14px; color:var(--altin2); text-shadow:0 0 18px #c8aa6e66; font-variant-numeric:tabular-nums; }
+  .sayac { font-size:54px; font-weight:700; text-align:center; margin:4px 0 14px; color:var(--altin2); font-variant-numeric:tabular-nums; letter-spacing:1px; }
   .ust { display:flex; justify-content:space-between; align-items:center; gap:10px; }
-  .rozet { min-width:42px; height:42px; display:grid; place-items:center; padding:0 8px; font-weight:800; color:var(--altin2); background:#0b1622;
-    clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%); box-shadow:inset 0 0 0 2px var(--altin3); white-space:nowrap; font-size:14px; }
-  .rozet.sen { color:#1a1206; background:linear-gradient(#f0e6d2,#c8aa6e); }
+  .rozet { min-width:40px; height:34px; display:grid; place-items:center; padding:0 10px; font-weight:700; color:var(--altin2); background:var(--panel2);
+    border:1px solid var(--line2); border-radius:999px; white-space:nowrap; font-size:14px; }
+  .rozet.sen { color:#1b1305; background:linear-gradient(180deg,#dcb865,#a8802f); border-color:#d4b25f; }
   .takim { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; margin:10px 0; max-width:380px; }
-  .takim div { text-align:center; font-size:11px; color:var(--soluk); text-transform:uppercase; letter-spacing:.04em; }
-  .takim img, .takim .bos { width:100%; aspect-ratio:1; display:block; object-fit:cover; background:#0b1622; box-shadow:inset 0 0 0 1px var(--cizgi); margin-bottom:3px; }
-  .takim .ben img, .takim .ben .bos { box-shadow:0 0 0 2px var(--altin), 0 0 12px #c8aa6e88; }
+  .takim div { text-align:center; font-size:11px; color:var(--soluk); letter-spacing:.03em; }
+  .takim img, .takim .bos { width:100%; aspect-ratio:1; display:block; object-fit:cover; background:var(--bg2); border:1px solid var(--line); border-radius:10px; margin-bottom:3px; }
+  .takim .ben img, .takim .ben .bos { border-color:var(--altin); box-shadow:0 0 0 2px rgba(201,162,75,.25); }
   .takim .niyet img { opacity:.45; filter:saturate(.6); }
-  .banlar { display:flex; gap:4px; flex-wrap:wrap; } .banlar img { width:28px; height:28px; filter:grayscale(1) brightness(.7); box-shadow:inset 0 0 0 1px #5b3a3a; }
-  input[type=search], select { width:100%; padding:12px 14px; border:0; background:#010a13; color:var(--yazi); font:inherit; box-shadow:inset 0 0 0 1px var(--altin3); }
-  input[type=search] { margin:8px 0 10px; } input[type=search]:focus, select:focus { outline:none; box-shadow:inset 0 0 0 1px var(--altin), 0 0 10px #c8aa6e44; }
+  .banlar { display:flex; gap:4px; flex-wrap:wrap; } .banlar img { width:28px; height:28px; border-radius:7px; filter:grayscale(1) brightness(.7); border:1px solid #3a2629; }
+  input[type=search], select { width:100%; padding:12px 14px; border:1px solid var(--line2); border-radius:11px; background:var(--bg2); color:var(--yazi); font:inherit; }
+  input[type=search] { margin:8px 0 10px; } input[type=search]:focus, select:focus { outline:none; border-color:var(--altin3); box-shadow:0 0 0 3px rgba(201,162,75,.15); }
   .izgara { display:grid; grid-template-columns:repeat(auto-fill,minmax(66px,1fr)); gap:8px; max-height:46vh; overflow:auto; padding:3px; }
-  .izgara button { padding:0; background:none; box-shadow:none; clip-path:none; position:relative; }
-  .izgara img { width:100%; aspect-ratio:1; display:block; box-shadow:inset 0 0 0 1px var(--cizgi); background:#0b1622; transition:transform .12s; }
+  .izgara button { padding:0; background:none; border:0; border-radius:0; position:relative; }
+  .izgara img { width:100%; aspect-ratio:1; display:block; border:1px solid var(--line); border-radius:12px; background:var(--bg2); transition:transform .12s; }
   .izgara span { display:block; font-size:10px; font-weight:600; color:var(--soluk); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; }
-  .izgara button.sec img { box-shadow:0 0 0 2px var(--altin), 0 0 14px #c8aa6eaa; transform:scale(1.04); }
+  .izgara button.sec img { border-color:var(--altin); box-shadow:0 0 0 2px rgba(201,162,75,.35); transform:scale(1.04); }
   .izgara button.sec span { color:var(--altin2); }
   .izgara button.yok { opacity:.3; pointer-events:none; filter:grayscale(1); }
-  .alt { position:sticky; bottom:0; background:linear-gradient(transparent,var(--kart) 30%); padding-top:14px; margin-top:6px; }
+  .alt { position:sticky; bottom:0; background:linear-gradient(transparent,var(--panel) 30%); padding-top:14px; margin-top:6px; }
   .buyuler { display:flex; gap:8px; margin-top:8px; } .buyuler > * { flex:1; }
   .liste { display:flex; flex-direction:column; gap:6px; margin-top:8px; }
-  .satir { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; background:#010a13cc; box-shadow:inset 0 0 0 1px var(--cizgi); }
-  .satir button { width:auto; padding:8px 16px; font-size:13px; }
-  .kuyruklar { display:grid; grid-template-columns:1fr 1fr; gap:8px; } .kuyruklar button { padding:14px 8px; font-size:14px; }
-  .bildirim { position:fixed; left:16px; right:16px; bottom:calc(env(safe-area-inset-bottom) + 16px); background:#0b1622; color:var(--altin2); padding:12px 14px; z-index:20; display:none; box-shadow:inset 0 0 0 1px var(--altin3), 0 6px 24px #000a; }
+  .satir { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; background:var(--bg2); border:1px solid var(--line); border-radius:11px; }
+  .satir button { width:auto; padding:8px 14px; font-size:13px; border-radius:9px; }
+  /* oyun modları: kategoriler açılır, modlar kart gibi */
+  .modlar { display:flex; flex-direction:column; gap:8px; }
+  .kat { border:1px solid var(--line); border-radius:13px; background:var(--bg2); overflow:hidden; transition:border-color .2s; }
+  .kat.acik { border-color:rgba(201,162,75,.45); background:linear-gradient(180deg,rgba(201,162,75,.07),transparent 70%), var(--bg2); }
+  .kat > button.katb { display:flex; align-items:center; gap:12px; background:none; border:0; border-radius:0; padding:14px; text-align:left; }
+  .katb .ik { width:38px; height:38px; flex:none; display:grid; place-items:center; border-radius:10px; background:var(--panel2); border:1px solid var(--line2); font-size:18px; }
+  .kat.acik .katb .ik { border-color:var(--altin3); background:rgba(201,162,75,.12); }
+  .katb .ad { flex:1; display:flex; flex-direction:column; } .katb .ad b { font-size:15px; } .katb .ad small { color:var(--soluk); font-weight:500; font-size:12px; }
+  .katb .ok { color:var(--soluk); transition:transform .25s var(--ease); font-size:13px; } .kat.acik .katb .ok { transform:rotate(180deg); color:var(--altin2); }
+  .katic { display:none; grid-template-columns:1fr 1fr; gap:8px; padding:0 12px 12px; } .kat.acik .katic { display:grid; }
+  .mod { display:flex; flex-direction:column; align-items:flex-start; gap:2px; text-align:left; padding:13px 14px; min-height:64px; justify-content:center;
+    background:var(--panel2); border:1px solid var(--line2); border-radius:11px; }
+  .mod b { font-size:14px; font-weight:650; line-height:1.25; } .mod small { font-size:11.5px; color:var(--soluk); font-weight:500; }
+  .mod.der { border-color:rgba(201,162,75,.35); background:linear-gradient(180deg,rgba(201,162,75,.10),rgba(201,162,75,.02)), var(--panel2); }
+  .mod.der b { color:var(--altin2); }
+  .mod:active { border-color:var(--altin); }
+  .modlar > .mod { flex-direction:row; align-items:center; justify-content:flex-start; gap:12px; min-height:0; padding:14px; }
+  .rozet:empty { display:none; }
+  .modlar > .mod .ik { width:38px; height:38px; flex:none; display:grid; place-items:center; border-radius:10px; background:var(--bg2); border:1px solid var(--line2); font-size:18px; }
+  .modlar > .mod span { display:flex; flex-direction:column; }
+  .bildirim { position:fixed; left:16px; right:16px; bottom:calc(env(safe-area-inset-bottom) + 16px); background:var(--panel2); color:var(--yazi); padding:12px 14px; z-index:20; display:none;
+    border:1px solid var(--line2); border-left:3px solid var(--altin); border-radius:11px; box-shadow:0 10px 30px rgba(0,0,0,.6); }
   .bildirim.goster { display:block; }
-  footer { padding:8px 16px; font-size:11px; color:#5c6068; }
-  .anahtar { display:flex; align-items:center; gap:8px; margin:4px 0 0; font-size:14px; } .anahtar input { accent-color:var(--altin); width:18px; height:18px; }
+  footer { padding:8px 16px; font-size:11px; color:var(--dim); }
+  .anahtar { display:flex; align-items:center; gap:10px; margin:4px 0 0; font-size:14px; } .anahtar input { accent-color:var(--altin); width:18px; height:18px; }
   @media (prefers-reduced-motion:reduce) { .kabul { animation:none; } }
 </style>
 </head>
@@ -199,6 +217,7 @@ function ciz() {
   sonCiz = imzaL;
   ana.innerHTML = h + altKart();
   document.querySelectorAll("[data-q]").forEach(b => b.onclick = async () => { b.disabled = true; await komut("lobi", { q: +b.dataset.q }); b.disabled = false; });
+  kuyrukBagla();
   document.querySelectorAll("[data-davet]").forEach(b => b.onclick = async () => { b.disabled = true; const s = await komut("davet", { pid: b.dataset.davet, sid: +b.dataset.sid || 0 }); b.textContent = s.ok ? T("Davet edildi", "Invited") : T("Davet et", "Invite"); b.disabled = s.ok; });
   const r1 = $("#r1"), r2 = $("#r2"); if (r1 && r2) r1.onchange = r2.onchange = () => komut("rol", { r1: r1.value, r2: r2.value });
   const ara = $("#ara"), cik = $("#cik"), deg = $("#degis");
@@ -208,12 +227,46 @@ function ciz() {
   const ip = $("#iptal"); if (ip) ip.onclick = async () => { ip.disabled = true; await komut("iptal"); ip.disabled = false; };
   altBagla();
 }
-const KUYRUK = { 400: T("Normal (seçmeli)", "Normal Draft"), 420: T("Dereceli Tek/Çift", "Ranked Solo/Duo"), 440: T("Dereceli Esnek", "Ranked Flex"), 490: T("Hızlı oyun", "Quickplay"), 480: T("Hızlı oyun", "Swiftplay"), 430: T("Normal (kör)", "Blind Pick"), 450: "ARAM", 1700: "Arena", 1900: "URF" };
+const KUYRUK = { 400: T("Sıralı seçim", "Normal Draft"), 420: T("Dereceli Tek/Çift", "Ranked Solo/Duo"), 440: T("Dereceli Esnek", "Ranked Flex"), 490: T("Hızlı oyun", "Quickplay"), 480: T("Tam Gaz", "Swiftplay"), 430: T("Normal (kör)", "Blind Pick"), 450: "ARAM", 1700: "Arena", 1900: "URF" };
 const ROLLER = [["TOP", T("Üst", "Top")], ["JUNGLE", T("Orman", "Jungle")], ["MIDDLE", T("Orta", "Mid")], ["BOTTOM", T("Alt", "Bot")], ["UTILITY", T("Destek", "Support")], ["FILL", T("Fark etmez", "Fill")]];
+// Oyun modları istemcideki gibi gruplanır: Sihirdar Vadisi modları "Normal oyun", ARAM modları "ARAM";
+// gruba girmeyenler (Arena, dönemlik modlar…) tek başına durur.
+const KAT_NORMAL = [480, 400, 420, 440, 490, 430], KAT_ARAM = [450, 2400, 100];
+let acikKat = "";
+function kuyrukKat(q) {
+  if (q.h === 12 || (!q.h && KAT_ARAM.includes(q.id)) || q.m === "ARAM") return "aram";
+  if ((q.h === 11 && (!q.m || q.m === "CLASSIC" || q.m === "SWIFTPLAY")) || (!q.h && KAT_NORMAL.includes(q.id))) return "normal";
+  return "";
+}
+function modAlt(q) {
+  if (q.id === 420 || q.id === 440) return T("Dereceli · 5v5", "Ranked · 5v5");
+  if (q.id === 480 || q.id === 490) return T("Hızlı maçlar", "Faster games");
+  if (q.id === 400) return T("Ban ve seçimli", "Bans & picks");
+  if (q.id === 430) return T("Banısız", "No bans");
+  if (q.id === 450) return T("Rastgele şampiyon", "Random champions");
+  return "";
+}
 function kuyrukHTML(gizli, liste) {
   // istemcinin o an açık olan modları (Şamata, Tam Gaz vb. dahil); gelmediyse temel liste
-  const ks = liste && liste.length ? liste : [420, 440, 400, 450].map(id => ({ id, ad: KUYRUK[id] }));
-  return `<div class="kart" id="kuyrukSec" ${gizli ? "hidden" : ""}><h2>${T("Lobi kur", "Create lobby")}</h2><div class="kuyruklar">${ks.map(q => `<button data-q="${q.id}">${esc(q.ad)}</button>`).join("")}</div></div>`;
+  const ks = liste && liste.length ? liste : [480, 400, 420, 440, 450].map(id => ({ id, ad: KUYRUK[id] }));
+  const sira = (dizi, q) => { const i = dizi.indexOf(q.id); return i < 0 ? 99 : i; };
+  const normal = ks.filter(q => kuyrukKat(q) === "normal").sort((a, b) => sira(KAT_NORMAL, a) - sira(KAT_NORMAL, b));
+  const aram = ks.filter(q => kuyrukKat(q) === "aram").sort((a, b) => sira(KAT_ARAM, a) - sira(KAT_ARAM, b));
+  const diger = ks.filter(q => !kuyrukKat(q));
+  const mod = q => `<button class="mod ${q.id === 420 || q.id === 440 ? "der" : ""}" data-q="${q.id}"><b>${esc(q.ad)}</b>${modAlt(q) ? `<small>${modAlt(q)}</small>` : ""}</button>`;
+  const kat = (id, ik, ad, alt, l) => !l.length ? "" : l.length === 1 ? tek(l[0], ik) :
+    `<div class="kat ${acikKat === id ? "acik" : ""}" data-kat="${id}"><button class="katb" data-katb="${id}"><span class="ik">${ik}</span><span class="ad"><b>${ad}</b><small>${alt} · ${l.length} ${T("mod", l.length > 1 ? "modes" : "mode")}</small></span><span class="ok">▼</span></button><div class="katic">${l.map(mod).join("")}</div></div>`;
+  const tek = (q, ik) => `<button class="mod" data-q="${q.id}"><span class="ik">${ik}</span><span><b>${esc(q.ad)}</b>${modAlt(q) ? `<small>${modAlt(q)}</small>` : ""}</span></button>`;
+  return `<div class="kart" id="kuyrukSec" ${gizli ? "hidden" : ""}><h2>${T("Lobi kur", "Create lobby")}</h2><div class="modlar">
+    ${kat("normal", "⚔️", T("Normal oyun", "Summoner's Rift"), T("Sihirdar Vadisi", "5v5"), normal)}
+    ${kat("aram", "❄️", "ARAM", T("Tek koridor", "Single lane"), aram)}
+    ${diger.map(q => tek(q, "✦")).join("")}</div></div>`;
+}
+function kuyrukBagla() {
+  document.querySelectorAll("[data-katb]").forEach(b => b.onclick = () => {
+    const id = b.dataset.katb; acikKat = acikKat === id ? "" : id;
+    document.querySelectorAll("[data-kat]").forEach(k => k.classList.toggle("acik", k.dataset.kat === acikKat));
+  });
 }
 function lobiHTML(d) {
   const l = d.lobi, ben = (l.uyeler || []).find(u => u.ben) || {};
