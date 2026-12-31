@@ -1,0 +1,367 @@
+{
+ "id": "Pantheon",
+ "yama": "26.24",
+ "kit": "f685feaa1e6a0483",
+ "kimlik": "A warrior who is brutal in the early game, blocks all damage from one direction with his shield, and lands on the other side of the map with R.",
+ "plan": [
+  "Passive: after a few abilities or attacks, your next ability is empowered.",
+  "Q, when tapped, thrusts his spear and refunds part of the cooldown; when held, it throws the spear. It's stronger against low-health enemies.",
+  "W leaps to the target and stuns; if empowered, your next attack hits several times.",
+  "E raises his shield in one direction: you're immune to non-tower damage from that direction and deal damage, finishing with a shield bash.",
+  "R leaps into the air, throws a spear from above that slows, then you land on the target area like a meteor. R instantly readies your empowered passive."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "W",
+    "AA",
+    "Q"
+   ],
+   "aciklama": "Leap and stun with W, then deal damage with an attack and a short Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Empowered W",
+   "tuslar": [
+    "Q",
+    "Q",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Fill the passive with abilities, then leap with empowered W for your multi-hit attack.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Long-range landing",
+   "tuslar": [
+    "R",
+    "W",
+    "E"
+   ],
+   "aciklama": "Land in a distant fight with R (the passive becomes ready), stun with empowered W and block damage with E.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E direction",
+   "aciklama": "E only blocks damage from the direction you choose; use it when all enemies are on one side. It doesn't block tower damage."
+  },
+  {
+   "baslik": "Hold or tap Q",
+   "aciklama": "At close range a short Q refunds part of the cooldown; hold it to throw at distant enemies."
+  },
+  {
+   "baslik": "Escaping with R",
+   "aciklama": "R can also be used as an escape tool, but watch out for its long cooldown."
+  },
+  {
+   "baslik": "Your early window",
+   "aciklama": "Pantheon is very strong in the early game; build an advantage in that period with lane and jungle help."
+  }
+ ],
+ "hatalar": [
+  "Using E while enemies attack from every direction.",
+  "Playing passively without using your early-game advantage.",
+  "Landing alone somewhere with R."
+ ],
+ "guc": [
+  "Levels 2-3: one of the strongest in lane.",
+  "Level 6: map-wide landings with R.",
+  "Roaming after the first item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. This is the passive-empowered W. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Shield Vault"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Pantheon is a fighter who makes very strong trades in the early game and lands on a distant point of the map with his R; he's played top, mid, jungle and support. His passive, Mortal Will: after five attacks or ability casts, your next basic ability (Q, W or E) is empowered; the three hits of empowered W count as stacks. Tap Q to thrust your spear in a line, or hold it to throw the spear far away; empowered Q deals bonus damage and slows. W leaps to the target and stuns them; with empowered W your next attack hits three times and resets your attack. E turns your shield in the chosen direction; you're immune to damage from that direction and strike repeatedly with your spear; empowered E lasts longer and grants speed at the end. R, after a short preparation, leaps into the air and lands at the chosen point like a comet, damaging enemies along its path, and your passive fills instantly when you land.",
+   "zorluk": "Medium",
+   "ogrenme": "Your first steps: choose the right empowered ability when the passive is full, stun with W and deal damage with Q - E, and turn E toward where the damage comes from.",
+   "tavan": "A master Pantheon blocks critical abilities like Garen's R and tower shots with E, leaps to a minion with W and hits with a short Q if the enemy gives no W opening, lands in the bot lane with R and stuns immediately with W, and chooses whether to hold Q based on the enemy's situation.",
+   "guclu": [
+    "A very strong early game and trades",
+    "An unavoidable stun with W",
+    "Directional damage immunity with E",
+    "Roaming the map with R"
+   ],
+   "zayif": [
+    "Falls off in the late game",
+    "Armor and Zhonya's effects reduce his impact",
+    "E is useless if turned the wrong way",
+    "Less impact when behind"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Strong ganks with W - Q - E at level 3."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Roams and ganks with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Roam and help lanes."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "If the engage isn't clean, protect your carry and block burst damage with E."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Start Q, W at level 2, E at level 3.",
+     "Use short Q as much as your mana allows and fill the passive."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Short trade: W, Q (tap) and step out of range.",
+     "Answer the enemy's engage with W - E - Q."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Land in bot or mid lane with R and stun with W.",
+     "Before ganking, check whether the target has a dash or Flash."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave with E and roam with R.",
+   "W and the passive are very strong in early tower dives.",
+   "Watch your vision score; place and clear wards.",
+   "Protect your carry in the late game."
+  ],
+  "takas": [
+   {
+    "ad": "Passive choice",
+    "aciklama": "Empowered Q slows and deals bonus damage, empowered W gives a three-hit attack, and empowered E lasts longer and grants speed; choose based on the situation."
+   },
+   {
+    "ad": "Short and long Q",
+    "aciklama": "Tapping hits at close range; holding throws it far and deals less damage after the first target."
+   },
+   {
+    "ad": "E direction",
+    "aciklama": "Turn E toward the source of damage; turning it too early or the wrong way wipes out its value."
+   },
+   {
+    "ad": "W can't be escaped",
+    "aciklama": "W can't be escaped with Flash, and it stuns Jax even during his E."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short trade",
+    "tuslar": [
+     "W",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Leap with W, Q and attack, then E.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Full trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "AA",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q, attack, W, attack, E, attack and Q.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Land on the target with R, W - attack, Q - attack and E.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Flash gank",
+    "tuslar": [
+     "F",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Stun with Flash - W, then burst with E and Q.",
+    "seviye": "orta",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Empowered W reset",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "Empowered W resets your attack; attack immediately to use all three hits.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Moving during E",
+    "tuslar": [
+     "E"
+    ],
+    "aciklama": "You can move during E's cast and block tower shots.",
+    "kaynak": 7
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Passive counter",
+    "aciklama": "The passive stack counter is under your health bar where everyone can see it; it lights up when full.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "R interruption",
+    "aciklama": "R's first channel can be interrupted by crowd control, but the second channel has crowd control immunity.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "W on a minion",
+    "aciklama": "If you can't W the enemy, you can leap to a minion with a normal W and hit with a short Q.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Blocking with E",
+    "aciklama": "With E you can block critical abilities like Garen's R and burst damage in teamfights.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Armored tanks",
+     "plan": "Your damage drops; roam and help lanes."
+    },
+    {
+     "sampiyon": "Late-game scalers",
+     "plan": "Pressure in the early game and create a snowball."
+    },
+    {
+     "sampiyon": "Jax",
+     "plan": "You can use your W even during his E; wait for the stun."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Pure melee fighters",
+     "plan": "Poke with Q and punish with W - E - Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Land from the flanks with R.",
+   "Stun the priority target with W.",
+   "Block burst damage with E.",
+   "Protect your carry in the late game."
+  ],
+  "makro": [
+   "Build lane pressure in the early game.",
+   "Roam with R.",
+   "Use early tower dives."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q",
+    "hedef": "Practice short and long Q in Practice Tool."
+   },
+   {
+    "adim": "2. W - Q - E",
+    "hedef": "Practice the short trade combo."
+   },
+   {
+    "adim": "3. E direction",
+    "hedef": "Practice turning E toward the source of damage."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Practice choosing a landing spot with R and stunning with W."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on your passive choice in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Turning E the wrong way.",
+   "Wasting W on targets with Flash ready.",
+   "Playing the late game like the early game.",
+   "Neglecting vision."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Pantheon",
+    "url": "https://wiki.leagueoflegends.com/en-us/Pantheon"
+   },
+   {
+    "ad": "Claubertonious' Ultimate Pantheon Top Lane Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-10-claubertonious-ultimate-pantheon-top-lane-guide-652000"
+   },
+   {
+    "ad": "OP.GG User Guide: Classic Top Pantheon",
+    "url": "https://op.gg/lol/user-guides/classic/7225240"
+   },
+   {
+    "ad": "Mobalytics: Pantheon combos",
+    "url": "https://mobalytics.gg/lol/champions/Pantheon/combos"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Pantheon",
+    "url": "https://leagueoflegends.fandom.com/wiki/File:Pantheon_RuinedSkin.jpg"
+   },
+   {
+    "ad": "Freelo Pantheon Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/freelo-pantheon-guide-470429"
+   },
+   {
+    "ad": "Pantheon rework (Mobalytics)",
+    "url": "https://mobalytics.gg/blog/pantheons-rework-makes-him-the-perfect-melee-champion-for-noobs/"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "18233dbb95a9259c",
+ "cevirmen": "claude"
+}

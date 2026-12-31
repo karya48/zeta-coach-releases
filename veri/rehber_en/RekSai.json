@@ -1,0 +1,364 @@
+{
+ "id": "RekSai",
+ "yama": "26.24",
+ "kit": "f8fc73b076b3434a",
+ "kimlik": "A Void jungler who travels underground digging tunnels, senses enemies through tremors, and dives onto a marked target with R.",
+ "plan": [
+  "Passive: you build Fury with attacks and basic ability hits; while burrowed you consume Fury to heal.",
+  "Unburrowed Q: your next 3 attacks gain attack speed and bonus damage around the target. Unburrowed E: a bite that deals true damage at full Fury.",
+  "W burrows or unburrows. While burrowed you gain speed but can't attack; you and your team see the location of nearby unseen enemies who are moving.",
+  "While burrowed you use Q (prey seeker) and E (tunnel); tunnels create lasting passageways on the map.",
+  "R targets an enemy you damaged in the last few seconds, dives underground and becomes untargetable, then lunges at them unstoppably; W's cooldown resets."
+ ],
+ "kombolar": [
+  {
+   "ad": "Underground gank",
+   "tuslar": [
+    "W",
+    "E",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Approach underground, go in with a tunnel, unburrow under the enemy with W to knock them up and start attacking.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "True damage bite",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Build Fury with unburrowed Q; at full Fury, land a true damage bite with E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Finishing",
+   "tuslar": [
+    "AA",
+    "R",
+    "W"
+   ],
+   "aciklama": "Damage the enemy and dive with R as they flee; since W resets after R, you can burrow again and escape.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Tremor vision",
+   "aciklama": "While burrowed you see unseen enemies who are moving; use it to check brush."
+  },
+  {
+   "baslik": "Tunnel network",
+   "aciklama": "Tunnels are permanent; digging tunnels around dragon and Baron gives fast rotations."
+  },
+  {
+   "baslik": "Unburrow knock-up",
+   "aciklama": "Unburrowing under an enemy knocks them up; a sure start to ganks."
+  },
+  {
+   "baslik": "R requirement",
+   "aciklama": "R can only be used on enemies you damaged in the last few seconds; deal damage first."
+  }
+ ],
+ "hatalar": [
+  "Forgetting to use the bite at full Fury.",
+  "Digging tunnels where the enemy can easily destroy them.",
+  "Trying to use R without dealing damage."
+ ],
+ "guc": [
+  "Level 3: underground ganks.",
+  "Level 6: finishing with R.",
+  "Early to mid game map control."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. This is the unburrowed Q. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Queen's Wrath"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rek'Sai is a jungler who moves by digging tunnels underground and senses enemy movement with 'Tremor Sense'. Her passive, Fury of the Xer'Sai: your attacks and basic ability hits build Fury; while burrowed you spend this Fury to regenerate health. Unburrowed, Q adds bonus physical damage around the target to your next three attacks; burrowed, Q fires a long-range projectile that reveals the enemies it hits. Unburrowed, W burrows you: you gain speed, move through units (ghosted) and gain Tremor Sense, but your sight shrinks and you can't attack. If you unburrow with W, you knock up nearby enemies; ordering an attack on an enemy also triggers this. Unburrowed, E bites the target, dealing more damage, as true damage, at full Fury. Burrowed, E opens a reusable tunnel that can pass through walls; enemies can destroy a tunnel by standing on its entrance. R (Void Rush): your attacks and abilities mark enemy champions as 'Prey'; with R you lunge at the marked target while untargetable and deal damage based on their missing health.",
+   "zorluk": "Medium",
+   "ogrenme": "Learn burrowing and unburrowing (W), the W - attack - Q trade, and using tunnels for gank angles; reading Tremor Sense is the next step.",
+   "tavan": "A master Rek'Sai builds a tunnel network across the map, tracks the enemy jungler with Tremor Sense and steals their camps, presses W right after entering a tunnel to both escape and knock the enemy up, and uses R as a lunge onto distant targets and as a finisher.",
+   "guclu": [
+    "Information and counter-jungling with Tremor Sense",
+    "Unexpected gank angles with tunnels",
+    "Strong early dueling",
+    "Finishing and long-range lunges with R"
+   ],
+   "zayif": [
+    "Her only crowd control is a knock-up",
+    "Hard to stick to targets",
+    "Less impact in the late game",
+    "Fragile against heavy crowd control teams"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Early duels and counter-jungling."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Finishing with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Ganks and objective control with the tunnel network."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Focus the key target."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "On a camp: burrowed Q, unburrow with W, attack, three attacks with Q, then burrow with W and heal with Fury.",
+     "Guess where the enemy jungler is with Tremor Sense."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Go in from an unexpected angle with a tunnel, knock up with W, attack - Q - attack - E.",
+     "Steal the enemy jungler's camps."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Throw a burrowed Q at a distant target and lunge with R.",
+     "Save R as a finisher."
+    ]
+   }
+  ],
+  "dalga": [
+   "Build a tunnel network across the jungle.",
+   "Stay burrowed when you're not farming; Tremor Sense warns you of ganks coming from the river.",
+   "Your team also sees Tremor Sense; set up ambushes together.",
+   "Tunnels can go long distances through walls; you can open a tunnel from river brush into tower range."
+  ],
+  "takas": [
+   {
+    "ad": "W - attack - Q",
+    "aciklama": "Knock up, attack and burst immediately with Q."
+   },
+   {
+    "ad": "Fury",
+    "aciklama": "At full Fury, E deals true damage; when you burrow, Fury is spent on regeneration."
+   },
+   {
+    "ad": "Knock-up immunity",
+    "aciklama": "The same main target can't be knocked up by W again for a short time."
+   },
+   {
+    "ad": "Tremor Sense",
+    "aciklama": "It only senses unseen enemies who are moving; a standing enemy isn't sensed."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Unburrow with W to knock up, attack and Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Tunnel engage",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Use an existing tunnel, then Q, W, attack, Q, attack, E and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long-range R",
+    "tuslar": [
+     "Q",
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Throw a burrowed Q at a distant enemy, lunge with R, attack, Q, attack, E and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long combo",
+    "tuslar": [
+     "E",
+     "Q",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "AA",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Open a tunnel with E, Q and W, Q and E between attacks, and finally finish with R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Tunnel - W",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "If you press W right after entering a tunnel while burrowed, you both escape and knock up those around you; the timing is hard.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Unburrow with an attack command",
+    "aciklama": "While burrowed, ordering an attack on an enemy also triggers the W unburrow and applies the full knock-up to the target.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Destroying tunnels",
+    "aciklama": "Enemies can destroy a tunnel by standing on its entrance briefly; but if it's destroyed while you're traveling through it, you still arrive.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Standing enemy",
+    "aciklama": "If a sense ring stopped somewhere, the enemy is standing there; use that.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Minion vision",
+    "aciklama": "Your sight shrinks while burrowed; use your minions for vision.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Heavy crowd control junglers",
+     "plan": "Your only crowd control is a knock-up; use your information advantage and avoid fights."
+    },
+    {
+     "sampiyon": "Targets with long-range escapes",
+     "plan": "Save R for the chase."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Junglers who are weak early",
+     "plan": "Find them with Tremor Sense and beat them in duels."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Go in from the flank with a tunnel.",
+   "W - attack - Q - E on the key target.",
+   "Finish fleeing targets with R.",
+   "If the crowd control is too heavy, burrow and back off."
+  ],
+  "makro": [
+   "Counter-jungle with Tremor Sense.",
+   "Reach objectives quickly with the tunnel network.",
+   "Tell your team where the enemy jungler is."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Camp clear",
+    "hedef": "Practice the burrowed Q - W - attack - Q - W sequence in Practice Tool."
+   },
+   {
+    "adim": "2. Tunnel network",
+    "hedef": "Learn to open long tunnels through walls."
+   },
+   {
+    "adim": "3. Tunnel - W",
+    "hedef": "Practice W as soon as you enter a tunnel."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Practice lunging with Q from range and R."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on reading Tremor Sense in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Forgetting to use Fury for regeneration while burrowed.",
+   "Leaving tunnels where enemies can destroy them.",
+   "Going into long chases with a single knock-up.",
+   "Not accounting for standing enemies."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rek'Sai",
+    "url": "https://wiki.leagueoflegends.com/Rek'Sai"
+   },
+   {
+    "ad": "League of Legends Wiki: Rek'Sai Patch history",
+    "url": "https://wiki.leagueoflegends.com/en-us/Rek%27Sai/Patch_history"
+   },
+   {
+    "ad": "Mobalytics: Rek'Sai combos",
+    "url": "https://mobalytics.gg/lol/champions/reksai/combos"
+   },
+   {
+    "ad": "1v9: Rek'Sai Guide",
+    "url": "https://1v9.gg/blog/league-of-legends-lol-reksai-champion-guide-best-build-runes-items-combos"
+   },
+   {
+    "ad": "MOBAfire: Rek'Sai's simple guide + tips&tricks",
+    "url": "https://www.mobafire.com/league-of-legends/build/10-8-reksais-simple-guide-tips-amp-tricks-570811"
+   },
+   {
+    "ad": "Millenium: Rek'Sai",
+    "url": "https://us.millenium.gg/games/game-18/entity-2901"
+   },
+   {
+    "ad": "MOBAfire: New Meta Get Rekt",
+    "url": "https://www.mobafire.com/league-of-legends/build/new-meta-get-rekt-season-5-442071"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "f14775fbf2e03950",
+ "cevirmen": "claude"
+}

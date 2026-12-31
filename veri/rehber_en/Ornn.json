@@ -1,0 +1,339 @@
+{
+ "id": "Ornn",
+ "yama": "26.24",
+ "kit": "6779fba2845a2b29",
+ "kimlik": "A tank who can craft items anywhere, applies extra crowd control to enemies he makes Brittle, and summons a giant lava elemental with R.",
+ "plan": [
+  "Passive: you get bonus armor and magic resist from all sources. You can spend gold to craft items anywhere and make masterwork items for yourself and your allies.",
+  "Q opens a fissure in the ground that deals damage and slows, with a short-lived rock pillar forming at its end.",
+  "W breathes fire while stepping forward (unstoppable); enemies caught by the final flames become Brittle. Crowd control on Brittle enemies lasts longer and deals bonus damage, and Ornn's attacks also knock them back.",
+  "E charges forward; if it hits terrain, it creates a shockwave that knocks up nearby enemies. It destroys Ornn's pillars and terrain created by enemies.",
+  "R summons a giant lava elemental that runs toward you; recast it to headbutt the elemental, redirecting and empowering it, and it knocks enemies up."
+ ],
+ "kombolar": [
+  {
+   "ad": "Pillar combo",
+   "tuslar": [
+    "Q",
+    "E"
+   ],
+   "aciklama": "Create a pillar with Q and charge into it with E: the shockwave knocks enemies up.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Brittle knockback",
+   "tuslar": [
+    "W",
+    "AA"
+   ],
+   "aciklama": "Make the enemy Brittle with W and knock them back with your attack.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Lava elemental",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "Summon R from behind the enemies, and as the elemental passes, headbutt it toward them with R to redirect it; the enemies are knocked up.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Terrain everywhere",
+   "aciklama": "E hits not just walls but also Q pillars; even in open areas you can knock up with Q - E."
+  },
+  {
+   "baslik": "Brittle value",
+   "aciklama": "Crowd control from you and your team lasts longer on Brittle enemies; chain crowd control with your team after W."
+  },
+  {
+   "baslik": "Item crafting",
+   "aciklama": "Since you can complete items without going back to base, you stay in lane longer."
+  },
+  {
+   "baslik": "Masterwork items",
+   "aciklama": "Once you reach a certain level you can upgrade your allies' items too; huge value for your team."
+  }
+ ],
+ "hatalar": [
+  "Using E where there's no wall or pillar and failing to knock up.",
+  "Forgetting to redirect R and only slowing.",
+  "Not combining Brittle with your team's crowd control."
+ ],
+ "guc": [
+  "Level 3: the Q - E combo.",
+  "Level 6: starting teamfights with R.",
+  "Empowering the team with masterwork items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Ornn is a tank who creates his own walls, knocks enemies up by slamming them into them, and can craft his items anywhere; he's played in the top lane. His passive, Living Forge: you can craft items even away from the shop (with a few seconds of channeling) and gain bonus armor and magic resist from all sources; you can also make masterwork items for your allies. Brittle: W's final breath and R make enemies Brittle; crowd control on Brittle enemies lasts longer, and Ornn's attack shatters Brittle, dealing bonus damage based on max health and knocking them back. Q opens a fissure that deals damage and slows, then forms a short-lived magma pillar at its end. W walks forward breathing fire and makes enemies Brittle at the end. E dashes forward; if it hits a wall (including a Q pillar or terrain created by champions), it knocks up surrounding enemies. R summons a giant elemental that comes toward you from afar; recast it to ram the elemental and redirect it, and it knocks up and makes Brittle the enemies it hits.",
+   "zorluk": "Medium",
+   "ogrenme": "Your first steps: place the Q pillar behind the enemy and slam them into it with E, make them Brittle with W and shatter it with an attack, and use R twice to knock up several enemies.",
+   "tavan": "A master Ornn summons R from an unexpected angle to surprise enemies, catches a carry who isn't watching with Q - Flash - E, ignores crowd control that comes during W, breaks enemy terrain (Anivia's wall, Jarvan IV's arena) with E, and crafts masterwork items for his teammates.",
+   "guclu": [
+    "Knock-ups by slamming into his own wall with Q - E",
+    "Strong attacks with Brittle",
+    "Long-range group crowd control with R",
+    "Crafting items from anywhere"
+   ],
+   "zayif": [
+    "Limited kill pressure on his own in the early game",
+    "Low mobility",
+    "Some matchups are hard (like Illaoi)",
+    "R is wasted if the team can't follow"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Short trades with Q - W - attack."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Ganks and all-ins with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Empower your team with masterwork items."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "A durable front line and group crowd control."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Last-hit and poke from range with Q.",
+     "Standard trade: shatter Brittle with Q, W and an attack."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Place the Q pillar behind the enemy, slam them with E, then W and attack.",
+     "Against attack-heavy enemies, save W or E for escaping."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Q and R, W - attack, ram the elemental with the second R, attack and E.",
+     "Use R when your team can follow up with crowd control."
+    ]
+   }
+  ],
+  "dalga": [
+   "Control the wave with Q and W.",
+   "Craft your items without going back to the shop.",
+   "Make masterwork items for your teammates.",
+   "Start teamfights with R."
+  ],
+  "takas": [
+   {
+    "ad": "Q pillar",
+    "aciklama": "Use Q not just for poke but also to create an E angle or block a path."
+   },
+   {
+    "ad": "Brittle",
+    "aciklama": "Your attack on a Brittle enemy deals bonus damage and knocks them back; crowd control lasts longer."
+   },
+   {
+    "ad": "E and terrain",
+    "aciklama": "E's collision destroys Q pillars and terrain created by enemy champions."
+   },
+   {
+    "ad": "R redirect",
+    "aciklama": "Recast R and ram the elemental to send it where you want; try to line up at least two targets."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Standard trade",
+    "tuslar": [
+     "Q",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Shatter Brittle with Q, W and an attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Pillar slam",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Throw Q, E when the pillar appears and attack, then W and attack.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "AA",
+     "R",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Q and R, W - attack, send the elemental into the enemies with the second R, attack and E.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash pick",
+    "tuslar": [
+     "Q",
+     "F",
+     "E"
+    ],
+    "aciklama": "Throw Q, Flash and E into the pillar to catch a carry who isn't watching.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Crowd control during W",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "You ignore crowd control effects during W; use it against the enemy's key ability.",
+    "kaynak": 4
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Terrain synergy",
+    "aciklama": "You can also knock up by charging with E into structures from allies who create terrain, like Trundle and Azir.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Pillars and enemies",
+    "aciklama": "Fiora can use the pillar to stun with her W, and Camille can latch onto it with her E; be careful.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R angle",
+    "aciklama": "You can catch enemies by summoning R from an unexpected angle instead of from the front.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Damage split",
+    "aciklama": "E's dash and its knock-up both deal damage, but an enemy is only affected by one of them.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Illaoi",
+     "plan": "A hard matchup; dodge her tentacles and E."
+    },
+    {
+     "sampiyon": "Darius",
+     "plan": "Avoid long trades; save W or E for escaping."
+    },
+    {
+     "sampiyon": "Fiora",
+     "plan": "Fake an attack with W to waste his parry, then combo."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile tanks",
+     "plan": "Knock them up easily with Q - E."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Line up at least two enemies with R.",
+   "Knock up the carry with Q - E.",
+   "Shatter Brittle with an attack.",
+   "Make sure your team can follow up."
+  ],
+  "makro": [
+   "Craft items from anywhere.",
+   "Empower your team with masterwork items.",
+   "Start teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - E",
+    "hedef": "Practice charging into the Q pillar with E in Practice Tool."
+   },
+   {
+    "adim": "2. Brittle",
+    "hedef": "Practice shattering Brittle with W - attack."
+   },
+   {
+    "adim": "3. R redirect",
+    "hedef": "Practice recasting R to redirect the elemental."
+   },
+   {
+    "adim": "4. Q - Flash - E",
+    "hedef": "Practice the Q - Flash - E combo."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on R timing in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Using R as soon as you see an enemy when your team isn't ready.",
+   "Using Q only for poke.",
+   "Forgetting to shatter Brittle.",
+   "Forgetting masterwork items."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Ornn",
+    "url": "https://wiki.leagueoflegends.com/Ornn"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Ornn",
+    "url": "https://leagueoflegends.fandom.com/wiki/File:Ornn_model_02.jpg"
+   },
+   {
+    "ad": "Mobalytics: Ornn combos",
+    "url": "https://mobalytics.gg/lol/champions/ornn/combos"
+   },
+   {
+    "ad": "Ornn Top Master Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ornn-top-guide-season-12-master-guide-600173"
+   },
+   {
+    "ad": "Makkro's Challenger Ornn OTP Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/900-lp-grandmasters-indepth-ornn-guide-everything-explained-602855"
+   },
+   {
+    "ad": "League of Legends Wiki: Ornn",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ornn"
+   },
+   {
+    "ad": "Ornn Guide (MOBAFire, legacy)",
+    "url": "https://www.mobafire.com/league-of-legends/build/-513348"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "b02a7b45a03af733",
+ "cevirmen": "claude"
+}

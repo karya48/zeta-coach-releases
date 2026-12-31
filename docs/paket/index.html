@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07090d">
+<title>Zeta Coach</title>
+<link rel="icon" href="/favicon.png">
+<style>
+  :root { --bg:#07090d; --kart:#11151d; --cizgi:#232a36; --yazi:#e9edf3; --soluk:#8a94a6; --altin:#c8aa6e; --yesil:#3fb86b; --kirmizi:#e0525b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--yazi); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; padding:20px 16px 40px; }
+  main { max-width:520px; margin:0 auto; }
+  .kart { background:var(--kart); border:1px solid var(--cizgi); border-radius:14px; padding:18px; margin-bottom:12px; }
+  h1 { font-size:22px; margin:0 0 6px; } h2 { font-size:17px; margin:0 0 8px; }
+  p { margin:6px 0; } .soluk { color:var(--soluk); font-size:14px; }
+  button, a.dugme { display:block; width:100%; font:inherit; font-weight:700; border:0; border-radius:12px; padding:16px; background:var(--altin); color:#1a1408; text-align:center; text-decoration:none; margin-top:10px; }
+  button.ikincil, a.ikincil { background:#1c2330; color:var(--yazi); }
+  button:disabled { opacity:.5; }
+  .cubuk { height:8px; background:#1c2330; border-radius:99px; overflow:hidden; margin:12px 0 4px; }
+  .cubuk i { display:block; height:100%; width:0; background:var(--altin); transition:width .2s; }
+  .hata { color:var(--kirmizi); } .ok { color:var(--yesil); }
+</style>
+</head>
+<body>
+<main id="ana"><div class="kart"><p class="soluk">Yükleniyor…</p></div></main>
+<script>
+"use strict";
+{
+// Paylaşım paketi oluşturucu: bilgisayar kapalıyken telefondan arkadaşa verilecek paketi hazırlar.
+// Paket, programın içindeki "Paylaşım paketi" ile aynıdır: ZetaCoach/ZetaCoach.exe + zc.dat + BENI OKU.txt.
+// Sayfa yalnız bu telefonda bir kez açılan özel bağlantıyla çalışır (anahtarın yalnız özeti burada).
+const OZET = "6b3e885a00d645cc6e487756d1fbfb32f65701d9c71c4dabd9f4790d19ff93bb";
+const DEPO = "https://raw.githubusercontent.com/karya48/zeta-coach-releases/main/";
+const $ = s => document.querySelector(s);
+const ana = $("#ana");
+
+async function sha256(s) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+}
+async function yetkili() {
+  let k = "";
+  const m = location.hash.match(/k=([0-9a-f]{32})/);
+  if (m) { k = m[1]; history.replaceState(null, "", location.pathname); try { localStorage.setItem("zcPaket", k); } catch (e) { } }
+  if (!k) { try { k = localStorage.getItem("zcPaket") || ""; } catch (e) { } }
+  return k && (await sha256("zeta-paket|" + k)) === OZET;
+}
+
+// --- en sade zip (sıkıştırmasız) ---
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(b) { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+function zip(dosyalar) {
+  const d = new Date(), saat = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1), gun = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+  const parcalar = [], merkez = []; let ofset = 0;
+  for (const f of dosyalar) {
+    const ad = new TextEncoder().encode(f.ad), crc = crc32(f.veri), n = f.veri.length;
+    const y = new DataView(new ArrayBuffer(30));
+    y.setUint32(0, 0x04034b50, true); y.setUint16(4, 20, true); y.setUint16(6, 0x0800, true); y.setUint16(8, 0, true);
+    y.setUint16(10, saat, true); y.setUint16(12, gun, true); y.setUint32(14, crc, true); y.setUint32(18, n, true); y.setUint32(22, n, true);
+    y.setUint16(26, ad.length, true); y.setUint16(28, 0, true);
+    parcalar.push(new Uint8Array(y.buffer), ad, f.veri);
+    const m = new DataView(new ArrayBuffer(46));
+    m.setUint32(0, 0x02014b50, true); m.setUint16(4, 20, true); m.setUint16(6, 20, true); m.setUint16(8, 0x0800, true); m.setUint16(10, 0, true);
+    m.setUint16(12, saat, true); m.setUint16(14, gun, true); m.setUint32(16, crc, true); m.setUint32(20, n, true); m.setUint32(24, n, true);
+    m.setUint16(28, ad.length, true); m.setUint32(42, ofset, true);
+    merkez.push(new Uint8Array(m.buffer), ad);
+    ofset += 30 + ad.length + n;
+  }
+  const mBoy = merkez.reduce((s, x) => s + x.length, 0);
+  const s = new DataView(new ArrayBuffer(22));
+  s.setUint32(0, 0x06054b50, true); s.setUint16(8, dosyalar.length, true); s.setUint16(10, dosyalar.length, true); s.setUint32(12, mBoy, true); s.setUint32(16, ofset, true);
+  return new Blob([...parcalar, ...merkez, new Uint8Array(s.buffer)], { type: "application/zip" });
+}
+
+async function indir(url, ilerle) {
+  const r = await fetch(url + "?t=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error("indirilemedi (" + r.status + ")");
+  const toplam = +r.headers.get("Content-Length") || 0, okuyucu = r.body.getReader(), parca = []; let gelen = 0;
+  for (;;) { const { done, value } = await okuyucu.read(); if (done) break; parca.push(value); gelen += value.length; ilerle(gelen, toplam); }
+  const out = new Uint8Array(gelen); let o = 0; for (const p of parca) { out.set(p, o); o += p.length; }
+  return out;
+}
+
+const NOT = "Zeta Coach\r\n\r\n1) Bu klasörü bilgisayarında bir yere koy (ör. Masaüstü).\r\n2) ZetaCoach.exe'ye çift tıkla. Kurulum yok; League of Legends'ı açınca kendisi bağlanır.\r\n3) Windows uyarı verirse \"Ek bilgi\" > \"Yine de çalıştır\".\r\n\r\nProgram güncellemelerini kendisi indirir. Bu paket yalnız sana özel; lütfen başkasıyla paylaşma. İsteyenler programı zetacoach.app'ten indirebilir.\r\n";
+
+let sonDosya = null;
+function cizHazir() {
+  ana.innerHTML = `<div class="kart"><h1>Paylaşım paketi</h1><p class="soluk">Arkadaşına göndereceğin paketi buradan hazırla. Program bilgisayarındaki "Paylaşım paketi" ile aynıdır: en güncel sürüm, sadece o kişiye özel. Her arkadaşın için ayrı paket hazırla; paket 7 gün içinde açılmalı.</p>
+    <button id="yap">Paketi hazırla</button><div id="durum"></div></div>`;
+  $("#yap").onclick = olustur;
+}
+async function olustur() {
+  const b = $("#yap"), dz = $("#durum");
+  b.disabled = true;
+  dz.innerHTML = `<div class="cubuk"><i id="cb"></i></div><p class="soluk" id="yz">Program indiriliyor…</p>`;
+  try {
+    const surum = await (await fetch(DEPO + "surum.json?t=" + Date.now(), { cache: "no-store" })).json();
+    const exe = await indir(DEPO + "yayin/ZetaCoach.exe", (g, t) => { if (t) $("#cb").style.width = Math.round(g / t * 100) + "%"; $("#yz").textContent = `Program indiriliyor… ${(g / 1048576).toFixed(1)} MB`; });
+    if (exe.length < 1000000 || exe[0] !== 0x4D || exe[1] !== 0x5A) throw new Error("program dosyası bozuk geldi");
+    const j = crypto.getRandomValues(new Uint8Array(16)), jeton = [...j].map(x => x.toString(16).padStart(2, "0")).join("");
+    const d = new Date(), iki = n => String(n).padStart(2, "0");
+    const tarih = `${d.getFullYear()}-${iki(d.getMonth() + 1)}-${iki(d.getDate())} ${iki(d.getHours())}:${iki(d.getMinutes())}`;
+    const zcdat = btoa(JSON.stringify({ jeton, surum: surum.version || "", tarih }));
+    const tx = s => new TextEncoder().encode(s);
+    const blob = zip([{ ad: "ZetaCoach/ZetaCoach.exe", veri: exe }, { ad: "ZetaCoach/zc.dat", veri: tx(zcdat) }, { ad: "ZetaCoach/BENI OKU.txt", veri: tx(NOT) }]);
+    sonDosya = new File([blob], "ZetaCoach Paylasim.zip", { type: "application/zip" });
+    const url = URL.createObjectURL(blob);
+    const paylasVar = navigator.canShare && navigator.canShare({ files: [sonDosya] });
+    dz.innerHTML = `<p class="ok">✓ Paket hazır (sürüm ${String(surum.version || "").replace(/[<>&"]/g, "")}, ${(blob.size / 1048576).toFixed(1)} MB).</p>
+      ${paylasVar ? `<button id="paylas">Gönder (WhatsApp, Discord…)</button>` : ""}
+      <a class="dugme ${paylasVar ? "ikincil" : ""}" href="${url}" download="ZetaCoach Paylasim.zip">Telefona indir</a>
+      <button class="ikincil" id="yeni">Başka bir arkadaş için yeni paket</button>`;
+    const p = $("#paylas");
+    if (p) p.onclick = async () => { try { await navigator.share({ files: [sonDosya], title: "Zeta Coach" }); } catch (e) { } };
+    $("#yeni").onclick = () => { URL.revokeObjectURL(url); cizHazir(); };
+  } catch (e) {
+    dz.innerHTML = `<p class="hata">Olmadı: ${String(e.message || e).replace(/[<>&"]/g, "")}. İnternet bağlantını kontrol edip tekrar dene.</p>`;
+    b.disabled = false;
+  }
+}
+
+yetkili().then(ok => {
+  if (ok) cizHazir();
+  else ana.innerHTML = `<div class="kart"><h1>Zeta Coach</h1><p class="soluk">Programı indirmek için <a href="/" style="color:var(--altin)">zetacoach.app</a> adresine git.</p></div>`;
+});
+}
+</script>
+</body>
+</html>

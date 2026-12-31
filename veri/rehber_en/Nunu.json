@@ -1,0 +1,358 @@
+{
+ "id": "Nunu",
+ "yama": "26.24",
+ "kit": "f2bdeef4ee87176a",
+ "kimlik": "A jungler who rolls around the map on a giant snowball, eats monsters with Willump and starts a huge blizzard with R.",
+ "plan": [
+  "Passive: you boost the attack and movement speed of Willump and a nearby ally; Willump's attacks deal damage around the target.",
+  "Q makes Willump take a bite: true damage to minions and monsters that heals you, magic damage to champions with less healing. The healing increases when you're low on health.",
+  "W rolls a snowball that grows and speeds up as it rolls. Hitting a champion, large monster or wall deals damage and knocks up; both grow with distance.",
+  "E throws three snowballs (can be recast twice more); enemies hit by all three are slowed. After a while, nearby slowed enemies are rooted.",
+  "R channels a blizzard for a few seconds; enemies inside are slowed more and more while you gain a shield. When it ends it explodes with damage that grows with the channel time."
+ ],
+ "kombolar": [
+  {
+   "ad": "Snowball gank",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Roll the snowball from far away to grow it, hit the enemy, slow and root them with E, and bite with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Objective control",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Q deals true damage to monsters; it's very strong for securing dragon and Baron.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Blizzard",
+   "tuslar": [
+    "W",
+    "E",
+    "R"
+   ],
+   "aciklama": "Knock enemies up with the snowball, root them with E and channel R; rooted enemies can't leave the blizzard.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Grow the snowball",
+   "aciklama": "The longer W rolls, the stronger it is; start it from far away, and you can turn sharply by holding the turn key."
+  },
+  {
+   "baslik": "R can be interrupted",
+   "aciklama": "R can be interrupted by crowd control while channeling; root enemies with E first."
+  },
+  {
+   "baslik": "E root",
+   "aciklama": "For the E root the enemy must be hit by all three snowballs; focus the balls on the same target."
+  },
+  {
+   "baslik": "Hitting walls",
+   "aciklama": "The snowball also bursts if it hits a wall; roll carefully in narrow jungle paths."
+  }
+ ],
+ "hatalar": [
+  "Throwing the snowball from short range and leaving it weak.",
+  "Starting R without controlling enemies first and getting interrupted.",
+  "Not saving Q to secure objectives."
+ ],
+ "guc": [
+  "Level 3: snowball ganks.",
+  "Level 6: teamfights with R.",
+  "Q's power for objective control."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nunu & Willump is a jungle tank who ganks from anywhere on the map with his giant snowball and secures objectives with his Q. Passive Call of the Freljord: the first damage you deal to an enemy champion, large monster or structure grants speed and attack speed to you and the nearby ally with the highest attack speed; while it's active, Willump's attacks also hit around him. Q bites a unit, dealing true damage to monsters and minions and magic damage to champions, and heals you (more when you're low). W creates a snowball that grows and speeds up as it rolls; it damages the enemy it hits, knocks them up and stuns them. It can't be used in the first 15 seconds of the game. E throws a snowball barrage that can be cast three times; enemies hit are slowed, and nearby ones are rooted when the ability ends. R creates a channeled zone that slows those inside, shields you and deals more damage at the end the longer you channel. It can be canceled early and doesn't reveal you when used from brush or fog.",
+   "zorluk": "Easy",
+   "ogrenme": "Your first steps: gank from unexpected angles with W, take objectives with Q together with Smite, and channel R while enemies are rooted.",
+   "tavan": "A master Nunu keeps the snowball away from walls and steers it onto the enemy through brush and angled paths, widens the angle with Flash as the snowball hits, extends the R channel with the E root, and combines Q with Smite to make stealing objectives nearly impossible.",
+   "guclu": [
+    "Near-guaranteed objective control with Q + Smite",
+    "Unexpected ganks with W",
+    "Lots of crowd control",
+    "High area damage with R"
+   ],
+   "zayif": [
+    "Depends on his team following up",
+    "R is easily interrupted",
+    "Weak when behind",
+    "The snowball can miss against mobile enemies"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Early W ganks and fast clears."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Group damage and objective fights with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Objective control and catching opportunities."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Play from the front line and protect your carries."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Q at level 1 and W at level 2 is the most common order.",
+     "Gank lanes without escape abilities with W."
+    ]
+   },
+   {
+    "evre": "Early ganks",
+    "yap": [
+     "Keep the snowball away from walls; it bursts if it hits one.",
+     "After the snowball hits, E, Q and attacks."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Root with E and immediately R; cancel R as the root ends or channel it fully.",
+     "Q and Smite together at objectives."
+    ]
+   }
+  ],
+  "dalga": [
+   "Secure objectives with Q and Smite.",
+   "Use every R + Smite + Q window for dragon and Herald.",
+   "Roam with the snowball.",
+   "Play from the front line in the late game."
+  ],
+  "takas": [
+   {
+    "ad": "Snowball angles",
+    "aciklama": "Steer the snowball through brush and diagonal paths, not open areas."
+   },
+   {
+    "ad": "E root",
+    "aciklama": "As soon as E's three casts end, nearby enemies are rooted; start R at that moment."
+   },
+   {
+    "ad": "Canceling R",
+    "aciklama": "Don't press R twice; the first press starts the channel and the second cancels it for low damage."
+   },
+   {
+    "ad": "Q on objectives",
+    "aciklama": "Q deals true damage to monsters; together with Smite you deal much more damage than the enemy's Smite."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Go in with the snowball, E, Q and R.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Snowball engage",
+    "tuslar": [
+     "W",
+     "W",
+     "E",
+     "Q",
+     "E",
+     "AA",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Hit with the snowball, immediately E, Q - E, attack, last E, attack and R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash engage",
+    "tuslar": [
+     "E",
+     "F",
+     "AA",
+     "Q",
+     "E",
+     "AA",
+     "W",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "E, immediately Flash into attack - Q, E, attack - W, third E and R.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Surprise pick",
+    "tuslar": [
+     "W",
+     "F",
+     "R"
+    ],
+    "aciklama": "Widen the angle with Flash as the snowball hits, then channel R.",
+    "seviye": "ileri",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Canceling R early",
+    "tuslar": [
+     "R",
+     "R"
+    ],
+    "aciklama": "You can cancel R early; cancel it as the root ends to get the damage off before they escape.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Releasing the snowball",
+    "tuslar": [
+     "W",
+     "W"
+    ],
+    "aciklama": "During the snowball channel you can release it by pressing again after 0.5 seconds; if the channel is interrupted it's released automatically.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Hidden R",
+    "aciklama": "Channeling R from brush or fog doesn't reveal you.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Snowball and slows",
+    "aciklama": "Starting the snowball removes slows on you.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Passive mark",
+    "aciklama": "A mark appears over enemies who can trigger your passive.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Early level gank",
+    "aciklama": "If Q and W are up when you take blue buff, you can make a very strong gank while the others are still level 2.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "She can escape the snowball and R with her Q."
+    },
+    {
+     "sampiyon": "Mobile enemies",
+     "plan": "They can dodge the snowball; approach through brush."
+    },
+    {
+     "sampiyon": "Early invaders",
+     "plan": "Clear your camps safely."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Laners without escape abilities",
+     "plan": "Easy ganks with the snowball."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Root with E and channel R inside the enemy group.",
+   "Separate the enemy carry with the snowball.",
+   "Heal with Q.",
+   "Protect your carries in the late game."
+  ],
+  "makro": [
+   "Control objectives with Q and Smite.",
+   "Gank anywhere on the map with the snowball.",
+   "Go in when your team can follow."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Snowball",
+    "hedef": "Practice steering the snowball away from walls in Practice Tool."
+   },
+   {
+    "adim": "2. Q + Smite",
+    "hedef": "Practice the timing of Q and Smite at objectives."
+   },
+   {
+    "adim": "3. E - R",
+    "hedef": "Practice channeling R right after the E root."
+   },
+   {
+    "adim": "4. Flash angle",
+    "hedef": "Practice widening the angle with Flash during the snowball."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on objective control in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Pressing R twice and canceling it.",
+   "Steering the snowball through open areas.",
+   "Ganking without your team following up.",
+   "Forgetting Q at objectives."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nunu & Willump",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nunu"
+   },
+   {
+    "ad": "MOBAFire News: Nunu & Willump rework",
+    "url": "https://www.mobafire.com/league-of-legends/forum/news/42638"
+   },
+   {
+    "ad": "Nunu & Willump Jungle Build Guide (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/nunu-and-willump-jungle-build-guide-41ab7cef"
+   },
+   {
+    "ad": "Rolling Over the Competition (Dignitas)",
+    "url": "https://dignitas.gg/articles/blogs/Unknown/14830/rolling-over-the-competition-an-in-depth-guide-on-nunu-and-willump"
+   },
+   {
+    "ad": "Mobalytics: Nunu combos",
+    "url": "https://mobalytics.gg/lol/champions/Nunu/combos"
+   },
+   {
+    "ad": "League of Legends Wiki: Nunu & Willump",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nunu_%26_Willump"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom, zh): Nunu",
+    "url": "https://leagueoflegends.fandom.com/zh/wiki/%E5%8A%AA%E5%8A%AA/LoL"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "bcd9ddf0dfcf75d7",
+ "cevirmen": "claude"
+}

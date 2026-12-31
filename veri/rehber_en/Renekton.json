@@ -1,0 +1,397 @@
+{
+ "id": "Renekton",
+ "yama": "26.24",
+ "kit": "7b391956ce62e88d",
+ "kimlik": "A crocodile warrior who builds Fury to empower his abilities, goes in and out with E, and is brutal in the early game.",
+ "plan": [
+  "Passive: your attacks generate Fury (more when you're low). With Fury you use empowered versions of your abilities.",
+  "Q slashes around you, dealing damage, healing you and generating Fury for each unit hit (more for champions). Empowered Q deals more damage and healing.",
+  "W makes your next attack hit twice and stun; empowered W hits three times, destroys shields and stuns longer.",
+  "E dashes; if you hit an enemy you can dash a second time shortly after. An empowered second dash deals more damage and reduces armor.",
+  "R surrounds you with dark energy: you gain bonus health and Fury and deal damage around you."
+ ],
+ "kombolar": [
+  {
+   "ad": "In and out",
+   "tuslar": [
+    "E",
+    "W",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Go in through a minion or the enemy with E, stun with W, hit with Q and get out to safety with the second E.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Empowered W",
+   "tuslar": [
+    "E",
+    "AA",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Fill your Fury and use empowered W for a long stun and shield break.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Full combo",
+   "tuslar": [
+    "E",
+    "R",
+    "W",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Go in on the enemy, gain health and Fury with R, and finish with empowered abilities.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Fury management",
+   "aciklama": "Decide which ability to empower: W in trades, Q for sustain, E for chasing or armor shred."
+  },
+  {
+   "baslik": "E through minions",
+   "aciklama": "If you use the first E through a minion, the second E unlocks; you gain distance to reach the enemy."
+  },
+  {
+   "baslik": "Early window",
+   "aciklama": "Renekton is very strong in the early game; build pressure from level 3."
+  },
+  {
+   "baslik": "Empowered Q healing",
+   "aciklama": "In crowded fights, empowered Q gives the most healing."
+  }
+ ],
+ "hatalar": [
+  "Not saving the second E for an escape.",
+  "Spending Fury on random abilities.",
+  "Playing passively without using your early-game advantage."
+ ],
+ "guc": [
+  "Level 3: very hard trades with E - W - Q.",
+  "Level 6: durability with R.",
+  "The early to mid game window."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Ruthless Predator"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Renekton is a top lane fighter with a strong early game. His passive, Reign of Anger: your attacks and ability hits build Fury; you gain more Fury while below half health. With at least 50 Fury, your next basic ability spends 50 Fury to be empowered (empowered abilities don't generate Fury). Q damages enemies around you and heals you for part of the damage dealt; empowered Q deals more damage and healing. W turns your next attack into two strikes and briefly stuns the target; empowered W strikes three times, destroys the target's shields and stuns longer. E dashes forward, damaging those in its path; if you hit an enemy you can dash a second time shortly after. An empowered second dash deals more damage and reduces armor. R (Dominus) grants bonus health, size and range for a while, gives Fury instantly, generates Fury continuously and damages those around you.",
+   "zorluk": "Low",
+   "ogrenme": "Fury management is the hardest part of this champion: in lane, spend Fury mostly on Q (healing) and W (stun). Learn the short E - Q - E trade first.",
+   "tavan": "A master Renekton cancels his attack animation by pressing W or Q right after an attack, cancels empowered W's long animation with R to use Q and E immediately, queues Q during E and cuts the Q animation with an attack, and keeps Fury between 30 and 40 as he goes in with E so he's ready for empowered W.",
+   "guclu": [
+    "A very strong early lane",
+    "Mobility from the double dash (E)",
+    "Single-target control and shield breaking with empowered W",
+    "Lane sustain with Q"
+   ],
+   "zayif": [
+    "Less impact in the late game",
+    "Fury management is hard",
+    "Wasting W into the Bone Plating rune",
+    "No escape left if he wastes his E dashes"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Serious kill pressure with E - W - Q - E at level 3."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Wins lane fights with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Dives and small skirmishes."
+   },
+   {
+    "evre": "Late game",
+    "durum": "zayıf",
+    "not": "His impact drops; use your lead to end the game early."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Short trades with attack + Q and attack + W.",
+     "At level 2, E - Q - E is a good trade."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "E - attack - W - attack - Q - attack, then get out with the second E.",
+     "Don't use W before breaking the enemy's Bone Plating rune."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Use R before going in to gain Fury and health.",
+     "Use your level 6 and 11 power spikes."
+    ]
+   }
+  ],
+  "dalga": [
+   "Hit empowered Q in the middle of the wave together with the enemy to increase the healing.",
+   "Go in through minions with E and reach the enemy with the second dash.",
+   "If you have no escape route, avoid long trades before level 6.",
+   "Use your lead to end the early game."
+  ],
+  "takas": [
+   {
+    "ad": "Fury spending",
+    "aciklama": "In lane, spend Fury mostly on Q; empowered E is rarely worth it."
+   },
+   {
+    "ad": "Empowered W",
+    "aciklama": "It breaks shields and stuns longer; break Bone Plating first."
+   },
+   {
+    "ad": "Two Es",
+    "aciklama": "Save the second E for escaping; answer the enemy's Flash or dash."
+   },
+   {
+    "ad": "When low on health",
+    "aciklama": "You gain Fury faster below half health."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Short trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Go in with E, Q and get back out with E.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Full all-in (without R)",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Go in with E, attack, W, attack, Q, attack and the second E.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Full all-in (with R)",
+    "tuslar": [
+     "E",
+     "AA",
+     "W",
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Go in with E, attack, W and cancel the animation with R, attack, Q, attack and E.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Flash - W",
+    "tuslar": [
+     "F",
+     "W",
+     "AA",
+     "R",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Get into W range with Flash, empowered attack, then R, E and Q back to back.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - ability cancel",
+    "tuslar": [
+     "AA",
+     "W"
+    ],
+    "aciklama": "The basic cancel: attack and immediately press W (or Q, E, R) to cut the attack's recovery animation.",
+    "kaynak": 1
+   },
+   {
+    "ad": "W - R cancel",
+    "tuslar": [
+     "W",
+     "R"
+    ],
+    "aciklama": "You can cancel empowered W's long animation only with R; that way you use Q and E immediately without locking yourself.",
+    "kaynak": 5
+   },
+   {
+    "ad": "E - Q cancel",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Queue Q during E and immediately give an attack command; Q's spin animation gets cut. The timing is hard.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Item cancel",
+    "tuslar": [
+     "Hydra",
+     "AA"
+    ],
+    "aciklama": "You can cancel the animation of active items like Ravenous Hydra with an immediate attack or ability command.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Going in with Fury",
+    "aciklama": "If you go in with E at 30-40 Fury, after E and Q you'll have enough Fury for empowered W.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Fury with R",
+    "aciklama": "R gives Fury instantly and generates Fury every second while active; use it before going in.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Bone Plating",
+    "aciklama": "If you use W before breaking the enemy's Bone Plating rune, most of your damage is wasted.",
+    "kaynak": 8
+   },
+   {
+    "baslik": "With Elise",
+    "aciklama": "W's stun chains with Elise's cocoon for nearly inescapable ganks.",
+    "kaynak": 9
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ranged top laners",
+     "plan": "Go in and out with E; avoid long trades."
+    },
+    {
+     "sampiyon": "Tanks who scale into the late game",
+     "plan": "Pressure early and take a lead."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Scalers who are weak early",
+     "plan": "Look for a kill with a full all-in at level 3."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Use R before going in.",
+   "Stun the key target with empowered W.",
+   "Reach the back line with E and save the second E for escaping.",
+   "Heal by hitting many enemies with empowered Q."
+  ],
+  "makro": [
+   "Take towers and objectives with your early lead.",
+   "Build side lane pressure in the mid game.",
+   "Try to end the game early."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Attack - W",
+    "hedef": "Practice canceling with W right after an attack in Practice Tool."
+   },
+   {
+    "adim": "2. Fury",
+    "hedef": "Practice raising Fury above 50 and spending it on Q and W."
+   },
+   {
+    "adim": "3. W - R",
+    "hedef": "Practice canceling empowered W with R."
+   },
+   {
+    "adim": "4. E - Q - E",
+    "hedef": "Practice the short trade."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on Fury management in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Spending Fury on E.",
+   "Hitting W into Bone Plating.",
+   "Spending both Es on the engage.",
+   "Waiting for the late game."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Renekton Bible: Mechanics and Combos",
+    "url": "https://renekton-bible.pages.dev/combos"
+   },
+   {
+    "ad": "Mobalytics: Renekton combos",
+    "url": "https://mobalytics.gg/lol/champions/renekton/combos"
+   },
+   {
+    "ad": "MOBAfire: TopDiffEd's Renekton Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-3-topdiffeds-renekton-guide-carry-as-renekton-627875"
+   },
+   {
+    "ad": "MOBAfire: Top 100 Renekton EUNE Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-13-top-100-renekton-eune-guide-615319"
+   },
+   {
+    "ad": "MOBAfire: Full AD Renekton Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/full-ad-renekton-guide-patch-6-15-482848"
+   },
+   {
+    "ad": "r/RenektonMains discussion",
+    "url": "https://www.reddit.com/r/RenektonMains/comments/1jjfk82/croc_gaming"
+   },
+   {
+    "ad": "Strafe: How to Dominate Top Lane with Renekton",
+    "url": "https://www.strafe.com/news/read/how-to-dominate-top-lane-with-league-of-legends-renekton/"
+   },
+   {
+    "ad": "OP.GG: Renekton",
+    "url": "https://www.op.gg/champions/renekton"
+   },
+   {
+    "ad": "RTO Academy: Renekton Top Guide",
+    "url": "https://issuu.com/rtoacademy/docs/renekton-top-guide-rto-academy"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "ade92ef4aac96de5",
+ "cevirmen": "claude"
+}

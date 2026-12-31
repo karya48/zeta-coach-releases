@@ -1,0 +1,358 @@
+{
+ "id": "Olaf",
+ "yama": "26.24",
+ "kit": "9b7a49de156f7c2d",
+ "kimlik": "An enraged warrior who gets stronger as his health drops, throws his axe and throws it again after picking it up, and becomes unstoppable with R.",
+ "plan": [
+  "Passive: you gain attack speed and life steal based on missing health; you're at your strongest when low.",
+  "Q throws the axe: it deals damage, slows for a duration that grows with distance and lowers champions' armor. Picking up the axe greatly shortens its cooldown, or fully refreshes it if enough time has passed.",
+  "W grants attack speed and a shield that grows with your missing health.",
+  "E is a true damage swing; if the target dies, the cost is refunded. Your attacks shorten E's cooldown (more against monsters).",
+  "R passively grants armor and magic resist. Active R cleanses crowd control effects on you and grants immunity for a while; hitting champions with attacks or E extends its duration."
+ ],
+ "kombolar": [
+  {
+   "ad": "Axe cycle",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Throw the axe so it lands behind the enemy, hit them as you walk, then pick up the axe and throw it again.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Chasing",
+   "tuslar": [
+    "Q",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Catch up with the axe's slow, throw the axe again after picking it up and deal true damage with E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Unstoppable dive",
+   "tuslar": [
+    "R",
+    "Q",
+    "AA",
+    "E"
+   ],
+   "aciklama": "When crowd control comes at you, cleanse it with R and walk straight to the carry.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Throw the axe behind the enemy",
+   "aciklama": "The axe stays where it lands; if you throw it behind the enemy, you walk toward them while picking it up."
+  },
+  {
+   "baslik": "Save R for crowd control",
+   "aciklama": "R's biggest value is cleansing crowd control and immunity; turn it on when the enemy uses crowd control."
+  },
+  {
+   "baslik": "Strong at low health",
+   "aciklama": "Since your passive gets stronger as health drops, finishing the fight is sometimes better than backing off when low."
+  },
+  {
+   "baslik": "E frequency",
+   "aciklama": "Your attacks shorten E, so you use it very often in long fights."
+  }
+ ],
+ "hatalar": [
+  "Throwing the axe where you can't pick it up and sitting on a long cooldown.",
+  "Turning on R before crowd control comes and wasting it.",
+  "Forgetting you have no escape and going into a crowd alone."
+ ],
+ "guc": [
+  "Levels 2-3: a hard early game in the jungle and lane.",
+  "Level 6: crowd control immunity with R.",
+  "The early to mid game window is his strongest period."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Tough It Out"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Olaf is an aggressive fighter who gets stronger as his health drops and is immune to crowd control while his R is active; he's played in the jungle and top lane. His passive, Berserker Rage: you gain attack speed and life steal based on missing health. Q throws an axe to a target location; it damages enemies in its path, lowers their armor and slows them. The axe stays on the ground; picking it up almost resets Q's cooldown. When you use Q, nearby monsters can't block you. W grants attack speed and a shield that grows with missing health, and resets your attack. E deals true damage to the target but also costs you health; if it kills the target the health cost is refunded. Your attacks shorten E's cooldown. R passively grants armor and magic resist; actively, for a few seconds it cleanses crowd control, grants immunity and attack damage, and you speed up toward enemy champions.",
+   "zorluk": "Easy",
+   "ogrenme": "Your first steps: throw Q behind the enemy and attack while picking up the axe, reset your attack with attack - W - attack, and use R when the enemy's crowd control comes.",
+   "tavan": "A master Olaf keeps two axes on the ground to throw Q back to back, throws the axe behind the enemy and walks toward them while attacking, turns on R at exactly the right moment against the enemy's key crowd control, and shortens cooldowns without losing health by killing minions with E.",
+   "guclu": [
+    "Crowd control immunity with R",
+    "Constant slows with Q",
+    "True damage with E",
+    "Very fast jungle clear"
+   ],
+   "zayif": [
+    "Vulnerable to crowd control and immobile without R",
+    "Falls off in the late game",
+    "Defenseless against being kited",
+    "E costs his own health"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Early duels and invades."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Ganks with crowd control immunity from R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Diving carries."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "You struggle when behind or in the late game; take the support or carry with R."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Clear camps very quickly by throwing and picking up axes.",
+     "Throw Q behind camps and attack while picking it up."
+    ]
+   },
+   {
+    "evre": "Early ganks",
+    "yap": [
+     "Throw Q behind the enemy, attack and E; pick up the axe and Q again.",
+     "Watch out for the enemy's crowd control before level 6."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "If Q hits, go in with R, W - E - attack, pick up the axe and Q.",
+     "Turn on R the moment the enemy's crowd control comes."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave quickly by throwing the axe through it and picking it up.",
+   "Look for duels in the early game.",
+   "Dive carries with R.",
+   "Try to end the game before it goes late."
+  ],
+  "takas": [
+   {
+    "ad": "Axe pickup",
+    "aciklama": "Picking up the axe almost resets Q's cooldown; throw it behind the enemy and walk toward them."
+   },
+   {
+    "ad": "W reset",
+    "aciklama": "W resets your attack; it gives a bigger shield at low health."
+   },
+   {
+    "ad": "E last hit",
+    "aciklama": "If you kill a minion or target with E, you don't lose health."
+   },
+   {
+    "ad": "R timing",
+    "aciklama": "Time R against the enemy's crowd control; it cleanses crowd control and grants immunity."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Normal fight",
+    "tuslar": [
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "E and immediately attack, Q when the attack finishes, attack while walking toward the axe and pick it up.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Close gank",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Q - E immediately, attack while walking toward the axe, pick it up and Q again.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "R all-in",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "If Q hits, R, then W - E - attack once in range, pick up the axe and Q.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Two axes",
+    "tuslar": [
+     "Q",
+     "Q",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Throw Q, Q again when the cooldown ends and pick up the first axe; keep two axes on the ground to throw Q back to back.",
+    "seviye": "ileri",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - W",
+    "tuslar": [
+     "AA",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Reset your attack with W.",
+    "kaynak": 1
+   },
+   {
+    "ad": "Axe with Flash",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "While R is up, pick up the axe with Flash to keep the damage going.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Axe distance",
+    "aciklama": "The axe lands about 50 units beyond the targeted range; use this to throw it behind the enemy.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Two axes",
+    "aciklama": "The axe's ground timer starts after it lands; you can throw a second one before picking up the first.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Fake-out",
+    "aciklama": "Throw Q, walk as if you'll pick up the axe, then step aside to dodge enemy abilities.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "E speed",
+    "aciklama": "E's animation speeds up with your attack speed; when you're low (high passive attack speed) E comes out faster.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Enemies who kite",
+     "plan": "You're immobile without R; close in with R."
+    },
+    {
+     "sampiyon": "Late-game scalers",
+     "plan": "Apply early pressure and create a snowball."
+    },
+    {
+     "sampiyon": "Fiora",
+     "plan": "Take short trades with Q - E."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Crowd control heavy teams",
+     "plan": "Waste their crowd control with R."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Walk past the front line with R and dive the enemy carry.",
+   "Slow constantly with Q.",
+   "Deal true damage with E.",
+   "If you're behind, at least take the support."
+  ],
+  "makro": [
+   "Invades and duels in the early game.",
+   "Dive carries with R.",
+   "End the game quickly."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Axe",
+    "hedef": "Practice throwing the axe behind the enemy and picking it up in Practice Tool."
+   },
+   {
+    "adim": "2. W reset",
+    "hedef": "Practice the attack - W - attack combo."
+   },
+   {
+    "adim": "3. Two axes",
+    "hedef": "Practice throwing Q back to back while keeping two axes on the ground."
+   },
+   {
+    "adim": "4. R timing",
+    "hedef": "Practice turning on R the moment crowd control comes."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on axe pickups and R timing in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Throwing the axe in front of the enemy and creating distance.",
+   "Wasting R before crowd control comes.",
+   "Spending your health needlessly with E.",
+   "Playing the late game like the early game."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Olaf",
+    "url": "https://wiki.leagueoflegends.com/Olaf"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Olaf Strategy",
+    "url": "https://leagueoflegends.fandom.com/wiki/Olaf/Strategy"
+   },
+   {
+    "ad": "1Kings Olaf Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/1kings-olaf-guide-653397"
+   },
+   {
+    "ad": "Mobalytics: Olaf combos",
+    "url": "https://mobalytics.gg/lol/champions/olaf/combos"
+   },
+   {
+    "ad": "Olaf Top Guide S12 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/olaf-top-guide-s12-611928"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "4bd24bdb59f1f0bb",
+ "cevirmen": "claude"
+}

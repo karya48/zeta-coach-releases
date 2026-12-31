@@ -1,0 +1,371 @@
+{
+ "id": "Rell",
+ "yama": "26.24",
+ "kit": "6362a084d982eabd",
+ "kimlik": "An iron maiden support who breaks shields, leaps off her mount to knock enemies up, and pulls everyone to her with R.",
+ "plan": [
+  "Passive: your attacks and abilities deal bonus magic damage and steal enemies' armor and magic resist.",
+  "Q thrusts her lance, stunning those hit and destroying all their shields.",
+  "W grants speed while mounted; actively you leap off your mount to knock enemies up and gain a shield that lasts until you mount again. In armored form your armor, magic resist, attack speed and range increase.",
+  "E makes you and an ally charge; you gain more speed while moving toward enemies or each other. Your next attack or Q explodes in an area based on max health.",
+  "R erupts in magnetic fury: it violently pulls nearby enemies toward you and keeps pulling and damaging them for a few seconds."
+ ],
+ "kombolar": [
+  {
+   "ad": "Classic engage",
+   "tuslar": [
+    "E",
+    "W",
+    "Q"
+   ],
+   "aciklama": "Speed up with E, leap and knock up with W, and stun with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Group pull",
+   "tuslar": [
+    "W",
+    "R",
+    "Q"
+   ],
+   "aciklama": "Leap into the crowd with W, pull everyone in with R and stun with Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flash R",
+   "tuslar": [
+    "W",
+    "F",
+    "R"
+   ],
+   "aciklama": "After the W leap, Flash into the middle of the crowd and pull them all in with R.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Shield breaking",
+   "aciklama": "Q destroys all shields; use Q after the enemy support gives a shield."
+  },
+  {
+   "baslik": "Mount management",
+   "aciklama": "After W you're in armored form and slower; you have little chance to escape until you mount again."
+  },
+  {
+   "baslik": "E with an ally",
+   "aciklama": "Pair E with the ally who will charge; you also speed up toward each other."
+  },
+  {
+   "baslik": "Resist stealing",
+   "aciklama": "Since your passive steals resistances, you weaken the enemy front line in long fights."
+  }
+ ],
+ "hatalar": [
+  "Going in with W and being left without your team.",
+  "Wasting Q before the shield comes.",
+  "Using R when it will only hit a few enemies."
+ ],
+ "guc": [
+  "Levels 2-3: W - Q engages.",
+  "Level 6: group pulls with R.",
+  "An initiator in teamfights."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (W)",
+   "tuslar": [
+    "AA",
+    "W",
+    "AA"
+   ],
+   "aciklama": "Use W right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. This is when mounting back up from armored form (Mount Up). Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Mount Up"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rell is a tank support who starts powerful teamfights. Her passive, Break the Mold: your attacks and abilities deal bonus magic damage and steal armor and magic resist from the enemies you hit. Q deals magic damage to enemies in a line, breaks their shields and stuns them. W has two forms: while mounted (Crash Down) you leap into the air, turn your mount into armor, gain a big shield and knock up surrounding enemies when you land; you can use R during this dash. Dismounted you're slower but more durable; in this form W (Mount Up) recreates your mount, gives you a burst of speed and knocks up the next enemy you attack. E (Full Tilt) passively grants speed out of combat and actively speeds you up. R (Magnet Storm) continuously pulls surrounding enemies toward you and damages them for 2 seconds.",
+   "zorluk": "Medium",
+   "ogrenme": "First learn the basic engage of going in with W - attack - stun with Q, then the Flash - W - R engage; remember that misusing W leaves you dismounted and slow.",
+   "tavan": "A master Rell presses Flash with W and R almost at the same time to catch the whole enemy team, breaks shields with Q, throws an enemy over herself toward her team with dismounted W, uses R defensively when needed, and adjusts Flash distance knowing R's speed limit.",
+   "guclu": [
+    "One of the strongest engages in the game (Flash + W + R)",
+    "Lots of hard crowd control",
+    "Shield breaking (Q)",
+    "Durable and good for roaming"
+   ],
+   "zayif": [
+    "Easily punished when W is misused",
+    "Very slow while dismounted",
+    "Her engages are useless if she falls behind",
+    "Struggles against ranged poke"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Strong engages with W - Q at levels 2-3."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Multi-target picks with W + R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Roams and starting teamfights."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Multi-target crowd control in teamfights."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Start with W; go in with W if the enemy is badly positioned.",
+     "Avoid ranged poke."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Stun immediately with E - Q, then a guaranteed knock-up with W.",
+     "An unexpected stun with Q - Flash."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Go in with Flash - W - R and break shields with Q.",
+     "Go roam."
+    ]
+   }
+  ],
+  "dalga": [
+   "Use W to escape when you're near your team or tower; if you're far away, stay mounted.",
+   "You're very slow while dismounted; track W's cooldown.",
+   "Use E's out-of-combat speed on roams.",
+   "If you fall behind, be the second engager and play patiently."
+  ],
+  "takas": [
+   {
+    "ad": "Shield breaking",
+    "aciklama": "Q breaks shields; it's very effective against Sett, Tahm Kench and shield items."
+   },
+   {
+    "ad": "W forms",
+    "aciklama": "Mounted, W leaps and knocks up; dismounted, W speeds you up and knocks up the enemy you attack."
+   },
+   {
+    "ad": "R speed limit",
+    "aciklama": "R has a speed limit; if you run too fast or Flash from max distance, enemies escape the pull."
+   },
+   {
+    "ad": "Q lockout",
+    "aciklama": "After Q you briefly can't move or use abilities; watch the timing."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "W",
+     "AA",
+     "E",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Go in with W, attack, speed up with E, stun with Q and attack.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "E - Q - W",
+    "tuslar": [
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "E and immediately Q to stun; then a guaranteed knock-up with dismounted W.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Flash - W - R",
+    "tuslar": [
+     "F",
+     "W",
+     "R",
+     "Q"
+    ],
+    "aciklama": "Flash, immediately W and R at the same time; then Q to break shields, or wait. The most important engage combo.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "W",
+     "AA"
+    ],
+    "aciklama": "Use Q and immediately change the angle with Flash; it surprises the enemy and baits the marksman's Flash.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F"
+    ],
+    "aciklama": "Flashing right after Q changes the ability's origin for an unexpected stun.",
+    "kaynak": 3
+   },
+   {
+    "ad": "Mount Up attack reset",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "Dismounted, W resets your attack timer; attack immediately to apply the knock-up.",
+    "kaynak": 6
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Throwing the enemy to your team",
+    "aciklama": "Dismounted, you can dash over the enemy with W and knock them up, sending them behind you toward your team.",
+    "kaynak": 9
+   },
+   {
+    "baslik": "W near walls",
+    "aciklama": "If you use W near a wall, its slide distance is shorter.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "R dash cancel",
+    "aciklama": "A well-timed R can interrupt enemy dashes.",
+    "kaynak": 7
+   },
+   {
+    "baslik": "Defensive R",
+    "aciklama": "You can also use R defensively to save allies from strong enemies.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Avoiding the Flash bait",
+    "aciklama": "If the enemy sidesteps your Flash - W, you waste Flash; place W perfectly or use it after a stun.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Ranged poke supports",
+     "plan": "Wait for them to use their escapes and go in."
+    },
+    {
+     "sampiyon": "Mobile marksmen",
+     "plan": "Use multi-directional engages like R - Flash - W."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Shield-reliant enemies",
+     "plan": "Break shields with Q."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Catch several enemies with Flash - W - R.",
+   "Break shields with Q.",
+   "Go in when your team can follow.",
+   "Protect your allies with R if needed."
+  ],
+  "makro": [
+   "Pressure mid lane with roams.",
+   "Start the teamfights yourself.",
+   "If you fall behind, be the second engager."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W's two forms",
+    "hedef": "Practice both forms of W in Practice Tool."
+   },
+   {
+    "adim": "2. Flash - W - R",
+    "hedef": "Practice pressing the three keys quickly."
+   },
+   {
+    "adim": "3. Q - Flash",
+    "hedef": "Practice Flash right after Q."
+   },
+   {
+    "adim": "4. Throwing the enemy to your team",
+    "hedef": "Practice throwing the enemy behind you with dismounted W."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on using W correctly for escapes or engages."
+   }
+  ],
+  "hatalar": [
+   "Using W far from your team and being left dismounted and slow.",
+   "Flashing too far during R.",
+   "Going in when the team can't follow.",
+   "Being the first to go in while behind."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rell",
+    "url": "https://wiki.leagueoflegends.com/Rell"
+   },
+   {
+    "ad": "League of Legends: Rell",
+    "url": "https://www.leagueoflegends.com/en-us/champions/rell"
+   },
+   {
+    "ad": "MOBAfire: Ultimate Rell Support Guide (Rell OTP)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ultimate-rell-support-guide-update-patch-25-23-from-a-gold-otp-lol-ongoing-631656"
+   },
+   {
+    "ad": "Tacter: Rell Support",
+    "url": "https://tacter.com/lol/guides/rell-build-support-patch-1420how-to-play-rell-support-acfb3f28"
+   },
+   {
+    "ad": "Skill Capped: Rell Support",
+    "url": "https://www.skill-capped.com/lol/guides/builds/rell/support/build-1"
+   },
+   {
+    "ad": "Strafe: Rell",
+    "url": "https://www.strafe.com/news/read/the-iron-maiden-of-noxus-league-of-legends-rell/"
+   },
+   {
+    "ad": "MOBAfire: Challenger Rell Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/s12-updated-challenger-rell-support-guide-586775"
+   },
+   {
+    "ad": "Millenium: Rell Support",
+    "url": "https://us.millenium.gg/guide/22013.html"
+   },
+   {
+    "ad": "MOBAfire: Rell The Iron Maiden In-Depth Guide",
+    "url": "https://Www.Mobafire.com/league-of-legends/build/13-6-rell-the-iron-maiden-in-depth-guide-623337"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "8141dfac30da4d50",
+ "cevirmen": "claude"
+}

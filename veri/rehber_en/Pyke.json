@@ -1,0 +1,352 @@
+{
+ "id": "Pyke",
+ "yama": "26.24",
+ "kit": "f1724123fb03e49b",
+ "kimlik": "An assassin support who pulls with his hook, roams unseen, executes with R and shares the gold with his teammates.",
+ "plan": [
+  "Passive: while hidden from enemies, you regenerate the damage you recently took from champions. You can't gain bonus health; you get bonus attack damage instead.",
+  "Q, when tapped, stabs and slows; when held, it throws the harpoon and pulls the first unit hit toward you. If it hits a champion or the channel isn't completed, part of the mana is refunded.",
+  "W grants camouflage and decaying speed.",
+  "E dashes and leaves a phantom behind; as the phantom returns to you, it stuns champions it passes through.",
+  "R strikes in an X shape; it teleports to and executes champions below the threshold. If a champion dies inside the X, you can recast R for free shortly after; when you execute, the last allied assister also gets the kill gold."
+ ],
+ "kombolar": [
+  {
+   "ad": "Hook combo",
+   "tuslar": [
+    "Q",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Pull with the harpoon and E behind the enemy: the phantom stuns them as it returns.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Unseen engage",
+   "tuslar": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Approach unseen with W, pass through the enemy with E to stun them, then pull or stab with Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Execute chain",
+   "tuslar": [
+    "R",
+    "R"
+   ],
+   "aciklama": "Execute champions below the threshold with R; a kill refreshes R, so use it on the next low-health enemy.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "E angle",
+   "aciklama": "E's phantom stuns as it returns; dash through the enemy so the phantom passes over them."
+  },
+  {
+   "baslik": "Heal while hidden",
+   "aciklama": "If you stay hidden you regenerate the champion damage you recently took; back into brush after a trade."
+  },
+  {
+   "baslik": "R threshold",
+   "aciklama": "R's execute threshold shows on the X; use it without delay on an enemy that drops below it."
+  },
+  {
+   "baslik": "Gold sharing",
+   "aciklama": "When you execute with R, your last assisting ally also gets gold; use it to feed your team."
+  }
+ ],
+ "hatalar": [
+  "Hooking minions with the harpoon.",
+  "Using R on an enemy above the threshold.",
+  "Buying bonus health items (Pyke can't gain health)."
+ ],
+ "guc": [
+  "Level 2: first engage with Q - E.",
+  "Level 6: executes and gold sharing with R.",
+  "Mid game: roams and picks."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Pyke is an assassin played in the support role. His passive, Gift of the Drowned Ones: when enemies can't see you, you quickly regain part of the damage you recently took from champions; you also can't gain bonus max health and get bonus attack damage instead. Tapping Q stabs the enemy in front of you and heavily slows them; holding it throws the harpoon and pulls the first enemy hit toward you. W enters camouflage and grants decaying speed; attacking or using an ability ends the camouflage immediately. E dashes and leaves a phantom behind; shortly after, the phantom returns to you and stuns enemy champions along its path. R marks an area with an X; after a short delay it executes enemies below the threshold and damages the others. If you execute a champion, R can be recast and a teammate also gets bonus gold.",
+   "zorluk": "High",
+   "ogrenme": "Your first steps: guarantee the stun with the Q + E combo, use R only at the execute threshold, and escape to safety with W to regain health with your passive.",
+   "tavan": "A master Pyke throws E behind the enemy or Flashes behind them as the phantom returns to guarantee the stun, uses Flash during a charged Q for unexpected pulls, chains R casts back to back, and steals a teammate's kill with R so both of you get gold.",
+   "guclu": [
+    "Back-to-back executes with R in teamfights",
+    "Strong early game and pick potential",
+    "Unseen rotations and vision control with W",
+    "Healing in lane with his passive"
+   ],
+   "zayif": [
+    "Can't gain bonus health; dies quickly under crowd control",
+    "His impact drops fast if he falls behind",
+    "Defenseless if he misses Q",
+    "High risk"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Strong picks with Q + E."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Executes and roam threat with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Roams and cutting vision."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Executes get harder as enemies get tankier; selective picks are still possible."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Wait in brush and catch enemies with Q.",
+     "Take short trades with a short Q - attack - E."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Guarantee the stun with Q + E.",
+     "After a trade, leave vision with W and regain health with your passive."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Q > E > attack > R.",
+     "Roam to mid lane and the jungle."
+    ]
+   }
+  ],
+  "dalga": [
+   "After a trade, get out of enemy vision to regain health with your passive.",
+   "Place vision with W and clear enemy vision.",
+   "Roam in sync with the jungle and mid lane.",
+   "If you fall behind, buy armor or magic resist; you can't gain bonus health."
+  ],
+  "takas": [
+   {
+    "ad": "Short Q",
+    "aciklama": "Short Q goes through minions and slows; use it when hooking is risky."
+   },
+   {
+    "ad": "Q + E",
+    "aciklama": "It guarantees the stun against targets without a mobility ability or Flash."
+   },
+   {
+    "ad": "Passive cycle",
+    "aciklama": "After taking damage, get out of sight into brush or with W."
+   },
+   {
+    "ad": "R gold sharing",
+    "aciklama": "When you execute with R, a teammate also gets bonus gold."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "Q",
+     "AA",
+     "E",
+     "AA",
+     "AA"
+    ],
+    "aciklama": "If you can't hook, slow with a short Q, attack immediately, E and keep attacking.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q + E",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "Q (short or charged) and immediately E onto the enemy; a guaranteed stun on those without mobility.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Execute",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Pull with Q, stun with E, attack and R once the enemy drops below the threshold.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "E - Flash",
+    "tuslar": [
+     "E",
+     "F",
+     "Q",
+     "R"
+    ],
+    "aciklama": "Dash onto the target with E, Flash behind them right before the phantom reaches you; then a short Q and R at the execute threshold.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Charged Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "E"
+    ],
+    "aciklama": "While charging Q, Flash to make a long-range pull from an unexpected angle, then E.",
+    "seviye": "ileri",
+    "kaynak": 2
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Short Q attack cancel",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Short Q can be used to cancel your attack animations.",
+    "kaynak": 2
+   },
+   {
+    "ad": "Q - E cancel",
+    "tuslar": [
+     "Q",
+     "E"
+    ],
+    "aciklama": "The Q - E cancel, which OTP players call one of the least known mechanics: press E right after Q to set up the stun quickly.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Summoner spells during charged Q",
+    "aciklama": "While charging Q you can use summoner spells like Flash and Ignite, but not your other abilities.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R teleport",
+    "aciklama": "R teleports you to the enemy you hit from the center of the X; this can also be used to extend E.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "No bonus health",
+    "aciklama": "Because of your passive you can't gain bonus health; direct attack damage is more efficient than health.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Shark fins",
+    "aciklama": "When you approach an enemy while in W, they see shark fins around them; you're not fully hidden.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Q over walls",
+    "aciklama": "The hook punishes badly positioned enemies; you can even pull an enemy over a wall to you.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Durable tank supports",
+     "plan": "Hard to bring below the execute threshold; focus the ADC."
+    },
+    {
+     "sampiyon": "Heavy crowd control supports",
+     "plan": "You die quickly under crowd control without bonus health; keep your distance."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile ADCs",
+     "plan": "Guarantee the stun with Q + E."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Pick isolated targets.",
+   "Build an execute chain with R.",
+   "Go in unseen from the flank with W.",
+   "Back off when crowd control comes your way."
+  ],
+  "makro": [
+   "Sync your roams with mid lane and the jungle.",
+   "Clear enemy vision with W.",
+   "Share gold by stealing your teammates' kills with R."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Short / charged Q",
+    "hedef": "Practice short and charged Q in Practice Tool."
+   },
+   {
+    "adim": "2. Q + E",
+    "hedef": "Practice the Q - E cancel."
+   },
+   {
+    "adim": "3. E - Flash",
+    "hedef": "Practice Flashing behind the target as the phantom returns."
+   },
+   {
+    "adim": "4. R threshold",
+    "hedef": "Practice using R only at the execute threshold."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on the passive cycle in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Buying health items.",
+   "Using R on an enemy above the threshold.",
+   "Throwing a charged Q behind a crowded minion wave.",
+   "Staying in vision after a trade and missing the passive healing."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Pyke",
+    "url": "https://wiki.leagueoflegends.com/Pyke"
+   },
+   {
+    "ad": "MOBAfire: Quick And Dirty Pyke Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/quick-and-dirty-pyke-support-guide-610386"
+   },
+   {
+    "ad": "MOBAfire: Matchups Pyke Support to High Elo (Pyke OTP)",
+    "url": "https://mobafire.com/league-of-legends/build/matchups-pyke-support-to-high-elo-599688"
+   },
+   {
+    "ad": "Mobalytics: Pyke combos",
+    "url": "https://mobalytics.gg/lol/champions/pyke/combos"
+   },
+   {
+    "ad": "MOBAfire: Beginner Pyke Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/beginner-pyke-support-guide-616155"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "f724c6c967d5ee7f",
+ "cevirmen": "claude"
+}

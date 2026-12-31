@@ -1,0 +1,345 @@
+{
+ "id": "Rakan",
+ "yama": "26.24",
+ "kit": "17ddf7d76fb17da7",
+ "kimlik": "A flashy support who dashes to allies to shield them, knocks enemies up with big engages and charms everyone he touches with R.",
+ "plan": [
+  "Passive: you periodically gain a shield.",
+  "Q throws a feather that damages the first enemy hit; if it hits a champion or epic monster, you and nearby allies heal shortly after, or as soon as you touch an allied champion.",
+  "W dashes, spins in the air and knocks up enemies where you land.",
+  "E dashes to an allied champion and shields them; you can cast it once more shortly after.",
+  "R grants speed; each enemy you touch takes damage on first contact and is charmed."
+ ],
+ "kombolar": [
+  {
+   "ad": "Engage",
+   "tuslar": [
+    "W",
+    "R"
+   ],
+   "aciklama": "Dash in with W to knock up, then speed up with R and charm nearby enemies by touching them.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Engage with an escape",
+   "tuslar": [
+    "E",
+    "W",
+    "E"
+   ],
+   "aciklama": "Dash to your ally with E, go into the enemies with W and return to the ally with the second E.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flash engage",
+   "tuslar": [
+    "F",
+    "W",
+    "AA",
+    "Q",
+    "E"
+   ],
+   "aciklama": "Flash next to the enemy and immediately use W; then attack, Q, and E back to your ally. Community guides recommend it as a surprise engage before level 6.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Range with E",
+   "aciklama": "E lets you dash to an ally; you can build a long engage chain by diving forward from an ally in the back line."
+  },
+  {
+   "baslik": "R touches",
+   "aciklama": "During R, only the first contact with each enemy charms; circle around the group to touch many enemies."
+  },
+  {
+   "baslik": "Q healing",
+   "aciklama": "If you touch an ally after Q hits, the heal comes immediately."
+  },
+  {
+   "baslik": "With your team",
+   "aciklama": "Rakan's engages make sense when the team is ready; if you go in alone, there's no way back."
+  }
+ ],
+ "hatalar": [
+  "Using E twice without saving it for an escape.",
+  "Touching the same enemy over and over with R and missing the others.",
+  "Engaging with W when your team isn't ready."
+ ],
+ "guc": [
+  "Levels 2-3: W engages.",
+  "Level 6: group charm with R.",
+  "Multi-target crowd control in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rakan is a mobile support who starts teamfights. His passive, Fey Feathers: you periodically gain a shield; the cooldown shortens as your attacks and abilities hit enemy champions. His second passive, Lover's Leap: when Rakan or Xayah is recalling and the other comes over and starts their own recall, both arrive at base when the initiator's recall finishes. Q throws a feather that deals magic damage; if it hits a champion or epic monster, you and nearby allies heal shortly after (or immediately if you touch an ally). W dashes to a point and knocks up surrounding enemies on landing. E dashes to an allied champion and shields them, and can be cast once more shortly after; it has longer range toward Xayah. R speeds you up and damages and charms the first enemies you touch.",
+   "zorluk": "Medium",
+   "ogrenme": "Learn the in-and-out pattern with W - attack - Q - E, then learn to combine R with W and E for long-range engages.",
+   "tavan": "A master Rakan, while running with R, dashes through the enemies to an ally with E to charm those in his path, uses W as the charm is about to end to extend the crowd control, queues the next command halfway through the W animation to attack immediately, and extends R or W range unexpectedly with Flash.",
+   "guclu": [
+    "Multi-target knock-ups and charms",
+    "Very mobile: in and out with W and E",
+    "Shields and heals for allies",
+    "Strong synergy with Xayah"
+   ],
+   "zayif": [
+    "Not durable",
+    "W is unreliable against mobile marksmen",
+    "E's range is short except toward Xayah",
+    "Dies quickly if caught"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "A strong W engage at level 2; a bit weak early in many matchups."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Long-range engages with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Starting teamfights and roaming."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Changes fights with multi-target crowd control."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "If you hit level 2 first, go in with W; if the enemy doesn't respect it, it's almost a free kill.",
+     "Try to keep your passive shield up."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Go in with W - attack - Q - E and return to your ally.",
+     "Provide sustain in lane with Q."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "An all-in from very far away with R - E - W (Flash if needed).",
+     "If you're playing with Xayah, chain her E stun."
+    ]
+   }
+  ],
+  "dalga": [
+   "Start recalling while Xayah pushes the wave and go to base together.",
+   "Balance your passive shield and trades.",
+   "Move together with your jungler on roams.",
+   "Save E for escaping."
+  ],
+  "takas": [
+   {
+    "ad": "In and out",
+    "aciklama": "Go in with W, attack and Q, then E back to your ally."
+   },
+   {
+    "ad": "Passive reduction",
+    "aciklama": "Every hit on enemy champions shortens your passive shield's cooldown."
+   },
+   {
+    "ad": "Q healing",
+    "aciklama": "When Q hits, the heal comes shortly after; if you touch an ally it comes immediately."
+   },
+   {
+    "ad": "Xayah range",
+    "aciklama": "E can be used on Xayah from farther away."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "W",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Go in with W, attack immediately, Q and E back to your ally.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Saving an ally",
+    "tuslar": [
+     "E",
+     "W",
+     "AA",
+     "Q",
+     "E"
+    ],
+    "aciklama": "To save a distant ally, E, immediately dash forward with W, attack, Q and E back.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - E pass",
+    "tuslar": [
+     "R",
+     "E",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Run with R and dash through the enemies to your ally with E to charm those in your path; immediately come back with W, Q and E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Guaranteed engage",
+    "tuslar": [
+     "R",
+     "F",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Use R, Flash as soon as its lockout ends and immediately W; then Q and E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Charm + W",
+    "tuslar": [
+     "R",
+     "W",
+     "Q",
+     "E"
+    ],
+    "aciklama": "Touch the target with R; as the charm is about to end, knock up with W to extend the crowd control, then Q and E.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Command queuing during W",
+    "tuslar": [
+     "W",
+     "AA"
+    ],
+    "aciklama": "You can queue your next command halfway through the W animation, so you attack as soon as W ends.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Shared recall trick",
+    "aciklama": "While Xayah starts recalling, keep the enemies busy with crowd control; at the last moment, E to Xayah and immediately start your recall.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Recalling mid-wave",
+    "aciklama": "If your passive shield will absorb the damage, you can recall even in the middle of a minion wave.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Range with Flash",
+    "aciklama": "You can get into W and especially R range with Flash.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "Xayah stun",
+    "aciklama": "After level 6, go in from very far with R + E + W; if Xayah lands the stun with R + E, the fight is over.",
+    "kaynak": 5
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Mobile marksmen",
+     "plan": "W is unreliable; guarantee the crowd control with R."
+    },
+    {
+     "sampiyon": "Strong early supports",
+     "plan": "You're a bit weak early; wait for your level 2 and 6 power spikes."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile marksmen",
+     "plan": "Knock them up with W and charm them with R."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Charm several enemies with R.",
+   "Knock up several enemies with W.",
+   "Shield your allies with E and escape.",
+   "Heal your team with Q."
+  ],
+  "makro": [
+   "Gain tempo with the shared recall.",
+   "Roam with your jungler.",
+   "Start the teamfights yourself."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W - attack",
+    "hedef": "Practice attacking right after W in Practice Tool."
+   },
+   {
+    "adim": "2. In and out",
+    "hedef": "Practice the W - attack - Q - E sequence."
+   },
+   {
+    "adim": "3. R - E pass",
+    "hedef": "Practice passing through enemies with E during R."
+   },
+   {
+    "adim": "4. R - Flash - W",
+    "hedef": "Practice Flash and W as soon as the lockout ends."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on saving E for escaping."
+   }
+  ],
+  "hatalar": [
+   "Spending E on offense and leaving no escape.",
+   "Relying on W against mobile marksmen.",
+   "Roaming too far ahead alone.",
+   "Trading without accounting for your passive shield."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rakan",
+    "url": "https://wiki.leagueoflegends.com/en-us/Rakan"
+   },
+   {
+    "ad": "MOBAfire: Rakan Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/rakan-support-guide-s14-624173"
+   },
+   {
+    "ad": "Mobalytics: Rakan combos",
+    "url": "https://mobalytics.gg/lol/champions/rakan/combos"
+   },
+   {
+    "ad": "MOBAfire: Rakan Essentials / Extensive Rakan Support",
+    "url": "https://www.mobafire.com/league-of-legends/build/rakan-essentials-534699"
+   },
+   {
+    "ad": "MOBAfire: Rakan for Low Elo",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-10-rakan-for-low-elo-updated-every-patch-in-depth-wip-647318"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "d0531b28d34b0b35",
+ "cevirmen": "claude"
+}

@@ -1,0 +1,362 @@
+{
+ "id": "Nidalee",
+ "yama": "26.24",
+ "kit": "0de00eed2d9f3677",
+ "kimlik": "A jungler who throws spears from range in human form and pounces on the targets she hunts in cougar form.",
+ "plan": [
+  "Passive: you gain speed in brush. Hitting a champion or monster with human Q (spear) or W (trap) marks it as Hunted: you can see it and move faster toward it.",
+  "Human Q throws a spear that deals more damage the farther it travels. Human W places an invisible trap, and human E heals you or an ally and grants attack speed.",
+  "R switches between forms. Marking an enemy as Hunted in human form resets R's cooldown.",
+  "Cougar form has its own Q (Takedown), W (Pounce) and E (Swipe), used for close-range fights against the Hunted target."
+ ],
+ "kombolar": [
+  {
+   "ad": "Long spear",
+   "tuslar": [
+    "Q"
+   ],
+   "aciklama": "Throw the spear from max range; its damage peaks at long distance and a hit applies the Hunted mark.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Hunted pounce",
+   "tuslar": [
+    "Q",
+    "R",
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Mark with the spear, switch to cougar, Pounce onto the Hunted enemy with W, hit with E and finish with Q.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fast jungle clear",
+   "tuslar": [
+    "Q",
+    "R",
+    "W",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Marking camps with the spear and clearing them with cougar abilities is Nidalee's fast route.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Hunted mark",
+   "aciklama": "Pounce goes much farther toward a Hunted target; landing the spear mark is the key to ganks."
+  },
+  {
+   "baslik": "Form rhythm",
+   "aciklama": "Marking in human form refreshes R; switch forms quickly so you use the abilities of both."
+  },
+  {
+   "baslik": "Trap vision",
+   "aciklama": "Human W traps last a long time; place them at river and jungle entrances for vision."
+  },
+  {
+   "baslik": "Healing",
+   "aciklama": "Heal yourself or an ally with human E; it solves health problems on long jungle rotations."
+  }
+ ],
+ "hatalar": [
+  "Throwing the spear from close range and dealing low damage.",
+  "Sticking to one form and never using the other.",
+  "Trying to Pounce from far away in cougar form without a Hunted mark."
+ ],
+ "guc": [
+  "Levels 2-3: fast clear and early ganks.",
+  "Spear damage with your first ability power item.",
+  "The early to mid game window."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (Q)",
+   "tuslar": [
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Use Q right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. This is cougar form Q (Takedown). Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Takedown"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nidalee is a jungle assassin who switches between human and cougar form, throwing spears from range and finishing targets in cougar form. R swaps forms, and cougar form is available from level 1. Passive Prowl: moving through brush gives speed. Hunt: if the Q spear or W trap hits a champion or monster, the target is marked as Hunted and revealed for 4 seconds; you run faster toward it, your first cougar Q and W are empowered, and marking in human form resets R's cooldown. In human form, Q throws a long-range spear whose damage grows the farther it flies, W sets a trap, and E heals an ally or yourself and grants attack speed. In cougar form, Q adds damage based on missing health to your next attack, W leaps in a direction (much farther toward a Hunted target), and E swipes in front of you.",
+   "zorluk": "Hard",
+   "ogrenme": "Your first steps: land long-range spears, Pounce onto the Hunted target with cougar W and finish with E then Q, and clear camps quickly with long-range spears.",
+   "tavan": "A master Nidalee lands spears from max range, switches to cougar with R, makes a long Pounce onto the Hunted target, uses E mid-air and executes with Q on landing; she escapes with cougar W, immediately switches back to human to look for a new spear angle, and keeps vision with traps.",
+   "guclu": [
+    "Long-range spear poke",
+    "Fast jungle clear and early pressure",
+    "High mobility in cougar form",
+    "Healing with E"
+   ],
+   "zayif": [
+    "Much less impact if she misses spears",
+    "Falls off in the late game",
+    "Fragile",
+    "Mechanically difficult"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Fast clears and invades."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Spear damage and skirmishes."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "At level 11, spear damage is very strong against squishies."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "After level 16 you fall behind late-game carries; try to end the game."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Clear quickly by throwing spears at camps from max range.",
+     "Finish camps in cougar form with attack - E - Q."
+    ]
+   },
+   {
+    "evre": "Early skirmishes",
+    "yap": [
+     "Close the distance using brush speed and cougar W, then switch back to human and look for a spear angle.",
+     "If the spear hits, switch to cougar and make the long W Pounce."
+    ]
+   },
+   {
+    "evre": "Mid game",
+    "yap": [
+     "Poke from range with spears at objectives.",
+     "Get vision with traps."
+    ]
+   }
+  ],
+  "dalga": [
+   "Throw spears at camps from max range.",
+   "Get vision by hitting camps over walls with the spear.",
+   "Poke as much as possible before teamfights.",
+   "Invade in the early game."
+  ],
+  "takas": [
+   {
+    "ad": "Spear range",
+    "aciklama": "The farther the spear flies, the more damage it deals; throw it from max range."
+   },
+   {
+    "ad": "Hunted",
+    "aciklama": "A spear or trap hit makes the target Hunted; your cougar Q and W are empowered and W leaps much farther."
+   },
+   {
+    "ad": "R reset",
+    "aciklama": "Applying the Hunted mark in human form resets R's cooldown."
+   },
+   {
+    "ad": "Cougar Q",
+    "aciklama": "Cougar Q is an attack reset and deals damage based on missing health; attack first, then Q."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Land the spear, switch to cougar, Pounce onto the Hunted target with W, E mid-air and execute with Q on landing.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Fast cougar",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q",
+     "W"
+    ],
+    "aciklama": "Attack, E and immediately Q; W as soon as the Q animation starts.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Quick switch back",
+    "tuslar": [
+     "W",
+     "R",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Leave with cougar W, immediately switch to human with R and Q - attack on landing.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Trap",
+    "tuslar": [
+     "W",
+     "Q",
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "If the enemy steps on a trap, throw the spear, switch to cougar and W - E - Q.",
+    "seviye": "orta",
+    "kaynak": 6
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Attack - cougar Q",
+    "tuslar": [
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Cougar Q is an attack reset; always attack first, then Q.",
+    "kaynak": 5
+   },
+   {
+    "ad": "E mid-air",
+    "tuslar": [
+     "W",
+     "E"
+    ],
+    "aciklama": "Use E while leaping with cougar W to save time.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Speed cap",
+    "aciklama": "Speed from Prowl and Hunt stacks but can't go above 30%.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Trap pounce",
+    "aciklama": "If the enemy steps on a trap they become Hunted; you can make the long W Pounce onto them without throwing a spear.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "Spear angle with Pounce",
+    "aciklama": "Leap with cougar W to find a clean angle, then switch to human and throw the spear.",
+    "kaynak": 4
+   },
+   {
+    "baslik": "E attack speed",
+    "aciklama": "If you use E on yourself, the attack speed carries over into cougar form.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Jax",
+     "plan": "He crushes you if he gets in range; keep your distance."
+    },
+    {
+     "sampiyon": "Olaf",
+     "plan": "Dodge his axe; otherwise he catches up."
+    },
+    {
+     "sampiyon": "Late-game scalers",
+     "plan": "Pressure them in the early game and end the game."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Slow-clearing junglers",
+     "plan": "Invade and steal their camps."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Poke with spears before the teamfight.",
+   "Dive low-health enemies in cougar form.",
+   "Heal your team with E.",
+   "Don't go too far forward; you're fragile."
+  ],
+  "makro": [
+   "Invades and skirmishes in the early game.",
+   "Poke from range at objectives.",
+   "Try to end the game before it goes late."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Long spear",
+    "hedef": "Practice landing spears from max range in Practice Tool."
+   },
+   {
+    "adim": "2. Form switching",
+    "hedef": "Practice the Q - R - W - E - Q combo."
+   },
+   {
+    "adim": "3. Jungle clear",
+    "hedef": "Clear camps with long-range spears and cougar combos."
+   },
+   {
+    "adim": "4. Quick switch back",
+    "hedef": "Practice the W - R - Q combo."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on spear accuracy in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Switching to cougar and going in without landing the spear.",
+   "Playing as aggressively in the late game as in the early game.",
+   "Clearing camps from close range and losing time.",
+   "Stepping forward while fragile."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nidalee",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nidalee"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Nidalee",
+    "url": "https://leagueoflegends.fandom.com/wiki/Nidalee/LoL"
+   },
+   {
+    "ad": "Mobalytics: Nidalee combos",
+    "url": "https://mobalytics.gg/lol/champions/nidalee/combos"
+   },
+   {
+    "ad": "Midalee: A Guide to APC Nidalee (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/midalee-a-guide-to-apc-nidalee-4-19-402818"
+   },
+   {
+    "ad": "Nidalee Guide (wzstats)",
+    "url": "https://wzstats.gg/lol/en/champions/nidalee/guide"
+   },
+   {
+    "ad": "Nidalee is Love Nidalee is Life (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/nidalee-is-love-nidalee-is-life-jungle-5-17-426949"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "9736b256da30c105",
+ "cevirmen": "claude"
+}

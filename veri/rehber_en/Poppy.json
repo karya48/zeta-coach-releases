@@ -1,0 +1,332 @@
+{
+ "id": "Poppy",
+ "yama": "26.24",
+ "kit": "1ad6aaaed6770130",
+ "kimlik": "An anti-dive tank whose W stops dashes, whose E pins enemies to walls and whose R launches enemies back toward their base.",
+ "plan": [
+  "Passive: you throw your buckler at the enemy and it bounces off; picking it up gives you a temporary shield.",
+  "Q slams the ground, dealing damage based on max health; the ground explodes again shortly after and slows.",
+  "W passively grants armor and magic resist (doubled when you're low on health). Actively, you gain speed and create a zone around you that stops enemy dashes; stopped enemies are grounded and slowed.",
+  "E charges an enemy and carries them forward; if they hit terrain, they're stunned.",
+  "R charges the hammer; on release, it launches the first champion hit and those around them toward their own base (they can't be targeted while airborne). An uncharged hit only knocks up."
+ ],
+ "kombolar": [
+  {
+   "ad": "Wall stun",
+   "tuslar": [
+    "E",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Carry the enemy toward a wall with E to stun them, and deal damage with Q.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Dash block",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Turn on W as the enemy is about to dash onto you or your carry; their dash stops and they're grounded.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Displacement",
+   "tuslar": [
+    "R"
+   ],
+   "aciklama": "Launch the enemy team's dangerous diver back to their base with a charged R; you take them out of the fight. A quick hit is for knock-ups.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Wall angle",
+   "aciklama": "For the E stun, the distance between the enemy and the wall must be short; pick enemies near walls."
+  },
+  {
+   "baslik": "W's value",
+   "aciklama": "W is your strongest tool against champions who use dashes (assassins, fighters)."
+  },
+  {
+   "baslik": "R's two uses",
+   "aciklama": "A charged R takes the enemy out of the fight; a quick R knocks up instantly. If you want to kill the enemy, don't send them far away."
+  },
+  {
+   "baslik": "Pick up the buckler",
+   "aciklama": "Picking up the passive buckler gives extra durability in trades."
+  }
+ ],
+ "hatalar": [
+  "Launching an enemy you could kill far away with R.",
+  "Using E far from walls and failing to stun.",
+  "Wasting W when there's no dash."
+ ],
+ "guc": [
+  "Level 3: wall stuns with E.",
+  "Level 6: fight control with R.",
+  "Blocking dives in teamfights."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Poppy is a tank fighter who stops enemy dashes and stuns them by slamming them into walls; she's played top, jungle and support. Her passive, Iron Ambassador: periodically your next attack throws your buckler; it bounces off the target and lands on the ground, and picking it up gives you a temporary shield. Enemy champions can destroy it by walking over it. Q slams her hammer into the ground, dealing damage and creating a zone that slows enemies and explodes shortly after. W passively grants armor and magic resist (more when low on health); actively you gain speed and stop enemy dashes around you; a stopped enemy is slowed and grounded. E dashes to the target and knocks them back; if they hit a wall, they're stunned. Tapping R launches enemies in front of you a short distance; holding it to charge launches them very far, back toward their team.",
+   "zorluk": "Medium",
+   "ogrenme": "Your first steps: use E when the enemy is near a wall, save W for enemy dashes, and pick up the passive buckler whenever you can.",
+   "tavan": "A master Poppy charges R and slams the priority target into a wall with Flash - E, turns on W during Irelia's, Lee Sin's or Fiora's dash to ground them, knows the passive buckler often lands near walls and combines it with E, and uses R in objective fights to send the enemy jungler away.",
+   "guclu": [
+    "Stopping dashes with W",
+    "Wall stuns with E",
+    "Removing an enemy from the fight with R",
+    "Durable and strong early"
+   ],
+   "zayif": [
+    "Mana problems",
+    "E is less effective in open areas",
+    "Can be kited by ranged enemies",
+    "W is less valuable against immobile enemies"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Strong trades with Q's max health damage and the passive buckler."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Removing or knocking up an enemy with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Defending with W against dash-reliant carries."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Durability and crowd control."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke from range with the passive buckler and pick it up.",
+     "If the enemy is near a wall, slam them with E."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade with attack - E - Q - W; save W for the enemy's counter-dash.",
+     "Use E on minions to close the distance."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Q - Flash, attack - E - attack - R - attack.",
+     "In a one-on-one, tap R to send the enemy away."
+    ]
+   }
+  ],
+  "dalga": [
+   "Use mana carefully; casting abilities back to back drains it quickly.",
+   "Punish enemies when they're near walls.",
+   "Send the enemy jungler away with R in objective fights.",
+   "Protect dash-reliant carries with W."
+  ],
+  "takas": [
+   {
+    "ad": "W timing",
+    "aciklama": "Turn on W during the enemy's dash; the stopped enemy is grounded and slowed."
+   },
+   {
+    "ad": "E wall",
+    "aciklama": "E stuns when it hits a wall; in open areas it only knocks back."
+   },
+   {
+    "ad": "Passive buckler",
+    "aciklama": "Pick up the buckler whenever you can; trade while the shield is up."
+   },
+   {
+    "ad": "Short / long R",
+    "aciklama": "A tap launches nearby enemies a short distance; a charged R sends them very far."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Early trade",
+    "tuslar": [
+     "AA",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Poke with the passive attack and pick up the buckler, slam them with E if they're near a wall, and deal damage with Q.",
+    "seviye": "temel",
+    "kaynak": 5
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "E",
+     "AA",
+     "R",
+     "AA"
+    ],
+    "aciklama": "Jump the enemy with Q and Flash, attack, E, attack, R and attack.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Charged R",
+    "tuslar": [
+     "R",
+     "F",
+     "E",
+     "AA",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Charge R, dash onto the priority target with Flash and E, attack, W, Q and attack.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "Anti-dash",
+    "tuslar": [
+     "E",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Slam the enemy into a wall with E; if they dash to escape when the stun ends, stop them with W, then Q.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Quick R",
+    "tuslar": [
+     "R"
+    ],
+    "aciklama": "In a one-on-one you can send the enemy away immediately by tapping R without charging it.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "W limits",
+    "aciklama": "W can't stop dashes from enemies who are crowd control immune, displacement immune, untargetable or spell shielded; it also doesn't trigger on 'lunge' movements that aren't dashes.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "E goes through walls",
+    "aciklama": "If the target is in range, E can go through walls; it also interacts with terrain created by champions.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Buckler and walls",
+    "aciklama": "The passive buckler often lands near walls; take advantage of that and combine it with E.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Canceling R",
+    "aciklama": "If R is interrupted while charging or ends without being recast, it's canceled and goes on a 30-second cooldown.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Janna",
+     "plan": "Her crowd control can keep you away from carries."
+    },
+    {
+     "sampiyon": "Ranged enemies",
+     "plan": "Use E on minions to close the distance."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "His dash can't get through W, but he can match you in an exchange of attacks."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Dash-reliant champions",
+     "plan": "Stop their dashes with W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Stop dash-reliant divers with W.",
+   "Slam the priority target into a wall with E.",
+   "Send the enemy front line or jungler away with R.",
+   "Protect your carries."
+  ],
+  "makro": [
+   "Send the enemy jungler away with R in objective fights.",
+   "Fight near walls.",
+   "Manage your mana."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E wall",
+    "hedef": "Practice slamming into walls with E in Practice Tool."
+   },
+   {
+    "adim": "2. W",
+    "hedef": "Practice turning on W during a dash."
+   },
+   {
+    "adim": "3. Short / long R",
+    "hedef": "Practice R's tapped and charged uses."
+   },
+   {
+    "adim": "4. Buckler",
+    "hedef": "Practice picking up the passive buckler and trading."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on W timing in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Wasting W when there's no dash.",
+   "Using E in open areas.",
+   "Launching enemies toward their own team with R.",
+   "Running out of mana."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Poppy",
+    "url": "https://wiki.leagueoflegends.com/en-us/Poppy"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Poppy Abilities",
+    "url": "https://leagueoflegends.fandom.com/wiki/Poppy/Abilities"
+   },
+   {
+    "ad": "OP.GG: Poppy",
+    "url": "https://www.op.gg/champions/poppy"
+   },
+   {
+    "ad": "Mobalytics: Poppy combos",
+    "url": "https://mobalytics.gg/lol/champions/poppy/combos"
+   },
+   {
+    "ad": "Tacter: Poppy support guide",
+    "url": "https://www.tacter.com/lol/guides/poppy-support-build-guides-runes-items-and-abilities-patch-1420-429ab654"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "d897cdc799fe1b90",
+ "cevirmen": "claude"
+}

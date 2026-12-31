@@ -1,0 +1,368 @@
+{
+ "id": "Nilah",
+ "yama": "26.24",
+ "kit": "bc341c9d219526ad",
+ "kimlik": "A melee marksman who shares her allies' heals and shields, hits in a cone with Q and pulls enemies to her with R.",
+ "plan": [
+  "Passive: you gain bonus experience when you last-hit minions, and you empower and share nearby allies' heals and shields.",
+  "Q passively grants armor penetration and life steal against champions (excess healing becomes a shield). Actively, hitting an enemy or structure gives you bonus range, attack speed and cone-shaped attacks for a while.",
+  "W wraps you in mist for a few seconds: you dodge attacks, gain speed and take less magic damage; allies you touch get the same effect.",
+  "E dashes through a unit and damages enemies along the way.",
+  "R spins her whip-blade to deal damage and finally pulls nearby enemies toward her; part of the damage dealt to champions heals you and nearby allies."
+ ],
+ "kombolar": [
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "Q",
+    "AA",
+    "AA",
+    "E"
+   ],
+   "aciklama": "Hit a minion or enemy with Q to unlock cone attacks, then go in with E.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Against a marksman",
+   "tuslar": [
+    "W",
+    "AA",
+    "AA"
+   ],
+   "aciklama": "Turn on W as the enemy marksman's attacks come in; keep hitting while you dodge them.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Teamfight",
+   "tuslar": [
+    "E",
+    "E",
+    "R",
+    "Q"
+   ],
+   "aciklama": "Go into the crowd with E, pull them all in with R and keep going with Q-empowered cone attacks.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Support synergy",
+   "aciklama": "With supports who give shields and heals, Nilah's passive is very valuable."
+  },
+  {
+   "baslik": "Who to W against",
+   "aciklama": "Use W against attack-heavy enemies; allies you touch also dodge attacks."
+  },
+  {
+   "baslik": "Two E charges",
+   "aciklama": "Consider saving an E for escaping; you can dash through units."
+  },
+  {
+   "baslik": "Last hits",
+   "aciklama": "Last hits give bonus experience; focus on last-hitting in lane."
+  }
+ ],
+ "hatalar": [
+  "Using W at the wrong time against magic-heavy enemies.",
+  "Playing too aggressively early without your support.",
+  "Wasting R when there's no crowd."
+ ],
+ "guc": [
+  "Levels 2-3: hard trades together with your support.",
+  "Level 6: fighting with R.",
+  "Teamfights after the first item."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Slipstream"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nilah is a melee carry played in the bot lane who draws power from her support's heals and shields. Her passive, Joy Unending: when you last-hit minions, you and the nearest ally regain part of the experience lost to sharing; nearby allies' heals and shields affect you too. Q deals damage in a line with her whip-blade; if it hits an enemy you briefly gain attack range and speed and your attacks spread in a cone. Q passively penetrates armor and heals for part of the damage you deal; excess healing becomes a shield. W briefly grants speed, reduces magic damage and lets you dodge all attacks; allies you touch get the same effect. E is a two-charge dash: you travel a fixed distance through a unit, it resets your attack, and you can use Q and R during the dash. R spins the blade around her, dealing damage and pulling enemies to the center, with healing and shielding that grows with critical strike chance.",
+   "zorluk": "Hard",
+   "ogrenme": "Your first steps: don't go into a fight without landing Q, create waves with E - Q, and use W to waste the damage of attack-heavy enemies.",
+   "tavan": "A master Nilah uses one E charge to go in and saves the other to stick to the target or escape, uses Q during E to send an extra wave along the dash path, uses W against attack-based effects like Twisted Fate's W or Tristana's E charges, and casts R just as she dashes in with E to pull enemies together.",
+   "guclu": [
+    "Draws power from her support's heals and shields",
+    "Dodges attacks with W",
+    "Mobility from E's two charges",
+    "Group pull and healing with R"
+   ],
+   "zayif": [
+    "Melee marksman; gets poked in lane",
+    "Very weak without Q",
+    "Depends on her team's coordination",
+    "Can't dash during R"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Get a level lead from the passive's experience."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Group pull and burst with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Healing and area damage in skirmishes."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Strong sustained damage with critical strike items."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Last-hit with Q and push the wave; Q also hits towers.",
+     "Use W to avoid poke."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Don't go into a fight without landing Q; without Q you're an ordinary melee fighter.",
+     "Approach over minions with E and power up with Q."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Go in with E, pull with R, then attacks and Q.",
+     "Push the wave to reach your level 6 power spike."
+    ]
+   }
+  ],
+  "dalga": [
+   "Farm and hit towers from a safe distance with Q.",
+   "Gain a level lead with the passive's experience.",
+   "Go in with R in dragon and Rift Herald fights.",
+   "Don't go too far forward without vision."
+  ],
+  "takas": [
+   {
+    "ad": "No fights without Q",
+    "aciklama": "Don't go into a fight without landing Q; your range and attack speed depend on it."
+   },
+   {
+    "ad": "E charges",
+    "aciklama": "Use one charge to get close and the other to stick or escape."
+   },
+   {
+    "ad": "E - Q wave",
+    "aciklama": "If you use Q during E, you send an extra wave along the dash path."
+   },
+   {
+    "ad": "W",
+    "aciklama": "W lets you dodge all attacks; use it against attack-based effects and marksmen."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic",
+    "tuslar": [
+     "E",
+     "AA",
+     "E",
+     "Q",
+     "R"
+    ],
+    "aciklama": "E through a target, attack, E onto the target and Q, then R.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Safe engage",
+    "tuslar": [
+     "W",
+     "E",
+     "Q",
+     "AA",
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "W, E - Q, attack, R, attacks, Q, attack and E.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "Flash engage",
+    "tuslar": [
+     "Q",
+     "F",
+     "AA",
+     "E",
+     "R",
+     "AA",
+     "AA",
+     "Q",
+     "AA",
+     "E"
+    ],
+    "aciklama": "Land Q with an instant Flash, attack, E - R, attacks, Q, attack and E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "In and out",
+    "tuslar": [
+     "E",
+     "R",
+     "W",
+     "E"
+    ],
+    "aciklama": "E and R through the enemies, then W and E to a safe spot.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E attack reset",
+    "tuslar": [
+     "AA",
+     "E"
+    ],
+    "aciklama": "E resets your attack; use it right after an attack.",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q and R during E",
+    "tuslar": [
+     "E",
+     "Q"
+    ],
+    "aciklama": "You can use Q and R during the E dash, but you can't dash during R.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Dodging with E",
+    "aciklama": "E takes you behind the enemy; use it to dodge abilities like Xayah's E.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "W on an ally",
+    "aciklama": "Touch an ally with W to give them the same effect; an ally can be affected once every 6 seconds.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Q on towers",
+    "aciklama": "Q hits towers; take them down from a safer distance.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Shared shield",
+    "aciklama": "When nearby allies get a shield, Nilah can also get a normal shield.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Long-range poke marksmen",
+     "plan": "They wear you down; escape with W and wait for level 6."
+    },
+    {
+     "sampiyon": "Hard crowd control supports",
+     "plan": "Save E charges for escaping."
+    },
+    {
+     "sampiyon": "Twisted Fate and Tristana",
+     "plan": "Answer their attack-based effects with W."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Attack-heavy marksmen",
+     "plan": "Waste their attacks with W."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Go in with E and pull several enemies with R.",
+   "Fight after you've landed Q.",
+   "Protect your team with W.",
+   "Make use of your support's heals and shields."
+  ],
+  "makro": [
+   "Get a level lead with the passive.",
+   "Go in with R in objective fights.",
+   "Play with supports who give heals and shields."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. E - Q",
+    "hedef": "Practice using Q during E in Practice Tool."
+   },
+   {
+    "adim": "2. E charges",
+    "hedef": "Practice using the two E charges to go in and get out."
+   },
+   {
+    "adim": "3. W",
+    "hedef": "Practice dodging attacks with W."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Practice the E - R combo."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on not going into fights without landing Q."
+   }
+  ],
+  "hatalar": [
+   "Going into a fight without Q.",
+   "Spending both E charges on the engage.",
+   "Trying to dash during R.",
+   "Going forward without vision."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nilah",
+    "url": "https://wiki.leagueoflegends.com/Nilah"
+   },
+   {
+    "ad": "Complete Nilah Guide for an Enjoyable Match (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-3-complete-nilah-guide-for-an-enjoyable-match-615750"
+   },
+   {
+    "ad": "Mobalytics: Nilah combos",
+    "url": "https://mobalytics.gg/lol/champions/nilah/combos"
+   },
+   {
+    "ad": "How to Play Nilah (Mobalytics)",
+    "url": "https://mobalytics.gg/?p=49545"
+   },
+   {
+    "ad": "Nilah ADC Guide by MisterFirstBlood (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-3-nilah-adc-guide-by-misterfirstblood-615268"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "47fc0ba41f90b12c",
+ "cevirmen": "claude"
+}

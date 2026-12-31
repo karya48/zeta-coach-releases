@@ -1,0 +1,360 @@
+{
+ "id": "Orianna",
+ "yama": "26.24",
+ "kit": "c1d74add6a9e715c",
+ "kimlik": "A clockwork mage who commands her ball and casts her abilities from wherever it is, winning teamfights with her R shockwave.",
+ "plan": [
+  "Passive: your attacks deal bonus magic damage that grows as you keep attacking the same target.",
+  "Q sends the ball to a location, dealing damage along the way and on arrival.",
+  "W releases an electric pulse around the ball; it deals damage, and the field it leaves slows enemies and speeds up allies.",
+  "E attaches the ball to an ally and shields them; the ball also gives the attached ally armor and magic resist. Enemies the ball passes through take damage.",
+  "R releases a shockwave around the ball, damaging nearby enemies and flinging them toward the ball."
+ ],
+ "kombolar": [
+  {
+   "ad": "Poke",
+   "tuslar": [
+    "Q",
+    "W"
+   ],
+   "aciklama": "Send the ball onto the enemy and detonate it with W.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ally engage",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Attach the ball with E to an ally who dives the enemy team (a diving tank or fighter); when they go in, fling the crowd with R.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Flash R",
+   "tuslar": [
+    "E",
+    "F",
+    "R"
+   ],
+   "aciklama": "Attach the ball to yourself with E, Flash into the middle of the crowd and immediately press R: since the ball comes with you, the shockwave comes out there.",
+   "seviye": "ileri"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Ball position",
+   "aciklama": "All of Orianna's abilities come out of the ball's position; always keep the ball somewhere threatening."
+  },
+  {
+   "baslik": "Shield with E",
+   "aciklama": "E gives both a shield and resistances; use it on allies taking a dive, or on yourself."
+  },
+  {
+   "baslik": "R toward the ball",
+   "aciklama": "R flings enemies toward the ball; use it when you get the ball into the middle of the enemy group."
+  },
+  {
+   "baslik": "Stacking the passive",
+   "aciklama": "Attacking the same target repeatedly increases passive damage; don't neglect attacks when trading in lane."
+  }
+ ],
+ "hatalar": [
+  "Forgetting the ball far away and being defenseless.",
+  "Wasting R when it will only hit a few enemies.",
+  "Attaching E to an ally who isn't diving."
+ ],
+ "guc": [
+  "Level 6: teamfight control with R.",
+  "Poke after the first ability power item.",
+  "Late game: one of the most reliable teamfight mages."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Orianna is a control mage who uses all her abilities through her mechanical ball; she's played in the mid lane. Her passive, Clockwork Windup: your attacks deal bonus magic damage; attacking the same target again shortly increases the damage, and attacking a new target resets the stacks. Q sends the ball to a target location, damaging enemies along its path and where it lands (less to later targets), and the ball stays there. W releases an energy pulse where the ball is; it deals damage, speeds up allies and slows enemies. E sends the ball to an ally or yourself, damaging enemies in its path and shielding the target. The ball passively gives the champion it's attached to armor and magic resist. R releases a shockwave where the ball is; after a short delay it damages surrounding enemies, stuns them and pulls them toward the ball.",
+   "zorluk": "Hard",
+   "ogrenme": "Your first steps: poke with Q - W, attach E to your team's engager and use R together with their engage, and always set up the ball's position in advance.",
+   "tavan": "A master Orianna presses R while the ball is on her and Flashes into the enemies during the animation, places the ball right behind where the enemy will last-hit, throws Q as its cooldown is about to end and immediately surprises with R, and lines up E for return damage.",
+   "guclu": [
+    "Group crowd control with R",
+    "Long-range poke and wave clear",
+    "Shields and durability for a teammate with E",
+    "Teamfight-changing power"
+   ],
+   "zayif": [
+    "No mobility",
+    "Fragile against assassins",
+    "Ball positioning is difficult",
+    "Low damage against towers"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "güçlü",
+    "not": "Poke with Q - W and clear the wave."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Group crowd control with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Change teamfights with R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "çok güçlü",
+    "not": "With the right R you win teamfights on your own."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Place the ball with Q and poke with W.",
+     "Place the ball right behind where the enemy will last-hit."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "A full trade with Q - W - E - attack.",
+     "Trigger the passive by attacking the same target repeatedly."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Surprise with R and Flash while the ball is on you.",
+     "Send Q to the enemy, R and immediately W - E."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the wave with Q - W.",
+   "Check brush with the ball; it gives vision.",
+   "Place the ball in advance before a teamfight.",
+   "Attach the ball to your engaging ally."
+  ],
+  "takas": [
+   {
+    "ad": "Ball position",
+    "aciklama": "All your abilities come out of the ball; put it in the right place before the fight."
+   },
+   {
+    "ad": "E on engagers",
+    "aciklama": "Attach the ball with E to engagers like Malphite and use R when they go in."
+   },
+   {
+    "ad": "Passive stacks",
+    "aciklama": "Keep attacking the same target; a new target resets the stacks."
+   },
+   {
+    "ad": "Ball return",
+    "aciklama": "If the ally the ball is attached to dies, it drops to the ground; if you go too far away, it returns to you."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic poke",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "Q and W right before the ball lands.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "Long trade",
+    "tuslar": [
+     "Q",
+     "AA",
+     "W",
+     "E"
+    ],
+    "aciklama": "Q and immediately attack, W and E when the ball lands.",
+    "seviye": "temel",
+    "kaynak": 3
+   },
+   {
+    "ad": "All-in",
+    "tuslar": [
+     "Q",
+     "R",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Throw Q in front of the enemy, immediately R - W, line up E for return damage and attack.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Sneaky R",
+    "tuslar": [
+     "Q",
+     "R",
+     "Q",
+     "W",
+     "E",
+     "AA"
+    ],
+    "aciklama": "Throw Q toward the enemy, and as soon as the next Q is ready, R and immediately Q - W - E.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "AA",
+     "E"
+    ],
+    "aciklama": "With the ball on you, R and Flash into the enemies during the animation.",
+    "seviye": "ileri",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "If you Flash during R's animation while the ball is on you, R goes off at your new position.",
+    "kaynak": 5
+   },
+   {
+    "ad": "Ability queue",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "You can queue W and R while the ball is traveling with Q; they're cast when it arrives.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Using E",
+    "aciklama": "You can't use E while the ball is moving.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Invisible ally",
+    "aciklama": "The ball becomes invisible together with the ally it's attached to with E.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Projectile block",
+    "aciklama": "If the ball gets caught by projectile-blocking effects, it returns to you.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "R and walls",
+    "aciklama": "R pulls enemies toward the ball but not through walls.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "Flash trap",
+    "aciklama": "Place Q and walk out of range; when the enemy steps forward, Flash and immediately Q - W - attack.",
+    "kaynak": 4
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Assassins",
+     "plan": "You have no mobility; save E for yourself."
+    },
+    {
+     "sampiyon": "Irelia",
+     "plan": "When she has her passive stacked, play defensively and dodge her stun."
+    },
+    {
+     "sampiyon": "Long-range mages",
+     "plan": "Position the ball carefully."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Alistar (teammate)",
+     "plan": "Give him E and use R when he goes in."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Attach the ball to your engaging ally and use R on their engage.",
+   "Stay in the back line and poke with Q - W.",
+   "Protect your carry with E.",
+   "Catch several enemies with R."
+  ],
+  "makro": [
+   "Clear the wave and roam.",
+   "Get vision with the ball.",
+   "Keep R ready for teamfights."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q - W",
+    "hedef": "Practice the Q - W combo in Practice Tool."
+   },
+   {
+    "adim": "2. E - R",
+    "hedef": "Practice giving E to an ally and using R."
+   },
+   {
+    "adim": "3. R - Flash",
+    "hedef": "Practice the R - Flash combo with the ball on you."
+   },
+   {
+    "adim": "4. Ball position",
+    "hedef": "Practice placing the ball behind the last-hit spot."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on ball positioning in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Leaving the ball in a bad spot.",
+   "Using R on only a few enemies.",
+   "Stepping forward against assassins.",
+   "Wasting E instead of protecting yourself."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Orianna",
+    "url": "https://wiki.leagueoflegends.com/en-us/Orianna"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Orianna",
+    "url": "https://leagueoflegends.fandom.com/wiki/File:Orianna_VictoriousSkin.jpg"
+   },
+   {
+    "ad": "Orianna Mid Lane Build Guides (Tacter)",
+    "url": "https://www.tacter.com/lol/guides/orianna-mid-lane-build-guides-runes-items-and-abilities-3002ca54"
+   },
+   {
+    "ad": "Mobalytics: Orianna combos",
+    "url": "https://mobalytics.gg/lol/champions/orianna/combos"
+   },
+   {
+    "ad": "Master Tier Orianna Main Guide (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/25-11-orianna-564365"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "bdc88d54850a675c",
+ "cevirmen": "claude"
+}

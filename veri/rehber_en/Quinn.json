@@ -1,0 +1,337 @@
+{
+ "id": "Quinn",
+ "yama": "26.24",
+ "kit": "db73de7e5fe97c3d",
+ "kimlik": "A ranged top laner whose eagle Valor marks enemies for bonus damage, who vaults and bounces back with E, and who travels the map quickly with R.",
+ "plan": [
+  "Passive: Valor periodically marks enemies; your first attack on a marked target deals bonus physical damage.",
+  "Q sends Valor diving: it marks the first target hit, reduces its vision and deals damage around it. If the first target hit isn't a champion, it disarms it.",
+  "W passively grants attack and movement speed when you attack a marked target; actively it reveals a large area.",
+  "E vaults to an enemy, dealing damage and marking them, then you bounce back; the enemy is pushed slightly and slowed.",
+  "R channels for 2 seconds and you join Valor, gaining huge movement speed. Attacking or using Q/E automatically ends R, damaging and marking those around you."
+ ],
+ "kombolar": [
+  {
+   "ad": "Basic trade",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Mark with Q to trigger the passive, then vault with E and deal passive damage again with the new mark.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Chasing",
+   "tuslar": [
+    "E",
+    "AA",
+    "Q",
+    "AA"
+   ],
+   "aciklama": "Keep the distance with E's slow and gain speed from attacks on marked targets.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Fast roaming",
+   "tuslar": [
+    "R",
+    "AA"
+   ],
+   "aciklama": "Go to another lane quickly with R, attack on arrival to end R and deal damage and marks around you.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Consume the mark",
+   "aciklama": "Consuming each new mark with an attack is Quinn's main damage; weave attacks between Q and E."
+  },
+  {
+   "baslik": "E defense",
+   "aciklama": "Since you vault and bounce back with E, it creates distance against divers; it pushes the enemy too."
+  },
+  {
+   "baslik": "Vision reduction",
+   "aciklama": "Q reduces the enemy's vision; it makes trades easier against melee fighters."
+  },
+  {
+   "baslik": "R safety",
+   "aciklama": "R's channel is 2 seconds; start it somewhere safe, not mid-fight."
+  }
+ ],
+ "hatalar": [
+  "Spending E on the engage and being unable to escape.",
+  "Using abilities back to back without consuming the marks.",
+  "Channeling R in the middle of a fight."
+ ],
+ "guc": [
+  "Early game: lane pressure with range.",
+  "Level 6: roaming with R.",
+  "Mid game: side lane and tower pressure."
+ ],
+ "iptaller": [
+  {
+   "ad": "Attack reset (E)",
+   "tuslar": [
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Use E right after your basic attack lands: it resets your attack timer, so the next attack comes without waiting. Don't wait for the attack's end animation. Source: LoL Wiki attack reset list (December 2026).",
+   "dogrula": "Vault"
+  }
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Quinn is a ranged marksman / assassin who fights alongside her eagle Valor; she's mostly picked in the top lane against melee fighters. Her passive, Harrier: Valor periodically marks a nearby enemy as Vulnerable; Quinn's first attack on a marked target deals bonus physical damage. Q's main target and the finishing strikes of E and R also apply the mark. With Q, Valor flies forward and damages the first enemy hit and those around it; it reduces champions' vision and disarms non-champion targets. W passively grants attack and movement speed when you attack a Vulnerable target; actively Valor reveals a large area. E vaults to the enemy, deals damage, marks them and bounces you back off them; the enemy is pushed slightly and slowed. After channeling R for 2 seconds you fly very fast together with Valor; recasting it or attacking deals damage around you with Skystrike and marks enemies.",
+   "zorluk": "Medium",
+   "ogrenme": "Your first steps: consume marks quickly (the passive refreshes faster once a mark is used), and learn the E - attack - Q - attack trade and map roaming with R.",
+   "tavan": "A master Quinn interrupts melee fighters' dashes with E, Flashes onto the target the moment E's knockback lands to cancel the animation and stay on them, builds an early lead with cross-lane roams using R, and controls the jungle and brush with active W.",
+   "guclu": [
+    "Early pressure against melee fighters",
+    "Very fast map movement with R",
+    "Interrupting dashes with E",
+    "Strong one-on-ones and small skirmishes"
+   ],
+   "zayif": [
+    "Fragile",
+    "Less impact in late-game teamfights",
+    "Burst depends on cooldowns",
+    "R isn't a real combat ability"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "çok güçlü",
+    "not": "Crushes melee fighters with her range advantage."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Roams with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Side lane and roaming pressure."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Fragile in teamfights; hunt isolated targets."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke the enemy with passive marks; consume marks immediately.",
+     "If the enemy comes close, bounce back with E."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade with E - attack - attack - Q.",
+     "Interrupt the enemy's dashes with E."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Push the wave and go mid or to the jungle with R.",
+     "Chase wounded enemies with R."
+    ]
+   }
+  ],
+  "dalga": [
+   "Consume marks quickly; the passive refreshes faster.",
+   "Use R for roams and chases.",
+   "Control brush and the jungle with active W.",
+   "If you take damage during R you lose its bonus speed; hard crowd control cancels R."
+  ],
+  "takas": [
+   {
+    "ad": "Mark management",
+    "aciklama": "Q and E also apply marks; attack the marked target to get the bonus damage."
+   },
+   {
+    "ad": "E interrupt",
+    "aciklama": "E can interrupt enemy dashes; even Akali's second E can be canceled."
+   },
+   {
+    "ad": "E range",
+    "aciklama": "After E you land a certain distance from the enemy; don't use E during the animation of ranged abilities like Aatrox's Q."
+   },
+   {
+    "ad": "Q vision reduction",
+    "aciklama": "Q reduces champions' vision; use it when escaping and in trades."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Basic trade",
+    "tuslar": [
+     "E",
+     "AA",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Go in with E, attack immediately to consume the mark, one more attack and Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "AA",
+     "Q",
+     "AA",
+     "E",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Fly with R, attack, Q, attack, E; the moment E's knockback lands, Flash onto the target and keep attacking.",
+    "seviye": "ileri",
+    "kaynak": 3
+   },
+   {
+    "ad": "Escape",
+    "tuslar": [
+     "F",
+     "E",
+     "AA",
+     "Q"
+    ],
+    "aciklama": "Flash behind the target and immediately E so you bounce in the direction you want; attack as you land and Q while escaping.",
+    "seviye": "orta",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "E - Flash cancel",
+    "tuslar": [
+     "E",
+     "F"
+    ],
+    "aciklama": "Using Flash the moment E's knockback lands cancels the bounce-back animation and keeps you near the target.",
+    "kaynak": 3
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Akali E cancel",
+    "aciklama": "Akali's second E can be canceled with Quinn's E; so save E for her dash instead of using it aggressively.",
+    "kaynak": 5
+   },
+   {
+    "baslik": "R speed",
+    "aciklama": "If you take damage from champions or towers during R, you briefly lose its bonus speed.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Passive off during R",
+    "aciklama": "While R is active, your passive is disabled and all marks are removed.",
+    "kaynak": 1
+   },
+   {
+    "baslik": "While hidden",
+    "aciklama": "If Quinn isn't visible, Valor doesn't mark minions but still marks champions.",
+    "kaynak": 2
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Akali",
+     "plan": "Don't fight while his W (mist) is up; trade while W is on cooldown."
+    },
+    {
+     "sampiyon": "Ranged top laners",
+     "plan": "Your range advantage disappears."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Aatrox",
+     "plan": "If he misses his E - Q combo, go for a full trade immediately; don't use E during his Q animation."
+    },
+    {
+     "sampiyon": "Melee fighters",
+     "plan": "Poke with range and E."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Survive by focusing the nearest enemy.",
+   "Hit several enemies with Q in tight spaces.",
+   "Hunt isolated targets.",
+   "Protect yourself with E."
+  ],
+  "makro": [
+   "Spread your lead to other lanes with R roams.",
+   "Build side lane pressure.",
+   "Control vision with W."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Marks",
+    "hedef": "Practice consuming marks quickly in Practice Tool."
+   },
+   {
+    "adim": "2. E - attack - Q",
+    "hedef": "Practice the basic trade."
+   },
+   {
+    "adim": "3. E - Flash",
+    "hedef": "Practice the Flash cancel when the knockback lands."
+   },
+   {
+    "adim": "4. R",
+    "hedef": "Practice roam routes with R."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on saving E for enemy dashes."
+   }
+  ],
+  "hatalar": [
+   "Spending E on offense and leaving no escape.",
+   "Diving into the middle of a teamfight.",
+   "Using R in tower or champion range and losing its speed.",
+   "Neglecting roams from lane."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Quinn",
+    "url": "https://wiki.leagueoflegends.com/en-us/Quinn"
+   },
+   {
+    "ad": "League of Legends Wiki (Fandom): Quinn",
+    "url": "https://leagueoflegends.fandom.com/wiki/Quinn/LoL"
+   },
+   {
+    "ad": "Mobalytics: Quinn combos",
+    "url": "https://mobalytics.gg/lol/champions/quinn/combos"
+   },
+   {
+    "ad": "Strafe: Quinn Deep Dive",
+    "url": "https://www.strafe.com/news/read/unlocking-the-full-potential-of-quinn-a-deep-dive-into-her-abilities-and-playstyle/"
+   },
+   {
+    "ad": "Quinn matchup sheet (Google Sheets)",
+    "url": "https://docs.google.com/spreadsheets/d/16toE_aWFB3Mk_lOBQ3xTSrr87VUb8OlgABGmOSjlC3E/edit"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "22bd5b4ab3dfd1a0",
+ "cevirmen": "claude"
+}

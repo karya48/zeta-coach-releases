@@ -1,0 +1,341 @@
+{
+ "id": "Nocturne",
+ "yama": "26.24",
+ "kit": "8765b6d45b80e564",
+ "kimlik": "A nightmare jungler who darkens the map with R and dashes onto an enemy from afar, and blocks an ability with W.",
+ "plan": [
+  "Passive: every few seconds your next attack deals bonus damage around you and heals you; your attacks shorten this timer.",
+  "Q throws a shadow blade that leaves a trail behind it (champions it hits leave a trail too). On the trail you become ghosted and gain speed and attack damage.",
+  "W passively grants attack speed; actively it creates a shield that blocks the next enemy ability for a short time. If it blocks an ability, your attack speed rises even more.",
+  "E tethers an enemy; if the tether doesn't break, it fears them. You gain speed toward feared enemies.",
+  "R darkens the map: enemies' sight range drops and they can't see their allies. Recast it within the duration to dash at an enemy champion."
+ ],
+ "kombolar": [
+  {
+   "ad": "Long-range dive",
+   "tuslar": [
+    "R",
+    "R",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Darken the map with R, dash onto an enemy from afar, cast the E tether and gain speed from the Q trail so the tether doesn't break.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Ability block",
+   "tuslar": [
+    "W"
+   ],
+   "aciklama": "Turn on W as the enemy's most important crowd control ability comes in; if you block it your attack speed increases.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Trade",
+   "tuslar": [
+    "Q",
+    "AA",
+    "E",
+    "AA"
+   ],
+   "aciklama": "Leave a trail with Q, hit while gaining attack damage on the trail, and complete the E tether.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "R's two effects",
+   "aciklama": "R isn't just a dash, it also limits the enemies' vision; starting a teamfight with the R darkness breaks the enemy's coordination."
+  },
+  {
+   "baslik": "Breaking the tether",
+   "aciklama": "The E tether breaks if the enemy gets away; stay next to them with the Q trail's speed."
+  },
+  {
+   "baslik": "W timing",
+   "aciklama": "W is short; don't press it early, press it when the crowd control comes."
+  },
+  {
+   "baslik": "Q trail",
+   "aciklama": "You're fast and strong on the Q trail; keep the fight on the trail."
+  }
+ ],
+ "hatalar": [
+  "Diving alone with R and being left without your team.",
+  "Wasting W before the crowd control comes.",
+  "Letting the E tether break while the enemy runs away."
+ ],
+ "guc": [
+  "Level 6: map-wide dives with R.",
+  "Side lane picks after the first item.",
+  "Mid game: teamfights with R cutting vision."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Nocturne is a jungle fighter-assassin who darkens the enemy team's vision with his R and dashes onto a target from long range. His passive, Umbra Blades: every few seconds your next attack deals bonus damage to surrounding enemies and heals you for each target hit; your attacks shorten this cooldown. Q throws a shadow blade; champions it hits leave a Dusk Trail behind them. On the trail you can move through units and gain movement speed and attack damage. W passively grants attack speed; actively it creates a brief spell shield, and if you block an enemy ability your attack speed doubles for a while. W has no cast time. E tethers an enemy and deals damage over time; if the enemy can't escape its range for the tether's duration, they're feared. R reduces the vision of all enemy champions for a while and cuts off their allied vision; recast it to dash at a nearby enemy champion.",
+   "zorluk": "Medium",
+   "ogrenme": "Your first steps: make long-range ganks into side lanes with R, follow the target to keep the E tether, and time W for the enemy's key ability.",
+   "tavan": "A master Nocturne keeps W up while dashing with R to block the ability that comes on landing, Flashes behind the target as the E fear triggers to fear them toward his own team, steps in front of a teammate with W to block a dangerous ability, and follows enemies who Flash using the Q trail.",
+   "guclu": [
+    "Long-range ganks and vision darkening with R",
+    "Spell shield with W",
+    "Fear with E",
+    "Sustainable jungle clear thanks to his passive"
+   ],
+   "zayif": [
+    "Less impact when behind",
+    "Vulnerable to being kited",
+    "Needs his team to follow up",
+    "Defenseless if W is wasted"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Fast clears and duels with W."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "çok güçlü",
+    "not": "Ganks anywhere on the map with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Catching opportunities with R."
+   },
+   {
+    "evre": "Late game",
+    "durum": "güçlü",
+    "not": "Target the carry with R and get your team to follow."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "First clear",
+    "yap": [
+     "Q at level 1, W at level 2 (the attack speed speeds up the clear), E at level 3.",
+     "Thanks to the passive you finish the clear at almost full health."
+    ]
+   },
+   {
+    "evre": "Early ganks",
+    "yap": [
+     "Q, E and attacks; as the fear triggers, Flash behind the enemy to fear them toward your team.",
+     "Save W for the enemy's key crowd control."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Make long-range ganks into side lanes with R.",
+     "Press R twice and immediately tether with E."
+    ]
+   }
+  ],
+  "dalga": [
+   "Heal off the minion wave with your passive attack.",
+   "Punish side lanes with R.",
+   "Steal or defend objectives with R.",
+   "Dash onto the carry with R in teamfights."
+  ],
+  "takas": [
+   {
+    "ad": "W timing",
+    "aciklama": "Time W for the enemy's key ability; the shield is short but has no cast time and doesn't interrupt your movement."
+   },
+   {
+    "ad": "E tether",
+    "aciklama": "Follow the target to keep the E tether; the fear triggers if the tether doesn't break."
+   },
+   {
+    "ad": "Q trail",
+    "aciklama": "Enemies hit by Q leave a trail; you can follow it even if they Flash."
+   },
+   {
+    "ad": "R and W",
+    "aciklama": "If W is up during the R dash, the shield lasts until you reach the target."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "R engage",
+    "tuslar": [
+     "R",
+     "R",
+     "E",
+     "AA",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Press R twice and immediately E, attack while keeping the tether, and Q - attack once the fear triggers.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Flash fear",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "F",
+     "AA"
+    ],
+    "aciklama": "Q - E, and just before the fear triggers, Flash behind the enemy and fear them backward.",
+    "seviye": "ileri",
+    "kaynak": 4
+   },
+   {
+    "ad": "R timing",
+    "tuslar": [
+     "Q",
+     "E",
+     "AA",
+     "R",
+     "AA",
+     "R"
+    ],
+    "aciklama": "Q - E, attack, R and attack; dash with the second R just as the fear is about to trigger.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "R",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "R, W up, E and Q.",
+    "seviye": "orta",
+    "kaynak": 5
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "W has no cast time",
+    "tuslar": [
+     "W"
+    ],
+    "aciklama": "W has no cast time; you can use it without interrupting movement, attacks or other abilities.",
+    "kaynak": 2
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Protecting an ally",
+    "aciklama": "You can protect a teammate by stepping in front of dangerous projectiles with W.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Blocking the initial hit",
+    "aciklama": "Some abilities, like Hemoplague and Death Mark, are only negated if their initial hit is blocked.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Tether break",
+    "aciklama": "After the target leaves range, the tether takes about 0.25 seconds to break.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Elise's cocoon",
+    "aciklama": "If you block Elise's cocoon with W, the E tether stays on her even if she goes airborne with Rappel, and she's feared when she lands.",
+    "kaynak": 3
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Amumu",
+     "plan": "Very strong in teamfights; block her Q with W."
+    },
+    {
+     "sampiyon": "Bel'Veth",
+     "plan": "He escapes or heals; block his W and burst him quickly."
+    },
+    {
+     "sampiyon": "Fiddlesticks",
+     "plan": "He has unique engage angles; be careful."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Elise",
+     "plan": "If you block her cocoon with W, she's done."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Dash onto the enemy carry with R.",
+   "Block the key ability with W.",
+   "Fear the target with E.",
+   "Make sure your team will follow."
+  ],
+  "makro": [
+   "Gank side lanes with R.",
+   "Pressure objectives with R.",
+   "Avoid forcing fights when behind."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. W timing",
+    "hedef": "Practice timing W against incoming abilities in Practice Tool."
+   },
+   {
+    "adim": "2. E tether",
+    "hedef": "Practice triggering the fear while keeping the E tether."
+   },
+   {
+    "adim": "3. R engage",
+    "hedef": "Practice the R - R - E combo."
+   },
+   {
+    "adim": "4. Flash fear",
+    "hedef": "Practice Flashing behind the enemy and fearing them."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "In your first 10 games, focus on the timing of your R ganks."
+   }
+  ],
+  "hatalar": [
+   "Wasting W on unimportant abilities.",
+   "Going in with R when your team can't follow.",
+   "Letting the E tether break.",
+   "Taking duels when behind."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Nocturne",
+    "url": "https://wiki.leagueoflegends.com/en-us/Nocturne/LoL"
+   },
+   {
+    "ad": "The Nocturnomicon (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-nocturnomicon-109358"
+   },
+   {
+    "ad": "Nocturne Guide 13.7 (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/nocturne-guide-13-7-624619"
+   },
+   {
+    "ad": "Mobalytics: Nocturne combos",
+    "url": "https://mobalytics.gg/lol/champions/Nocturne/combos"
+   },
+   {
+    "ad": "Check Under the Bed Mommy (MOBAFire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/check-under-the-bed-mommy-370005"
+   },
+   {
+    "ad": "Nocturne Jungle Guide (Tapin)",
+    "url": "https://tapin.gg/blogs/nocturne-jungle-guide-builds-runes-tips"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "0c3871f32be84169",
+ "cevirmen": "claude"
+}

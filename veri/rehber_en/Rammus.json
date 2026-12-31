@@ -1,0 +1,337 @@
+{
+ "id": "Rammus",
+ "yama": "26.24",
+ "kit": "4c3e469f7f40e920",
+ "kimlik": "An armadillo who rolls like a ball and crashes into enemies, taunts them, and answers attacks like spikes by stacking armor.",
+ "plan": [
+  "Passive: you gain bonus attack damage based on armor and magic resist.",
+  "Q curls into a ball and speeds up over time; when you hit an enemy you stop, deal damage, knock them back and slow those nearby.",
+  "W takes a defensive stance: you gain armor and magic resist, and enemies who attack you take damage.",
+  "E taunts an enemy champion or monster.",
+  "R leaps into the air and slams into an area, dealing damage and slowing. If used during Q, enemies in the center are knocked up. R's range grows with your movement speed."
+ ],
+ "kombolar": [
+  {
+   "ad": "Gank",
+   "tuslar": [
+    "Q",
+    "E",
+    "W"
+   ],
+   "aciklama": "Roll quickly with Q and crash, taunt with E, and answer their attacks like spikes with W.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Long R",
+   "tuslar": [
+    "Q",
+    "R",
+    "E"
+   ],
+   "aciklama": "Use R while speeding up with Q: the speed extends the range and enemies in the center are knocked up. Then taunt with E.",
+   "seviye": "ileri"
+  },
+  {
+   "ad": "Against a marksman",
+   "tuslar": [
+    "E",
+    "W"
+   ],
+   "aciklama": "Taunt an attack-heavy enemy with E and make them take damage every time they attack you with W up.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Q acceleration",
+   "aciklama": "The longer Q rolls, the faster it gets; start the gank from far away."
+  },
+  {
+   "baslik": "Taunt with W",
+   "aciklama": "A taunted enemy is forced to attack you; with W up, every attack damages them back."
+  },
+  {
+   "baslik": "R range",
+   "aciklama": "R's range grows with your movement speed, so during Q it can be cast from very far away."
+  },
+  {
+   "baslik": "Armor items",
+   "aciklama": "Since your passive turns armor into attack damage, armor items also increase your damage."
+  }
+ ],
+ "hatalar": [
+  "Starting Q from short range and not building up speed.",
+  "Using E on a mage and getting no value from W.",
+  "Using R at short range without Q."
+ ],
+ "guc": [
+  "Level 3: Q - E ganks.",
+  "Level 6: long-range R.",
+  "Power against attack-heavy teams with armor items."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Rammus is a tank jungler known for reliable ganks and his taunt. His passive, Spiked Shell: your basic attacks deal bonus magic damage based on your armor. Q (Powerball) rolls you into a ball that speeds up over time; when you hit an enemy you stop, deal damage, knock back those around you and slow them. You can end Q by pressing it again after 1 second; while Q lasts you can't attack or use E, and using W ends Q. W (Defensive Ball Curl) briefly grants armor and magic resist, increases your passive's damage and reflects damage to enemies who basic attack you. E (Frenzying Taunt) taunts an enemy champion or monster, forcing them to attack you, and grants you attack speed. R (Soaring Slam) jumps into the air and slams the ground, dealing damage and creating aftershocks for a short time; if used during Q, Q's damage is added too.",
+   "zorluk": "Low",
+   "ogrenme": "Learning to approach from the side with Q, taunt with E, and turn on W right before damage comes is enough to start.",
+   "tavan": "A master Rammus brings Q out of the fog and from unexpected angles, guarantees the Q collision with Flash, uses R behind the target during Q to cut off the escape route, times the taunt correctly by either waiting for the enemy's Flash or using it immediately, and melts physical damage carries with Thornmail and the W - E combination.",
+   "guclu": [
+    "Very reliable ganks",
+    "Extremely durable against physical damage carries",
+    "Fast map movement (Q)",
+    "Simple kit"
+   ],
+   "zayif": [
+    "More fragile against magic damage outside of W",
+    "Immobile after Q",
+    "Hard to Q an enemy behind minions",
+    "Can be escaped with ranged crowd control and slows"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Can gank once he has E (levels 2-3)."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Cutting off escape routes with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "güçlü",
+    "not": "Punishes physical damage carries with armor items."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Protects the team and taunts the key target."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Start with W; turn it on right before attacking the red buff.",
+     "Plan your first gank once you have E."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Gank when there are few minions; an enemy behind minions can block Q.",
+     "Gank with Q - E - W."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Cut off the escape route with Q - R (behind the target) - E - W.",
+     "Catch up quickly with Q for counter-ganks."
+    ]
+   }
+  ],
+  "dalga": [
+   "Clear the jungle safely with W; basic attacks extend W's duration.",
+   "E's attack speed refreshes while another ability is active; use W first, then E.",
+   "Clear the jungle on the strong side and look for ganks or counter-ganks.",
+   "Combine Ghost with Q's speed to roam very fast."
+  ],
+  "takas": [
+   {
+    "ad": "Q approach",
+    "aciklama": "Bring Q from the side or out of the fog; you can't use other abilities while Q lasts."
+   },
+   {
+    "ad": "Taunt timing",
+    "aciklama": "Enemies usually Flash immediately; if they have no Cleanse or Quicksilver Sash, taunt right away."
+   },
+   {
+    "ad": "W timing",
+    "aciklama": "Turn on W right before damage comes; the taunted enemy takes reflected damage every time they attack you."
+   },
+   {
+    "ad": "Watch out for Garen",
+    "aciklama": "Garen's Q can silence you and stop Q."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Standard gank",
+    "tuslar": [
+     "Q",
+     "E",
+     "W"
+    ],
+    "aciklama": "Roll with Q, taunt with E on impact and W.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Q - Flash",
+    "tuslar": [
+     "Q",
+     "F",
+     "E",
+     "W"
+    ],
+    "aciklama": "Approach with Q and Flash to guarantee the collision, then E and W.",
+    "seviye": "orta",
+    "kaynak": 5
+   },
+   {
+    "ad": "Cutting off escape",
+    "tuslar": [
+     "Q",
+     "R",
+     "E",
+     "W"
+    ],
+    "aciklama": "Use R behind the target during Q, then E and W.",
+    "seviye": "orta",
+    "kaynak": 2
+   },
+   {
+    "ad": "Thornmail kill",
+    "tuslar": [
+     "E",
+     "W"
+    ],
+    "aciklama": "With Thornmail, E and W melt a physical damage carry with their own attacks.",
+    "seviye": "temel",
+    "kaynak": 4
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "Ending Q with W",
+    "tuslar": [
+     "Q",
+     "W"
+    ],
+    "aciklama": "If you use W while Q is active, Q ends immediately and you switch to the defensive stance.",
+    "kaynak": 1
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q + R",
+    "aciklama": "If you use R during Q, Q's damage is added to R.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Attack speed refresh",
+    "aciklama": "E's attack speed refreshes while another ability is active; even on monsters, use W first, then E.",
+    "kaynak": 3
+   },
+   {
+    "baslik": "Master Yi",
+    "aciklama": "The taunt can interrupt Master Yi's W, and your high armor reduces his attacks.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Early gank",
+    "aciklama": "You can gank with E from level 2; enemies expect you for a level 2 mid or level 3 cross-map gank.",
+    "kaynak": 7
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Garen",
+     "plan": "His Q can silence you and stop Powerball."
+    },
+    {
+     "sampiyon": "Magic damage heavy teams",
+     "plan": "Prioritize magic resist items."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Master Yi",
+     "plan": "The taunt interrupts his W; your armor reduces his attacks."
+    },
+    {
+     "sampiyon": "Physical damage carries",
+     "plan": "Punish them with Thornmail and W - E."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Taunt the key physical damage carry.",
+   "Crash into the enemy team with Q - R.",
+   "Turn on W at the start of the fight.",
+   "Protect your carries."
+  ],
+  "makro": [
+   "Think about ganks before farming.",
+   "Catch up to counter-ganks quickly with Q.",
+   "Don't gank lanes with a crowded minion wave."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Q approach",
+    "hedef": "Practice bringing Q from the side in Practice Tool."
+   },
+   {
+    "adim": "2. Q - E - W",
+    "hedef": "Practice the basic gank."
+   },
+   {
+    "adim": "3. Q - R",
+    "hedef": "Practice using R behind the target during Q."
+   },
+   {
+    "adim": "4. Jungle clear",
+    "hedef": "Practice clearing safely with W."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on gank timing in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Going for an enemy behind minions with Q.",
+   "Wasting the taunt before the enemy's Flash.",
+   "Standing still after Q and getting hit by crowd control.",
+   "Buying only armor against magic damage."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Rammus",
+    "url": "https://wiki.leagueoflegends.com/en-us/Rammus"
+   },
+   {
+    "ad": "MOBAfire: OK Yeah Alright Rammus",
+    "url": "https://www.mobafire.com/league-of-legends/build/14-13-ok-yeah-alright-620412"
+   },
+   {
+    "ad": "MOBAfire: Soccer Rammus Jungle Guide",
+    "url": "https://Mobafire.Com/league-of-legends/build/11-18-soccer-rammus-jungle-guide-season-11-595386"
+   },
+   {
+    "ad": "Inven Global: Jungle Rammus Guide",
+    "url": "https://invenglobal.com/lol/guide/Rammus/94/season-9-jungle-rammus-guide-easy-journey-from-bronze-to-platinum-with-rammus"
+   },
+   {
+    "ad": "MOBAfire: JG Rammus",
+    "url": "https://www.mobafire.com/league-of-legends/build/jg-rammus-425401"
+   },
+   {
+    "ad": "Tacter: Rammus Guide",
+    "url": "https://tacter.com/lol/guides/rammus-f7a4e5aa"
+   },
+   {
+    "ad": "Mobalytics: Rammus counters",
+    "url": "https://mobalytics.gg/lol/champions/rammus/counters"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "e57787d940abd04d",
+ "cevirmen": "claude"
+}

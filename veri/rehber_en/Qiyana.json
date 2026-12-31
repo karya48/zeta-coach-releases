@@ -1,0 +1,332 @@
+{
+ "id": "Qiyana",
+ "yama": "26.24",
+ "kit": "647eff80a4b02e81",
+ "kimlik": "An assassin who enchants her weapon by drawing elements from brush, river and walls, and whose R explodes along walls.",
+ "plan": [
+  "Passive: your first attack or ability against each enemy deals bonus damage.",
+  "Q is a short slash without an enchantment. When enchanted, its range increases and it adds an effect based on the element: Ice briefly roots and slows, Rock deals bonus damage to low-health units, and Grass leaves a trail that makes you invisible and grants speed.",
+  "W dashes to nearby brush, a wall or the river, enchants your weapon with that element and refreshes Q. While enchanted you gain attack speed and bonus damage.",
+  "E dashes through an enemy and deals damage.",
+  "R sends out a shockwave: it knocks enemies back, and when it hits terrain it explodes along the terrain's edge and stuns. River and brush it passes through also explode."
+ ],
+ "kombolar": [
+  {
+   "ad": "Element combo",
+   "tuslar": [
+    "W",
+    "Q",
+    "E",
+    "Q"
+   ],
+   "aciklama": "Draw an element with W to refresh Q, use Q, close in with E and throw the refreshed Q again.",
+   "seviye": "temel"
+  },
+  {
+   "ad": "Wall stun",
+   "tuslar": [
+    "E",
+    "R"
+   ],
+   "aciklama": "Get next to the enemy with E and use R so it pushes them into the wall behind them: it explodes along the wall and stuns.",
+   "seviye": "orta"
+  },
+  {
+   "ad": "Ice root",
+   "tuslar": [
+    "W",
+    "Q"
+   ],
+   "aciklama": "Take the Ice enchantment from the river; guarantee your combo with Q's short root and slow.",
+   "seviye": "orta"
+  }
+ ],
+ "incelikler": [
+  {
+   "baslik": "Element choice",
+   "aciklama": "Ice is for control, Rock for finishing, and Grass for escaping and invisibility; pick the W target based on the situation."
+  },
+  {
+   "baslik": "R at close range",
+   "aciklama": "R's stun gets shorter the farther the shockwave travels; use it on enemies near walls."
+  },
+  {
+   "baslik": "Multi-target R",
+   "aciklama": "In teamfights where enemies are grouped along a wall, R can stun several of them at once."
+  },
+  {
+   "baslik": "Q refresh",
+   "aciklama": "Every W refreshes Q; the W - Q - W - Q rhythm multiplies your damage."
+  }
+ ],
+ "hatalar": [
+  "Throwing R at an enemy far from walls for a short stun.",
+  "Picking the wrong element and missing the effect you need.",
+  "Not saving E for escaping."
+ ],
+ "guc": [
+  "Level 3: the W - Q - E combo.",
+  "Level 6: wall stuns with R.",
+  "Picks after the first lethality item."
+ ],
+ "derin": {
+  "potansiyel": {
+   "ozet": "Qiyana is a high-difficulty assassin who uses the map's three elements (river, wall and brush); she's played mid and in the jungle. Her passive, Royal Privilege: your first attack or ability against each enemy deals bonus damage; it resets for all targets when you take a new element. Q slashes the area in front of you; if your weapon is enchanted, Q flies forward as a projectile and applies an extra effect based on the element: river roots and then slows, wall deals bonus damage to enemies below half health, and brush leaves a grass trail behind you that makes you invisible and grants speed. W dashes you toward an element and enchants your weapon with it; taking an element resets Q's cooldown. E dashes to an enemy and deals damage. R sends a shockwave forward that knocks enemies back and detonates the river, brush or walls it touches, stunning nearby enemies.",
+   "zorluk": "High",
+   "ogrenme": "First learn the E - Q (brush) - attack - W - Q (wall) trading combo and which element works in which situation; practice using R while the enemy is near a wall later.",
+   "tavan": "A master Qiyana casts R and changes its angle with Flash during the animation to send enemies into a wall, pushes several enemies into a wall or the river with R to stun them in teamfights, uses the river element's root for picks and the brush element's invisibility for escapes and roams.",
+   "guclu": [
+    "Very high burst damage",
+    "Multi-target stun potential with R",
+    "A versatile kit with elements",
+    "Strong escapes (brush + W over walls)"
+   ],
+   "zayif": [
+    "Hard to learn",
+    "R is less valuable in open areas",
+    "Her impact drops when she falls behind",
+    "Dies quickly when crowd control lands on her"
+   ]
+  },
+  "guc_egrisi": [
+   {
+    "evre": "Levels 1-5",
+    "durum": "orta",
+    "not": "Strong trades with Q, W and E at level 3."
+   },
+   {
+    "evre": "Level 6",
+    "durum": "güçlü",
+    "not": "Wall stuns and kills with R."
+   },
+   {
+    "evre": "Mid game",
+    "durum": "çok güçlü",
+    "not": "Roams and deleting isolated targets."
+   },
+   {
+    "evre": "Late game",
+    "durum": "orta",
+    "not": "Your damage drops as enemies get tankier; R can still change a teamfight."
+   }
+  ],
+  "koridor": [
+   {
+    "evre": "Levels 1-3",
+    "yap": [
+     "Poke with an enchanted Q (river or brush).",
+     "Keep the wave near your tower and look for an all-in at level 3."
+    ]
+   },
+   {
+    "evre": "Levels 3-5",
+    "yap": [
+     "Trade with E - Q (brush) - attack - W - Q (wall).",
+     "Catch the enemy with the river element's root and finish with the wall element."
+    ]
+   },
+   {
+    "evre": "After level 6",
+    "yap": [
+     "Position with E, send the enemy into a wall with R, then immediately Q - W - Q and attack.",
+     "Push the wave and go roam."
+    ]
+   }
+  ],
+  "dalga": [
+   "Start with the river or brush element for trades and picks, and switch to the wall element to finish.",
+   "Push the wave and roam in the mid game.",
+   "Look for teamfights in the river or jungle (near walls).",
+   "When escaping, take the brush element or escape over a wall with W."
+  ],
+  "takas": [
+   {
+    "ad": "Element choice",
+    "aciklama": "River roots, brush grants invisibility and speed, and wall deals bonus damage to targets below half health."
+   },
+   {
+    "ad": "W reset",
+    "aciklama": "When you take a new element with W, Q's cooldown and your passive reset; that's why Q - W - Q is the basic sequence."
+   },
+   {
+    "ad": "R and walls",
+    "aciklama": "Use R when the enemy is near a wall, river or brush; in open areas it only knocks back."
+   },
+   {
+    "ad": "Yasuo's Wind Wall",
+    "aciklama": "Wind Wall can block Q and R; bait it out first."
+   }
+  ],
+  "kombolar": [
+   {
+    "ad": "Trade",
+    "tuslar": [
+     "E",
+     "Q",
+     "AA",
+     "W",
+     "Q"
+    ],
+    "aciklama": "Dash with E, brush-enchanted Q, attack, take the wall element with W and finish with Q.",
+    "seviye": "temel",
+    "kaynak": 4
+   },
+   {
+    "ad": "Burst",
+    "tuslar": [
+     "Q",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Q, take an element with W, dash with E and Q; a fast burst sequence you should know by heart.",
+    "seviye": "orta",
+    "kaynak": 4
+   },
+   {
+    "ad": "R into a wall",
+    "tuslar": [
+     "E",
+     "R",
+     "Q",
+     "W",
+     "Q",
+     "AA"
+    ],
+    "aciklama": "Position with E, send the enemy into a wall with R, then immediately Q - W - Q and attack.",
+    "seviye": "orta",
+    "kaynak": 3
+   },
+   {
+    "ad": "R - Flash",
+    "tuslar": [
+     "R",
+     "F",
+     "Q",
+     "W",
+     "E",
+     "Q"
+    ],
+    "aciklama": "Cast R and change the angle with Flash during the animation to send the target into a wall; then Q, W, E, Q.",
+    "seviye": "ileri",
+    "kaynak": 3
+   }
+  ],
+  "iptaller": [
+   {
+    "ad": "R - Flash animation cancel",
+    "tuslar": [
+     "R",
+     "F"
+    ],
+    "aciklama": "Using Flash right after R cancels the animation and speeds up the combo; cast the ability first, but Flash quickly enough that the ability reaches the enemy.",
+    "kaynak": 5
+   }
+  ],
+  "otp": [
+   {
+    "baslik": "Q aim during E",
+    "aciklama": "A Q used during E automatically aims at the selected target.",
+    "kaynak": 2
+   },
+   {
+    "baslik": "Grass trail",
+    "aciklama": "The trail left by a brush-enchanted Q makes you invisible and faster until you attack or leave it; use it for escapes and trades.",
+    "kaynak": 6
+   },
+   {
+    "baslik": "Passive reset",
+    "aciklama": "When you take a new element, your passive resets for all targets; that's another reason to use W in long fights.",
+    "kaynak": 1
+   }
+  ],
+  "eslesmeler": {
+   "zor": [
+    {
+     "sampiyon": "Durable mid laners",
+     "plan": "Focus on roams."
+    }
+   ],
+   "kolay": [
+    {
+     "sampiyon": "Immobile mages",
+     "plan": "Dash in with E and land your full combo."
+    },
+    {
+     "sampiyon": "Yasuo",
+     "plan": "Manageable if you play carefully; Wind Wall blocks Q and R, so bait it out first and keep the wave near your tower."
+    }
+   ]
+  },
+  "takim_savasi": [
+   "Send several enemies into a wall with R.",
+   "Fight near river or jungle walls.",
+   "Focus the key target with E - R - Q - W - Q.",
+   "Escape or re-engage with the brush element."
+  ],
+  "makro": [
+   "Grow your advantage with roams in the mid game.",
+   "Look for fights near walls.",
+   "If you fall behind, roam with your teammates."
+  ],
+  "alistirma": [
+   {
+    "adim": "1. Elements",
+    "hedef": "Try the Q effect of all three elements in Practice Tool."
+   },
+   {
+    "adim": "2. Trade",
+    "hedef": "Practice the E - Q - attack - W - Q sequence."
+   },
+   {
+    "adim": "3. R and walls",
+    "hedef": "Practice pushing into walls with R."
+   },
+   {
+    "adim": "4. R - Flash",
+    "hedef": "Practice changing the angle with Flash right after R."
+   },
+   {
+    "adim": "5. Real games",
+    "hedef": "Focus on element choice in your first 10 games."
+   }
+  ],
+  "hatalar": [
+   "Using Q without an element after level 1.",
+   "Using R in open areas.",
+   "Throwing Q and R into blockers like Wind Wall.",
+   "Going all-in without saving an escape element."
+  ],
+  "kaynaklar": [
+   {
+    "ad": "League of Legends Wiki: Qiyana",
+    "url": "https://wiki.leagueoflegends.com/en-us/Qiyana"
+   },
+   {
+    "ad": "Red Bull: Qiyana Guide",
+    "url": "https://www.redbull.com/pk-en/league-of-legends-qiyana-guide"
+   },
+   {
+    "ad": "Mobalytics: Qiyana combos",
+    "url": "https://mobalytics.gg/lol/champions/qiyana/combos"
+   },
+   {
+    "ad": "MOBAfire: S13 Qiyana Handbook",
+    "url": "https://www.mobafire.com/league-of-legends/build/s13-qiyana-handbook-mid-jgl-top-in-depth-all-matchups-guide-621745"
+   },
+   {
+    "ad": "MOBAfire: Exah Season 13 Guide to Qiyana",
+    "url": "https://www.mobafire.com/league-of-legends/build/exah-season-13-guide-to-qiyana-617810"
+   },
+   {
+    "ad": "Dignitas: Qiyana Guide",
+    "url": "https://dignitas.gg/articles/the-empress-of-the-elements-a-qiyana-guide-for-league-of-legends"
+   }
+  ],
+  "surum": 2,
+  "guncelleme": "2026-12-12",
+  "not": "Compiled by comparing forums, high-elo player guides and the wiki, and written in Zeta Coach's own words. The 📎 mark next to combos and tips opens the source it's based on. Numbers may change with patches."
+ },
+ "kaynak": "6eab0631b96606a2",
+ "cevirmen": "claude"
+}
