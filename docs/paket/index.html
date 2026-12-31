@@ -163,7 +163,7 @@ async function olustur() {
     const paylasVar = navigator.canShare && navigator.canShare({ files: [sonDosya] });
     dz.innerHTML = `<p class="ok">✓ Paket hazır (sürüm ${String(surum.version || "").replace(/[<>&"]/g, "")}, ${(blob.size / 1048576).toFixed(1)} MB).</p>
       ${paylasVar ? `<button id="paylas">Gönder (WhatsApp, Discord…)</button>` : ""}
-      <a class="dugme ${paylasVar ? "ikincil" : ""}" href="${url}" download="ZetaCoach Paylasim.zip">Telefona indir</a>
+      <a class="dugme ${paylasVar ? "ikincil" : ""}" href="${url}" download="ZetaCoach Paylasim.zip">İndir</a>
       <button class="ikincil" id="yeni">Başka bir arkadaş için yeni paket</button>`;
     const p = $("#paylas");
     if (p) p.onclick = async () => { try { await navigator.share({ files: [sonDosya], title: "Zeta Coach" }); } catch (e) { } };
