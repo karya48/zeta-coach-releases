@@ -1,6 +1,6 @@
 {
-  "version": "2.9.10",
+  "version": "2.9.11",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "7def84591427afaf4cfbf5d2dbbe9ad220db1a76bfe3b05cf3d10a0154075bc2",
-  "notes": "Kullanılamayan kopyalarda artık bilgisayara özel bir cihaz kodu görünüyor. Bir hata olduğunu düşünüyorsan bu kodla sitemizden talep gönderebilirsin; talep onaylanınca program birkaç dakika içinde kendiliğinden açılır."
+  "sha256": "ad1c34b04fd7cf01e7302ab854097486d6344478662a574b79bd32d5d8ffc202",
+  "notes": "Telefondan kontrol: lobi kurabilir, çevrimiçi arkadaşlarını davet edebilir, rollerini seçip sıraya girebilir ve lobiden çıkabilirsin. Şampiyon listesinin telefonda boş kalması ve takım görünümünün bozulması düzeltildi."
 }

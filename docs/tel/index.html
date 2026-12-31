@@ -31,8 +31,12 @@
   .ust { display:flex; justify-content:space-between; align-items:center; gap:10px; }
   .rozet { padding:4px 10px; border-radius:99px; background:#1c2330; font-size:13px; white-space:nowrap; }
   .rozet.sen { background:var(--altin); color:#1a1408; font-weight:700; }
-  .takim { display:flex; gap:6px; margin:10px 0; }
-  .takim div { flex:1; text-align:center; font-size:11px; color:var(--soluk); }
+  .takim { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; margin:10px 0; max-width:360px; }
+  .takim div { text-align:center; font-size:11px; color:var(--soluk); }
+  .liste { display:flex; flex-direction:column; gap:6px; margin-top:8px; }
+  .satir { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; background:#0c1016; border:1px solid var(--cizgi); border-radius:12px; }
+  .satir button { width:auto; padding:8px 14px; font-size:14px; }
+  .kuyruklar { display:grid; grid-template-columns:1fr 1fr; gap:8px; } .kuyruklar button { padding:14px 8px; }
   .takim img, .takim .bos { width:100%; aspect-ratio:1; border-radius:10px; background:#1c2330; display:block; object-fit:cover; }
   .takim .ben img, .takim .ben .bos { outline:2px solid var(--altin); }
   .takim .niyet img { opacity:.5; }
@@ -73,7 +77,9 @@ try { const m = location.hash.match(/k=([0-9a-f]{32})/); if (m) { localStorage.s
 
 // --- şampiyon ve büyü verisi (Data Dragon) ---
 const DD = { v: "", sampiyon: {}, buyu: {} };
+let veriYukleniyor = false;
 async function veriYukle() {
+  if (veriYukleniyor) return; veriYukleniyor = true;
   try {
     DD.v = (await (await fetch("https://ddragon.leagueoflegends.com/api/versions.json")).json())[0];
     const dil = EN ? "en_US" : "tr_TR";
@@ -82,7 +88,9 @@ async function veriYukle() {
     const b = await (await fetch(`https://ddragon.leagueoflegends.com/cdn/${DD.v}/data/${dil}/summoner.json`)).json();
     for (const x of Object.values(b.data)) DD.buyu[+x.key] = { ad: x.name, resim: x.image.full, mod: x.modes || [] };
   } catch (e) { }
-  ciz();
+  veriYukleniyor = false;
+  if (!Object.keys(DD.sampiyon).length || !Object.keys(DD.buyu).length) { setTimeout(veriYukle, 4000); }  // telefon uykudan dönünce ya da bağlantı gidip gelince yeniden dene
+  sonCiz = ""; ciz();
 }
 const simge = id => DD.sampiyon[id] ? `https://ddragon.leagueoflegends.com/cdn/${DD.v}/img/champion/${DD.sampiyon[id].id}.png` : "";
 const sAd = id => (DD.sampiyon[id] || {}).ad || "?";
@@ -118,7 +126,7 @@ async function baglan() {
 }
 setInterval(() => { if (ws && ws.readyState === 1) ws.send(JSON.stringify({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) })); }, 25000);
 setInterval(() => { yolla("merhaba", {}); }, 15000);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); } });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); if (!Object.keys(DD.sampiyon).length) veriYukle(); } });
 
 function komut(k, ek) {
   const id = Math.random().toString(36).slice(2, 10);
@@ -164,12 +172,42 @@ function ciz() {
     const a = d.ara || {};
     h = `<div class="kart"><h2>${T("Sıradasın", "In queue")}</h2><div class="sayac" data-sayac="${Date.now() / 1000 - (a.sure || 0)}">${sure(a.sure || 0)}</div><p class="soluk kucuk" style="text-align:center">${a.tahmin ? T("Tahmini bekleme ", "Estimated wait ") + sure(a.tahmin) : ""}</p><button class="reddet" id="iptal">${T("Aramayı iptal et", "Cancel search")}</button></div>`;
   } else if (f === "InProgress" || f === "GameStart" || f === "Reconnect") h = `<div class="kart"><h2>${T("Maç sürüyor", "Game in progress")}</h2><p class="soluk">${T("İyi oyunlar!", "Good luck, have fun!")}</p></div>`;
-  else if (f === "Lobby") h = `<div class="kart"><h2>${T("Lobidesin", "In lobby")}</h2><p class="soluk">${T("Sıraya girdiğinde ve maç bulunduğunda burada görünür; telefon titrer.", "When you queue and a match is found it shows here and your phone vibrates.")}</p></div>`;
+  else if (f === "Lobby" && d.lobi) h = lobiHTML(d);
   else if (f === "EndOfGame" || f === "PreEndOfGame" || f === "WaitingForStats") h = `<div class="kart"><h2>${T("Maç bitti", "Game over")}</h2></div>`;
-  else h = `<div class="kart"><h2>${T("Hazır", "Ready")}${d.ad ? " · " + esc(d.ad) : ""}</h2><p class="soluk">${T("Bilgisayarında sıraya gir; maç bulununca telefonun titrer ve buradan kabul edebilirsin.", "Queue up on your PC; when a match is found your phone vibrates and you can accept here.")}</p></div>`;
+  else h = `<div class="kart"><h2>${T("Hazır", "Ready")}${d.ad ? " · " + esc(d.ad) : ""}</h2><p class="soluk">${T("Lobi kur; maç bulununca telefonun titrer ve buradan kabul edebilirsin.", "Create a lobby; when a match is found your phone vibrates and you can accept here.")}</p></div>${kuyrukHTML()}`;
+  // lobi ekranında: liste kaydırılırken yeniden çizip yerini kaçırmasın
+  const imzaL = JSON.stringify([f, d.lobi, d.arkadaslar, d.ara && d.ara.durum]);
+  if (imzaL === sonCiz && ana.firstChild) return;
+  sonCiz = imzaL;
   ana.innerHTML = h + altKart();
+  document.querySelectorAll("[data-q]").forEach(b => b.onclick = async () => { b.disabled = true; await komut("lobi", { q: +b.dataset.q }); b.disabled = false; });
+  document.querySelectorAll("[data-davet]").forEach(b => b.onclick = async () => { b.disabled = true; const s = await komut("davet", { pid: b.dataset.davet, sid: +b.dataset.sid || 0 }); b.textContent = s.ok ? T("Davet edildi", "Invited") : T("Davet et", "Invite"); b.disabled = s.ok; });
+  const r1 = $("#r1"), r2 = $("#r2"); if (r1 && r2) r1.onchange = r2.onchange = () => komut("rol", { r1: r1.value, r2: r2.value });
+  const ara = $("#ara"), cik = $("#cik"), deg = $("#degis");
+  if (ara) ara.onclick = async () => { ara.disabled = true; await komut("ara"); ara.disabled = false; };
+  if (cik) cik.onclick = async () => { cik.disabled = true; await komut("cik"); cik.disabled = false; };
+  if (deg) deg.onclick = () => { const k = $("#kuyrukSec"); if (k) k.hidden = !k.hidden; };
   const ip = $("#iptal"); if (ip) ip.onclick = async () => { ip.disabled = true; await komut("iptal"); ip.disabled = false; };
   altBagla();
+}
+const KUYRUK = { 400: T("Normal (seçmeli)", "Normal Draft"), 420: T("Dereceli Tek/Çift", "Ranked Solo/Duo"), 440: T("Dereceli Esnek", "Ranked Flex"), 490: T("Hızlı oyun", "Quickplay"), 480: T("Hızlı oyun", "Swiftplay"), 430: T("Normal (kör)", "Blind Pick"), 450: "ARAM", 1700: "Arena", 1900: "URF" };
+const ROLLER = [["TOP", T("Üst", "Top")], ["JUNGLE", T("Orman", "Jungle")], ["MIDDLE", T("Orta", "Mid")], ["BOTTOM", T("Alt", "Bot")], ["UTILITY", T("Destek", "Support")], ["FILL", T("Fark etmez", "Fill")]];
+function kuyrukHTML(gizli) {
+  return `<div class="kart" id="kuyrukSec" ${gizli ? "hidden" : ""}><h2>${T("Lobi kur", "Create lobby")}</h2><div class="kuyruklar">${[420, 440, 400, 490, 450].map(q => `<button class="ikincil" data-q="${q}" style="background:#1c2330">${esc(KUYRUK[q])}</button>`).join("")}</div></div>`;
+}
+function lobiHTML(d) {
+  const l = d.lobi, ben = (l.uyeler || []).find(u => u.ben) || {};
+  const rolSec = (id, v) => `<select id="${id}">${ROLLER.map(([k, a]) => `<option value="${k}" ${k === v ? "selected" : ""}>${esc(a)}</option>`).join("")}</select>`;
+  let h = `<div class="kart"><div class="ust"><h2 style="margin:0">${esc(KUYRUK[l.kuyruk] || T("Lobi", "Lobby"))}</h2>${l.lider ? `<button class="ikincil" id="degis" style="width:auto;padding:6px 12px;font-size:13px;background:#1c2330">${T("Değiştir", "Change")}</button>` : ""}</div>
+    <div class="liste">${(l.uyeler || []).map(u => `<div class="satir"><span>${u.lider ? "👑 " : ""}${esc(u.ad)}${u.ben ? ` <span class="soluk kucuk">(${T("sen", "you")})</span>` : ""}</span><span class="soluk kucuk">${l.roller ? esc([u.r1, u.r2].filter(x => x && x !== "UNSELECTED").map(r => (ROLLER.find(x => x[0] === r) || [, r])[1]).join(" / ")) : ""}</span></div>`).join("")}
+    ${(l.davetli || []).map(a => `<div class="satir"><span class="soluk">${esc(a)}</span><span class="soluk kucuk">${T("davet bekliyor", "invited")}</span></div>`).join("")}</div>
+    ${l.roller ? `<p class="soluk kucuk" style="margin:12px 0 4px">${T("Rollerin", "Your roles")}</p><div class="buyuler">${rolSec("r1", ben.r1 || "UNSELECTED")}${rolSec("r2", ben.r2 || "UNSELECTED")}</div>` : ""}
+    ${l.lider ? `<button class="kabul" id="ara" style="font-size:18px;padding:16px;margin-top:14px" ${l.ara ? "" : "disabled"}>${T("Sıraya gir", "Find match")}</button>` : `<p class="soluk kucuk" style="margin-top:12px">${T("Sıraya lobi lideri sokar.", "The lobby leader starts the queue.")}</p>`}
+    <button class="reddet" id="cik">${T("Lobiden çık", "Leave lobby")}</button></div>`;
+  if (l.lider) h += kuyrukHTML(true);
+  const ark = d.arkadaslar || [];
+  h += `<div class="kart"><h2>${T("Arkadaş davet et", "Invite friends")}</h2>${ark.length ? `<div class="liste">${ark.map(a => `<div class="satir"><span>${a.durum === "chat" ? "🟢" : a.durum === "away" ? "🟡" : "🔴"} ${esc(a.ad)}${a.oyunda ? ` <span class="soluk kucuk">${T("oyunda", "in game")}</span>` : ""}</span><button data-davet="${esc(a.id)}" data-sid="${a.sid || 0}" ${a.oyunda ? "disabled" : ""}>${T("Davet et", "Invite")}</button></div>`).join("")}</div>` : `<p class="soluk kucuk">${T("Şu an çevrimiçi arkadaşın yok.", "No friends online right now.")}</p>`}</div>`;
+  return h;
 }
 function altKart() {
   return `<div class="kart kucuk"><label class="anahtar"><input type="checkbox" id="ekran" ${kilit ? "checked" : ""}> ${T("Ekran açık kalsın (maç beklerken)", "Keep screen on (while waiting)")}</label><p class="soluk" style="margin:8px 0 0">${T("Maç bulununca telefonun titrer; sesli uyarı için sayfaya bir kez dokun. Sayfa açık kalmalı.", "Your phone vibrates when a match is found; tap the page once for sound alerts. Keep this page open.")}</p></div>`;
@@ -208,6 +246,7 @@ function cizSecim(ana, d) {
     if (!secili && mevcut) secili = mevcut;
     h += `<div class="kart"><div class="ust"><h2 style="margin:0">${tur === "ban" ? T("Ban seç", "Choose a ban") : T("Şampiyon seç", "Choose a champion")}</h2>${secili ? `<span class="rozet">${esc(sAd(secili))}</span>` : ""}</div>
       <input type="search" id="ara" placeholder="${T("Ara…", "Search…")}" value="${esc(arama)}">
+      ${ids.length ? "" : `<p class="soluk kucuk">${T("Şampiyon listesi yükleniyor…", "Loading champions…")}</p>`}
       <div class="izgara" id="izgara">${ids.map(id => `<button data-c="${id}" class="${id === secili ? "sec" : ""} ${yok.has(id) ? "yok" : ""}"><img loading="lazy" src="${simge(id)}" alt=""><span>${esc(sAd(id))}</span></button>`).join("")}</div>
       <div class="alt"><div class="iki"><button id="isaret" ${secili ? "" : "disabled"}>${T("İşaretle", "Hover")}</button><button class="${tur === "ban" ? "kirmizi" : "altin"}" id="kilitle" ${secili && aktif ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button></div>
       ${!aktif ? `<p class="soluk kucuk" style="margin:8px 0 0;text-align:center">${T("Sıra gelince kilitleyebilirsin; şimdi işaretleyebilirsin.", "You can lock in on your turn; you can hover now.")}</p>` : ""}</div></div>`;
