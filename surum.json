@@ -1,6 +1,6 @@
 {
-  "version": "2.9.30",
+  "version": "2.9.31",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "4661a5def372c0bbad372fcf92d6a59bf00297f06de9a00734fbace217f1d03a",
-  "notes": "Müzik paneli: küçültülen kapak panelin sol alt köşesine iniyor; çalma listesi düğmesi yalnız Spotify çalarken görünüyor."
+  "sha256": "5f590cf88e47d27e83b9f2167bb7fa1e5ef5b0529632989a7aa4f2410f08feba",
+  "notes": "Müzik paneli: çalma listeleri artık tarayıcıda (Chrome, Edge, Opera, Brave, Vivaldi, Firefox) ya da uygulamada çalan YouTube Music ve YouTube için de çalışıyor."
 }
