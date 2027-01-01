@@ -1,6 +1,6 @@
 {
-  "version": "2.9.37",
+  "version": "2.9.38",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6d0626a6dec84e1e939aca0ae5b9f4278262760973f09e1d8168b3eec06c2046",
-  "notes": "Müzik paneli: Opera GX yan panelindeki YouTube Music çalma listeleri de okunuyor; liste okuma takılmıyor."
+  "sha256": "c915b28738ec5030ddca46c861188b293ad1aa23f88f356a0826ad3b4df91cf0",
+  "notes": "Müzik paneli: YouTube Music'te Tümünü çal ve başka bir listeye geçme düzeltildi."
 }
