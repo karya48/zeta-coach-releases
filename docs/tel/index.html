@@ -163,7 +163,7 @@ setInterval(() => { yolla("merhaba", {}); }, 15000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); if (!Object.keys(DD.sampiyon).length) veriYukle(); } });
 
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "i37kmupk7i1r";
+const SAYFA_IMZA = "34wwoqhp55hx";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -328,7 +328,8 @@ const ROL = { TOP: T("Üst", "Top"), JUNGLE: T("Orman", "Jungle"), MIDDLE: T("Or
 function cizSecim(ana, d) {
   const cs = d.cs;
   const aktif = (cs.sira || []).find(x => x.aktif), bekleyenSira = (cs.sira || [])[0];
-  const tur = aktif ? aktif.tur : (bekleyenSira && cs.faz === "PLANNING" ? "pick" : bekleyenSira ? bekleyenSira.tur : (cs.faz !== "FINALIZATION" && !(cs.takim || []).some(p => p.ben && p.c) ? "pick" : ""));
+  const niyet = cs.faz === "PLANNING"; // niyet bildirme: istemci ban sırasını açık gösterse de burada yalnız seçilecek şampiyon bildirilir
+  const tur = niyet ? "pick" : aktif ? aktif.tur : (bekleyenSira && cs.faz === "PLANNING" ? "pick" : bekleyenSira ? bekleyenSira.tur : (cs.faz !== "FINALIZATION" && !(cs.takim || []).some(p => p.ben && p.c) ? "pick" : ""));
   const fazAd = { PLANNING: T("Niyet bildirme", "Declare intent"), BAN_PICK: aktif ? (aktif.tur === "ban" ? T("Ban sırası sende!", "Your ban turn!") : T("Seçim sırası sende!", "Your pick turn!")) : T("Ban ve seçim", "Ban & pick"), FINALIZATION: T("Son hazırlık", "Finalization") }[cs.faz] || cs.faz;
   const benim = (cs.takim || []).find(p => p.ben) || {};
   const takim = (cs.takim || []).map(p => { const c = p.c || p.n; return `<div class="${p.ben ? "ben" : ""} ${!p.c && p.n ? "niyet" : ""}">${c ? `<img src="${simge(c)}" alt="">` : `<span class="bos"></span>`}${esc(ROL[p.r] || "")}</div>`; }).join("");
@@ -351,7 +352,7 @@ function cizSecim(ana, d) {
     liste = tur === "ban" ? cs.banlanabilir : cs.secilebilir;
     yok = new Set([...(cs.banlar || []), ...(cs.rakip || []), ...(cs.takim || []).filter(p => !p.ben).map(p => p.c)].filter(Boolean));
   }
-  const secAnahtar = JSON.stringify([tur, kilitli, !!aktif, aktif && aktif.id, liste, [...yok], benim.c, dd]);
+  const secAnahtar = JSON.stringify([niyet, tur, kilitli, !!aktif, aktif && aktif.id, liste, [...yok], benim.c, dd]);
   if (ana._imza.csSec !== secAnahtar) { // bölüm yeniden kurulacaksa (tur değişti vb.) önceki seçim/arama yerinde kalır
     if (ana._imza.csSecTur !== tur) { secili = 0; arama = ""; }
     ana._imza.csSecTur = tur;
@@ -362,11 +363,11 @@ function cizSecim(ana, d) {
     ids = ids.sort((a, b) => sAd(a).localeCompare(sAd(b), EN ? "en" : "tr"));
     const mevcut = (aktif || bekleyenSira || {}).c || 0;
     if (!secili && mevcut) secili = mevcut;
-    secH = `<div class="kart"><div class="ust"><h2 style="margin:0">${tur === "ban" ? T("Ban seç", "Choose a ban") : T("Şampiyon seç", "Choose a champion")}</h2><span class="rozet" id="seciliAd">${secili ? esc(sAd(secili)) : ""}</span></div>
+    secH = `<div class="kart"><div class="ust"><h2 style="margin:0">${niyet ? T("Oynamak istediğin şampiyon", "Champion you want to play") : tur === "ban" ? T("Ban seç", "Choose a ban") : T("Şampiyon seç", "Choose a champion")}</h2><span class="rozet" id="seciliAd">${secili ? esc(sAd(secili)) : ""}</span></div>
       <input type="search" id="sAra" placeholder="${T("Ara…", "Search…")}" value="${esc(arama)}" autocomplete="off">
       ${ids.length ? "" : `<p class="soluk kucuk">${T("Şampiyon listesi yükleniyor…", "Loading champions…")}</p>`}
       <div class="izgara" id="izgara">${ids.map(id => `<button data-c="${id}" class="${id === secili ? "sec" : ""} ${yok.has(id) ? "yok" : ""}"><img loading="lazy" src="${simge(id)}" alt=""><span>${esc(sAd(id))}</span></button>`).join("")}</div>
-      <div class="alt"><div class="iki"><button id="isaret" ${secili ? "" : "disabled"}>${T("İşaretle", "Hover")}</button><button class="${tur === "ban" ? "kirmizi" : "altin"}" id="kilitle" ${secili ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button></div>
+      <div class="alt">${niyet ? `<button class="altin" id="isaret" ${secili ? "" : "disabled"}>${T("Niyet bildir", "Declare intent")}</button><span id="kilitle" hidden></span>` : `<div class="iki"><button id="isaret" ${secili ? "" : "disabled"}>${T("İşaretle", "Hover")}</button><button class="${tur === "ban" ? "kirmizi" : "altin"}" id="kilitle" ${secili ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button></div>`}
       </div></div>`;
   } else if (kilitli && benim.c) {
     secH = `<div class="kart"><h2>✓ ${esc(sAd(benim.c))}</h2><p class="soluk kucuk">${T("Şampiyonun kilitlendi.", "Your champion is locked in.")}</p></div>`;
@@ -381,7 +382,7 @@ function cizSecim(ana, d) {
     suz();
     const ar = $("#sAra"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
     iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#isaret").disabled = false; $("#kilitle").disabled = false; $("#seciliAd").textContent = sAd(secili); };
-    $("#isaret").onclick = async () => { if (!secili) return; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili }); if (s.ok) bildir(T("İşaretlendi: ", "Hovered: ") + sAd(secili)); };
+    $("#isaret").onclick = async () => { if (!secili) return; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili }); if (s.ok) bildir((niyet ? T("Niyet bildirildi: ", "Intent declared: ") : T("İşaretlendi: ", "Hovered: ")) + sAd(secili)); };
     $("#kilitle").onclick = async () => { if (!secili) return; const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; bildir(tur === "ban" ? T("Banlandı: ", "Banned: ") + sAd(secili) : T("Kilitlendi: ", "Locked in: ") + sAd(secili)); } setTimeout(() => { if (document.body.contains(k)) k.disabled = false; }, s.ok ? 1500 : 0); };
   });
   // rün ve büyü: biri seçim kutusunu kullanırken yeniden çizme
