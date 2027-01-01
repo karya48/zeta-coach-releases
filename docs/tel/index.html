@@ -213,6 +213,17 @@
   .koridor::-webkit-scrollbar { display:none; }
   .koridor button { width:auto; flex:none; display:flex; align-items:center; gap:5px; padding:8px 12px; font-size:12.5px; border-radius:999px; background:var(--bg2); color:var(--soluk); border-color:var(--line2); }
   .koridor button.on { color:var(--altin2); border-color:rgba(201,162,75,.55); background:rgba(201,162,75,.13); }
+
+  .kostumler { display:flex; gap:10px; overflow-x:auto; padding:2px 2px 6px; scroll-snap-type:x mandatory; scrollbar-width:none; }
+  .kostumler::-webkit-scrollbar { display:none; }
+  .kostum { flex:none; width:104px; padding:0; background:none; border:0; border-radius:0; scroll-snap-align:start; text-align:center; }
+  .kostum img { width:104px; height:189px; object-fit:cover; display:block; border-radius:12px; border:2px solid var(--line2); background:var(--bg2); transition:transform .15s, border-color .15s; }
+  .kostum span { display:block; font-size:11px; font-weight:600; color:var(--soluk); margin-top:5px; line-height:1.25; }
+  .kostum.sec img { border-color:var(--altin); box-shadow:0 0 0 3px rgba(201,162,75,.25); transform:translateY(-2px); }
+  .kostum.sec span { color:var(--altin2); }
+  .kromalar { display:flex; gap:10px; flex-wrap:wrap; }
+  .kroma { width:34px; height:34px; padding:0; border-radius:50%; border:2px solid var(--line2); background:linear-gradient(135deg,#c9a24b,#6b5220); }
+  .kroma.sec { border-color:#fff; box-shadow:0 0 0 3px rgba(201,162,75,.45); }
   @media (prefers-reduced-motion:reduce) { .kabul { animation:none; } }
 </style>
 </head>
@@ -341,7 +352,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { yo
 
 try { navigator.serviceWorker && navigator.serviceWorker.register("/tel/sw.js", { scope: "/tel/" }); } catch (e) { }
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "e0f2anggi8j3";
+const SAYFA_IMZA = "kphro277j20x";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -762,7 +773,7 @@ function cizSecim(ana, d) {
     liste = tur === "ban" ? cs.banlanabilir : cs.secilebilir;
     yok = new Set([...(cs.banlar || []), ...(cs.rakip || []), ...(cs.takim || []).filter(p => !p.ben).map(p => p.c)].filter(Boolean));
   }
-  const secAnahtar = JSON.stringify([niyet, tur, kilitli, !!aktif, aktif && aktif.id, liste, [...yok], benim.c, dd]);
+  const secAnahtar = JSON.stringify([cs.kostumler, cs.kostum, niyet, tur, kilitli, !!aktif, aktif && aktif.id, liste, [...yok], benim.c, dd]);
   if (ana._imza.csSec !== secAnahtar) { // bölüm yeniden kurulacaksa (tur değişti vb.) önceki seçim/arama yerinde kalır
     if (ana._imza.csSecTur !== tur) { secili = 0; arama = ""; }
     ana._imza.csSecTur = tur;
@@ -783,8 +794,21 @@ function cizSecim(ana, d) {
   } else if (kilitli && benim.c) {
     secH = `<div class="kart"><h2>✓ ${esc(sAd(benim.c))}</h2><p class="soluk kucuk">${T("Şampiyonun kilitlendi.", "Your champion is locked in.")}</p></div>`;
   }
+  // kostümler: kilitledikten sonra (istemcideki gibi) sahip olduğun kostümler
+  const ks = cs.kostumler || [];
+  if (kilitli && benim.c && ks.length) {
+    const ddId = (DD.sampiyon[benim.c] || {}).id || "";
+    const anaSec = ks.find(k => k.id === cs.kostum || (k.r || []).some(r => r.id === cs.kostum)) || ks[0];
+    secH += `<div class="kart"><div class="ust"><h2 style="margin:0">${T("Kostüm", "Skin")}</h2><span class="rozet">${ks.length}</span></div>
+      <div class="kostumler" id="kostumler">${ks.map(k => `<button class="kostum ${k === anaSec ? "sec" : ""}" data-kos="${k.id}"><img loading="lazy" src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${ddId}_${k.id % 1000}.jpg" alt="" onerror="this.style.visibility='hidden'"><span>${esc(k.id % 1000 === 0 ? T("Varsayılan", "Default") : k.ad)}</span></button>`).join("")}</div>
+      ${(anaSec.r || []).length ? `<div class="etiket" style="margin-top:10px">${T("Renk seçenekleri", "Chromas")}</div><div class="kromalar"><button class="kroma ${cs.kostum === anaSec.id ? "sec" : ""}" data-kos="${anaSec.id}" title="${esc(anaSec.ad)}"></button>${anaSec.r.map(r => `<button class="kroma ${cs.kostum === r.id ? "sec" : ""}" data-kos="${r.id}" title="${esc(r.ad)}" style="background:${/^#[0-9a-f]{3,8}$/i.test(r.k || "") ? r.k : "#888"}"></button>`).join("")}</div>` : ""}</div>`;
+  }
   const kay = $("#izgara") ? $("#izgara").scrollTop : 0, odak = document.activeElement && document.activeElement.id === "sAra";
   parca("csSec", secAnahtar, secH, () => {
+    document.querySelectorAll("[data-kos]").forEach(b => b.onclick = async () => {
+      document.querySelectorAll(".kostum.sec,.kroma.sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec");
+      const s = await komut("kostum", { c: +b.dataset.kos }); if (s.ok) bildir(T("Kostüm değişti.", "Skin changed."));
+    });
     const iz = $("#izgara");
     if (!iz) return;
     iz.scrollTop = kay;

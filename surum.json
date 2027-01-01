@@ -1,7 +1,6 @@
 {
-  "version": "2.9.33",
+  "version": "2.9.34",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "be7ae7a3b8cfc9048c63bb4159fb9fabf5d5bfd9e681ba76a9295647d101de9a",
-  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
-  "gizli": true
+  "sha256": "df49b8743108156b46ce1849658a408ab445e7d3ffbdfd70f138cf03d574c819",
+  "notes": "Telefondan kontrol: şampiyonunu kilitledikten sonra sahip olduğun kostümleri ve renk seçeneklerini görüp değiştirebiliyorsun."
 }
