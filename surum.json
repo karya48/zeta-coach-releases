@@ -1,6 +1,6 @@
 {
-  "version": "2.9.18",
+  "version": "2.9.19",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "776335863e7cee7448c4568e7109205e140b7b991b0f76bbbdb304240f035dd6",
-  "notes": "Telefondan kontrol: şampiyon seçimi ekranı telefonda hemen açılıyor, işaretleme ve kilitleme gecikmeden gidiyor; TFT mod listesinden kaldırıldı."
+  "sha256": "13da579e8344c1b1905524d229c79393359541a87dc6b18b32f1e8411780ab09",
+  "notes": "Telefondan kontrol: şampiyon seçiminde şampiyon listesi her zaman görünüyor, Kilitle düğmesi beklemeden basılabiliyor; Clash ve eğitim modları listeden kaldırıldı."
 }

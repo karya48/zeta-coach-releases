@@ -151,7 +151,7 @@ async function baglan() {
     if (m.event !== "broadcast") return;
     const p = m.payload || {};
     pcAn = Date.now();
-    if (p.event === "durum") { const once = durum; durum = p.payload; durumAn = Date.now(); uyar(once, durum); ciz(); }
+    if (p.event === "durum") { const once = durum; durum = p.payload; durumAn = Date.now(); uyar(once, durum); ciz(); gordum(); }
     else if (p.event === "pc") yolla("merhaba", {});
     else if (p.event === "sonuc") { const s = p.payload || {}; if (bekleyen[s.id]) { bekleyen[s.id](s); delete bekleyen[s.id]; } }
   };
@@ -162,6 +162,20 @@ setInterval(() => { if (ws && ws.readyState === 1) ws.send(JSON.stringify({ topi
 setInterval(() => { yolla("merhaba", {}); }, 15000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); if (!Object.keys(DD.sampiyon).length) veriYukle(); } });
 
+// Bilgisayara telefonda ne göründüğünü bildir (gecikme ve ekran sorunlarını bulmak için; yalnız değişince)
+let gordumSon = "";
+function gordum() {
+  const d = durum || {}, cs = d.cs;
+  const o = { s: d.simdi || 0, f: d.faz || "", cf: cs ? cs.faz : "", n: document.querySelectorAll("#izgara button").length, dd: Object.keys(DD.sampiyon).length,
+    sira: cs ? (cs.sira || []).map(x => x.tur + (x.aktif ? "*" : "")).join(",") : "", kl: !!($("#kilitle") && !$("#kilitle").disabled) };
+  const im = JSON.stringify([o.f, o.cf, o.n, o.dd, o.sira, o.kl]);
+  if (im === gordumSon) return;
+  gordumSon = im;
+  yolla("gordu", o);
+}
+let hataSay = 0;
+window.addEventListener("error", e => { if (hataSay++ < 5) yolla("hata", { m: String(e.message || e).slice(0, 300) + " @" + (e.lineno || 0) }); });
+window.addEventListener("unhandledrejection", e => { if (hataSay++ < 5) yolla("hata", { m: String(e.reason && e.reason.message || e.reason).slice(0, 300) }); });
 function komut(k, ek) {
   const id = Math.random().toString(36).slice(2, 10);
   return new Promise(res => {
@@ -301,13 +315,13 @@ const ROL = { TOP: T("Üst", "Top"), JUNGLE: T("Orman", "Jungle"), MIDDLE: T("Or
 function cizSecim(ana, d) {
   const cs = d.cs;
   const aktif = (cs.sira || []).find(x => x.aktif), bekleyenSira = (cs.sira || [])[0];
-  const tur = aktif ? aktif.tur : (bekleyenSira && cs.faz === "PLANNING" ? "pick" : bekleyenSira ? bekleyenSira.tur : "");
+  const tur = aktif ? aktif.tur : (bekleyenSira && cs.faz === "PLANNING" ? "pick" : bekleyenSira ? bekleyenSira.tur : (cs.faz !== "FINALIZATION" && !(cs.takim || []).some(p => p.ben && p.c) ? "pick" : ""));
   const fazAd = { PLANNING: T("Niyet bildirme", "Declare intent"), BAN_PICK: aktif ? (aktif.tur === "ban" ? T("Ban sırası sende!", "Your ban turn!") : T("Seçim sırası sende!", "Your pick turn!")) : T("Ban ve seçim", "Ban & pick"), FINALIZATION: T("Son hazırlık", "Finalization") }[cs.faz] || cs.faz;
+  const benim = (cs.takim || []).find(p => p.ben) || {};
   const takim = (cs.takim || []).map(p => { const c = p.c || p.n; return `<div class="${p.ben ? "ben" : ""} ${!p.c && p.n ? "niyet" : ""}">${c ? `<img src="${simge(c)}" alt="">` : `<span class="bos"></span>`}${esc(ROL[p.r] || "")}</div>`; }).join("");
   const rakip = (cs.rakip || []).map(c => `<div>${c ? `<img src="${simge(c)}" alt="">` : `<span class="bos"></span>`}</div>`).join("");
   const banlar = (cs.banlar || []).filter(Boolean).map(c => `<img src="${simge(c)}" alt="">`).join("");
-  const benim = (cs.takim || []).find(p => p.ben) || {};
-  const kilitli = !(cs.sira || []).some(x => x.tur === "pick");
+  const kilitli = !(cs.sira || []).some(x => x.tur === "pick") && !!benim.c;
   // Ekran üç parça: üst (takımlar, süre), şampiyon listesi, rün ve büyüler. Her parça yalnız kendi bilgisi
   // değişince yeniden çizilir: biri şampiyon ararken ya da rün seçerken takım arkadaşı bir şey yapınca
   // arama kutusu, kaydırma ve açık seçim kutusu bozulmasın.
@@ -337,8 +351,8 @@ function cizSecim(ana, d) {
       <input type="search" id="sAra" placeholder="${T("Ara…", "Search…")}" value="${esc(arama)}" autocomplete="off">
       ${ids.length ? "" : `<p class="soluk kucuk">${T("Şampiyon listesi yükleniyor…", "Loading champions…")}</p>`}
       <div class="izgara" id="izgara">${ids.map(id => `<button data-c="${id}" class="${id === secili ? "sec" : ""} ${yok.has(id) ? "yok" : ""}"><img loading="lazy" src="${simge(id)}" alt=""><span>${esc(sAd(id))}</span></button>`).join("")}</div>
-      <div class="alt"><div class="iki"><button id="isaret" ${secili ? "" : "disabled"}>${T("İşaretle", "Hover")}</button><button class="${tur === "ban" ? "kirmizi" : "altin"}" id="kilitle" ${secili && aktif ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button></div>
-      ${!aktif ? `<p class="soluk kucuk" style="margin:8px 0 0;text-align:center">${T("Sıra gelince kilitleyebilirsin; şimdi işaretleyebilirsin.", "You can lock in on your turn; you can hover now.")}</p>` : ""}</div></div>`;
+      <div class="alt"><div class="iki"><button id="isaret" ${secili ? "" : "disabled"}>${T("İşaretle", "Hover")}</button><button class="${tur === "ban" ? "kirmizi" : "altin"}" id="kilitle" ${secili ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button></div>
+      </div></div>`;
   } else if (kilitli && benim.c) {
     secH = `<div class="kart"><h2>✓ ${esc(sAd(benim.c))}</h2><p class="soluk kucuk">${T("Şampiyonun kilitlendi.", "Your champion is locked in.")}</p></div>`;
   }
@@ -351,7 +365,7 @@ function cizSecim(ana, d) {
     const suz = () => { const q = norm(arama); iz.querySelectorAll("button").forEach(b => { const c = +b.dataset.c, x = DD.sampiyon[c] || {}; b.style.display = !q || norm(x.ad || "").includes(q) || norm(x.id || "").includes(q) ? "" : "none"; }); };
     suz();
     const ar = $("#sAra"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
-    iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#isaret").disabled = false; $("#kilitle").disabled = !aktif; $("#seciliAd").textContent = sAd(secili); };
+    iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#isaret").disabled = false; $("#kilitle").disabled = false; $("#seciliAd").textContent = sAd(secili); };
     $("#isaret").onclick = async () => { if (!secili) return; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili }); if (s.ok) bildir(T("İşaretlendi: ", "Hovered: ") + sAd(secili)); };
     $("#kilitle").onclick = async () => { if (!secili) return; const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; } else k.disabled = false; };
   });
