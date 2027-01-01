@@ -1,6 +1,6 @@
 {
-  "version": "2.9.42",
+  "version": "2.9.43",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ef2c40b23cd9cbd03df1c30b32b6f2cd6e05b9b8bcdf2be873ff71fe1ffc75c4",
-  "notes": "Telefondan kontrol: ARAM ve ARAM: Şamata'nın başındaki şampiyon kartlarından telefondan seçim yapılabiliyor."
+  "sha256": "d003c1bf46bd95df79332fed1a37a99526a31e2adcf4251a00e4d24a6307345e",
+  "notes": "Müzik paneli: ses seviyesi artık müziğin çaldığı uygulamanın kendi ses ayarıyla aynı (Spotify, YouTube Music)."
 }
