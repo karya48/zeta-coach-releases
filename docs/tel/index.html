@@ -330,12 +330,13 @@ async function baglan() {
 }
 setInterval(() => { if (ws && ws.readyState === 1) ws.send(JSON.stringify({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) })); }, 25000);
 setInterval(() => { if (anahtar) yolla("merhaba", {}); }, 15000);
+setInterval(() => { if (shAcik && shSekme === "dm" && shDm && !(durum && durum.sohbet && durum.sohbet.dm)) komut("dm", { pid: shDm.pid }).then(() => { }); }, 3000); // bilgisayar yeniden açıldıysa konuşmayı yeniden aç
 setInterval(() => { if (!anahtar && eslesAnahtar && katildi) eslesmeIste(); }, 3000); // bilgisayar sonradan açılırsa da istek ulaşsın
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); if (!Object.keys(DD.sampiyon).length) veriYukle(); } });
 
 try { navigator.serviceWorker && navigator.serviceWorker.register("/tel/sw.js", { scope: "/tel/" }); } catch (e) { }
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "3887njpo8vgc";
+const SAYFA_IMZA = "osanuyyidb9i";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -454,8 +455,8 @@ async function sohbetGonder() {
   const i = $("#shYaz"), metin = i.value.trim(); if (!metin) return;
   const sh = (durum && durum.sohbet) || {};
   const oda = shSekme === "grup" ? sh.grup : sh.dm;
-  if (!oda) { bildir(T("Konuşma henüz açılmadı.", "The conversation isn't open yet.")); return; }
-  i.value = ""; const s = await komut("yaz", { oda: oda.id, metin }); if (!s.ok) i.value = metin;
+  if (!oda && !(shSekme === "dm" && shDm)) { bildir(T("Konuşma henüz açılmadı.", "The conversation isn't open yet.")); return; }
+  i.value = ""; const s = await komut("yaz", oda ? { oda: oda.id, metin } : { pid: shDm.pid, metin }); if (!s.ok) i.value = metin;
 }
 
 let sekme = "oyna";

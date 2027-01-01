@@ -1,6 +1,6 @@
 {
-  "version": "2.9.26",
+  "version": "2.9.27",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c243c4e684cafd1aef7c92f5c3cde2393705e3cb564328ab17c1de3237c78d71",
-  "notes": "Telefondan kontrol: özel oyun lobisi istemcinin yeni yöntemiyle kuruluyor."
+  "sha256": "a4019e05da0e023b46f7dd99203a3ccff0c6cca73b31a30c106ab714ca983d94",
+  "notes": "Telefondan kontrol: arkadaşlarla özel mesajlaşma düzeltildi."
 }
