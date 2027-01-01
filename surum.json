@@ -1,6 +1,6 @@
 {
-  "version": "2.9.34",
+  "version": "2.9.35",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "df49b8743108156b46ce1849658a408ab445e7d3ffbdfd70f138cf03d574c819",
-  "notes": "Telefondan kontrol: şampiyonunu kilitledikten sonra sahip olduğun kostümleri ve renk seçeneklerini görüp değiştirebiliyorsun."
+  "sha256": "c3719090fea184d71a7dca3d9994a94b63e6bc98615b4af62973c343bcd2ad72",
+  "notes": "Müzik paneli: YouTube Music çalma listeleri için Kitaplık sayfası da okunuyor; uzaktan yardım kaydına müzik paneli bilgisi eklendi."
 }
