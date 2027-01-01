@@ -1,6 +1,6 @@
 {
-  "version": "2.9.27",
+  "version": "2.9.28",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a4019e05da0e023b46f7dd99203a3ccff0c6cca73b31a30c106ab714ca983d94",
-  "notes": "Telefondan kontrol: arkadaşlarla özel mesajlaşma düzeltildi."
+  "sha256": "f8a658cbd035e758351991783f9672d71f71e8161e85d370b41cf0a2c1548bd9",
+  "notes": "Telefondan kontrol: şampiyon seçimi ve ban ekranına koridor süzgeci eklendi (Üst, Orman, Orta, Alt, Destek)."
 }

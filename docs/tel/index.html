@@ -208,6 +208,11 @@
   .ymsj { display:flex; align-items:center; gap:10px; text-align:left; margin-top:6px; padding:10px 12px; background:var(--bg2); border-color:var(--line); color:var(--altin2); }
   .ymsj .uad b { color:var(--yazi); } .ymsj small { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
   .ymsj .sayi, .uad .sayi { background:var(--kirmizi); color:#fff; border-radius:999px; font-size:11px; font-weight:800; padding:1px 7px; margin-left:4px; }
+
+  .koridor { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; margin:0 0 10px; padding-bottom:2px; }
+  .koridor::-webkit-scrollbar { display:none; }
+  .koridor button { width:auto; flex:none; display:flex; align-items:center; gap:5px; padding:8px 12px; font-size:12.5px; border-radius:999px; background:var(--bg2); color:var(--soluk); border-color:var(--line2); }
+  .koridor button.on { color:var(--altin2); border-color:rgba(201,162,75,.55); background:rgba(201,162,75,.13); }
   @media (prefers-reduced-motion:reduce) { .kabul { animation:none; } }
 </style>
 </head>
@@ -336,7 +341,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { yo
 
 try { navigator.serviceWorker && navigator.serviceWorker.register("/tel/sw.js", { scope: "/tel/" }); } catch (e) { }
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "osanuyyidb9i";
+const SAYFA_IMZA = "e0f2anggi8j3";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -371,6 +376,14 @@ function simgeleriKoy(kok) { (kok || document).querySelectorAll("[data-ik]").for
 const SPLASH = { normal: "JarvanIV", aram: "Braum", ozel: "Ezreal", arena: "Sett", diger: "Lux" };
 const splash = ad => `https://ddragon.leagueoflegends.com/cdn/img/champion/splash/${ad}_0.jpg`;
 
+
+// koridor simgeleri (kendi çizimimiz: harita üzerinde koridorun yeri)
+const KOR = { TOP: '<path d="M4 20V4h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>',
+  JUNGLE: '<path d="M12 3c-1 4-4 5-4 9a4 4 0 0 0 8 0c0-4-3-5-4-9zM9 21l3-5 3 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  MIDDLE: '<path d="M5 19L19 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>',
+  BOTTOM: '<path d="M4 20h16V4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>',
+  UTILITY: '<path d="M12 4l7 3v5c0 4.5-3 7.5-7 8.5-4-1-7-4-7-8.5V7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9v6M9 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>' };
+const korIk = r => `<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">${KOR[r] || ""}</svg>`;
 // --- sohbet ---
 // gelen mesaj şeridi: arkadaştan özel mesaj ya da lobi/takım sohbetine başkası yazınca üstte kısa süre görünür
 let seritGoruldu = new Set(), seritIlk = true, seritT = 0;
@@ -525,7 +538,7 @@ let kilit = null;
 async function ekranAcik(ac) { try { if (ac) { kilit = await navigator.wakeLock.request("screen"); } else if (kilit) { await kilit.release(); kilit = null; } } catch (e) { bildir(T("Bu telefonda desteklenmiyor.", "Not supported on this phone.")); } }
 
 // --- çizim ---
-let secili = 0, arama = "", sonCiz = "", isaretT = 0;
+let secili = 0, arama = "", sonCiz = "", isaretT = 0, rolSuz = "";
 function sure(sn) { sn = Math.max(0, Math.round(sn)); return Math.floor(sn / 60) + ":" + String(sn % 60).padStart(2, "0"); }
 function ciz() {
   const nk = $("#nokta"), bt = $("#baglanti");
@@ -550,7 +563,7 @@ function ciz() {
   }
   if (f === "ReadyCheck" && d.rc) return cizKabul(ana, d);
   if (f === "ChampSelect" && d.cs) return cizSecim(ana, d);
-  if ($("#csUst")) { ana.innerHTML = ""; secili = 0; arama = ""; }
+  if ($("#csUst")) { ana.innerHTML = ""; secili = 0; arama = ""; rolSuz = ""; }
   let h = "";
   if (f === "Matchmaking") {
     const a = d.ara || {};
@@ -762,6 +775,7 @@ function cizSecim(ana, d) {
     if (!secili && mevcut) secili = mevcut;
     secH = `<div class="kart"><div class="ust"><h2 style="margin:0">${niyet ? T("Oynamak istediğin şampiyon", "Champion you want to play") : tur === "ban" ? T("Ban seç", "Choose a ban") : T("Şampiyon seç", "Choose a champion")}</h2><span class="rozet" id="seciliAd">${secili ? esc(sAd(secili)) : ""}</span></div>
       <input type="search" id="sAra" placeholder="${T("Ara…", "Search…")}" value="${esc(arama)}" autocomplete="off">
+      ${cs.roller ? `<div class="koridor" id="koridor">${[["", T("Tümü", "All")], ["TOP", T("Üst", "Top")], ["JUNGLE", T("Orman", "Jungle")], ["MIDDLE", T("Orta", "Mid")], ["BOTTOM", T("Alt", "Bot")], ["UTILITY", T("Destek", "Support")]].map(([k, a]) => `<button data-kor="${k}" class="${rolSuz === k ? "on" : ""}">${k ? korIk(k) : ""}<span>${a}</span></button>`).join("")}</div>` : ""}
       ${ids.length ? "" : `<p class="soluk kucuk">${T("Şampiyon listesi yükleniyor…", "Loading champions…")}</p>`}
       <div class="izgara" id="izgara">${ids.map(id => `<button data-c="${id}" class="${id === secili ? "sec" : ""} ${yok.has(id) ? "yok" : ""}"><img loading="lazy" src="${simge(id)}" alt=""><span>${esc(sAd(id))}</span></button>`).join("")}</div>
       <div class="alt">${niyet ? `<p class="soluk kucuk" style="margin:0;text-align:center">${T("Şampiyona dokun, takımın hemen görsün.", "Tap a champion and your team sees it right away.")}</p><span id="kilitle" hidden></span>` : `<button class="${tur === "ban" ? "kirmizi" : "altin"} buyuk" style="margin-top:0" id="kilitle" ${secili ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button>`}
@@ -775,7 +789,8 @@ function cizSecim(ana, d) {
     if (!iz) return;
     iz.scrollTop = kay;
     const norm = t => t.toLocaleLowerCase(EN ? "en" : "tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s'.&]/g, "");
-    const suz = () => { const q = norm(arama); iz.querySelectorAll("button").forEach(b => { const c = +b.dataset.c, x = DD.sampiyon[c] || {}; b.style.display = !q || norm(x.ad || "").includes(q) || norm(x.id || "").includes(q) ? "" : "none"; }); };
+    const suz = () => { const q = norm(arama), rl = rolSuz && cs.roller && cs.roller[rolSuz] ? new Set(cs.roller[rolSuz]) : null; iz.querySelectorAll("button").forEach(b => { const c = +b.dataset.c, x = DD.sampiyon[c] || {}; b.style.display = (!rl || rl.has(c)) && (!q || norm(x.ad || "").includes(q) || norm(x.id || "").includes(q)) ? "" : "none"; }); };
+    const kr = $("#koridor"); if (kr) kr.onclick = e => { const b = e.target.closest("[data-kor]"); if (!b) return; rolSuz = b.dataset.kor; kr.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); suz(); iz.scrollTop = 0; };
     suz();
     const ar = $("#sAra"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
     iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#kilitle").disabled = false; $("#seciliAd").textContent = sAd(secili);
