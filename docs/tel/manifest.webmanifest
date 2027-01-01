@@ -1,0 +1,13 @@
+{
+  "name": "Zeta Coach · Telefondan kontrol",
+  "short_name": "Zeta Coach",
+  "start_url": "/tel/",
+  "scope": "/tel/",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#0b0e14",
+  "icons": [
+    { "src": "/tel/ikon192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/tel/ikon512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

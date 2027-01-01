@@ -8,6 +8,9 @@
 <title>Zeta Coach · Telefon</title>
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/tel/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Zeta Coach">
 <style>
   /* Zeta Coach programıyla aynı renkler ve biçim: koyu paneller, ince çizgiler, altın vurgu */
   :root { --bg:#07090d; --bg2:#0b0e14; --panel:#0f131b; --panel2:#141924; --line:#1d2431; --line2:#283143;
@@ -23,7 +26,7 @@
   header img { width:28px; height:28px; margin-right:10px; filter:drop-shadow(0 2px 6px rgba(201,162,75,.3)); }
   .nokta { display:inline-block; width:8px; height:8px; border-radius:50%; background:#2c3444; margin-right:7px; vertical-align:1px; }
   .nokta.ok { background:var(--yesil); box-shadow:0 0 0 3px rgba(70,208,138,.18); } .nokta.bekle { background:var(--altin); box-shadow:0 0 0 3px rgba(201,162,75,.18); }
-  main { padding:14px; }
+  main { padding:14px 14px 84px; }
   .kart { position:relative; background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:16px; margin-bottom:12px; }
   h2 { margin:0 0 12px; font-size:16px; font-weight:650; color:#f3f4f7; letter-spacing:.1px; }
   .soluk { color:var(--soluk); } .kucuk { font-size:13px; }
@@ -124,6 +127,39 @@
   .seg button { padding:10px 6px; font-size:13px; border:1px solid transparent; background:transparent; color:var(--soluk); border-radius:9px; font-weight:600; }
   .seg button.on { background:linear-gradient(180deg,rgba(201,162,75,.22),rgba(201,162,75,.08)); border-color:rgba(201,162,75,.5); color:var(--altin2); }
   #ozelForm input { margin:0 0 14px; }
+
+  [hidden] { display:none !important; }
+  /* sohbet */
+  .sohbet-dug { position:fixed; right:16px; bottom:calc(env(safe-area-inset-bottom) + 16px); width:56px; height:56px; border-radius:50%; padding:0; font-size:24px; z-index:15;
+    background:linear-gradient(180deg,#dcb865,#a8802f); border:1px solid #d4b25f; box-shadow:0 10px 26px rgba(0,0,0,.55), 0 0 0 4px rgba(201,162,75,.12); }
+  .sohbet-dug span { position:absolute; top:-3px; right:-3px; min-width:21px; height:21px; padding:0 6px; border-radius:999px; background:var(--kirmizi); color:#fff; font-size:11.5px; font-weight:800; display:grid; place-items:center; border:2px solid var(--bg); }
+  .sohbet { position:fixed; inset:0; z-index:30; background:rgba(4,6,9,.6); backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px); display:flex; flex-direction:column; justify-content:flex-end; }
+  .sohbet > * { background:var(--panel); }
+  .sh-ust { display:flex; align-items:center; gap:8px; padding:12px 12px 10px; border:1px solid var(--line); border-bottom:0; border-radius:18px 18px 0 0; margin-top:10vh; }
+  .sh-sekme { flex:1; display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; }
+  .sh-sekme button { width:auto; padding:8px 14px; font-size:13px; border-radius:999px; white-space:nowrap; background:var(--bg2); color:var(--soluk); }
+  .sh-sekme button.on { color:var(--altin2); border-color:rgba(201,162,75,.5); background:rgba(201,162,75,.12); }
+  .sh-sekme button i { font-style:normal; background:var(--kirmizi); color:#fff; border-radius:999px; padding:0 6px; margin-left:5px; font-size:11px; }
+  .sh-govde { flex:1; overflow:auto; padding:10px 12px; border-left:1px solid var(--line); border-right:1px solid var(--line); display:flex; flex-direction:column; gap:6px; min-height:40vh; }
+  .sh-alt { display:flex; gap:8px; padding:10px 12px calc(env(safe-area-inset-bottom) + 10px); border:1px solid var(--line); border-top:1px solid var(--line); }
+  .sh-alt input { flex:1; padding:12px 14px; border:1px solid var(--line2); border-radius:999px; background:var(--bg2); color:var(--yazi); font:inherit; }
+  .sh-alt input:focus { outline:none; border-color:var(--altin3); }
+  .sh-alt button { width:48px; height:48px; padding:0; border-radius:50%; font-size:18px; flex:none; }
+  .msj { max-width:82%; padding:8px 12px; border-radius:14px 14px 14px 4px; background:var(--panel2); border:1px solid var(--line2); align-self:flex-start; word-wrap:break-word; }
+  .msj.ben { align-self:flex-end; border-radius:14px 14px 4px 14px; background:linear-gradient(180deg,rgba(201,162,75,.2),rgba(201,162,75,.1)); border-color:rgba(201,162,75,.35); }
+  .msj b { display:block; font-size:11.5px; color:var(--altin); font-weight:700; margin-bottom:1px; } .msj.ben b { display:none; }
+  .msj small { display:block; text-align:right; font-size:10.5px; color:var(--dim); margin-top:2px; }
+  .msj.sis { align-self:center; background:none; border:0; color:var(--soluk); font-size:12.5px; text-align:center; padding:2px 8px; }
+  .sh-bos { margin:auto; color:var(--soluk); text-align:center; font-size:14px; padding:20px; }
+  .sh-oy { display:flex; align-items:center; gap:10px; padding:8px 10px; background:var(--bg2); border:1px solid var(--line); border-radius:12px; }
+  .sh-oy img, .sh-oy .bos { width:34px; height:34px; border-radius:9px; background:var(--panel2); flex:none; }
+  .sh-oy b { flex:1; font-size:14px; } .sh-oy button { width:auto; padding:7px 12px; font-size:12.5px; border-radius:999px; }
+  .sh-oy button.sus { color:#f0a3a3; border-color:#5a2e31; }
+  .bld { padding:12px; background:var(--bg2); border:1px solid #5a2e31; border-radius:12px; display:flex; flex-direction:column; gap:8px; }
+  .bld label { display:flex; gap:10px; align-items:center; font-size:14px; } .bld input[type=checkbox] { accent-color:var(--kirmizi); width:18px; height:18px; }
+  .bld textarea { width:100%; min-height:60px; padding:10px; border-radius:10px; border:1px solid var(--line2); background:var(--panel); color:var(--yazi); font:inherit; }
+  button.mesaj { width:auto; padding:8px 12px; font-size:13px; border-radius:999px; margin-right:6px; }
+  .ark .sayi { background:var(--kirmizi); color:#fff; border-radius:999px; font-size:11px; font-weight:800; padding:1px 7px; margin-left:6px; }
   @media (prefers-reduced-motion:reduce) { .kabul { animation:none; } }
 </style>
 </head>
@@ -131,6 +167,10 @@
 <header><b><img src="/logo.png" alt="">Zeta Coach</b><span class="kucuk"><span class="nokta" id="nokta"></span><span id="baglanti"></span></span></header>
 <main id="ana"></main>
 <div class="bildirim" id="bildirim"></div>
+<button id="sohbetDug" class="sohbet-dug" hidden aria-label="Sohbet">💬<span id="sohbetRozet" hidden></span></button>
+<div id="sohbet" class="sohbet" hidden><div class="sh-ust"><div class="sh-sekme" id="shSekme"></div><button id="shKapat" class="ince kucukb">✕</button></div>
+  <div class="sh-govde" id="shGovde"></div>
+  <div class="sh-alt" id="shAlt"><input id="shYaz" type="text" maxlength="300" autocomplete="off" enterkeyhint="send"><button id="shGonder" class="altin">➤</button></div></div>
 <footer id="yasal"></footer>
 <script>
 "use strict";
@@ -141,9 +181,40 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&a
 document.documentElement.lang = EN ? "en" : "tr";
 $("#yasal").textContent = "Zeta Coach isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.";
 
-// --- anahtar: adresin # kısmından alınır, saklanır ve adresten silinir (ekran görüntüsünde görünmesin) ---
-let anahtar = "";
-try { const m = location.hash.match(/k=([0-9a-f]{32})/); if (m) { localStorage.setItem("zcTel", m[1]); history.replaceState(null, "", location.pathname); } anahtar = localStorage.getItem("zcTel") || ""; } catch (e) { const m = location.hash.match(/k=([0-9a-f]{32})/); anahtar = m ? m[1] : ""; }
+// --- anahtar ---
+// QR'daki anahtar yalnız eşleştirme içindir. Telefon orada bilgisayardan onay ister; onaylanınca kendisine ait
+// şifreli bir kanal anahtarı alır ve onu saklar (zcTelCihaz). QR'ı başkası görse bile bilgisayarda onay olmadan
+// bağlanamaz. Adresin # kısmı hemen silinir (ekran görüntüsünde görünmesin).
+let anahtar = "", eslesAnahtar = "", eslesDurum = "";
+const depo = { al: k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }, koy: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) { } } };
+(() => {
+  const m = location.hash.match(/k=([0-9a-f]{32})/);
+  if (m) { history.replaceState(null, "", location.pathname); eslesAnahtar = m[1]; return; }
+  anahtar = depo.al("zcTelCihaz");
+  if (!anahtar && /^[0-9a-f]{32}$/.test(depo.al("zcTel"))) eslesAnahtar = depo.al("zcTel"); // eski sürümde okutulmuş QR: bir kez onay gerekir
+})();
+depo.koy("zcTel", "");
+const cihazId = depo.al("zcTelId") || (() => { const v = [...crypto.getRandomValues(new Uint8Array(12))].map(x => x.toString(16).padStart(2, "0")).join(""); depo.koy("zcTelId", v); return v; })();
+function cihazAdi() {
+  const u = navigator.userAgent;
+  const os = /iPhone|iPad/.test(u) ? "iPhone" : /Android/.test(u) ? "Android" : /Windows/.test(u) ? "Windows" : /Mac/.test(u) ? "Mac" : T("Telefon", "Phone");
+  const tr = /SamsungBrowser/.test(u) ? "Samsung Internet" : /EdgA?\//.test(u) ? "Edge" : /Firefox|FxiOS/.test(u) ? "Firefox" : /CriOS|Chrome/.test(u) ? "Chrome" : /Safari/.test(u) ? "Safari" : "";
+  return tr ? os + " · " + tr : os;
+}
+let esAnahtar = null;
+const b64 = u8 => btoa(String.fromCharCode(...new Uint8Array(u8))), b64c = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function eslesmeIste() {
+  if (!esAnahtar) esAnahtar = await crypto.subtle.generateKey({ name: "ECDH", namedCurve: "P-256" }, false, ["deriveBits"]);
+  const pub = await crypto.subtle.exportKey("raw", esAnahtar.publicKey);
+  yolla("eslesme", { id: cihazId, ad: cihazAdi(), pub: b64(pub) });
+}
+async function eslesmeCoz(p) {
+  const pcPub = await crypto.subtle.importKey("raw", b64c(p.pub), { name: "ECDH", namedCurve: "P-256" }, false, []);
+  const ortak = new Uint8Array(await crypto.subtle.deriveBits({ name: "ECDH", public: pcPub }, esAnahtar.privateKey, 256));
+  const on = new TextEncoder().encode("zeta-tel|"), birl = new Uint8Array(on.length + ortak.length); birl.set(on); birl.set(ortak, on.length);
+  const a = await crypto.subtle.importKey("raw", await crypto.subtle.digest("SHA-256", birl), "AES-GCM", false, ["decrypt"]);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64c(p.iv) }, a, b64c(p.ct)));
+}
 
 // --- şampiyon ve büyü verisi (Data Dragon) ---
 const DD = { v: "", sampiyon: {}, buyu: {} };
@@ -167,14 +238,14 @@ const sAd = id => (DD.sampiyon[id] || {}).ad || "?";
 
 // --- bağlantı (Supabase Realtime, Phoenix iletileri) ---
 let ws = null, ref = 0, katildi = false, durum = null, durumAn = 0, pcAn = 0, bekleyen = {};
-const kanal = () => "realtime:zt-" + anahtar;
+const kanal = () => "realtime:zt-" + (anahtar || eslesAnahtar);
 function yolla(event, payload) {
   if (!ws || ws.readyState !== 1 || !katildi) return false;
   ws.send(JSON.stringify({ topic: kanal(), event: "broadcast", ref: String(++ref), payload: { type: "broadcast", event, payload } }));
   return true;
 }
 async function baglan() {
-  if (!anahtar) return ciz();
+  if (!anahtar && !eslesAnahtar) return ciz();
   let kural;
   try { kural = await (await fetch("https://raw.githubusercontent.com/karya48/zeta-coach-releases/main/kurallar.json", { cache: "no-store" })).json(); } catch (e) { setTimeout(baglan, 4000); return; }
   const adres = kural.sosyalUrl.replace(/^http/, "ws").replace(/\/$/, "") + "/realtime/v1/websocket?apikey=" + encodeURIComponent(kural.sosyalAnon) + "&vsn=1.0.0";
@@ -183,11 +254,18 @@ async function baglan() {
   ws.onmessage = ev => {
     let m; try { m = JSON.parse(ev.data); } catch (e) { return; }
     if (m.topic !== kanal()) return;
-    if (m.event === "phx_reply" && m.ref === "1") { katildi = m.payload && m.payload.status === "ok"; yolla("merhaba", {}); ciz(); }
+    if (m.event === "phx_reply" && m.ref === "1") { katildi = m.payload && m.payload.status === "ok"; if (anahtar) yolla("merhaba", {}); else { eslesDurum = "bekle"; eslesmeIste(); } ciz(); }
     if (m.event !== "broadcast") return;
     const p = m.payload || {};
+    if (!anahtar) { // eşleştirme kanalı
+      const q = p.payload || {};
+      if (q.id !== cihazId) return;
+      if (p.event === "eslesti") eslesmeCoz(q).then(k => { if (!/^[0-9a-f]{32}$/.test(k)) throw 0; depo.koy("zcTelCihaz", k); anahtar = k; eslesAnahtar = ""; eslesDurum = ""; try { ws.close(); } catch (e) { } }).catch(() => { eslesDurum = "hata"; ciz(); });
+      else if (p.event === "reddedildi") { eslesDurum = "red"; eslesAnahtar = ""; try { ws.onclose = null; ws.close(); } catch (e) { } ciz(); }
+      return;
+    }
     pcAn = Date.now();
-    if (p.event === "durum") { const once = durum; durum = p.payload; durumAn = Date.now(); uyar(once, durum); ciz(); gordum(); }
+    if (p.event === "durum") { const once = durum; durum = p.payload; durumAn = Date.now(); uyar(once, durum); ciz(); gordum(); sohbetCiz(); }
     else if (p.event === "pc") yolla("merhaba", {});
     else if (p.event === "sonuc") { const s = p.payload || {}; if (bekleyen[s.id]) { bekleyen[s.id](s); delete bekleyen[s.id]; } }
   };
@@ -195,15 +273,17 @@ async function baglan() {
   ws.onerror = () => { try { ws.close(); } catch (e) { } };
 }
 setInterval(() => { if (ws && ws.readyState === 1) ws.send(JSON.stringify({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) })); }, 25000);
-setInterval(() => { yolla("merhaba", {}); }, 15000);
+setInterval(() => { if (anahtar) yolla("merhaba", {}); }, 15000);
+setInterval(() => { if (!anahtar && eslesAnahtar && katildi) eslesmeIste(); }, 3000); // bilgisayar sonradan açılırsa da istek ulaşsın
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); if (!Object.keys(DD.sampiyon).length) veriYukle(); } });
 
+try { navigator.serviceWorker && navigator.serviceWorker.register("/tel/sw.js", { scope: "/tel/" }); } catch (e) { }
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "io99puh3lr7f";
+const SAYFA_IMZA = "x25nldxsafnr";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
-    if (f === "ReadyCheck" || f === "ChampSelect") return;
+    if (f === "ReadyCheck" || f === "ChampSelect" || shAcik) return;
     const t = await (await fetch(location.pathname, { cache: "no-store" })).text();
     const m = t.match(/SAYFA_IMZA = "([a-z0-9]+)"/);
     if (m && m[1] !== SAYFA_IMZA) location.reload();
@@ -211,6 +291,81 @@ async function sayfaDenetle() {
 }
 setInterval(sayfaDenetle, 5 * 60000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sayfaDenetle(); });
+
+// --- sohbet ---
+const okunmamis = pid => ((durum && durum.sohbet && durum.sohbet.ok) || {})[pid] || 0;
+const davetVar = () => !!(durum && (durum.faz === "Lobby" || durum.faz === "None" || !durum.faz));
+let shAcik = false, shSekme = "grup", shDm = null, shBildir = 0, shGorulen = {}, shSonImza = "";
+function odaAnahtar(o) { return o ? o.id + ":" + (o.mesajlar.length ? o.mesajlar[o.mesajlar.length - 1].id : "") : ""; }
+function sohbetAc(sekme, pid, ad) {
+  shAcik = true; shSekme = sekme || (durum && durum.sohbet && durum.sohbet.grup ? "grup" : "dm");
+  if (sekme === "dm" && pid) { shDm = { pid, ad }; komut("dm", { pid }); }
+  $("#sohbet").hidden = false; shSonImza = ""; sohbetCiz(true);
+}
+function sohbetKapat() { shAcik = false; $("#sohbet").hidden = true; $("#shYaz").blur(); sohbetDugme(); }
+function sohbetDugme() {
+  const sh = durum && durum.sohbet, d = $("#sohbetDug"), r = $("#sohbetRozet");
+  const goster = !!(durum && anahtar && Date.now() - pcAn < 12000 && sh) && !shAcik;
+  d.hidden = !goster; if (!goster) return;
+  let say = Object.values(sh.ok || {}).reduce((a, b) => a + b, 0);
+  if (sh.grup) { const g = shGorulen[sh.grup.id] || 0; say += sh.grup.mesajlar.filter(m => !m.ben && !m.s).length > g ? sh.grup.mesajlar.filter(m => !m.ben && !m.s).length - g : 0; }
+  r.hidden = !say; r.textContent = say > 9 ? "9+" : say;
+}
+function sohbetCiz(zorla) {
+  sohbetDugme();
+  if (!shAcik) return;
+  const sh = (durum && durum.sohbet) || {};
+  const grup = sh.grup, dm = sh.dm && shDm ? sh.dm : null;
+  if (shSekme === "grup" && !grup) shSekme = dm ? "dm" : "arkadas";
+  if (shSekme === "dm" && !shDm) shSekme = grup ? "grup" : "arkadas";
+  const sekmeler = [];
+  if (grup) sekmeler.push(["grup", esc(grup.ad)]);
+  if (shDm) sekmeler.push(["dm", esc(shDm.ad)]);
+  if (durum && durum.faz === "ChampSelect" && (sh.oyuncular || []).length) sekmeler.push(["oyuncu", T("Oyuncular", "Players")]);
+  sekmeler.push(["arkadas", T("Arkadaşlar", "Friends") + (Object.keys(sh.ok || {}).length ? `<i>${Object.values(sh.ok).reduce((a, b) => a + b, 0)}</i>` : "")]);
+  $("#shSekme").innerHTML = sekmeler.map(([k, a]) => `<button class="${k === shSekme ? "on" : ""}" data-shs="${k}">${a}</button>`).join("");
+  document.querySelectorAll("[data-shs]").forEach(b => b.onclick = () => { shSekme = b.dataset.shs; shBildir = 0; shSonImza = ""; sohbetCiz(true); });
+  const oda = shSekme === "grup" ? grup : shSekme === "dm" ? dm : null;
+  $("#shAlt").style.display = oda || shSekme === "dm" ? "" : "none";
+  $("#shYaz").placeholder = shSekme === "grup" ? T("Takıma / lobiye yaz…", "Message your team / lobby…") : T("Mesaj yaz…", "Write a message…");
+  const imza = JSON.stringify([shSekme, odaAnahtar(oda), shSekme === "oyuncu" ? [sh.oyuncular, shBildir] : 0, shSekme === "arkadas" ? [durum.arkadaslar, sh.ok] : 0, DD.v]);
+  if (!zorla && imza === shSonImza) return;
+  shSonImza = imza;
+  const g = $("#shGovde"), altta = g.scrollHeight - g.scrollTop - g.clientHeight < 60;
+  if (shSekme === "oyuncu") {
+    g.innerHTML = (sh.oyuncular || []).map(o => `<div class="sh-oy">${o.c && simge(o.c) ? `<img src="${simge(o.c)}" alt="">` : `<span class="bos"></span>`}<b>${esc(o.ad)}</b>
+      <button class="ince sus" data-sus="${o.h}">${o.sus ? T("Sesi aç", "Unmute") : T("Sustur", "Mute")}</button><button class="ince" data-bld="${o.h}">${T("Bildir", "Report")}</button></div>
+      ${shBildir === o.h ? `<div class="bld"><b>${T("Neden bildiriyorsun?", "Why are you reporting?")}</b>
+        <label><input type="checkbox" value="NEGATIVE_ATTITUDE"> ${T("Olumsuz tutum", "Negative attitude")}</label><label><input type="checkbox" value="VERBAL_ABUSE"> ${T("Sözlü taciz", "Verbal abuse")}</label><label><input type="checkbox" value="HATE_SPEECH"> ${T("Nefret söylemi", "Hate speech")}</label>
+        <textarea id="bldNot" maxlength="400" placeholder="${T("Açıklama (isteğe bağlı)", "Comment (optional)")}"></textarea><button class="kirmizi" id="bldGonder">${T("Bildirimi gönder", "Send report")}</button></div>` : ""}`).join("") || `<div class="sh-bos">${T("Takım arkadaşı yok.", "No teammates.")}</div>`;
+    g.querySelectorAll("[data-sus]").forEach(b => b.onclick = async () => { b.disabled = true; const s = await komut("sustur", { hucre: +b.dataset.sus }); b.disabled = false; if (s.ok) bildir(T("Tamam.", "Done.")); });
+    g.querySelectorAll("[data-bld]").forEach(b => b.onclick = () => { shBildir = shBildir === +b.dataset.bld ? 0 : +b.dataset.bld; sohbetCiz(true); });
+    const bg = $("#bldGonder"); if (bg) bg.onclick = async () => { const kat = [...g.querySelectorAll(".bld input:checked")].map(x => x.value).join(","); if (!kat) { bildir(T("Bir sebep seç.", "Choose a reason.")); return; } bg.disabled = true; const s = await komut("bildir", { hucre: shBildir, kat, metin: $("#bldNot").value }); bg.disabled = false; if (s.ok) { bildir(T("Bildirim gönderildi.", "Report sent.")); shBildir = 0; sohbetCiz(true); } };
+    return;
+  }
+  if (shSekme === "arkadas") {
+    const ark = (durum && durum.arkadaslar) || [];
+    g.innerHTML = ark.length ? ark.map(a => `<div class="ark">${avatar(a.ik)}<i class="durum ${a.durum}"></i><div class="uad"><b>${esc(a.ad)}${okunmamis(a.id) ? `<span class="sayi">${okunmamis(a.id)}</span>` : ""}</b><small>${esc(a.not || "")}</small></div><button class="davet" data-shdm="${esc(a.id)}" data-ad="${esc(a.ad)}">💬 ${T("Mesaj", "Message")}</button></div>`).join("") : `<div class="sh-bos">${T("Şu an çevrimiçi arkadaşın yok.", "No friends online right now.")}</div>`;
+    g.querySelectorAll("[data-shdm]").forEach(b => b.onclick = () => sohbetAc("dm", b.dataset.shdm, b.dataset.ad));
+    return;
+  }
+  if (!oda) { g.innerHTML = `<div class="sh-bos">${shSekme === "dm" ? T("Konuşma açılıyor…", "Opening conversation…") : T("Burada henüz sohbet yok.", "No chat here yet.")}</div>`; return; }
+  g.innerHTML = oda.mesajlar.length ? oda.mesajlar.map(m => m.s ? `<div class="msj sis">${esc(m.m)}</div>` : `<div class="msj ${m.ben ? "ben" : ""}"><b>${esc(m.ad || "")}</b>${esc(m.m)}<small>${esc(m.z)}</small></div>`).join("") : `<div class="sh-bos">${T("Henüz mesaj yok. İlk mesajı sen yaz!", "No messages yet. Say hi!")}</div>`;
+  if (shSekme === "grup") shGorulen[oda.id] = oda.mesajlar.filter(m => !m.ben && !m.s).length;
+  if (altta || zorla) g.scrollTop = g.scrollHeight;
+}
+async function sohbetGonder() {
+  const i = $("#shYaz"), metin = i.value.trim(); if (!metin) return;
+  const sh = (durum && durum.sohbet) || {};
+  const oda = shSekme === "grup" ? sh.grup : sh.dm;
+  if (!oda) { bildir(T("Konuşma henüz açılmadı.", "The conversation isn't open yet.")); return; }
+  i.value = ""; const s = await komut("yaz", { oda: oda.id, metin }); if (!s.ok) i.value = metin;
+}
+$("#sohbetDug").onclick = () => sohbetAc();
+$("#shKapat").onclick = sohbetKapat;
+$("#sohbet").onclick = e => { if (e.target.id === "sohbet") sohbetKapat(); };
+$("#shGonder").onclick = sohbetGonder;
+$("#shYaz").onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); sohbetGonder(); } };
 // Bilgisayara telefonda ne göründüğünü bildir (gecikme ve ekran sorunlarını bulmak için; yalnız değişince)
 let gordumSon = "";
 function gordum() {
@@ -259,6 +414,8 @@ function ciz() {
   nk.className = "nokta " + (pcVar ? "ok" : katildi ? "bekle" : "");
   bt.textContent = pcVar ? T("Bağlı", "Connected") : katildi ? T("Bilgisayar bekleniyor", "Waiting for PC") : T("Bağlanıyor", "Connecting");
   const ana = $("#ana");
+  if (!anahtar && eslesAnahtar) { ana.innerHTML = `<div class="kart hero"><div class="etiket">${T("Eşleştirme", "Pairing")}</div><h2>${eslesDurum === "hata" ? T("Eşleştirme tamamlanamadı", "Pairing failed") : T("Bilgisayarında onayla", "Approve on your PC")}</h2><p class="soluk">${eslesDurum === "hata" ? T("QR kodu bilgisayarda yenileyip tekrar okut.", "Refresh the QR code on your PC and scan again.") : T("Zeta Coach'ta bu telefon için çıkan \"İzin ver\" düğmesine bas. Güvenliğin için her yeni telefon bir kez onaylanır.", "Press \"Allow\" for this phone in Zeta Coach. For your safety each new phone is approved once.")}</p><div class="satir"><span class="soluk kucuk">${T("Bu telefon", "This phone")}</span><b>${esc(cihazAdi())}</b></div></div>`; return; }
+  if (!anahtar && eslesDurum === "red") { ana.innerHTML = `<div class="kart"><h2>${T("Eşleştirme reddedildi", "Pairing declined")}</h2><p class="soluk">${T("Bilgisayarda izin verilmedi. Tekrar denemek için Zeta Coach'taki yeni QR kodu okut.", "It wasn't allowed on the PC. Scan the new QR code in Zeta Coach to try again.")}</p></div>`; return; }
   if (!anahtar) { ana.innerHTML = `<div class="kart"><h2>${T("Önce eşleştir", "Pair first")}</h2><p class="soluk">${T("Bilgisayardaki Zeta Coach'ta Ayarlar → Telefondan kontrol'ü aç ve QR kodu telefonunun kamerasıyla okut.", "In Zeta Coach on your PC open Settings → Phone remote and scan the QR code with your phone camera.")}</p></div>`; return; }
   if (!pcVar) { ana.innerHTML = `<div class="kart"><h2>${T("Bilgisayar bekleniyor", "Waiting for your PC")}</h2><p class="soluk">${T("Bilgisayarında Zeta Coach ve LoL istemcisi açık olmalı, Ayarlar'da Telefondan kontrol açık olmalı.", "Zeta Coach and the LoL client must be open on your PC, with Phone remote turned on in Settings.")}</p></div>${altKart()}`; altBagla(); return; }
   const d = durum, f = d.faz;
@@ -283,6 +440,7 @@ function ciz() {
   kuyrukBagla(); ozelBagla(); arkadasBagla();
   const tk = $("#takim"); if (tk) tk.onclick = async () => { tk.disabled = true; await komut("takim"); tk.disabled = false; };
   document.querySelectorAll("[data-davet]").forEach(b => b.onclick = async () => { b.disabled = true; const s = await komut("davet", { pid: b.dataset.davet, sid: +b.dataset.sid || 0 }); b.textContent = s.ok ? "✓ " + T("Davet edildi", "Invited") : "+ " + T("Davet", "Invite"); b.disabled = s.ok; if (s.ok) b.classList.add("gitti"); });
+  document.querySelectorAll("[data-mesaj]").forEach(b => b.onclick = () => sohbetAc("dm", b.dataset.mesaj, b.dataset.madi));
   const r1 = $("#r1"), r2 = $("#r2"); if (r1 && r2) r1.onchange = r2.onchange = () => komut("rol", { r1: r1.value, r2: r2.value });
   const ara = $("#ara"), cik = $("#cik"), deg = $("#degis");
   if (ara) ara.onclick = async () => { ara.disabled = true; await komut(d.lobi && d.lobi.ozel ? "baslat" : "ara"); ara.disabled = false; };
@@ -375,7 +533,7 @@ let arkAra = "";
 function arkadasHTML(ark) {
   const musait = ark.filter(a => !a.oyunda), mesgul = ark.filter(a => a.oyunda);
   const satir = a => `<div class="ark" data-ad="${esc(a.ad.toLocaleLowerCase("tr"))}">${avatar(a.ik)}<i class="durum ${a.durum}"></i><div class="uad"><b>${esc(a.ad)}</b><small>${esc(a.not || (a.durum === "away" ? T("Uzakta", "Away") : a.durum === "dnd" ? T("Meşgul", "Busy") : T("Çevrimiçi", "Online")))}</small></div>
-    <button class="davet" data-davet="${esc(a.id)}" data-sid="${a.sid || 0}" ${a.oyunda ? "disabled" : ""}>${a.oyunda ? T("Meşgul", "Busy") : "+ " + T("Davet", "Invite")}</button></div>`;
+    <button class="ince mesaj" data-mesaj="${esc(a.id)}" data-madi="${esc(a.ad)}">💬${okunmamis(a.id) ? `<span class="sayi">${okunmamis(a.id)}</span>` : ""}</button>${davetVar() ? `<button class="davet" data-davet="${esc(a.id)}" data-sid="${a.sid || 0}" ${a.oyunda ? "disabled" : ""}>${a.oyunda ? T("Meşgul", "Busy") : "+ " + T("Davet", "Invite")}</button>` : ""}</div>`;
   return `<div class="kart"><div class="lust"><div><div class="etiket">${T("Arkadaşlar", "Friends")}</div><h2>${T("Arkadaş davet et", "Invite friends")}</h2></div><span class="rozet">${ark.length}</span></div>
     ${ark.length ? `${ark.length > 6 ? `<input type="search" id="arkAra" placeholder="${T("Arkadaş ara…", "Search friends…")}" value="${esc(arkAra)}" autocomplete="off">` : ""}
     <div class="arklar">${musait.map(satir).join("")}${mesgul.length ? `<div class="etiket" style="margin:10px 2px 4px">${T("Oyunda / sırada", "In game / in queue")}</div>${mesgul.map(satir).join("")}` : ""}</div>`

@@ -1,7 +1,6 @@
 {
-  "version": "2.9.23",
+  "version": "2.9.24",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ea8b3ed17261a07753d387f7ec6b1de894759307367366d7ec8fce9ecdd9a967",
-  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
-  "gizli": true
+  "sha256": "a06002a487990c020e2a41160824956412557ab5d517a5f413df09653d6ba92c",
+  "notes": "Telefondan kontrol: telefonlar artık bilgisayarda onaylanarak eşleşiyor ve QR kodu yayında görünmüyor; lobi, sıra ve şampiyon seçiminde sohbet, arkadaşlarla mesajlaşma, takım arkadaşını susturma ve bildirme eklendi; sayfa ana ekrana uygulama gibi eklenebiliyor."
 }
