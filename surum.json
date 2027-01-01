@@ -1,6 +1,6 @@
 {
-  "version": "2.9.41",
+  "version": "2.9.42",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "ffbba073ef837594828d9f89526e1f6b07dac351f715d9f6ca6e84bd630c134f",
-  "notes": "Müzik paneli: Opera'da çalma listesine ya da şarkıya basınca oyun artık alta atılmıyor; YouTube Music'te şarkı ve liste çalma, karıştırma ve tekrar düğmeleri düzeltildi. Telefondan kontrol: ARAM ve ARAM: Şamata'da şampiyonun, zar atma ve yedek kulübesinden değiştirme eklendi. ARAM: Şamata'da build aktarımı çalışıyor."
+  "sha256": "ef2c40b23cd9cbd03df1c30b32b6f2cd6e05b9b8bcdf2be873ff71fe1ffc75c4",
+  "notes": "Telefondan kontrol: ARAM ve ARAM: Şamata'nın başındaki şampiyon kartlarından telefondan seçim yapılabiliyor."
 }

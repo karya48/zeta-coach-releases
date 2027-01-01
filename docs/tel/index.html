@@ -227,6 +227,12 @@
 
   .aramres { display:block; width:100%; max-width:220px; margin:10px auto 0; border-radius:14px; border:2px solid var(--altin); box-shadow:0 10px 30px rgba(0,0,0,.5); }
   .kulube { max-height:none; }
+
+  .kartlar { display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:12px; }
+  .skart { padding:0; background:none; border:0; border-radius:0; text-align:center; }
+  .skart img { width:100%; aspect-ratio:308/560; object-fit:cover; display:block; border-radius:14px; border:2px solid var(--altin3); box-shadow:0 10px 26px rgba(0,0,0,.5); transition:transform .15s, border-color .15s; }
+  .skart b { display:block; margin-top:8px; font-size:15px; color:var(--altin2); }
+  .skart.sec img { border-color:var(--altin); transform:translateY(-4px); box-shadow:0 0 0 3px rgba(201,162,75,.35), 0 14px 30px rgba(0,0,0,.55); }
   @media (prefers-reduced-motion:reduce) { .kabul { animation:none; } }
 </style>
 </head>
@@ -355,7 +361,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { yo
 
 try { navigator.serviceWorker && navigator.serviceWorker.register("/tel/sw.js", { scope: "/tel/" }); } catch (e) { }
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "g1hm9kuts8gk";
+const SAYFA_IMZA = "jb8teysy7k1x";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -754,7 +760,7 @@ function cizSecim(ana, d) {
   const aktif = (cs.sira || []).find(x => x.aktif), bekleyenSira = (cs.sira || [])[0];
   const aram = cs.aram; // ARAM / ARAM: Şamata: şampiyon rastgele gelir; zar ve yedek kulübesi
   const niyet = cs.faz === "PLANNING"; // niyet bildirme: istemci ban sırasını açık gösterse de burada yalnız seçilecek şampiyon bildirilir
-  const tur = aram && !aktif ? "" : niyet ? "pick" : aktif ? aktif.tur : (bekleyenSira && cs.faz === "PLANNING" ? "pick" : bekleyenSira ? bekleyenSira.tur : (cs.faz !== "FINALIZATION" && !(cs.takim || []).some(p => p.ben && p.c) ? "pick" : ""));
+  const tur = aram && (!aktif || (aram.kartlar || []).length) ? "" : niyet ? "pick" : aktif ? aktif.tur : (bekleyenSira && cs.faz === "PLANNING" ? "pick" : bekleyenSira ? bekleyenSira.tur : (cs.faz !== "FINALIZATION" && !(cs.takim || []).some(p => p.ben && p.c) ? "pick" : ""));
   const fazAd = { PLANNING: T("Niyet bildirme", "Declare intent"), BAN_PICK: aktif ? (aktif.tur === "ban" ? T("Ban sırası sende!", "Your ban turn!") : T("Seçim sırası sende!", "Your pick turn!")) : T("Ban ve seçim", "Ban & pick"), FINALIZATION: T("Son hazırlık", "Finalization") }[cs.faz] || cs.faz;
   const benim = (cs.takim || []).find(p => p.ben) || {};
   const takim = (cs.takim || []).map(p => { const c = p.c || p.n; return `<div class="${p.ben ? "ben" : ""} ${!p.c && p.n ? "niyet" : ""}">${c ? `<img src="${simge(c)}" alt="">` : `<span class="bos"></span>`}${esc(ROL[p.r] || "")}</div>`; }).join("");
@@ -798,7 +804,12 @@ function cizSecim(ana, d) {
   } else if (kilitli && benim.c) {
     secH = `<div class="kart"><h2>✓ ${esc(sAd(benim.c))}</h2><p class="soluk kucuk">${T("Şampiyonun kilitlendi.", "Your champion is locked in.")}</p></div>`;
   }
-  if (aram && !aktif) {
+  if (aram && aktif && (aram.kartlar || []).length) { // şampiyon kartları: 2-3 seçenekten birine dokun
+    const dd = c => (DD.sampiyon[c] || {}).id || "";
+    secH = `<div class="kart"><div class="ust"><h2 style="margin:0">${T("Şampiyonunu seç", "Choose your champion")}</h2></div>
+      <p class="soluk kucuk" style="margin:6px 0 10px">${T("Bir karta dokun; seçmediğin kulübeye gider.", "Tap a card; the one you don't pick goes to the bench.")}</p>
+      <div class="kartlar">${aram.kartlar.map(c => `<button class="skart" data-kart="${c}"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${dd(c)}_0.jpg" alt="" onerror="this.style.visibility='hidden'"><b>${esc(sAd(c))}</b></button>`).join("")}</div></div>`;
+  } else if (aram && !aktif) {
     const kul = aram.kulube || [];
     secH = `<div class="kart aramk"><div class="ust"><h2 style="margin:0">${benim.c ? esc(sAd(benim.c)) : T("Şampiyon bekleniyor…", "Waiting for champion…")}</h2>${aram.zarVar ? `<button class="altin kucukb" id="zarAt" ${aram.zar > 0 ? "" : "disabled"}>🎲 ${T("Zar at", "Reroll")} · ${aram.zar}</button>` : ""}</div>
       ${benim.c ? `<img class="aramres" src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${(DD.sampiyon[benim.c] || {}).id || ""}_0.jpg" alt="" onerror="this.remove()">` : ""}
@@ -816,6 +827,11 @@ function cizSecim(ana, d) {
   }
   const kay = $("#izgara") ? $("#izgara").scrollTop : 0, odak = document.activeElement && document.activeElement.id === "sAra";
   parca("csSec", secAnahtar, secH, () => {
+    document.querySelectorAll("[data-kart]").forEach(b => b.onclick = async () => {
+      document.querySelectorAll("[data-kart]").forEach(x => x.disabled = true); b.classList.add("sec");
+      const s = await komut("sec", { c: +b.dataset.kart, kilit: true });
+      if (s.ok) bildir(T("Seçildi: ", "Picked: ") + sAd(+b.dataset.kart)); else document.querySelectorAll("[data-kart]").forEach(x => x.disabled = false);
+    });
     const za = $("#zarAt"); if (za) za.onclick = async () => { za.disabled = true; const s = await komut("zar"); if (s.ok) bildir(T("Zar atıldı.", "Rerolled.")); else za.disabled = false; };
     document.querySelectorAll("[data-kul]").forEach(b => b.onclick = async () => { b.disabled = true; const s = await komut("kulube", { c: +b.dataset.kul }); if (s.ok) bildir(T("Değiştirildi: ", "Swapped: ") + sAd(+b.dataset.kul)); b.disabled = false; });
     document.querySelectorAll("[data-kos]").forEach(b => b.onclick = async () => {
