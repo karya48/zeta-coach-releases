@@ -1,6 +1,7 @@
 {
-  "version": "2.9.22",
+  "version": "2.9.23",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "9657062f93985bbdd87aec275fc91d8818b87c4ff427f31c2f99f618d8644e8f",
-  "notes": "Rün sayfaların doluysa program artık seçili rün sayfanı o şampiyonun rünleriyle güncelliyor ve seçiyor; sayfanın eski hali yedekleniyor."
+  "sha256": "ea8b3ed17261a07753d387f7ec6b1de894759307367366d7ec8fce9ecdd9a967",
+  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
+  "gizli": true
 }
