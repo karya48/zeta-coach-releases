@@ -1,6 +1,6 @@
 {
-  "version": "2.9.25",
+  "version": "2.9.26",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e1833477e6bb613be0d84af0929ded64e23be1c81851f48c3ae0081881cab3bc",
-  "notes": "Telefondan kontrol: yeni görünüm (alt menü, şampiyon görselli mod kartları, halka sayaçlar); arkadaşlarından gelen mesajlar ve lobi mesajları telefonda hemen görünüyor; özel lobide takım yerleri, botlar ve izleyiciler doğru gösteriliyor; eşleştirme ve ekran geçişleri düzeltildi."
+  "sha256": "c243c4e684cafd1aef7c92f5c3cde2393705e3cb564328ab17c1de3237c78d71",
+  "notes": "Telefondan kontrol: özel oyun lobisi istemcinin yeni yöntemiyle kuruluyor."
 }
