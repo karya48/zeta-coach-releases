@@ -1,6 +1,6 @@
 {
-  "version": "2.9.20",
+  "version": "2.9.21",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e0bb1336e79ba4fe3085adcabdde6c369022f15db5c7a8a744046dfac1d2b28c",
-  "notes": "Telefondan kontrol: şampiyon seçiminde şampiyon listesi artık her modda görünüyor; telefon sayfası güncellenince kendini yeniliyor."
+  "sha256": "132fde9961b7b870413d52f6eff249cdec862ecbb221592851d6a1bed1105f32",
+  "notes": "Telefondan kontrol: ban ve şampiyon kilitleme artık gerçekten kilitliyor."
 }

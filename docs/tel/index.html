@@ -163,7 +163,7 @@ setInterval(() => { yolla("merhaba", {}); }, 15000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); if (!Object.keys(DD.sampiyon).length) veriYukle(); } });
 
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "bs7xgh6bb6mz";
+const SAYFA_IMZA = "i37kmupk7i1r";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -382,7 +382,7 @@ function cizSecim(ana, d) {
     const ar = $("#sAra"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
     iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#isaret").disabled = false; $("#kilitle").disabled = false; $("#seciliAd").textContent = sAd(secili); };
     $("#isaret").onclick = async () => { if (!secili) return; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili }); if (s.ok) bildir(T("İşaretlendi: ", "Hovered: ") + sAd(secili)); };
-    $("#kilitle").onclick = async () => { if (!secili) return; const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; } else k.disabled = false; };
+    $("#kilitle").onclick = async () => { if (!secili) return; const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; bildir(tur === "ban" ? T("Banlandı: ", "Banned: ") + sAd(secili) : T("Kilitlendi: ", "Locked in: ") + sAd(secili)); } setTimeout(() => { if (document.body.contains(k)) k.disabled = false; }, s.ok ? 1500 : 0); };
   });
   // rün ve büyü: biri seçim kutusunu kullanırken yeniden çizme
   const mod = cs.harita === 12 ? "ARAM" : "CLASSIC";
