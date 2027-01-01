@@ -1,6 +1,6 @@
 {
-  "version": "2.9.40",
+  "version": "2.9.41",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "bf308ada30d5419e35c3baeeca41522033cb8028f494cf0a1328fe31369b2c7f",
-  "notes": "Müzik paneli: Opera ve Opera GX'te yan paneldeki oynatıcı sabitlenmemiş olsa da YouTube Music çalma listeleri çalışıyor."
+  "sha256": "ffbba073ef837594828d9f89526e1f6b07dac351f715d9f6ca6e84bd630c134f",
+  "notes": "Müzik paneli: Opera'da çalma listesine ya da şarkıya basınca oyun artık alta atılmıyor; YouTube Music'te şarkı ve liste çalma, karıştırma ve tekrar düğmeleri düzeltildi. Telefondan kontrol: ARAM ve ARAM: Şamata'da şampiyonun, zar atma ve yedek kulübesinden değiştirme eklendi. ARAM: Şamata'da build aktarımı çalışıyor."
 }
