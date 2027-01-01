@@ -1,6 +1,7 @@
 {
-  "version": "2.9.32",
+  "version": "2.9.33",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "eb599c163a0b4812387d914bf655866c875641a201df3fa8f9316b143575d5cc",
-  "notes": "Müzik paneli: küçük paneldeki çalma simgesi artık geniş paneldeki düğmeyle aynı şekilde gösteriliyor."
+  "sha256": "be7ae7a3b8cfc9048c63bb4159fb9fabf5d5bfd9e681ba76a9295647d101de9a",
+  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
+  "gizli": true
 }
