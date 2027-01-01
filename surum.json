@@ -1,6 +1,6 @@
 {
-  "version": "2.9.39",
+  "version": "2.9.40",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "a609b13aefa08390ed5d47d129cf8a145e5dfff89a678fc1f6dfcbf78815d671",
-  "notes": "Güncelleme dosyaları artık programın yanında görünmüyor; klasörde yalnız ZetaCoach kalıyor."
+  "sha256": "bf308ada30d5419e35c3baeeca41522033cb8028f494cf0a1328fe31369b2c7f",
+  "notes": "Müzik paneli: Opera ve Opera GX'te yan paneldeki oynatıcı sabitlenmemiş olsa da YouTube Music çalma listeleri çalışıyor."
 }
