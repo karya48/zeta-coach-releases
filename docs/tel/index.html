@@ -162,14 +162,14 @@
   .ark .sayi { background:var(--kirmizi); color:#fff; border-radius:999px; font-size:11px; font-weight:800; padding:1px 7px; margin-left:6px; }
 
   /* alt sekme çubuğu */
-  .altbar { position:fixed; left:0; right:0; bottom:0; z-index:25; display:grid; grid-template-columns:repeat(3,1fr); padding:6px 8px calc(env(safe-area-inset-bottom) + 6px);
+  .altbar { position:fixed; left:0; right:0; bottom:0; z-index:45; display:grid; grid-template-columns:repeat(3,1fr); padding:6px 8px calc(env(safe-area-inset-bottom) + 6px);
     background:rgba(11,14,20,.94); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-top:1px solid var(--line); }
   .altbar button { position:relative; background:none; border:0; border-radius:12px; padding:7px 4px 5px; display:flex; flex-direction:column; align-items:center; gap:3px; color:var(--dim); }
   .altbar button b { font-size:11px; font-weight:650; letter-spacing:.02em; }
   .altbar button.on { color:var(--altin2); } .altbar button.on .tik { background:rgba(201,162,75,.14); }
   .altbar .tik { width:52px; height:30px; border-radius:999px; display:grid; place-items:center; transition:background .2s; }
   .altbar i { position:absolute; top:2px; left:calc(50% + 10px); min-width:18px; height:18px; padding:0 5px; border-radius:999px; background:var(--kirmizi); color:#fff; font:800 10.5px/18px system-ui; font-style:normal; text-align:center; }
-  body.barli main { padding-bottom:96px; } body.barli .bildirim { bottom:calc(env(safe-area-inset-bottom) + 84px); }
+  body.barli main { padding-bottom:96px; } body.barli .sohbet { bottom:calc(env(safe-area-inset-bottom) + 64px); } body.barli .sh-alt { padding-bottom:10px; } body.barli .bildirim { bottom:calc(env(safe-area-inset-bottom) + 84px); }
   .svg { display:inline-block; vertical-align:-4px; flex:none; }
   button .svg { margin-right:2px; }
   /* profil */
@@ -335,7 +335,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { yo
 
 try { navigator.serviceWorker && navigator.serviceWorker.register("/tel/sw.js", { scope: "/tel/" }); } catch (e) { }
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "k97y50cgwzvq";
+const SAYFA_IMZA = "3887njpo8vgc";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -393,7 +393,7 @@ const davetVar = () => !!(durum && (durum.faz === "Lobby" || durum.faz === "None
 let shAcik = false, shSekme = "grup", shDm = null, shBildir = 0, shGorulen = {}, shSonImza = "";
 function odaAnahtar(o) { return o ? o.id + ":" + (o.mesajlar.length ? o.mesajlar[o.mesajlar.length - 1].id : "") : ""; }
 function sohbetAc(sekme, pid, ad) {
-  shAcik = true; shSekme = sekme || (durum && durum.sohbet && durum.sohbet.grup ? "grup" : "dm");
+  shAcik = true; shSekme = sekme || (durum && durum.sohbet && durum.sohbet.grup ? "grup" : shDm ? "dm" : "arkadas");
   if (sekme === "dm" && pid) { shDm = { pid, ad }; komut("dm", { pid }); }
   $("#sohbet").hidden = false; shSonImza = ""; sohbetCiz(true);
 }
@@ -465,13 +465,15 @@ function altBar() {
   if (!goster) return;
   const zorunlu = durum.faz === "ReadyCheck" || durum.faz === "ChampSelect";
   if (zorunlu && sekme === "arkadas") sekme = "oyna";
-  bar.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === (shAcik ? "sohbet" : sekme)));
+  bar.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === (shAcik ? (shSekme === "arkadas" ? "arkadas" : "sohbet") : sekme)));
   const okn = Object.values((durum.sohbet && durum.sohbet.ok) || {}).reduce((a, b) => a + b, 0), ar = $("#arkRozet");
   ar.hidden = !okn; ar.textContent = okn > 9 ? "9+" : okn;
 }
 document.querySelectorAll("#altBar [data-tab]").forEach(b => b.onclick = () => {
   const t = b.dataset.tab;
   if (t === "sohbet") { sohbetAc(); altBar(); return; }
+  const f = durum && durum.faz;
+  if (t === "arkadas" && (f === "ReadyCheck" || f === "ChampSelect")) { sohbetAc("arkadas"); altBar(); return; } // seçim ekranı açık kalsın, arkadaşlar sohbet panelinde
   if (shAcik) sohbetKapat();
   sekme = t; sonCiz = ""; ciz(); window.scrollTo({ top: 0 });
 });
