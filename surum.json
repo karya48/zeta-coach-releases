@@ -1,6 +1,6 @@
 {
-  "version": "2.9.35",
+  "version": "2.9.36",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c3719090fea184d71a7dca3d9994a94b63e6bc98615b4af62973c343bcd2ad72",
-  "notes": "Müzik paneli: YouTube Music çalma listeleri için Kitaplık sayfası da okunuyor; uzaktan yardım kaydına müzik paneli bilgisi eklendi."
+  "sha256": "4c54c5ebcd2f07e9db5159cf70d11fb91ffc243ec7256bc51f3f3f6284b502ec",
+  "notes": "Program oyun sırasında kendiliğinden kapanmıyor; müzik panelinde Opera ve yan paneldeki YouTube Music çalma listeleri okunuyor ve çalınıyor; telefondan kontrolde sıra cezası gibi durumlarda açık uyarı çıkıyor, şampiyonlara hızlı dokunmak takılmıyor."
 }
