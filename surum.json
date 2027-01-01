@@ -1,6 +1,6 @@
 {
-  "version": "2.9.21",
+  "version": "2.9.22",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "132fde9961b7b870413d52f6eff249cdec862ecbb221592851d6a1bed1105f32",
-  "notes": "Telefondan kontrol: ban ve şampiyon kilitleme artık gerçekten kilitliyor."
+  "sha256": "9657062f93985bbdd87aec275fc91d8818b87c4ff427f31c2f99f618d8644e8f",
+  "notes": "Rün sayfaların doluysa program artık seçili rün sayfanı o şampiyonun rünleriyle güncelliyor ve seçiyor; sayfanın eski hali yedekleniyor."
 }
