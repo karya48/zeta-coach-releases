@@ -522,7 +522,7 @@ let kilit = null;
 async function ekranAcik(ac) { try { if (ac) { kilit = await navigator.wakeLock.request("screen"); } else if (kilit) { await kilit.release(); kilit = null; } } catch (e) { bildir(T("Bu telefonda desteklenmiyor.", "Not supported on this phone.")); } }
 
 // --- çizim ---
-let secili = 0, arama = "", sonCiz = "";
+let secili = 0, arama = "", sonCiz = "", isaretT = 0;
 function sure(sn) { sn = Math.max(0, Math.round(sn)); return Math.floor(sn / 60) + ":" + String(sn % 60).padStart(2, "0"); }
 function ciz() {
   const nk = $("#nokta"), bt = $("#baglanti");
@@ -777,8 +777,8 @@ function cizSecim(ana, d) {
     const ar = $("#sAra"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
     iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#kilitle").disabled = false; $("#seciliAd").textContent = sAd(secili);
       // dokununca hemen işaretle (niyet bildirmede de); art arda dokunuşlarda yalnız sonuncusu gider
-      clearTimeout(iz._t); const c = secili; iz._t = setTimeout(() => komut(tur === "ban" ? "ban" : "sec", { c }), 200); };
-    $("#kilitle").onclick = async () => { if (!secili) return; clearTimeout(iz._t); const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; bildir(tur === "ban" ? T("Banlandı: ", "Banned: ") + sAd(secili) : T("Kilitlendi: ", "Locked in: ") + sAd(secili)); } setTimeout(() => { if (document.body.contains(k)) k.disabled = false; }, s.ok ? 1500 : 0); };
+      clearTimeout(isaretT); const c = secili; isaretT = setTimeout(() => komut(tur === "ban" ? "ban" : "sec", { c }), 200); };
+    $("#kilitle").onclick = async () => { if (!secili) return; clearTimeout(isaretT); const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; bildir(tur === "ban" ? T("Banlandı: ", "Banned: ") + sAd(secili) : T("Kilitlendi: ", "Locked in: ") + sAd(secili)); } setTimeout(() => { if (document.body.contains(k)) k.disabled = false; }, s.ok ? 1500 : 0); };
   });
   // rün ve büyü: biri seçim kutusunu kullanırken yeniden çizme
   const mod = cs.harita === 12 ? "ARAM" : "CLASSIC";
