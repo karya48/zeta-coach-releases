@@ -1,6 +1,6 @@
 {
-  "version": "2.9.31",
+  "version": "2.9.32",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "5f590cf88e47d27e83b9f2167bb7fa1e5ef5b0529632989a7aa4f2410f08feba",
-  "notes": "Müzik paneli: çalma listeleri artık tarayıcıda (Chrome, Edge, Opera, Brave, Vivaldi, Firefox) ya da uygulamada çalan YouTube Music ve YouTube için de çalışıyor."
+  "sha256": "eb599c163a0b4812387d914bf655866c875641a201df3fa8f9316b143575d5cc",
+  "notes": "Müzik paneli: küçük paneldeki çalma simgesi artık geniş paneldeki düğmeyle aynı şekilde gösteriliyor."
 }
