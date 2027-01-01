@@ -1,6 +1,6 @@
 {
-  "version": "2.9.38",
+  "version": "2.9.39",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "c915b28738ec5030ddca46c861188b293ad1aa23f88f356a0826ad3b4df91cf0",
-  "notes": "Müzik paneli: YouTube Music'te Tümünü çal ve başka bir listeye geçme düzeltildi."
+  "sha256": "a609b13aefa08390ed5d47d129cf8a145e5dfff89a678fc1f6dfcbf78815d671",
+  "notes": "Güncelleme dosyaları artık programın yanında görünmüyor; klasörde yalnız ZetaCoach kalıyor."
 }
