@@ -1,6 +1,6 @@
 {
-  "version": "2.9.29",
+  "version": "2.9.30",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "e626fe1a48351d022407c3dda3857203def95f29af76d6e103c45bcd5d1c45be",
-  "notes": "Telefondan kontrol: koridor süzgeci artık yalnız şampiyonların asıl oynandığı koridorları gösteriyor."
+  "sha256": "4661a5def372c0bbad372fcf92d6a59bf00297f06de9a00734fbace217f1d03a",
+  "notes": "Müzik paneli: küçültülen kapak panelin sol alt köşesine iniyor; çalma listesi düğmesi yalnız Spotify çalarken görünüyor."
 }
