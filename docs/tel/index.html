@@ -162,12 +162,25 @@ setInterval(() => { if (ws && ws.readyState === 1) ws.send(JSON.stringify({ topi
 setInterval(() => { yolla("merhaba", {}); }, 15000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { yolla("merhaba", {}); if (!ws) baglan(); if (!Object.keys(DD.sampiyon).length) veriYukle(); } });
 
+// sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
+const SAYFA_IMZA = "bs7xgh6bb6mz";
+async function sayfaDenetle() {
+  try {
+    const f = durum && durum.faz;
+    if (f === "ReadyCheck" || f === "ChampSelect") return;
+    const t = await (await fetch(location.pathname, { cache: "no-store" })).text();
+    const m = t.match(/SAYFA_IMZA = "([a-z0-9]+)"/);
+    if (m && m[1] !== SAYFA_IMZA) location.reload();
+  } catch (e) { }
+}
+setInterval(sayfaDenetle, 5 * 60000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) sayfaDenetle(); });
 // Bilgisayara telefonda ne göründüğünü bildir (gecikme ve ekran sorunlarını bulmak için; yalnız değişince)
 let gordumSon = "";
 function gordum() {
   const d = durum || {}, cs = d.cs;
   const o = { s: d.simdi || 0, f: d.faz || "", cf: cs ? cs.faz : "", n: document.querySelectorAll("#izgara button").length, dd: Object.keys(DD.sampiyon).length,
-    sira: cs ? (cs.sira || []).map(x => x.tur + (x.aktif ? "*" : "")).join(",") : "", kl: !!($("#kilitle") && !$("#kilitle").disabled) };
+    sira: cs ? (cs.sira || []).map(x => x.tur + (x.aktif ? "*" : "")).join(",") : "", ls: cs ? [(cs.secilebilir || []).length, (cs.banlanabilir || []).length] : [], kl: !!($("#kilitle") && !$("#kilitle").disabled) };
   const im = JSON.stringify([o.f, o.cf, o.n, o.dd, o.sira, o.kl]);
   if (im === gordumSon) return;
   gordumSon = im;
@@ -344,7 +357,9 @@ function cizSecim(ana, d) {
     ana._imza.csSecTur = tur;
   }
   if (tur && !(kilitli && tur === "pick")) {
-    const ids = (liste && liste.length ? liste : Object.keys(DD.sampiyon).map(Number)).filter(id => DD.sampiyon[id]).sort((a, b) => sAd(a).localeCompare(sAd(b), EN ? "en" : "tr"));
+    let ids = (liste && liste.length ? liste : []).filter(id => DD.sampiyon[id]);
+    if (!ids.length) ids = Object.keys(DD.sampiyon).map(Number); // istemcinin listesi gelmediyse ya da eşleşmediyse tüm şampiyonlar
+    ids = ids.sort((a, b) => sAd(a).localeCompare(sAd(b), EN ? "en" : "tr"));
     const mevcut = (aktif || bekleyenSira || {}).c || 0;
     if (!secili && mevcut) secili = mevcut;
     secH = `<div class="kart"><div class="ust"><h2 style="margin:0">${tur === "ban" ? T("Ban seç", "Choose a ban") : T("Şampiyon seç", "Choose a champion")}</h2><span class="rozet" id="seciliAd">${secili ? esc(sAd(secili)) : ""}</span></div>

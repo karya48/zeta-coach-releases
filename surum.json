@@ -1,6 +1,6 @@
 {
-  "version": "2.9.19",
+  "version": "2.9.20",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "13da579e8344c1b1905524d229c79393359541a87dc6b18b32f1e8411780ab09",
-  "notes": "Telefondan kontrol: şampiyon seçiminde şampiyon listesi her zaman görünüyor, Kilitle düğmesi beklemeden basılabiliyor; Clash ve eğitim modları listeden kaldırıldı."
+  "sha256": "e0bb1336e79ba4fe3085adcabdde6c369022f15db5c7a8a744046dfac1d2b28c",
+  "notes": "Telefondan kontrol: şampiyon seçiminde şampiyon listesi artık her modda görünüyor; telefon sayfası güncellenince kendini yeniliyor."
 }
