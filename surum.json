@@ -1,6 +1,7 @@
 {
-  "version": "2.9.43",
+  "version": "2.9.44",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "d003c1bf46bd95df79332fed1a37a99526a31e2adcf4251a00e4d24a6307345e",
-  "notes": "Müzik paneli: ses seviyesi artık müziğin çaldığı uygulamanın kendi ses ayarıyla aynı (Spotify, YouTube Music)."
+  "sha256": "6adb9247387a4fd37b648995b7f178274d9d460c493d574604361b215c09b69a",
+  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
+  "gizli": true
 }
