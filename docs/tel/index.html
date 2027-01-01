@@ -335,7 +335,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { yo
 
 try { navigator.serviceWorker && navigator.serviceWorker.register("/tel/sw.js", { scope: "/tel/" }); } catch (e) { }
 // sayfa güncellenince açık sekme kendini yeniler (maç kabul ya da şampiyon seçimi sırasında değil)
-const SAYFA_IMZA = "aspgtxhhukxk";
+const SAYFA_IMZA = "k97y50cgwzvq";
 async function sayfaDenetle() {
   try {
     const f = durum && durum.faz;
@@ -761,7 +761,7 @@ function cizSecim(ana, d) {
       <input type="search" id="sAra" placeholder="${T("Ara…", "Search…")}" value="${esc(arama)}" autocomplete="off">
       ${ids.length ? "" : `<p class="soluk kucuk">${T("Şampiyon listesi yükleniyor…", "Loading champions…")}</p>`}
       <div class="izgara" id="izgara">${ids.map(id => `<button data-c="${id}" class="${id === secili ? "sec" : ""} ${yok.has(id) ? "yok" : ""}"><img loading="lazy" src="${simge(id)}" alt=""><span>${esc(sAd(id))}</span></button>`).join("")}</div>
-      <div class="alt">${niyet ? `<button class="altin" id="isaret" ${secili ? "" : "disabled"}>${T("Niyet bildir", "Declare intent")}</button><span id="kilitle" hidden></span>` : `<div class="iki"><button id="isaret" ${secili ? "" : "disabled"}>${T("İşaretle", "Hover")}</button><button class="${tur === "ban" ? "kirmizi" : "altin"}" id="kilitle" ${secili ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button></div>`}
+      <div class="alt">${niyet ? `<p class="soluk kucuk" style="margin:0;text-align:center">${T("Şampiyona dokun, takımın hemen görsün.", "Tap a champion and your team sees it right away.")}</p><span id="kilitle" hidden></span>` : `<button class="${tur === "ban" ? "kirmizi" : "altin"} buyuk" style="margin-top:0" id="kilitle" ${secili ? "" : "disabled"}>${tur === "ban" ? T("Banla", "Ban") : T("Kilitle", "Lock in")}</button>`}
       </div></div>`;
   } else if (kilitli && benim.c) {
     secH = `<div class="kart"><h2>✓ ${esc(sAd(benim.c))}</h2><p class="soluk kucuk">${T("Şampiyonun kilitlendi.", "Your champion is locked in.")}</p></div>`;
@@ -775,9 +775,10 @@ function cizSecim(ana, d) {
     const suz = () => { const q = norm(arama); iz.querySelectorAll("button").forEach(b => { const c = +b.dataset.c, x = DD.sampiyon[c] || {}; b.style.display = !q || norm(x.ad || "").includes(q) || norm(x.id || "").includes(q) ? "" : "none"; }); };
     suz();
     const ar = $("#sAra"); ar.oninput = () => { arama = ar.value; suz(); }; if (odak) ar.focus();
-    iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#isaret").disabled = false; $("#kilitle").disabled = false; $("#seciliAd").textContent = sAd(secili); };
-    $("#isaret").onclick = async () => { if (!secili) return; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili }); if (s.ok) bildir((niyet ? T("Niyet bildirildi: ", "Intent declared: ") : T("İşaretlendi: ", "Hovered: ")) + sAd(secili)); };
-    $("#kilitle").onclick = async () => { if (!secili) return; const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; bildir(tur === "ban" ? T("Banlandı: ", "Banned: ") + sAd(secili) : T("Kilitlendi: ", "Locked in: ") + sAd(secili)); } setTimeout(() => { if (document.body.contains(k)) k.disabled = false; }, s.ok ? 1500 : 0); };
+    iz.onclick = e => { const b = e.target.closest("button[data-c]"); if (!b) return; secili = +b.dataset.c; iz.querySelectorAll(".sec").forEach(x => x.classList.remove("sec")); b.classList.add("sec"); $("#kilitle").disabled = false; $("#seciliAd").textContent = sAd(secili);
+      // dokununca hemen işaretle (niyet bildirmede de); art arda dokunuşlarda yalnız sonuncusu gider
+      clearTimeout(iz._t); const c = secili; iz._t = setTimeout(() => komut(tur === "ban" ? "ban" : "sec", { c }), 200); };
+    $("#kilitle").onclick = async () => { if (!secili) return; clearTimeout(iz._t); const k = $("#kilitle"); k.disabled = true; const s = await komut(tur === "ban" ? "ban" : "sec", { c: secili, kilit: true }); if (s.ok) { arama = ""; bildir(tur === "ban" ? T("Banlandı: ", "Banned: ") + sAd(secili) : T("Kilitlendi: ", "Locked in: ") + sAd(secili)); } setTimeout(() => { if (document.body.contains(k)) k.disabled = false; }, s.ok ? 1500 : 0); };
   });
   // rün ve büyü: biri seçim kutusunu kullanırken yeniden çizme
   const mod = cs.harita === 12 ? "ARAM" : "CLASSIC";
