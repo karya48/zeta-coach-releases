@@ -1,7 +1,6 @@
 {
-  "version": "2.9.44",
+  "version": "2.9.45",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "6adb9247387a4fd37b648995b7f178274d9d460c493d574604361b215c09b69a",
-  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
-  "gizli": true
+  "sha256": "50135e53b18a39277d26e9bb86cb3aa1bd5498e42862cea3fcd4ef62610bf9aa",
+  "notes": "Ölüm ipucu başlığı artık o ölümün gerçek sebebini gösteriyor; maçtaki en sık sebep ayrıca yazıyor. Chrome'da YouTube Music çalma listelerinden bazıları açılmıyordu, düzeltildi."
 }
