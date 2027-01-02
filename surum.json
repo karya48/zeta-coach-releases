@@ -1,7 +1,6 @@
 {
-  "version": "2.9.46",
+  "version": "2.9.47",
   "exe": "yayin/ZetaCoach.exe",
-  "sha256": "690fc12ee6ee2efd607424c77842bb18b34dba7eceac3a8da70f15f964e32673",
-  "notes": "Küçük düzeltmeler ve iyileştirmeler. · Minor fixes and improvements.",
-  "gizli": true
+  "sha256": "7fc1a8bb2097365dbdcea903761682dc6b057c5b74c32a81e71ba62e34bcba46",
+  "notes": "Müzik paneli artık o an çalan uygulamada kalıyor; tarayıcıda duraklatılmış bir video Spotify listelerini kaybettirmiyor. Fare tekerleğiyle ses ayarı düzeltildi. Spotify'ın karıştır düğmesi yeniden görünüyor."
 }
